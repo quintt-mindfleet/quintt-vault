@@ -16,6 +16,8 @@ tags: [academy, faculty-development, formative-practice, draft]
 
 # AG FQP Module 01 — Shared Foundation Application
 
+**On hold:** This earlier activity or internal guidance was drafted before the revised written lessons. Do not use, approve, deploy or treat it as aligned; review and rewrite it only after the revised lessons are reviewed. It remains a draft, not formal assessment.
+
 **Draft formative learning activity for Founder review.** This fictional activity is not a formal assessment, qualification or certificate. No real learner information is required. Record your reasoning, not merely a label; support from a text tutor is optional if available.
 
 ## Activity definition

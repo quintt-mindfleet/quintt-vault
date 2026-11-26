@@ -19,54 +19,61 @@ tags: [academy, faculty-development, learner-lesson, draft]
 
 **Draft written lesson for Founder review.** Pathway: Assessor pathway. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
-## Step 01 — A disagreement between reviewers
+## Step 01 — A disagreement reveals the standard
 
-In a fictional training exercise, reviewer Leela says a response shows an AI governance risk because it identifies an outdated address and a possible missed delivery. Reviewer Farid says the answer is too short and therefore insufficient. The practice standard asks for a cause, event, consequence and an unknown—not a minimum number of words. How can the reviewers resolve the disagreement fairly?
+Two reviewers compare a fictional risk response. One sees evidence of a cause and a possible consequence. The other says the response is too short. The practice criteria do not specify a minimum length. This is not merely a disagreement about an answer; it tests whether the assessors will follow a disclosed standard or introduce a personal preference.
 
 ## Step 02 — What you will learn
 
-You will write feedback tied to evidence, compare judgments with a reviewer, identify conflict or uncertainty and respond to challenge. Fictional calibration supports learning; it is not a final AG assessment policy.
+You will examine calibration, evidence-based feedback, conflict and challenge as habits of responsible human assessment. The examples are formative; they do not set AG scoring, appeal deadlines, reassessment limits or certification rules.
 
-## Step 03 — Write feedback that explains the work
+## Step 03 — Feedback is part of fair judgment
 
-Good feedback says what the learner demonstrated, where it falls short of the relevant standard, and what would help them understand the next step under the applicable rules. For the fictional training task: “You connected an outdated address to a possible missed delivery. Add who could be affected and what you would investigate about how the address is updated.”
+Feedback should tell a learner what the relevant evidence shows and, where appropriate under the applicable process, what needs development. It should refer to the standard, not imply a private preference is an official requirement. Specific feedback can distinguish a plausible risk condition from an unsupported conclusion and help a learner understand why the distinction matters.
 
-If the task is formal, the content and timing of feedback and any allowed further attempt must follow the approved, disclosed process. Do not promise a pass, repeat attempt or confidential outcome that has not been decided.
+For fictional practice, “You connected an outdated address to a missed delivery; explain who might be affected and what you would investigate” is more usable than “Try harder.” A formal process may have rules on timing, permitted assistance and further attempts. Those rules are not decided here; an assessor should not promise a result or opportunity outside them.
 
-## Step 04 — Calibrate with evidence, not seniority
+## Step 04 — Calibration is disciplined comparison
 
-Calibration means comparing how people apply a standard to the same evidence, discussing differences and clarifying the standard or rationale. Leela and Farid should each point to the learner's words and the practice criteria. If length is not a criterion, Farid should not introduce it as an undisclosed requirement. The conversation can still identify an actual missing element, such as affected parties, if the standard requires it.
+Calibration is a structured conversation about how a standard applies to evidence. Reviewers examine the same task and actual learner words, state their reasoning, identify differences and decide whether the standard or evidence needs clarification. A facilitator's seniority or majority vote does not replace the standard. The exercise can reveal inconsistent interpretations before they affect learners, but it does not automatically change a formal result.
 
-Calibration is not a vote that makes an unsupported judgment true. Where the standard is ambiguous, record the ambiguity and seek an authorised clarification; do not retroactively impose a new criterion on a learner.
+In the opening case, a reviewer who objects to length must show that length is a relevant disclosed criterion. If it is not, the reviewer should evaluate the substantive evidence instead. If affected people are required but are not named, that is a separate evidence question. An ambiguous criterion should be raised through the authorised process, not retroactively rewritten for one learner.
 
-## Step 05 — Recognise a challenge
+## Step 05 — Challenge is a quality signal
 
-A learner may say an assessor overlooked a sentence or misunderstood their evidence. The person handling the challenge should identify the disputed point, examine the relevant evidence and applicable standard, and follow the approved route for feedback, challenge or reassessment. The specific appeal body, time period and outcome rules remain open. A candidate should not promise to change a formal result or decide their own challenge.
+A learner may point out that an assessor overlooked a sentence or misunderstood their work. A governance-minded response treats the challenge as a reason to examine the relevant evidence, not as disrespect. Compare the disputed statement with the applicable standard, record the question and use the approved feedback and challenge or reassessment route.
 
-## Step 06 — Handle a potential conflict
+The precise independent reviewer, timelines, attempt limits and outcome procedures remain open. A candidate cannot promise a changed result or decide their own challenge. A fair design must eventually tell learners the relevant route before formal evidence counts, while protecting their ability to receive understandable reasons.
 
-Suppose Farid manages the fictional learner at work. That relationship may influence or appear to influence the judgment. Declare it to Quintuple before accepting work and follow the eventual conflict and recusal process. A sponsor's interest in a positive outcome does not give the sponsor authority to appoint an assessor, access raw answers by default or change the result. Separate B2C and B2B records and permissions remain in force.
+## Step 06 — Conflict, privacy and independence
 
-## Step 07 — Worked calibration and response
+A reviewer may have a prior personal or reporting relationship with a learner, a financial interest in the result or involvement in the work being assessed. These facts should be disclosed to Quintuple for review and, where needed, recusal or reassignment under future approved rules. An assessor must not assess their own submission. A sponsor's desire for a favourable result does not give the sponsor authority to appoint an assessor or change the result.
 
-Leela identifies the exact phrase “an old address might cause a missed delivery” and notes that the response names no affected person. Farid acknowledges that length is not a stated criterion. They agree to record what is present and absent, while asking an authorised reviewer how the fictional standard should treat an unstated affected party. They do not manufacture a final score.
+Fairness also requires appropriate evidence boundaries. Sponsors do not automatically receive raw answers, private AI chats or faculty notes. Candidates and reviewers should use only relevant authorised material and avoid making personal copies or sending information to unapproved tools. Detailed handling, retention and privacy rules remain to be approved.
 
-A careful feedback draft recognises the cause and event, then asks the learner to consider the affected shop and missing evidence. The reviewer can change the wording if the evidence or authorised standard supports a different interpretation.
+## Step 07 — Worked example: evidence changes the view
 
-## Step 08 — Practice: challenge and revise
+A fictional learner initially appears not to name an affected party. One reviewer writes that the answer is incomplete. The learner then points to a sentence in the submitted answer: “The shop could lose sales.” The reviewer rechecks the actual evidence and acknowledges that the shop and consequence were stated. The evidence note and feedback must be corrected if the applicable standard supports the correction.
 
-Write separate feedback for the fictional learner and a calibration note for the reviewer. Then imagine the learner points to another sentence you missed: “The shop may lose sales.” Update the evidence record and explain whether that changes your feedback. Name a possible conflict and a person or function to contact under a future approved process. Use fictional material only.
+The reviewer should not automatically assume the whole result changes: that depends on all criteria and the approved process. The important habit is to make the reason for any change visible. A challenge can improve the quality of a decision without implying that every original assessment was unfair or that every requested change is justified.
 
-## Step 09 — Check your reasoning
+## Step 08 — Practice: calibrate and revise
 
-Why is an undisclosed word-count expectation unfair? What information belongs in a calibration note? How should a reviewer react to evidence they missed? What can a sponsor receive, and what is not automatic? Which challenge and reassessment details are still open?
+Using the fictional risk response, write learner-facing feedback and a separate reviewer note identifying the relevant evidence and uncertainty. Compare your note with another hypothetical reviewer who uses an unstated length rule. Explain what should be referred for clarification. Then add the overlooked sentence about the shop and revise your note. Identify one conflict that should be declared and one piece of information that should not be shared with a sponsor by default.
+
+This activity is formative. Do not invent a formal AG result, pretend the challenge route is already operational or use real learner data.
+
+## Step 09 — Check and reflection
+
+How does calibration improve consistency without replacing judgment? What is the difference between a challenge and a guaranteed reassessment outcome? Why is accepting correction part of assessor competence? How do role conflicts and information sharing affect trust in assessment?
 
 ## Step 10 — Carry forward
 
-A fair assessor gives a defensible explanation and is willing to revise it. Real formal evaluation must wait for the approved AG assessment design, explicit human assignment and a separately authorised supervised candidate process.
+Assessors make reasoned human decisions and remain accountable for their evidence and limitations. The next module prepares candidates for fictional practice and, later, an authorised role-specific demonstration under Quintuple oversight.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial complete written learning lesson for Founder review. |
+| v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
+| v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |

@@ -19,56 +19,61 @@ tags: [academy, faculty-development, learner-lesson, draft]
 
 **Draft written lesson for Founder review.** Pathway: Supervised qualification. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
-## Step 01 — A real learner, two separate decisions
+## Step 01 — Two decisions, one learner to protect
 
-Imagine Quintuple has an approved process and a suitable fictionalised description of a real-case pathway. A candidate proposes an evaluation of a learner's formal work. A separate authorised assessor must decide the learner's result; Quintuple also decides whether the candidate has demonstrated assessor capability. Those decisions concern different people and require different evidence. Neither should be made by the AI tutor.
+A future supervised demonstration may involve a candidate's evaluation of a real learner's work. Two decisions follow: what outcome is fair to the learner, and whether the candidate has demonstrated capability for a Quintuple role. They have different purposes and must not be collapsed into one. Learner protection is not a secondary check after candidate qualification; it governs the whole process.
 
 ## Step 02 — What you will learn
 
-You will trace the proposed supervised pathway, identify the learner-protection and quality-control checks, and distinguish qualification, certification and assignment. This is a teaching scenario; no real case, permissions, assessment rules or certification process are established here.
+You will trace the proposed pathway from controlled routing through supervision, learner-outcome quality control and role-specific qualification. You will distinguish a proposed process from an operating one. This lesson is instructional: it grants no candidate access, formal assessment authority, certificate or direct assignment.
 
-## Step 03 — Before a real case can be routed
+## Step 03 — The prerequisite is an authorised process
 
-Quintuple must first have a scoped and approved candidate-involvement mechanism consistent with the locked authorisation architecture, with any necessary Founder-approved amendment or other authorised reconciliation. The process must address who authorises the candidate, what evidence is necessary, disclosure and any required choice or consent, supervision, time-limited access, privacy, a safety stop and a fallback. Appropriate legal and privacy review is required.
+The current Academy authorisation architecture limits learner evidence to appropriately authorised, assigned roles. It does not yet specify access for an unqualified candidate. Before a real demonstration, Quintuple must define and approve a narrowly scoped candidate-involvement mechanism consistent with that locked architecture, including a scoped Founder-approved amendment or other explicit authorised reconciliation where required.
 
-A real formal assessor demonstration also requires approved AG formal tasks, standards, permitted assistance, an explicitly assigned approved human assessor and disclosed feedback and challenge or reassessment arrangements. If a condition is missing, do not use the learner or their data.
+The design must address the person and task, evidence needed, purpose and duration of access, supervision, revocation or stop, fallback, disclosure to the learner and any required choice or consent. Privacy and legal review must address applicable conditions rather than assume a universal basis. This lesson is not permission to create a database role, process data or involve a learner.
 
-## Step 04 — Routing and supervision
+## Step 04 — Route work for the role sought
 
-Once all prerequisites exist, Quintuple selects a suitable learner interaction and named authorised supervisor, defines the candidate's role-specific task and routes it for qualification. The candidate does not independently receive a learner assignment. For faculty, a task could involve an approved supervised interaction or human review of a disclosed AI-led milestone; it does not turn the milestone into a human-led session. For assessors, the candidate may prepare a proposed evaluation only within the approved scope.
+After AG learning and fictional practice, Quintuple may select a suitable real interaction specifically for qualification when all prerequisites are in place. It identifies a named authorised supervisor, a limited task and a fallback. The candidate does not independently own the learner. If the candidate seeks faculty qualification, the work may involve an appropriately approved human support interaction or review of a disclosed AI-led milestone. It must not turn the designated AI-led session into a human-led one by assumption.
 
-## Step 05 — Quality-control the learner outcome
+If the candidate seeks assessor qualification, real formal work additionally depends on an approved AG formal assessment, disclosed standards and permitted-assistance rules, a feedback and challenge or reassessment route, and an explicitly assigned Quintuple-approved human assessor. Formal AG assessment details are still open. The candidate's evaluation is a proposal within supervision, not the formal learner decision.
 
-For formal assessment, the explicitly assigned Quintuple-approved human assessor must consider the actual relevant evidence and applicable standards, review the candidate's proposal, resolve discrepancies and make the reasoned learner-facing decision. This is not simply rubber-stamping the candidate. The authorised person corrects or replaces an erroneous proposal and ensures the learner receives the applicable feedback and challenge route.
+## Step 05 — Quality-control the learner's outcome
 
-If the demonstration creates risk, confusion or unreasonable delay, the supervisor should pause or stop it and use an approved alternative. Learner wellbeing and a fair outcome take priority over providing a candidate with a case.
+The assigned approved human assessor considers the actual relevant learner evidence and the applicable standard, reviews the candidate's proposal, resolves discrepancies and makes the reasoned formal decision. Reviewing only the candidate's summary would not be an adequate substitute for considering the actual evidence. The authorised assessor is accountable for the learner-facing feedback and outcome under the approved process; AI cannot independently certify.
 
-## Step 06 — Protect information and conflicts
+Where a candidate's work is wrong or incomplete, the authorised professional corrects or replaces it before it affects the learner. If the demonstration cannot be conducted safely or creates unreasonable delay, the supervisor should pause or stop and use an approved fallback. The learner's fair assessment and feedback must not depend on whether the candidate later qualifies.
 
-Candidate involvement should be limited to the authorised task, evidence, purpose and period. It is not blanket permission for private AI chats, faculty notes, unrelated records or protected assessment material. B2C and B2B records remain separate; sponsors do not automatically receive raw answers or private conversations. Participants must disclose conflicts and follow the approved recusal route. No one should decide their own qualification or assess their own submission.
+## Step 06 — Privacy, disclosure and conflicts
 
-Retention, disclosure, consent or other lawful basis, correction and deletion require a separate approved policy and appropriate review. Do not copy learner data into personal files or an unapproved tool.
+Learners should be told in advance who is involved, the candidate's status, the purpose and review arrangement, what evidence is accessed, and whether an activity is formative or formal. Any required consent, other lawful basis, choice or refusal route needs appropriate legal and privacy review and a workable alternative; do not assume consent alone resolves every issue. The candidate receives only evidence authorised and necessary for the task, not blanket private tutor history or unrelated records.
 
-## Step 07 — Worked quality-control decision
+Declare relevant relationships or other conflicts and use the future approved recusal and reassignment process. B2C and B2B records remain separate; sponsors do not automatically receive raw answers, private tutor conversations or private faculty notes. Retention, correction, deletion, security and permitted tools require separate policy and review. No participant should assess their own submission or decide their own qualification.
 
-Suppose the candidate's proposed evaluation says a learner failed to identify an affected party. The assigned approved assessor reads the actual submission and finds the learner wrote that a shop could lose sales. The assessor corrects the evaluation using the applicable standard and records the rationale before the learner receives the outcome.
+## Step 07 — Worked example: an overlooked sentence
 
-The candidate's oversight may then be considered in the separate qualification review. Quintuple might request further development; the rules and decision remain to be defined. The learner's correct outcome does not depend on whether the candidate qualifies.
+In a fictional training scenario, a candidate's proposed assessment says a learner did not identify an affected party. The learner's actual authorised submission says, “The shop could lose sales.” The assigned approved assessor checks the relevant standard and actual evidence, recognises the overlooked sentence, corrects the evaluation and records the rationale before issuing the learner-facing outcome under the applicable rules.
 
-## Step 08 — Practice: trace the pathway
+Quintuple separately considers what the oversight means for the candidate's qualification. It might identify a need for further development, but the criteria, attempts and decision process remain open. Correcting the learner outcome is required by fair review regardless of whether the candidate ultimately qualifies. This example does not claim that the underlying formal assessment is already operational.
 
-Draw two columns: the learner's fair outcome and the candidate's qualification. For each, list the relevant evidence, responsible human and potential correction. Then consider three interruptions: the supervisor is unavailable, the learner objects to the proposed involvement, and no suitable real case exists. Identify the safe response: pause and use an approved alternative or defer, rather than inventing access, forcing participation or granting qualification without the demonstration. The precise learner choice process remains open.
+## Step 08 — Practice: design the safe handoff
 
-## Step 09 — Check your reasoning
+Draw two columns: learner outcome and candidate qualification. Identify the relevant evidence, responsible human, likely correction and privacy boundary for each. Then consider three conditions: the supervisor is unavailable, a learner does not agree to the proposed involvement where choice is required, or there is no suitable real case. Explain why the safe next step is to pause, use an approved alternative where available, or defer—not grant unauthorised access or treat fictional practice as the real demonstration.
 
-Why is a candidate not the formal assigned assessor? What must the assessor inspect before finalising a learner decision? How does Quintuple act if candidate feedback is wrong? Why is a certificate different from a later assignment? What access, formal assessment and privacy decisions remain open before any real demonstration?
+Describe the difference between role qualification, a possible role-specific certificate and a later direct assignment. A candidate seeking both faculty and assessor roles needs evidence for each. This is formative practice with no real learner information.
+
+## Step 09 — Check and reflection
+
+Who is accountable for a formal learner outcome during candidate practice? Why must the assessor inspect actual evidence? What is the candidate allowed to do before a scoped process is approved? How do privacy, conflicts and a fallback protect the learner? Why is a certificate not the same as assignment?
 
 ## Step 10 — Carry forward
 
-The FQP learning sequence prepares candidates to demonstrate role-specific capability under Quintuple's oversight. Quintuple retains control of qualification and separate assignment, and the learner's fair outcome comes first. Completion of this draft learning content does not itself qualify or certify anyone.
+The supervised pathway is an opportunity to demonstrate governance judgment in action: recognise authority and uncertainty, protect people affected, respond to evidence and accept review. Quintuple decides qualification and later assignment for the relevant role. Completing these draft lessons does not itself qualify or certify anyone.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial complete written learning lesson for Founder review. |
+| v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
+| v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |

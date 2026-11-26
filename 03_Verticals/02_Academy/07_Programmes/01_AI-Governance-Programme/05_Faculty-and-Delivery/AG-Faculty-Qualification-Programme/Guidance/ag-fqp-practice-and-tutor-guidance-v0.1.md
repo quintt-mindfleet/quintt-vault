@@ -17,6 +17,8 @@ tags: [academy, faculty-development, tutor-guidance, draft]
 
 # AG FQP — Internal Practice and Tutor Guidance
 
+**On hold:** This earlier activity or internal guidance was drafted before the revised written lessons. Do not use, approve, deploy or treat it as aligned; review and rewrite it only after the revised lessons are reviewed. It remains a draft, not formal assessment.
+
 **Internal draft, not learner-facing feedback or a production tutor configuration.** The separate activity definition, multiple teaching response patterns and context pack are content concepts—not a final schema or proof of implementation. Each application in this draft supplies its activity definition, task, fictional context and self-review; the patterns below are authoring guidance. These FQP-specific fictional contexts are draft and scoped to their activities; they are not approved reusable AG teaching cases or Context Packs, and their publication is not approval for deployment. Do not expose internal quality notes or fictional practice criteria as actual AG assessment rules.
 
 ## Shared teaching response patterns

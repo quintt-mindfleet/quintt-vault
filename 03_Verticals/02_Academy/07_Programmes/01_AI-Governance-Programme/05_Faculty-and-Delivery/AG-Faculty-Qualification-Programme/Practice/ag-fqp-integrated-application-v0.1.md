@@ -16,6 +16,8 @@ tags: [academy, faculty-development, formative-practice, draft]
 
 # AG FQP — Integrated Fictional Application
 
+**On hold:** This earlier activity or internal guidance was drafted before the revised written lessons. Do not use, approve, deploy or treat it as aligned; review and rewrite it only after the revised lessons are reviewed. It remains a draft, not formal assessment.
+
 **Draft formative application; not a formal project, qualification or assessment.** Combine the shared foundation, the role pathway(s) you are pursuing and the supervised-demonstration learning. Use only the fictional information below.
 
 ## Fictional context

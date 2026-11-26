@@ -19,60 +19,61 @@ tags: [academy, faculty-development, learner-lesson, draft]
 
 **Draft written lesson for Founder review.** Pathway: Shared foundation. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
-## Step 01 — A request for the whole conversation
+## Step 01 — Authority is part of the mindset
 
-A fictional sponsor asks a Quintuple faculty member to send the full private tutor conversation of a sponsored learner, Arun, to the sponsor's manager. The sponsor says it needs to know whether Arun is engaged. An assigned assessor separately asks for the specific evidence for an approved formal task. Are these the same request? They differ in purpose, relationship and permitted scope.
+Imagine an organisation sponsor asks for a sponsored learner's entire private tutor conversation to check engagement. A faculty member also has a disclosed milestone session to review. A governance-minded response does not begin with “Can I technically open this?” It begins with the purpose, authority, relevant evidence and effect on the learner. Access is a decision with consequences, not a convenience.
 
 ## Step 02 — What you will learn
 
-You will distinguish faculty, assessor and candidate responsibilities; identify relevant evidence without claiming blanket access; separate observation, inference and unknowns; and practise a respectful escalation. The examples are fictional and do not grant permissions.
+You will examine faculty, assessor and candidate responsibilities; distinguish the evidence needed for a task from general curiosity; and develop habits for handling uncertainty, privacy and escalation. The examples are fictional and create no access permissions or formal assessment rules.
 
-## Step 03 — Roles and accountable decisions
+## Step 03 — Roles answer different questions
 
-Faculty supports learning and reviews relevant evidence for assigned, disclosed learning sessions. An assessor is a Quintuple-approved human explicitly assigned to formal work against approved, disclosed standards. A candidate is learning to perform a role and does not gain independent authority by attending FQP. Quintuple selects and routes any future supervised demonstration under a separately approved process; only someone qualified for the relevant role can be directly assigned independently.
+Faculty supports learning and reviews relevant evidence for assigned, disclosed Tutor-led Learning Sessions. A Quintuple-approved human assessor is explicitly assigned to formal work against approved, disclosed standards. A candidate is preparing for one or both roles and cannot assume independent learner assignment merely by attending FQP. Quintuple owns the curriculum and controls faculty and assessor qualification and assignment; an employer or sponsor cannot appoint Quintuple assessors.
 
-Qualification, a certificate and a particular assignment are different decisions. A faculty member is not automatically an assessor. AI cannot independently certify, and an employer cannot appoint Quintuple's assessor.
+Qualification recognises role-specific capability; certification is a separate credential decision; assignment authorises particular work. A person can qualify for faculty, assessor or both, but one role does not automatically confer the other. The AI tutor can support learning under approved rules but cannot independently certify or make a human formal decision. The Founder's current curriculum and faculty/assessment authority remains distinct from future role delegations.
 
-## Step 04 — Purpose and minimum necessary evidence
+## Step 04 — Think from purpose to evidence
 
-Ask: who is the requester, what task are they assigned, what evidence is needed for that task, and what source and sharing are authorised? A designated session review may need relevant learner responses and a tutor brief, with supporting evidence when authorised; it does not justify reading every private conversation. An assessor needs the approved formal task evidence and standards, not unrelated chats.
+Responsible review asks five practical questions: What decision or learning task am I assigned? Which evidence is necessary? Am I authorised to see it? Who else needs the outcome? What must remain private? These questions prevent both under-review and indiscriminate collection. A designated review may need relevant learner responses, an AI brief and authorised supporting evidence. It does not automatically require every unrelated tutor conversation.
 
-Sponsors can receive approved enrolment, progress, assessment outcome and certificate status information as defined by the Academy's authorisation architecture. They do not automatically receive raw answers, private chats or private faculty notes. B2C and B2B accounts and records remain separate; do not transfer personal records or give a B2B organisation access to B2C data.
+The assessment architecture protects formal questions and standards separately from ordinary practice. A candidate's potential future involvement with real learner material requires a specifically approved, limited process reconciled with locked authorisation rules. This lesson does not create that process, grant access or specify its technical implementation.
 
-## Step 05 — Observation, inference and uncertainty
+## Step 05 — Separate observation, inference and unknown
 
-A session record might state, “Arun wrote that an approval button proves review.” That is an observation if the record is reliable. “Arun does not care about governance” is an inference and cannot be established by the statement. “The tutor may have earlier suggested this” is a question unless permitted evidence confirms it.
+An observation records what the evidence shows: “The learner wrote that an approval button proves review.” An inference interprets it: “The learner may be treating approval and review as equivalent.” An unsupported personal conclusion—“the learner is careless”—adds a judgment that the sentence cannot justify. An unknown might be whether an earlier tutor answer contributed to the misunderstanding.
 
-Separate what was seen, what it could mean and what would help. AI-generated summaries can omit or misrepresent context. A reviewer should challenge an unsupported summary and consult authorised supporting material where needed rather than treating a model's label as a diagnosis.
+This distinction is essential to teaching governance. A teacher models intellectual honesty not merely by declaring uncertainty, but by showing what would change their view. An assessor uses the same discipline to connect an actual response to an approved criterion, without supplying missing words or a new hidden criterion.
 
-## Step 06 — Worked response to the sponsor
+## Step 06 — Privacy is a governance decision
 
-Do not forward the conversation. A suitable response is: “We can provide the programme information authorised for sponsors, such as permitted progress and outcome status. Private tutor conversations and raw answers are not automatically shared. I will refer your request through Quintuple's approved channel.” Do not promise the data will be shared after referral or imply a learner has consented.
+Sponsors may receive the authorised enrolment, progress, completed or pending module, assessment outcome and certificate status information defined by Academy policy. They do not automatically receive raw answers, private AI conversations or private faculty notes. B2C and B2B relationships use separate accounts and emails; personal B2C records are not transferred to an organisation's B2B account. A learner's departure and certificate-retention details remain governed by the separate decisions, not assumptions made here.
 
-For the assessor's separate request, confirm the assessor's explicit assignment, the formal task and the evidence they are authorised to review. If any element is unclear, pause and ask the responsible Quintuple authority; job title alone is not an access grant.
+Information can be useful and still inappropriate to share. The responsible response to the fictional sponsor is to explain the permitted reporting boundary and refer an unusual request through Quintuple's authorised process. Do not promise disclosure, assume consent or invent a legal basis. Record only what is necessary for the handoff, and seek privacy or legal advice where required.
 
-## Step 07 — Recognise concerns and escalation
+## Step 07 — Worked example: a factual review
 
-A learner may ask for legal advice, disclose sensitive information unnecessarily or report a technical or wellbeing concern. A faculty member should acknowledge the question, avoid presenting an invented answer as fact, and route the concern to the appropriate authorised person or support process when defined. Do not promise emergency response capability or fixed turnaround that has not been established.
+A fictional learner writes, “A human clicked approve, so the system was supervised.” An AI summary says the learner lacks commitment to governance. The authorised session evidence supports the learner's actual statement; it does not establish motivation or character. Faculty can explain that a click alone does not establish what the reviewer saw, could change or could escalate. The learner may then be asked what further evidence is needed.
 
-Record the minimum needed to support a handoff and protect the learner's dignity. A specialist provides advice within their remit; the authorised decision-maker remains accountable for their decision.
+A separate internal quality note can identify the summary's unsupported personal interpretation. It should not include unrelated private messages simply because they are available elsewhere. If the faculty member cannot determine what the learner was asked, that is an evidence limitation to resolve through authorised means.
 
-## Step 08 — Practice: three notes
+## Step 08 — Practice: respond at the right boundary
 
-Using Arun's fictional case, write: one learner-facing clarification, one sponsor-facing response, and one internal escalation note. Identify the observation, one possible inference and one unknown in each. Which information is needed and which should stay out?
+Prepare three short fictional outputs: a learning clarification for the learner, a sponsor-facing response to the request for the full private chat, and a minimal internal note about the AI summary. For each, mark an observation, an inference and an unknown. Identify who would need to make a decision if the applicable sharing procedure is unclear.
 
-For comparison, an escalation note could identify the request and responsible recipient without copying the private transcript. A statement that Arun has not learned the material would be unsupported by the sponsor's request alone. Ask for authorised evidence before drawing a conclusion.
+Review your work: a supportive clarification does not assign a formal score; an authorised status report does not require a transcript; and an internal note should not label a learner's character without evidence. Where authority is unknown, pause and seek the responsible Quintuple decision-maker rather than inventing an exception.
 
-## Step 09 — Check your reasoning
+## Step 09 — Check and reflection
 
-What distinguishes a candidate from a qualified and assigned assessor? Why can a sponsor receive an approved status but not automatically receive raw answers? What is the difference between a learner statement and an interpretation? How would you respond when the correct escalation owner is not known?
+How does authority differ from technical access? Why are a learner's words and an AI interpretation different kinds of evidence? What does a sponsor have permission to receive by default? When should a faculty member or candidate escalate rather than proceed?
 
 ## Step 10 — Carry forward
 
-Authority, purpose and relevant evidence must travel together. The next pathway lessons apply these shared principles: faculty candidates practise supporting learning; assessor candidates practise justified judgments. Candidates pursuing both complete both pathways.
+Responsible judgment applies to the way educators use information as well as the concepts they teach. The faculty and assessor pathways now develop distinct ways to apply the same evidence and authority discipline.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial complete written learning lesson for Founder review. |
+| v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
+| v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |
