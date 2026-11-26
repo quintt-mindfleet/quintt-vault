@@ -1,7 +1,7 @@
 ---
 title: "Academy PMO and Master Index"
 type: vertical-kb
-status: draft
+status: living
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -15,17 +15,17 @@ related:
   - "[[academy-programme-and-content-architecture-v1.0]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-pmo-master-index-v0.1.md"
-tags: [academy, pmo, master-index, development-readiness, draft]
+tags: [academy, pmo, master-index, development-readiness, living]
 ---
 
 # Academy PMO and Master Index
 
-> **Hybrid working baseline · Draft for Founder review · Snapshot 2026-11-23**
-> A single navigation and authoring-control surface combining a document master register with a KPI-led executive dashboard. The Founder has declared the PMO setup completed. This index is a proposed enhancement, not a claim that the entire development plan, folder structure or readiness gate has been approved.
+> **Founder-approved hybrid PMO baseline · Living document · Snapshot 2026-11-23**
+> A single navigation and authoring-control surface combining a document master register with a KPI-led executive dashboard. The Founder has declared the PMO setup completed. The Founder approved this enhanced index and executive dashboard. This does not approve every proposed inventory item, the folder structure or the development plan and readiness gates.
 
 ## 1. Charter and scope boundary
 
-**Purpose:** guide Academy from completed programme authoring through a controlled, development-ready design, and later an authorised local build. The Academy vertical is intended to establish a reusable structural baseline for future verticals after it is agreed and proven.
+**Purpose:** guide an already MVP-launched Academy, with substantial existing implementation, from completed programme authoring through a controlled, development-ready production design and later authorised local improvements and new work. Reuse, improve, replace or build new only after evidence-based assessment. The Academy vertical is intended to establish a reusable structural baseline for future verticals after it is agreed and proven.
 
 **Current work:** improve PMO documentation, agree Academy's folder structure and choose the next authorised authoring unit. Workstream and document entries below are a **proposed inventory**, not permission to author every item, change product systems or move files.
 
@@ -90,7 +90,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 
 | ID | Deliverable / outcome | Area | Stage | Dependency / next step |
 |---|---|---|---|---|
-| P01 | PMO workbook, guide and dashboard | PMO | Completed setup per Founder; MD enhancement in review | [[academy-pmo-operating-guide-v0.1|Operating guide]] and [[academy-executive-pmo-dashboard-v0.1|dashboard]]. |
+| P01 | PMO workbook, guide and dashboard | PMO | Completed setup and hybrid MD baseline approved by Founder | [[academy-pmo-operating-guide-v0.1|Operating guide]] and [[academy-executive-pmo-dashboard-v0.1|dashboard]]. |
 | P02 | Academy folder structure and controlled relocation plan | PMO | Proposed | Agree purposes and paths before moves. |
 | V01 | Product definition, vision and Campus boundary | Vision | Proposed | P02; agree next work unit. |
 | V02 | Scope, exclusions, first-release boundary and glossary | Vision | Proposed | V01; do not infer final scope. |
@@ -144,3 +144,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created proposed hybrid Academy master index, baseline inventory, sequence, source authority, risks and readiness controls. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the hybrid PMO baseline and clarified that Academy builds on an existing launched MVP. |
