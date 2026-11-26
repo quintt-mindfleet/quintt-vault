@@ -11,7 +11,7 @@ related:
   - "[[fde-industry-scenario-and-project-blueprint-v0.1]]"
   - "[[fde-technology-support-project-scenario-v0.1]]"
   - "[[fde-graduate-capability-map-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-manufacturing-project-scenario-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-manufacturing-project-scenario-v0.1.md"
 tags: [academy, fde, practice, industry-scenario, draft]
 ---
 

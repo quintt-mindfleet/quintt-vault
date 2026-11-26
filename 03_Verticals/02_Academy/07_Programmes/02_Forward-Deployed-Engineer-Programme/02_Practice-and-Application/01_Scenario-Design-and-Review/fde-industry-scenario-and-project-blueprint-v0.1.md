@@ -15,7 +15,7 @@ related:
   - "[[fde-m02-module-overview-v0.1]]"
   - "[[fde-technology-support-project-scenario-v0.1]]"
   - "[[ag-integrated-application-blueprint-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-industry-scenario-and-project-blueprint-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/01_Scenario-Design-and-Review/fde-industry-scenario-and-project-blueprint-v0.1.md"
 tags: [academy, fde, practice, scenario-blueprint, draft]
 ---
 

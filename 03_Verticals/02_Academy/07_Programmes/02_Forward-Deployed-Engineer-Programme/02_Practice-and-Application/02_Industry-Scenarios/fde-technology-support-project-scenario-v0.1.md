@@ -16,7 +16,7 @@ related:
   - "[[fde-m03-module-overview-v0.1]]"
   - "[[fde-m04-module-overview-v0.1]]"
   - "[[fde-m05-module-overview-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-technology-support-project-scenario-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-technology-support-project-scenario-v0.1.md"
 tags: [academy, fde, practice, technology, fictional-scenario, draft]
 ---
 

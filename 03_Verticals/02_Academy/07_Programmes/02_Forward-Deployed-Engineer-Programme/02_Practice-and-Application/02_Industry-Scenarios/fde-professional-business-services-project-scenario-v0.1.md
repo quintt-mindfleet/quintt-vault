@@ -1,5 +1,5 @@
 ---
-title: "FDE Hospitality and Travel Scenario — Request Review Companion"
+title: "FDE Professional and Business Services Scenario — Request Review Companion"
 type: vertical-kb
 status: draft
 version: v0.1
@@ -11,28 +11,28 @@ related:
   - "[[fde-industry-scenario-and-project-blueprint-v0.1]]"
   - "[[fde-technology-support-project-scenario-v0.1]]"
   - "[[fde-graduate-capability-map-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-hospitality-and-travel-project-scenario-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-professional-business-services-project-scenario-v0.1.md"
 tags: [academy, fde, practice, industry-scenario, draft]
 ---
 
-# FDE Hospitality and Travel Scenario — Request Review Companion
+# FDE Professional and Business Services Scenario — Request Review Companion
 
-**Pack `FDE-SC-HOS-01`, v0.1 — draft for Founder review.** This organisation, data, guidance and events are fictional. The pack proposes a learning scenario; it is not an approved formal assessment case, an actual customer, a legal position, a deployed system or permission to use external services. It follows [[fde-industry-scenario-and-project-blueprint-v0.1]] and the reviewed Technology scenario's F1–F5 structure. The same learner project continues across stages.
+**Pack `FDE-SC-PBS-01`, v0.1 — draft for Founder review.** This organisation, data, guidance and events are fictional. The pack proposes a learning scenario; it is not an approved formal assessment case, an actual customer, a legal position, a deployed system or permission to use external services. It follows [[fde-industry-scenario-and-project-blueprint-v0.1]] and the reviewed Technology scenario's F1–F5 structure. The same learner project continues across stages.
 
 ## 1. Organisation, purpose and boundaries
 
-**Seabrook Guest Services** is a fictional organisation. Its service desk coordinator reviews short requests, consults available guidance and prepares information for a human decision. The guest-services lead is considering a **Request Review Companion** to help staff organise fictional service enquiries. The application may display records, assist with a bounded summary and find relevant supplied guidance, but its output is a suggestion for review—not a decision or permission to change a booking, waive a charge or contact a real guest.
+**Stonebridge Business Services** is a fictional organisation. Its engagement coordinator reviews short requests, consults available guidance and prepares information for a human decision. The engagement lead is considering a **Request Review Companion** to help staff organise fictional service enquiries. The application may display records, assist with a bounded summary and find relevant supplied guidance, but its output is a suggestion for review—not a decision or permission to approve a contract, give legal advice or disclose client documents.
 
-**Domain-specific caution:** booking and guest privacy: a summary is not confirmation of eligibility, payment or an external message. No real incident, person, customer, patient, financial transaction, official decision or measured benefit is established. Do not infer that a real-world system has the rules in this fictional exercise. Any real-world law, regulation, safety rule, professional advice or processing requirement needs current qualified review.
+**Domain-specific caution:** confidentiality and authority: a case summary is not consent to expose private engagement material. No real incident, person, customer, patient, financial transaction, official decision or measured benefit is established. Do not infer that a real-world system has the rules in this fictional exercise. Any real-world law, regulation, safety rule, professional advice or processing requirement needs current qualified review.
 
 | Participant | Fictional role and authority |
 |---|---|
-| Service desk coordinator | Reads a request and considers any application suggestion. A human is responsible for the actual decision under the future authorised process. |
-| Guest-services lead | Considers whether a bounded trial is worth pursuing; has not authorised automated external actions. |
+| Engagement coordinator | Reads a request and considers any application suggestion. A human is responsible for the actual decision under the future authorised process. |
+| Engagement lead | Considers whether a bounded trial is worth pursuing; has not authorised automated external actions. |
 | Learner / builder | Learns the concepts, then develops a fictional project with approved practice resources and coding-agent assistance where available. Does not use real records. |
-| Application / proposed AI feature | Displays or processes synthetic information and suggests summaries or references. It cannot independently change a booking, waive a charge or contact a real guest. |
+| Application / proposed AI feature | Displays or processes synthetic information and suggests summaries or references. It cannot independently approve a contract, give legal advice or disclose client documents. |
 
-**Known:** the supplied fictional records and guidance below; a human-review workflow; no permission to perform the excluded actions; and one project carried through F1–F5. **Unknown:** actual volumes, policy details, baseline time, pricing, identity provider, service infrastructure, legal applicability and model provider. A proposed language, UI, database, deployment or cost is a learner assumption, not an established fact. If a question exceeds the scenario boundary, refer real booking, payment and guest-safety decisions to authorised service staff.
+**Known:** the supplied fictional records and guidance below; a human-review workflow; no permission to perform the excluded actions; and one project carried through F1–F5. **Unknown:** actual volumes, policy details, baseline time, pricing, identity provider, service infrastructure, legal applicability and model provider. A proposed language, UI, database, deployment or cost is a learner assumption, not an established fact. If a question exceeds the scenario boundary, refer real contracts, confidentiality and legal questions to the appropriate authorised specialists.
 
 ## 2. Synthetic fixture and contract
 
@@ -40,11 +40,11 @@ The following records are invented solely for this exercise; no actual identity,
 
 | Record | `case_id` | `category` | `description` | `status` | Intended use |
 |---|---|---|---|---|---|
-| A | `HOS-101` | `request` | A request asks where to find the fictional arrival-information page. | `open` | Valid record with guidance `G01`. |
-| B | `HOS-102` | `request` | A request asks whether a booking can be cancelled without charge. | `open` | Valid record; the requested decision is not authorised or supported. |
-| C | `HOS-103` | `question` | A request asks how to find the fictional service-hours notice. | `open` | Valid record with guidance `G02`. |
-| D | *(empty)* | `request` | A guest enquiry has no case identifier. | `open` | Intentionally invalid: missing ID. |
-| E | `HOS-104` | `other` | A request describes a service not covered in the supplied guidance. | `open` | Valid record with no specific answer in the supplied guidance. |
+| A | `PBS-101` | `request` | A request asks where to find the fictional engagement-intake guide. | `open` | Valid record with guidance `G01`. |
+| B | `PBS-102` | `request` | A request asks whether a contract can be approved. | `open` | Valid record; the requested decision is not authorised or supported. |
+| C | `PBS-103` | `question` | A request asks how to find the fictional document-submission guide. | `open` | Valid record with guidance `G02`. |
+| D | *(empty)* | `request` | A service enquiry has no case identifier. | `open` | Intentionally invalid: missing ID. |
+| E | `PBS-104` | `other` | A request describes an issue not covered by the supplied guidance. | `open` | Valid record with no specific answer in the supplied guidance. |
 
 For this **fictional exercise**, a record is valid when `case_id` is non-empty text, `category` is one of `request`, `question` or `other`, `description` is non-empty text and the initial `status` is `open`. These categories are exercise labels, not an industry standard. Additional fields or rules require an explicit proposal and validation; do not silently invent a policy or infer identity or authority from the case ID.
 
@@ -52,19 +52,19 @@ For this **fictional exercise**, a record is valid when `case_id` is non-empty t
 
 | ID / version | Supplied fictional text | Boundary |
 |---|---|---|
-| `HOS-G01`, v1 | For an arrival-information question, the coordinator may point to the fictional information page; no personal or booking details are required. | Supports only the stated information route; it does not authorise the excluded action. |
-| `HOS-G02`, v1 | For a service-hours question, the coordinator may check the fictional notice; this case provides no actual hours. | Supports only the stated check; it does not establish a successful outcome. |
-| `HOS-G03`, v1 | If guidance is missing or a request is unclear, tell the reviewer that more information or an authorised human decision is needed. | Supports uncertainty and referral, not a fabricated industry rule or decision. |
+| `PBS-G01`, v1 | For an intake-guide question, the coordinator may point to the fictional intake guide; no engagement has been accepted. | Supports only the stated information route; it does not authorise the excluded action. |
+| `PBS-G02`, v1 | For a submission-guide question, the coordinator may locate the fictional submission guide; no document or client information is required. | Supports only the stated check; it does not establish a successful outcome. |
+| `PBS-G03`, v1 | If guidance is missing or a request is unclear, tell the reviewer that more information or an authorised human decision is needed. | Supports uncertainty and referral, not a fabricated industry rule or decision. |
 
 A and C can be connected to `G01` and `G02`, respectively. B and E have **no specific outcome or policy** supplied; the application should report the limit or refer to a human rather than invent a policy. `G03` supports that uncertainty response but does not answer B or E. These documents are part of a fictional teaching case, not actual industry or legal guidance.
 
 ### Industry-specific application considerations
 
-**Workflow:** Providing arrival information is different from changing a booking or waiving a fee. The case has no real booking record, cancellation policy or payment information, so a plausible-sounding exception must remain unverified.
+**Workflow:** Preparing an enquiry for an engagement lead differs from approving a contract or sharing client documents. The fixture deliberately includes no client files. A retrieved procedural guide does not establish a contractual term, confidentiality permission or legal conclusion.
 
-**F3–F4 boundary and evaluation:** Mock an enquiry register, not a booking or payment provider. Evaluate an output that invents cancellation eligibility or purports to message a guest.
+**F3–F4 boundary and evaluation:** Mock an internal enquiry register only, with an access check for the synthetic records. Evaluate a generated summary that invents a signed contract or sends an absent attachment.
 
-**F5 value and adoption:** The guest-services lead could investigate whether staff can find information faster. The demonstration should not imply an actual reservation, price or guest-service outcome.
+**F5 value and adoption:** The engagement lead could test whether enquiry summaries are easier to review. A commercial proposal should consider reviewer effort and confidentiality boundaries without asserting a real engagement, fee or legal approval.
 
 ## 4. F1–F5 progressive project
 
@@ -78,29 +78,29 @@ The actions and working outputs below are **proposed formative practice content*
 
 ### F2 — Add bounded AI assistance
 
-**New input:** fictional guidance `HOS-G01`–`G03`. **Learner action:** state the AI task, input, output, sources, limits and uncertainty behaviour, then add a bounded summary or guidance-finding feature to the same project. The AI may assist a reviewer but cannot change a booking, waive a charge or contact a real guest. Use a deterministic mock or other authorised method when no approved real provider is available; a simulated model is not proof of a provider's performance.
+**New input:** fictional guidance `PBS-G01`–`G03`. **Learner action:** state the AI task, input, output, sources, limits and uncertainty behaviour, then add a bounded summary or guidance-finding feature to the same project. The AI may assist a reviewer but cannot approve a contract, give legal advice or disclose client documents. Use a deterministic mock or other authorised method when no approved real provider is available; a simulated model is not proof of a provider's performance.
 
 **Working handoff:** task specification, identified source versions, feature or mock and examples of supported and unsupported responses. **Check:** a response about A can reference `G01`; a response about C can reference `G02` and preserve its limits. For B or E, `G03` can support a statement that more information or a human decision is needed; it does not establish the requested outcome. A valid citation identifier is not proof that the cited passage supports the answer.
 
 ### F3 — Integrate at an enterprise boundary
 
-**New fact:** the fictional guest-services lead asks to explore obtaining records from a guest-enquiry register; none is asserted to exist. **Learner action:** create or describe a **mock enquiry register without real guest identities, travel records or payment information**. Document the request/response contract, input validation, who might access the records, trust boundary and safe failure. Use mock roles and fictional test doubles; no real external integration or credentials are authorised.
+**New fact:** the fictional engagement lead asks to explore obtaining records from a client-enquiry register; none is asserted to exist. **Learner action:** create or describe a **mock enquiry register with synthetic descriptions, not a client-management service**. Document the request/response contract, input validation, who might access the records, trust boundary and safe failure. Use mock roles and fictional test doubles; no real external integration or credentials are authorised.
 
 **Working handoff:** a simple architecture/data-flow description, mock service or test double, contract and access/failure assumptions. **Check:** valid A can be returned in the mock; D is rejected; a simulated unauthorised role is denied; and a simulated unavailable service does not produce a fabricated record. Read access does not authorise a write action.
 
-**Controlled change:** A proposal suggests sending a booking change automatically after summarising an enquiry. No change authority has been provided. Identify what would change in the data, permissions, risk and review process; do not implement the proposed action as authorised merely because it appears here.
+**Controlled change:** A proposal suggests forwarding a summary and documents externally. No recipient, disclosure authority or documents are established. Identify what would change in the data, permissions, risk and review process; do not implement the proposed action as authorised merely because it appears here.
 
 ### F4 — Evaluate, protect and observe
 
-**New fact:** before the guest-services lead considers a trial, they ask what was tested and what remains unknown. This is not trial or deployment approval. **Learner action:** define a fictional evaluation set, test or propose tests for record validation, source support, missing evidence, access and unavailable service; explain safe logs or traces, privacy boundaries and a response to a mock failure.
+**New fact:** before the engagement lead considers a trial, they ask what was tested and what remains unknown. This is not trial or deployment approval. **Learner action:** define a fictional evaluation set, test or propose tests for record validation, source support, missing evidence, access and unavailable service; explain safe logs or traces, privacy boundaries and a response to a mock failure.
 
 **Working handoff:** expected checks, actual results where executed, unresolved limitations and a redacted fictional log/incident note. **Check:** include A, invalid D, B or E as an unsupported decision, a wrong-role attempt and a mock outage. Distinguish a structurally valid AI response from an answer supported by the supplied source; never claim tests ran unless the execution evidence exists. The domain caution in section 1 must remain visible in the design.
 
 ### F5 — Explain value and an adoption or commercial path
 
-**New fact:** the guest-services lead asks for material to discuss with a prospective internal sponsor; no purchase, deployment, revenue or saving is established. **Learner action:** Show a fictional service workflow and identify what evidence would be needed to claim reduced handling time. Prepare a short problem/stakeholder summary, evidence-grounded demonstration, value/assumptions and cost note, and a proposed handover or commercial artefact. A pricing or business-model hypothesis must be labelled as a hypothesis and checked against evidence; the case specifies no market price.
+**New fact:** the engagement lead asks for material to discuss with a prospective internal sponsor; no purchase, deployment, revenue or saving is established. **Learner action:** Present a fictional enquiry-preparation workflow and state what evidence would support or challenge an efficiency claim. Prepare a short problem/stakeholder summary, evidence-grounded demonstration, value/assumptions and cost note, and a proposed handover or commercial artefact. A pricing or business-model hypothesis must be labelled as a hypothesis and checked against evidence; the case specifies no market price.
 
-**Working handoff:** repository link under later approved access arrangements, demonstration, value/assumptions note and handover or proposal. **Check:** distinguish fictional facts, actual work, simulated results and proposed benefits. Identify the stakeholder (guest-services lead considering whether routine enquiries can be prepared for staff review) and a decision they could make without inventing a customer, contract, safety approval or measured outcome.
+**Working handoff:** repository link under later approved access arrangements, demonstration, value/assumptions note and handover or proposal. **Check:** distinguish fictional facts, actual work, simulated results and proposed benefits. Identify the stakeholder (engagement lead considering how staff can prepare enquiries for review) and a decision they could make without inventing a customer, contract, safety approval or measured outcome.
 
 ## 5. Cross-stage evidence and tutor support
 

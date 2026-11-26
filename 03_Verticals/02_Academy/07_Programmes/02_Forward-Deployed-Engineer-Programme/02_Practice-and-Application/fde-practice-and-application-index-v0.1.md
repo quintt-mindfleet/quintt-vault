@@ -1,0 +1,41 @@
+---
+title: "FDE Practice and Application — Navigation"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related:
+  - "[[fde-industry-scenario-and-project-blueprint-v0.1]]"
+  - "[[fde-industry-scenario-review-index-v0.1]]"
+  - "[[fde-f1-practice-review-index-v0.1]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-practice-and-application-index-v0.1.md"
+tags: [academy, fde, practice, navigation, draft]
+---
+
+# FDE Practice and Application — Navigation
+
+Use this index to review the material by purpose and module. The folders organise authored content; they do not themselves create learner, tutor or assessor access controls.
+
+## 01 — Scenario design and review
+
+- [[fde-industry-scenario-and-project-blueprint-v0.1|Shared scenario and project blueprint]].
+- [[fde-industry-scenario-review-index-v0.1|Approved industry scenario review index]] — links all 12 fictional packs and records the Founder's approval and remaining release checks.
+
+## 02 — Industry scenarios
+
+Twelve individual fictional packs are grouped in `02_Industry-Scenarios/`: Technology, ten additional industries and the general-business fallback. Start with the review index above to navigate them. Existing document basenames and wikilinks are retained after the move.
+
+## 03 — F1 foundations
+
+Start with [[fde-f1-practice-review-index-v0.1|F1 batch review index]]. The folder separates six lesson companions by unit, the approved project application and internal tutor guidance. The companions and tutor guidance are drafts; the project pilot is Founder-approved. They use one continuing project, not separate projects per lesson.
+
+F2–F5 activities have not been authored yet. Later folders and indexes should be added when those batches are drafted, rather than suggesting content already exists. The sequence, repository access, controlled execution, assessment, learner release and onboarding implementation are not decided by this navigation document.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created navigation for the organised scenario and F1 practice materials. |

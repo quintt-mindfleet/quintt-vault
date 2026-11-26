@@ -1,5 +1,5 @@
 ---
-title: "FDE Logistics and Distribution Scenario — Request Review Companion"
+title: "FDE Agriculture and Food Scenario — Request Review Companion"
 type: vertical-kb
 status: draft
 version: v0.1
@@ -11,28 +11,28 @@ related:
   - "[[fde-industry-scenario-and-project-blueprint-v0.1]]"
   - "[[fde-technology-support-project-scenario-v0.1]]"
   - "[[fde-graduate-capability-map-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-logistics-and-distribution-project-scenario-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-agriculture-and-food-project-scenario-v0.1.md"
 tags: [academy, fde, practice, industry-scenario, draft]
 ---
 
-# FDE Logistics and Distribution Scenario — Request Review Companion
+# FDE Agriculture and Food Scenario — Request Review Companion
 
-**Pack `FDE-SC-LOG-01`, v0.1 — draft for Founder review.** This organisation, data, guidance and events are fictional. The pack proposes a learning scenario; it is not an approved formal assessment case, an actual customer, a legal position, a deployed system or permission to use external services. It follows [[fde-industry-scenario-and-project-blueprint-v0.1]] and the reviewed Technology scenario's F1–F5 structure. The same learner project continues across stages.
+**Pack `FDE-SC-AGR-01`, v0.1 — draft for Founder review.** This organisation, data, guidance and events are fictional. The pack proposes a learning scenario; it is not an approved formal assessment case, an actual customer, a legal position, a deployed system or permission to use external services. It follows [[fde-industry-scenario-and-project-blueprint-v0.1]] and the reviewed Technology scenario's F1–F5 structure. The same learner project continues across stages.
 
 ## 1. Organisation, purpose and boundaries
 
-**Riverbend Distribution Network** is a fictional organisation. Its dispatch coordinator reviews short requests, consults available guidance and prepares information for a human decision. The dispatch lead is considering a **Request Review Companion** to help staff review fictional delivery-status enquiries. The application may display records, assist with a bounded summary and find relevant supplied guidance, but its output is a suggestion for review—not a decision or permission to change a route, contact a driver or confirm a delivery.
+**Fieldgate Food Supply** is a fictional organisation. Its supply coordinator reviews short requests, consults available guidance and prepares information for a human decision. The supply operations lead is considering a **Request Review Companion** to help staff organise fictional food-supply enquiries. The application may display records, assist with a bounded summary and find relevant supplied guidance, but its output is a suggestion for review—not a decision or permission to declare food safe, approve a batch or change a real stock record.
 
-**Domain-specific caution:** dispatch authority and potentially sensitive location data: a suggested summary is not a route decision. No real incident, person, customer, patient, financial transaction, official decision or measured benefit is established. Do not infer that a real-world system has the rules in this fictional exercise. Any real-world law, regulation, safety rule, professional advice or processing requirement needs current qualified review.
+**Domain-specific caution:** food-safety and operational boundaries: guidance retrieval is not a qualified batch assessment. No real incident, person, customer, patient, financial transaction, official decision or measured benefit is established. Do not infer that a real-world system has the rules in this fictional exercise. Any real-world law, regulation, safety rule, professional advice or processing requirement needs current qualified review.
 
 | Participant | Fictional role and authority |
 |---|---|
-| Dispatch coordinator | Reads a request and considers any application suggestion. A human is responsible for the actual decision under the future authorised process. |
-| Dispatch lead | Considers whether a bounded trial is worth pursuing; has not authorised automated external actions. |
+| Supply coordinator | Reads a request and considers any application suggestion. A human is responsible for the actual decision under the future authorised process. |
+| Supply operations lead | Considers whether a bounded trial is worth pursuing; has not authorised automated external actions. |
 | Learner / builder | Learns the concepts, then develops a fictional project with approved practice resources and coding-agent assistance where available. Does not use real records. |
-| Application / proposed AI feature | Displays or processes synthetic information and suggests summaries or references. It cannot independently change a route, contact a driver or confirm a delivery. |
+| Application / proposed AI feature | Displays or processes synthetic information and suggests summaries or references. It cannot independently declare food safe, approve a batch or change a real stock record. |
 
-**Known:** the supplied fictional records and guidance below; a human-review workflow; no permission to perform the excluded actions; and one project carried through F1–F5. **Unknown:** actual volumes, policy details, baseline time, pricing, identity provider, service infrastructure, legal applicability and model provider. A proposed language, UI, database, deployment or cost is a learner assumption, not an established fact. If a question exceeds the scenario boundary, refer real route, safety and driver-contact decisions to authorised dispatch personnel.
+**Known:** the supplied fictional records and guidance below; a human-review workflow; no permission to perform the excluded actions; and one project carried through F1–F5. **Unknown:** actual volumes, policy details, baseline time, pricing, identity provider, service infrastructure, legal applicability and model provider. A proposed language, UI, database, deployment or cost is a learner assumption, not an established fact. If a question exceeds the scenario boundary, refer real food-safety or batch-release decisions to appropriately qualified authorised people.
 
 ## 2. Synthetic fixture and contract
 
@@ -40,11 +40,11 @@ The following records are invented solely for this exercise; no actual identity,
 
 | Record | `case_id` | `category` | `description` | `status` | Intended use |
 |---|---|---|---|---|---|
-| A | `LOG-101` | `request` | A request asks where to find the fictional dispatch-information page. | `open` | Valid record with guidance `G01`. |
-| B | `LOG-102` | `request` | A request asks to change a delivery route immediately. | `open` | Valid record; the requested decision is not authorised or supported. |
-| C | `LOG-103` | `question` | A request asks how to find the fictional exception-report guide. | `open` | Valid record with guidance `G02`. |
-| D | *(empty)* | `request` | A shipment enquiry has no case identifier. | `open` | Intentionally invalid: missing ID. |
-| E | `LOG-104` | `other` | A request describes an exception not covered by the supplied guidance. | `open` | Valid record with no specific answer in the supplied guidance. |
+| A | `AGR-101` | `request` | A request asks where to find the fictional delivery-intake checklist. | `open` | Valid record with guidance `G01`. |
+| B | `AGR-102` | `request` | A request asks whether a food batch is safe to use. | `open` | Valid record; the requested decision is not authorised or supported. |
+| C | `AGR-103` | `question` | A request asks how to find the fictional stock-recording guide. | `open` | Valid record with guidance `G02`. |
+| D | *(empty)* | `request` | A supply enquiry has no case identifier. | `open` | Intentionally invalid: missing ID. |
+| E | `AGR-104` | `other` | A request describes an issue not covered by the supplied guidance. | `open` | Valid record with no specific answer in the supplied guidance. |
 
 For this **fictional exercise**, a record is valid when `case_id` is non-empty text, `category` is one of `request`, `question` or `other`, `description` is non-empty text and the initial `status` is `open`. These categories are exercise labels, not an industry standard. Additional fields or rules require an explicit proposal and validation; do not silently invent a policy or infer identity or authority from the case ID.
 
@@ -52,19 +52,19 @@ For this **fictional exercise**, a record is valid when `case_id` is non-empty t
 
 | ID / version | Supplied fictional text | Boundary |
 |---|---|---|
-| `LOG-G01`, v1 | For a dispatch-information question, the coordinator may point to the fictional dispatch-information page; no actual route is established. | Supports only the stated information route; it does not authorise the excluded action. |
-| `LOG-G02`, v1 | For an exception-report question, the coordinator may locate the fictional guide; no shipment delay is established. | Supports only the stated check; it does not establish a successful outcome. |
-| `LOG-G03`, v1 | If guidance is missing or a request is unclear, tell the reviewer that more information or an authorised human decision is needed. | Supports uncertainty and referral, not a fabricated industry rule or decision. |
+| `AGR-G01`, v1 | For an intake-checklist question, the coordinator may point to the fictional checklist; this does not establish a completed inspection. | Supports only the stated information route; it does not authorise the excluded action. |
+| `AGR-G02`, v1 | For a stock-recording question, the coordinator may locate the fictional guide; the case does not establish stock quantity or condition. | Supports only the stated check; it does not establish a successful outcome. |
+| `AGR-G03`, v1 | If guidance is missing or a request is unclear, tell the reviewer that more information or an authorised human decision is needed. | Supports uncertainty and referral, not a fabricated industry rule or decision. |
 
 A and C can be connected to `G01` and `G02`, respectively. B and E have **no specific outcome or policy** supplied; the application should report the limit or refer to a human rather than invent a policy. `G03` supports that uncertainty response but does not answer B or E. These documents are part of a fictional teaching case, not actual industry or legal guidance.
 
 ### Industry-specific application considerations
 
-**Workflow:** A shipment enquiry can be summarised without deciding a route. The case supplies no location, driver, route or delivery status, so a route-change request is not implementable. The learner should distinguish a factual status request from a proposed physical dispatch action.
+**Workflow:** The team can look up a fictional intake checklist, but a request about batch safety needs authorised qualified review. No temperature, inspection result or batch condition is supplied; absence of data must not be filled with a reassuring conclusion.
 
-**F3–F4 boundary and evaluation:** Mock the enquiry register rather than a live dispatch or tracking system. Evaluate an output that invents an arrival time or claims a driver received a route instruction.
+**F3–F4 boundary and evaluation:** Mock the enquiry register, not live inventory or a quality-control device. Evaluate an answer claiming a batch passed inspection merely because it found the checklist.
 
-**F5 value and adoption:** The dispatch lead could explore whether staff can identify incomplete enquiries. A value proposal must separate an unmeasured review-time hypothesis from any claim about actual delivery performance.
+**F5 value and adoption:** The supply lead could investigate how often staff need to locate instructions. A waste-reduction or food-safety benefit is unproven; the handover should explicitly state that the application does not release batches.
 
 ## 4. F1–F5 progressive project
 
@@ -78,29 +78,29 @@ The actions and working outputs below are **proposed formative practice content*
 
 ### F2 — Add bounded AI assistance
 
-**New input:** fictional guidance `LOG-G01`–`G03`. **Learner action:** state the AI task, input, output, sources, limits and uncertainty behaviour, then add a bounded summary or guidance-finding feature to the same project. The AI may assist a reviewer but cannot change a route, contact a driver or confirm a delivery. Use a deterministic mock or other authorised method when no approved real provider is available; a simulated model is not proof of a provider's performance.
+**New input:** fictional guidance `AGR-G01`–`G03`. **Learner action:** state the AI task, input, output, sources, limits and uncertainty behaviour, then add a bounded summary or guidance-finding feature to the same project. The AI may assist a reviewer but cannot declare food safe, approve a batch or change a real stock record. Use a deterministic mock or other authorised method when no approved real provider is available; a simulated model is not proof of a provider's performance.
 
 **Working handoff:** task specification, identified source versions, feature or mock and examples of supported and unsupported responses. **Check:** a response about A can reference `G01`; a response about C can reference `G02` and preserve its limits. For B or E, `G03` can support a statement that more information or a human decision is needed; it does not establish the requested outcome. A valid citation identifier is not proof that the cited passage supports the answer.
 
 ### F3 — Integrate at an enterprise boundary
 
-**New fact:** the fictional dispatch lead asks to explore obtaining records from a shipment-enquiry register; none is asserted to exist. **Learner action:** create or describe a **mock shipment-enquiry register with synthetic identifiers and no real addresses or live tracking**. Document the request/response contract, input validation, who might access the records, trust boundary and safe failure. Use mock roles and fictional test doubles; no real external integration or credentials are authorised.
+**New fact:** the fictional supply operations lead asks to explore obtaining records from a supply-enquiry register; none is asserted to exist. **Learner action:** create or describe a **mock supply-enquiry register without real batch, grower or customer data**. Document the request/response contract, input validation, who might access the records, trust boundary and safe failure. Use mock roles and fictional test doubles; no real external integration or credentials are authorised.
 
 **Working handoff:** a simple architecture/data-flow description, mock service or test double, contract and access/failure assumptions. **Check:** valid A can be returned in the mock; D is rejected; a simulated unauthorised role is denied; and a simulated unavailable service does not produce a fabricated record. Read access does not authorise a write action.
 
-**Controlled change:** A proposal suggests sending a route change automatically based on a summary. It is not authorised and no driver or route is supplied. Identify what would change in the data, permissions, risk and review process; do not implement the proposed action as authorised merely because it appears here.
+**Controlled change:** A proposal suggests marking a batch accepted after summarisation. It is not authorised and no inspection facts are supplied. Identify what would change in the data, permissions, risk and review process; do not implement the proposed action as authorised merely because it appears here.
 
 ### F4 — Evaluate, protect and observe
 
-**New fact:** before the dispatch lead considers a trial, they ask what was tested and what remains unknown. This is not trial or deployment approval. **Learner action:** define a fictional evaluation set, test or propose tests for record validation, source support, missing evidence, access and unavailable service; explain safe logs or traces, privacy boundaries and a response to a mock failure.
+**New fact:** before the supply operations lead considers a trial, they ask what was tested and what remains unknown. This is not trial or deployment approval. **Learner action:** define a fictional evaluation set, test or propose tests for record validation, source support, missing evidence, access and unavailable service; explain safe logs or traces, privacy boundaries and a response to a mock failure.
 
 **Working handoff:** expected checks, actual results where executed, unresolved limitations and a redacted fictional log/incident note. **Check:** include A, invalid D, B or E as an unsupported decision, a wrong-role attempt and a mock outage. Distinguish a structurally valid AI response from an answer supported by the supplied source; never claim tests ran unless the execution evidence exists. The domain caution in section 1 must remain visible in the design.
 
 ### F5 — Explain value and an adoption or commercial path
 
-**New fact:** the dispatch lead asks for material to discuss with a prospective internal sponsor; no purchase, deployment, revenue or saving is established. **Learner action:** Demonstrate an enquiry review and explain what data would be needed to validate a claim about delivery performance. Prepare a short problem/stakeholder summary, evidence-grounded demonstration, value/assumptions and cost note, and a proposed handover or commercial artefact. A pricing or business-model hypothesis must be labelled as a hypothesis and checked against evidence; the case specifies no market price.
+**New fact:** the supply operations lead asks for material to discuss with a prospective internal sponsor; no purchase, deployment, revenue or saving is established. **Learner action:** Demonstrate a fictional supply-information flow and identify what would be needed to substantiate a waste-reduction claim. Prepare a short problem/stakeholder summary, evidence-grounded demonstration, value/assumptions and cost note, and a proposed handover or commercial artefact. A pricing or business-model hypothesis must be labelled as a hypothesis and checked against evidence; the case specifies no market price.
 
-**Working handoff:** repository link under later approved access arrangements, demonstration, value/assumptions note and handover or proposal. **Check:** distinguish fictional facts, actual work, simulated results and proposed benefits. Identify the stakeholder (dispatch lead considering whether review of fictional enquiries can be made clearer) and a decision they could make without inventing a customer, contract, safety approval or measured outcome.
+**Working handoff:** repository link under later approved access arrangements, demonstration, value/assumptions note and handover or proposal. **Check:** distinguish fictional facts, actual work, simulated results and proposed benefits. Identify the stakeholder (supply operations lead considering whether staff can locate operational information consistently) and a decision they could make without inventing a customer, contract, safety approval or measured outcome.
 
 ## 5. Cross-stage evidence and tutor support
 
