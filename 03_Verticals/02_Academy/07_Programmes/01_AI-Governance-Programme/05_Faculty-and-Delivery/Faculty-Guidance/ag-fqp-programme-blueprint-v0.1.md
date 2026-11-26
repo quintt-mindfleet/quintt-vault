@@ -1,7 +1,7 @@
 ---
 title: "AG Faculty Qualification Programme — Programme Blueprint"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +14,14 @@ related:
   - "[[academy-authorization-architecture-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-programme-blueprint-v0.1.md"
-tags: [academy, faculty-development, ai-governance, blueprint, draft]
+tags: [academy, faculty-development, ai-governance, blueprint, locked]
 ---
 
 # AG Faculty Qualification Programme — Programme Blueprint
 
 ## 1. Purpose and status
 
-**Draft for Founder review.** Design the Faculty Qualification Programme (FQP) for Quintuple Academy's AI Governance programme. The Founder agreed that candidates learn the actual AG programme first, then undertake faculty and/or assessor preparation, fictional practice, and a supervised real-world demonstration routed by Quintuple. Quintuple reviews the demonstration and quality-controls the learner-facing outcome before a role-qualification decision. This document is a design proposal, not an active programme, assessment scheme, certificate, permission grant or authorisation to involve learners. [[ag-fqp-capability-standards-v0.1]] and [[ag-fqp-supervised-qualification-blueprint-v0.1]] are complementary drafts.
+**Founder-approved and locked blueprint.** Design the Faculty Qualification Programme (FQP) for Quintuple Academy's AI Governance programme. The Founder agreed that candidates learn the actual AG programme first, then undertake faculty and/or assessor preparation, fictional practice, and a supervised real-world demonstration routed by Quintuple. Quintuple reviews the demonstration and quality-controls the learner-facing outcome before a role-qualification decision. This document is a design proposal, not an active programme, assessment scheme, certificate, permission grant or authorisation to involve learners. [[ag-fqp-capability-standards-v0.1]] and [[ag-fqp-supervised-qualification-blueprint-v0.1]] are complementary approved blueprints.
 
 AG remains a complete learning programme, not a short subject crash course replaced by FQP. The provisional **10–20 hours applies to FQP after AG learning**, not to AG plus FQP; no duration is validated. Demonstration and reviewer scheduling may add elapsed time and potentially contact hours. Different prior knowledge and role pathways may require different effort. Validate with the first cohort and measure rather than promise a fixed time or delivery cost.
 
@@ -43,9 +43,9 @@ Full AG learning is required before qualification. **Open:** whether completion 
 
 Qualification is specific to role and AG programme scope. Quintuple owns the programme, approves faculty and assessors, and assigns work; client organisations cannot appoint them. The Founder is the current curriculum, faculty and assessment authority. [[academy-assessment-and-certification-architecture-v1.0]] and [[academy-authorization-architecture-v1.0]] remain controlling; this blueprint does not amend them.
 
-## 4. Draft learning architecture
+## 4. Learning architecture direction
 
-The following is a sequenced **design**, not final module titles, lesson content or a fixed timetable. All candidates take the shared core and the pathway(s) relevant to the role sought.
+The following is the approved sequenced **design direction**, not final module titles, lesson content or a fixed timetable. All candidates take the shared core and the pathway(s) relevant to the role sought.
 
 | Component | Learning focus | Proposed practice / output |
 |---|---|---|
@@ -79,12 +79,13 @@ A candidate needing development is not automatically failed permanently: a fair 
 4. **Capacity:** the Founder is the initial authority; suitable learner availability, reviewer workload, conflicts, accessibility, turnaround and fallback when no case exists must be tested. A candidate waiting for a suitable case is not automatically qualified.
 5. **Commercial matters:** target segments, pricing and business model are deliberately deferred. No infrastructure, database, learner processing, deployment or external-system changes are authorised.
 
-## 7. Decisions requested from Founder
+## 7. Remaining decisions
 
-Review the intended pathway and role outcomes; the common/role-specific structure; the distinction between learning, qualification, certificate and assignment; and the safeguards and unresolved entry requirement. Approving this blueprint would not itself approve future lessons, formal rubrics, learner involvement, credentials or implementation.
+The Founder approved the blueprint direction. Entry timing, formal rubrics, learner involvement, credential authority, implementation and other decisions identified above remain open; blueprint approval did not itself approve those items or the subsequent lesson drafts.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial blueprint for Founder review; no operational process or qualification authorised. |
+| v0.1 | 2026-11-23 | Founder approved and locked the blueprint; operational permissions, assessment rules and learner participation remain separate. |

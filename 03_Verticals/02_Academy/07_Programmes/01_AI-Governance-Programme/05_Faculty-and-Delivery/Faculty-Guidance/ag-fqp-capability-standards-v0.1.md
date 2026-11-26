@@ -1,7 +1,7 @@
 ---
 title: "AG Faculty Qualification Programme — Capability Standards Blueprint"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +14,14 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-authorization-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-capability-standards-v0.1.md"
-tags: [academy, faculty-development, ai-governance, blueprint, draft]
+tags: [academy, faculty-development, ai-governance, blueprint, locked]
 ---
 
 # AG Faculty Qualification Programme — Capability Standards Blueprint
 
 ## 1. Purpose and status
 
-**Draft for Founder review.** Define observable capabilities for the AG faculty and assessor pathways, not a scored rubric or credential policy. Apply this with [[ag-fqp-programme-blueprint-v0.1]] and [[ag-fqp-supervised-qualification-blueprint-v0.1]]. Completion of preparation does not replace supervised real-world demonstration for the role sought. Evidence for qualification must be evaluated by an authorised Quintuple human; AI may support learning but cannot independently qualify or certify anyone.
+**Founder-approved and locked blueprint.** Define observable capabilities for the AG faculty and assessor pathways, not a scored rubric or credential policy. Apply this with [[ag-fqp-programme-blueprint-v0.1]] and [[ag-fqp-supervised-qualification-blueprint-v0.1]]. Completion of preparation does not replace supervised real-world demonstration for the role sought. Evidence for qualification must be evaluated by an authorised Quintuple human; AI may support learning but cannot independently qualify or certify anyone.
 
 ## 2. Shared foundation — both pathways
 
@@ -73,3 +73,4 @@ Founder approval is needed for detailed indicators and standards, qualified revi
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial blueprint for Founder review; no operational process or qualification authorised. |
+| v0.1 | 2026-11-23 | Founder approved and locked the blueprint; operational permissions, assessment rules and learner participation remain separate. |

@@ -1,7 +1,7 @@
 ---
 title: "AG Faculty Qualification Programme — Supervised Demonstration and Quality Blueprint"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +14,14 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-learning-experience-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-supervised-qualification-blueprint-v0.1.md"
-tags: [academy, faculty-development, ai-governance, blueprint, draft]
+tags: [academy, faculty-development, ai-governance, blueprint, locked]
 ---
 
 # AG Faculty Qualification Programme — Supervised Demonstration and Quality Blueprint
 
 ## 1. Founder-agreed direction and status
 
-**Draft for Founder review; design only.** Fictional practice precedes a supervised real-world demonstration for each role sought. Quintuple selects and routes the learner interaction specifically to assess the candidate; only someone already qualified in the relevant role may be directly assigned a learner independently. Quintuple reviews and quality-controls the candidate's work; a learner receives an outcome from the authorised process, not an unreviewed trainee judgment. Protect learner information. This proposal does not create a candidate access role, authorise a pilot or amend locked Academy architecture.
+**Founder-approved and locked blueprint; design only.** Fictional practice precedes a supervised real-world demonstration for each role sought. Quintuple selects and routes the learner interaction specifically to assess the candidate; only someone already qualified in the relevant role may be directly assigned a learner independently. Quintuple reviews and quality-controls the candidate's work; a learner receives an outcome from the authorised process, not an unreviewed trainee judgment. Protect learner information. This proposal does not create a candidate access role, authorise a pilot or amend locked Academy architecture.
 
 Quintuple-approved human faculty or assessors are accountable for their explicitly assigned work. In a formal AG assessment, an approved, explicitly assigned assessor retains responsibility for reviewing the actual learner evidence and making the formal decision—not merely rubber-stamping the candidate's proposed outcome. AI does not independently decide assessment or certification. The programme's formal assessment and challenge rules remain open: **a real formal assessment demonstration cannot run until those rules and approvals exist.**
 
@@ -77,3 +77,4 @@ For the **candidate** record: candidate and role sought; AG prerequisite evidenc
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial blueprint for Founder review; no operational process or qualification authorised. |
+| v0.1 | 2026-11-23 | Founder approved and locked the blueprint; operational permissions, assessment rules and learner participation remain separate. |
