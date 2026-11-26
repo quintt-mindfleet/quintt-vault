@@ -18,7 +18,7 @@ tags: [academy, fde, f4, lesson-practice, draft]
 
 # Design an Evaluation for the Intended Use
 
-**Draft for Founder review.** Formative companion to [[fde-m04-u01-l01-evaluation-starts-with-intended-use-v0.1]] after F4 teaching and tutor explanations. Continue the same fictional scenario and project from F1–F3; F1–F2 practice is approved as authored, while F3 remains under review. Reuse notes and checks in the [[fde-f4-evaluation-safety-project-activity-v0.1|F4 project application]], not a separate project. This is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated.
+**Draft for Founder review.** Formative companion to [[fde-m04-u01-l01-evaluation-starts-with-intended-use-v0.1]] after F4 teaching and tutor explanations. Continue the same fictional scenario and project from F1–F3; F1–F3 practice is approved as authored; F4 remains draft. Reuse notes and checks in the [[fde-f4-evaluation-safety-project-activity-v0.1|F4 project application]], not a separate project. This is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated.
 
 **Safe working rule:** Use only supplied fictional data and separately labelled test variations. No real personal, patient, customer or employer data, credentials, live services, external calls, deployment or infrastructure changes. Coding-agent, repository and execution access require separate approval and safeguards. If unavailable, write a labelled plan and predictions; do not claim unrun work as observed. Inspect generated changes and never run unexplained commands.
 
@@ -43,3 +43,4 @@ Ask a coding agent to propose missing cases and challenge it against the actual 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted F4 lesson-practice companion for Founder review. |
+| v0.1 | 2026-11-23 | Updated the F3 practice approval reference; F4 remains draft. |

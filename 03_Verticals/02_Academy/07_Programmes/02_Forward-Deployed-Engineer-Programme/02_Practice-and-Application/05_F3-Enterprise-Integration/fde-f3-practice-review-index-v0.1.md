@@ -1,7 +1,7 @@
 ---
 title: "FDE F3 Practice — Batch Review Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[fde-f3-lesson-practice-tutor-guidance-v0.1]]"
   - "[[fde-f2-practice-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/fde-f3-practice-review-index-v0.1.md"
-tags: [academy, fde, f3, practice, review-index, draft]
+tags: [academy, fde, f3, practice, review-index, locked]
 ---
 
 # FDE F3 Practice — Batch Review Index
 
-**Draft for Founder review.** This batch contains six lesson companions, a continuing-project application and separate internal tutor guidance. F1 and F2 practice are approved as authored; this F3 batch remains draft. F3 practice is formative after the lessons, not formal assessment or learner-release approval.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. This batch contains six lesson companions, a continuing-project application and separate internal tutor guidance. F1 and F2 practice are approved as authored; the Founder has now approved this F3 batch as authored. F3 practice is formative after the lessons, not formal assessment or learner-release approval.
 
 ## Unit 1 — Integration patterns and trust
 
@@ -46,3 +46,4 @@ Activities reuse the chosen fictional scenario and one project rather than six s
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the F3 practice batch for Founder review. |
 | v0.1 | 2026-11-23 | Updated the F2 practice approval reference; F3 remains draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the F3 practice batch as authored; release and operational gates remain separate. |

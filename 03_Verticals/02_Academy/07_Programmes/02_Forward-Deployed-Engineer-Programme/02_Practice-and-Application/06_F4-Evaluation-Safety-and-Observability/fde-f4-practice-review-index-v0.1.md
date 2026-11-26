@@ -19,7 +19,7 @@ tags: [academy, fde, f4, practice, review-index, draft]
 
 # FDE F4 Practice — Batch Review Index
 
-**Draft for Founder review.** Six lesson companions, one continuing-project application and internal tutor guidance form the F4 batch. F1 and F2 practice are approved as authored. F3 practice remains under review, so the F3 handoff in this draft is conditional on that review. The activities are formative after F4 teaching, not formal assessment, an operational release gate or learner-release approval.
+**Draft for Founder review.** Six lesson companions, one continuing-project application and internal tutor guidance form the F4 batch. F1–F3 practice is approved as authored; this F4 batch remains draft. The activities are formative after F4 teaching, not formal assessment, an operational release gate or learner-release approval.
 
 ## Unit 1 — Evaluation, safety and privacy
 
@@ -45,3 +45,4 @@ The activities reuse the selected fictional scenario and continuing project rath
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the F4 practice batch for Founder review. |
+| v0.1 | 2026-11-23 | Updated the F3 practice approval reference; F4 remains draft. |

@@ -1,7 +1,7 @@
 ---
 title: "FDE F3 Lesson Practice — Tutor Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[fde-f3-mock-integration-project-activity-v0.1]]"
   - "[[fde-industry-scenario-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/03_Tutor-Guidance/fde-f3-lesson-practice-tutor-guidance-v0.1.md"
-tags: [academy, fde, f3, practice, tutor-guidance, draft]
+tags: [academy, fde, f3, practice, tutor-guidance, locked]
 ---
 
 # FDE F3 Lesson Practice — Tutor Guidance
 
-**Draft for Founder review.** These formative response patterns accompany the six lesson activities after F3 teaching. The project activity has additional patterns. This guidance is not a fixed script, formal assessment, implemented tutor or access control; its folder does not enforce separation.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. These formative response patterns accompany the six lesson activities after F3 teaching. The project activity has additional patterns. This guidance is not a fixed script, formal assessment, implemented tutor or access control; its folder does not enforce separation.
 
 ## General approach
 
@@ -66,3 +66,4 @@ Tutor support is formative, not certification. Do not instruct a learner to crea
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted response patterns for all six F3 lesson-practice companions. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the F3 practice batch as authored; release and operational gates remain separate. |

@@ -1,7 +1,7 @@
 ---
 title: "FDE F3 Project Application — Integrate a Mock Record Source"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -15,12 +15,12 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-m03-module-overview-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/02_Project-Application/fde-f3-mock-integration-project-activity-v0.1.md"
-tags: [academy, fde, f3, project-application, draft]
+tags: [academy, fde, f3, project-application, locked]
 ---
 
 # FDE F3 Project Application — Integrate a Mock Record Source
 
-**Draft for Founder review.** After F3 teaching and tutor explanations, extend the same fictional project carried from F1 and F2. F1 and F2 practice are approved as authored; this F3 design remains draft. This is formative work, not formal assessment, a score, a progression gate or authorisation to use tools or live systems. Duration and beginner workload need validation.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. After F3 teaching and tutor explanations, extend the same fictional project carried from F1 and F2. F1 and F2 practice are approved as authored; the Founder has now approved this F3 design as authored. This is formative work, not formal assessment, a score, a progression gate or authorisation to use tools or live systems. Duration and beginner workload need validation.
 
 ## Purpose, inputs and limits
 
@@ -109,3 +109,4 @@ Check whether each industry pack's chosen source and changed-fact example are co
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the F3 mock-integration project application and tutor patterns for Founder review. |
 | v0.1 | 2026-11-23 | Updated the F2 practice approval reference; F3 remains draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the F3 practice batch as authored; release and operational gates remain separate. |
