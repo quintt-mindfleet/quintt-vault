@@ -27,7 +27,7 @@ tags: [academy, fde, practice, scenario-index, locked]
 
 # FDE Industry Scenarios — Combined Review Index
 
-**Founder-approved content and approval record.** The Founder reviewed and approved the scenarios. This covers the shared scenario and project blueprint, the Technology pack, the ten other industry packs and the general-business fallback linked below as the authored practice baseline. The pilot activity [[fde-f1-foundation-project-activity-pilot-v0.1]] was subsequently approved separately by the Founder; new lesson practice activities remain drafts.
+**Founder-approved content and approval record.** The Founder reviewed and approved the scenarios. This covers the shared scenario and project blueprint, the Technology pack, the ten other industry packs and the general-business fallback linked below as the authored practice baseline. The pilot activity [[fde-f1-foundation-project-activity-pilot-v0.1]] was subsequently approved separately by the Founder; the F1 lesson practice batch was subsequently approved as recorded in [[fde-f1-practice-review-index-v0.1]].
 
 The linked documents retain their earlier draft metadata and historical review language; this index records the later Founder decision rather than silently rewriting that history. Approval does not establish live readiness, formal assessment suitability, equal workload or an operational environment. Technical accuracy, accessibility and cross-industry workload still require validation before release.
 
@@ -64,3 +64,4 @@ The Founder intends the learner's selected onboarding industry to provide a defa
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the Technology pilot, ten additional industry scenarios and one general-business fallback for combined Founder review. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the scenario baseline; release and assessment validation remain separate. |
+| v0.1 | 2026-11-23 | Updated the F1 practice approval reference; scenario approval scope is unchanged. |

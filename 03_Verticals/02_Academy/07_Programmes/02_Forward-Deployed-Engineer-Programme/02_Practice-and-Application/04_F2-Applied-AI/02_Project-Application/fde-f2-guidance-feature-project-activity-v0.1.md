@@ -19,7 +19,7 @@ tags: [academy, fde, f2, project-application, draft]
 
 # FDE F2 Project Application — Add a Bounded Guidance Feature
 
-**Draft for Founder review.** After the F2 lessons and tutor explanations, extend the same fictional project from [[fde-f1-foundation-project-activity-pilot-v0.1|F1]]. This is formative practice, not a formal assessment, a score, a mandatory release gate or authorisation to use tools or live systems. F1 lesson companions are still under review; this draft does not assume they are approved. The F1 project handoff may be actual work where safely authorised, or a clearly labelled plan if no environment exists.
+**Draft for Founder review.** After the F2 lessons and tutor explanations, extend the same fictional project from [[fde-f1-foundation-project-activity-pilot-v0.1|F1]]. This is formative practice, not a formal assessment, a score, a mandatory release gate or authorisation to use tools or live systems. The F1 lesson companions were subsequently approved separately; this F2 activity remains draft. The F1 project handoff may be actual work where safely authorised, or a clearly labelled plan if no environment exists.
 
 ## Purpose and boundaries
 
@@ -96,3 +96,4 @@ Check that each industry pack can support the examples without invented policy, 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the F2 continuing-project application and formative tutor patterns for Founder review. |
+| v0.1 | 2026-11-23 | Updated the reference to separately approved F1 practice; F2 remains draft. |

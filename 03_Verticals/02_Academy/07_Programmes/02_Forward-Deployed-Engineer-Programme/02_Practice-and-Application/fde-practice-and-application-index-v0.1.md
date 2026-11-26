@@ -12,6 +12,7 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-f1-practice-review-index-v0.1]]"
   - "[[fde-f2-practice-review-index-v0.1]]"
+  - "[[fde-f3-practice-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-practice-and-application-index-v0.1.md"
 tags: [academy, fde, practice, navigation, draft]
 ---
@@ -31,13 +32,17 @@ Twelve individual fictional packs are grouped in `02_Industry-Scenarios/`: Techn
 
 ## 03 — F1 foundations
 
-Start with [[fde-f1-practice-review-index-v0.1|F1 batch review index]]. The folder separates six lesson companions by unit, the approved project application and internal tutor guidance. The companions and tutor guidance are drafts; the project pilot is Founder-approved. They use one continuing project, not separate projects per lesson.
+Start with [[fde-f1-practice-review-index-v0.1|F1 batch review index]]. The folder separates six lesson companions by unit, the approved project application and internal tutor guidance. The six companions, tutor guidance and project application are Founder-approved as authored; release gates remain separate. They use one continuing project, not separate projects per lesson.
 
 ## 04 — F2 applied AI
 
 Start with [[fde-f2-practice-review-index-v0.1|F2 batch review index]]. The folder separates nine lesson companions by unit, the continuing project application and internal tutor guidance. All F2 practice content is draft for Founder review.
 
-F3–F5 activities have not been authored yet. Later folders and indexes should be added when those batches are drafted, rather than suggesting content already exists. The sequence, repository access, controlled execution, assessment, learner release and onboarding implementation are not decided by this navigation document.
+## 05 — F3 enterprise integration
+
+Start with [[fde-f3-practice-review-index-v0.1|F3 batch review index]]. The folder contains six lesson companions organised by unit, a continuing project application and internal tutor guidance. All F3 practice content is draft for Founder review.
+
+F4–F5 activities have not been authored yet. Later folders and indexes should be added when those batches are drafted, rather than suggesting content already exists. The sequence, repository access, controlled execution, assessment, learner release and onboarding implementation are not decided by this navigation document.
 
 ## CHANGELOG
 
@@ -45,3 +50,4 @@ F3–F5 activities have not been authored yet. Later folders and indexes should 
 |---|---|---|
 | v0.1 | 2026-11-23 | Created navigation for the organised scenario and F1 practice materials. |
 | v0.1 | 2026-11-23 | Added the F2 practice batch to navigation. |
+| v0.1 | 2026-11-23 | Recorded F1 batch approval and added F3 draft navigation. |

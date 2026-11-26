@@ -1,7 +1,7 @@
 ---
 title: "FDE F1 Practice — Batch Review Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[fde-f1-foundation-project-activity-pilot-v0.1]]"
   - "[[fde-f1-lesson-practice-tutor-guidance-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/fde-f1-practice-review-index-v0.1.md"
-tags: [academy, fde, f1, practice, review-index, draft]
+tags: [academy, fde, f1, practice, review-index, locked]
 ---
 
 # FDE F1 Practice — Batch Review Index
 
-The Founder approved the [[fde-f1-foundation-project-activity-pilot-v0.1|F1 project application pilot]]. The six lesson companions and separate tutor guidance below are **new drafts for review**, not part of that approval. All are formative and build on the approved F1 lessons; no learner release, score, formal assessment or access to tools is authorised here.
+**Founder-approved and locked F1 practice.** The Founder approved the [[fde-f1-foundation-project-activity-pilot-v0.1|F1 project application pilot]], all six lesson companions and the separate tutor guidance listed below as authored. Earlier draft-review entries preserve their history. All are formative and build on the approved F1 lessons; no learner release, score, formal assessment or access to tools is authorised here.
 
 ## Unit 1 — Integration programming foundations
 
@@ -35,7 +35,7 @@ The Founder approved the [[fde-f1-foundation-project-activity-pilot-v0.1|F1 proj
 ## Application and tutor guidance
 
 - [[fde-f1-foundation-project-activity-pilot-v0.1|Approved F1 project application]] — one continuing project using the selected fictional industry pack; includes its own tutor patterns.
-- [[fde-f1-lesson-practice-tutor-guidance-v0.1|Draft tutor guidance for the six companions]] — alternative teaching responses, not an assessment key.
+- [[fde-f1-lesson-practice-tutor-guidance-v0.1|Approved tutor guidance for the six companions]] — alternative teaching responses, not an assessment key.
 
 The companions explore the six lessons and can reuse the same notes and checks in the project activity; they are not six additional projects. Follow the fixed teaching sequence first. Whether all steps and embedded lesson exercises produce an appropriate beginner workload must be tested before release, not assumed. Execution, coding-agent and GitHub access, data processing, accessibility, human support and assessment are separate gates. All scenario selection and switching mechanics remain deferred.
 
@@ -44,3 +44,4 @@ The companions explore the six lessons and can reuse the same notes and checks i
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the six F1 lesson companions, tutor guidance and separately approved project application for batch review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the complete F1 practice batch; release gates remain separate. |
