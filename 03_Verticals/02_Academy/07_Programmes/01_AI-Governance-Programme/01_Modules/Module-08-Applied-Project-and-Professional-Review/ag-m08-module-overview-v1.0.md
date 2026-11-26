@@ -37,6 +37,8 @@ The ten-hour planning estimate and overall 60-hour target are unvalidated. Test 
 
 ## Assessment and certification boundary
 
+**Subsequent Founder decision:** Both the Applied Project and Professional Review are required components of the AG formal assessment; the initial formal case will be approved and fictional, and text-tutor assistance is permitted during project preparation under disclosed rules. See the separately drafted [[ag-assessment-blueprint-v0.1|AG formal assessment blueprint]] for the proposed design and unresolved decisions. The Module 8 written stages remain formative; this decision does not itself approve the formal standards or learner release. The paragraph below records the earlier position before this decision.
+
 Applied Project and Professional Review are working terms, not final programme requirements. Whether either is mandatory, what is formally assessed, the evidence standard, scoring, attempts, assistance, assessor assignment, feedback, challenge, reassessment and certificate processes require a separately approved programme assessment design. Formal assessment requires prior disclosure, defined standards and an explicitly assigned Quintuple-approved human assessor; AI cannot independently certify. Faculty-reviewed Tutor-led Learning Sessions are distinct from ordinary private tutor support and are not automatically formal assessment. See [[academy-assessment-and-certification-architecture-v1.0]].
 
 Legacy capstone, defence and examiner materials should be examined for substantive suitability and conflicts, not automatically renamed, adopted or deleted. No equivalence with legacy assessments is claimed. Internal guidance is not a protected assessment bank, and neither file location nor metadata enforces privacy. Sponsors do not automatically receive raw answers, private tutor chats or faculty notes.
@@ -49,3 +51,4 @@ The fictional college scenario does not represent a real deployment. Learners mu
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial three-stage written draft and explicit assessment boundaries for Founder review. |
 | v1.0 | 2026-11-23 | Founder approved this module; locked this document. Learner release and outstanding assessment and implementation decisions remain separate. |
+| v1.0 | 2026-11-23 | Added later Founder decision requiring both formal components, an approved fictional case and disclosed project-preparation text support; detailed assessment design remains separate. |
