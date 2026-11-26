@@ -1,7 +1,7 @@
 ---
 title: "AG — Assessor Review Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[ag-faculty-review-guidance-v0.1]]"
   - "[[ag-review-quality-improvement-guidance-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Review-and-Quality-Guidance/ag-assessor-review-guidance-v0.1.md"
-tags: [academy, ai-governance, review-quality, draft]
+tags: [academy, ai-governance, review-quality, locked]
 ---
 
 # AG — Assessor Review Guidance
 
-**Draft for Founder review; guidance design, not learner release, operational authorisation or proof of a deployed process.** Applies to AG; FDE requires its own curriculum and qualification arrangements. It does not amend locked Academy architecture or create access rights, staffing commitments, deadlines, scores or assessment standards.
+**Founder-approved and locked guidance design; not learner release, operational authorisation or proof of a deployed process.** Applies to AG; FDE requires its own curriculum and qualification arrangements. It does not amend locked Academy architecture or create access rights, staffing commitments, deadlines, scores or assessment standards.
 
 ## Purpose and conditions
 
@@ -63,10 +63,11 @@ A conceptual decision trail includes assessment and standard/version, scoped evi
 
 ## Open decisions and review
 
-The Founder and Quintuple must separately resolve assigned responsibility and fallback, review capacity and turnaround, tooling, access, privacy and retention, escalation handling and record correction before operational use. Formal AG standards, assessment methods, challenge and reassessment procedures remain open. Any processing or external tool requires its own authorisation and appropriate privacy/legal review. File separation alone does not enforce access. This document is a draft: publication is not approval or implementation.
+The Founder and Quintuple must separately resolve assigned responsibility and fallback, review capacity and turnaround, tooling, access, privacy and retention, escalation handling and record correction before operational use. Formal AG standards, assessment methods, challenge and reassessment procedures remain open. Any processing or external tool requires its own authorisation and appropriate privacy/legal review. File separation alone does not enforce access. Approval of this guidance is not approval of unresolved procedures or implementation.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial guidance draft for Founder review; no operational rules or learner release authorised. |
+| v0.1 | 2026-11-23 | Founder approved and locked this guidance; operational decisions and learner release remain separate. |
