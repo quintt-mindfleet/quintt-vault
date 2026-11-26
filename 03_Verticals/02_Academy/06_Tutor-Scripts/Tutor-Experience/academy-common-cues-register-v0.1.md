@@ -1,7 +1,7 @@
 ---
 title: "Academy Common Voice Cues — Trigger and Mapping Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[academy-common-voice-cues-and-playback-proposal-v0.1]]"
   - "[[academy-audio-filename-dictionary-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/Tutor-Experience/academy-common-cues-register-v0.1.md"
-tags: [academy, voice-tutor, common-cues, english, register, draft]
+tags: [academy, voice-tutor, common-cues, english, register, locked]
 ---
 
 # Academy Common Voice Cues — Trigger and Mapping Register
 
-**Draft register for Founder review; not a system design, access grant or implementation.** The Founder approved the cue and playback suggestions, including text-first previous-block navigation and opt-in playful nicknames, and authorised drafting. Exact script wording, new cue selection/rotation, time bands, settings and implementation are not approved merely by this record. The cue source is [[academy-common-cues-english-master-script-v0.1]]. Copy only a cue's spoken paragraph, never the identifier or table. Voice, speed, pronunciation, tested output and human sign-off remain to be recorded before production.
+**Founder-approved cue register; not a system design, access grant or implementation.** The Founder approved the cue and playback suggestions, including text-first previous-block navigation and opt-in playful nicknames, and authorised drafting. Exact cue wording is Founder-approved; cue selection and rotation, time bands, settings and implementation remain subject to separate design and approval. The cue source is [[academy-common-cues-english-master-script-v0.1]]. Copy only a cue's spoken paragraph, never the identifier or table. Voice, speed, pronunciation, tested output and human sign-off remain to be recorded before production.
 
 ## Cue triggers and selection
 
@@ -87,10 +87,11 @@ The source-to-playback registers already map lesson steps and optional branches,
 
 ## Unresolved operational gates
 
-Approve exact cue scripts, voice and operator, local-time bands and source, nickname preferences and controls, accessibility, text equivalents, fallback, legal and privacy rules, asset/version handling and playback sequencing before use. Common cues use generic, non-identifying text; do not insert learner names or sensitive data into reusable recordings. Test core-only and branch joins, back-navigation, resume, muted mode, screen readers and false-event cases. Audio production and provider terms need separate authorisation and verification.
+Before use, confirm voice and operator, local-time bands and source, nickname preference controls, accessibility, text equivalents, fallback, legal and privacy rules, asset/version handling and playback sequencing. Common cues use generic, non-identifying text; do not insert learner names or sensitive data into reusable recordings. Test core-only and branch joins, back-navigation, resume, muted mode, screen readers and false-event cases. Audio production and provider terms need separate authorisation and verification.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted event-to-cue register and safety conditions under Founder-approved direction; implementation and exact wording remain separate. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved the cue register as authored; implementation and operational gates remain separate. |

@@ -21,12 +21,15 @@ related:
   - "[[Academy-Frontend-Completion-Plan-v1.0]]"
   - "[[ADR-ENG-003-Inference-Gateway-Without-LiteLLM-v1.0]]"
   - "[[AUDIT-RDS-002-post-cutover-verification-v1.0]]"
-  - "[[FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
 vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/07_Programme/Academy-Phase2-Execution-Plan-v1.0.md"
 tags: [academy, phase-2, rds, fde, tts, cognito, backend-hardening, pmo]
 ---
 
 # Academy Phase 2 Execution Plan
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 > **Current-delivery authority update — 13 Nov 2026.** This is retained as the Phase 2 sequencing
 > plan, not as the launch-readiness authority. The active MVP-cutover and full-production-live decision
@@ -88,7 +91,7 @@ The Phase 1 event moved the database; workstream A proves the services actually 
 
 Everything the Foundations (AI Governance) programme has, for FDE — the pack must be
 **DB-backed**, replacing the static `fde-syllabus.ts` JSON (I-04). Source canon:
-[[FDE-Programme-Blueprint-v1.0]]; content lives in `academy-platform` migrations (N-200).
+[FDE-Programme-Blueprint-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/436e513518d78701440f36d52e6a0a2b5344f632/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/Archive/Legacy-Reference/FDE-Programme-Blueprint-v1.0.md); content lives in `academy-platform` migrations (N-200).
 
 | # | Row | Task | Done when |
 |---|---|---|---|
@@ -272,3 +275,5 @@ N-590–N-616 is DONE with evidence in tracker §9.
 | v1.2 | 2026-11-13 | The post-check landed and changed the phase's ground truth: **N-576 REOPENED — Aurora provisioned (aurora-postgresql 17.9, db.t4g.medium, writer+reader, encrypted, 7-day) but both production containers CLASS=SUPABASE; Aurora content never read.** Ordering gains **A0 = AUDIT-RDS-003 (N-618): Aurora parity + exposure** gating N-590–N-592; Supabase is recorded as still the live production database until A3 (nothing Supabase-side decommissioned). Ruling 2 records the reopen and closure redefinition; ruling 3 records the Aurora-class cost basis (ADR §8.3 pricing flagged for revision; CE credit-zeroed window noted). PILOT-GATE count and the 13 rows are untouched — the reopen does not move them. | AG via session |
 | v1.1 | 2026-11-13 | Post-check pointer moved from AUDIT-RDS-001 to [[AUDIT-RDS-002-post-cutover-verification-v1.0]] (tracker N-617): RDS-001 targeted the Supabase-side ledger pre-cutover and is superseded for this purpose; RDS-002 is the estate-wide read-only packet authored for the opencode relay, including the engine/class/cost question and the A1/A3 container-class precondition probe. | AG via session |
 | v1.0 | 2026-11-13 | Initial plan at Phase 2 entry. Records the phase state (Phase 0 evidenced DONE; Phase 1 DONE Founder-stated with the AUDIT-RDS-001 post-check pending; SES live; Cognito console configured; FDE canon authored; 0/~1,153 FDE chunks). Fixes six workstreams — A (API→RDS), B (FDE programme build), C (TTS), D (Cognito, the un-parked §9 eight), E (infra & routing), H (hardening: 13 PILOT-GATE rows, INC-001, FDE reindex) — with tracker rows N-590–N-616, dependency rules (A first; then parallel lanes; E3 last), and six entry rulings incl. D27 governing FDE pricing (₹15,000 final, no "+GST"). | AG via session |
+
+| v1.0 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. | Academy authoring |

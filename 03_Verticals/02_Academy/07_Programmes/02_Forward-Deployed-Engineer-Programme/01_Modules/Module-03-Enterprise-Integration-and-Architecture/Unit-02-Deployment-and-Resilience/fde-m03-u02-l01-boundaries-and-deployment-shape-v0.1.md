@@ -9,13 +9,16 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[fde-m03-module-overview-v0.1]]"
-  - "[[F3.2.1_Boundaries-and-Deployment-Shape]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|F3.2.1_Boundaries-and-Deployment-Shape]]"
   - "[[fde-programme-structure-and-learning-path-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-03-Enterprise-Integration-and-Architecture/Unit-02-Deployment-and-Resilience/fde-m03-u02-l01-boundaries-and-deployment-shape-v0.1.md"
 tags: [academy, fde, learner-lesson, locked]
 ---
 
 # Boundaries and Deployment Shape
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 **Founder-reviewed and approved written lesson.** The Founder approved all FDE lessons as authored. This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment. The linked original source and its detailed labs are retained in the FDE archive; technical/source checks and other release gates remain separate.
 
@@ -59,3 +62,5 @@ The original chapter and its cited sources are retained in the legacy archive fo
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial source-linked, ordered-step teaching draft for Founder review; further source-depth review required. |
 | v0.1 | 2026-11-23 | Founder reviewed and approved the written lesson as authored; source, practice, scripts and release gates remain separate. |
+
+| v0.1 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

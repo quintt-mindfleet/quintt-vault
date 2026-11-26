@@ -11,12 +11,15 @@ related:
   - "[[fde-m02-module-overview-v0.1]]"
   - "[[fde-m02-source-and-lesson-review-v0.1]]"
   - "[[fde-graduate-capability-map-v0.1]]"
-  - "[[F2.1.1_Specifying-the-Task]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|F2.1.1_Specifying-the-Task]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-02-Applied-AI-and-Agentic-Systems/Unit-01-Task-Specification-and-Promptcraft/fde-m02-u01-l01-specifying-the-task-v0.1.md"
 tags: [academy, fde, applied-ai, learner-lesson, locked]
 ---
 
 # Specifying the Task
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 **Founder-reviewed and approved written lesson.** The Founder approved all FDE lessons as authored. This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment. The linked original source and its detailed labs are retained in the FDE archive; technical/source checks and other release gates remain separate.
 
@@ -85,3 +88,5 @@ The linked original and its citations are retained in the legacy archive for pro
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial adaptation of existing F2 teaching into ordered written-lesson steps for Founder review. |
 | v0.1 | 2026-11-23 | Founder reviewed and approved the written lesson as authored; source, practice, scripts and release gates remain separate. |
+
+| v0.1 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

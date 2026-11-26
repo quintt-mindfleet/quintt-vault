@@ -15,13 +15,16 @@ related:
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[BUILD-B1-fde-learner-content-pack-v1.0]]"
   - "[[BUILD-B1-Results-20261113-v1.0]]"
-  - "[[_Learner-Pack-Manifest-v1.0]]"
-  - "[[FDE-Programme-Blueprint-v1.0]]"
-  - "[[FDE-CAS-Addendum-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|_Learner-Pack-Manifest-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-CAS-Addendum-v1.0]]"
 tags: [results, quintuple-academy, G1, P1, fde, runtime-metadata, evidence]
 ---
 
 # RESULTS-QA-G1-P1 — FDE runtime-metadata contract reconciliation
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 ## Verdict
 
@@ -120,3 +123,5 @@ authorized by this P1 result.
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Reconciles the sealed B1 FDE pack and its existing Aurora evidence into Completion Plan G1/P1. Records the source-level 36-record canonical-vocabulary validation; declares P1 pass without a new source, database, or deployment action. |
+
+| v1.0 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

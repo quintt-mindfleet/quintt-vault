@@ -20,12 +20,15 @@ related:
   - "[[academy-authorization-architecture-v1.0]]"
   - "[[Academy-Platform-Assessment-Engine-v1.0]]"
   - "[[Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]]"
-  - "[[FDE-Capstone-Brief-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Capstone-Brief-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Architecture/academy-assessment-and-certification-architecture-v1.0.md"
 tags: [academy, assessment, certification, human-review, governance]
 ---
 
 # Quintuple Academy Assessment and Certification Architecture
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 ## 1. Purpose and status
 
@@ -33,7 +36,7 @@ This Founder-approved architecture sets the intended Academy-wide principles for
 
 The Founder has reviewed and approved this architecture. **Locked** status freezes the approved direction; explicitly open decisions remain unresolved. It is not proof that controls exist, an approved assessment bank, a legal credential claim or authorisation to resume development, database work, publishing or deployment. Development remains paused.
 
-[[academy-programme-and-content-architecture-v1.0]] defines programme outcomes and content lineage; [[academy-learning-experience-architecture-v1.0]] defines the experience; [[academy-tutor-architecture-v1.0]] describes tutor responsibilities; [[academy-authorization-architecture-v1.0]] governs roles and data boundaries. Existing [[Academy-Platform-Assessment-Engine-v1.0]], [[Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]] and [[FDE-Capstone-Brief-v1.0]] are legacy materials for later reconciliation; this document does not silently supersede or alter them.
+[[academy-programme-and-content-architecture-v1.0]] defines programme outcomes and content lineage; [[academy-learning-experience-architecture-v1.0]] defines the experience; [[academy-tutor-architecture-v1.0]] describes tutor responsibilities; [[academy-authorization-architecture-v1.0]] governs roles and data boundaries. Existing [[Academy-Platform-Assessment-Engine-v1.0]], [[Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]] and [FDE-Capstone-Brief-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/436e513518d78701440f36d52e6a0a2b5344f632/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/Archive/Legacy-Reference/03_Capstone/FDE-Capstone-Brief-v1.0.md) are legacy materials for later reconciliation; this document does not silently supersede or alter them.
 
 ## 2. Principles
 
@@ -148,3 +151,5 @@ Once this and the Programme and Content Architecture are approved, define AG and
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records assessment, human oversight, practice versus formal evidence, certificate governance and open decisions. |
 | v1.0 | 2026-11-23 | Founder reviewed and approved locking this document; explicitly open decisions remain unresolved. |
+
+| v1.0 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

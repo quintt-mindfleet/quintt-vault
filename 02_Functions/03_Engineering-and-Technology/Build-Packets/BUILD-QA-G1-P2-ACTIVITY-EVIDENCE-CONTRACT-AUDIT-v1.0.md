@@ -16,13 +16,16 @@ related:
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]"
   - "[[BUILD-SCHEMA-017-activity-submissions-v1.0]]"
-  - "[[_Learner-Pack-Manifest-v1.0]]"
-  - "[[FDE-Programme-Blueprint-v1.0]]"
-  - "[[FDE-CAS-Addendum-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|_Learner-Pack-Manifest-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-CAS-Addendum-v1.0]]"
 tags: [build-packet, quintuple-academy, G1, P2, academy-platform, activity-submissions, fde]
 ---
 
 # BUILD-QA-G1-P2 — activity/evidence contract source audit
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 > **Packet class: read-only preflight.** This is the only authorized P2 activity in this
 > packet. It discovers the actual `academy-platform` source contract before an implementation
@@ -260,3 +263,5 @@ baseline with `changes_made: none`. It intentionally does not pass G1/P2.
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial bounded, read-only Platform-source preflight for G1/P2. Separates discovery from implementation; prevents server-execution drift; requires proof of evidence bounds and durable activity identity before a P2 pass or change packet. |
 | v1.1 | 2026-11-13 | Rebased the source contract to confirmed Academy Platform GitHub `main` `d94db1163126ba3264be053defe405b1e4b72519` (includes Platform PR #21). Moves this non-implementation preflight to the Founder local terminal, replaces stale `origin/main` checking with a direct remote-main lookup, and makes every supplied command terminal-safe/macOS-compatible. No production connection, source change, or P2 disposition is authorized. |
+
+| v1.1 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

@@ -19,7 +19,7 @@ tags: [academy, voice-tutor, common-cues, playback, founder-review, draft]
 
 # Academy Voice Tutor — Common Cues and Playback Strategy
 
-> **Founder-approved cue and playback direction.** The Founder approved these suggestions and authorised cue-script drafting, including text-first return and opt-in playful nicknames. Historical proposal and recommendation wording below records the earlier state. Exact authored cue wording, operational safeguards, time bands, mapping implementation and audio production remain separate. See [[academy-common-cues-english-master-script-v0.1]] and [[academy-common-cues-register-v0.1]].
+> **Founder-approved cue and playback direction.** The Founder approved these suggestions and authorised cue-script drafting, including text-first return and opt-in playful nicknames. Historical proposal and recommendation wording below records the earlier state. The Founder subsequently approved the authored cue script and register. Operational safeguards, time bands, mapping implementation and audio production remain separate. See [[academy-common-cues-english-master-script-v0.1]] and [[academy-common-cues-register-v0.1]].
 
 
 **Founder-review proposal, not an implemented interaction or authorised audio-production package.** This identifies reusable cues across AG, FDE and their qualification programmes, and a proposed mapping approach informed by their lessons, core segments, branches and separate activities. Script content approval does not approve these cue words, UX behaviour, time bands, nicknames or playback architecture. Examples are proposed English speech, not final payloads or a new formal assessment rule.
@@ -84,3 +84,4 @@ Before any implementation or audio generation: approve wording, user-control def
 |---|---|---|
 | v0.1 | 2026-11-23 | Proposed common cue families and intent-based playback mapping for Founder discussion; no implementation or audio generation authorised. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the suggested cue and playback direction; authored wording and operational release remain separate. |
+| v0.1 | 2026-11-23 | Recorded subsequent Founder approval of the cue script and register; operational release remains separate. |

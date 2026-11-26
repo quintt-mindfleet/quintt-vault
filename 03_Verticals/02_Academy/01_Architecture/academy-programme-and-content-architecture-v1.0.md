@@ -19,7 +19,7 @@ related:
   - "[[academy-authorization-architecture-v1.0]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[curriculum-source-map-v1.0]]"
-  - "[[FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0]]"
   - "[[Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0]]"
@@ -28,6 +28,9 @@ tags: [academy, programme-architecture, curriculum, content-governance, localiza
 ---
 
 # Quintuple Academy Programme and Content Architecture
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 ## 1. Purpose and status
 
@@ -43,7 +46,7 @@ AG and FDE are **separate programmes**, both grounded in Quintuple's governance-
 
 The Founder explains that AG originated from practical experience developing Distributor OS and encountering limited understanding of AI governance; FDE later addressed an applied engineering and professional capability need. Reported pilot outcomes and market figures are Founder-provided context, not independently verified claims. Before using a case publicly or in teaching, verify the facts, measurement, permissions, confidentiality and any appropriate anonymisation. Do not imply every operational problem is a memory problem or that AI acts without accountable authority.
 
-The old [[FDE-Programme-Blueprint-v1.0]] describes AG and FDE as two semesters of one journey and requires AG completion before FDE. That is a legacy assumption to reconcile with the Founder's separate-programme direction. Whether FDE requires full AG completion, selected foundations or demonstrated equivalent knowledge remains open until the FDE content and programme purpose are reviewed. No new prerequisite is imposed here.
+The old [FDE-Programme-Blueprint-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/436e513518d78701440f36d52e6a0a2b5344f632/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/Archive/Legacy-Reference/FDE-Programme-Blueprint-v1.0.md) describes AG and FDE as two semesters of one journey and requires AG completion before FDE. That is a legacy assumption to reconcile with the Founder's separate-programme direction. Whether FDE requires full AG completion, selected foundations or demonstrated equivalent knowledge remains open until the FDE content and programme purpose are reviewed. No new prerequisite is imposed here.
 
 ## 3. Shared programme structure
 
@@ -143,3 +146,5 @@ A representative AG lesson is a recommended future pilot for the full content-to
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records Founder-approved programme redesign and English master direction, shared structure proposal, content lineage, Edge-TTS voiceover direction, review gates and unresolved decisions. |
 | v1.0 | 2026-11-23 | Founder reviewed and approved locking this document; explicitly open decisions remain unresolved. |
+
+| v1.0 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

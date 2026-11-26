@@ -1,7 +1,7 @@
 ---
 title: "Academy Common Voice Cues — English Master Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -10,13 +10,13 @@ agent_scope: internal-exclude
 related:
   - "[[academy-common-cues-register-v0.1]]"
   - "[[academy-common-voice-cues-and-playback-proposal-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/Common/EN/Draft-Scripts/academy-common-cues-english-master-script-v0.1.md"
-tags: [academy, voice-tutor, common-cues, english, master-script, draft]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/Common/EN/Approved-Scripts/academy-common-cues-english-master-script-v0.1.md"
+tags: [academy, voice-tutor, common-cues, english, master-script, locked]
 ---
 
 # Academy Common Voice Cues — English Master Script
 
-**Draft wording for Founder review.** Copy only the spoken words beneath one cue heading; do not copy metadata, headings or this note. No audio generation or live use is authorised. Trigger conditions and mapping are in [[academy-common-cues-register-v0.1]].
+**Founder-approved common cue script.** Copy only the spoken words beneath one cue heading; do not copy metadata, headings or this note. No audio generation or live use is authorised. Trigger conditions and mapping are in [[academy-common-cues-register-v0.1]].
 
 ## Cue G01
 
@@ -215,3 +215,4 @@ The assessment instructions explain what to do next. Please review them before c
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted reusable spoken cue payloads following Founder-approved cue direction; wording and release remain subject to review. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved the common cue script; audio production, final UX mapping and learner release remain separate. |

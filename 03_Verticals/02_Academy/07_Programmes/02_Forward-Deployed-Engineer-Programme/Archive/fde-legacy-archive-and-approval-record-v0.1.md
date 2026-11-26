@@ -22,6 +22,9 @@ tags: [academy, fde, archive, source-lineage, draft]
 
 # FDE — Lesson Approval and Legacy Archive Record
 
+> **Subsequent Founder direction:** The 135 files described in the historical relocation record below were removed from the active working tree. Their earlier paths and relocation statements are historical, not current links. [[fde-legacy-removal-and-history-index-v0.1|The removal and Git history index]] records each file and its pre-removal snapshot. Later FDE practice, assessment, FQP and tutor authoring decisions are documented in their own approval records; operational release remains separate.
+
+
 The Founder reviewed and approved **all 36 currently authored FDE written lessons**: six in F1, nine in F2, six in F3, six in F4 and nine in F5. F1 had already been approved; the subsequent decision approved the remaining 30 as authored. Their English lesson files are marked locked. Lesson approval does not automatically approve module overviews, programme practice, formal assessment, faculty qualification, tutor scripts, audio, external tools, implementation or learner release.
 
 The Founder also authorised moving older FDE material into an archive. The material is physically retained for reference, including original chapters, historical learner packs and source scripts. Physical relocation does not independently determine the legal, IP, canon or lifecycle status of every item, or silently supersede any shared architecture. The archived scripts and SQL are historical artefacts, not approved to run; their old internal paths, hashes and assertions may not work or be current. No database, deployment, external application or learner record was changed.
@@ -59,3 +62,4 @@ Complete the separate FDE practice scenario and progressive repository activitie
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Recorded Founder approval of all 36 written lessons and authorised physical relocation of 135 older FDE files, with lineage and remaining gates. |
+| v0.1 | 2026-11-23 | Recorded later Founder-authorised removal of the legacy working-tree files and linked their Git history index. |

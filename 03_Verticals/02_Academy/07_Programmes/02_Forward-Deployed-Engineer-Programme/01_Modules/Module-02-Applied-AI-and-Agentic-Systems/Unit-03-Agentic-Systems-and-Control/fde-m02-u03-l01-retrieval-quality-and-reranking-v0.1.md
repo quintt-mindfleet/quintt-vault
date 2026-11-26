@@ -11,12 +11,15 @@ related:
   - "[[fde-m02-module-overview-v0.1]]"
   - "[[fde-m02-source-and-lesson-review-v0.1]]"
   - "[[fde-graduate-capability-map-v0.1]]"
-  - "[[F2.3.1_Retrieval-Quality-and-Reranking]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|F2.3.1_Retrieval-Quality-and-Reranking]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-02-Applied-AI-and-Agentic-Systems/Unit-03-Agentic-Systems-and-Control/fde-m02-u03-l01-retrieval-quality-and-reranking-v0.1.md"
 tags: [academy, fde, applied-ai, learner-lesson, locked]
 ---
 
 # Retrieval Quality and Reranking
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 **Founder-reviewed and approved written lesson.** The Founder approved all FDE lessons as authored. This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment. The linked original source and its detailed labs are retained in the FDE archive; technical/source checks and other release gates remain separate.
 
@@ -81,3 +84,5 @@ The original chapter, source citations and historical examples are retained in t
 |---|---|---|
 | v0.1 | 2026-11-23 | Adapted existing F2 teaching into ordered English-lesson steps, with technical explanation and safe formative practice for review. |
 | v0.1 | 2026-11-23 | Founder reviewed and approved the written lesson as authored; source, practice, scripts and release gates remain separate. |
+
+| v0.1 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |
