@@ -15,10 +15,10 @@ persona_routing:
 vault_path: "03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/FDE-CAS-Addendum-v1.0.md"
 tags: [system-document, authoring-standard, fde, frontmatter, curriculum, academy, addendum, internal-exclude]
 related:
-  - "[[Chapter-Authoring-Standard-v1.2]]"
+  - "[Chapter-Authoring-Standard-v1.2](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Chapter-Authoring-Standard-v1.2.md)"
   - "[[FDE-Programme-Blueprint-v1.0]]"
-  - "[[03_Three-Layer-Canon-Composition-v1.1]]"
-  - "[[04_SMART-Gatekeeping-Methodology]]"
+  - "[03_Three-Layer-Canon-Composition-v1.1](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/00_Foundation/03_Three-Layer-Canon-Composition-v1.1.md)"
+  - "[04_SMART-Gatekeeping-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/00_Foundation/04_SMART-Gatekeeping-Methodology.md)"
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[Vault-Master-Architecture-v1.2]]"
@@ -26,7 +26,7 @@ related:
 
 # FDE Chapter Authoring Standard — Addendum to CAS v1.2
 
-> **Purpose:** Extends `[[Chapter-Authoring-Standard-v1.2]]` to govern the 36 chapters of
+> **Purpose:** Extends `[Chapter-Authoring-Standard-v1.2](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Chapter-Authoring-Standard-v1.2.md)` to govern the 36 chapters of
 > the FDE Programme. CAS v1.2 remains authoritative for everything not changed here.
 > Where this addendum is silent, CAS v1.2 governs.
 >
@@ -333,7 +333,7 @@ Per chapter:
 - segments[] sums to 200; activity is the largest segment
 - ## headings match segment titles in order
 - No MCQ or SA content in the body — apparatus only
-- SMART learning outcomes present, per [[04_SMART-Gatekeeping-Methodology]]
+- SMART learning outcomes present, per [04_SMART-Gatekeeping-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/00_Foundation/04_SMART-Gatekeeping-Methodology.md)
 - Layer A/B chapters carry attribution and source
 - Semester 1 frameworks cited, not restated (Blueprint §1.3)
 - related: uses block-list quoted wikilinks only

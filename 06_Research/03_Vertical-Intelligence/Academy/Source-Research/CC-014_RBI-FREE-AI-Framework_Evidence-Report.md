@@ -18,7 +18,7 @@ tags:
   - indian-anchored
 related:
   - "[[00_Source-Research-Register]]"
-  - "[[V2.3.2_RBI-FREE-AI-Framework-Canon]]"
+  - "[V2.3.2_RBI-FREE-AI-Framework-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/03_Canon-Layer-B/V2.3.2_RBI-FREE-AI-Framework-Canon.md)"
 ---
 
 # THE RBI FREE-AI FRAMEWORK (Research Subject CC-014): Verified Primary-Source Evidence Report

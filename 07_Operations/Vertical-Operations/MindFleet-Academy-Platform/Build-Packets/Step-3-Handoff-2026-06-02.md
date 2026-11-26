@@ -122,7 +122,7 @@ Pre-commit verification confirmed no "6-Stage Governance Cycle" nomenclature enu
 | File | `G2_Quintuple-Governance-Cycle-Canon.md` (04_Canon-Layer-C/Priority-1-Frameworks/) |
 | Before | draft v0.2 |
 | After | **locked v1.0** (2026-06-02) |
-| FIX-1 | §8 self-citation broken wikilink: `[[G2_Quintuple-Governance-Cycle]]` → `[[G2_Quintuple-Governance-Cycle-Canon]]` |
+| FIX-1 | §8 self-citation broken wikilink: `[G2_Quintuple-Governance-Cycle](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md)` → `[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)` |
 | FIX-2 | Header blockquote stale status: v0.1 draft → v1.0 locked |
 | Packet | [[Step-3.2.C-LOCK-G2]] |
 
@@ -197,7 +197,7 @@ This is the keystone decision before Step 3.3.B can begin. Proposed topology evo
 | **AE-2** | Rule on assessment bank schema: plain markdown extract vs. YAML/JSON per question (FLAG-FORMAT) | [[Step-3.3.A-810-bank-recon]] §9 | P0 |
 | **AE-3** | Rule on question-level metadata: difficulty, bloom_level, section_ref required for Phase 1 or deferred (FLAG-METADATA) | [[Step-3.3.A-810-bank-recon]] §9 | P1 |
 | **AE-4** | Verify 7 T1 canon file stubs do not violate corpus boundary (FLAG-STUB) | [[Step-3.3.A-810-bank-recon]] §9 | P0 |
-| **AE-5** | Resolve T2 tutor-scoped apparatus hard blocker — 9 T2 expansion files with marking rubrics in `agent_scope: tutor` (FLAG-T2-BLOCKER) | [[Vault-Completeness-Audit-2026-05-31]] §2.1 | P0 — hard ingest gate |
+| **AE-5** | Resolve T2 tutor-scoped apparatus hard blocker — 9 T2 expansion files with marking rubrics in `agent_scope: tutor` (FLAG-T2-BLOCKER) | [Vault-Completeness-Audit-2026-05-31](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Vault-Completeness-Audit-2026-05-31.md) §2.1 | P0 — hard ingest gate |
 
 ### 6.3 — Content Authoring (Phase 1 completeness)
 

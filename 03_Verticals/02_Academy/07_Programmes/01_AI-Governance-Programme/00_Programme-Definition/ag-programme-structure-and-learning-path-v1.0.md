@@ -1,7 +1,7 @@
 ---
 title: "AI Governance Programme — Structure and Learning Path"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +14,16 @@ related:
   - "[[academy-learning-experience-architecture-v1.0]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/00_Programme-Definition/ag-programme-structure-and-learning-path-v1.0.md"
-tags: [academy, ai-governance, learning-path, programme-structure, draft]
+tags: [academy, ai-governance, learning-path, programme-structure, locked]
 ---
 
 # AI Governance Programme — Structure and Learning Path
 
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
 ## 1. Purpose and design status
 
-This draft translates the Founder's agreed eight-module direction into a provisional learning path. Use it with [[ag-programme-purpose-and-promise-v1.0]] and [[ag-graduate-capability-map-v1.0]]. Modules, lessons and hours are a planning baseline to test against capability, learner and faculty evidence; they are not a final curriculum, timetable, assessment decision or learner-facing offer. No legacy document is superseded by this draft.
+This approved document records the Founder's agreed eight-module direction and its learning path; durations and unresolved operational details remain provisional. Use it with [[ag-programme-purpose-and-promise-v1.0]] and [[ag-graduate-capability-map-v1.0]]. Modules, lessons and hours are a planning baseline to test against capability, learner and faculty evidence; they are not a final curriculum, timetable, assessment decision or learner-facing offer. No legacy document is superseded by this draft.
 
 The shared proposed grammar is **Programme → Module → Lesson → Activities and evidence**. AG and FDE may use this organisational grammar without sharing content, sequence, duration or assessment. Existing AG tiers and FDE strands describe different legacy concepts; no automatic equivalence is assumed.
 
@@ -54,7 +56,7 @@ The M8 stages are framing, integrated design and a proposed Professional Review;
 | M7 | M7-L1 Monitoring controls and evidence; M7-L2 Incidents and escalation; M7-L3 Change and improvement. |
 | M8 | M8-S1 Project framing; M8-S2 Integrated design; M8-S3 Professional Review. |
 
-These IDs are planning labels, not approved permanent identifiers or filenames. Lesson objectives, source versions, exercises, accessibility support, tutor behaviour, duration and approval must be designed individually. Module folder creation and content production are later work.
+These IDs are planning labels, not approved permanent identifiers or filenames. Lesson objectives, source versions, exercises, accessibility support, tutor behaviour, duration and approval must be designed individually. Module folders and the written learning content have since been created; any remaining assessment, delivery and release work remains separate.
 
 ## 4. Learner experience
 
@@ -83,3 +85,4 @@ Agree the graduate capabilities and assessment direction, then review the legacy
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records the proposed eight-module learning path, lesson outline, duration assumptions and unresolved design dependencies. |
+| v1.0 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

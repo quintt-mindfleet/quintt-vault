@@ -24,7 +24,7 @@ related:
   - "[[Research-and-Intelligence-Blueprint-v1.0]]"
   - "[[Standing-Index-Registry-v1.0]]"
   - "[[researchpod-Scope-v1.0]]"
-  - "[[Edu-OS-Reconnaissance-Methodology]]"
+  - "[Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md)"
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
 vault_path: Quintuple-KB/06_Research/04_Customer-Intelligence/College-Customer-Intelligence-Index-v1.0.md
 tags: [standing-index, customer-intelligence, college, academy, domain-4, researchpod, salespod, p0]
@@ -54,7 +54,7 @@ Fit (High / Medium / Low) · Rationale (student profile relevance, AI-governance
 **D. Intent / Timing Signals**
 Accreditation cycle window (NAAC visit upcoming → high intent for AI-governance credentials) · Placement season · Budget cycle · Expressed interest · each with confidence, source, date
 **E. Channel Intelligence**
-CSR-sponsorship channel (corporate sponsor available?) · Referral / warm-intro path · Faculty co-facilitator angle per [[Edu-OS-Reconnaissance-Methodology]]
+CSR-sponsorship channel (corporate sponsor available?) · Referral / warm-intro path · Faculty co-facilitator angle per [Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md)
 **F. Pipeline Reference (READ-ONLY)**
 Current CRM stage per [[Business-Sales-and-GTM-Blueprint-v1.0]] Academy B2B stages (Institution Identified → Decision-maker Mapped → Initial Meeting → Proposal Sent → MoU Negotiation → MoU Signed → Onboarding). **Mirror from CRM only. Not maintained here.**
 ---

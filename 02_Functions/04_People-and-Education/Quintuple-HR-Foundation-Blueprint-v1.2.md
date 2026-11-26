@@ -26,7 +26,7 @@ related:
   - "[[Trainer-Employment-Agreement-Template]]"
   - "[[Trainer-Contractor-Agreement-Template]]"
   - "[[Faculty-Co-facilitator-Agreement-Template]]"
-  - "[[WS-TC-00_Trainer-Certification-Programme]]"
+  - "[WS-TC-00_Trainer-Certification-Programme](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Trainer-Certification/WS-TC-00_Trainer-Certification-Programme.md)"
 ---
 
 # Quintuple HR Foundation Blueprint
@@ -312,7 +312,7 @@ Designations follow this pattern:
 
 **The "Architect" title** is reserved for L2 (Chief Architects, vertical/function strategic owners) and L3 (functional Architects, team leads). It is not used at L4 or L5. This protects the title's signal value.
 
-**External readability rule:** Designations must be parseable by external readers — clients, candidates, investors, regulators — without internal context. "Engineering Architect" reads as senior engineering function lead. "Director — Education & People" reads as a head-of-function role. No internal jargon (no "pod" suffix, no Tamil naming until canonical naming protocol is activated per [[Naming-Conventions]]).
+**External readability rule:** Designations must be parseable by external readers — clients, candidates, investors, regulators — without internal context. "Engineering Architect" reads as senior engineering function lead. "Director — Education & People" reads as a head-of-function role. No internal jargon (no "pod" suffix, no Tamil naming until canonical naming protocol is activated per [Naming-Conventions](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Naming-Conventions.md)).
 
 ---
 

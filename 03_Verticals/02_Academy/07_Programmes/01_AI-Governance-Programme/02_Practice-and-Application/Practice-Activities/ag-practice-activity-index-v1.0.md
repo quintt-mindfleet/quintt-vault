@@ -1,7 +1,7 @@
 ---
 title: "AG Practice Activities — Draft Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -22,12 +22,14 @@ related:
   - "[[ag-module-application-activities-v1.0]]"
   - "[[ag-integrated-application-activity-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/ag-practice-activity-index-v1.0.md"
-tags: [academy, ai-governance, practice, index, draft]
+tags: [academy, ai-governance, practice, index, locked]
 ---
 
 # AG Practice Activities — Draft Index
 
-The Founder approved the **formative learner-facing practice activities** listed below; their activity documents are locked. The separate tutor guidance, index and blueprints remain draft pending their own explicit review. They build on existing approved lesson exercises; they do not replace or change locked lessons. The three reviewed but still draft blueprints describe the authoring model: [[ag-lesson-practice-blueprint-v1.0]], [[ag-module-application-blueprint-v1.0]] and [[ag-integrated-application-blueprint-v1.0]].
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
+The Founder approved the **formative learner-facing practice activities** listed below; their activity documents are locked. The separate tutor guidance, index and blueprints are also Founder-approved; operational and release decisions remain separate. They build on existing approved lesson exercises; they do not replace or change locked lessons. The three reviewed but still draft blueprints describe the authoring model: [[ag-lesson-practice-blueprint-v1.0]], [[ag-module-application-blueprint-v1.0]] and [[ag-integrated-application-blueprint-v1.0]].
 
 ## Lesson practice
 
@@ -57,3 +59,4 @@ All activities are formative: they do not create formal assessment, a passing th
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial index of AG lesson practice and application drafts. |
 | v1.0 | 2026-11-23 | Recorded approval of the learner-facing practice activities; other document approvals and release remain separate. |
+| v1.0 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

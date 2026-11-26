@@ -11,7 +11,7 @@ related:
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[Step-3.1.D-Tutor-Architecture]]"
   - "[[Step-3.1.D-REVISE-Tutor-Architecture]]"
-  - "[[G2_Quintuple-Governance-Cycle-Canon]]"
+  - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
   - "[[Cowork-Operating-Protocol-v1.0]]"
 vault_path: Quintuple-KB/07_Operations/Cowork-Packets/Step-3.1.D-LOCK-Tutor-Architecture.md
 tags: [cowork-packet, academy-platform, tutor-architecture, living, gate-review]

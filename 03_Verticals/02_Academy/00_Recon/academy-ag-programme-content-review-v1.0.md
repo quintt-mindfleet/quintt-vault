@@ -18,11 +18,11 @@ related:
   - "[[academy-learning-experience-architecture-v1.0]]"
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[curriculum-source-map-v1.0]]"
-  - "[[01_Academy-Blueprint]]"
-  - "[[WS-T1-DT-00_Master-Programme-Architecture]]"
-  - "[[WS-T2-DT-00_Master-Programme-Architecture]]"
-  - "[[WS3.6.D1_Tier-2-Capstone-Integration-Architecture]]"
-  - "[[WS3.6.D4_Capstone-Defence-Protocol]]"
+  - "[01_Academy-Blueprint](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Academy-Blueprint.md)"
+  - "[WS-T1-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md)"
+  - "[WS-T2-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md)"
+  - "[WS3.6.D1_Tier-2-Capstone-Integration-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md)"
+  - "[WS3.6.D4_Capstone-Defence-Protocol](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md)"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_Recon/academy-ag-programme-content-review-v1.0.md"
 tags: [academy, ai-governance, curriculum-review, redesign, draft]
 ---
@@ -45,9 +45,9 @@ Reviewed the AG blueprint; both delivery master maps and their 25 session titles
 
 | Area | Evidence in the vault | Initial assessment |
 |---|---|---|
-| Programme blueprint | [[01_Academy-Blueprint]] describes three tiers, student cohorts, classroom assumptions, co-branded certificates, prices and an internship pathway. | Historical institutional model, not a decision on the redesigned Academy. Pricing, promises, attendance and Tier 3 need separate review, not automatic adoption. |
-| Tier 1 | [[WS-T1-DT-00_Master-Programme-Architecture]] maps 10 three-hour sessions: introduction, risk, data, lifecycle, India, global landscape, careers and integration. | Useful breadth and teaching activities; the 30-hour classroom timetable and student-only framing do not automatically fit self-paced students and professionals. |
-| Tier 2 | [[WS-T2-DT-00_Master-Programme-Architecture]] maps 15 three-hour sessions around Quintuple frameworks, risk, security, NIST, EU and Indian topics, data and project defence. | Valuable applied material but a framework/chapter-led sequence, not yet a validated capability-led journey. The 45-hour live cohort design is historical. |
+| Programme blueprint | [01_Academy-Blueprint](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Academy-Blueprint.md) describes three tiers, student cohorts, classroom assumptions, co-branded certificates, prices and an internship pathway. | Historical institutional model, not a decision on the redesigned Academy. Pricing, promises, attendance and Tier 3 need separate review, not automatic adoption. |
+| Tier 1 | [WS-T1-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md) maps 10 three-hour sessions: introduction, risk, data, lifecycle, India, global landscape, careers and integration. | Useful breadth and teaching activities; the 30-hour classroom timetable and student-only framing do not automatically fit self-paced students and professionals. |
+| Tier 2 | [WS-T2-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md) maps 15 three-hour sessions around Quintuple frameworks, risk, security, NIST, EU and Indian topics, data and project defence. | Valuable applied material but a framework/chapter-led sequence, not yet a validated capability-led journey. The 45-hour live cohort design is historical. |
 | Source corpus | Layer A global sources; Layer B India; Layer C Quintuple intellectual property, plus Tier 2 expansions. | A strong source base for review; sources are not automatically accurate, current, licensed for all uses or suitable for direct tutor ingestion. |
 | Assessment | Tier 1 master specifies short answers and case studies, 50% pass and 80% attendance; Tier 2 master specifies three artefacts and panel defence. | Useful design inputs, **not approved new thresholds or completion policy**. Assessment must be redesigned under the companion architecture. |
 | Delivery assets | Trainer guides, exercises, faculty materials, 150 regional/English AG tutor scripts by file count. | Reuse selectively after source review; old scripts and translations are downstream dependencies, not approved English master content. |
@@ -68,7 +68,7 @@ Tier 1 and Tier 2 describe depth, audience, delivery, commercial offer and asses
 
 ### 4.3 Tier 2 contains an explicit conflict
 
-The Tier 2 delivery master itself identifies a conflict: [[WS3.6.D1_Tier-2-Capstone-Integration-Architecture]] describes a four-phase, pathway-based model while the delivery master uses a linear 15-session chapter-per-session model. The master proposes a cohort-specific resolution but flags Founder review. The documents also differ in delivery context. Do not present either model as the settled redesigned programme or quietly amend a locked document.
+The Tier 2 delivery master itself identifies a conflict: [WS3.6.D1_Tier-2-Capstone-Integration-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md) describes a four-phase, pathway-based model while the delivery master uses a linear 15-session chapter-per-session model. The master proposes a cohort-specific resolution but flags Founder review. The documents also differ in delivery context. Do not present either model as the settled redesigned programme or quietly amend a locked document.
 
 ### 4.4 Framework knowledge must lead to observable work
 
@@ -90,7 +90,7 @@ The Founder-reported dairy pilot can make the curriculum distinctive, but report
 
 Existing materials assume three-hour trainer-led sessions, physical papers in Tier 1, and online cohort tools in Tier 2. These assets can inform teaching but must be redesigned into lessons, practice and defined tutor-led learning sessions with Quintuple faculty review. Private tutor support remains distinct. Formal evidence requires advance notice, approved standards and assigned human review as specified in [[academy-assessment-and-certification-architecture-v1.0]].
 
-The Tier 2 master estimates two panels of roughly 25 learners with approximately seven minutes per defence; [[WS3.6.D4_Capstone-Defence-Protocol]] instead describes a 25-minute defence, transitions and 30–45 minutes' preparation per artefact. These are not directly interchangeable plans. Before committing to human assessment at scale, model assessor preparation, review, feedback, reassessment and cost per learner against the eventual evidence requirements. Neither inherited capacity estimate is approved for the redesigned programme.
+The Tier 2 master estimates two panels of roughly 25 learners with approximately seven minutes per defence; [WS3.6.D4_Capstone-Defence-Protocol](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md) instead describes a 25-minute defence, transitions and 30–45 minutes' preparation per artefact. These are not directly interchangeable plans. Before committing to human assessment at scale, model assessor preparation, review, feedback, reassessment and cost per learner against the eventual evidence requirements. Neither inherited capacity estimate is approved for the redesigned programme.
 
 ## 5. Topic-level provisional dispositions
 

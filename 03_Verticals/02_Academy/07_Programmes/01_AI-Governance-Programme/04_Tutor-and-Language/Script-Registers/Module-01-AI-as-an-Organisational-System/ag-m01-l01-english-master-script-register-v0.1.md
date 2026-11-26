@@ -1,7 +1,7 @@
 ---
 title: "AG M1 L1 — English Master Script Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,14 @@ related:
   - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Script-Registers/Module-01-AI-as-an-Organisational-System/ag-m01-l01-english-master-script-register-v0.1.md"
-tags: [academy, tutor, english, internal-register, draft]
+tags: [academy, tutor, english, internal-register, locked]
 ---
 
 # AG M1 L1 — English Master Script Register
 
-**Internal draft for Founder review.** Source: Founder-approved [[ag-m01-l01-beyond-the-model-v1.0]]; core and branch payloads: [[ag-m01-l01-english-master-script-v0.1]]. This register maps teaching content only. All shared cue design and cue mapping are deferred until the AG and FDE scripts are complete. The Founder approved the L1 core and branch script content; this register remains an internal draft. Script approval is not production approval; no audio generation is authorised. File location does not enforce access.
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
+**Founder-approved internal register.** Source: Founder-approved [[ag-m01-l01-beyond-the-model-v1.0]]; core and branch payloads: [[ag-m01-l01-english-master-script-v0.1]]. This register maps teaching content only. All shared cue design and cue mapping are deferred until the AG and FDE scripts are complete. The Founder approved the L1 core and branch script content; this register is also approved. Script approval is not production approval; no audio generation is authorised. File location does not enforce access.
 
 | Spoken segment | Source lesson step | Purpose and join |
 |---:|---|---|
@@ -35,7 +37,7 @@ tags: [academy, tutor, english, internal-register, draft]
 
 ## Lesson-content branch map
 
-Each branch is authored in the master script, but remains draft and untested. It may be selected after its mapped core segment; if skipped, continue directly to the same next core segment. These are content relationships, not implemented playback controls or cue mappings.
+Each branch is approved as script content but remains acoustically untested. It may be selected after its mapped core segment; if skipped, continue directly to the same next core segment. These are content relationships, not implemented playback controls or cue mappings.
 
 | Core segment / lesson source | Branch in master script | Teaching purpose | Return after branch or skip |
 |---|---|---|---|
@@ -54,3 +56,4 @@ Each branch is authored in the master script, but remains draft and untested. It
 | v0.1 | 2026-11-23 | Initial restricted lineage and assembly register for pilot script. |
 | v0.1 | 2026-11-23 | Added proposed mappings for the required alternative explanation, analogy, example and shared choice cue; assets remain unauthored and unapproved. |
 | v0.1 | 2026-11-23 | Authored three mapped branch scripts and deferred all common cue drafting and mapping until after AG and FDE scripts. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

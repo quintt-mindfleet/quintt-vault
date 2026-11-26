@@ -11,7 +11,7 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-programme-structure-and-learning-path-v1.0]]"
   - "[[ag-m04-module-overview-v1.0]]"
-  - "[[V2.4.2_8-Layer-Architecture-Canon]]"
+  - "[V2.4.2_8-Layer-Architecture-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V2.4.2_8-Layer-Architecture-Canon.md)"
   - "[[ag-m05-l01-designing-governance-architecture-v1.0]]"
   - "[[ag-m05-l02-designing-and-selecting-controls-v1.0]]"
   - "[[ag-m05-l03-evidence-assurance-and-change-v1.0]]"
@@ -43,7 +43,7 @@ The programme's nine-hour allocation and overall 60-hour target remain provision
 
 ## Legacy and review boundary
 
-The legacy [[V2.4.2_8-Layer-Architecture-Canon]] is a Quintuple-authored draft about an autonomous-enterprise substrate. It is not identical to the practical decision-and-control flow taught here and has not been silently replaced, adopted as an external standard, or represented as a deployed system. Review its complete structure and other related proprietary frameworks against the redesigned programme before deciding what additional learner-facing teaching is needed; this draft does not resolve their authority. Do not delete legacy material.
+The legacy [V2.4.2_8-Layer-Architecture-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V2.4.2_8-Layer-Architecture-Canon.md) is a Quintuple-authored draft about an autonomous-enterprise substrate. It is not identical to the practical decision-and-control flow taught here and has not been silently replaced, adopted as an external standard, or represented as a deployed system. Review its complete structure and other related proprietary frameworks against the redesigned programme before deciding what additional learner-facing teaching is needed; this draft does not resolve their authority. Do not delete legacy material.
 
 Examples are fictional and do not describe a real deployment. No learner should submit real personal, student, customer or employer data. Internal guidance is separate, but placement is not security. Before delivery, review accuracy, accessibility, rights, legal context, tutor guidance and timing. Written content is separate from subsequently approved tutor scripts and reusable audio; approval of this module does not authorise implementation or audio generation.
 

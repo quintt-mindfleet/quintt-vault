@@ -1,7 +1,7 @@
 ---
 title: "AG Edge-TTS Voice Research and Validation Plan"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,10 +12,12 @@ related:
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
   - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Tutor-Experience/ag-edge-tts-voice-research-and-validation-v0.1.md"
-tags: [academy, voice-tutor, edge-tts, research, draft]
+tags: [academy, voice-tutor, edge-tts, research, locked]
 ---
 
 # AG Edge-TTS Voice Research and Validation Plan
+
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
 
 ## 1. Scope and evidence status
 
@@ -81,3 +83,4 @@ No preprocessor, batch process, audio, source conversion, frontend, new service 
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial source-based research, uncertainty record and unexecuted Neerja voice A/B protocol. |
 | v0.1 | 2026-11-23 | Recorded Founder confirmation that the supplied protocol reflects actual legacy listening-test feedback and working rules; voice-specific test details remain unspecified. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

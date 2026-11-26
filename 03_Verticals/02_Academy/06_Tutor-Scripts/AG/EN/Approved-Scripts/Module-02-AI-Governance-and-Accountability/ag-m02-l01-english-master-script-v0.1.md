@@ -12,7 +12,7 @@ related:
   - "[[ag-m02-l01-english-master-script-register-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Approved-Scripts/Module-02-AI-Governance-and-Accountability/ag-m02-l01-english-master-script-v0.1.md"
-tags: [academy, tutor, english, master-script, draft]
+tags: [academy, tutor, english, master-script, locked]
 ---
 
 # AG M02-L01 — What A I Governance Is: English Master Tutor Script

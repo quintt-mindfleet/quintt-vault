@@ -1,7 +1,7 @@
 ---
 title: "AG FQP Module 04 — Supervised Qualification"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,14 @@ related:
   - "[[ag-fqp-m04-l02-v0.1]]"
   - "[[ag-fqp-programme-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/ag-fqp-m04-overview-v0.1.md"
-tags: [academy, faculty-development, module-overview, draft]
+tags: [academy, faculty-development, module-overview, locked]
 ---
 
 # AG FQP Module 04 — Supervised Qualification
 
-**Draft for Founder review; durations and delivery methods are unvalidated.** Prepare fictional work, understand real-case gates, supervision, learner quality control and qualification.
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
+**Founder-approved overview; durations and delivery methods remain unvalidated.** Prepare fictional work, understand real-case gates, supervision, learner quality control and qualification.
 
 ## Lessons and order
 
@@ -33,3 +35,4 @@ Complete the shared foundation first; undertake the faculty pathway, assessor pa
 | v0.1 | 2026-11-23 | Initial module sequence and outcomes for Founder review. |
 | v0.1 | 2026-11-23 | Linked draft practice companions and application following written-lesson approval. |
 | v0.1 | 2026-11-23 | Recorded approval of the formative practice set; learner release remains separate. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
-  - "[[G2_Quintuple-Governance-Cycle-Canon]]"
+  - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
   - "[[Step-3.1.D-Tutor-Architecture]]"
   - "[[Cowork-Operating-Protocol-v1.0]]"
 vault_path: Quintuple-KB/07_Operations/Cowork-Packets/Step-3.1.D-REVISE-Tutor-Architecture.md
@@ -36,7 +36,7 @@ No new sections. No status promotion. No structural changes outside §3.3 and CH
 
 ## §2 — G2 §4 Verbatim (FIX-2 Basis)
 
-Source: [[G2_Quintuple-Governance-Cycle-Canon]] §Stage 4 — AUDIT (chapter_id: 2.4.3)
+Source: [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) §Stage 4 — AUDIT (chapter_id: 2.4.3)
 
 > **Function:** Retrospective review of what happened during Execute & Monitor, with rollback decision if needed. Audit closes the action loop and produces the compliance record.
 

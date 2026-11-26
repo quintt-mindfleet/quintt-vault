@@ -12,7 +12,7 @@ related:
   - "[[ag-programme-structure-and-learning-path-v1.0]]"
   - "[[ag-m05-module-overview-v1.0]]"
   - "[[ag-m06-module-overview-v1.0]]"
-  - "[[G2_Quintuple-Governance-Cycle-Canon]]"
+  - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
   - "[[ag-m07-l01-monitoring-controls-and-evidence-v1.0]]"
   - "[[ag-m07-l02-incidents-and-escalation-v1.0]]"
   - "[[ag-m07-l03-change-and-improvement-v1.0]]"
@@ -42,7 +42,7 @@ The six-hour module estimate and total 60-hour programme target remain unvalidat
 
 ## Quintuple framework and source boundary
 
-The legacy locked [[G2_Quintuple-Governance-Cycle-Canon]] and associated delivery material describe the Quintuple Governance Cycle: Draft, Approve, Execute & Monitor, Audit and Learn. Lesson 3 preserves the action-level framing and the combined execution-and-monitoring principle, and illustrates a wider improvement loop without claiming that this changes the locked canon. Its legacy approval classes, persona assignments, specific operational assertions, production examples and claimed implementation require controlled review before any adoption as current practice. Audit evidence, in-flight intervention and rollback must be verified in the actual system; they are not automatically available. No legacy file is deleted or silently superseded.
+The legacy locked [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) and associated delivery material describe the Quintuple Governance Cycle: Draft, Approve, Execute & Monitor, Audit and Learn. Lesson 3 preserves the action-level framing and the combined execution-and-monitoring principle, and illustrates a wider improvement loop without claiming that this changes the locked canon. Its legacy approval classes, persona assignments, specific operational assertions, production examples and claimed implementation require controlled review before any adoption as current practice. Audit evidence, in-flight intervention and rollback must be verified in the actual system; they are not automatically available. No legacy file is deleted or silently superseded.
 
 The delivery and college examples are fictional. No learner should submit real personal or confidential data. Review sources, accuracy, accessibility, rights, specialist and legal questions, timing and tutor boundaries before release. Learner text, protected internal guidance and any future separately approved tutor script must have appropriate access controls. Engineering receives a script-only audio package when separately authorised; no audio, database or deployment work is authorised here.
 

@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 related:
   - "[[MindFleet-Academy-Platform-Blueprint]]"
-  - "[[01_Academy-Blueprint]]"
+  - "[01_Academy-Blueprint](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Academy-Blueprint.md)"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
   - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"

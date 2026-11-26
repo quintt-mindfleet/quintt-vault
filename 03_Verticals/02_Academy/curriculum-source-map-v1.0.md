@@ -9,8 +9,8 @@ classification: Hybrid IP
 vault_path: Quintuple-KB/03_Verticals/02_Academy/curriculum-source-map-v1.0.md
 tags: [academy-platform, curriculum, source-map, lesson-index, legacy-academy, reference]
 related:
-  - "[[WS-T1-DT-00_Master-Programme-Architecture]]"
-  - "[[WS-T2-DT-00_Master-Programme-Architecture]]"
+  - "[WS-T1-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md)"
+  - "[WS-T2-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md)"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
 base_sha: ed83f683f541b9cf7a4f23b5bfd50c2cf2247670
 ---
@@ -20,6 +20,8 @@ base_sha: ed83f683f541b9cf7a4f23b5bfd50c2cf2247670
 > Where this document and those disagree, **the function documents win for what we do next, and this document remains authoritative for what the product is.** The join is maintained in [[Vertical-Core-Docs-Linkage-Registry-v1.0]], which records every divergence explicitly rather than editing this document's frozen decisions.
 
 # Curriculum Source Map v1.0
+
+**Archive removal notice:** At the Founder’s direction the AG legacy holding files were removed after the quality check. Any `Archive/Legacy-Reference/` paths or prior relocation instructions below are historical, not live file locations; prior versions can be inspected in Git at commit `4e786558b5e1d29dffc6678eef5246649f8d1349`. Removal does not by itself settle any separate cross-vertical doctrine or operational decision.
 
 > **Physical relocation note (2026-11-23):** Existing AG legacy source files moved to `Archive/Legacy-Reference/` within the programme folder. Existing file paths below were updated where their target was moved; missing or historical references were not invented or repaired. This map remains a draft legacy reference, not an ingestion instruction or approval of content. See [[ag-programme-source-and-review-register-v1.0]] for the crosswalk and unresolved dependencies.
 

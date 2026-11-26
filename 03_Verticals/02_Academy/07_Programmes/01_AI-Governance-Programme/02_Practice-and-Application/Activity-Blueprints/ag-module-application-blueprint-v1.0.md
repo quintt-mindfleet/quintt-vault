@@ -1,7 +1,7 @@
 ---
 title: "AG Module Application Blueprint"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -16,10 +16,12 @@ related:
   - "[[ag-m03-module-overview-v1.0]]"
   - "[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/02_Practice-and-Application/Activity-Blueprints/ag-module-application-blueprint-v1.0.md"
-tags: [academy, ai-governance, practice-and-application, activity-blueprint, draft]
+tags: [academy, ai-governance, practice-and-application, activity-blueprint, locked]
 ---
 
 # AG Module Application Blueprint
+
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
 
 ## Purpose and placement
 
@@ -63,7 +65,7 @@ A draft output is a short risk note and priority rationale; it is practice, not 
 | Learner proposes a different relevant risk. | Examine the reasoning, not force one match. | Ask how it relates to the stated workflow and what facts are missing. |
 | Learner cannot compare priorities. | Support uncertainty. | Explore which additional evidence or escalation might help rather than invent a score. |
 
-**Illustrative Context Packs — fictional and unapproved for reuse:**
+**Illustrative fictional Context Packs — approved illustrations within this blueprint:**
 
 - **General:** a tool suggests work order; a staff member decides; source data and exception handling are unspecified.
 - **Retail distribution:** use the delivery scenario above, without assuming a missed delivery or deployed control.
@@ -81,7 +83,7 @@ The context changes the case, not the objective of linking relevant risks to cau
 
 **AG Activity Personalisation Formula = Activity Definition + Teaching Response Patterns + Context Pack.** These are logical content components, not a database model, frontend specification or implementation contract. One Activity Definition may have several response patterns and several reviewed context packs; a pack may be reused where its fit is explicitly reviewed. The tutor selects a suitable teaching approach in context using the full approved [[academy-tutor-architecture-v1.0]]; patterns are guidance, not a fixed script, an exhaustive answer classifier or a restriction to examples. If a response does not match a pattern, the tutor should reason within approved teaching and safety boundaries, acknowledge uncertainty and not invent facts.
 
-The shared AG objective and guided programme order remain constant across contexts. Context changes examples and application, not the required capability or a learner's path. If no suitable reviewed context exists, use an approved general fictional context; do not invent a person's job, organisation, expertise, legal requirements or industry facts. The illustrative examples below are **drafts for Founder review**, not approved reusable context packs or proof of deployed tutor behaviour. Onboarding and the collection, storage and selection of learner context are deliberately deferred until AG and FDE content and dependent activities are considered together.
+The shared AG objective and guided programme order remain constant across contexts. Context changes examples and application, not the required capability or a learner's path. If no suitable reviewed context exists, use an approved general fictional context; do not invent a person's job, organisation, expertise, legal requirements or industry facts. The illustrative examples are Founder-approved within this blueprint; broader reuse requires a fit review and they are not proof of deployed tutor behaviour. Onboarding and the collection, storage and selection of learner context are deliberately deferred until AG and FDE content and dependent activities are considered together.
 
 Activities in this blueprint are formative: no pass score, progression gate, assessment standard or certification is established. A future formal assessment needs prior disclosure, defined standards, an explicitly assigned Quintuple-approved human assessor and appropriate feedback and challenge/reassessment. Ordinary private tutor support is distinct from faculty-reviewed Tutor-led Learning Sessions. Do not request real personal, student, customer or employer-confidential data; sponsor access to raw answers, private chats and faculty notes is not automatic. Author learner-facing activity material separately from internal guidance and protected future assessment content; file placement alone is not access control.
 
@@ -98,3 +100,4 @@ Check instructional accuracy, fit for students and professionals, meaningful fee
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial AG-specific activity blueprint for Founder review; no implementation or assessment decisions. |
+| v1.0 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

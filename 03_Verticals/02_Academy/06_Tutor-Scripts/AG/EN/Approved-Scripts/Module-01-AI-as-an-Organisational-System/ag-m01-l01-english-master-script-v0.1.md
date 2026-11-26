@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Approved-Scripts/Module-01-AI-as-an-Organisational-System/ag-m01-l01-english-master-script-v0.1.md"
-tags: [academy, tutor, english, master-script, draft]
+tags: [academy, tutor, english, master-script, locked]
 ---
 
 # AG M1 L1 — English Master Tutor Script (Pilot)

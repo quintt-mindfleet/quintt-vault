@@ -1,7 +1,7 @@
 ---
 title: "AG M08-S01 — English Master Script Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,14 @@ related:
   - "[[ag-m08-s01-english-master-script-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Script-Registers/Module-08-Applied-Project-and-Professional-Review/ag-m08-s01-english-master-script-register-v0.1.md"
-tags: [academy, tutor, english, internal-register, draft]
+tags: [academy, tutor, english, internal-register, locked]
 ---
 
 # AG M08-S01 — English Master Script Register
 
-**Internal draft.** Approved written lesson: [[ag-m08-s01-project-framing-v1.0]]. Spoken payloads: [[ag-m08-s01-english-master-script-v0.1]]. This register is not spoken text or part of the script-only handoff. The Founder approved the script content; this register remains an internal draft. Script approval does not authorise audio production. Module 8 remains formative; formal assessment, project and review requirements are not decided.
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
+**Founder-approved internal guidance.** Approved written lesson: [[ag-m08-s01-project-framing-v1.0]]. Spoken payloads: [[ag-m08-s01-english-master-script-v0.1]]. This register is not spoken text or part of the script-only handoff. The Founder approved both script content and this internal register. Script approval does not authorise audio production. Module 8 remains formative; formal assessment, project and review requirements are not decided.
 
 ## Core mapping
 
@@ -50,3 +52,4 @@ Branches extend, not replace, core teaching. Review each branch with its entry a
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core-to-lesson and optional branch mapping for Founder review. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the corresponding script; register and production review remain separate. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

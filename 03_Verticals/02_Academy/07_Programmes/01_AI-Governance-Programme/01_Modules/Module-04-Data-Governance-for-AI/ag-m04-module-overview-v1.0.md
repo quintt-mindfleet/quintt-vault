@@ -11,7 +11,7 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-programme-structure-and-learning-path-v1.0]]"
   - "[[ag-m03-module-overview-v1.0]]"
-  - "[[V3.1.1_Eight-Pillars-of-Data-Governance]]"
+  - "[V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md)"
   - "[[ag-m04-l01-data-foundations-v1.0]]"
   - "[[ag-m04-l02-data-quality-access-and-appropriate-use-v1.0]]"
   - "[[ag-m04-l03-privacy-and-data-responsibilities-v1.0]]"
@@ -43,7 +43,7 @@ The programme's **seven-hour planning estimate** remains unvalidated, as does th
 
 ## Existing Quintuple framework
 
-The legacy [[V3.1.1_Eight-Pillars-of-Data-Governance]] organises its framework around catalog/discovery, lineage/provenance, quality/validation, security/privacy, access/authorisation, metadata, lifecycle/retention, and compliance/audit. These lessons introduce these areas as useful **Quintuple-authored lenses**, not an external standard or proof of Quintuple's deployed capabilities. Review the full legacy framework, implementation claims, ownership, sources, rights and applicability before adopting it as a definitive redesigned framework. This draft does not amend or supersede locked decisions.
+The legacy [V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md) organises its framework around catalog/discovery, lineage/provenance, quality/validation, security/privacy, access/authorisation, metadata, lifecycle/retention, and compliance/audit. These lessons introduce these areas as useful **Quintuple-authored lenses**, not an external standard or proof of Quintuple's deployed capabilities. Review the full legacy framework, implementation claims, ownership, sources, rights and applicability before adopting it as a definitive redesigned framework. This draft does not amend or supersede locked decisions.
 
 ## Experience, privacy and review
 

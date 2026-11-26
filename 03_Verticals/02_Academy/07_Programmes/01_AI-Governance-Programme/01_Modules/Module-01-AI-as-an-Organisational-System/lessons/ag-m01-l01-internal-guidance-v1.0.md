@@ -1,7 +1,7 @@
 ---
 title: "AG M1 L1 — Internal Learning Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,14 @@ related:
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l01-internal-guidance-v1.0.md"
-tags: [academy, ai-governance, internal-guidance, draft]
+tags: [academy, ai-governance, internal-guidance, locked]
 ---
 
 # AG M1 L1 — Internal Learning Guidance
 
-**Internal draft.** This is not the learner's lesson, not a voice-generation script, not a formal assessment key and not authorisation for ingestion or publication. Its file location and metadata do not implement security or access control. Review [[ag-m01-l01-beyond-the-model-v1.0]] before use; no approved script or audio exists for this lesson.
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
+**Founder-approved internal guidance.** This is not the learner's lesson, not a voice-generation script, not a formal assessment key and not authorisation for ingestion or publication. Its file location and metadata do not implement security or access control. Review [[ag-m01-l01-beyond-the-model-v1.0]] before use; the English master script is approved; audio remains separately subject to production approval.
 
 ## Practice and understanding check: indicative feedback
 
@@ -41,3 +43,4 @@ The Harbour Dairy and college scenarios are fictional. Concepts are Quintuple-au
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Separated internal formative feedback, tutor boundaries and review notes from the expanded learner lesson. |
+| v1.0 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

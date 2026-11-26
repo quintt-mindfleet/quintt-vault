@@ -15,16 +15,16 @@ persona_routing:
   - ctopod
   - cmopod
 related:
-  - "[[01_Academy-Blueprint]]"
-  - "[[03_Three-Layer-Canon-Composition-v1.1]]"
-  - "[[04_SMART-Gatekeeping-Methodology]]"
+  - "[01_Academy-Blueprint](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Academy-Blueprint.md)"
+  - "[03_Three-Layer-Canon-Composition-v1.1](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/00_Foundation/03_Three-Layer-Canon-Composition-v1.1.md)"
+  - "[04_SMART-Gatekeeping-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/00_Foundation/04_SMART-Gatekeeping-Methodology.md)"
   - "[[MindFleet-Academy-Platform-Blueprint]]"
   - "[[Academy-Platform-Master-KB-v1.0]]"
   - "[[Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]]"
   - "[[Academy-Platform-Assessment-Engine-v1.0]]"
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
-  - "[[Chapter-Authoring-Standard-v1.2]]"
+  - "[Chapter-Authoring-Standard-v1.2](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Chapter-Authoring-Standard-v1.2.md)"
 vault_path: Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/FDE-Programme-Blueprint-v1.0.md
 tags: [vertical-kb, fde, programme-blueprint, curriculum, academy, semester-2, forward-deployed-engineer, draft]
 ---
@@ -223,7 +223,7 @@ order. Slugs are the filename stems.
 ### 3.1 Layer composition — deviation from AI Governance
 
 AI Governance is locked at 33% Layer A / 22% Layer B / 44% Layer C
-([[03_Three-Layer-Canon-Composition-v1.1]]). **FDE deviates, deliberately.**
+([03_Three-Layer-Canon-Composition-v1.1](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/00_Foundation/03_Three-Layer-Canon-Composition-v1.1.md)). **FDE deviates, deliberately.**
 
 | Layer | AI Governance | FDE target band | Rationale |
 |---|---|---|---|
@@ -570,7 +570,7 @@ sandbox and a rebuild of this section.
 
 ### 9.1 Inheritance
 
-FDE chapters inherit [[Chapter-Authoring-Standard-v1.2]] in full: frontmatter key set,
+FDE chapters inherit [Chapter-Authoring-Standard-v1.2](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Chapter-Authoring-Standard-v1.2.md) in full: frontmatter key set,
 related: block-list format, heading skeleton, chunk-boundary rules, citation
 convention, tutor anti-conflation rule.
 

@@ -1,7 +1,7 @@
 ---
 title: "AG Tutor Persona and Modular Script Proposal"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +14,16 @@ related:
   - "[[ag-m01-l01-english-master-script-register-v0.1]]"
   - "[[ag-m01-l01-beyond-the-model-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Tutor-Experience/ag-tutor-persona-and-modular-script-proposal-v0.1.md"
-tags: [academy, tutor, english, design-proposal, draft]
+tags: [academy, tutor, english, design-proposal, locked]
 ---
 
 # AG Tutor Persona and Modular Script Proposal
 
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
 ## Decision requested and status
 
-**Draft for Founder review.** Propose **Mitra** as the tutor's working name: short, approachable and associated with friendship in several Indian languages. Its linguistic nuance, pronunciation, inclusiveness, existing use, brand clearance and trademark availability have not been checked. It is not an approved name. Alternative directions to test with the Founder include **Tara** and **Veda**; the same clearance and cultural checks apply. The pilot script uses “your AI tutor” so changing the name does not force a script rewrite. An avatar's visual design, name, appearance and voice remain decisions for later review.
+**Founder-approved proposal document; the specific name and avatar remain separate decisions.** Propose **Mitra** as the tutor's working name: short, approachable and associated with friendship in several Indian languages. Its linguistic nuance, pronunciation, inclusiveness, existing use, brand clearance and trademark availability have not been checked. It is not an approved name. Alternative directions to test with the Founder include **Tara** and **Veda**; the same clearance and cultural checks apply. The pilot script uses “your AI tutor” so changing the name does not force a script rewrite. An avatar's visual design, name, appearance and voice remain decisions for later review.
 
 The intention is a consistent, approachable **AI tutor persona**, not a human impersonator or a claim that an avatar, memory or voice interaction has been implemented. This proposal applies the approved [[academy-tutor-architecture-v1.0]] and [[academy-lesson-and-tutor-delivery-decision-v1.0]]; it does not supersede them, restrict the tutor to examples, change sequence or authorise a new technical architecture.
 
@@ -67,3 +69,4 @@ We inspected the structure of three legacy AG English scripts in `06_Tutor-Scrip
 | v0.1 | 2026-11-23 | Initial persona, legacy-pattern review and modular script proposal for Founder review. |
 | v0.1 | 2026-11-23 | Recorded Founder direction for mandatory additional script types, a reusable cue and learner-optional branch playback. |
 | v0.1 | 2026-11-23 | Deferred common cue work until the AG and FDE scripts are complete; focus now on core and branch teaching scripts and their mapping. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

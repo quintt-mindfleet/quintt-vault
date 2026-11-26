@@ -1,7 +1,7 @@
 ---
 title: "AG Module 1 — AI as an Organisational System"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -16,14 +16,16 @@ related:
   - "[[ag-m01-l02-ai-in-organisational-workflows-v1.0]]"
   - "[[ag-m01-l03-understanding-an-ai-use-case-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/ag-m01-module-overview-v1.0.md"
-tags: [academy, ai-governance, module, draft]
+tags: [academy, ai-governance, module, locked]
 ---
 
 # AG Module 1 — AI as an Organisational System
 
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
 ## Purpose and status
 
-This draft is the overview for the first module of the redesigned AI Governance programme. The Founder has approved and locked its three written learner lessons; this overview and the separate internal guidance remain drafts. The module develops the learner's ability to see beyond an AI model or chatbot and map an AI-enabled use case, its people, data, decisions and boundaries. Content approval is not authorisation for learner delivery, tutor scripts, an implemented renderer or a certification specification. The internal vault and substrate are not exposed to learners.
+This approved overview describes the first module of the redesigned AI Governance programme. The Founder has approved and locked its three written learner lessons, this overview and the separate internal guidance. The module develops the learner's ability to see beyond an AI model or chatbot and map an AI-enabled use case, its people, data, decisions and boundaries. Content approval is not authorisation for learner delivery, tutor scripts, an implemented renderer or a certification specification. The internal vault and substrate are not exposed to learners.
 
 **Primary capability:** GC1 in [[ag-graduate-capability-map-v1.0]]. This module introduces accountability and risk vocabulary supporting GC2 and GC3, but does not claim to teach those capabilities fully. A common foundation serves students and working professionals; a fictional example or an appropriately approved, sanitised professional scenario may be used. No coding is required.
 
@@ -68,3 +70,4 @@ The Founder approved the three written lessons. Before delivery, check accessibi
 | v1.0 | 2026-11-23 | Recorded expanded learner content for Lesson 1, remaining redevelopment and unvalidated lesson timings. |
 | v1.0 | 2026-11-23 | Expanded Lessons 2 and 3, separated their internal guidance and retained timing as unvalidated. |
 | v1.0 | 2026-11-23 | Recorded Founder approval of the three written lessons; delivery and guidance remain subject to separate review. |
+| v1.0 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

@@ -18,7 +18,7 @@ tags:
   - indian-anchored
 related:
   - "[[00_Source-Research-Register]]"
-  - "[[V1.3.1_RBI-FREE-AI-Risk-Taxonomy-Canon]]"
+  - "[V1.3.1_RBI-FREE-AI-Risk-Taxonomy-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/03_Canon-Layer-B/V1.3.1_RBI-FREE-AI-Risk-Taxonomy-Canon.md)"
 ---
 
 # CC-006 — AI Risk Taxonomy and Risk Patterns in the Indian Financial-Sector Context
