@@ -18,13 +18,13 @@ tags: [academy, fde, assessment, feedback, reassessment, draft]
 
 # FDE Assessment — Feedback, Challenge and Reassessment
 
-**Draft for Founder review—not an approved learner policy or operational process.** This document proposes the learner-facing shape of feedback and fair next steps. It does not set attempt limits, fees, deadlines, a practical-evidence threshold or certificate rules. All standards and routes must be approved and disclosed before formal assessment.
+**Draft for Founder review—not an approved learner policy or operational process.** This document proposes the learner-facing shape of feedback and fair next steps. The Founder selected an actual-run evidence requirement; this draft does not set attempt limits, fees, deadlines, safe execution arrangements or final certificate rules. All standards and routes must be approved and disclosed before formal assessment.
 
 ## Proposed feedback
 
 An assigned Quintuple-approved human assessor would consider the submitted project and relevant recorded Professional Review against the disclosed FDE standard. Feedback should identify the outcome or deferral, strengths, evidence relied on, any material gap or procedural issue, and the proposed next step in clear language. An OpenCode audit or AI-generated summary may help the assessor navigate evidence but is not itself the result.
 
-**Illustrative feedback only:** “Your explanation distinguishes the fictional reviewer from the application. The submitted check log labels the unavailable-service test as planned rather than run. We cannot yet make a final decision because the applicable practical-evidence requirement has not been resolved.” This is an example of a policy deferral, not a real learner result or a decision that a run is required.
+**Illustrative feedback only:** “Your explanation distinguishes the fictional reviewer from the application. The submitted check log labels the unavailable-service test as planned rather than run; we cannot yet locate a reviewable record of any relevant actual run. We will use the approved clarification process before deciding what additional evidence is needed.” This is an illustration, not a real learner result or an automatic failure.
 
 ## Challenge
 
@@ -45,3 +45,4 @@ Meeting the finally approved standard and other programme requirements may lead 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted proposed learner-facing feedback, challenge and reassessment content for Founder review. |
+| v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |

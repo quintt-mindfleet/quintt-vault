@@ -26,15 +26,13 @@ tags: [academy, fde, assessment, standards, human-decision, draft]
 
 Assess the learner's demonstrated understanding, responsible use of tools and evidence-aware technical judgment—not eloquence, background, unaided code production or agreement with a preferred implementation. Consider the ZIP project and relevant Professional Review evidence together against a disclosed, versioned FDE standard. Different languages, industry contexts and defensible design decisions can meet the same capability.
 
-**Proposed non-numeric model:** both components must be available, sufficient evidence must be found across all eight FDE capability areas below, and no material gap may remain unresolved after fair consideration and any authorised clarification. A numerical advisory score from an OpenCode audit is a separate, undecided option; this draft does not authorise one or make it decisive. Founder approval, calibration and disclosure are required before any model is used.
+**Proposed non-numeric model:** both components must be available, sufficient evidence must be found across all eight FDE capability areas below, and no material gap may remain unresolved after fair consideration and any authorised clarification. The Founder selected separate 0–4 advisory OpenCode ratings for applicable technical areas with evidence and unable-to-assess. The draft [[fde-opencode-advisory-audit-scale-v0.1|anchors]] require calibration; no average, automated pass or certificate follows. Founder approval, calibration and disclosure are required before any model is used.
 
 A **material gap** is a consequential omission, persistent unsupported assertion or reasoning flaw in an essential capability that prevents the assigned assessor from establishing sufficient understanding under the approved standard, after considering relevant project and review evidence, context, accommodations and any authorised clarification. A typo, beginner's unfamiliar term, disclosed uncertainty, agent use, a disability, a correctable initial mistake or an unrun check honestly marked as such is not by itself a material gap. A polished answer, a valid citation ID, an AI score or repository/ZIP existence is not by itself sufficient evidence. The assessor must cite evidence and reasoning, not personal preference.
 
-## 2. Practical evidence decision — a necessary unresolved gate
+## 2. Practical evidence — Founder direction
 
-The Founder directed a project/evidence walkthrough, with no initial requirement for a live demonstration. **Still open:** whether certification must include at least one reviewable actual run/test record, or can accept a properly disclosed design-and-walkthrough evidence route. A real test record and a live demonstration are different things. Until that decision, the standard cannot be finalised or used for a certification outcome: neither reject solely because no run is shown nor deem design-only work sufficient. The eventual certificate claim must match the evidence route, and any actual-run requirement needs an accessible safe method and advance disclosure.
-
-An observed mock can establish only what happened in that mock under the stated conditions. It does not establish real model quality, production authentication, security compliance, deployment, customer adoption or commercial value. An unrun prediction is not an observed result; a document or agent claim alone cannot make it one.
+The Founder requires at least one reviewable record of a relevant actual application run or test for certification, without an initial live demonstration. The proposed record identifies the snapshot/version, fictional input, method or command actually used, expected result, observed output and limitations. An executed mock is a real mock run, not proof of a real model, enterprise system or production performance. A failed test is evidence that a run occurred but may reveal a material gap; it is not an automatic pass or fail. An agent assertion or predicted result is not evidence of an actual run. The method, verification, accessibility and safe arrangements require approval and disclosure. If execution is unavailable because a safeguard or accommodation is missing, use the approved deferral route, not an automatic learner failure.
 
 ## 3. Candidate FDE capability standard
 
@@ -43,7 +41,7 @@ The rows are a **proposed, learner-disclosable** standard mapped to the approved
 | Capability | Candidate sufficient evidence across both components | Illustrative material gap if unresolved |
 |---|---|---|
 | **FC1 — Problem and boundaries** | Explain the fictional user, problem, intended outcome, human decision and at least one relevant excluded action; distinguish key case facts, assumptions and unknowns. | Treats a prohibited action or invented company authority as established and cannot recognise the boundary. |
-| **FC2 — Technical foundations** | Trace a representative fictional record through the submitted code or clearly identified design; explain its contract, invalid input handling and relevant technology choice. The required level of observed execution is subject to §2. | Cannot explain the core flow or identify where the stated validation should occur, even after a fair clarification. |
+| **FC2 — Technical foundations** | Trace a representative fictional record through the submitted code or clearly identified design; explain its contract, invalid input handling and relevant technology choice. A reviewable relevant actual run/test is required as described in §2; the assessed flow may still include clearly labelled designs or mocks. | Cannot explain the core flow or identify where the stated validation should occur, even after a fair clarification. |
 | **FC3 — Coding-agent work** | Explain relevant assistance and describe how they inspected, understood, changed or checked a meaningful suggestion; acknowledge limits and remain responsible for the submission. | Cannot explain a consequential agent-produced change or continues to assert an agent's unverified claim as observed evidence. |
 | **FC4 — Applied AI** | Describe a bounded task or mock, supplied source/version, one supported claim and a suitable no-evidence response; distinguish factual support from a citation's appearance. | Persists in inventing an unsupported policy or cannot distinguish a mock from actual model behaviour. |
 | **FC5 — Integration and authority** | Explain the proposed or simulated data flow, mock contract, read boundary, role assumptions and relevant failure; identify what actual authentication would need beyond a mock role. | Treats a simulated role or known ID as real authentication, or a read as authorisation for a prohibited write. |
@@ -51,7 +49,7 @@ The rows are a **proposed, learner-disclosable** standard mapped to the approved
 | **FC7 — Value and adoption** | Explain the fictional stakeholder, proposed value, meaningful cost or risk, assumptions and evidence needed for a next decision. | Presents invented savings, revenue, price, legal compliance or a real sale as verified and cannot recognise the missing evidence. |
 | **FC8 — Communication and reflection** | Provide an intelligible route through the submission, explain important decisions and limits, engage with a relevant changed fact and identify an appropriate next step. | Cannot locate or explain a significant decision or engage with a relevant change after a fair clarification. |
 
-The words “code or design” describe candidate evidence; they do not resolve the open practical-evidence decision or imply design-only certification has been approved. Indicators must be tested with beginning learners and all industries. A source is reviewed for actual support, not only the presence of an ID. An excluded action differs by scenario; use the learner's approved fictional case.
+The words “code or design” describe candidate evidence in that area; wholly unexecuted design alone does not satisfy the Founder’s actual-run evidence requirement. Indicators must be tested with beginning learners and all industries. A source is reviewed for actual support, not only the presence of an ID. An excluded action differs by scenario; use the learner's approved fictional case.
 
 ## 4. Calibration examples
 
@@ -85,10 +83,11 @@ Certificate wording, issuer, identifiers, verified identity, delivery, correctio
 
 ## 8. Before formal use
 
-Founder approval of the assessment and final standard; decision on actual execution evidence; case, changed-fact and cross-industry fairness validation; disclosed assistance and access rules; approved assessor qualification; privacy, ZIP handling, OpenCode/provider and recording safeguards; accessibility and support; human capacity; feedback/challenge procedures; certificate controls; architecture reconciliation; and explicit learner-release approval remain necessary. No assessment, external processing, implementation, live use or certificate is authorised by this draft.
+Founder approval of the assessment and final standard; accessible and safe arrangements for the selected actual-run evidence; case, changed-fact and cross-industry fairness validation; disclosed assistance and access rules; approved assessor qualification; privacy, ZIP handling, OpenCode/provider and recording safeguards; accessibility and support; human capacity; feedback/challenge procedures; certificate controls; architecture reconciliation; and explicit learner-release approval remain necessary. No assessment, external processing, implementation, live use or certificate is authorised by this draft.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted FDE-specific candidate standards, human outcome, feedback and certification boundaries for Founder review. |
+| v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |

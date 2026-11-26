@@ -24,11 +24,11 @@ tags: [academy, fde, assessment, professional-review, learner-brief, draft]
 
 After presenting your continuing fictional Applied Project, you would take part in an **asynchronous text conversation** with an AI reviewer about that work. The conversation would be recorded as assessment evidence. An explicitly assigned, Quintuple-approved human FDE assessor would independently review your project and relevant conversation evidence and make the assessment decision. You and the human assessor would not need to meet at the same time for the initial review.
 
-This is a formal assessment conversation, not your ordinary private tutor chat. A live application demonstration is not an initial requirement. A ZIP-based project walkthrough and your explanations are the intended approach; whether certification requires evidence of at least one actual run or test remains an open decision. A proposed design, a simulation and an actual execution result are not the same thing.
+This is a formal assessment conversation, not your ordinary private tutor chat. A live application demonstration is not an initial requirement. A ZIP-based project walkthrough and your explanations are the intended approach; certification requires a reviewable record of at least one relevant actual application run or test, under the Founder’s direction. A proposed design, a simulation and an actual execution result are not the same thing.
 
 ## Before any review begins
 
-You must receive the finally approved project brief and FDE standards, applicable scenario/version, assistance rules, details of the recorded AI conversation, what material the reviewer can access, the human assessor's role, privacy and processing notice, accessibility and interruption arrangements, and routes for feedback, challenge and reassessment. Rules on timing, breaks, identity verification and any later execution-evidence requirement remain to be decided and disclosed. If the formal conditions and safe access are not ready, the interaction must not be treated as an approved formal review.
+You must receive the finally approved project brief and FDE standards, applicable scenario/version, assistance rules, details of the recorded AI conversation, what material the reviewer can access, the human assessor's role, privacy and processing notice, accessibility and interruption arrangements, and routes for feedback, challenge and reassessment. Rules on timing, breaks, identity verification and the safe, accessible method for supplying actual-run evidence remain to be decided and disclosed. If the formal conditions and safe access are not ready, the interaction must not be treated as an approved formal review.
 
 ## What you would be asked to explain
 
@@ -60,3 +60,4 @@ If a question is inaccessible, factually wrong or interrupted, say what happened
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted learner-facing FDE Professional Review instructions for Founder review. |
+| v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
