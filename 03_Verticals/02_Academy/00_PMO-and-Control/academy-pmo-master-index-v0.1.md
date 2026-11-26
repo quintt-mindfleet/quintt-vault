@@ -1,0 +1,146 @@
+---
+title: "Academy PMO and Master Index"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+persona_routing: [masterpod, pmopod, ctopod]
+related:
+  - "[[academy-executive-pmo-dashboard-v0.1]]"
+  - "[[academy-pmo-operating-guide-v0.1]]"
+  - "[[academy-authorization-architecture-v1.0]]"
+  - "[[academy-programme-and-content-architecture-v1.0]]"
+  - "[[academy-tutor-scripts-index-v0.1]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-pmo-master-index-v0.1.md"
+tags: [academy, pmo, master-index, development-readiness, draft]
+---
+
+# Academy PMO and Master Index
+
+> **Hybrid working baseline · Draft for Founder review · Snapshot 2026-11-23**
+> A single navigation and authoring-control surface combining a document master register with a KPI-led executive dashboard. The Founder has declared the PMO setup completed. This index is a proposed enhancement, not a claim that the entire development plan, folder structure or readiness gate has been approved.
+
+## 1. Charter and scope boundary
+
+**Purpose:** guide Academy from completed programme authoring through a controlled, development-ready design, and later an authorised local build. The Academy vertical is intended to establish a reusable structural baseline for future verticals after it is agreed and proven.
+
+**Current work:** improve PMO documentation, agree Academy's folder structure and choose the next authorised authoring unit. Workstream and document entries below are a **proposed inventory**, not permission to author every item, change product systems or move files.
+
+**Product boundary:** Academy is distinct from Campus. Future Campus may reuse suitable Academy learning and faculty capabilities; the exact boundary and interface remain open. Campus redesign and its other personas are outside the current work.
+
+**Protected foundation:** approved AG and FDE programme content, English master tutor scripts and existing locked Academy architecture are not legacy to be discarded. Other Academy material is historical or legacy to assess individually; do not silently adopt, delete or supersede it. Edu OS and Distributor OS are legacy references for structure/presentation only, not sources of Academy product requirements. The old Academy launch tracker is a historical layout reference, not the active scope or a source of current KPI values.
+
+**Local-only development direction:** future changes to infra, API, tutor, platform and frontend repositories are to be developed and tested locally. Do not push product code remotely or deploy before local tests and applicable prerequisites are cleared; specific development and release actions require appropriate authorisation. This does not prevent publishing authorised vault documentation.
+
+**Fresh database direction:** design a new local PostgreSQL database later, rather than assume old curriculum data transfers. Reuse of the existing Cognito user pool and relevant entitlements is intended but the source of each record, user/enrolment mapping and future production replacement require assessment. No database creation, reset, inspection or cutover is authorised by this index.
+
+## 2. How this PMO works
+
+| Layer | Purpose | Authority / update rule |
+|---|---|---|
+| [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual KPI, stages, blockers, gates and decisions for Founder review | Snapshot; date it and manually reconcile it. It is not linked live to Excel. |
+| This master index | Navigate authoritative sources, proposed document inventory and authoring dependencies | A proposed register item does not create or approve a document. Frontmatter on existing documents governs their actual status. |
+| [[academy-pmo-control-workbook-v0.1.xlsx|PMO workbook]] | Detailed task, risk, issue, decision, governance, gate, sprint and cost records | Manual detailed tracking. Workbook and Markdown can drift; reconcile on each PMO update. |
+| Approved vault documents | Substantive product decisions and approved content | Their approval and amendment rules govern. PMO summaries do not override them. |
+
+**Status meanings:** `Proposed` = inventory idea, not authorised; `Not started` = agreed work has not begun; `In progress` = authorised and active; `In review` = awaiting decision; `Locked` = existing document's frontmatter says locked; `Completed` = stated, evidenced completion for the named scope; `Deferred` = deliberately later; `Blocked` = named dependency prevents action. Proposed register entries below are not frontmatter statuses. A document's frontmatter `draft`, `living` or `locked` is authoritative for that document.
+
+**Signal rules:** green/accepted requires a defined criterion, evidence and authorised acceptance; amber means active work or evidence awaiting validation; red means a material blocker or failed mandatory gate; grey means deferred/not yet measurable. Unknown evidence is not green. Dates and ownership are assigned only when agreed. A document count or task percentage is not a substitute for release readiness.
+
+## 3. Approved source baseline
+
+The seven linked documents below have `status: locked`. Their existence does **not** mean every subsequent implementation issue or conflict is resolved. Review changes through ADRs and the applicable controlled amendment process.
+
+| ID | Approved Academy foundation | Use in redesign |
+|---|---|---|
+| A01 | [[academy-authorization-architecture-v1.0|Authorization Architecture]] | Roles, permissions and account boundaries. |
+| A02 | [[academy-learning-experience-architecture-v1.0|Learning Experience Architecture]] | Governed learning experience. |
+| A03 | [[academy-tutor-architecture-v1.0|Tutor Architecture]] | Tutor boundaries and behaviour. |
+| A04 | [[academy-programme-and-content-architecture-v1.0|Programme and Content Architecture]] | Programme/content structure and governance. |
+| A05 | [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture]] | Assessment and certification boundaries; reconcile programme-level decisions before design. |
+| A06 | [[academy-lesson-experience-and-content-blueprint-v1.0|Lesson Experience and Content Blueprint]] | Lesson experience and content model. |
+| A07 | [[academy-lesson-and-tutor-delivery-decision-v1.0|Lesson and Tutor Delivery Decision]] | Delivery decisions and dependencies. |
+| A08 | [[ag-programme-structure-and-learning-path-v1.0|AG programme structure]] and [[fde-programme-structure-and-learning-path-v0.1|FDE programme structure]] | Approved programme foundations; inspect underlying documents for detailed status. |
+| A09 | [[academy-tutor-scripts-index-v0.1|Tutor scripts index]] and [[academy-audio-filename-dictionary-v0.1|audio filename dictionary]] | English master inventory and planned filenames; not produced audio. |
+
+## 4. Proposed documentation structure
+
+These are **logical areas, not approved folder names or a migration instruction**. Current physical locations remain unchanged, including `06_Tutor-Scripts`, `07_Programmes` and `01_Architecture`. The new PMO folder is provisional pending structure approval.
+
+| Area | Purpose / completion expectation | Dependency |
+|---|---|---|
+| PMO and control | Register, scope control, milestones, risks, decisions, gates and reporting. | Ongoing; maintained throughout. |
+| Vision and scope | Product identity, users, boundaries, release scope and glossary. | Agreed structure and Founder direction. |
+| Product and experience | Learner, organisation and Quintuple faculty/assessor journeys and behaviours. | Vision and applicable approvals. |
+| Governance and compliance | Authority, ethical, privacy, security and assessment controls and evidence. | Starts with scope; legal/security review where applicable. |
+| Architecture and ADRs | Coherent system design; traceable significant decisions and amendments. | Reconcile existing locked foundations and programme decisions. |
+| Specifications | Domain requirements, exceptions, dependencies and acceptance criteria. | Product flows, governance and applicable architecture. |
+| Data model and contracts | Entities, access boundaries, lifecycle and interfaces, including local fresh-database design. | Approved domain rules and unresolved decisions. |
+| Engineering and build | Component guides, local setup, test and development sequencing. | Sufficient approved specs, data and contracts. |
+| Operations and release | Operational readiness, continuity, evidence, rollback, support and release gates. | Design and later verified tests; deployment separately authorised. |
+| Commercial | Cost evidence, pricing and commercial model when sufficiently informed. | Early assumptions may be recorded; commitments deferred pending development/cost evidence. |
+| Programmes and tutor scripts | Approved English programme and script content. | Preserve current content and links. |
+
+## 5. Master authoring and readiness register
+
+This is an initial inventory for review, not a complete or approved task list. No planned document has been created merely because it appears here. Owners and dates are TBD unless explicitly agreed. Links are provided only for existing documents.
+
+| ID | Deliverable / outcome | Area | Stage | Dependency / next step |
+|---|---|---|---|---|
+| P01 | PMO workbook, guide and dashboard | PMO | Completed setup per Founder; MD enhancement in review | [[academy-pmo-operating-guide-v0.1|Operating guide]] and [[academy-executive-pmo-dashboard-v0.1|dashboard]]. |
+| P02 | Academy folder structure and controlled relocation plan | PMO | Proposed | Agree purposes and paths before moves. |
+| V01 | Product definition, vision and Campus boundary | Vision | Proposed | P02; agree next work unit. |
+| V02 | Scope, exclusions, first-release boundary and glossary | Vision | Proposed | V01; do not infer final scope. |
+| X01 | Learner, organisation, faculty and assessor journeys | Experience | Proposed | V02; preserve approved human authority and account boundaries. |
+| G01 | Governance, ethics, privacy, security and compliance requirements | Governance | Proposed | V02; develop alongside architecture and specifications. |
+| A10 | Architecture reconciliation and conflict register | Architecture | Proposed | A01–A09, V02 and programme-level decisions. |
+| A11 | System and component architecture | Architecture | Proposed | A10; preserve locked architecture until amended properly. |
+| A12 | Decision and ADR registry | ADR | Proposed | Record material decisions and link any approved amendments. |
+| S01 | Learning, tutor and content specifications | Specs | Proposed | X01, G01, A10; use approved programme sources. |
+| S02 | Identity, B2C/B2B access, entitlements and enrolment specifications | Specs | Proposed | X01, G01, A10; retain separate account boundaries. |
+| S03 | Assessment, evidence, faculty and certification specifications | Specs | Proposed | Approved programme assessment and faculty content; A10. |
+| S04 | Remaining scope-specific capability specifications | Specs | Proposed | V02; inventory only after scope is agreed. |
+| D01 | Fresh local data model and content mapping | Data | Proposed | S01–S03; local PostgreSQL direction, exact topology open. |
+| D02 | User/enrolment retention and production cutover plan | Data / operations | Deferred | Authorised assessment of source systems, retention obligations and paid-user continuity. |
+| C01 | Interface, API and service contract registry | Contracts | Proposed | Specifications, architecture and data model. |
+| B01 | Local build guides for infra, API, tutor, platform and frontend | Engineering | Proposed | Approved scoped design and local prerequisites. |
+| B02 | Test strategy, traceability and acceptance evidence | Engineering | Proposed | Requirements, governance and contracts. |
+| O01 | Operational, backup/restore and rollback readiness | Operations | Proposed | Approved design and separately authorised execution. |
+| O02 | Learner release and assessment readiness | Operations | Proposed | Accepted implementation, operational and governance gates. |
+| M01 | Cost baseline and commercial model | Commercial | Deferred | Evidence from development and operational design; no pricing invented. |
+
+## 6. Dependency sequence and development-ready gate
+
+**Recommended order:** (1) agree structure → (2) vision and scope → (3) experiences and governance constraints → (4) reconcile approved architecture and decide ADRs → (5) specifications → (6) data and contracts → (7) local build and test guides → (8) local implementation after separate approval → (9) release evidence and commercial decisions when informed. This is dependency-led: revisit an earlier decision when later design reveals a conflict; do not treat the folder order as a rigid waterfall. PMO and governance run throughout.
+
+**Proposed design-ready exit:** Founder accepts the selected scope, reconciled architectures and necessary ADRs; required specifications describe behaviour and acceptance criteria; data and contracts cover that scope; governance, security and ethical obligations are traced to controls and evidence; local build/test instructions and owners are sufficiently defined; blocking decisions and risks are resolved or explicitly accepted. The final gate criteria remain for Founder approval. Passing a design gate does not itself authorise a product push, deployment or learner release.
+
+## 7. Decisions, risks and drift
+
+| ID | Type | Current position / impact | Next action |
+|---|---|---|---|
+| D-001 | Decision | Final Academy folder structure not agreed. | Founder to decide structure before any move. |
+| D-002 | Decision | Retention of existing users, entitlements and enrolments remains deferred; Founder identified three paid AG users. | Assess sources and obligations later under authorised scope. |
+| D-003 | Decision | Fresh local database selected as direction; exact topology and safe production replacement remain undesigned. | Resolve during data/architecture work; no reset now. |
+| R-001 | Risk | Reusing legacy design or silently changing locked architecture may create conflicting authority. | Reconcile case by case; ADR plus approved amendment where needed. |
+| R-002 | Risk | Workbook and manual Markdown snapshots can diverge. | Update both deliberately and record snapshot date. |
+| R-003 | Risk | A fresh model or mistaken identity mapping could compromise paid-user continuity or required historical records. | Inventory and verify records; test backup/restore and rollback before any cutover. |
+
+These are initial executive items, not a complete risk assessment; detailed records belong in the workbook. Reconcile IDs and fields when adding or editing workbook records. A risk without a rating is **unassessed**, not low.
+
+**Drift protocol:** identify the conflicting statements and their sources; record impact, owner and proposed resolution; consult the Founder for material scope or approval changes; amend the appropriate authority under its governance; then update workbook, index and dashboard together. Never change approved architecture merely by changing a PMO status.
+
+## 8. Maintenance and next action
+
+At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
+
+**Immediate decision:** review the proposed structure and choose the first authoring unit. Do not move programme or script folders, alter old architecture, create infrastructure or begin development as an incidental effect of approving this PMO format.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created proposed hybrid Academy master index, baseline inventory, sequence, source authority, risks and readiness controls. |

@@ -9,6 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[academy-executive-pmo-dashboard-v0.1]]"
+  - "[[academy-pmo-master-index-v0.1]]"
   - "[[academy-authorization-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-pmo-operating-guide-v0.1.md"
 tags: [academy, pmo, operating-guide, draft]
@@ -18,7 +19,7 @@ tags: [academy, pmo, operating-guide, draft]
 
 ## Purpose and authority
 
-[[academy-pmo-control-workbook-v0.1.xlsx|Open the PMO workbook]] for the detailed registers. [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] is a separately maintained Markdown snapshot. This is a draft Academy-specific starting point and a candidate baseline for other verticals only after review and use. This provisional PMO folder does not decide the final Academy structure or authorise a bulk move.
+[[academy-pmo-control-workbook-v0.1.xlsx|Open the PMO workbook]] for the detailed registers. [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] is a separately maintained Markdown snapshot. The Founder considers the PMO setup completed. The enhanced [[academy-pmo-master-index-v0.1|master index]] and dashboard are a draft Academy-specific hybrid baseline for review and a candidate for other verticals only after review and use. This provisional PMO folder does not decide the final Academy structure or authorise a bulk move.
 
 Workbook entries track status; they cannot approve architecture, bypass Founder decisions or constitute legal, security or compliance verification. Existing Academy locked documents remain authoritative. Capture significant technical changes in an ADR; seek appropriate approval and amend affected locked documents through the applicable process rather than silently overriding them.
 
@@ -27,7 +28,7 @@ Workbook entries track status; they cannot approve architecture, bypass Founder 
 1. Use a unique ID in column A for each record; a blank ID is not counted on the Excel dashboard. Use the exact status dropdown values.
 2. Record a named owner, evidence, dates and next action when known. Do not invent dates, RAG ratings, owners or approvals. Completion means accepted against that item's criteria, not operational release.
 3. Keep scope requests, decisions, risks, issues, dependencies, governance controls, gates, backlog, capacity, quality and costs in their respective registers. Use IDs to connect them to master-plan work.
-4. Review and update the Markdown executive snapshot manually. Include its update date; it does not read Excel. Never duplicate learner records, payment details, credentials, tokens or secrets here.
+4. Review the master index and update the Markdown executive snapshot manually, reconciling them with workbook records and approved evidence. Include its update date; it does not read Excel. Never duplicate learner records, payment details, credentials, tokens or secrets here.
 5. In Excel, open the workbook and allow recalculation. The dashboard uses formulas over rows 2–1001 only. Before using row 1002 or later, extend formulas, filters and validations and verify them. Do not interpret an empty register as a verified absence of risk.
 6. Changes to workbooks are binary in Git; coordinate edits to avoid overwriting each other. Check the workbook and the Markdown snapshot before committing a PMO update.
 
@@ -42,3 +43,4 @@ The workbook is an initial operational template, not a finished schedule, comple
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created operating guidance for Academy's draft custom workbook and manual dashboard. |
+| v0.1 | 2026-11-23 | Added master-index reconciliation and clarified Founder completion of PMO setup versus review of the enhanced Markdown baseline. |
