@@ -1,7 +1,7 @@
 ---
 title: "FDE M02-U01-L02 — English Voice Script Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,7 +17,7 @@ tags: [academy, fde, tutor, english, draft]
 
 # FDE M02-U01-L02 — English Voice Script Register
 
-**Draft; not an audio-production authorisation.** Source [[fde-m02-u01-l02-examples-and-context-v0.1]]; script [[fde-m02-u01-l02-english-master-script-v0.1]]. Copy only the spoken words beneath the selected heading, not headings, frontmatter or this register. Prepared audio does not hear or respond.
+**Founder-approved script register; not an audio-production authorisation.** Source [[fde-m02-u01-l02-examples-and-context-v0.1]]; script [[fde-m02-u01-l02-english-master-script-v0.1]]. Copy only the spoken words beneath the selected heading, not headings, frontmatter or this register. Prepared audio does not hear or respond.
 
 | Core segment | Source lesson |
 |---|---|
@@ -43,3 +43,4 @@ Check technical accuracy, pronunciation, joins and completeness against the appr
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted from approved lesson for Founder review; audio, listening and learner release remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the FDE voice-script package; pronunciation and production review remain separate. |
