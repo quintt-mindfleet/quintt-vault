@@ -1,7 +1,7 @@
 ---
 title: "FDE Module 1 — Source and Lesson Review"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -18,10 +18,13 @@ related:
   - "[[F1.2.2_Async-and-Production-Hygiene]]"
   - "[[F1.2.3_Model-Internals-and-Selection]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-01-Foundations-and-Core-Engineering/fde-m01-source-and-lesson-review-v0.1.md"
-tags: [academy, fde, lesson-review, source-lineage, draft]
+tags: [academy, fde, lesson-review, source-lineage, locked]
 ---
 
 # FDE Module 1 — Source and Lesson Review
+
+**Founder-approved and locked F1 content.** The Founder reviewed and approved F1. Earlier references to draft review describe the pre-approval stage; technical/source checks, practice authoring, tutor scripts, audio and learner-release gates remain separate.
+
 
 **Draft review and migration record.** The Founder approved FDE's programme definition and requested AG-style organisation with minimal improvements, not blanket rewriting. The first pilot was accepted by the Founder; five additional lesson adaptations are now drafted. Source observations below are a bounded review, not an independent technical or legal audit.
 
@@ -54,3 +57,4 @@ The five remaining lessons and module overview are ready for Founder review. Bot
 |---|---|---|
 | v0.1 | 2026-11-23 | Recorded F1 source inspection, non-destructive organisation, first lesson adaptation and remaining work. |
 | v0.1 | 2026-11-23 | Added five draft lesson adaptations and flagged content condensation, remaining source review and unchanged original materials. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved F1; learner release and operational gates remain separate. |

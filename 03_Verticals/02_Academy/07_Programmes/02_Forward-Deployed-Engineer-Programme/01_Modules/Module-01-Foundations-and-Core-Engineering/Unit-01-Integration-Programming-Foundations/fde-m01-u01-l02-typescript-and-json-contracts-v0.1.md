@@ -1,7 +1,7 @@
 ---
 title: "FDE M1 U1 L2 — TypeScript and JSON Contracts"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,15 @@ related:
   - "[[fde-m01-source-and-lesson-review-v0.1]]"
   - "[[F1.1.2_TypeScript-and-JSON-Contracts]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-01-Foundations-and-Core-Engineering/Unit-01-Integration-Programming-Foundations/fde-m01-u01-l02-typescript-and-json-contracts-v0.1.md"
-tags: [academy, fde, foundations, learner-lesson, draft]
+tags: [academy, fde, foundations, learner-lesson, locked]
 ---
 
 # TypeScript and JSON Contracts
 
-**English master draft for Founder review.** Adapted from [[F1.1.2_TypeScript-and-JSON-Contracts|the existing lesson]]; source remains in place. Ordered steps are working content identities, not a final database or frontend schema. Duration requires validation. Prepared audio, the coding environment, external agents and learner release are not authorised or assumed.
+**Founder-approved and locked F1 content.** The Founder reviewed and approved F1. Earlier references to draft review describe the pre-approval stage; technical/source checks, practice authoring, tutor scripts, audio and learner-release gates remain separate.
+
+
+**Founder-approved English master.** Adapted from [[F1.1.2_TypeScript-and-JSON-Contracts|the existing lesson]]; source remains in place. Ordered steps are working content identities, not a final database or frontend schema. Duration requires validation. Prepared audio, the coding environment, external agents and learner release are not authorised or assumed.
 
 ## Step 01 — The record that changed shape | Opening
 
@@ -98,3 +101,4 @@ The original chapter and its cited technical sources are retained for attributio
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Adapted the existing technical lesson into explicit ordered steps for beginners and coding-agent-assisted learning; no implementation or learner release. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved F1; learner release and operational gates remain separate. |
