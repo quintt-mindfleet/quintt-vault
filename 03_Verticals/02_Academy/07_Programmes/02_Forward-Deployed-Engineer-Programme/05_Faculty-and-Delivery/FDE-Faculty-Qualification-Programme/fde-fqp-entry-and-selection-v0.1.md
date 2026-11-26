@@ -1,7 +1,7 @@
 ---
 title: "FDE FQP — Entry Questionnaire and Practical Pre-check"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -15,6 +15,9 @@ tags: [academy, faculty-development, fde, draft]
 ---
 
 # FDE FQP — Entry Questionnaire and Practical Pre-check
+
+> **Founder-approved FDE FQP authoring content (PR #412).** This approval covers the package as authored, including role pathways, lessons, practice, qualification content and the eight English script drafts. Earlier draft and review wording below is historical. PR #411 assessment content has since been approved as recorded in [[fde-assessment-and-certification-combined-review-v0.1]]; the unchanged Professional Review AI conversation guide remains draft. Stated operational, safety, access, provider, calibration, candidate and learner release gates remain open. Script normalization and audio listening require separate checks; no audio production or live use is authorised.
+
 
 **Draft selection content; not an open application or approved admissions policy.** The Founder selected an application and short practical pre-check, with Quintuple review. Relevant technical experience—not full FDE completion—is the entry premise. The 2–3-hour combined candidate effort is a planning target, not validated. Questions and reviewer rules require accessibility, fairness and privacy review before use.
 
@@ -57,3 +60,4 @@ An authorised Quintuple reviewer records evidence against these areas and choose
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #412 authoring content; outstanding delivery and release gates remain separate. |

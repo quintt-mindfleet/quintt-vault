@@ -1,7 +1,7 @@
 ---
 title: "FDE FQP — Fictional Practice Case Pack"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -15,6 +15,9 @@ tags: [academy, faculty-development, fde, draft]
 ---
 
 # FDE FQP — Fictional Practice Case Pack
+
+> **Founder-approved FDE FQP authoring content (PR #412).** This approval covers the package as authored, including role pathways, lessons, practice, qualification content and the eight English script drafts. Earlier draft and review wording below is historical. PR #411 assessment content has since been approved as recorded in [[fde-assessment-and-certification-combined-review-v0.1]]; the unchanged Professional Review AI conversation guide remains draft. Stated operational, safety, access, provider, calibration, candidate and learner release gates remain open. Script normalization and audio listening require separate checks; no audio production or live use is authorised.
+
 
 **Formative synthetic cases, not actual submissions or formal qualification tasks.** Use the same factual spine for both role pathways; do not treat invented file paths below as existing repository files. They represent fictional case exhibits provided here.
 
@@ -47,3 +50,4 @@ The mock service becomes unavailable and returns an error instead of a suggested
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #412 authoring content; outstanding delivery and release gates remain separate. |

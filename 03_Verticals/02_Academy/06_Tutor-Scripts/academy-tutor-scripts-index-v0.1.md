@@ -24,15 +24,15 @@ This is the central location for English master **voice scripts**. The Founder r
 |---|---|---|
 | AG English | `AG/EN/Approved-Scripts/Module-*/` | 25 Founder-approved scripts; audio not authorised. |
 | AG FQP English | `FQP/AG/EN/Approved-Scripts/Module-*/` | Eight scripts approved; audio not authorised. |
-| FDE English | `FDE/EN/Draft-Scripts/Module-*/` | One draft lesson script so far; 35 remain to be authored. |
-| FDE FQP English | `FQP/FDE/EN/Draft-Scripts/Module-*/` | Eight scripts are drafts; FQP content remains under review. |
+| FDE English | `FDE/EN/Draft-Scripts/Module-*/` | Six draft FDE lesson scripts so far; 30 remain to be authored. |
+| FDE FQP English | `FQP/FDE/EN/Approved-Scripts/Module-*/` | Eight scripts approved as PR #412 content; later initialism normalization and audio listening remain separate checks. |
 | Common cues | Deferred | Not yet authored or mapped; legacy scripts are not approved replacements. |
 
 Each script remains a separate English master, grouped by module. Protected AG script registers remain in `04_Tutor-and-Language/Script-Registers/`; the FQP map is also there. Keeping them outside this script folder helps separation but does not enforce security. See [[academy-audio-filename-dictionary-v0.1]] for proposed per-payload filenames and pending identifiers. English is the master; translations require separate review. Common greetings, closings and cue design and mapping remain deferred until AG and FDE scripts are complete.
 
 ## Current FDE voice work in progress
 
-The Founder directed one lesson file with separately headed spoken segments. [[fde-m01-u01-l01-english-master-script-v0.1|FDE M01 U01 L01]] is drafted, with its [[fde-m01-u01-l01-english-master-script-register-v0.1|internal register]]. The other 35 FDE lesson scripts are not yet authored. Eight FDE FQP scripts are drafts under `FQP/FDE/EN/Draft-Scripts/`; the written FQP is separately under Founder review. The shared AG-origin Tutor Experience documents have been relocated to `Tutor-Experience/` without changing their approved scope. None of these facts authorises audio production or learner release.
+The Founder directed one lesson file with separately headed spoken segments. All six Module 1 lesson scripts are drafted with internal registers. The 30 scripts for Modules 2–5 are not yet authored. Eight FDE FQP scripts were approved with PR #412 and are under `FQP/FDE/EN/Approved-Scripts/`; subsequent normalization and audio listening require separate checking. The shared AG-origin Tutor Experience documents have been relocated to `Tutor-Experience/` without changing their approved scope. None of these facts authorises audio production or learner release.
 
 ## Existing scripts
 
@@ -78,3 +78,5 @@ The Founder directed one lesson file with separately headed spoken segments. [[f
 | v0.1 | 2026-11-23 | Recorded approval of remaining AG scripts and FQP M01 L01, and indexed seven new FQP drafts. |
 | v0.1 | 2026-11-23 | Founder approved the AG and FQP scripts and this index or dictionary; production and release remain separate. |
 | v0.1 | 2026-11-23 | Recorded shared tutor-experience relocation and explicitly inventoried incomplete draft FDE and FDE FQP voice work. |
+| v0.1 | 2026-11-23 | Recorded FDE FQP content approval and organised the eight approved scripts separately from draft FDE lessons. |
+| v0.1 | 2026-11-23 | Added the other five Module 1 draft scripts; 30 FDE scripts remain. |
