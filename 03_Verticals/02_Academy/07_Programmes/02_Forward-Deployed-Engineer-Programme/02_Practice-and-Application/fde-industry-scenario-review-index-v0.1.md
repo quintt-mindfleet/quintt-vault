@@ -1,7 +1,7 @@
 ---
 title: "FDE Industry Scenarios — Combined Review Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -22,12 +22,14 @@ related:
   - "[[fde-public-and-community-services-project-scenario-v0.1]]"
   - "[[fde-general-business-project-scenario-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-industry-scenario-review-index-v0.1.md"
-tags: [academy, fde, practice, scenario-index, draft]
+tags: [academy, fde, practice, scenario-index, locked]
 ---
 
 # FDE Industry Scenarios — Combined Review Index
 
-**Draft for Founder review.** The Founder reviewed the Technology scenario and authorised drafting the remaining industry scenarios together. Review and authoring authorisation do not themselves establish separate approval of the original blueprint, Technology pack or the new packs for live use or formal assessment.
+**Founder-approved content and approval record.** The Founder reviewed and approved the scenarios. This covers the shared scenario and project blueprint, the Technology pack, the ten other industry packs and the general-business fallback linked below as the authored practice baseline. The pilot activity [[fde-f1-foundation-project-activity-pilot-v0.1]] is a separate draft and is not included in that approval.
+
+The linked documents retain their earlier draft metadata and historical review language; this index records the later Founder decision rather than silently rewriting that history. Approval does not establish live readiness, formal assessment suitability, equal workload or an operational environment. Technical accuracy, accessibility and cross-industry workload still require validation before release.
 
 ## Common design and first scenario
 
@@ -50,9 +52,9 @@ tags: [academy, fde, practice, scenario-index, draft]
 
 ## What is common and what needs review
 
-Each new pack has its own fictional organisation and problem, authority boundaries, five synthetic records, three guidance snippets and staged F1–F5 project handoffs. The shared F1–F5 capability spine makes a future comparison possible; it does **not** prove that the scenarios are equally difficult, equally accessible or equally suitable for formal assessment. All are variations of a request-review application; whether that commonality is sufficiently representative and engaging for each industry requires Founder review. Industry-specific differences and consequences must not be reduced to swapping nouns.
+Each new pack has its own fictional organisation and problem, authority boundaries, five synthetic records, three guidance snippets and staged F1–F5 project handoffs. The shared F1–F5 capability spine makes a future comparison possible; it does **not** prove that the scenarios are equally difficult, equally accessible or equally suitable for formal assessment. All are variations of a request-review application; the Founder has accepted the scenarios as authored; the commonality and its impact on engagement and effort still require practical validation before release. Industry-specific differences and consequences must not be reduced to swapping nouns.
 
-Check each pack's factual coherence and domain boundary, source-supported and unsupported test cases, staged changes, beginner workload and F5 value proposition. The packs contain fictional guidance, not real legal, professional or vendor advice. Protected formal assessment materials and learner-facing practice are not automatically separated by a file path. A real assessor would need explicitly approved standards, role and evidence access.
+Before release, check each pack's factual coherence and domain boundary, source-supported and unsupported test cases, staged changes, beginner workload and F5 value proposition. The packs contain fictional guidance, not real legal, professional or vendor advice. Protected formal assessment materials and learner-facing practice are not automatically separated by a file path. A real assessor would need explicitly approved standards, role and evidence access.
 
 The Founder intends the learner's selected onboarding industry to provide a default scenario, with freedom to choose the closest available scenario. Actual onboarding, selection and switching, mapping, privacy and implementation remain deferred. The packs do not authorise data collection, GitHub access, a coding agent, external processing, cloud services, live learners or assessment.
 
@@ -61,3 +63,4 @@ The Founder intends the learner's selected onboarding industry to provide a defa
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the Technology pilot, ten additional industry scenarios and one general-business fallback for combined Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the scenario baseline; release and assessment validation remain separate. |
