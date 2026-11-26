@@ -25,6 +25,8 @@ tags: [academy, fde, applied-ai, source-review, draft]
 
 # FDE Module 2 — Source and Lesson Review
 
+> **Subsequent Founder decision:** All nine F2 written lessons were approved as authored. The original source chapters have since been physically moved to `Archive/Legacy-Reference/01_Canon/`; their basename links continue to resolve. Earlier text below records pre-approval review observations and does not override lesson approval. See [[fde-legacy-archive-and-approval-record-v0.1]].
+
 **Draft source review.** The Founder asked to start F2 while F1 is under review and directed minimal improvement of existing teaching, not an automatic full rewrite. All nine existing lesson subjects now have source-linked English master adaptations. This is not a complete technical, rights or legal audit; the drafts are not yet approved.
 
 ## Current mapping

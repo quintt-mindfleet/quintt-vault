@@ -1,7 +1,7 @@
 ---
 title: "FDE M2 U1 L1 — Specifying the Task"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[fde-graduate-capability-map-v0.1]]"
   - "[[F2.1.1_Specifying-the-Task]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-02-Applied-AI-and-Agentic-Systems/Unit-01-Task-Specification-and-Promptcraft/fde-m02-u01-l01-specifying-the-task-v0.1.md"
-tags: [academy, fde, applied-ai, learner-lesson, draft]
+tags: [academy, fde, applied-ai, learner-lesson, locked]
 ---
 
 # Specifying the Task
 
-**English master draft for Founder review.** Adapted from [[F2.1.1_Specifying-the-Task|the existing F2 chapter]], retaining its teaching aim, technical concepts and formative lab method while making the learner-facing sequence explicit. Step labels are working authoring identities, not a final software schema. The example is fictional, not the yet-to-be-authored programme project. Duration and learner release remain unapproved.
+**Founder-reviewed and approved written lesson.** The Founder approved all FDE lessons as authored. This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment. The linked original source and its detailed labs are retained in the FDE archive; technical/source checks and other release gates remain separate.
 
 ## Step 01 — The model did what you said | Opening hook
 
@@ -77,10 +77,11 @@ Explain the difference between a prompt and the wider specification. What should
 
 ## Source and review notes
 
-The linked original and its citations remain available for provenance and technical comparison. Check technical accuracy, source currency, rights, accessibility, workload and the retained teaching depth before approval and release. This written lesson does not establish a tutor script, coding agent, sandbox, external data processing or audio. The separate progressive project, assessment and operational environment will be designed later.
+The linked original and its citations are retained in the legacy archive for provenance and comparison. Check technical accuracy, source currency, rights, accessibility and workload before learner release. This written lesson does not establish a tutor script, coding agent, sandbox, external data processing or audio. The separate progressive project, assessment and operational environment will be designed later.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial adaptation of existing F2 teaching into ordered written-lesson steps for Founder review. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved the written lesson as authored; source, practice, scripts and release gates remain separate. |

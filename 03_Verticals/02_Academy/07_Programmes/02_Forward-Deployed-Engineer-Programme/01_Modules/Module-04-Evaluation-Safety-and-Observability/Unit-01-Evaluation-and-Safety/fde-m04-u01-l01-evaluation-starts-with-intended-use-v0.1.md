@@ -1,7 +1,7 @@
 ---
 title: "FDE M4 U1 L1 — Evaluation Starts with Intended Use"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[F4.1.1_Evaluation-Starts-with-Intended-Use]]"
   - "[[fde-programme-structure-and-learning-path-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-04-Evaluation-Safety-and-Observability/Unit-01-Evaluation-and-Safety/fde-m04-u01-l01-evaluation-starts-with-intended-use-v0.1.md"
-tags: [academy, fde, learner-lesson, draft]
+tags: [academy, fde, learner-lesson, locked]
 ---
 
 # Evaluation Starts with Intended Use
 
-**English lesson draft for Founder review.** Adapted from [[F4.1.1_Evaluation-Starts-with-Intended-Use|the existing FDE chapter]]. Ordered steps identify learning content, not an approved software schema. This draft uses a fictional example and does not establish an implemented environment, coding agent, learner release or audio. The original contains additional technical detail and lab material; compare before approval.
+**Founder-reviewed and approved written lesson.** The Founder approved all FDE lessons as authored. This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment. The linked original source and its detailed labs are retained in the FDE archive; technical/source checks and other release gates remain separate.
 
 ## Step 01 — Why this matters | Learning purpose
 
@@ -51,10 +51,11 @@ Record one decision, the evidence that would support it and one limitation of th
 
 ## Source and release notes
 
-The original chapter and its cited sources remain in place for review and attribution. This draft is a condensed adaptation, not a full reproduction of the original's examples, laboratory detail or technical depth. Compare the original and restore relevant material before approval; verify current technical and legal sources, rights, safety and accessibility before learner release. FDE tutor scripts, prepared audio, project practice and assessment are separate.
+The original chapter and its cited sources are retained in the legacy archive for reference and attribution. This approved adaptation does not reproduce every original example, lab detail or technical detail. Any future substantive additions require the appropriate change and approval process; verify current technical and legal sources, rights, safety and accessibility before learner release. FDE tutor scripts, prepared audio, project practice and assessment are separate.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial source-linked, ordered-step teaching draft for Founder review; further source-depth review required. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved the written lesson as authored; source, practice, scripts and release gates remain separate. |

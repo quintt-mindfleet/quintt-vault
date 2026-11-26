@@ -1,7 +1,7 @@
 ---
 title: "FDE M2 U3 L3 — ReAct, Multi-Agent Patterns and MCP"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[fde-graduate-capability-map-v0.1]]"
   - "[[F2.3.3_ReAct-Multi-Agent-and-MCP]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-02-Applied-AI-and-Agentic-Systems/Unit-03-Agentic-Systems-and-Control/fde-m02-u03-l03-react-multi-agent-and-mcp-v0.1.md"
-tags: [academy, fde, applied-ai, learner-lesson, draft]
+tags: [academy, fde, applied-ai, learner-lesson, locked]
 ---
 
 # ReAct, Multi-Agent Patterns and MCP
 
-**English master draft for Founder review.** Adapted from [[F2.3.3_ReAct-Multi-Agent-and-MCP|the existing chapter]] for the approved FDE pathway. Ordered step labels are content identities, not a final schema. Examples and data are fictional; the continuing project and controlled environment are not yet authored or available by implication. Lesson timing and learner release remain unapproved.
+**Founder-reviewed and approved written lesson.** The Founder approved all FDE lessons as authored. This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment. The linked original source and its detailed labs are retained in the FDE archive; technical/source checks and other release gates remain separate.
 
 ## Step 01 — Three agents, no one in charge | Opening hook
 
@@ -73,10 +73,11 @@ What is an observable action trace, and why is it not proof of a model's hidden 
 
 ## Source and release notes
 
-The original chapter, source citations and historical examples remain in place for attribution and comparison. This draft retains the core teaching and a worked formative exercise, but does not claim word-for-word equivalence or reproduce every original lab detail. Check accuracy, source currency, rights, accessibility and suitability for beginners before approval and release. No external AI service, live dataset, coding agent, sandbox, voice or learner access is authorised by this document.
+The original chapter, source citations and historical examples are retained in the legacy archive for attribution and comparison. This approved adaptation does not claim word-for-word equivalence or reproduce every original lab detail. Check accuracy, source currency, rights, accessibility and suitability for beginners before learner release. No external AI service, live dataset, coding agent, sandbox, voice or learner access is authorised by this document.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Adapted existing F2 teaching into ordered English-lesson steps, with technical explanation and safe formative practice for review. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved the written lesson as authored; source, practice, scripts and release gates remain separate. |
