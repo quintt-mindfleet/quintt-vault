@@ -28,7 +28,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 - `main` is core; `eli5` is an alternative explanation, `analogy` a different analogy, and `examples` an additional example. This retains legacy type labels; it does not make a branch interactive. Core identifiers retain letters such as `04a`. Branch identifiers are the authored branch numbers.
 - The version reflects the **source script version**. If approved spoken wording changes, update the source and dictionary and increment the version according to approved change control; never overwrite an earlier audio file or assume that a changed script already has a new approved asset. Filenames do not encode voice or settings: record those and any build/retake identity in the protected production register before generation. Versioning of audio retakes and formats needs approval.
 - `.mp3` is the proposed extension, not proof of format availability. Each row is one separate heading/payload; paste spoken words only, not Markdown headings or internal notes. Audio filenames are not spoken.
-- Core and optional branches, entry/return and source lineage remain in separate internal registers. Naming is not playback mapping. Shared greetings, closings and cues are proposed in [[academy-common-voice-cues-and-playback-proposal-v0.1]] for discussion, but no cue assets or operational mapping are approved or named here. FDE and FDE FQP audio filename entries below are proposed names only; future language entries require separate review. No silent equivalence or audio approval is assumed.
+- Core and optional branches, entry/return and source lineage remain in separate internal registers. Naming is not playback mapping. Shared cue payloads and proposed filenames are inventoried below. Founder approved the direction; exact wording, audio assets and operational mapping remain unapproved. FDE and FDE FQP audio filename entries below are proposed names only; future language entries require separate review. No silent equivalence or audio approval is assumed.
 
 ## FDE approved script inventory
 
@@ -687,6 +687,61 @@ The Founder selected one script file per lesson, with each copyable spoken segme
 | Branch 01 — Alternative explanation | `lesson_fde_fqp_m04_l02_en_eli5_01_v0_2.mp3` |
 | Branch 02 — Different analogy | `lesson_fde_fqp_m04_l02_en_analogy_02_v0_2.mp3` |
 | Branch 03 — Extra example | `lesson_fde_fqp_m04_l02_en_examples_03_v0_2.mp3` |
+
+## Common English cue inventory — draft script
+
+[[academy-common-cues-english-master-script-v0.1|Common cue master script]] contains one spoken paragraph per heading; [[academy-common-cues-register-v0.1|trigger register]] defines the alternative groups and safety conditions. Every filename below is a proposed name, not an existing audio file. Names identify the common Academy scope and exact source cue/version; they do not include voice or settings. Never treat an inventory entry as proof an event or production capability exists.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Cue G01 | `cue_academy_common_en_g01_v0_1.mp3` |
+| Cue G02 | `cue_academy_common_en_g02_v0_1.mp3` |
+| Cue G03 | `cue_academy_common_en_g03_v0_1.mp3` |
+| Cue G04 | `cue_academy_common_en_g04_v0_1.mp3` |
+| Cue G05 | `cue_academy_common_en_g05_v0_1.mp3` |
+| Cue G06 | `cue_academy_common_en_g06_v0_1.mp3` |
+| Cue G07 | `cue_academy_common_en_g07_v0_1.mp3` |
+| Cue G08 | `cue_academy_common_en_g08_v0_1.mp3` |
+| Cue G09 | `cue_academy_common_en_g09_v0_1.mp3` |
+| Cue G10 | `cue_academy_common_en_g10_v0_1.mp3` |
+| Cue G11 | `cue_academy_common_en_g11_v0_1.mp3` |
+| Cue G12 | `cue_academy_common_en_g12_v0_1.mp3` |
+| Cue G13 | `cue_academy_common_en_g13_v0_1.mp3` |
+| Cue R01 | `cue_academy_common_en_r01_v0_1.mp3` |
+| Cue R02 | `cue_academy_common_en_r02_v0_1.mp3` |
+| Cue R03 | `cue_academy_common_en_r03_v0_1.mp3` |
+| Cue L01 | `cue_academy_common_en_l01_v0_1.mp3` |
+| Cue L02 | `cue_academy_common_en_l02_v0_1.mp3` |
+| Cue L03 | `cue_academy_common_en_l03_v0_1.mp3` |
+| Cue L04 | `cue_academy_common_en_l04_v0_1.mp3` |
+| Cue L05 | `cue_academy_common_en_l05_v0_1.mp3` |
+| Cue L06 | `cue_academy_common_en_l06_v0_1.mp3` |
+| Cue L07 | `cue_academy_common_en_l07_v0_1.mp3` |
+| Cue L08 | `cue_academy_common_en_l08_v0_1.mp3` |
+| Cue B01 | `cue_academy_common_en_b01_v0_1.mp3` |
+| Cue B02 | `cue_academy_common_en_b02_v0_1.mp3` |
+| Cue B03 | `cue_academy_common_en_b03_v0_1.mp3` |
+| Cue B04 | `cue_academy_common_en_b04_v0_1.mp3` |
+| Cue B05 | `cue_academy_common_en_b05_v0_1.mp3` |
+| Cue B06 | `cue_academy_common_en_b06_v0_1.mp3` |
+| Cue B07 | `cue_academy_common_en_b07_v0_1.mp3` |
+| Cue B08 | `cue_academy_common_en_b08_v0_1.mp3` |
+| Cue A01 | `cue_academy_common_en_a01_v0_1.mp3` |
+| Cue A02 | `cue_academy_common_en_a02_v0_1.mp3` |
+| Cue A03 | `cue_academy_common_en_a03_v0_1.mp3` |
+| Cue A04 | `cue_academy_common_en_a04_v0_1.mp3` |
+| Cue A05 | `cue_academy_common_en_a05_v0_1.mp3` |
+| Cue A06 | `cue_academy_common_en_a06_v0_1.mp3` |
+| Cue A07 | `cue_academy_common_en_a07_v0_1.mp3` |
+| Cue A08 | `cue_academy_common_en_a08_v0_1.mp3` |
+| Cue H01 | `cue_academy_common_en_h01_v0_1.mp3` |
+| Cue H02 | `cue_academy_common_en_h02_v0_1.mp3` |
+| Cue X01 | `cue_academy_common_en_x01_v0_1.mp3` |
+| Cue X02 | `cue_academy_common_en_x02_v0_1.mp3` |
+| Cue C01 | `cue_academy_common_en_c01_v0_1.mp3` |
+| Cue C02 | `cue_academy_common_en_c02_v0_1.mp3` |
+| Cue E01 | `cue_academy_common_en_e01_v0_1.mp3` |
+| Cue E02 | `cue_academy_common_en_e02_v0_1.mp3` |
 
 ## Current AG and FQP English master inventory
 
@@ -1376,3 +1431,4 @@ FDE programme scripts and common cues are not yet authored under this current st
 | v0.1 | 2026-11-23 | Added proposed segment names for the remaining five Module 1 draft FDE scripts; no audio files exist. |
 | v0.1 | 2026-11-23 | Inventoried all remaining FDE draft lesson segments and branches; names are proposed and no audio has been generated. |
 | v0.1 | 2026-11-23 | Recorded approved FDE text and revised v0.2 filenames for quality-corrected scripts; no audio created or approved. |
+| v0.1 | 2026-11-23 | Added proposed filenames for all common English cue payloads; no audio is created or authorised. |
