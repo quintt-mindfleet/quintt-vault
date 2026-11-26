@@ -1,7 +1,7 @@
 ---
 title: "AG M06-L01 — English Master Tutor Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -11,13 +11,13 @@ related:
   - "[[ag-m06-l01-law-regulation-guidance-and-standards-v1.0]]"
   - "[[ag-m06-l01-english-master-script-register-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Pending-Review/Module-06-Standards-Law-and-Regulatory-Context/ag-m06-l01-english-master-script-v0.1.md"
-tags: [academy, tutor, english, master-script, draft]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Approved-Scripts/Module-06-Standards-Law-and-Regulatory-Context/ag-m06-l01-english-master-script-v0.1.md"
+tags: [academy, tutor, english, master-script, locked]
 ---
 
 # AG M06-L01 — Law, Regulation, Guidance and Standards: English Master Tutor Script
 
-**Draft for Founder review; not approved for audio production.** Teaching derives from [[ag-m06-l01-law-regulation-guidance-and-standards-v1.0]]. Headings are internal identifiers, not spoken words; copy only the text under a selected heading. Branch and source mapping: [[ag-m06-l01-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete; no audio generation is authorised. **Module 6 release gate:** current authoritative source, commencement and applicability checks and qualified legal review are required before production or learner release; the written lesson approval does not satisfy that gate.
+**Founder-approved and locked script; not approved for audio production.** Teaching derives from [[ag-m06-l01-law-regulation-guidance-and-standards-v1.0]]. Headings are internal identifiers, not spoken words; copy only the text under a selected heading. Branch and source mapping: [[ag-m06-l01-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete; no audio generation is authorised. **Module 6 release gate:** current authoritative source, commencement and applicability checks and qualified legal review are required before production or learner release; the written lesson approval does not satisfy that gate.
 
 ## Segment 01
 
@@ -76,3 +76,4 @@ A fictional library has an internal instruction to review inspection suggestions
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core teaching and optional branch scripts for Founder review. |
+| v0.1 | 2026-11-23 | Founder approved and locked the script; audio production and learner release remain separate. |

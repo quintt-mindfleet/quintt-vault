@@ -16,7 +16,7 @@ tags: [academy, tutor, audio-naming, draft]
 
 # Academy Voice Tutor — Audio Filename Dictionary
 
-**Draft proposed names only; no audio files have been created or approved for production.** This is a naming and inventory aid, not a storage schema, production authorisation or evidence of approved voice, rights or processing geography. Founder review, exact script approval, provider/rights/geography checks and audio-production authorisation remain separate. Approval of an AG script is not audio approval. FQP is draft. M05 and M06 AG scripts remain unapproved.
+**Draft proposed names only; no audio files have been created or approved for production.** This is a naming and inventory aid, not a storage schema, production authorisation or evidence of approved voice, rights or processing geography. Founder review, exact script approval, provider/rights/geography checks and audio-production authorisation remain separate. Approval of an AG script is not audio approval. FQP approval varies by lesson. All 25 AG scripts and FQP M01 L01 have been Founder-approved; seven FQP scripts remain drafts.
 
 ## Naming convention
 
@@ -281,6 +281,146 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 | Branch 02 — Different analogy after Segment 05 | `lesson_ag_m04_l03_en_analogy_02_v0_1.mp3` |
 | Branch 03 — Additional example after Segment 07 | `lesson_ag_m04_l03_en_examples_03_v0_1.mp3` |
 
+### [[ag-m05-l01-english-master-script-v0.1]]
+
+**Status:** Locked script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_m05_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_m05_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_m05_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_m05_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_m05_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_m05_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_m05_l01_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_m05_l01_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_m05_l01_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_m05_l01_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m05_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 07 | `lesson_ag_m05_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 06 | `lesson_ag_m05_l01_en_examples_03_v0_1.mp3` |
+
+### [[ag-m05-l02-english-master-script-v0.1]]
+
+**Status:** Locked script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_m05_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_m05_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_m05_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_m05_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_m05_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_m05_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_m05_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_m05_l02_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_m05_l02_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_m05_l02_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m05_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 04 | `lesson_ag_m05_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 05 | `lesson_ag_m05_l02_en_examples_03_v0_1.mp3` |
+
+### [[ag-m05-l03-english-master-script-v0.1]]
+
+**Status:** Locked script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_m05_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_m05_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_m05_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_m05_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_m05_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_m05_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_m05_l03_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_m05_l03_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_m05_l03_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_m05_l03_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m05_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 05 | `lesson_ag_m05_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 07 | `lesson_ag_m05_l03_en_examples_03_v0_1.mp3` |
+
+### [[ag-m05-l04-english-master-script-v0.1]]
+
+**Status:** Locked script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_m05_l04_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_m05_l04_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_m05_l04_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_m05_l04_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_m05_l04_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_m05_l04_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_m05_l04_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_m05_l04_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_m05_l04_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_m05_l04_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m05_l04_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 04 | `lesson_ag_m05_l04_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 07 | `lesson_ag_m05_l04_en_examples_03_v0_1.mp3` |
+
+### [[ag-m06-l01-english-master-script-v0.1]]
+
+**Status:** Locked script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_m06_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_m06_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_m06_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_m06_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_m06_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_m06_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_m06_l01_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_m06_l01_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_m06_l01_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_m06_l01_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m06_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 04 | `lesson_ag_m06_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 07 | `lesson_ag_m06_l01_en_examples_03_v0_1.mp3` |
+
+### [[ag-m06-l02-english-master-script-v0.1]]
+
+**Status:** Locked script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_m06_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_m06_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_m06_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_m06_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_m06_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_m06_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_m06_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_m06_l02_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_m06_l02_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_m06_l02_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 04 | `lesson_ag_m06_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 05 | `lesson_ag_m06_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 06 | `lesson_ag_m06_l02_en_examples_03_v0_1.mp3` |
+
+### [[ag-m06-l03-english-master-script-v0.1]]
+
+**Status:** Locked script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_m06_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_m06_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_m06_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_m06_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_m06_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_m06_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_m06_l03_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_m06_l03_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_m06_l03_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_m06_l03_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m06_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 06 | `lesson_ag_m06_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 07 | `lesson_ag_m06_l03_en_examples_03_v0_1.mp3` |
+
 ### [[ag-m07-l01-english-master-script-v0.1]]
 
 **Status:** Locked script; audio not authorised.
@@ -401,149 +541,9 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 | Branch 02 — Different analogy after Segment 06 | `lesson_ag_m08_s03_en_analogy_02_v0_1.mp3` |
 | Branch 03 — Additional example after Segment 07 | `lesson_ag_m08_s03_en_examples_03_v0_1.mp3` |
 
-### [[ag-m05-l01-english-master-script-v0.1]]
-
-**Status:** Draft script; audio not authorised.
-
-| Script heading | Proposed audio filename |
-|---|---|
-| Segment 01 | `lesson_ag_m05_l01_en_main_01_v0_1.mp3` |
-| Segment 02 | `lesson_ag_m05_l01_en_main_02_v0_1.mp3` |
-| Segment 03 | `lesson_ag_m05_l01_en_main_03_v0_1.mp3` |
-| Segment 04 | `lesson_ag_m05_l01_en_main_04_v0_1.mp3` |
-| Segment 05 | `lesson_ag_m05_l01_en_main_05_v0_1.mp3` |
-| Segment 06 | `lesson_ag_m05_l01_en_main_06_v0_1.mp3` |
-| Segment 07 | `lesson_ag_m05_l01_en_main_07_v0_1.mp3` |
-| Segment 08 | `lesson_ag_m05_l01_en_main_08_v0_1.mp3` |
-| Segment 09 | `lesson_ag_m05_l01_en_main_09_v0_1.mp3` |
-| Segment 10 | `lesson_ag_m05_l01_en_main_10_v0_1.mp3` |
-| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m05_l01_en_eli5_01_v0_1.mp3` |
-| Branch 02 — Different analogy after Segment 07 | `lesson_ag_m05_l01_en_analogy_02_v0_1.mp3` |
-| Branch 03 — Additional example after Segment 06 | `lesson_ag_m05_l01_en_examples_03_v0_1.mp3` |
-
-### [[ag-m05-l02-english-master-script-v0.1]]
-
-**Status:** Draft script; audio not authorised.
-
-| Script heading | Proposed audio filename |
-|---|---|
-| Segment 01 | `lesson_ag_m05_l02_en_main_01_v0_1.mp3` |
-| Segment 02 | `lesson_ag_m05_l02_en_main_02_v0_1.mp3` |
-| Segment 03 | `lesson_ag_m05_l02_en_main_03_v0_1.mp3` |
-| Segment 04 | `lesson_ag_m05_l02_en_main_04_v0_1.mp3` |
-| Segment 05 | `lesson_ag_m05_l02_en_main_05_v0_1.mp3` |
-| Segment 06 | `lesson_ag_m05_l02_en_main_06_v0_1.mp3` |
-| Segment 07 | `lesson_ag_m05_l02_en_main_07_v0_1.mp3` |
-| Segment 08 | `lesson_ag_m05_l02_en_main_08_v0_1.mp3` |
-| Segment 09 | `lesson_ag_m05_l02_en_main_09_v0_1.mp3` |
-| Segment 10 | `lesson_ag_m05_l02_en_main_10_v0_1.mp3` |
-| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m05_l02_en_eli5_01_v0_1.mp3` |
-| Branch 02 — Different analogy after Segment 04 | `lesson_ag_m05_l02_en_analogy_02_v0_1.mp3` |
-| Branch 03 — Additional example after Segment 05 | `lesson_ag_m05_l02_en_examples_03_v0_1.mp3` |
-
-### [[ag-m05-l03-english-master-script-v0.1]]
-
-**Status:** Draft script; audio not authorised.
-
-| Script heading | Proposed audio filename |
-|---|---|
-| Segment 01 | `lesson_ag_m05_l03_en_main_01_v0_1.mp3` |
-| Segment 02 | `lesson_ag_m05_l03_en_main_02_v0_1.mp3` |
-| Segment 03 | `lesson_ag_m05_l03_en_main_03_v0_1.mp3` |
-| Segment 04 | `lesson_ag_m05_l03_en_main_04_v0_1.mp3` |
-| Segment 05 | `lesson_ag_m05_l03_en_main_05_v0_1.mp3` |
-| Segment 06 | `lesson_ag_m05_l03_en_main_06_v0_1.mp3` |
-| Segment 07 | `lesson_ag_m05_l03_en_main_07_v0_1.mp3` |
-| Segment 08 | `lesson_ag_m05_l03_en_main_08_v0_1.mp3` |
-| Segment 09 | `lesson_ag_m05_l03_en_main_09_v0_1.mp3` |
-| Segment 10 | `lesson_ag_m05_l03_en_main_10_v0_1.mp3` |
-| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m05_l03_en_eli5_01_v0_1.mp3` |
-| Branch 02 — Different analogy after Segment 05 | `lesson_ag_m05_l03_en_analogy_02_v0_1.mp3` |
-| Branch 03 — Additional example after Segment 07 | `lesson_ag_m05_l03_en_examples_03_v0_1.mp3` |
-
-### [[ag-m05-l04-english-master-script-v0.1]]
-
-**Status:** Draft script; audio not authorised.
-
-| Script heading | Proposed audio filename |
-|---|---|
-| Segment 01 | `lesson_ag_m05_l04_en_main_01_v0_1.mp3` |
-| Segment 02 | `lesson_ag_m05_l04_en_main_02_v0_1.mp3` |
-| Segment 03 | `lesson_ag_m05_l04_en_main_03_v0_1.mp3` |
-| Segment 04 | `lesson_ag_m05_l04_en_main_04_v0_1.mp3` |
-| Segment 05 | `lesson_ag_m05_l04_en_main_05_v0_1.mp3` |
-| Segment 06 | `lesson_ag_m05_l04_en_main_06_v0_1.mp3` |
-| Segment 07 | `lesson_ag_m05_l04_en_main_07_v0_1.mp3` |
-| Segment 08 | `lesson_ag_m05_l04_en_main_08_v0_1.mp3` |
-| Segment 09 | `lesson_ag_m05_l04_en_main_09_v0_1.mp3` |
-| Segment 10 | `lesson_ag_m05_l04_en_main_10_v0_1.mp3` |
-| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m05_l04_en_eli5_01_v0_1.mp3` |
-| Branch 02 — Different analogy after Segment 04 | `lesson_ag_m05_l04_en_analogy_02_v0_1.mp3` |
-| Branch 03 — Additional example after Segment 07 | `lesson_ag_m05_l04_en_examples_03_v0_1.mp3` |
-
-### [[ag-m06-l01-english-master-script-v0.1]]
-
-**Status:** Draft script; audio not authorised.
-
-| Script heading | Proposed audio filename |
-|---|---|
-| Segment 01 | `lesson_ag_m06_l01_en_main_01_v0_1.mp3` |
-| Segment 02 | `lesson_ag_m06_l01_en_main_02_v0_1.mp3` |
-| Segment 03 | `lesson_ag_m06_l01_en_main_03_v0_1.mp3` |
-| Segment 04 | `lesson_ag_m06_l01_en_main_04_v0_1.mp3` |
-| Segment 05 | `lesson_ag_m06_l01_en_main_05_v0_1.mp3` |
-| Segment 06 | `lesson_ag_m06_l01_en_main_06_v0_1.mp3` |
-| Segment 07 | `lesson_ag_m06_l01_en_main_07_v0_1.mp3` |
-| Segment 08 | `lesson_ag_m06_l01_en_main_08_v0_1.mp3` |
-| Segment 09 | `lesson_ag_m06_l01_en_main_09_v0_1.mp3` |
-| Segment 10 | `lesson_ag_m06_l01_en_main_10_v0_1.mp3` |
-| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m06_l01_en_eli5_01_v0_1.mp3` |
-| Branch 02 — Different analogy after Segment 04 | `lesson_ag_m06_l01_en_analogy_02_v0_1.mp3` |
-| Branch 03 — Additional example after Segment 07 | `lesson_ag_m06_l01_en_examples_03_v0_1.mp3` |
-
-### [[ag-m06-l02-english-master-script-v0.1]]
-
-**Status:** Draft script; audio not authorised.
-
-| Script heading | Proposed audio filename |
-|---|---|
-| Segment 01 | `lesson_ag_m06_l02_en_main_01_v0_1.mp3` |
-| Segment 02 | `lesson_ag_m06_l02_en_main_02_v0_1.mp3` |
-| Segment 03 | `lesson_ag_m06_l02_en_main_03_v0_1.mp3` |
-| Segment 04 | `lesson_ag_m06_l02_en_main_04_v0_1.mp3` |
-| Segment 05 | `lesson_ag_m06_l02_en_main_05_v0_1.mp3` |
-| Segment 06 | `lesson_ag_m06_l02_en_main_06_v0_1.mp3` |
-| Segment 07 | `lesson_ag_m06_l02_en_main_07_v0_1.mp3` |
-| Segment 08 | `lesson_ag_m06_l02_en_main_08_v0_1.mp3` |
-| Segment 09 | `lesson_ag_m06_l02_en_main_09_v0_1.mp3` |
-| Segment 10 | `lesson_ag_m06_l02_en_main_10_v0_1.mp3` |
-| Branch 01 — Alternative explanation after Segment 04 | `lesson_ag_m06_l02_en_eli5_01_v0_1.mp3` |
-| Branch 02 — Different analogy after Segment 05 | `lesson_ag_m06_l02_en_analogy_02_v0_1.mp3` |
-| Branch 03 — Additional example after Segment 06 | `lesson_ag_m06_l02_en_examples_03_v0_1.mp3` |
-
-### [[ag-m06-l03-english-master-script-v0.1]]
-
-**Status:** Draft script; audio not authorised.
-
-| Script heading | Proposed audio filename |
-|---|---|
-| Segment 01 | `lesson_ag_m06_l03_en_main_01_v0_1.mp3` |
-| Segment 02 | `lesson_ag_m06_l03_en_main_02_v0_1.mp3` |
-| Segment 03 | `lesson_ag_m06_l03_en_main_03_v0_1.mp3` |
-| Segment 04 | `lesson_ag_m06_l03_en_main_04_v0_1.mp3` |
-| Segment 05 | `lesson_ag_m06_l03_en_main_05_v0_1.mp3` |
-| Segment 06 | `lesson_ag_m06_l03_en_main_06_v0_1.mp3` |
-| Segment 07 | `lesson_ag_m06_l03_en_main_07_v0_1.mp3` |
-| Segment 08 | `lesson_ag_m06_l03_en_main_08_v0_1.mp3` |
-| Segment 09 | `lesson_ag_m06_l03_en_main_09_v0_1.mp3` |
-| Segment 10 | `lesson_ag_m06_l03_en_main_10_v0_1.mp3` |
-| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_m06_l03_en_eli5_01_v0_1.mp3` |
-| Branch 02 — Different analogy after Segment 06 | `lesson_ag_m06_l03_en_analogy_02_v0_1.mp3` |
-| Branch 03 — Additional example after Segment 07 | `lesson_ag_m06_l03_en_examples_03_v0_1.mp3` |
-
 ### [[ag-fqp-m01-l01-english-master-script-v0.1]]
 
-**Status:** Draft script; audio not authorised.
+**Status:** Locked script; audio not authorised.
 
 | Script heading | Proposed audio filename |
 |---|---|
@@ -561,22 +561,154 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 | Branch 02 — Different analogy after Segment 04 | `lesson_ag_fqp_m01_l01_en_analogy_02_v0_1.mp3` |
 | Branch 03 — Additional example after Segment 07 | `lesson_ag_fqp_m01_l01_en_examples_03_v0_1.mp3` |
 
-## FQP lesson slugs reserved for future drafting
+### [[ag-fqp-m01-l02-english-master-script-v0.1]]
 
-These are **planned identifiers only**. There are no authored payloads, filenames or approval implied by these rows. Add per-segment filenames only when each script exists and its headings and version are known.
+**Status:** Draft script; audio not authorised.
 
-| Lesson | Proposed subject slug | Status |
-|---|---|---|
-| [[ag-fqp-m01-l02-v0.1]] | `ag_fqp_m01_l02` | Not yet scripted |
-| [[ag-fqp-m02-l01-v0.1]] | `ag_fqp_m02_l01` | Not yet scripted |
-| [[ag-fqp-m02-l02-v0.1]] | `ag_fqp_m02_l02` | Not yet scripted |
-| [[ag-fqp-m03-l01-v0.1]] | `ag_fqp_m03_l01` | Not yet scripted |
-| [[ag-fqp-m03-l02-v0.1]] | `ag_fqp_m03_l02` | Not yet scripted |
-| [[ag-fqp-m04-l01-v0.1]] | `ag_fqp_m04_l01` | Not yet scripted |
-| [[ag-fqp-m04-l02-v0.1]] | `ag_fqp_m04_l02` | Not yet scripted |
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_fqp_m01_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_fqp_m01_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_fqp_m01_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_fqp_m01_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_fqp_m01_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_fqp_m01_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_fqp_m01_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_fqp_m01_l02_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_fqp_m01_l02_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_fqp_m01_l02_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 04 | `lesson_ag_fqp_m01_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 05 | `lesson_ag_fqp_m01_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 07 | `lesson_ag_fqp_m01_l02_en_examples_03_v0_1.mp3` |
+
+### [[ag-fqp-m02-l01-english-master-script-v0.1]]
+
+**Status:** Draft script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_fqp_m02_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_fqp_m02_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_fqp_m02_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_fqp_m02_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_fqp_m02_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_fqp_m02_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_fqp_m02_l01_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_fqp_m02_l01_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_fqp_m02_l01_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_fqp_m02_l01_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_fqp_m02_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 06 | `lesson_ag_fqp_m02_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 07 | `lesson_ag_fqp_m02_l01_en_examples_03_v0_1.mp3` |
+
+### [[ag-fqp-m02-l02-english-master-script-v0.1]]
+
+**Status:** Draft script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_fqp_m02_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_fqp_m02_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_fqp_m02_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_fqp_m02_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_fqp_m02_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_fqp_m02_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_fqp_m02_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_fqp_m02_l02_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_fqp_m02_l02_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_fqp_m02_l02_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_fqp_m02_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 05 | `lesson_ag_fqp_m02_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 07 | `lesson_ag_fqp_m02_l02_en_examples_03_v0_1.mp3` |
+
+### [[ag-fqp-m03-l01-english-master-script-v0.1]]
+
+**Status:** Draft script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_fqp_m03_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_fqp_m03_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_fqp_m03_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_fqp_m03_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_fqp_m03_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_fqp_m03_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_fqp_m03_l01_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_fqp_m03_l01_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_fqp_m03_l01_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_fqp_m03_l01_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 04 | `lesson_ag_fqp_m03_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 05 | `lesson_ag_fqp_m03_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 06 | `lesson_ag_fqp_m03_l01_en_examples_03_v0_1.mp3` |
+
+### [[ag-fqp-m03-l02-english-master-script-v0.1]]
+
+**Status:** Draft script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_fqp_m03_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_fqp_m03_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_fqp_m03_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_fqp_m03_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_fqp_m03_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_fqp_m03_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_fqp_m03_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_fqp_m03_l02_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_fqp_m03_l02_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_fqp_m03_l02_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 04 | `lesson_ag_fqp_m03_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 05 | `lesson_ag_fqp_m03_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 07 | `lesson_ag_fqp_m03_l02_en_examples_03_v0_1.mp3` |
+
+### [[ag-fqp-m04-l01-english-master-script-v0.1]]
+
+**Status:** Draft script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_fqp_m04_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_fqp_m04_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_fqp_m04_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_fqp_m04_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_fqp_m04_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_fqp_m04_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_fqp_m04_l01_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_fqp_m04_l01_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_fqp_m04_l01_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_fqp_m04_l01_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_fqp_m04_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 04 | `lesson_ag_fqp_m04_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 05 | `lesson_ag_fqp_m04_l01_en_examples_03_v0_1.mp3` |
+
+### [[ag-fqp-m04-l02-english-master-script-v0.1]]
+
+**Status:** Draft script; audio not authorised.
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_ag_fqp_m04_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_ag_fqp_m04_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_ag_fqp_m04_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_ag_fqp_m04_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_ag_fqp_m04_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_ag_fqp_m04_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_ag_fqp_m04_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_ag_fqp_m04_l02_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_ag_fqp_m04_l02_en_main_09_v0_1.mp3` |
+| Segment 10 | `lesson_ag_fqp_m04_l02_en_main_10_v0_1.mp3` |
+| Branch 01 — Alternative explanation after Segment 03 | `lesson_ag_fqp_m04_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 — Different analogy after Segment 06 | `lesson_ag_fqp_m04_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 — Additional example after Segment 08 | `lesson_ag_fqp_m04_l02_en_examples_03_v0_1.mp3` |
+
+## Future FDE and common cues
+
+FDE programme scripts and common cues are not yet authored under this current structure. Add their identifiers only after their source material is created and reviewed.
+
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial draft mapping for existing AG and first FQP English script payloads; future FQP slugs reserved, FDE and common cues deferred. |
+| v0.1 | 2026-11-23 | Added the seven newly drafted FQP scripts and recorded script approvals; FDE and common cues remain deferred. |

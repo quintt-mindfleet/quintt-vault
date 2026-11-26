@@ -1,7 +1,7 @@
 ---
 title: "AG FQP M01 L01 — English Master Tutor Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -10,13 +10,13 @@ agent_scope: internal-exclude
 related:
   - "[[ag-fqp-m01-l01-v0.1]]"
   - "[[ag-fqp-m01-l01-english-master-script-register-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/FQP/AG/EN/Draft/Module-01-Shared-Foundation/ag-fqp-m01-l01-english-master-script-v0.1.md"
-tags: [academy, faculty-development, tutor, english, master-script, draft]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/FQP/AG/EN/Approved-Scripts/Module-01-Shared-Foundation/ag-fqp-m01-l01-english-master-script-v0.1.md"
+tags: [academy, faculty-development, tutor, english, master-script, locked]
 ---
 
 # AG FQP M01 L01 — English Master Tutor Script
 
-**Draft for Founder review; not approved for audio production or learner release.** Source is the approved written lesson [[ag-fqp-m01-l01-v0.1]]. Each segment and branch below contains spoken words only; headings are identifiers, not speech. The internal map is [[ag-fqp-m01-l01-english-master-script-register-v0.1]]. Common greetings, closings and choice cues and their mapping remain deferred until AG and FDE scripts are complete. Recording cannot listen or respond.
+**Founder-approved and locked script; audio production and learner release remain separate.** Source is the approved written lesson [[ag-fqp-m01-l01-v0.1]]. Each segment and branch below contains spoken words only; headings are identifiers, not speech. The internal map is [[ag-fqp-m01-l01-english-master-script-register-v0.1]]. Common greetings, closings and choice cues and their mapping remain deferred until AG and FDE scripts are complete. Recording cannot listen or respond.
 
 ## Segment 01
 
@@ -119,3 +119,4 @@ The same distinction applies as in the delivery example: a suggestion is not aut
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core teaching and three optional branch payloads for Founder review; no audio. |
+| v0.1 | 2026-11-23 | Founder approved and locked this script; its register, audio production and learner release remain separate. |
