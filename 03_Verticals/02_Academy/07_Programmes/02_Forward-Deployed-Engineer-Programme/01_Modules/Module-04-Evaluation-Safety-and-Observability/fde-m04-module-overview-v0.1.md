@@ -16,7 +16,10 @@ tags: [academy, fde, module, draft]
 
 # FDE Module 4 — Evaluation, Safety and Observability
 
-**Draft for Founder review.** This module continues the approved FDE pathway: learn the substantive concepts first, then separately authored practice extends the same fictional application. The lesson drafts below are source-linked adaptations, not approved lessons, implemented environments or learner-release authorisation.
+> **Subsequent Founder decision:** All written lessons in this module were reviewed and approved as authored. Earlier references to the lesson drafts awaiting review describe their previous state. This overview remains draft; project practice, source and legal checks, tutor scripts and learner release remain separate.
+
+
+**Draft for Founder review.** This module continues the approved FDE pathway: learn the substantive concepts first, then separately authored practice extends the same fictional application. The source-linked lessons below are Founder-approved as authored; this overview remains draft. Approval does not establish implemented environments or learner-release authorisation.
 
 ## Unit and lesson sequence
 
@@ -33,7 +36,7 @@ tags: [academy, fde, module, draft]
 
 Lessons use explicit ordered steps, fictional illustrations, tutor support and formative agent-assisted exercises. The common scenario and actual module project practice are not yet authored; no claim of real GitHub access, cloud deployment, enterprise integration, privacy compliance or production readiness is made. FDE teaches learners to use external coding agents; it does not provide one. FDE has independent assessment and faculty design work ahead.
 
-The drafts capture core concepts from the existing sources but **condense** their detailed examples and labs. They need a source-by-source depth comparison and possible expansion before approval, particularly because the Founder requested minimal change. Original chapters and learner packs remain untouched; no source migration, retirement or deletion is implied. Historical internal platform and client assertions have not been adopted as verified teaching facts.
+The Founder approved the lessons as authored; they **condense** detailed examples and labs from the originals. Any future substantive change requires the appropriate review and approval process. Original chapters and learner packs are retained in the legacy archive; physical relocation is not deletion or automatic supersession. Historical internal platform and client assertions have not been adopted as verified teaching facts.
 
 ## CHANGELOG
 
