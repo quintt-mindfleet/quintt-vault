@@ -1,7 +1,7 @@
 ---
-title: "AG FQP — Draft Fictional Context Packs"
+title: "AG FQP — Fictional Context Packs"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -11,12 +11,12 @@ related:
   - "[[ag-fqp-practice-and-tutor-guidance-v0.1]]"
   - "[[ag-fqp-programme-overview-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Guidance/ag-fqp-fictional-context-packs-v0.1.md"
-tags: [academy, faculty-development, fictional-context, draft]
+tags: [academy, faculty-development, fictional-context, locked]
 ---
 
-# AG FQP — Draft Fictional Context Packs
+# AG FQP — Fictional Context Packs
 
-**Internal draft for Founder review; not approved for reuse, learner release or deployment.** These general fictional packs record the bounded facts and unknowns already supplied in each paired activity. The learner receives the activity's own context, not this internal register. A pack is a content concept, not a final schema, evidence of a person's situation or an approved AG teaching case. One pack may support its linked activity; any additional context or reuse needs fit, source and privacy review. Do not infer a candidate's role, profession or organisation, and do not solicit real personal data.
+**Founder-approved and locked internal context register for the paired FQP activities; no learner release or deployment is authorised.** These general fictional packs record the bounded facts and unknowns already supplied in each paired activity. The learner receives the activity's own context, not this internal register. A pack is a content concept, not a final schema, evidence of a person's situation or an approved AG teaching case. One pack may support its linked activity; any additional context or reuse needs fit, source and privacy review. Do not infer a candidate's role, profession or organisation, and do not solicit real personal data.
 
 | Activity | Facts supplied | Unknown or not established |
 |---|---|---|
@@ -34,10 +34,11 @@ tags: [academy, faculty-development, fictional-context, draft]
 | Module 04 | Candidate practiced fiction; candidate access and AG formal assessment rules remain unapproved. | Any current access grant, authorised pilot, approved real-case mechanism or suitable participant. |
 | Integrated | Disclosed fictional session; tutor incorrectly treats transmission as known; fictional training response addresses old address and shop; learner later reveals their assumption. | Real transmission, formal standard, real learner case or permission. |
 
-Where a person suggests another context, ask permission to work with a fictional or sufficiently sanitised version, explicitly identify any new assumptions and keep the approved objective fixed. Do not assume that removing names makes real data anonymous. If a suitable reviewed context is unavailable, use only the general fictional scenario in the relevant approved activity; these drafts are not yet approved fallback packs. Candidate qualification and real learner handling are subject to [[ag-fqp-supervised-qualification-blueprint-v0.1]].
+Where a person suggests another context, ask permission to work with a fictional or sufficiently sanitised version, explicitly identify any new assumptions and keep the approved objective fixed. Do not assume that removing names makes real data anonymous. If a suitable reviewed context is unavailable, use only the general fictional scenario in the relevant approved activity; these activity-specific contexts are approved for their paired activities, not for unrestricted reuse. Candidate qualification and real learner handling are subject to [[ag-fqp-supervised-qualification-blueprint-v0.1]].
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial activity-specific fictional facts and unknowns for Founder review. |
+| v0.1 | 2026-11-23 | Founder approved and locked this practice content; learner release, real-world demonstration and operational permissions remain separate. |

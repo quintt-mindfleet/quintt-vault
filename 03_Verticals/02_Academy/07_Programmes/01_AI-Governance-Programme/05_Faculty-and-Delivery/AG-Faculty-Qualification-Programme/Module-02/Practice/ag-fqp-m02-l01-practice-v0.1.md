@@ -1,7 +1,7 @@
 ---
 title: "AG FQP M02 L01 — Turn a definition into a teachable decision: Lesson Practice"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[ag-fqp-practice-and-tutor-guidance-v0.1]]"
   - "[[ag-fqp-fictional-context-packs-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-02/Practice/ag-fqp-m02-l01-practice-v0.1.md"
-tags: [academy, faculty-development, lesson-practice, draft]
+tags: [academy, faculty-development, lesson-practice, locked]
 ---
 
 # AG FQP M02 L01 — Turn a definition into a teachable decision
 
-**Draft lesson practice for Founder review.** This activity expands the practice in the approved [[ag-fqp-m02-l01-v0.1]]; it does not amend that lesson or establish a formal assessment, pass mark, progression gate or qualification. The learner-facing activity is separate from draft internal response patterns and fictional context notes. No real learner, customer, employee or sponsor information is needed.
+**Founder-approved and locked formative lesson practice; learner release remains separate.** This activity expands the practice in the approved [[ag-fqp-m02-l01-v0.1]]; it does not amend that lesson or establish a formal assessment, pass mark, progression gate or qualification. The learner-facing activity is separate from internal response patterns and fictional context notes. No real learner, customer, employee or sponsor information is needed.
 
 ## Activity definition
 
@@ -45,3 +45,4 @@ Which part of your answer changed after reflection, and why? Return to [[ag-fqp-
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial lesson-linked formative activity for Founder review. |
+| v0.1 | 2026-11-23 | Founder approved and locked this practice content; learner release, real-world demonstration and operational permissions remain separate. |
