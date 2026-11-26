@@ -1,7 +1,7 @@
 ---
 title: "Academy Executive PMO Dashboard"
 type: vertical-kb
-status: draft
+status: living
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,21 +13,21 @@ related:
   - "[[academy-authorization-architecture-v1.0]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-executive-pmo-dashboard-v0.1.md"
-tags: [academy, pmo, executive-dashboard, draft]
+tags: [academy, pmo, executive-dashboard, living]
 ---
 
 # Academy — Executive PMO Dashboard
 
 > **Manual executive snapshot · As at 2026-11-23 · Owner: Founder & MD**
-> The Founder considers the PMO setup completed; this enhanced dashboard and the master index are a **draft hybrid baseline for review**. The snapshot is manually maintained, not live-linked to Excel. Check the date and evidence before relying on it. See [[academy-pmo-master-index-v0.1|Master Index]] for the authoring register and [[academy-pmo-control-workbook-v0.1.xlsx|PMO workbook]] for detailed tracking.
+> The Founder considers the PMO setup completed and has approved this dashboard and the master index as a **living hybrid baseline**. The snapshot is manually maintained, not live-linked to Excel. Check the date and evidence before relying on it. See [[academy-pmo-master-index-v0.1|Master Index]] for the authoring register and [[academy-pmo-control-workbook-v0.1.xlsx|PMO workbook]] for detailed tracking.
 
 ## 1. Executive position
 
 | Area | Current position | Executive interpretation |
 |---|---|---|
 | Programme authoring | **Completed — Founder declaration.** AG and FDE programme authoring and English master tutor scripts, including common cues, have been approved. | Authoring approval is not audio production, deployed functionality or learner-release approval. |
-| PMO | **Setup completed — Founder declaration.** Workbook exists; this more detailed MD baseline is proposed for review. | A PMO system exists; it is not a completed delivery plan or a passed readiness gate. |
-| Academy development-ready redesign | **Not yet baselined.** Folder structure and product scope require agreement. | Start with structure, then define what will be built and reconcile the locked architectures. |
+| PMO | **Setup completed — Founder declaration.** Workbook exists; the enhanced Markdown baseline is approved. | A PMO system exists; it is not a completed delivery plan or a passed readiness gate. |
+| Academy development-ready redesign | **Existing MVP launched, with substantial implementation, per Founder;** production redesign scope and folder structure are not yet baselined. | Assess existing components for reuse, improvement or replacement, and design missing areas; reconcile locked architectures. |
 | Product development | **Not authorised by this PMO.** Future work across infra, API, tutor, platform and frontend is local-first. | No product remote push or deployment before local testing and prerequisites are cleared; further authorisation is required. Vault documentation publication is separate. |
 | Database | **Founder-selected fresh local database direction for later.** | Identity/entitlement reuse, enrolment handling, actual topology and a safe RDS cutover require design and separate authority. Nothing has been reset. |
 | Campus | Separate product; Academy learning and faculty capabilities may be reused later. | Campus scope and integration are not part of this Academy work without separate approval. |
@@ -37,7 +37,7 @@ tags: [academy, pmo, executive-dashboard, draft]
 | Stage | Outcome | Current state | Executive signal | Exit authority / evidence |
 |---|---|---|---|---|
 | Programme authoring | Approved programme and English-master authoring | Completed per Founder | Complete — content only | Founder approvals; see [[academy-tutor-scripts-index-v0.1]] and programme registers. |
-| PMO foundation | Workbook and executive control surface | Setup completed per Founder; hybrid MD enhancement under review | Review | Founder review of this enhancement; detailed schedule is not yet established. |
+| PMO foundation | Workbook and executive control surface | Setup and hybrid Markdown baseline approved by Founder | Complete — setup only | Approved PMO baseline; detailed schedule is not yet established. |
 | Structure and scope | Academy structure and bounded release scope | Not yet agreed | Decision needed | Founder approves structure and scope; no moves are implied. |
 | Development-ready design | Coherent approved specs, architecture, data, contracts, governance and build guidance | Not assessed / incomplete | Not ready | Evidence against the agreed design-ready gate in the [[academy-pmo-master-index-v0.1|Master Index]]. |
 | Local build and testing | Approved functionality built and tested locally across applicable repositories | Not authorised or assessed | Deferred | Separate work authorisation and accepted local test evidence. |
@@ -51,7 +51,7 @@ tags: [academy, pmo, executive-dashboard, draft]
 | ID / KPI | Target or measure | Current state / evidence | Status | Accountable owner | Next acceptance milestone |
 |---|---|---|---|---|---|
 | K01 Programme authoring | Founder approval of programme authoring and master English scripts | Founder declared completed; [[academy-tutor-scripts-index-v0.1|script index]] | Accepted — authoring only | Founder | Maintain approved content; handle release separately. |
-| K02 PMO operating foundation | Workbook and manual executive reporting established | Founder considers PMO completed; [[academy-pmo-control-workbook-v0.1.xlsx|workbook]] and this dashboard exist | Setup complete; dashboard enhancement in review | Founder | Review hybrid master index and dashboard. |
+| K02 PMO operating foundation | Workbook and manual executive reporting established | Founder considers PMO completed and approved the hybrid Markdown baseline; [[academy-pmo-control-workbook-v0.1.xlsx|workbook]] and this dashboard exist | Setup and baseline approved | Founder | Maintain and reconcile the PMO as scope decisions are made. |
 | K03 Folder structure | Agreed Academy structure, purposes and controlled migration plan | Proposed; no moves authorised | Decision needed | Founder | Agree structure and next authoring unit. |
 | K04 Product vision and scope | Approved product boundary, release scope, exclusions and dependencies | Not yet authored for this redesign | Not started | Founder | Define Academy scope before detailed build commitments. |
 | K05 Architecture reconciliation | Map approved architecture to redesigned programmes; resolve conflicts through approved amendments | Seven current Academy architecture/decision documents marked locked; reconciliation not completed | Incomplete | Founder; technical owner TBD | Review compatibility and record any required ADRs/amendments. |
@@ -90,3 +90,4 @@ The workbook holds detailed operational records; the [[academy-pmo-master-index-
 |---|---|---|
 | v0.1 | 2026-11-23 | Created a manually maintained executive snapshot and explicit development and cutover gates. |
 | v0.1 | 2026-11-23 | Expanded into a hybrid executive stage, KPI, dependency and go/no-go dashboard; reflected Founder completion of PMO setup. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the hybrid PMO baseline and clarified existing MVP implementation. |
