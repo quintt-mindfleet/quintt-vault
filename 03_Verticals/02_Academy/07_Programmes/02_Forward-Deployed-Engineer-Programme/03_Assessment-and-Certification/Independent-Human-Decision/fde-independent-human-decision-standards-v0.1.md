@@ -1,7 +1,7 @@
 ---
 title: "FDE Assessment — Proposed Standards and Human Decision"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -19,6 +19,9 @@ tags: [academy, fde, assessment, standards, human-decision, draft]
 ---
 
 # FDE Assessment — Proposed Standards and Human Decision
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft for Founder review—not an approved standard, certificate policy or operational process.** This develops the Founder’s direction that an assigned Quintuple-approved human assessor independently judges the continuing Applied Project and recorded AI-conducted Professional Review. Both components and the non-numeric approach below are **proposals for FDE review**, not an automatic import of AG's approved rules. An AI or coding agent may assist within approved boundaries but does not make the final assessment or certification decision.
 
@@ -91,3 +94,4 @@ Founder approval of the assessment and final standard; accessible and safe arran
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted FDE-specific candidate standards, human outcome, feedback and certification boundaries for Founder review. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

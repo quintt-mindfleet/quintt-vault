@@ -1,7 +1,7 @@
 ---
 title: "FDE OpenCode Audit — Proposed Advisory Scale"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,6 +17,9 @@ tags: [academy, fde, assessment, audit, advisory-scale, draft]
 ---
 
 # FDE OpenCode Audit — Proposed Advisory Scale
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft for Founder review, not a calibrated rubric or operational permission.** The Founder selected an OpenCode **0–4 advisory score for applicable technical areas**, with evidence references and an unable-to-assess option. No automatic pass, average or certificate follows; an assigned approved human decides. The anchors and technical areas below are proposed FDE content requiring review and calibration. The agent performs a static audit only under a future approved configuration; neither the number nor a prompt enforces controls.
 
@@ -61,3 +64,4 @@ Before learner release, test the scale and audit on representative synthetic sub
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Proposed evidence-linked 0–4 technical advisory anchors and UA, without automatic aggregate or learner decision. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

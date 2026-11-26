@@ -1,7 +1,7 @@
 ---
 title: "FDE Assessment — Feedback, Challenge and Reassessment"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,6 +17,9 @@ tags: [academy, fde, assessment, feedback, reassessment, draft]
 ---
 
 # FDE Assessment — Feedback, Challenge and Reassessment
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft for Founder review—not an approved learner policy or operational process.** This document proposes the learner-facing shape of feedback and fair next steps. The Founder selected an actual-run evidence requirement; this draft does not set attempt limits, fees, deadlines, safe execution arrangements or final certificate rules. All standards and routes must be approved and disclosed before formal assessment.
 
@@ -46,3 +49,4 @@ Meeting the finally approved standard and other programme requirements may lead 
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted proposed learner-facing feedback, challenge and reassessment content for Founder review. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

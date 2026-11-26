@@ -1,7 +1,7 @@
 ---
 title: "FDE Assessment and Certification Blueprint"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -23,6 +23,9 @@ tags: [academy, fde, assessment, certification, blueprint, draft]
 ---
 
 # FDE Assessment and Certification Blueprint
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft for Founder review.** This blueprint translates the discussion into a proposed FDE assessment design. It is not an approved assessment, final standard, learner-facing brief, operational workflow, certificate policy or permission to upload learner projects, process learner data, use an AI provider or release the programme. The approved FDE lessons and practice remain unchanged. The Founder is reviewing this blueprint, not approving the proposals merely by their publication.
 
@@ -149,3 +152,4 @@ Reconcile the shared assessment architecture and authorisation dependencies befo
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted an FDE assessment and certification blueprint recording Founder direction and the open practical-evidence decision. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

@@ -1,7 +1,7 @@
 ---
 title: "FDE Professional Review and Human Decision — Combined Review Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -22,6 +22,9 @@ tags: [academy, fde, assessment, professional-review, human-decision, review-ind
 ---
 
 # FDE Professional Review and Human Decision — Combined Review Index
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft for Founder review.** This package develops the two requested parts while the [[fde-applied-project-review-index-v0.1|Applied Project submission package]] and [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] remain under review. It does not imply approval of those documents or of the contents below. No formal learner assessment, uploads, code execution, external processing, product implementation or certificate issuance is authorised.
 
@@ -59,3 +62,4 @@ The locked shared [[academy-assessment-and-certification-architecture-v1.0]] des
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the draft FDE Professional Review, audit support, independent human decision and learner feedback package for Founder review. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

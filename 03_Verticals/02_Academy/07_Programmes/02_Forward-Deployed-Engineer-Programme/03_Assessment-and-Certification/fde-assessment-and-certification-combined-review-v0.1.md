@@ -1,7 +1,7 @@
 ---
 title: "FDE Assessment and Certification — Founder Combined Review"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -20,7 +20,14 @@ tags: [academy, fde, assessment, certification, founder-review, draft]
 
 # FDE Assessment and Certification — Founder Combined Review
 
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
+
 **Complete content package for review, not an approval or release.** The Founder is separately reviewing the Applied Project. The two recent directions below do not approve the draft briefs, standard, rating anchors or certificate. All documents in this assessment folder remain drafts; no live assessment or issuance is authorised.
+
+## Approval scope and remaining dependency
+
+The Founder approved PR #411 and its 13 changed assessment documents as authored. Its review index is the entry point for that approved content. This approval does not resolve the stated operational gates or approve the separate FDE FQP package in PR #412, which remains under review. The [[fde-professional-review-ai-conversation-guide-v0.1|Professional Review AI conversation guide]] was not changed in PR #411 and remains a draft pending explicit approval. Do not assume it is approved by this record. The FQP draft's historical references to PR #411 as awaiting review predate this approval; its other open dependencies remain open.
 
 ## 1. Directions already selected
 
@@ -62,3 +69,4 @@ No architecture, database, deployment or external-system changes are authorised 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created a complete assessment and certification Founder review package and separated selected directions from content approval and release gates. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

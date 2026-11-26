@@ -1,7 +1,7 @@
 ---
 title: "FDE Applied Project — Assessor Review Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -18,6 +18,9 @@ tags: [academy, fde, assessment, applied-project, assessor-guidance, draft]
 ---
 
 # FDE Applied Project — Assessor Review Guidance
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Internal draft for Founder review; not an approved rubric or operational instruction.** This companion describes a proposed human review of [[fde-applied-project-submission-v0.1]]. The [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] and formal standards are still under review; the Founder selected a reviewable relevant actual-run/test requirement. Publication does not permit learner access, ZIP upload, download or assessment. The Founder has selected ZIP submission and locally installed VS Code/OpenCode for the learner and assessor; the draft blueprint has been reconciled to ZIP submission. A folder or label does not enforce access controls; an approved protected assessor package and role permissions must be designed separately.
 
@@ -91,3 +94,4 @@ Approve the Applied Project brief and assessment-fit of the cases; approve the s
 | v0.1 | 2026-11-23 | Drafted internal project review guidance and a candidate capability map for Founder review; no standard or operational access approved. |
 | v0.1 | 2026-11-23 | Amended the draft for ZIP submission and the proposed VS Code/OpenCode assisted audit, retaining independent assessor judgment and open operational gates. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

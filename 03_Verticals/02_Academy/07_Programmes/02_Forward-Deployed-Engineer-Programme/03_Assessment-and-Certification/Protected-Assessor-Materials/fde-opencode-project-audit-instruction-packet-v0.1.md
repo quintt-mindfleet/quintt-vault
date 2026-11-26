@@ -1,7 +1,7 @@
 ---
 title: "FDE Applied Project — Draft OpenCode Audit Instruction Packet"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,6 +17,9 @@ tags: [academy, fde, assessment, opencode, assessor-guidance, draft]
 ---
 
 # FDE Applied Project — Draft OpenCode Audit Instruction Packet
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Internal draft for Founder review; do not run on learner work.** The Founder selected local VS Code and OpenCode for this workflow and requested a Quintuple instruction packet to help a human reviewer audit a submitted ZIP, including advisory 0–4 technical ratings with evidence and unable-to-assess. This is proposed packet content, not an approved tool configuration, model provider, sandbox, assessment standard or live service. An instruction or folder label cannot enforce safety or confidentiality. The assigned human assessor verifies the report and owns the decision; the agent does not pass, fail, certify or issue credentials.
 
@@ -73,3 +76,4 @@ Evaluate the packet and approved configuration on representative **synthetic** p
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted a read-only OpenCode audit instruction packet and human verification flow for Founder review. |
 | v0.1 | 2026-11-23 | Incorporated the Founder-selected advisory scoring direction and linked proposed anchors; not approved for use. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

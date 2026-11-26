@@ -1,7 +1,7 @@
 ---
 title: "FDE Professional Review — Learner Brief"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,6 +17,9 @@ tags: [academy, fde, assessment, professional-review, learner-brief, draft]
 ---
 
 # FDE Professional Review — Learner Brief
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft for Founder review—not for learner use.** This proposes the learner-facing instructions for the second assessment component. The assessment blueprint and Applied Project package are still under review. No assessment, recording, upload, AI processing, learner access or certificate issuance is authorised by this draft.
 
@@ -61,3 +64,4 @@ If a question is inaccessible, factually wrong or interrupted, say what happened
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted learner-facing FDE Professional Review instructions for Founder review. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

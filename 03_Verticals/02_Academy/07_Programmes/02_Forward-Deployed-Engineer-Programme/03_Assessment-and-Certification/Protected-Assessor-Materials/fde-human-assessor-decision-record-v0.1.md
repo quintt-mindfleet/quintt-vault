@@ -1,7 +1,7 @@
 ---
 title: "FDE Assessment — Human Assessor Decision Record"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -18,6 +18,9 @@ tags: [academy, fde, assessment, assessor-record, draft]
 ---
 
 # FDE Assessment — Human Assessor Decision Record
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Internal draft for Founder review; not an operational form.** This illustrates how an assigned, Quintuple-approved FDE assessor could record an independent decision against [[fde-independent-human-decision-standards-v0.1|the proposed FDE standard]]. The Founder selected at least one reviewable actual run/test record; the final standard, safe accessible method, model/provider, record schema, access control, assessor assignment and learner release are not approved by this document. Folder placement does not protect the content.
 
@@ -61,3 +64,4 @@ The eventual process should preserve the original decision and reasoning, log au
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted a proposed human review and decision record for Founder review. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

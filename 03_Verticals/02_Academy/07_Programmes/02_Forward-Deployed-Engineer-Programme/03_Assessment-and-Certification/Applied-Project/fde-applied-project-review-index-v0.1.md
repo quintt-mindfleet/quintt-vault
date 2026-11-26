@@ -1,7 +1,7 @@
 ---
 title: "FDE Applied Project — Review Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -18,6 +18,9 @@ tags: [academy, fde, assessment, applied-project, review-index, draft]
 ---
 
 # FDE Applied Project — Review Index
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft package for Founder review.** This develops the first assessment component while the [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] remains under review. It now reflects the Founder’s later direction to submit a ZIP and use locally installed VS Code/OpenCode for the learner and assessor. The separate draft blueprint has now been reconciled to ZIP submission; neither draft is approved by publication. It does not approve the blueprint, formal use of industry cases, final assessment standards or learner release.
 
@@ -43,3 +46,4 @@ The learner brief sits in `Applied-Project/`; internal guidance sits separately 
 | v0.1 | 2026-11-23 | Indexed the proposed learner submission brief and internal assessor guidance for Founder review. |
 | v0.1 | 2026-11-23 | Recorded ZIP submission and local VS Code/OpenCode direction in this draft package; blueprint and operational reconciliation remain open. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |
