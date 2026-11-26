@@ -20,7 +20,7 @@ tags: [academy, fde, assessment, applied-project, learner-brief, draft]
 
 # FDE Applied Project — Submission Brief
 
-**Draft for Founder review — not for learner use.** This is the proposed learner-facing task for the first part of the FDE assessment. The [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] is also under review. The Founder has directed use of the continuing project and an initial repository/evidence walkthrough, without a mandatory live application demonstration. This draft does not establish final assessment requirements, eligibility, evidence sufficiency, a pass standard, GitHub access or learner release. Items presented as tasks below are **proposed requirements for review**, not rules already in force.
+**Draft for Founder review — not for learner use.** This is the proposed learner-facing task for the first part of the FDE assessment. The [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] is also under review. The Founder has directed use of the continuing project, submitted as a ZIP rather than a GitHub URL, and an initial project/evidence walkthrough without a mandatory live demonstration. VS Code and OpenCode installed on the learner’s and assessor’s respective machines are the selected working tools. The separately drafted blueprint still describes repository access and needs reconciliation; it is not silently amended by this package. This draft does not establish final assessment requirements, eligibility, evidence sufficiency, a pass standard, an upload service or learner release. Items presented as tasks below are **proposed requirements for review**, not rules already in force.
 
 ## 1. Purpose and starting point
 
@@ -32,7 +32,7 @@ The proposed formal assessment also includes a separate, recorded asynchronous A
 
 ## 2. What to submit — proposed evidence set
 
-Provide the project repository and a concise **submission guide** that points the reviewer to the relevant material. The guide can link to existing files; it need not duplicate them. The table is a proposed assessment checklist, not a final pass rule or a requirement to create eight separate documents.
+Provide a **ZIP of the project** and a concise **submission guide** inside it that points the reviewer to the relevant material. No GitHub URL or public/private repository access is required for this proposed submission. The guide can link to existing files; it need not duplicate them. The table is a proposed assessment checklist, not a final pass rule or a requirement to create eight separate documents.
 
 | Area | Point the reviewer to evidence that explains | Typical existing material |
 |---|---|---|
@@ -51,7 +51,7 @@ A simulation or proposal is valid **as evidence of what it actually shows**; it 
 
 ### Step 1 — Identify the project version
 
-Provide the project name, selected scenario ID and version, and repository location or other approved access reference. Identify the version or snapshot to review, such as a commit identifier **if one exists**. Label it `not available` if no commit or approved repository access exists; do not invent one. Describe the approach to review only after access and privacy arrangements are approved. A link by itself may not grant access, and a private-repository invitation must use the later approved process.
+Provide the project name, selected scenario ID and version, and a short description of the exact project snapshot packaged in the ZIP. If you have a commit identifier, include it as an optional reference; otherwise say `not available` rather than inventing one. The final submission method, ZIP size and file limits, receipt, version replacement and access rules remain to be approved. Do not send the ZIP until an approved submission route exists.
 
 ### Step 2 — Give the reviewer a route through the work
 
@@ -66,7 +66,7 @@ Create a short table like the one below, replacing examples with your own paths 
 | Value and handover | Actual notes or other location / `planned` | Value assumptions, demonstration plan, setup and limitations. |
 | Assistance statement | Actual location / `planned` | How assistance was used and independently inspected. |
 
-A single file can cover several areas. The final format, repository access, accessibility and equivalent alternative arrangements must be approved and disclosed before any formal submission.
+A single file can cover several areas. The final upload format, accessibility, device and equivalent alternative arrangements must be approved and disclosed before any formal submission.
 
 ### Step 3 — Explain your own work and decisions
 
@@ -81,6 +81,12 @@ In your own words, give a short explanation or annotated walkthrough of:
 7. Your relevant coding-agent or other assistance, one suggestion you inspected or changed, and something you would improve.
 
 Write plainly; a diagram or annotated code excerpt may help, but neither replaces an explanation. Alternative languages and interfaces may be valid if the common capabilities and boundaries can be reviewed. The assessment is not a test of memorising a preferred stack.
+
+### Step 4 — Assemble the ZIP
+
+Package the project source, fictional fixtures and permitted source references, submission guide, setup and handover, check record, value artefacts and assistance statement, or clearly labelled plans where an item does not exist. Keep their relative paths understandable and point the guide to files actually included. If a check produced safe, relevant output, it may be included with the check log; do not invent it. Include a short file inventory so the assessor can navigate the snapshot.
+
+Exclude passwords, tokens, keys, real personal or employer data, confidential files, unnecessary caches, virtual environments, downloaded dependencies and large generated files. Do not automatically include `.git` history: it may contain secrets or unnecessary metadata. A safe way to evidence Git learning, if needed, remains to be specified separately. The exact ZIP naming, size limits, accepted contents, accessibility and upload safeguards are open. A ZIP is a static snapshot, not proof of authorship, execution or successful delivery.
 
 ## 4. Prepare a clear evidence and test record
 
@@ -103,15 +109,15 @@ Example record: `Missing case ID — expected: invalid; method: not run; observe
 
 ## 5. Assistance, safety and integrity
 
-Coding-agent assistance is consistent with the programme's learning approach. In the proposed submission, describe the type of assistance, the project areas affected and how you inspected or checked the result. Do not imply the learner must have written all code unaided. The exact permitted tools, extent of outside help and assistance rules for formal preparation and the Professional Review remain open and must be disclosed in advance.
+VS Code and OpenCode installed on your own machine are the selected tools for this workflow; model/provider configuration and access arrangements still require review. Coding-agent assistance is consistent with the programme's learning approach. In the proposed submission, describe the type of assistance, the project areas affected and how you inspected or checked the result. Do not imply the learner must have written all code unaided. The exact permitted tools, extent of outside help and assistance rules for formal preparation and the Professional Review remain open and must be disclosed in advance.
 
-Use only the approved fictional case and synthetic material. Do not include real personal, patient, customer or employer information, passwords, API keys, access tokens or confidential documents. Do not contact a real customer, deploy an application, invoke a live service or perform an external action for this exercise. Never make a repository public by assumption. If you discover sensitive data or a potentially unsafe action, stop and use the future approved support process; no current operational route is established by this draft.
+Use only the approved fictional case and synthetic material. Do not include real personal, patient, customer or employer information, passwords, API keys, access tokens or confidential documents. Do not contact a real customer, deploy an application, invoke a live business or customer service, or perform an external business action for this exercise. Use of a model provider through OpenCode remains subject to the separately reviewed configuration. Do not make a repository public or send the ZIP to an unapproved service by assumption. If you discover sensitive data or a potentially unsafe action, stop and use the future approved support process; no current operational route is established by this draft.
 
-Relevant privacy, provider terms, repository location and the Academy's India-only learner-data storage and AI-processing target must be verified before any external processing or formal use. The Academy is not represented as providing a coding agent, GitHub account, sandbox, live service or assessment interface.
+The Founder considers US/EU-hosted model processing acceptable in principle for this fictional educational project workflow. This does not automatically change Academy learner-record storage, the Professional Review or other processing decisions. A locally installed agent can transmit project content to its chosen provider; assess provider terms, processing locations, retention, assessment IP and relevant learner-linked data before use. No approved provider configuration, upload service, sandbox or assessment interface is established by this draft.
 
 ## 6. How the submission connects to review
 
-The proposed assigned assessor would inspect the project and relevant recorded Professional Review evidence against FDE-specific standards disclosed in advance. The Professional Review would ask about your actual project and may introduce a relevant hypothetical change, such as an unavailable mock source or a request outside the scenario's authority. You explain your reasoning; a live demonstration is not initially required.
+The proposed assigned assessor would review the submitted ZIP and relevant recorded Professional Review evidence against FDE-specific standards disclosed in advance. An assessor may use locally installed VS Code and OpenCode with a future Quintuple audit instruction packet to assist a read-only review, then verify its findings against the project and submit the reviewed report as evidence under approved arrangements. An agent's suggested score, if a scoring method is later approved, is advisory; the assigned human remains accountable. The Professional Review would ask about your actual project and may introduce a relevant hypothetical change, such as an unavailable mock source or a request outside the scenario's authority. You explain your reasoning; a live demonstration is not initially required.
 
 Possible areas for assessment include the problem and authority, technical foundations, agent-assisted work, AI evidence and uncertainty, integration and access, evaluation and safety, and value and handover. These are candidate areas only. Final criteria, how the components combine, evidence sufficiency, feedback, challenge and reassessment arrangements are not yet approved. An AI's output or a coding agent's claim cannot independently award a certificate.
 
@@ -119,16 +125,17 @@ Possible areas for assessment include the problem and authority, technical found
 
 Before any eventual submission, a learner should be able to locate or clearly mark the status of:
 
-- The selected scenario, repository version or approved equivalent access reference and submission guide.
+- The selected scenario, project snapshot, ZIP inventory and submission guide.
 - The project explanation, fictional fixtures, source references, code or labelled design, and F1–F5 handoff artefacts.
 - A check record separating expected results, actual observations, simulations, failures and unrun work.
 - The value assumptions, demonstration plan or storyboard, handover and assistance statement.
 - Known gaps and questions for the later Professional Review.
 
-The final brief must disclose the approved evidence threshold, permitted assistance, standard, assessment format, accessibility and access arrangements, privacy and recording notice, human assessor role, feedback and challenge/reassessment routes **before** work counts. This draft does not establish a deadline, attempt limit, score, live demonstration or certificate.
+The final brief must disclose the approved evidence threshold, permitted assistance, standard, ZIP upload and file requirements, accessibility and access arrangements, privacy and recording notice, human assessor role, feedback and challenge/reassessment routes **before** work counts. This draft does not establish a deadline, attempt limit, score, live demonstration or certificate.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the learner-facing Applied Project submission task for Founder review; formal evidence and release decisions remain open. |
+| v0.1 | 2026-11-23 | Amended the draft to use a project ZIP and the Founder-selected local VS Code/OpenCode workflow; blueprint reconciliation and operational gates remain open. |
