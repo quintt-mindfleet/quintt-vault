@@ -30,7 +30,7 @@ For example, validation checks whether an input meets declared rules before the 
 
 Experienced developers often compress steps that beginners need to see. Start with the approved lesson objective and ask the learner to describe an input, what transforms it and the observed output. Explain one unfamiliar term at a time, then have the learner trace the flow in their own words. Offer an alternative explanation or example when needed without changing the fixed FDE programme sequence.
 
-AI assistance is allowed in project preparation under eventual disclosed rules. Invite the learner to explain the agent's change, locate the relevant file and decide how to check it. Faculty can model a debugging question but should not replace the learner's reasoning or submit a completed answer as theirs. Formal assessment assistance rules are separate and still under review.
+A I assistance is allowed in project preparation under eventual disclosed rules. Invite the learner to explain the agent's change, locate the relevant file and decide how to check it. Faculty can model a debugging question but should not replace the learner's reasoning or submit a completed answer as theirs. Formal assessment assistance rules are separate and still under review.
 
 ## Segment 03 — Worked example
 
@@ -57,3 +57,4 @@ If a priority of six is rejected but an empty priority was never checked, acknow
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
+| v0.1 | 2026-11-23 | Applied the current English Edge-TTS initialism baseline to spoken text; listening and approval remain outstanding. |

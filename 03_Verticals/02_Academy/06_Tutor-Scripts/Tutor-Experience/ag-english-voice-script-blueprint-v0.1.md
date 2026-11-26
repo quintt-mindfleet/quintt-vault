@@ -13,7 +13,7 @@ related:
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
   - "[[ag-m01-l01-english-master-script-register-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Tutor-Experience/ag-english-voice-script-blueprint-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/Tutor-Experience/ag-english-voice-script-blueprint-v0.1.md"
 tags: [academy, voice-tutor, english, edge-tts, script-blueprint, locked]
 ---
 
@@ -122,3 +122,4 @@ Tamil, Hindi, Kannada, Malayalam, Telugu and other regional variants require sep
 | v0.1 | 2026-11-23 | Added Founder-directed mandatory per-lesson explanation, analogy and example scripts, reusable choice cue and mapped optional branch-and-return model. |
 | v0.1 | 2026-11-23 | Founder clarified: author core and branch scripts and their content map now; defer all common cue identification, drafting and mapping until AG and FDE scripts are complete. |
 | v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |
+| v0.1 | 2026-11-23 | Relocated under the shared Academy tutor-script area at Founder direction; existing approved content and scope preserved. |

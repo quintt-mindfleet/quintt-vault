@@ -28,7 +28,7 @@ Where evidence is incomplete because a suitable supervised case or access is una
 
 ## Segment 02A — Context and boundaries
 
-Qualification is role-specific and evidence-based. An authorised human reviews the relevant entry, fictional assessment, supervisor observations, candidate response to feedback and any outstanding limitations against the approved FQP standard. The proposed outcomes are qualified for the named role, further development and reassessment, or not qualified; details and challenge routes require approval. No arithmetic average or AI report independently confers authority.
+Qualification is role-specific and evidence-based. An authorised human reviews the relevant entry, fictional assessment, supervisor observations, candidate response to feedback and any outstanding limitations against the approved FQP standard. The proposed outcomes are qualified for the named role, further development and reassessment, or not qualified; details and challenge routes require approval. No arithmetic average or A I report independently confers authority.
 
 A future decision record should minimise learner data and identify the standard/version, roles, evidence references, evaluator, conflict check, rationale, limitations and feedback. Define retention, correction, access and appeals before use. A qualification certificate, if any, is separate from the FDE learner completion certificate and needs a separately approved policy.
 
@@ -57,3 +57,4 @@ A candidate can be ready for faculty work while still needing assessor developme
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
+| v0.1 | 2026-11-23 | Applied the current English Edge-TTS initialism baseline to spoken text; listening and approval remain outstanding. |

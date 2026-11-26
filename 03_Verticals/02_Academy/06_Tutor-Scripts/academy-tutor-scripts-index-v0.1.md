@@ -24,9 +24,15 @@ This is the central location for English master **voice scripts**. The Founder r
 |---|---|---|
 | AG English | `AG/EN/Approved-Scripts/Module-*/` | 25 Founder-approved scripts; audio not authorised. |
 | AG FQP English | `FQP/AG/EN/Approved-Scripts/Module-*/` | Eight scripts approved; audio not authorised. |
-| FDE and common cues | Not yet recreated | Future work; do not infer legacy scripts are approved replacements. |
+| FDE English | `FDE/EN/Draft-Scripts/Module-*/` | One draft lesson script so far; 35 remain to be authored. |
+| FDE FQP English | `FQP/FDE/EN/Draft-Scripts/Module-*/` | Eight scripts are drafts; FQP content remains under review. |
+| Common cues | Deferred | Not yet authored or mapped; legacy scripts are not approved replacements. |
 
 Each script remains a separate English master, grouped by module. Protected AG script registers remain in `04_Tutor-and-Language/Script-Registers/`; the FQP map is also there. Keeping them outside this script folder helps separation but does not enforce security. See [[academy-audio-filename-dictionary-v0.1]] for proposed per-payload filenames and pending identifiers. English is the master; translations require separate review. Common greetings, closings and cue design and mapping remain deferred until AG and FDE scripts are complete.
+
+## Current FDE voice work in progress
+
+The Founder directed one lesson file with separately headed spoken segments. [[fde-m01-u01-l01-english-master-script-v0.1|FDE M01 U01 L01]] is drafted, with its [[fde-m01-u01-l01-english-master-script-register-v0.1|internal register]]. The other 35 FDE lesson scripts are not yet authored. Eight FDE FQP scripts are drafts under `FQP/FDE/EN/Draft-Scripts/`; the written FQP is separately under Founder review. The shared AG-origin Tutor Experience documents have been relocated to `Tutor-Experience/` without changing their approved scope. None of these facts authorises audio production or learner release.
 
 ## Existing scripts
 
@@ -71,3 +77,4 @@ Each script remains a separate English master, grouped by module. Protected AG s
 | v0.1 | 2026-11-23 | Replaced legacy folder inventory, organised current AG scripts, and indexed first draft FQP script and proposed audio naming. |
 | v0.1 | 2026-11-23 | Recorded approval of remaining AG scripts and FQP M01 L01, and indexed seven new FQP drafts. |
 | v0.1 | 2026-11-23 | Founder approved the AG and FQP scripts and this index or dictionary; production and release remain separate. |
+| v0.1 | 2026-11-23 | Recorded shared tutor-experience relocation and explicitly inventoried incomplete draft FDE and FDE FQP voice work. |
