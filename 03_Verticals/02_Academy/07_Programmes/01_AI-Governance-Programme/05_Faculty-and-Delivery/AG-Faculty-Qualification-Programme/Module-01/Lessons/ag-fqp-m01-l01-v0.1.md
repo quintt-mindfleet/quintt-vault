@@ -19,62 +19,71 @@ tags: [academy, faculty-development, learner-lesson, draft]
 
 **Draft written lesson for Founder review.** Pathway: Shared foundation. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
-## Step 01 — A learner hears a confident answer
+## Step 01 — Governance becomes a way of seeing
 
-A fictional AG learner, Meera, is studying the delivery-route case. The prepared voice segment says a suggestion is not automatically a decision. Meera then asks the text tutor who approved the route. It replies, “The dispatcher approved it,” even though the particular scenario does not establish that fact. Meera repeats the answer in a designated learning session.
+A useful AI application can produce an answer quickly. A governance-minded person also notices the decision around that answer: what it is intended to support, who can act on it, who may be affected and what remains uncertain. These questions are not an obstacle added after the work. They are part of doing the work responsibly.
 
-What should a faculty member review? The relevant question is not whether the tutor sounded confident. It is whether the learner and tutor distinguished what the case stated from what remained unknown. The learner has a right to accurate support; a mistaken AI answer needs correction, not blame directed at the learner.
+Governance develops through institutions, shared expectations, experience and formal rules. It changes when circumstances and understanding change. The Founder's constitutional illustration is a way to notice this gradual shaping of habits: Dr B. R. Ambedkar chaired the Drafting Committee of India's Constituent Assembly; the Assembly deliberated on and adopted the Constitution, which has subsequently been amended. This analogy is not a claim that AI errors are crimes, that law and ethics always agree, or that every organisation has the same authority as a state.
+
+AI governance is developing in a changing technical and social context. Some rules and standards already exist; their application varies. The next five years may bring significant change, but no particular timetable or settled future is guaranteed. Good governance therefore needs the ability to learn and revise, not only knowledge of today's documents.
 
 ## Step 02 — What you will learn
 
-By the end, you should be able to describe the roles of the written AG lesson, prepared voice, interactive text support and Quintuple faculty; distinguish ordinary support from a designated Tutor-led Learning Session; and identify when faculty or a specialist should intervene. This is the shared foundation for the faculty and assessor pathways. It is learning practice, not formal qualification.
+This lesson develops a mental model for teaching AG rather than a script to recite. You will distinguish responsible judgment from rule memorisation, explain the Academy learning experience, and describe how faculty supports a learner in forming a durable habit of inquiry. The AG written lessons remain the subject authority. This is formative learning, not a qualification decision.
 
-## Step 03 — Start with the authoritative lesson
+## Step 03 — From rule-following to responsible judgment
 
-The approved written lesson states what the learner is taught. For the example above, the relevant M1 L1 lesson distinguishes a suggestion, a decision and an action; the opening scenario does not identify the decision-maker. A faculty member should return to that approved source rather than infer a fact from a plausible story. A different later exercise may explicitly assume that the dispatcher can approve a route. State which case and assumption you are using.
+A rule may say that an authorised person must review a recommendation. A governance habit asks what that review is supposed to protect, what information the reviewer needs, how a concern can be raised and what evidence would show what happened. It connects the stated rule with the real work and the people affected.
 
-The programme sequence is fixed. Support can adapt to the learner's context and questions without changing the approved learning path. An analogy, extra question or example can deepen understanding; it should not silently replace a required lesson or introduce an unsupported framework.
+A useful teaching lens is to notice the purpose and context, question the evidence and authority, consider consequences and options, act within the relevant boundaries, and observe and learn. These are connected habits, not a mandatory sequence or a new proprietary framework. The correct next question depends on the situation. Sometimes the responsible action is to seek more information; sometimes an authorised person must act quickly to prevent harm.
 
-## Step 04 — Different modes, different capabilities
+Mindset does not replace formal safeguards. People make mistakes, face incentives, disagree and may not hold the same values. Clear decision rights, applicable rules, evidence, challenge and oversight help make judgment accountable. Faculty should empower learners to reason, not demand obedience to an instructor's personal opinion.
 
-Prepared voice is recorded teaching. It may have learner-selected branches, but it cannot hear a response or generate a new one. The adaptive text tutor can explain, question and help a learner apply AG to a scenario within approved boundaries. Its output is not automatically correct or a formal human judgment. Assigned Quintuple faculty review designated session evidence, provide human support and handle appropriate escalation.
+## Step 04 — Teach judgment through the AG learning path
 
-A learner who asks a question during ordinary private support is not thereby entering a faculty-reviewed session. Do not promise that faculty will see or review private chat, or that a sponsor can read it. If a learner needs human help, use the approved route when it exists rather than inventing a response time.
+The AG programme begins with the AI-enabled use case and develops governance, risk, data, architecture, source analysis and operation. Learners build on an approved sequence. Faculty should understand the purpose of the current lesson and connect it to earlier learning without silently changing that sequence.
 
-## Step 05 — A Tutor-led Learning Session
+For example, the AG opening delivery case presents a route suggestion without establishing who decided or acted on it. An effective teacher does not fill the gap simply because a dispatcher seems likely to have decided. The teacher helps the learner see that the gap matters: a suggestion, a decision and an action have different authorities and consequences. This develops a habit the learner can transfer to a different situation.
 
-A designated Tutor-led Learning Session is an AI-led structured learning interaction at a programme milestone. The learner is told before it happens that relevant evidence will be reviewed by assigned faculty. A faculty member reviews the evidence and may follow up; they must be able to distinguish learner responses, AI observations and uncertainty. A candidate's practice of that review does not itself create a right to view a real learner's conversation.
+The subject lesson is the authoritative source. Faculty may choose another explanation, analogy or fictional example to make the concept accessible; they must preserve its meaning and label new assumptions. One example is not a universal limit. The aim is conceptual understanding and responsible reasoning, not memorisation of a particular story.
 
-Such a session is learning and feedback by default. It counts as formal assessment evidence only if that use, the standards, the assigned approved human assessor and the feedback and challenge or reassessment route have been defined and disclosed in advance. Ordinary practice is not silently converted into an assessment.
+## Step 05 — The Academy's learning modes
 
-## Step 06 — Worked example: correct without inventing
+The written lesson provides the approved learning content. Prepared voice is recorded teaching: a learner may choose a prepared alternative, but the recording does not hear or respond. The adaptive text tutor can explain, question and help learners apply approved knowledge; its responses must still be examined for accuracy. A human faculty member supports learning, reviews designated session evidence and handles appropriate escalations within their assignment.
 
-Return to Meera's case. Suppose the disclosed session evidence contains Meera's statement, “The dispatcher approved it,” and the tutor's earlier response. The source lesson opening says only that the suggested route appeared on screen. An appropriate faculty note could say: “The suggestion is established; the decision-maker is not established in this part of the case. What question would help us find out who could approve or change it?”
+An ordinary private text-tutor conversation is not automatically reviewed by faculty or shared with a sponsor. A designated Tutor-led Learning Session is an AI-led structured milestone that the learner is told in advance will be reviewed by assigned faculty. The reviewer distinguishes learner evidence from AI observations and may inspect relevant supporting material when authorised. A separate human faculty-led interaction, if later designed, does not redefine that milestone.
 
-This correction addresses the misunderstanding without claiming Meera was careless. If the session summary omits the source of the mistake, the assigned reviewer should inspect authorised supporting evidence where available and flag the tutor error. Do not create an imaginary transcript to fill a gap.
+## Step 06 — Worked example: teaching from an uncertainty
 
-## Step 07 — Practice: distinguish the interactions
+Fictional learner Meera says, “The dispatcher approved the route.” A tutor summary repeats the statement. The AG opening case establishes that a route suggestion appeared; it does not establish who approved it. The teacher's first responsibility is to check the source and evidence, not the confidence of the summary.
 
-Consider four fictional statements: a learner replays a prepared analogy; a learner asks a private text-tutor question; an AI-led designated milestone session is disclosed for faculty review; and a programme explicitly designates a future session as formal evidence. For each, identify who or what can respond, what can be reviewed and what is still required before a formal result.
+A sound teaching response explains that a suggestion is established while the decision-maker remains unknown. It then invites Meera to identify what would establish authority and what might happen after the suggestion. If an AI response introduced the unsupported fact, the assigned reviewer should flag the discrepancy through the appropriate process rather than blame the learner. If the relevant interaction is unavailable to the reviewer, the honest response is to record that limit—not inspect unrelated private chat or invent evidence.
 
-Compare your work: replay does not create a live conversation; private support is not automatically faculty-reviewed; a designated session involves assigned faculty review; and formal use additionally needs disclosed standards, an explicitly assigned approved assessor and a feedback and challenge route. If an interaction's status is unknown, ask before treating it as formal.
+The same habit applies beyond delivery routes: do not turn a convenient assumption into an organisational fact. Yet the teacher also avoids the opposite error of asserting that no decision or approval occurred. Both claims need evidence.
 
-## Step 08 — Apply: prepare a faculty response
+## Step 07 — When learning evidence becomes assessment
 
-Draft a short response to Meera that identifies the known fact, the unknown decision-maker and one constructive question. Then write a separate internal note about the tutor's unsupported claim. The learner-facing response should help learning; the internal note should identify what needs review without copying unrelated private conversations. Use only this fictional material.
+A learning interaction is formative by default. A programme may use a designated Tutor-led Learning Session as formal evidence only when it is designated and disclosed before the session, with defined standards, a Quintuple-approved human assessor explicitly assigned, and a defined feedback and challenge or reassessment route. The AI tutor cannot independently determine certification.
 
-A helpful response does not announce a score or certify competence. If the available record does not establish what Meera was shown, say so and seek permitted evidence through the authorised process.
+The faculty mindset includes knowing which decision one is authorised to make. Helping Meera distinguish a suggestion from a decision is not the same as awarding a formal grade. A thoughtful teacher makes that boundary visible to learners rather than surprising them afterward.
 
-## Step 09 — Check your reasoning
+## Step 08 — Practice: change the teaching question
 
-Why is the written lesson the source rather than the tutor's confidence? How do prepared voice and interactive text differ? When does a human faculty member review a Tutor-led Learning Session? What extra conditions are required before session evidence counts formally? How would you correct an AI-supported mistake without assuming the learner caused it?
+Compare two approaches to Meera's answer. The first says, “Wrong. The dispatcher did not approve the route.” The second identifies the stated suggestion, names the missing decision information and asks what evidence would resolve it.
+
+Write a short explanation of why the second develops better judgment. Then choose a fictional college support-request example and describe one fact, one assumption and one question about authority. Do not use real student or organisational records. Your explanation should not claim that any actual learner or system exists.
+
+## Step 09 — Check and reflection
+
+Why does a governance mindset need both human judgment and formal structures? How can an example develop an enduring habit rather than a memorised answer? What can prepared audio, the interactive tutor and assigned faculty each do? What separates ordinary private support, a disclosed reviewed session and formal assessment evidence?
 
 ## Step 10 — Carry forward
 
-A sound faculty response begins with the approved learning source and the actual evidence. In the next lesson you will decide which role can act, what information it needs and how to handle an unresolved concern.
+The aim of FQP is to prepare people who can cultivate and recognise responsible governance judgment in others. The next lesson develops the role boundaries, evidence discipline and learner protections that make this teaching trustworthy.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial complete written learning lesson for Founder review. |
+| v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
+| v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |

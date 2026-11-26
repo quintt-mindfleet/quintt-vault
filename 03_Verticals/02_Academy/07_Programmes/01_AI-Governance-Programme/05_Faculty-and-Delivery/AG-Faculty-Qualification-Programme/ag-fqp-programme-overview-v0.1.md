@@ -29,7 +29,11 @@ tags: [academy, faculty-development, programme-overview, draft]
 | 2 | [[ag-fqp-m03-overview-v0.1]] — assessor pathway | Assessor and combined pathways | [[ag-fqp-m03-l01-v0.1]], [[ag-fqp-m03-l02-v0.1]] | [[ag-fqp-m03-application-v0.1]] |
 | 3 | [[ag-fqp-m04-overview-v0.1]] — supervised qualification | All candidates, after their relevant role pathway(s) | [[ag-fqp-m04-l01-v0.1]], [[ag-fqp-m04-l02-v0.1]] | [[ag-fqp-m04-application-v0.1]] |
 
-Candidates seeking both roles study both role pathways before Module 4; the exact order between the role pathways can be decided later. [[ag-fqp-integrated-application-v0.1]] provides an optional formative synthesis. Each lesson contains its own guided activity, reflection and worked example; the four applications deepen practice without creating formal assessment. [[ag-fqp-practice-and-tutor-guidance-v0.1]] contains separate internal multi-pattern support guidance.
+Candidates seeking both roles study both role pathways before Module 4; the exact order between the role pathways can be decided later. Each revised written lesson includes explanation, worked examples, reflection and formative practice. The previously drafted module applications, [[ag-fqp-integrated-application-v0.1]] and [[ag-fqp-practice-and-tutor-guidance-v0.1]] are **on hold**: review and revise them only after the written lessons are reviewed; they are not approved or ready for use.
+
+## Founder-approved educational direction
+
+Governance is taught as a developing habit of responsible judgment: noticing purpose and consequences, questioning evidence and authority, acting within appropriate boundaries, and learning as conditions change. This is an educational lens, not a rigid new framework, a replacement for formal law or a guarantee that AI governance will take any particular shape within five years. Faculty cultivate reasoning; assessors examine evidence against approved standards rather than requiring agreement with their personal views. The revised lessons are drafts for review.
 
 ## Outcomes
 
@@ -43,10 +47,11 @@ No real learner demonstration can run until the candidate-access mechanism is re
 
 ## Authoring sequence
 
-These are complete draft written lessons, not audio-generation scripts. Following the approved Academy delivery sequence, review and approve written lessons and practice first; any English master tutor scripts, pronunciation testing, regional scripts and audio require subsequent separate work and approvals. Shared greetings and cues are outside this programme-authoring unit. No real learner data is needed to study the fictional material.
+These are revised draft written lessons, not audio-generation scripts. Following the approved Academy delivery sequence, review written lessons first, then revise and review separate practice; any English master tutor scripts, pronunciation testing, regional scripts and audio require subsequent separate work and approvals. Shared greetings and cues are outside this programme-authoring unit. No real learner data is needed to study the fictional material.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial learning path, outcomes and review boundaries for Founder review. |
+| v0.1 | 2026-11-23 | Recorded approved mindset direction, revised lesson sequence and hold on prematurely drafted applications and tutor guidance. |

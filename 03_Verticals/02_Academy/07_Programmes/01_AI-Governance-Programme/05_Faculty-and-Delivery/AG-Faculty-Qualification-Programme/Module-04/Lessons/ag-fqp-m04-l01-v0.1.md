@@ -19,56 +19,61 @@ tags: [academy, faculty-development, learner-lesson, draft]
 
 **Draft written lesson for Founder review.** Pathway: Supervised qualification. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
-## Step 01 — Ready is not yet qualified
+## Step 01 — Preparation is not authority
 
-After practising a fictional teaching session, candidate Dev is asked to review a real learner's entire tutor history alone. Dev wants to help and says, “I completed the lesson, so I can take the case.” Is that enough? No. Completion, readiness for a supervised demonstration, role qualification and direct learner assignment are separate decisions.
+A candidate completes fictional teaching practice and is offered a real learner's complete tutor history. The candidate believes that good intentions and course completion make the work appropriate. Governance judgment requires a different question: who has authorised what task, what evidence is needed, how is the learner protected and who remains accountable?
 
 ## Step 02 — What you will learn
 
-You will prepare a fictional work sample, use feedback to revise it, identify the evidence needed for your role and recognise when a real demonstration must wait. This lesson teaches a pathway; it does not grant access, assign a learner or establish a qualification decision.
+You will prepare role-specific fictional evidence, use feedback to improve it and understand the conditions for being considered for a supervised real-world demonstration. Learning AG, completing FQP lessons, qualification, certification and an individual learner assignment are distinct. This lesson grants none of them.
 
-## Step 03 — From subject learning to practice
+## Step 03 — Build on the actual AG foundation
 
-Candidates learn the actual AG programme before role qualification. The timing of full AG completion relative to FQP entry, evidence of completion and whether an eventual formal AG certificate is required remain open. In FQP, start with approved lesson concepts and practise applying them in the faculty or assessor role; do not treat a relevant job title as proof of competence.
+The FQP follows learning the actual AI Governance programme; it is not a replacement subject crash course. Candidates must learn AG before role qualification so that their teaching and assessment use the same approved content learners encounter. The precise timing of full AG completion relative to starting FQP, the evidence required and any future certificate prerequisite remain open; do not invent an equivalence or threshold.
 
-A candidate seeking both roles needs evidence for both. A teaching demonstration does not automatically show fair assessment skill, and assessment skill alone does not prove facilitation capability.
+The faculty candidate should be able to explain AG with accuracy and draw out a learner's reasoning. The assessor candidate should be able to connect relevant evidence to a disclosed standard and explain a fair human judgment. A person seeking both roles needs evidence of both capabilities; a teaching sample does not automatically establish assessment skill.
 
-## Step 04 — Prepare a fictional teaching sample
+## Step 04 — Practise in a fictional environment
 
-For the faculty pathway, use the fictional delivery suggestion. Prepare a short explanation distinguishing an AI suggestion from a human or system decision, a question that makes learner reasoning visible, and a response to an unsupported claim. State what the scenario establishes. A reviewer can look for accuracy, listening, respectful language, uncertainty and appropriate escalation.
+Fictional practice creates a safe place to identify errors before a learner is affected. For faculty, a candidate might prepare an explanation of suggestion versus decision, ask a question that reveals reasoning and review a fictional AI-led session brief. They should identify the source lesson, assumptions and the limits of any analogy.
 
-If practising a designated Tutor-led Learning Session review, the fictional record must make clear which statements belong to the learner and which are AI observations. The real designated session remains AI-led; a human faculty-led meeting is a separate format.
+For assessors, a candidate may apply fictional training criteria to a fictional answer, identify evidence, write feedback and declare a potential conflict. These training criteria are not the actual AG formal rubric. A trainer can challenge the work and invite revision; neither an AI response nor an activity completion automatically qualifies the candidate.
 
-## Step 05 — Prepare a fictional evaluation
+## Step 05 — Treat feedback as evidence for development
 
-For the assessor pathway, use the fictional training criteria from the previous lesson: cause and event, consequence or affected party, and an unknown. Map a fictional answer to the criteria, identify gaps, write feedback and declare a potential conflict. These are training criteria only; they are not the final AG formal standards.
+A feedback process should make the candidate's reasoning and its consequences visible. If a fictional note calls a learner “careless” because an answer omitted an unknown, the reviewer can explain that the evidence supports a narrower observation. The candidate can revise the note to identify the missing question and a constructive next step. Record what changed and why, without pretending that one revision proves all future performance.
 
-An authorised reviewer can compare the reasoning with the practice evidence, ask questions and help the candidate correct unsupported inferences. The exercise does not itself qualify the candidate or entitle them to a real learner assignment.
+Candidates should be able to ask questions, acknowledge a gap and seek specialist help. A later qualification process must define the standards, review authority, opportunity for feedback and any challenge or reassessment for candidates. Those details are not supplied by this lesson.
 
-## Step 06 — Use feedback as evidence of development
+## Step 06 — The real-world demonstration is controlled by Quintuple
 
-Suppose a trainer notes that Dev's feedback says “the learner is careless,” but the fictional response merely omits an unknown. Dev revises it to say, “Your response identifies the risk event; add what you would need to investigate.” Record what changed and why. A single polished revision does not establish sustained competence, but it shows the candidate can respond constructively to challenge.
+The agreed pathway is fictional preparation followed by a supervised real-world demonstration for each role sought. Quintuple selects and routes a suitable interaction specifically for qualification. The not-yet-qualified candidate is not independently assigned a learner. An authorised human supervisor remains responsible for the learner's experience, and the candidate's task must be limited to its approved scope.
 
-## Step 07 — Readiness and the real-case gate
+For a real formal-assessment demonstration, an explicitly assigned Quintuple-approved assessor remains accountable for the learner's formal decision and reviews the actual relevant evidence. A candidate's proposed evaluation is not the final result. The detailed assessment standards and candidate access mechanism must be approved before any such demonstration occurs.
 
-A future authorised Quintuple reviewer may decide whether the candidate is ready to be considered for a supervised real demonstration. Before any real learner material is used, the candidate access and learner-protection process must be reconciled with the locked authorisation architecture and approved, including scope, disclosure, supervision, privacy and fallback. Formal assessor demonstration additionally requires an approved AG assessment process and an explicitly assigned approved assessor.
+## Step 07 — Readiness and access are separate gates
 
-If those conditions or an appropriate case are missing, the candidate waits. Simulation is valuable preparation but cannot be represented as the agreed real-world demonstration.
+Even a prepared candidate cannot proceed with real learner material until the locked authorisation architecture and the proposed candidate access are reconciled through an approved mechanism. Scope, learner notification, any required choice or consent, privacy, supervision, authorised reviewer, stopping conditions and fallback need definition and appropriate review. The ordinary private tutor experience is not automatically available for candidate training.
 
-## Step 08 — Practice: prepare a readiness note
+If a suitable learner, supervisor or approved arrangement is unavailable, the candidate waits. Additional fictional learning can support development, but it cannot be reported as the agreed real demonstration. Protecting a real learner from an unauthorised process is a governance decision, not an administrative inconvenience.
 
-Choose the faculty or assessor pathway, or prepare one note for each if seeking both. Identify the AG source, your fictional work sample, feedback received, one change you made, a remaining development question and the type of supervised task you hope to demonstrate. List two conditions that must be met before real learner information can be used. Do not include actual learner information.
+## Step 08 — Practice: prepare your readiness note
 
-## Step 09 — Check your reasoning
+Choose the faculty pathway, assessor pathway or both. For each, identify the approved AG concept or fictional training standard, your fictional work sample, one piece of feedback, your revision and a remaining question. Explain what the work shows and what it does not yet show. List the separate conditions needed before real learner evidence could be routed to you.
 
-Why does FQP attendance not create an assignment? What does fictional practice show and what does it not show? Why must the two pathways be demonstrated separately? What happens if there is no suitable authorised real case? Who can approve candidate access?
+Your note is formative. Do not include actual learner data, assert that permission already exists, or treat a role-specific certificate as automatically issued. Explain what you would do if no suitable supervised case is available.
+
+## Step 09 — Check and reflection
+
+Why does attendance not create authority? What can fictional practice safely reveal? Why must a dual-role candidate show both capabilities? What remains to be approved before real evidence is used? Who owns the learner's formal outcome during an assessor demonstration?
 
 ## Step 10 — Carry forward
 
-Preparation is evidence of learning, not a substitute for the role-specific supervised demonstration. The final lesson examines how Quintuple routes, reviews and quality-controls that demonstration while protecting the learner.
+A candidate develops judgment by preparing, accepting feedback and recognising their limits. The final lesson follows the proposed real-world pathway and shows how Quintuple protects the learner while reviewing the candidate.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial complete written learning lesson for Founder review. |
+| v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
+| v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |

@@ -19,56 +19,61 @@ tags: [academy, faculty-development, learner-lesson, draft]
 
 **Draft written lesson for Founder review.** Pathway: Faculty pathway. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
-## Step 01 — A confident tutor summary
+## Step 01 — A summary is a starting point, not a verdict
 
-A fictional designated session brief says, “Learner Nila understands risk and has identified a high-risk system.” The relevant learner response says: “An outdated address might delay a delivery, but I do not know how often.” No severity scale or high-risk classification is supplied. The brief sounds certain; the underlying evidence supports a narrower statement.
+An AI summary of a learner's work may sound precise while missing the learner's actual reasoning. A faculty member develops governance judgment by applying the same discipline to the summary that they expect the learner to apply to an AI output: identify its purpose, inspect relevant evidence, question the conclusion and make a responsible correction when needed.
 
 ## Step 02 — What you will learn
 
-You will review a disclosed session, separate learner evidence from tutor observations, identify a useful next teaching move and provide clear feedback. You will also practise correcting an AI-supported error and protecting information outside the assigned review.
+You will review a disclosed learning-session record, distinguish learner evidence from an AI observation, develop feedback that advances reasoning and identify an appropriate escalation. The examples are fictional; they do not establish a formal score or candidate access to real learner records.
 
-## Step 03 — Read the evidence before the label
+## Step 03 — Read with the teaching purpose in view
 
-A faculty review starts with the designated session's purpose and the evidence the assigned reviewer is authorised to inspect. Identify the learner's actual words, the tutor's observations and any uncertainty separately. A summary may be a useful pointer, not an authoritative replacement for the underlying evidence. If the necessary context is unavailable, note the limit rather than inventing a complete conversation.
+Start with the relevant approved lesson and the question or activity the learner was asked to address. A faculty review of a designated AI-led milestone should examine relevant learner responses and distinguish them from tutor observations. A summary can direct attention but is not proof of mastery or a substitute for relevant evidence. If supporting information is unavailable or outside the assignment, record that limitation and use the approved route; do not invent a transcript.
 
-## Step 04 — Interpret the learning, not the person
+A teacher's task is to identify what the learner has demonstrated, where their reasoning might develop and what support is appropriate. That requires more than counting keywords. It also requires avoiding a diagnosis or personal label based on one response.
 
-Nila has identified a possible cause and consequence and acknowledged uncertainty about frequency. That is evidence of a useful distinction. Her answer does not establish a formal severity classification or prove complete mastery. An appropriate next step is to ask which people could be affected and what evidence would help assess likelihood and impact.
+## Step 04 — Identify the governance reasoning
 
-Avoid labels such as “not serious” or “low ability.” Distinguish a conceptual gap, if supported, from a judgment about personality. Different wording or a non-specialist background is not by itself evidence of poor reasoning.
+Suppose a learner writes, “An outdated address might cause a missed delivery, but I do not know how often.” The sentence identifies a plausible condition and event and explicitly acknowledges an unknown. It does not establish actual frequency, impact on a particular shop, a formal risk rating or complete competence.
 
-## Step 05 — Feedback that can be used
+A constructive review names both the demonstrated reasoning and its boundaries. The next teaching question might ask who could be affected, what information would help assess likelihood and impact, or who can investigate. Do not force an invented probability to make the note look complete. The learner is practising risk judgment, not proving a real system failed.
 
-Effective formative feedback identifies the observed work, what is working, one or more meaningful next steps and why they matter. For example: “You identified a possible data condition and consequence, and you correctly noted the missing frequency. Add who could be affected and what you would investigate before setting a priority.”
+## Step 05 — Make feedback usable
 
-The reviewer need not limit feedback to a single example or an arbitrary word count. Do not imply a formal score or certification. Give the learner a route to ask for clarification under the actual programme process when available.
+Feedback should connect an observation to a meaningful next step. One approach is to identify the learner's relevant reasoning, explain a missing distinction or question, and suggest how to strengthen it. “You linked an old address to a possible missed delivery and noted that frequency is unknown. Add who may be affected and what evidence would help you judge the concern” is more informative than “Good answer” or “Needs improvement.”
 
-## Step 06 — Correct the tutor brief
+The number of feedback points depends on the work; there is no fixed one-example or one-point limit. Feedback should be respectful and intelligible to learners with different backgrounds. If the activity is formative, do not present it as a formal pass or certificate. If a future activity is formal, follow its separately approved standards, assignment and feedback rules.
 
-The assigned reviewer can flag the unsupported “high-risk system” label and record that the learner's words did not establish it. Depending on the approved process, the reviewer may refer the issue for tutor quality review. A later fictional summary might say: “Nila described an outdated-address risk hypothesis and noted uncertainty; additional reasoning about affected parties and evidence would be useful.”
+## Step 06 — Challenge an unsupported tutor claim
 
-This is not a diagnosis of the learner or proof that the tutor was wrong in every interaction. The correction should use only evidence relevant to the designated review.
+A reviewer must be able to question an AI brief. If it labels the fictional response a “high-risk system” while the evidence supplies no formal classification or severity scale, the appropriate action is to describe the discrepancy and ask for correction or investigation under the approved quality process. Neither the label nor the learner's simple words prove a legal category.
 
-## Step 07 — Worked review
+An internal quality note and learner-facing feedback serve different purposes. The first identifies the AI output, source evidence, limitation and responsible referral. The second helps the learner develop reasoning. Neither justifies copying unrelated private conversations, disclosing raw answers to a sponsor or implying an issue has been technically fixed.
 
-The session was disclosed for learning review. The authorised evidence is Nila's response above and the brief. The useful observation is the cause-and-consequence reasoning; the unknown is the relevant frequency and impact. The tutor's high-risk label is unsupported by these materials. Learner feedback should invite a fuller risk note; an internal issue note should identify the brief's discrepancy.
+## Step 07 — Worked example: evidence, feedback and follow-up
 
-If the record cannot establish the full question Nila answered, label that as a limitation. Do not reach into ordinary private tutoring to resolve the uncertainty without a permitted basis.
+In a fictional disclosed session, Nila gives the outdated-address response above. The tutor brief states that she has identified a high-risk system. The reviewer records the actual response, notes the supported cause-and-event reasoning and the unknown frequency, and flags the ungrounded classification. The learner receives formative guidance on affected people and evidence needed; an authorised quality reviewer receives a separate discrepancy note.
 
-## Step 08 — Practice: write both outputs
+If the reviewer later finds that the original question contained additional context, the feedback may need revision. Governance-minded teaching is willing to update a judgment when evidence changes; it does not defend the first interpretation merely to appear authoritative.
 
-Write the learner-facing feedback in your own words. Separately write a concise internal note identifying the AI-summary discrepancy, its supporting evidence and a question for the authorised quality reviewer. Then decide what you would do if a sponsor requested the full session transcript: provide only the authorised status information or refer the request, not a raw transcript by default. Use fictional content only.
+## Step 08 — Practice: write and challenge a review
 
-## Step 09 — Check your reasoning
+Write a learner-facing note and a separate internal quality note for Nila. Identify exactly which sentence supports your observation and which conclusion remains unknown. Then suppose the learner adds, “The shop could lose sales.” Revise your feedback to recognise the new evidence. Identify what you would do if a sponsor requested the full private chat.
 
-Which words came from Nila and which from the tutor's summary? What can you support from the available evidence? Why is “high-risk” not established? How does formative feedback differ from a formal assessment result? What limits the information you can share?
+Review your work: did you distinguish the formal status of the activity, limit access and avoid equating tutor confidence with learner evidence? Did the revised feedback change because of the learner's actual addition, rather than a personal impression?
+
+## Step 09 — Check and reflection
+
+How does reviewing evidence teach the governance mindset? Why can a helpful AI summary still be wrong? What makes feedback actionable? When should a reviewer revise an initial view, and what information can be shared with a sponsor?
 
 ## Step 10 — Carry forward
 
-Reviewing evidence is a human judgment, not acceptance of an AI label. Faculty candidates will later demonstrate this capability under the separately approved supervised process; practice alone is not a real learner assignment.
+Responsible faculty review connects evidence, feedback and learning while respecting privacy and authority. The assessor pathway now applies the same habits to the distinct task of formal evidence-based human judgment.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial complete written learning lesson for Founder review. |
+| v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
+| v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |

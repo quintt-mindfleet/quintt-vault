@@ -19,54 +19,63 @@ tags: [academy, faculty-development, learner-lesson, draft]
 
 **Draft written lesson for Founder review.** Pathway: Assessor pathway. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
-## Step 01 — A fluent answer and a careful answer
+## Step 01 — Assess reasoning, not performance of certainty
 
-Two fictional candidates respond to a fictional training task: identify a risk in an AI-supported delivery workflow. One writes a polished paragraph saying, “The system is dangerous.” The other writes simply: “An old address might cause a missed delivery; I would check the source and who can correct it.” Which answer provides evidence of the required reasoning? Begin with the standard, not the length or confidence of the response.
+A learner writes a fluent paragraph declaring that an AI system is dangerous. Another writes a shorter answer identifying an outdated address, a possible missed delivery and an unanswered question. The better assessment begins not with which learner sounds more authoritative, but with the defined standard and the evidence each provides.
+
+The governance mindset matters here: assessors exercise authority that affects a learner. They need the same habits they expect learners to develop—clarity of purpose, evidence, uncertainty, proportionate judgment and openness to correction. The assessor does not require agreement with their personal opinion.
 
 ## Step 02 — What you will learn
 
-You will connect disclosed standards to evidence, separate a finding from an assumption, and explain a provisional judgment. The training standard used below is fictional and is not an approved AG assessment rubric, pass mark or certification rule.
+You will connect a stated standard to learner evidence, distinguish observation from inference, and explain a bounded judgment. The practice criteria below are fictional teaching tools, not the approved AG assessment rubric, a formal pass mark or a certification rule.
 
-## Step 03 — Start with the task and standard
+## Step 03 — What a standard does
 
-Suppose a fictional training exercise asks for a cause or condition, a possible event, a consequence and an uncertainty to investigate. The practice criteria are: identify a plausible cause and event; describe a consequence or affected party; and state an appropriate unknown. These criteria exist only for this learning exercise. They do not establish formal weighting or a pass threshold.
+An assessment standard specifies what relevant capability must be demonstrated and what evidence will be considered. It should be clear to the learner before a formal activity counts. It focuses the assessment on the intended learning outcome rather than the assessor's unstated preferences. A standard about risk reasoning might examine whether the learner can explain a possible cause, event and consequence; the real AG standards and assessment format remain to be designed.
 
-A real formal assessment would require an approved task, advance-disclosed applicable standards, permitted assistance rules, an explicitly assigned Quintuple-approved human assessor, and a feedback and challenge or reassessment route. None is created by this fictional exercise.
+For this fictional lesson only, use three practice criteria: identify a plausible cause and event; describe a consequence or affected party; and state an unknown to investigate. These criteria enable practice but do not establish how any future formal AG result is scored. The existence of a training example must not be misrepresented as a published formal standard.
 
-## Step 04 — Locate evidence, then judge
+## Step 04 — Separate evidence, interpretation and judgment
 
-For each practice criterion, identify the learner's actual words and explain the connection. In the careful answer, “old address” is a condition and “missed delivery” is a possible event or consequence. Checking the source and correction process identifies a relevant unknown. The response may need more detail about who is affected, but its simpler language is not evidence of lower capability.
+Evidence is the relevant material produced or otherwise authorised for consideration. An assessor identifies what the learner actually wrote or demonstrated, then explains how that evidence relates to each applicable criterion. Interpretation is the assessor's reasoning about the evidence; it should remain distinguishable from the source. A judgment is the authorised conclusion reached under the approved process, with its limitations recorded.
 
-The polished statement may signal a concern but does not, by itself, show the required cause, event and consequence. Do not add facts the writer did not provide. If an assessment process permits clarification, use it according to the approved rules rather than inventing a rule here.
+Consider “An old address might lead to a missed delivery. The shop could lose sales. I would check when the address was last updated.” The words provide a possible cause, event, affected party, consequence and investigation question. They do not establish that an actual incident happened. A concise answer can demonstrate the standard; a polished answer may not. Do not infer misuse of AI assistance from fluency, or assume all AI assistance is prohibited or permitted without the disclosed rules.
 
-## Step 05 — Differentiate observation and inference
+## Step 05 — Recognise uncertainty without lowering the standard
 
-“The response does not name an affected party” is a bounded observation about the text. “The learner has no empathy” is an unsupported inference about the person. “The learner used AI improperly” cannot be inferred from fluent writing alone. If an authorised process allows AI or other assistance, apply its disclosed conditions; do not assume that assistance is automatically permitted or prohibited.
+Where the response is ambiguous, the assessor should identify the precise uncertainty. If an approved process permits clarification, use it according to that process; do not invent a clarification right or change the task after the fact. Where evidence is missing, record what was not demonstrated rather than manufacturing a fact that would complete the response.
 
-## Step 06 — Worked evaluation
+The same fairness applies to the standard itself. An assessor may suspect a criterion is unclear, conflicting or incomplete. They should raise that issue through the authorised route rather than create an undisclosed word count, a preferred industry example or a required conclusion. The aim is neither to pass everyone nor to find fault; it is to reach a justifiable human judgment against the actual standard.
 
-Training criterion: identify a plausible cause and event. Evidence: “An old address might cause a missed delivery.” Reasoning: the response connects a data condition to a possible delivery problem. Limit: it does not establish how frequently this occurs. Next question for learning: “Who might be affected, and what would help you investigate?”
+## Step 06 — Build a traceable evidence record
 
-This is a formative example, not a final grade. A formal result must follow the actual approved AG standards and be made by the explicitly assigned approved human assessor. A candidate can draft an evaluation only under the separately approved supervised arrangement.
+A useful working record connects each applicable criterion to the relevant learner evidence, the assessor's reasoning and any limitation or question. It should distinguish the formal task from ordinary private tutoring and use only evidence authorised for the assignment. The record may contain sensitive material; access, sharing, retention and correction need an approved process.
 
-## Step 07 — Fairness and conflict
+A Quintuple-approved human assessor must be explicitly assigned to formal work. Faculty status alone does not confer assessor authority, a trainee's proposed evaluation is not the learner's final result, and an AI tutor cannot independently certify. An organisation sponsor cannot appoint the assessor or automatically receive raw answers and private notes.
 
-Assess the substance relevant to the standard. Do not substitute a preference for accent, occupation, institution or polished language. Apply the same approved criteria consistently while considering relevant accessibility arrangements defined by the programme. If you know a learner, have a reporting relationship, or have another potential conflict, declare it through the approved process rather than assuming you can be impartial. An assessor must not assess their own submission.
+## Step 07 — Worked example: two responses
 
-## Step 08 — Practice: create an evidence trail
+For the fictional training criteria, response A says, “The system is dangerous.” Response B says, “An old address might lead to a missed delivery. The shop could lose sales. I would check when the address was last updated.” Response A raises a concern but does not supply the requested cause, event and investigation question in the words provided. Response B supplies evidence of all three practice criteria. Neither answer alone proves what happened in an actual organisation.
 
-For both fictional responses, write a three-column note: practice criterion, exact evidence and your reasoning or uncertainty. Identify what is absent without declaring the whole person incapable. Draft a request for clarification that would be appropriate in a learning exercise. Then explain what extra approvals would be needed before the same work could become a formal assessment. Do not use a real learner response.
+A fair note cites the words and explains the connection. It does not say that response A's author lacks intelligence or that response B's author has mastered all AG topics. Nor does it convert this fictional exercise into a formal grade. If further evidence is later provided under a permitted process, the assessor should reconsider the bounded conclusion.
 
-## Step 09 — Check your reasoning
+## Step 08 — Practice: construct an evidence trail
 
-What evidence supports each criterion? What did you infer beyond the words? Why is presentation fluency not a substitute for the stated standard? What is different between a fictional training rubric and an approved AG formal standard? Who makes the formal learner decision?
+For each response, prepare a table with the fictional criterion, exact words, your interpretation and any uncertainty. Write a short formative feedback note that identifies what is present and what could be developed. Consider whether your language rewards style rather than reasoning. Identify a potential conflict—for example, you manage the learner—and state that it must be declared and handled through Quintuple's future approved process.
+
+Then explain what additional conditions would be necessary before an actual learner's evidence could count formally. Use fictional material only; this exercise does not grant a candidate access to real learner work.
+
+## Step 09 — Check and reflection
+
+How do evidence, interpretation and judgment differ? Why is a fictional training standard not the formal AG rubric? What should happen when a criterion is ambiguous? How can an assessor recognise uncertainty without abandoning the standard? Who is accountable for a formal learner outcome?
 
 ## Step 10 — Carry forward
 
-An assessor must show the path from standard to evidence to reasoned judgment. Next you will practise feedback, calibration and the handling of disagreement without pretending that assessment rules have already been set.
+A defensible assessment makes the connection from standard to evidence to human judgment visible. The next lesson addresses feedback, calibration and how responsible assessors respond when their first view is challenged.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial complete written learning lesson for Founder review. |
+| v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
+| v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |

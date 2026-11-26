@@ -19,64 +19,61 @@ tags: [academy, faculty-development, learner-lesson, draft]
 
 **Draft written lesson for Founder review.** Pathway: Faculty pathway. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
-## Step 01 — Two learners, one concept
+## Step 01 — Teaching the habit, not the slogan
 
-Fictional learners Asha, a student, and Ravi, an operations manager, both say: “A human clicked approve, so the A I decision was properly supervised.” Asha asks for a simpler explanation; Ravi asks for a business example. The teaching task is to meet both needs while preserving the same AG concept: a click alone does not establish meaningful review.
+A learner can repeat “accountability is important” and still struggle to identify who can decide, challenge or respond in a real workflow. The faculty member's task is to make governance visible in a decision, not simply deliver a definition. Teaching succeeds when learners can transfer a way of reasoning to a situation they have not memorised.
 
 ## Step 02 — What you will learn
 
-You will explain a concept accurately, use questions to find the learner's reasoning, adapt an example without changing the curriculum, and recognise the limits of an analogy. You will practise before undertaking any future supervised real interaction.
+You will learn a method for preparing an explanation, identifying learner reasoning, adapting to a context, and using examples and analogies without altering the approved AG content. This is the faculty pathway; it does not establish assessor authority or a formal faculty qualification.
 
-## Step 03 — Find the actual misunderstanding
+## Step 03 — Prepare the concept before the example
 
-Begin by asking what the learner believes the button establishes. “What could the reviewer see before clicking?” or “Could they challenge the suggestion?” makes the reasoning visible. Listen to the answer; do not diagnose the person as careless. If a learner has not yet studied a related concept, help them use the current lesson rather than assuming advanced expertise.
+Begin with the authoritative lesson and identify its teaching purpose. For meaningful oversight, the AG lesson distinguishes a person's presence from their genuine opportunity to affect an outcome. Relevant questions include what the reviewer can see, whether they understand limitations, whether they have authority and time to act, and where a concern can go.
 
-The relevant AG lesson explains that information, time, authority and a response route matter. A button can record an action, but by itself does not prove meaningful oversight. It also does not prove that no review occurred; evidence is needed in either direction.
+The concept is not “human approval always fails.” Nor is it “a human click makes a system safe.” The teaching goal is to help the learner investigate the actual arrangement. Keep the intended concept, common misunderstandings, evidence boundaries and source at hand before choosing an example.
 
-## Step 04 — Explain before multiplying examples
+## Step 04 — Discover the learner's reasoning
 
-A clear explanation might be: “Approval is an action. To know whether the review was meaningful, we need to understand what the person could see, whether they could change or reject the suggestion, and what happened if they found a problem.” Then ask the learner to apply that distinction.
+A question should reveal how the learner reached a conclusion, not test whether they can guess the faculty member's preferred wording. If a learner says that an approval button proves oversight, ask what the reviewer knew and could do before approval. Their answer may expose an assumption about information, authority or time.
 
-Accuracy matters more than adopting a rigid speaking formula. Refer back to the approved lesson where needed. If the learner asks whether a particular legal obligation applies, identify the uncertainty and refer it to an appropriate specialist rather than inventing a legal conclusion.
+Listen for what is already correct. The learner may rightly recognise that a person performed an action while overestimating what that action proves. Explain the distinction, then let them use it in a related scenario. Do not equate a hesitant answer, accent or unfamiliar business context with an inability to reason. Ask further questions where evidence is incomplete.
 
-## Step 05 — An analogy with limits
+## Step 05 — Build a clear explanation
 
-A passenger may be asked to confirm a journey, but the confirmation button alone does not show whether the passenger could see the destination or change it. This helps illustrate why information and authority matter. Its limit is important: an organisational AI workflow can involve multiple affected people, automated actions and different legal responsibilities. Do not infer that a passenger analogy determines who is accountable in a real organisation.
+An explanation has a teaching claim, reasoning and a boundary. A suitable claim is that a recorded approval can show an action occurred, but may not show whether review was meaningful. The reasoning is that meaningful review may depend on information, capacity, authority and response to exceptions. The boundary is that evidence is needed before deciding whether a particular arrangement works.
 
-## Step 06 — Use a scenario without inventing facts
+Use terminology when it helps, and explain it in ordinary language. A detailed example may be appropriate for one learner; a concise comparison may help another. Several examples or analogies are allowed when they serve learning. Faculty should not rewrite the fixed programme path or introduce unsupported proprietary frameworks while adapting support.
 
-For Ravi, propose a fictional warehouse tool that suggests inspection order. State the assumptions: a staff member is permitted to approve or change the order; the screen shows the order but its supporting data is unknown. Ask what more he would need to know. For Asha, the same distinction can be explored through a fictional college support queue.
+## Step 06 — Use analogies with care
 
-Make it clear when a fact is an exercise assumption, not a claim about the learner's employer or an approved case. A named teaching case is not automatically an approved reusable Context Pack. Avoid requesting real customer or student information.
+An analogy creates a bridge between a familiar situation and an unfamiliar idea. A person asked to confirm a journey may need to see the destination and be able to change it; a button alone does not establish those conditions. The comparison illustrates information and authority. It does not resolve every organisational accountability, privacy or legal question in an AI workflow.
 
-## Step 07 — Worked dialogue
+State the limit explicitly when a learner might otherwise transfer a misleading feature. Do not treat the analogy as evidence of what happened in a real system. If an analogy fails for the learner, try a different explanation instead of insisting that the learner accept the comparison.
 
-Learner: “The person approved it, so the system was supervised.”
+## Step 07 — Worked example: two contexts, one concept
 
-Faculty: “Approval tells us an action took place. What information did the person have, and could they change the suggestion?”
+A fictional student considers a college tool suggesting the order of support requests. A fictional operations manager considers a warehouse tool suggesting inspection order. In both examples, assume a person may approve or change the order; do not assume what information the screen shows. Faculty can ask each learner what evidence would establish a genuine opportunity to challenge the suggestion.
 
-Learner: “The case does not say.”
+The contexts are different, but the governance reasoning transfers: identify the decision, authority, available information, affected people and unknowns. A teacher can use each learner's context without declaring a real college or employer has the stated process. Approved teaching cases and Context Packs have their own review status; an invented classroom example is not automatically an approved reusable pack.
 
-Faculty: “Exactly. We should record that as unknown. If they could not see relevant information or raise a concern, a click alone would not establish meaningful review. What would you ask next?”
+## Step 08 — Practice: design a teaching intervention
 
-This exchange supports reasoning without pretending that every human review fails or that the faculty member already knows the answer.
+Choose one approved AG concept: suggestion versus decision, a risk hypothesis, or meaningful oversight. Write a short teaching claim, a question that reveals a likely misunderstanding, an explanation, a fictional example and one analogy limit. Then identify a fact that is not established. Explain how you would change the explanation for a student and a professional without changing its substance.
 
-## Step 08 — Practice: teach the distinction
+Review whether your question allows the learner to reason, whether your example accidentally invents an organisational control, and whether a specialist question should be referred. This practice is formative and fictional; it does not grant a real learner assignment.
 
-Write two short explanations of the same concept: one without specialist vocabulary and one using a fictional workplace example. Add a question that invites the learner to reason, an analogy and one sentence stating its limit. Then identify any statement that turns an unknown into a fact. Revise it.
+## Step 09 — Check and reflection
 
-A useful response may include several examples where helpful; there is no one-example-per-block restriction. The learner's situation may need a different approach, but it does not change the programme's authorised sequence.
-
-## Step 09 — Check your reasoning
-
-What did you ask before explaining? How does a button differ from evidence of meaningful review? Which details did you invent for your example, and did you label them? What does your analogy fail to capture? When would you seek specialist help instead of answering confidently?
+What habit of judgment does your intervention develop? What would you listen for before choosing an explanation? How can a useful analogy mislead? Why should context change the explanation but not the approved concept? What would you do if you did not know the answer?
 
 ## Step 10 — Carry forward
 
-Good facilitation makes the learner's reasoning visible and helps them improve it. Next you will review a designated learning-session record and write feedback without confusing AI observations with learner evidence.
+Teaching governance means helping people build their own defensible judgment. The next lesson considers how faculty review evidence of that learning, provide feedback and correct an unsupported AI observation.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial complete written learning lesson for Founder review. |
+| v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
+| v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |
