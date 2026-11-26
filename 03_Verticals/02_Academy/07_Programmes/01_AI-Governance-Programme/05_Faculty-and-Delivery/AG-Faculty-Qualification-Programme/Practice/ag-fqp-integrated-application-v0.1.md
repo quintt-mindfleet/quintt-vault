@@ -1,7 +1,7 @@
 ---
 title: "AG FQP — Integrated Fictional Application"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[ag-fqp-practice-and-tutor-guidance-v0.1]]"
   - "[[ag-fqp-fictional-context-packs-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Practice/ag-fqp-integrated-application-v0.1.md"
-tags: [academy, faculty-development, formative-practice, draft]
+tags: [academy, faculty-development, formative-practice, locked]
 ---
 
 # AG FQP — Integrated Fictional Application
 
-**Draft formative application; not a formal project, qualification or assessment.** Combine the shared foundation, the role pathway(s) you are pursuing and the supervised-demonstration learning. Use only the fictional information below.
+**Founder-approved and locked formative application; learner release remains separate.** This is not a formal project, qualification or assessment. Combine the shared foundation, the role pathway(s) you are pursuing and the supervised-demonstration learning. Use only the fictional information below.
 
 ## Activity definition
 
@@ -49,3 +49,4 @@ The original scenario and the new learner statement do not establish a route bei
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial integrated fictional application for Founder review. |
 | v0.1 | 2026-11-23 | Reviewed against approved written lessons; remains draft and formative. |
+| v0.1 | 2026-11-23 | Founder approved and locked this practice content; learner release, real-world demonstration and operational permissions remain separate. |

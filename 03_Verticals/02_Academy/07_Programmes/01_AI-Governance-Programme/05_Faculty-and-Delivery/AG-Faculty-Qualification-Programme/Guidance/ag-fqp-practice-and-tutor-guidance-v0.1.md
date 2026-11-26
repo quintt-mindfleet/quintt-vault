@@ -1,7 +1,7 @@
 ---
 title: "AG FQP — Internal Practice and Tutor Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
   - "[[ag-fqp-fictional-context-packs-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Guidance/ag-fqp-practice-and-tutor-guidance-v0.1.md"
-tags: [academy, faculty-development, tutor-guidance, draft]
+tags: [academy, faculty-development, tutor-guidance, locked]
 ---
 
 # AG FQP — Internal Practice and Tutor Guidance
 
-**Internal draft for Founder review; not learner-facing content, a deployed tutor configuration or a formal assessment.** Each activity uses the agreed content formula: **Activity Definition + multiple Teaching Response Patterns + Context Pack**. The learner-facing activity supplies its own definition, task and general fictional scenario. [[ag-fqp-fictional-context-packs-v0.1]] records its facts and unknowns separately. These logical elements are not a final schema or implementation. Each activity and each pack is draft; a pack's presence does not make it an approved reusable Context Pack or promote any unapproved AG teaching case.
+**Founder-approved and locked internal guidance; not learner-facing content, a deployed tutor configuration or a formal assessment.** Each activity uses the agreed content formula: **Activity Definition + multiple Teaching Response Patterns + Context Pack**. The learner-facing activity supplies its own definition, task and general fictional scenario. [[ag-fqp-fictional-context-packs-v0.1]] records its facts and unknowns separately. These logical elements are not a final schema or implementation. The FQP activities and their activity-specific fictional packs are approved for their stated instructional scope; broader reuse requires fit review and does not promote any unapproved AG teaching case. Approval is not learner release.
 
 ## Activity-specific teaching response patterns
 
@@ -47,7 +47,7 @@ These are starting points—not a classifier, mandatory wording or exhaustive re
 - **Candidate supplies real personal or confidential data:** do not ask for more; suggest returning to the supplied fictional context and use the applicable approved safety/privacy process. Do not promise deletion or claim a deployed system can enforce it.
 - **Legal, specialist or access uncertainty:** acknowledge the limit and identify the responsible decision-maker or specialist; do not invent consent rules, legal deadlines or permission for trainee access.
 - **Feedback appears supportive but hides an error:** ground correction in the approved lesson and actual evidence; a tutor's reassuring tone is not evidence of mastery. Do not independently grade or grant certification.
-- **Context is not a fit:** the learner's supplied general fictional activity context is the starting point when approved; until then all materials remain drafts. Additional context packs need separate review, and onboarding/data collection remains deferred.
+- **Context is not a fit:** the approved general fictional activity context is the starting point for its paired activity, subject to learner-release approval. Additional context packs need separate review, and onboarding/data collection remains deferred.
 
 ## Level and authority boundaries
 
@@ -55,7 +55,7 @@ Lesson companions expand—not amend—the locked written lesson. Module and int
 
 ## Review and future change
 
-Check educational accuracy, accessible language, candidate feedback, fit for both faculty and assessor paths, context provenance, privacy, human-review capacity and measured learner time. Candidate and reviewer effort must be measured against the provisional 10–20-hour FQP target rather than assumed. Later revisions follow source lesson changes and do not silently alter locked AG or FQP lessons. Tutor scripting, regional scripts, frontend, database, real-case access, certification operations and audio remain outside this draft.
+Check educational accuracy, accessible language, candidate feedback, fit for both faculty and assessor paths, context provenance, privacy, human-review capacity and measured learner time. Candidate and reviewer effort must be measured against the provisional 10–20-hour FQP target rather than assumed. Later revisions follow source lesson changes and do not silently alter locked AG or FQP lessons. Tutor scripting, regional scripts, frontend, database, real-case access, certification operations and audio remain outside this guidance.
 
 ## CHANGELOG
 
@@ -63,3 +63,4 @@ Check educational accuracy, accessible language, candidate feedback, fit for bot
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial practice and tutor authoring guidance for Founder review. |
 | v0.1 | 2026-11-23 | Reworked against approved FQP lessons with activity-specific multi-pattern support and separate fictional context register; remains draft. |
+| v0.1 | 2026-11-23 | Founder approved and locked this practice content; learner release, real-world demonstration and operational permissions remain separate. |

@@ -1,7 +1,7 @@
 ---
 title: "AG FQP Module 04 — Supervised Qualification Application"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[ag-fqp-practice-and-tutor-guidance-v0.1]]"
   - "[[ag-fqp-fictional-context-packs-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Practice/ag-fqp-m04-application-v0.1.md"
-tags: [academy, faculty-development, formative-practice, draft]
+tags: [academy, faculty-development, formative-practice, locked]
 ---
 
 # AG FQP Module 04 — Supervised Qualification Application
 
-**Draft formative learning activity for Founder review.** This fictional activity is not a formal assessment, qualification or certificate. No real learner information is required. Record your reasoning, not merely a label; support from a text tutor is optional if available.
+**Founder-approved and locked formative learning activity; learner release remains separate.** This fictional activity is not a formal assessment, qualification or certificate. No real learner information is required. Record your reasoning, not merely a label; support from a text tutor is optional if available.
 
 ## Activity definition
 
@@ -49,3 +49,4 @@ If you disagree with a suggested interpretation, explain your reasoning and what
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial fictional formative application for Founder review. |
 | v0.1 | 2026-11-23 | Reviewed against the approved written lessons; draft remains for Founder review and fictional contexts are not approved for reuse. |
+| v0.1 | 2026-11-23 | Founder approved and locked this practice content; learner release, real-world demonstration and operational permissions remain separate. |

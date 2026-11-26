@@ -18,7 +18,7 @@ tags: [academy, faculty-development, programme-overview, draft]
 
 # AG Faculty Qualification Programme — Learning Programme Overview
 
-**Draft written programme for Founder review.** This AG-specific FQP follows learning the actual AI Governance programme. It prepares faculty, assessors or both; it does not replace AG subject learning or establish a stand-alone crash-course qualification. The Founder-approved blueprints define the direction. The eight revised written lessons are Founder-approved and locked; practice remains draft for review; no certificate, formal assessment, live learner demonstration, external processing or product implementation is authorised here.
+**Draft written programme for Founder review.** This AG-specific FQP follows learning the actual AI Governance programme. It prepares faculty, assessors or both; it does not replace AG subject learning or establish a stand-alone crash-course qualification. The Founder-approved blueprints define the direction. The eight revised written lessons are Founder-approved and locked; practice is Founder-approved and locked; no certificate, formal assessment, live learner demonstration, external processing or product implementation is authorised here.
 
 ## Learning path
 
@@ -29,7 +29,7 @@ tags: [academy, faculty-development, programme-overview, draft]
 | 2 | [[ag-fqp-m03-overview-v0.1]] — assessor pathway | Assessor and combined pathways | [[ag-fqp-m03-l01-v0.1]], [[ag-fqp-m03-l02-v0.1]] | [[ag-fqp-m03-application-v0.1]] |
 | 3 | [[ag-fqp-m04-overview-v0.1]] — supervised qualification | All candidates, after their relevant role pathway(s) | [[ag-fqp-m04-l01-v0.1]], [[ag-fqp-m04-l02-v0.1]] | [[ag-fqp-m04-application-v0.1]] |
 
-Candidates seeking both roles study both role pathways before Module 4; the exact order between the role pathways can be decided later. Each revised written lesson includes explanation, worked examples, reflection and formative practice. The lesson-practice companions, module applications, [[ag-fqp-integrated-application-v0.1]], [[ag-fqp-practice-and-tutor-guidance-v0.1]] and [[ag-fqp-fictional-context-packs-v0.1]] are drafted for review against the approved lessons; none is approved or ready for learner use. Each module overview links its two lesson companions.
+Candidates seeking both roles study both role pathways before Module 4; the exact order between the role pathways can be decided later. Each revised written lesson includes explanation, worked examples, reflection and formative practice. The lesson-practice companions, module applications, [[ag-fqp-integrated-application-v0.1]], [[ag-fqp-practice-and-tutor-guidance-v0.1]] and [[ag-fqp-fictional-context-packs-v0.1]] are Founder-approved and locked for their stated FQP scope; learner release and deployment remain separate. Each module overview links its two lesson companions.
 
 ## Founder-approved educational direction
 
@@ -47,7 +47,7 @@ No real learner demonstration can run until the candidate-access mechanism is re
 
 ## Authoring sequence
 
-The approved written lessons are not audio-generation scripts. Following the approved Academy delivery sequence, written lessons have been approved; review the separate practice drafts next; any English master tutor scripts, pronunciation testing, regional scripts and audio require subsequent separate work and approvals. Shared greetings and cues are outside this programme-authoring unit. No real learner data is needed to study the fictional material.
+The approved written lessons are not audio-generation scripts. Following the approved Academy delivery sequence, written lessons have been approved; the separate practice set is also approved; any English master tutor scripts, pronunciation testing, regional scripts and audio require subsequent separate work and approvals. Shared greetings and cues are outside this programme-authoring unit. No real learner data is needed to study the fictional material.
 
 ## CHANGELOG
 
@@ -56,3 +56,4 @@ The approved written lessons are not audio-generation scripts. Following the app
 | v0.1 | 2026-11-23 | Initial learning path, outcomes and review boundaries for Founder review. |
 | v0.1 | 2026-11-23 | Recorded approved mindset direction, revised lesson sequence and hold on prematurely drafted applications and tutor guidance. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of written lessons and linked revised practice drafts for separate review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the FQP practice set, teaching guidance and activity-specific context register; learner release remains separate. |

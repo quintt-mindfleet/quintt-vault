@@ -24,7 +24,7 @@ tags: [academy, faculty-development, module-overview, draft]
 1. [[ag-fqp-m03-l01-v0.1]]
 2. [[ag-fqp-m03-l02-v0.1]]
 
-Complete the shared foundation first; undertake the faculty pathway, assessor pathway or both as appropriate; then proceed to the supervised qualification learning. All exercises are fictional formative learning, not formal qualification. The real-world demonstration remains blocked until its required approvals and protections exist. For review, use the draft lesson companions [[ag-fqp-m03-l01-practice-v0.1]] and [[ag-fqp-m03-l02-practice-v0.1]], followed by [[ag-fqp-m03-application-v0.1]]. These are formative drafts, not approved for learner release.
+Complete the shared foundation first; undertake the faculty pathway, assessor pathway or both as appropriate; then proceed to the supervised qualification learning. All exercises are fictional formative learning, not formal qualification. The real-world demonstration remains blocked until its required approvals and protections exist. The approved lesson companions are [[ag-fqp-m03-l01-practice-v0.1]] and [[ag-fqp-m03-l02-practice-v0.1]], followed by [[ag-fqp-m03-application-v0.1]]. These are approved formative content; learner release remains separate.
 
 ## CHANGELOG
 
@@ -32,3 +32,4 @@ Complete the shared foundation first; undertake the faculty pathway, assessor pa
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial module sequence and outcomes for Founder review. |
 | v0.1 | 2026-11-23 | Linked draft practice companions and application following written-lesson approval. |
+| v0.1 | 2026-11-23 | Recorded approval of the formative practice set; learner release remains separate. |
