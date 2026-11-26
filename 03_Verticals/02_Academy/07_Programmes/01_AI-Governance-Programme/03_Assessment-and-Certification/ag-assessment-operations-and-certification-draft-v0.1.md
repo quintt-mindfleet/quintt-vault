@@ -18,6 +18,8 @@ tags: [academy, assessment, ai-governance, operations, draft]
 
 # AG Formal Assessment — Operations, Fairness and Certification Decisions
 
+> **Subsequent direction and review:** AI conducts the initial asynchronous Professional Review and an assigned approved human independently decides the outcome. The agreed review assistance boundary and later proposed rules are in [[ag-formal-assessment-combined-review-v0.1]]; statements below that the format or all review assistance is undecided are historical. Detailed policy and live use remain unapproved.
+
 **Internal operational design draft for Founder review; not a live policy, access grant or implementation.** This document identifies required handoffs and proposed safeguards. It does not set attempt limits, a time guarantee, issuance entitlement, legal basis or a certification outcome.
 
 ## Proposed operating sequence

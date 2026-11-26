@@ -18,6 +18,8 @@ tags: [academy, assessment, ai-governance, learner-assessment, draft]
 
 # AG Formal Assessment — Applied Project
 
+> **Subsequent direction:** The Founder approved the College Support Queue for the initial formal assessment and an asynchronous AI-conducted Professional Review with an independent human assessment. References below to the case as unapproved and to the human asking the initial review questions reflect the original draft. See [[ag-formal-assessment-combined-review-v0.1]] for the remaining proposals; no live learner use is authorised.
+
 **Draft learner-facing formal task for Founder review. Do not issue to learners yet.** Both this Applied Project and the [[ag-professional-review-assessment-v0.1|Professional Review]] are required under the Founder-agreed AG assessment direction. This draft is not an approved assessment, pass standard, certificate policy or permission to submit real information.
 
 ## Purpose
