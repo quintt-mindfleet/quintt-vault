@@ -17,7 +17,7 @@ tags: [academy, tutor, english, internal-register, draft]
 
 # AG M06-L03 — English Master Script Register
 
-**Internal draft.** Approved written lesson: [[ag-m06-l03-selected-global-frameworks-v1.0]]. Spoken payloads: [[ag-m06-l03-english-master-script-v0.1]]. This register is not spoken text or part of the script-only handoff. Scripts and mappings require Founder review; no audio is authorised. **Module 6 release gate:** current authoritative source, commencement and applicability checks and qualified legal review are required before production or learner release; the written lesson approval does not satisfy that gate.
+**Internal draft.** Approved written lesson: [[ag-m06-l03-selected-global-frameworks-v1.0]]. Spoken payloads: [[ag-m06-l03-english-master-script-v0.1]]. This register is not spoken text or part of the script-only handoff. The Founder approved the script; this internal mapping remains draft and no audio is authorised. **Module 6 release gate:** current authoritative source, commencement and applicability checks and qualified legal review are required before production or learner release; the written lesson approval does not satisfy that gate.
 
 ## Core mapping
 
@@ -49,3 +49,4 @@ Branches extend, not replace, core teaching. Review each branch with its entry a
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core-to-lesson and optional branch mapping for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the script; mapping and production gates remain separate. |

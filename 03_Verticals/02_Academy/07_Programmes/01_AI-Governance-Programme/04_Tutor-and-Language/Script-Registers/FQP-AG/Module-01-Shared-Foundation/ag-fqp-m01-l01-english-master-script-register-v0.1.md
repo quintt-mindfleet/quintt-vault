@@ -17,7 +17,7 @@ tags: [academy, faculty-development, tutor, internal-register, draft]
 
 # AG FQP M01 L01 — English Master Script Register
 
-**Internal draft; not part of the script-only operator package.** Source [[ag-fqp-m01-l01-v0.1]]; payloads [[ag-fqp-m01-l01-english-master-script-v0.1]]. No audio is generated or approved. Common cue identification, authoring and mapping are deferred until all AG and FDE scripts are complete.
+**Internal draft register; script approved but register not approved or part of the script-only operator package.** Source [[ag-fqp-m01-l01-v0.1]]; payloads [[ag-fqp-m01-l01-english-master-script-v0.1]]. No audio is generated or approved. Common cue identification, authoring and mapping are deferred until all AG and FDE scripts are complete.
 
 | Segment | Source lesson step | Purpose |
 |---|---|---|
@@ -40,10 +40,11 @@ tags: [academy, faculty-development, tutor, internal-register, draft]
 | Segment 04 / evolving collective practice | Branch 02 — different analogy and its limits | Segment 05 |
 | Segment 07 / distinguishing suggestion from action | Branch 03 — additional fictional college example | Segment 08 |
 
-Review core-only and each optional branch join, source fidelity, accessibility and acoustic treatment. Segment headings are not speech. The filename dictionary proposes asset names but does not assert files exist. The next FQP scripts remain unwritten. Voice settings, listening tests, service rights and processing location remain unverified; approval of scripts, audio generation and learner release are separate.
+Review core-only and each optional branch join, source fidelity, accessibility and acoustic treatment. Segment headings are not speech. The filename dictionary proposes asset names but does not assert files exist. Later FQP scripts require their own review. Voice settings, listening tests, service rights and processing location remain unverified; approval of scripts, audio generation and learner release are separate.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial source and branch mapping for the first FQP script draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the source script; this register remains draft. |
