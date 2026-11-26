@@ -1,7 +1,7 @@
 ---
 title: "AG Formal Assessment — Applied Project"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,14 +13,15 @@ related:
   - "[[ag-case-02-college-support-review-v1.0]]"
   - "[[ag-assessment-standards-and-assessor-guidance-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/03_Assessment-and-Certification/Applied-Project/ag-applied-project-assessment-v0.1.md"
-tags: [academy, assessment, ai-governance, learner-assessment, draft]
+tags: [academy, assessment, ai-governance, learner-assessment, locked]
 ---
 
 # AG Formal Assessment — Applied Project
 
-> **Subsequent direction:** The Founder approved the College Support Queue for the initial formal assessment and an asynchronous AI-conducted Professional Review with an independent human assessment. References below to the case as unapproved and to the human asking the initial review questions reflect the original draft. See [[ag-formal-assessment-combined-review-v0.1]] for the remaining proposals; no live learner use is authorised.
+> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.1]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.1]].
 
-**Draft learner-facing formal task for Founder review. Do not issue to learners yet.** Both this Applied Project and the [[ag-professional-review-assessment-v0.1|Professional Review]] are required under the Founder-agreed AG assessment direction. This draft is not an approved assessment, pass standard, certificate policy or permission to submit real information.
+
+**Founder-approved learner task; do not issue to learners before release approval.** Both this Applied Project and the [[ag-ai-conducted-professional-review-content-v0.1|Professional Review]] are required. Approval does not permit submission of real information or authorise live assessment.
 
 ## Purpose
 
@@ -28,7 +29,7 @@ Show how you make a bounded, evidence-aware governance proposal for an AI-enable
 
 ## Fictional assessment case — College Support Queue
 
-This **proposed formal-assessment case** adapts the Founder-approved formative [[ag-case-02-college-support-review-v1.0]]; its use as formal assessment still needs separate assessment-fit and integrity approval. It does not depict a real college.
+This **approved formal-assessment case** adapts the Founder-approved formative [[ag-case-02-college-support-review-v1.0]]. It does not depict a real college. Fit, prior exposure and fairness still require validation before release.
 
 - A fictional college support team receives student support requests. It is considering a tool that would display a suggested order for staff to review them. A staff member would decide which request to review next. The tool is not described as deciding admission, grades, clinical treatment or discipline.
 - A team coordinator proposed the tool. Who may approve the use, override a suggestion or handle an unresolved concern has not been confirmed.
@@ -49,28 +50,29 @@ Prepare a **governance proposal** for the proposed suggestion and staff review w
 6. **Sources and operating plan:** identify relevant source types and specific questions for current, qualified review. Explain a possible monitoring signal, an appropriate response to a suspected issue and how the design would be reviewed or improved. Do not issue a legal opinion.
 7. **Decision and reflection:** give a reasoned recommendation, an alternative and the trade-off between them. Identify the most important unknown and explain what evidence could change your recommendation.
 
-There can be more than one defensible proposal. An unsupported claim or an important omission can still be a gap. The example of two named risks is a draft task requirement to be reviewed, not a confirmed score or rule for other tasks.
+There can be more than one defensible proposal. An unsupported claim or an important omission can still be a gap. The requirement to select at least two named risks is approved for this task; it is not a score or a rule for other tasks.
 
-## Proposed standards for disclosure
+## Standards for disclosure
 
 The assessor would consider evidence from your project and Professional Review in these six areas: (1) context and the AI-enabled system; (2) accountability and oversight; (3) risk and data judgment; (4) governance design and controls; (5) sources and professional boundaries; and (6) reflection and adaptation. For example, in governance design you would explain how proposed controls address your identified risks, their limitations and trade-offs; in reflection you would explain or revise your reasoning when a relevant fact changes.
 
-One proposed approach is that sufficient evidence is needed across all six areas, without an unresolved material gap. This is **not yet an approved pass standard**: the definitions of sufficiency and material gap, the component-combination rule and any scoring or outcome policy require review. The final approved, understandable standards must be provided to you before your work counts formally. The assessor must use those standards rather than an undisclosed personal preference.
+Sufficient evidence is required across all six areas, without an unresolved material gap. The approved definitions, component rule and outcomes are in [[ag-assessment-complete-content-proposal-v0.1]]. The standards must be provided before work counts formally; the assessor must apply them rather than an undisclosed personal preference.
 
-## Assistance, disclosure and submission — proposed rules
+## Assistance, disclosure and submission
 
-You may use the Academy text tutor for explanation, questioning, exploration of alternatives and formative feedback **during project preparation**, as agreed by the Founder. You remain responsible for the final submission and should be able to explain and reconsider it. Do not assume this gives permission to use other external tools, disclose private case material, or use a tutor during the Professional Review: those boundaries need separate approval and will be disclosed before the assessment. Whether an acknowledgement of assistance is required remains open.
+You may use the Academy text tutor for explanation, questioning, exploration of alternatives and formative feedback during project preparation. You remain responsible for the final submission and must acknowledge the type of assistance used. The approved limits for external preparation help, review assistance and accommodations are in [[ag-assessment-complete-content-proposal-v0.1]]; do not disclose private or real personal information.
 
 The final assessment brief must disclose the approved case and version, standards, required format, assistance rules, submission method, any deadlines, how the review works, feedback and challenge/reassessment routes, accommodations and relevant privacy notice **before** this work counts. None is being represented as an operating process here. Learner-facing assessment instructions and protected assessor materials are separate; a filename does not enforce access.
 
 ## Preparing for the Professional Review
 
-Keep track of why you chose each important recommendation and where the evidence is limited. In the Professional Review, the assigned approved human assessor will examine your reasoning and ask you to explain or reconsider aspects of your submitted project under the eventual disclosed rules. The review is a formal component, not a hidden conversion of an ordinary tutor conversation. See the draft [[ag-professional-review-assessment-v0.1]].
+Keep track of why you chose each important recommendation and where the evidence is limited. In the Professional Review, an AI reviewer asks you to explain or reconsider aspects of your project; an assigned approved human assessor independently examines your project and relevant recorded responses. The review is formal, not an ordinary tutor conversation. See [[ag-ai-conducted-professional-review-content-v0.1]].
 
-No pass mark, number of attempts, automatic result or formal learner outcome is established by this draft. Learner release requires case approval, standards, privacy, assessor assignment, feedback/challenge arrangements and other separate gates.
+No numerical pass mark, fixed attempt limit or automatic AI result is established. Learner release requires privacy, assessor assignment, feedback/challenge arrangements, validation and other separate gates.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial formal-assessment authoring draft for Founder review; no live use, system or learner release authorised. |
+| v0.1 | 2026-11-23 | Founder approved the combined AG/FQP assessment content and authorised the AG authoring lock; historical draft wording and outstanding operational gates are distinguished above. |

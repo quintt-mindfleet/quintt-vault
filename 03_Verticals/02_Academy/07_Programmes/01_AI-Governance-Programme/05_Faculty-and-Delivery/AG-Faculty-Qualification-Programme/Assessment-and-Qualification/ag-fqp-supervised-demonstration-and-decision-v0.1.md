@@ -1,7 +1,7 @@
 ---
 title: "AG FQP — Draft Supervised Demonstration and Decision Record"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,10 +13,13 @@ related:
   - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
   - "[[ag-assessment-operations-and-certification-draft-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Assessment-and-Qualification/ag-fqp-supervised-demonstration-and-decision-v0.1.md"
-tags: [academy, assessment, faculty-development, supervised-demonstration, draft]
+tags: [academy, assessment, faculty-development, supervised-demonstration, locked]
 ---
 
 # AG FQP — Draft Supervised Demonstration and Decision Record
+
+> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.1]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.1]].
+
 
 **Internal draft for Founder review; not a real-case authorisation, access grant, approval checklist or production record.** Use these conceptual templates only in fictional authoring review until a separate authorised process exists. They do not define a database schema, retention period, actual person, certificate or assignment.
 
@@ -71,3 +74,4 @@ The eventual standards, number and diversity of demonstrations, assessment resul
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial formal-assessment authoring draft for Founder review; no live use, system or learner release authorised. |
+| v0.1 | 2026-11-23 | Founder approved the combined AG/FQP assessment content and authorised the AG authoring lock; historical draft wording and outstanding operational gates are distinguished above. |

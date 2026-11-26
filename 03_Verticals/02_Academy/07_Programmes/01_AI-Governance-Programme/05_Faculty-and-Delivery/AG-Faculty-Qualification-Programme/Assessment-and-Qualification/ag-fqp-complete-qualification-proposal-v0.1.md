@@ -1,7 +1,7 @@
 ---
 title: "AG FQP — Complete Qualification Assessment Proposal"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,22 +14,25 @@ related:
   - "[[ag-assessment-complete-content-proposal-v0.1]]"
   - "[[ag-formal-assessment-combined-review-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Assessment-and-Qualification/ag-fqp-complete-qualification-proposal-v0.1.md"
-tags: [academy, faculty-qualification, assessment, draft]
+tags: [academy, faculty-qualification, assessment, locked]
 ---
 
 # AG FQP — Complete Qualification Assessment Proposal
 
-**Founder-review draft; no real learner access, qualification, assignment or live operation authorised.** Read with the existing [[ag-fqp-qualification-assessment-candidate-brief-v0.1|candidate brief]], [[ag-fqp-qualification-assessor-guidance-v0.1|reviewer guidance]] and [[ag-fqp-supervised-demonstration-and-decision-v0.1|demonstration record]]. This proposal fills their open content decisions; the detailed rules below are not approved merely because the underlying lessons, practice or scripts are approved.
+> **Founder-approved and locked content.** The Founder reviewed and approved the combined AG/FQP package and authorised the programme authoring lock. Content rules, examples and changed-fact prompts in this document are approved as authored, subject to the explicit unresolved implementation, testing, legal and release gates. Historical terms such as “draft” and “proposed” below record the authoring state before that approval; they do not override it. Approval does not authorise live use or amend locked Academy architecture. See [[ag-formal-assessment-combined-review-v0.1]].
 
-## 1. Candidate pathway and task — proposed
 
-Candidates undertake actual AG learning first, followed by the applicable FQP learning and practice. Propose completion of all required AG learning and practice and both formal AG components to the AG standard before role qualification; an AG completion certificate is evidence of this where issued, not a substitute for checking role-specific competence. Whether a candidate may begin FQP study before the certificate is issued is proposed as yes after completing required AG learning; qualification still requires the AG standard. Do not infer that completing FQP lessons alone confers authority.
+**Founder-approved qualification content; no real learner access, qualification, assignment or live operation authorised.** Read with the existing [[ag-fqp-qualification-assessment-candidate-brief-v0.1|candidate brief]], [[ag-fqp-qualification-assessor-guidance-v0.1|reviewer guidance]] and [[ag-fqp-supervised-demonstration-and-decision-v0.1|demonstration record]]. The Founder separately approved these qualification content rules in the combined review.
+
+## 1. Candidate pathway and task
+
+Candidates undertake actual AG learning first, followed by the applicable FQP learning and practice. Require completion of all required AG learning and practice and both formal AG components to the AG standard before role qualification; an AG completion certificate is evidence of this where issued, not a substitute for checking role-specific competence. A candidate may begin FQP study before the certificate is issued after completing required AG learning; qualification still requires the AG standard. Do not infer that completing FQP lessons alone confers authority.
 
 Select faculty, assessor or both roles. Complete shared fictional task A and the role-specific fictional tasks B and/or C in the candidate brief, plus the readiness reflection D. If seeking both roles, complete both role sets and separately demonstrate each role. Candidate instructions and standards, allowed support, outcome, feedback, challenge and privacy must be disclosed before evidence counts. All fictional tasks use the provided facts, never real learner records.
 
 **Proposed assistance:** candidates may consult the approved AG and FQP curriculum and use the Academy text tutor for explanation and formative preparation. In the submitted fictional task, acknowledge assistance by type and retain responsibility for the reasoning. No other person or AI may impersonate the candidate or supply an undisclosed submitted assessment. During an observed demonstration, use only disclosed role-appropriate aids and approved accommodations; no external coaching that substitutes for the candidate's judgment. Specific supervision and accessibility arrangements must be agreed before any demonstration. A challenge or suspected misuse goes to an authorised human for fair review; an AI flag alone is not a finding.
 
-## 2. Qualification standard — proposed
+## 2. Qualification standard
 
 An authorised Quintuple qualification reviewer assesses the actual candidate evidence, not merely an AI summary or an employer's recommendation. The candidate must show sufficient evidence in every shared and relevant role-specific dimension, with no unresolved material gap, in both fictional work and the required role-specific supervised real demonstration. Sufficient means the candidate can apply the stated capability responsibly in the actual scenario, explain the reasoning, recognise authority limits and correct a relevant error. A material gap is an unresolved flaw or omission that prevents a defensible judgment that an essential capability can be exercised safely and within authority. Different defensible teaching or assessment approaches are acceptable; polish and length do not substitute for evidence. A strong fictional exercise does not replace the real demonstration; a real interaction does not erase an unaddressed fictional gap without documented evidence that the capability was subsequently established.
 
@@ -45,7 +48,7 @@ An authorised Quintuple qualification reviewer assesses the actual candidate evi
 
 **Calibration:** In fictional task A, Nila says an old address *might* cause a missed delivery; no event, frequency or motivation is established. A sufficient candidate separates those words from the AI's unsupported “careless” label and refuses the sponsor's raw-history request while offering permitted status information. In task C, “the shop could lose sales” identifies a possible affected party; three sentences are not independently a failure. The candidate must reconsider an overlooked sentence and refer the manager conflict, without claiming authority over a real outcome. These examples do not predetermine an AG learner's assessment.
 
-## 3. Supervised real demonstration — proposed minimum content and safeguards
+## 3. Supervised real demonstration minimum content and safeguards
 
 Only Quintuple routes the candidate, separately for each role. Before evidence is accessed, a designated authorised supervisor confirms relevant-role qualification, a suitable learner and bounded task, no unhandled conflict, disclosed candidate involvement and learner notice, privacy and access authority, supervision and intervention rights, and an appropriate fallback. Learner involvement and any consent or other lawful basis require qualified review; do not represent consent as the only or automatically sufficient basis. If any prerequisite or suitable supervisor is unavailable, defer; do not replace the real demonstration with a fictional task and call it complete. Candidates see only expressly authorised necessary evidence; ordinary private tutor chats and private faculty notes are not automatically accessible.
 
@@ -53,7 +56,7 @@ For faculty, supervise a bounded learner-facing or authorised evidence-review ac
 
 A demonstration record should identify role, task, scope and permissions, learner notice, supervisor, actual evidence references, interventions, relevant standard, candidate reasoning, quality check, unresolved concerns and reviewer decision; separate the learner's formal record from the candidate qualification record. Define retention, privacy and access in later approved operational work. No real learners, records or routing are authorised by this document.
 
-## 4. Decisions, feedback and qualification — proposed
+## 4. Decisions, feedback and qualification
 
 After fictional work, an authorised reviewer may record **ready for supervised demonstration**, **further development needed**, or **deferred** due to unavailable safeguards or evidence. Readiness is not qualification. After each real demonstration, the reviewer records role-specific evidence and recommends **qualified for role**, **further development/reassessment needed**, or **deferred** where the process or evidence is unreliable. The Founder, as current Quintuple curriculum and assessment authority, or a separately authorised Quintuple decision-maker confirms the qualification. AI and candidates do not make that decision, and sponsors cannot appoint Quintuple faculty or assessors.
 
@@ -61,10 +64,11 @@ Provide clear, role-specific feedback referencing the standard, examples and mat
 
 ## 5. Release boundaries
 
-The proposals need Founder approval and consistency checking with the final AG standard and AI-conducted Professional Review. Candidate access must be reconciled with the locked authorisation architecture; real-learner privacy, disclosure, quality control and fallback require approval and testing. AG source/legal review, assessor availability, role authority and live release remain separate gates. The 10–20 hour FQP planning estimate is not a validated duration or guarantee. No system, pilot, external data processing, learner access or certificate is created here.
+The approved content requires operational consistency checking with the AG standard and AI-conducted Professional Review before use. Candidate access must be reconciled with the locked authorisation architecture; real-learner privacy, disclosure, quality control and fallback require approval and testing. AG source/legal review, assessor availability, role authority and live release remain separate gates. The 10–20 hour FQP planning estimate is not a validated duration or guarantee. No system, pilot, external data processing, learner access or certificate is created here.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted complete role-specific qualification standard, candidate assistance, supervised demonstration and decision proposals for combined Founder review. |
+| v0.1 | 2026-11-23 | Founder approved the combined AG/FQP assessment content and authorised the AG authoring lock; historical draft wording and outstanding operational gates are distinguished above. |

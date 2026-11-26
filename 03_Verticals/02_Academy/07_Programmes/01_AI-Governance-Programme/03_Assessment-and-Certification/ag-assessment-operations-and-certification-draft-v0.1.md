@@ -1,7 +1,7 @@
 ---
 title: "AG Formal Assessment — Operations, Fairness and Certification Decisions"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,10 +13,13 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-authorization-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/03_Assessment-and-Certification/ag-assessment-operations-and-certification-draft-v0.1.md"
-tags: [academy, assessment, ai-governance, operations, draft]
+tags: [academy, assessment, ai-governance, operations, locked]
 ---
 
 # AG Formal Assessment — Operations, Fairness and Certification Decisions
+
+> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.1]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.1]].
+
 
 > **Subsequent direction and review:** AI conducts the initial asynchronous Professional Review and an assigned approved human independently decides the outcome. The agreed review assistance boundary and later proposed rules are in [[ag-formal-assessment-combined-review-v0.1]]; statements below that the format or all review assistance is undecided are historical. Detailed policy and live use remain unapproved.
 
@@ -59,3 +62,4 @@ Test the assessment with representative students and professionals and measure b
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial formal-assessment authoring draft for Founder review; no live use, system or learner release authorised. |
+| v0.1 | 2026-11-23 | Founder approved the combined AG/FQP assessment content and authorised the AG authoring lock; historical draft wording and outstanding operational gates are distinguished above. |

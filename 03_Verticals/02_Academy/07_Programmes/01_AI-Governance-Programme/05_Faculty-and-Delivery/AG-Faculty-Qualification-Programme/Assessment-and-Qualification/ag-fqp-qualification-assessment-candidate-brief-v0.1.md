@@ -1,7 +1,7 @@
 ---
 title: "AG FQP — Draft Qualification Assessment Candidate Brief"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,10 +14,13 @@ related:
   - "[[ag-fqp-qualification-assessor-guidance-v0.1]]"
   - "[[ag-assessment-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Assessment-and-Qualification/ag-fqp-qualification-assessment-candidate-brief-v0.1.md"
-tags: [academy, assessment, faculty-development, candidate-assessment, draft]
+tags: [academy, assessment, faculty-development, candidate-assessment, locked]
 ---
 
 # AG FQP — Draft Qualification Assessment Candidate Brief
+
+> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.1]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.1]].
+
 
 **Draft candidate-facing instructions for Founder review; not an approved qualification assessment or permission to use real learner records.** The AG Faculty Qualification Programme follows actual AG learning. Quintuple develops and qualifies faculty and assessors; a sponsor or employer cannot appoint them. Choose the faculty pathway, assessor pathway or both. Completion of learning or fictional work alone does not qualify, certify or independently assign you.
 
@@ -73,3 +76,4 @@ A future approved qualification reviewer will assess role-specific evidence and 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial formal-assessment authoring draft for Founder review; no live use, system or learner release authorised. |
+| v0.1 | 2026-11-23 | Founder approved the combined AG/FQP assessment content and authorised the AG authoring lock; historical draft wording and outstanding operational gates are distinguished above. |
