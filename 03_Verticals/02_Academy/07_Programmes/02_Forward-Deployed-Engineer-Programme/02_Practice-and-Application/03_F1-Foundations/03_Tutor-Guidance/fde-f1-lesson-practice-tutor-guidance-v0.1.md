@@ -1,7 +1,7 @@
 ---
 title: "FDE F1 Lesson Practice — Tutor Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[fde-f1-foundation-project-activity-pilot-v0.1]]"
   - "[[fde-industry-scenario-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/03_Tutor-Guidance/fde-f1-lesson-practice-tutor-guidance-v0.1.md"
-tags: [academy, fde, f1, practice, tutor-guidance, draft]
+tags: [academy, fde, f1, practice, tutor-guidance, locked]
 ---
 
 # FDE F1 Lesson Practice — Tutor Guidance
 
-**Draft for Founder review.** These response patterns support the six lesson companions, after the approved F1 teaching. They are not a script, exhaustive classifier, automated marking scheme or authorisation for real tutor access. The approved project pilot retains its own project-specific guidance. This separate document is internal authoring material; folder placement does not enforce access control.
+**Founder-approved and locked.** Earlier draft references describe the prior review state. Content approval is not learner release or operational approval. These response patterns support the six lesson companions, after the approved F1 teaching. They are not a script, exhaustive classifier, automated marking scheme or authorisation for real tutor access. The approved project pilot retains its own project-specific guidance. This separate document is internal authoring material; folder placement does not enforce access control.
 
 ## General approach
 
@@ -72,3 +72,4 @@ Formative support is not an assessment outcome. Avoid real patient/customer/empl
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted response patterns for all six F1 lesson-practice companions. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of F1 practice content as authored; release gates remain separate. |

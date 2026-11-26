@@ -19,7 +19,7 @@ tags: [academy, fde, f2, practice, review-index, draft]
 
 # FDE F2 Practice — Batch Review Index
 
-**Draft for Founder review.** Nine lesson companions, one continuing-project application and internal tutor guidance are presented as a single F2 review batch. These are formative practice after the F2 lessons, not formal assessment or learner-release approval. The F1 lesson-practice batch is being reviewed separately; this F2 draft does not imply its approval.
+**Draft for Founder review.** Nine lesson companions, one continuing-project application and internal tutor guidance are presented as a single F2 review batch. These are formative practice after the F2 lessons, not formal assessment or learner-release approval. The F1 practice batch was subsequently approved separately; this F2 batch remains draft.
 
 ## Unit 1 — Task specification and promptcraft
 
@@ -51,3 +51,4 @@ The activities reuse the selected fictional scenario, notes and one project, not
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the F2 practice batch for Founder review. |
+| v0.1 | 2026-11-23 | Updated the reference to separately approved F1 practice; F2 remains draft. |
