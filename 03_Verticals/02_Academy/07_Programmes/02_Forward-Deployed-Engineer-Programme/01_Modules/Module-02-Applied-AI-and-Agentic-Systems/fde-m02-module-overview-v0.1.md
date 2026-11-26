@@ -20,7 +20,7 @@ tags: [academy, fde, applied-ai, module, draft]
 
 # FDE Module 2 — Applied AI and Agentic Systems
 
-**Draft for Founder review; module incomplete.** This module builds on the F1 foundations. It teaches the existing F2 technical subjects first; separate module practice will later extend the same fictional application with relevant AI and agentic features. No project scenario, external coding agent, runtime or learner release is created here.
+**Draft for Founder review; all nine written lesson drafts have been authored.** This module builds on the F1 foundations. It teaches the existing F2 technical subjects first; separate module practice will later extend the same fictional application with relevant AI and agentic features. No project scenario, external coding agent, runtime or learner release is created here.
 
 ## Purpose and intended outcomes
 
@@ -33,14 +33,14 @@ Learners should be able to specify an AI-backed task and its boundaries, select 
 | 01 — Task Specification and Promptcraft | [[fde-m02-u01-l01-specifying-the-task-v0.1|1. Specifying the Task]] | Draft adaptation for review. |
 | 01 | [[fde-m02-u01-l02-examples-and-context-v0.1|2. Examples and Context]] | Draft adaptation for review. |
 | 01 | [[fde-m02-u01-l03-structured-outputs-and-rationale-v0.1|3. Structured Outputs and Rationale]] | Draft adaptation for review. |
-| 02 — Retrieval-Augmented Generation | [[F2.2.1_Ingestion-and-Chunking|1. Ingestion and Chunking]] | Existing source only; adaptation pending. |
-| 02 | [[F2.2.2_Embeddings-and-Retrieval|2. Embeddings and Retrieval]] | Existing source only; adaptation pending. |
-| 02 | [[F2.2.3_Grounded-Generation-and-Citations|3. Grounded Generation and Citations]] | Existing source only; adaptation pending. |
-| 03 — Agentic Systems and Control | [[F2.3.1_Retrieval-Quality-and-Reranking|1. Retrieval Quality and Reranking]] | Existing source only; adaptation pending. |
-| 03 | [[F2.3.2_Tools-Loops-and-Control|2. Tools, Loops and Control]] | Existing source only; adaptation pending. |
-| 03 | [[F2.3.3_ReAct-Multi-Agent-and-MCP|3. ReAct, Multi-Agent Patterns and MCP]] | Existing source only; adaptation pending. |
+| 02 — Retrieval-Augmented Generation | [[fde-m02-u02-l01-ingestion-and-chunking-v0.1|1. Ingestion and Chunking]] | Draft adaptation for review. |
+| 02 | [[fde-m02-u02-l02-embeddings-and-retrieval-v0.1|2. Embeddings and Retrieval]] | Draft adaptation for review. |
+| 02 | [[fde-m02-u02-l03-grounded-generation-and-citations-v0.1|3. Grounded Generation and Citations]] | Draft adaptation for review. |
+| 03 — Agentic Systems and Control | [[fde-m02-u03-l01-retrieval-quality-and-reranking-v0.1|1. Retrieval Quality and Reranking]] | Draft adaptation for review. |
+| 03 | [[fde-m02-u03-l02-tools-loops-and-control-v0.1|2. Tools, Loops and Control]] | Draft adaptation for review. |
+| 03 | [[fde-m02-u03-l03-react-multi-agent-and-mcp-v0.1|3. ReAct, Multi-Agent Patterns and MCP]] | Draft adaptation for review. |
 
-Grouping follows the existing source as a starting point, not a claim that every lesson is final. F2 unit 1 is drafted; units 2 and 3, internal tutor guidance, English tutor scripts and programme practice remain to be authored. F1 is separately under Founder review and its approval is not assumed.
+Grouping follows the existing source as a starting point, not a claim that every lesson is final. All three F2 units are drafted. Internal tutor guidance, English tutor scripts and programme practice remain to be authored. F1 has been reviewed and approved by the Founder.
 
 ## Learning and practice boundary
 
@@ -50,10 +50,11 @@ The Academy teaches how to work with coding agents; it does not build one. AI tu
 
 ## Review and release
 
-Review the three draft lessons and [[fde-m02-source-and-lesson-review-v0.1]] against the original chapters before approving them. Their worked examples do not yet replicate every original lab detail; further preservation or revision may be needed. Verify sources and rights, appropriateness for beginners, accessibility, time and safety. The legacy 200-minute lesson timings and FDE's 120-hour estimate are unvalidated. Formal assessment, human review, voice and release are separate decisions.
+Review all nine draft lessons and [[fde-m02-source-and-lesson-review-v0.1]] against the original chapters before approving them. Their worked examples do not reproduce every original lab detail; further preservation or revision may be needed. Verify sources and rights, appropriateness for beginners, accessibility, time and safety. The legacy 200-minute lesson timings and FDE's 120-hour estimate are unvalidated. Formal assessment, human review, voice and release are separate decisions.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created F2 overview, three unit 1 English lesson drafts and a clear inventory of pending unit 2 and 3 work. |
+| v0.1 | 2026-11-23 | Added six written lesson drafts for units 2 and 3; F2 practice, tutor content and release remain separate. |
