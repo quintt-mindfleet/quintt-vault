@@ -8,6 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
+  - "[[academy-pmo-master-index-v0.1]]"
   - "[[academy-pmo-operating-guide-v0.1]]"
   - "[[academy-authorization-architecture-v1.0]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
@@ -15,39 +16,77 @@ vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-exe
 tags: [academy, pmo, executive-dashboard, draft]
 ---
 
-# Academy Executive PMO Dashboard
+# Academy — Executive PMO Dashboard
 
-**Manual snapshot — last updated 2026-11-23.** This page does not update from Excel automatically. Update it deliberately after reviewing the workbook and underlying evidence; until refreshed it may be stale. The workbook is [[academy-pmo-control-workbook-v0.1.xlsx|Academy PMO control workbook]]. Its registers track work, while approved vault documents and Founder decisions remain the authority.
+> **Manual executive snapshot · As at 2026-11-23 · Owner: Founder & MD**
+> The Founder considers the PMO setup completed; this enhanced dashboard and the master index are a **draft hybrid baseline for review**. The snapshot is manually maintained, not live-linked to Excel. Check the date and evidence before relying on it. See [[academy-pmo-master-index-v0.1|Master Index]] for the authoring register and [[academy-pmo-control-workbook-v0.1.xlsx|PMO workbook]] for detailed tracking.
 
-## Executive position
+## 1. Executive position
 
-| Area | Position |
-|---|---|
-| Programme authoring | Founder declared completed; English master tutor scripts and common cues approved. Content approval is not learner release. |
-| Academy redesign | Folder structure and detailed scope remain to be agreed. Existing locked Academy architectures remain in force; reconcile differences through controlled decisions. |
-| PMO | Initial workbook and this dashboard are draft for Founder review, not a completed project plan. |
-| Development | Future infra, API, tutor, platform and frontend work is local-only; no product remote push or deployment until local tests and prerequisites are cleared. Product development itself remains subject to separate authorisation. Vault-document publication is separate. |
-| Database | Fresh local database is the intended direction for later; reuse of Cognito and entitlements and any future RDS replacement require assessment and an approved cutover plan. No database work authorised here. |
-| Campus | Separate product; potential future reuse of Academy learning and faculty capabilities. Scope and interface are not yet designed. |
+| Area | Current position | Executive interpretation |
+|---|---|---|
+| Programme authoring | **Completed — Founder declaration.** AG and FDE programme authoring and English master tutor scripts, including common cues, have been approved. | Authoring approval is not audio production, deployed functionality or learner-release approval. |
+| PMO | **Setup completed — Founder declaration.** Workbook exists; this more detailed MD baseline is proposed for review. | A PMO system exists; it is not a completed delivery plan or a passed readiness gate. |
+| Academy development-ready redesign | **Not yet baselined.** Folder structure and product scope require agreement. | Start with structure, then define what will be built and reconcile the locked architectures. |
+| Product development | **Not authorised by this PMO.** Future work across infra, API, tutor, platform and frontend is local-first. | No product remote push or deployment before local testing and prerequisites are cleared; further authorisation is required. Vault documentation publication is separate. |
+| Database | **Founder-selected fresh local database direction for later.** | Identity/entitlement reuse, enrolment handling, actual topology and a safe RDS cutover require design and separate authority. Nothing has been reset. |
+| Campus | Separate product; Academy learning and faculty capabilities may be reused later. | Campus scope and integration are not part of this Academy work without separate approval. |
 
-## Founder attention
+## 2. Stage and gate overview
 
-1. Agree the Academy folder structure; existing programme, tutor-script and architecture files have not been moved.
-2. Review the PMO workbook and decide what to adjust before relying on it.
-3. Later, establish which existing users, entitlements and enrolments must be retained, including the three paid AG learners. No personal information belongs in this PMO.
+| Stage | Outcome | Current state | Executive signal | Exit authority / evidence |
+|---|---|---|---|---|
+| Programme authoring | Approved programme and English-master authoring | Completed per Founder | Complete — content only | Founder approvals; see [[academy-tutor-scripts-index-v0.1]] and programme registers. |
+| PMO foundation | Workbook and executive control surface | Setup completed per Founder; hybrid MD enhancement under review | Review | Founder review of this enhancement; detailed schedule is not yet established. |
+| Structure and scope | Academy structure and bounded release scope | Not yet agreed | Decision needed | Founder approves structure and scope; no moves are implied. |
+| Development-ready design | Coherent approved specs, architecture, data, contracts, governance and build guidance | Not assessed / incomplete | Not ready | Evidence against the agreed design-ready gate in the [[academy-pmo-master-index-v0.1|Master Index]]. |
+| Local build and testing | Approved functionality built and tested locally across applicable repositories | Not authorised or assessed | Deferred | Separate work authorisation and accepted local test evidence. |
+| Remote push / deployment | Product code or runtime leaves local boundary | No authorisation | Blocked by prerequisites | Local tests and applicable prerequisites cleared; separately authorised action. |
+| Learner release | Safe operational service and learner access | No release decision | Not ready | Founder decision after approved release evidence and operational gates. |
 
-## Milestones and gates
+## 3. KPI scorecard
 
-- **Product remote push and deployment:** open; local testing and applicable prerequisites must be cleared before authorisation.
-- **Database cutover:** open; backup/restore testing, identity and enrolment validation, rollback and approval require future planning.
-- No delivery dates, completion percentages, risk ratings or sprint commitments have been agreed. Blank values mean unknown—not green.
+**KPI rules:** Targets below are proposed control measures, not new approved product requirements. Evidence and accountable decision are necessary for acceptance. Unknown is not green; do not use a percentage of tasks as a substitute for passing a gate. Only the explicitly defined baselines are counted; no overall completion percentage is asserted.
 
-## Update routine
+| ID / KPI | Target or measure | Current state / evidence | Status | Accountable owner | Next acceptance milestone |
+|---|---|---|---|---|---|
+| K01 Programme authoring | Founder approval of programme authoring and master English scripts | Founder declared completed; [[academy-tutor-scripts-index-v0.1|script index]] | Accepted — authoring only | Founder | Maintain approved content; handle release separately. |
+| K02 PMO operating foundation | Workbook and manual executive reporting established | Founder considers PMO completed; [[academy-pmo-control-workbook-v0.1.xlsx|workbook]] and this dashboard exist | Setup complete; dashboard enhancement in review | Founder | Review hybrid master index and dashboard. |
+| K03 Folder structure | Agreed Academy structure, purposes and controlled migration plan | Proposed; no moves authorised | Decision needed | Founder | Agree structure and next authoring unit. |
+| K04 Product vision and scope | Approved product boundary, release scope, exclusions and dependencies | Not yet authored for this redesign | Not started | Founder | Define Academy scope before detailed build commitments. |
+| K05 Architecture reconciliation | Map approved architecture to redesigned programmes; resolve conflicts through approved amendments | Seven current Academy architecture/decision documents marked locked; reconciliation not completed | Incomplete | Founder; technical owner TBD | Review compatibility and record any required ADRs/amendments. |
+| K06 Development-ready specifications | Traceable specifications, governance, data, contracts and build/test criteria approved for the selected scope | Scope and complete inventory not yet agreed | Not assessed | Founder; technical owner TBD | Approve the inventory and design-ready criteria. |
+| K07 Local build and test | Approved scope tested locally with evidence across applicable components | Future work; no current local test acceptance asserted | Deferred | Technical owner TBD; Founder approves | Authorise implementation only after readiness review. |
+| K08 Identity and continuity | Approved handling of retained accounts, entitlements, paid users and enrolments | Founder identified three paid AG users; mapping and retention decisions deferred | Decision deferred | Founder | Inspect relevant systems only when authorised; decide retention and transfer. |
+| K09 Database transition | Fresh local model plus a tested, approved production cutover and rollback plan | Fresh local direction selected; no database or cutover work performed here | Not started | Founder; technical owner TBD | Design locally; later verify backup/restore and enrolment continuity. |
+| K10 Release and learner readiness | Required operational, privacy, security, support, assessment and audio gates accepted | No learner release decision; audio not generated by this work | Not ready | Founder | Define and accept evidence for each applicable gate. |
 
-Review the workbook registers and authoritative documents; manually amend this page's date, status, decisions, blockers, milestones and next actions. Do not copy private learner information, credentials or sensitive evidence into the dashboard. Distinguish draft recommendations, Founder decisions and verified outcomes.
+## 4. Priority attention and dependencies
+
+| Priority | Decision / dependency | Why it matters | Next action |
+|---|---|---|---|
+| 1 | Final Academy folder structure | Prevents accidental moves and establishes the vertical baseline. | Founder review of the proposed structure and folder purposes. |
+| 2 | Vision, scope and first release | Determines which capabilities, specs and governance controls are required. | Author only after structure and immediate work unit are agreed. |
+| 3 | Existing locked architecture reconciliation | New programmes may expose gaps; old approvals cannot be silently rewritten. | Register specific conflicts and seek approval for amendments. |
+| 4 | Identity, enrolments and records | Fresh schema is not proof existing paid-user and account obligations can be discarded. | Defer system inspection and migration decision until authorised. |
+| 5 | Excel dashboard recalculation | Formula cells require Excel-compatible recalculation; Markdown is separate. | Check the workbook in the Founder's Excel environment. |
+
+## 5. Guardrails and go/no-go
+
+| Gate | Minimum condition | Current decision |
+|---|---|---|
+| Begin product implementation | Agreed scope and sufficient approved design; explicit authorisation for the work. | Not authorised by this document. |
+| Push product changes remotely | Local tests and applicable prerequisites cleared; action separately authorised. | No-go until prerequisites and authority are satisfied. |
+| Deploy or replace production database | Approved target and cutover, tested backup and restore, continuity and rollback evidence; separate authorisation. | No-go; no action authorised. |
+| Release to learners | Applicable product, content, operational, assessment and governance evidence accepted; Founder approves release. | No-go; no release decision. |
+
+## 6. Manual maintenance and evidence
+
+The workbook holds detailed operational records; the [[academy-pmo-master-index-v0.1|master index]] holds the document inventory; approved documents govern their own status. This dashboard is an executive summary, manually reconciled with both. On each update, record the snapshot date, check evidence and change only what is substantiated. Do not copy learner identities, credentials or payment data. Signal definitions and drift handling are in the master index. Historic tracker figures are not current Academy KPIs.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created a manually maintained executive snapshot and explicit development and cutover gates. |
+| v0.1 | 2026-11-23 | Expanded into a hybrid executive stage, KPI, dependency and go/no-go dashboard; reflected Founder completion of PMO setup. |
