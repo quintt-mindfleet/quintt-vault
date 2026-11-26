@@ -20,7 +20,7 @@ tags: [academy, fde, f3, project-application, draft]
 
 # FDE F3 Project Application — Integrate a Mock Record Source
 
-**Draft for Founder review.** After F3 teaching and tutor explanations, extend the same fictional project carried from F1 and F2. F1 practice is approved as authored; F2 practice is still draft and the F3 design is conditional on its eventual review. This is formative work, not formal assessment, a score, a progression gate or authorisation to use tools or live systems. Duration and beginner workload need validation.
+**Draft for Founder review.** After F3 teaching and tutor explanations, extend the same fictional project carried from F1 and F2. F1 and F2 practice are approved as authored; this F3 design remains draft. This is formative work, not formal assessment, a score, a progression gate or authorisation to use tools or live systems. Duration and beginner workload need validation.
 
 ## Purpose, inputs and limits
 
@@ -108,3 +108,4 @@ Check whether each industry pack's chosen source and changed-fact example are co
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the F3 mock-integration project application and tutor patterns for Founder review. |
+| v0.1 | 2026-11-23 | Updated the F2 practice approval reference; F3 remains draft. |

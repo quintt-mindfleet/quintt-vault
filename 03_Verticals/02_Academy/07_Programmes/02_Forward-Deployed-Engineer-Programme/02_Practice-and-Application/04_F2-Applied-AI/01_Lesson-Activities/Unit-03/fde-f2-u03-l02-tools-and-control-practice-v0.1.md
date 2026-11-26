@@ -1,7 +1,7 @@
 ---
 title: "FDE F2 Practice — Design a Bounded Mock Tool Loop"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-f2-lesson-practice-tutor-guidance-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/01_Lesson-Activities/Unit-03/fde-f2-u03-l02-tools-and-control-practice-v0.1.md"
-tags: [academy, fde, f2, lesson-practice, draft]
+tags: [academy, fde, f2, lesson-practice, locked]
 ---
 
 # Design a Bounded Mock Tool Loop
 
-**Draft for Founder review.** Formative companion to [[fde-m02-u03-l02-tools-loops-and-control-v0.1]] after F2 teaching and tutor explanations. Use the same fictional scenario and project from F1; see [[fde-industry-scenario-review-index-v0.1]] and the [[fde-f2-guidance-feature-project-activity-v0.1|F2 project application]]. Reuse notes and checks rather than starting another project. This is not assessment, a score or a release gate; workload remains unvalidated.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. Formative companion to [[fde-m02-u03-l02-tools-loops-and-control-v0.1]] after F2 teaching and tutor explanations. Use the same fictional scenario and project from F1; see [[fde-industry-scenario-review-index-v0.1]] and the [[fde-f2-guidance-feature-project-activity-v0.1|F2 project application]]. Reuse notes and checks rather than starting another project. This is not assessment, a score or a release gate; workload remains unvalidated.
 
 **Safe working rule:** Use only the pack's fictional records and guidance. No actual personal, patient, employer or customer data, credentials, live tools or external calls. Any coding agent, provider, repository or execution requires separately approved access and safeguards. In their absence, write a labelled design and predictions, not claimed observations. Do not run unexplained commands or claim simulated model behaviour as actual model performance.
 
@@ -43,3 +43,4 @@ Ask a coding agent for a deterministic test double and bounded loop; inspect exp
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted F2 lesson-practice companion for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the F2 practice batch as authored; release and operational gates remain separate. |

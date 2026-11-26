@@ -1,7 +1,7 @@
 ---
 title: "FDE F2 Project Application — Add a Bounded Guidance Feature"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-m02-module-overview-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/02_Project-Application/fde-f2-guidance-feature-project-activity-v0.1.md"
-tags: [academy, fde, f2, project-application, draft]
+tags: [academy, fde, f2, project-application, locked]
 ---
 
 # FDE F2 Project Application — Add a Bounded Guidance Feature
 
-**Draft for Founder review.** After the F2 lessons and tutor explanations, extend the same fictional project from [[fde-f1-foundation-project-activity-pilot-v0.1|F1]]. This is formative practice, not a formal assessment, a score, a mandatory release gate or authorisation to use tools or live systems. The F1 lesson companions were subsequently approved separately; this F2 activity remains draft. The F1 project handoff may be actual work where safely authorised, or a clearly labelled plan if no environment exists.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. After the F2 lessons and tutor explanations, extend the same fictional project from [[fde-f1-foundation-project-activity-pilot-v0.1|F1]]. This is formative practice, not a formal assessment, a score, a mandatory release gate or authorisation to use tools or live systems. The F1 lesson companions were subsequently approved separately; the Founder has now approved this F2 activity as authored. The F1 project handoff may be actual work where safely authorised, or a clearly labelled plan if no environment exists.
 
 ## Purpose and boundaries
 
@@ -97,3 +97,4 @@ Check that each industry pack can support the examples without invented policy, 
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the F2 continuing-project application and formative tutor patterns for Founder review. |
 | v0.1 | 2026-11-23 | Updated the reference to separately approved F1 practice; F2 remains draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the F2 practice batch as authored; release and operational gates remain separate. |

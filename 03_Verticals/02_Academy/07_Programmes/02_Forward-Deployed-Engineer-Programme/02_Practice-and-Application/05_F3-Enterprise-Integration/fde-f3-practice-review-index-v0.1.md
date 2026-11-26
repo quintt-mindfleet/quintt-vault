@@ -19,7 +19,7 @@ tags: [academy, fde, f3, practice, review-index, draft]
 
 # FDE F3 Practice — Batch Review Index
 
-**Draft for Founder review.** This batch contains six lesson companions, a continuing-project application and separate internal tutor guidance. F1 practice is approved as authored. F2 practice remains in review, so this F3 draft's F2 handoff is conditional on that review. F3 practice is formative after the lessons, not formal assessment or learner-release approval.
+**Draft for Founder review.** This batch contains six lesson companions, a continuing-project application and separate internal tutor guidance. F1 and F2 practice are approved as authored; this F3 batch remains draft. F3 practice is formative after the lessons, not formal assessment or learner-release approval.
 
 ## Unit 1 — Integration patterns and trust
 
@@ -45,3 +45,4 @@ Activities reuse the chosen fictional scenario and one project rather than six s
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the F3 practice batch for Founder review. |
+| v0.1 | 2026-11-23 | Updated the F2 practice approval reference; F3 remains draft. |
