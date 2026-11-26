@@ -1,7 +1,7 @@
 ---
 title: "AI Governance Programme — Formal Assessment Blueprint"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -16,10 +16,13 @@ related:
   - "[[ag-teaching-case-index-v1.0]]"
   - "[[ag-assessor-review-guidance-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/03_Assessment-and-Certification/ag-assessment-blueprint-v0.1.md"
-tags: [academy, ai-governance, formal-assessment, blueprint, draft]
+tags: [academy, ai-governance, formal-assessment, blueprint, locked]
 ---
 
 # AI Governance Programme — Formal Assessment Blueprint
+
+> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.1]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.1]].
+
 
 > **Subsequent direction and review:** The college case, non-numeric direction and asynchronous AI-conducted Professional Review with an independent human decision have since been agreed. Earlier statements below that these choices are open are historical. See [[ag-formal-assessment-combined-review-v0.1]] for detailed proposals and remaining gates; this note does not approve the proposals or amend locked architecture.
 
@@ -151,3 +154,4 @@ A completion certificate requires the programme's approved requirements; viewing
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial AG formal assessment blueprint recording Founder-agreed project, review, fictional-case and preparation-support direction for separate review. |
 | v0.1 | 2026-11-23 | Recorded Founder review and authorisation to draft AG formal assessment, followed by FQP qualification assessment; blueprint not explicitly locked. |
+| v0.1 | 2026-11-23 | Founder approved the combined AG/FQP assessment content and authorised the AG authoring lock; historical draft wording and outstanding operational gates are distinguished above. |
