@@ -11,6 +11,7 @@ related:
   - "[[fde-industry-scenario-and-project-blueprint-v0.1]]"
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-f1-practice-review-index-v0.1]]"
+  - "[[fde-f2-practice-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-practice-and-application-index-v0.1.md"
 tags: [academy, fde, practice, navigation, draft]
 ---
@@ -32,10 +33,15 @@ Twelve individual fictional packs are grouped in `02_Industry-Scenarios/`: Techn
 
 Start with [[fde-f1-practice-review-index-v0.1|F1 batch review index]]. The folder separates six lesson companions by unit, the approved project application and internal tutor guidance. The companions and tutor guidance are drafts; the project pilot is Founder-approved. They use one continuing project, not separate projects per lesson.
 
-F2–F5 activities have not been authored yet. Later folders and indexes should be added when those batches are drafted, rather than suggesting content already exists. The sequence, repository access, controlled execution, assessment, learner release and onboarding implementation are not decided by this navigation document.
+## 04 — F2 applied AI
+
+Start with [[fde-f2-practice-review-index-v0.1|F2 batch review index]]. The folder separates nine lesson companions by unit, the continuing project application and internal tutor guidance. All F2 practice content is draft for Founder review.
+
+F3–F5 activities have not been authored yet. Later folders and indexes should be added when those batches are drafted, rather than suggesting content already exists. The sequence, repository access, controlled execution, assessment, learner release and onboarding implementation are not decided by this navigation document.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created navigation for the organised scenario and F1 practice materials. |
+| v0.1 | 2026-11-23 | Added the F2 practice batch to navigation. |
