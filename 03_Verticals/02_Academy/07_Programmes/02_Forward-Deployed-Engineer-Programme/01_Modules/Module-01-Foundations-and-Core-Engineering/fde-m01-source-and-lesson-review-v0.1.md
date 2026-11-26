@@ -23,7 +23,7 @@ tags: [academy, fde, lesson-review, source-lineage, draft]
 
 # FDE Module 1 — Source and Lesson Review
 
-**Draft review and migration record.** The Founder approved FDE's programme definition and requested AG-style organisation with minimal improvements, not blanket rewriting. This batch adapts one lesson as a reviewable pilot and inventories six sources; it does not claim the other five have been fully reviewed or adapted.
+**Draft review and migration record.** The Founder approved FDE's programme definition and requested AG-style organisation with minimal improvements, not blanket rewriting. The first pilot was accepted by the Founder; five additional lesson adaptations are now drafted. Source observations below are a bounded review, not an independent technical or legal audit.
 
 ## Organising without breaking source lineage
 
@@ -46,10 +46,11 @@ The table reflects heading and targeted section inspection, not a complete corre
 
 The English written lessons remain substantive: teach the concept first, then use a coding agent as an aid in formative practice. The single continuing fictional project and GitHub repository are separately authored practice; this pilot's fictional record is illustrative and is not yet that approved project. Internal tutor guidance and separately approved English voice scripts follow written-lesson review. No source deletion, external repository access, sandbox build, audio, live delivery or change to locked Academy architecture occurs here.
 
-The pilot is ready for Founder feedback. The remaining five lessons, unit 2 placement, detailed practice and physical migration are unfinished; programme timing and assessment remain open. If the pilot's degree of adaptation is not sufficiently close to the source, adjust the method before propagating it across F1.
+The five remaining lessons and module overview are ready for Founder review. Both units now have adapted lesson drafts; the original sources remain in place. Detailed practice and physical source migration are unfinished; programme timing and assessment remain open. The adaptations condense portions of the original technical chapters and should be checked against the originals for substantive omissions before approval; this is not a claim that every example or lab was retained.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Recorded F1 source inspection, non-destructive organisation, first lesson adaptation and remaining work. |
+| v0.1 | 2026-11-23 | Added five draft lesson adaptations and flagged content condensation, remaining source review and unchanged original materials. |

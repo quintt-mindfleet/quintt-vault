@@ -19,7 +19,7 @@ tags: [academy, fde, module, foundations, draft]
 
 # FDE Module 1 — Foundations and Core Engineering
 
-**Draft for Founder review.** This is the first organised module of the approved FDE programme definition. Existing teaching is being reviewed and improved for beginners, not discarded or automatically approved. Only the first lesson has been adapted in this batch; the remaining lessons still require review. No learning environment, coding agent, audio or release is authorised by this draft.
+**Draft for Founder review.** This is the first organised module of the approved FDE programme definition. Existing teaching is being reviewed and improved for beginners, not discarded or automatically approved. All six English lessons have now been adapted and organised. The Founder accepted the first lesson; the remaining five and this overview are drafts for review. No learning environment, coding agent, audio or release is authorised by this draft.
 
 ## Purpose
 
@@ -33,12 +33,12 @@ A learner should be able to explain how code, data and systems work together; in
 
 | Unit | Lesson | Current state |
 |---|---|---|
-| 01 — Integration Programming Foundations | [[fde-m01-u01-l01-python-as-an-integration-language-v0.1|1. Python as an Integration Language]] | Adapted English lesson draft for review; original source retained. |
-| 01 | [[F1.1.2_TypeScript-and-JSON-Contracts|2. TypeScript and JSON Contracts]] | Existing source; adaptation and placement pending. |
-| 01 | [[F1.1.3_Git-Tests-and-Repeatability|3. Git, Tests and Repeatability]] | Existing source; adaptation and placement pending. |
-| 02 — Services, Async and Model Awareness | [[F1.2.1_HTTP-Service-Basics|4. HTTP Service Basics]] | Existing source; adaptation and placement pending. |
-| 02 | [[F1.2.2_Async-and-Production-Hygiene|5. Async and Production Hygiene]] | Existing source; adaptation and placement pending. |
-| 02 | [[F1.2.3_Model-Internals-and-Selection|6. Model Internals and Selection]] | Existing source; adaptation and placement pending. |
+| 01 — Integration Programming Foundations | [[fde-m01-u01-l01-python-as-an-integration-language-v0.1|1. Python as an Integration Language]] | Founder accepted the lesson content; step structure aligned and original source retained. |
+| 01 | [[fde-m01-u01-l02-typescript-and-json-contracts-v0.1|2. TypeScript and JSON Contracts]] | Adapted lesson draft for review; original source retained. |
+| 01 | [[fde-m01-u01-l03-git-tests-and-repeatability-v0.1|3. Git, Tests and Repeatability]] | Adapted lesson draft for review; original source retained. |
+| 02 — Services, Async and Model Awareness | [[fde-m01-u02-l01-http-service-basics-v0.1|4. HTTP Service Basics]] | Adapted lesson draft for review; original source retained. |
+| 02 | [[fde-m01-u02-l02-async-and-production-hygiene-v0.1|5. Async and Production Hygiene]] | Adapted lesson draft for review; original source retained. |
+| 02 | [[fde-m01-u02-l03-model-internals-and-selection-v0.1|6. Model Internals and Selection]] | Adapted lesson draft for review; original source retained. |
 
 The six-source grouping is a reviewed starting sequence, not proof that all lessons are approved or that their duration is validated. [[fde-m01-source-and-lesson-review-v0.1]] records the current review boundaries and source issues. The old source filenames and links remain in place; no destructive move, silent supersession or database migration has occurred.
 
@@ -50,10 +50,11 @@ The Academy teaches how to use coding agents; it does not provide one. Practice 
 
 ## Review and next work
 
-The Founder should review the pilot lesson and module sequence before the remaining five sources are adapted. The original chapters contain lab instructions, historical platform examples, older time estimates and references requiring controlled review; they must not be represented as learner-ready unchanged. After approval, complete F1 lesson adaptation and separately author practice, tutor scripts and faculty/assessment content. Timing and source/rights checks remain open.
+The Founder accepted the pilot content. Review the other five adapted lessons and the module sequence. The original chapters contain lab instructions, historical platform examples, older time estimates and references requiring controlled review; they must not be represented as learner-ready unchanged. After approval, separately author practice, tutor scripts and faculty/assessment content. Timing and source/rights checks remain open.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial F1 overview and non-destructive unit/lesson review sequence for Founder review. |
+| v0.1 | 2026-11-23 | Recorded pilot review and added the five remaining F1 lesson drafts in explicit units and steps. |
