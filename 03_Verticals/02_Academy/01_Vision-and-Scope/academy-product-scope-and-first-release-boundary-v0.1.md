@@ -13,7 +13,7 @@ related:
   - "[[academy-pmo-master-index-v0.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-programme-and-content-architecture-v1.0]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-tutor-scripts-index-v0.1]]"

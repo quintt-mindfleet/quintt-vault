@@ -14,7 +14,7 @@ related:
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/02_Product-and-Experience/academy-user-experience-and-journeys-v0.1.md"
 tags: [academy, user-experience, journeys, onboarding, approved]

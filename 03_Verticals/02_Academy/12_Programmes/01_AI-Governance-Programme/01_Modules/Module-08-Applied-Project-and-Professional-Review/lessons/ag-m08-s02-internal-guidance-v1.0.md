@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-m08-s02-integrated-governance-design-v1.0]]"
   - "[[ag-m08-module-overview-v1.0]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-08-Applied-Project-and-Professional-Review/lessons/ag-m08-s02-internal-guidance-v1.0.md"
@@ -27,7 +27,7 @@ Look for coherent connections between decision, risk, control objective, authori
 
 ## Assessment and tutor boundaries
 
-The text tutor can explain, question, challenge and help learners reflect under [[academy-tutor-architecture-v1.0]]; it cannot independently certify or impersonate a human assessor. Practice is not automatically formal assessment. A future formal activity requires prior disclosure, defined standards, an assigned Quintuple-approved human assessor, and feedback and appropriate challenge or reassessment as defined in [[academy-assessment-and-certification-architecture-v1.0]]. Project and review requirements, permitted assistance, scoring, attempts and procedures remain open. Ordinary private support is distinct from faculty-reviewed milestone sessions; sponsors do not automatically receive raw answers, private chats or faculty notes.
+The text tutor can explain, question, challenge and help learners reflect under [[academy-tutor-architecture-v1.1]]; it cannot independently certify or impersonate a human assessor. Practice is not automatically formal assessment. A future formal activity requires prior disclosure, defined standards, an assigned Quintuple-approved human assessor, and feedback and appropriate challenge or reassessment as defined in [[academy-assessment-and-certification-architecture-v1.0]]. Project and review requirements, permitted assistance, scoring, attempts and procedures remain open. Ordinary private support is distinct from faculty-reviewed milestone sessions; sponsors do not automatically receive raw answers, private chats or faculty notes.
 
 Avoid real personal or confidential data. Before release, review content, accessibility, rights, time, assessment boundaries and source/currentness. Maintain separation of teaching, internal guidance and protected assessment material. Subsequent scripts and audio require separate approval; engineering receives only approved spoken script and minimal instructions, not full learner text or internal guidance.
 

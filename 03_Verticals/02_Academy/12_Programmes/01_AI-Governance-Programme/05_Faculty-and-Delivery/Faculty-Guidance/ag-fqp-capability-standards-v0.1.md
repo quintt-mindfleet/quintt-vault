@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-fqp-programme-blueprint-v0.1]]"
   - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-authorization-architecture-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-capability-standards-v0.1.md"

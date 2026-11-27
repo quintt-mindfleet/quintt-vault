@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-case-02-college-support-review-v1.0]]"
   - "[[ag-teaching-case-index-v1.0]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[ag-integrated-application-tutor-guidance-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-02-college-support-review/ag-case-02-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, teaching-case, internal-guidance, locked]

@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-lesson-practice-blueprint-v1.0]]"
@@ -87,7 +87,7 @@ An optional comparison could help learners transfer reasoning from one reviewed 
 
 ## Common AG formula and boundaries
 
-**AG Activity Personalisation Formula = Activity Definition + Teaching Response Patterns + Context Pack.** These are logical content components, not a database model, frontend specification or implementation contract. One Activity Definition may have several response patterns and several reviewed context packs; a pack may be reused where its fit is explicitly reviewed. The tutor selects a suitable teaching approach in context using the full approved [[academy-tutor-architecture-v1.0]]; patterns are guidance, not a fixed script, an exhaustive answer classifier or a restriction to examples. If a response does not match a pattern, the tutor should reason within approved teaching and safety boundaries, acknowledge uncertainty and not invent facts.
+**AG Activity Personalisation Formula = Activity Definition + Teaching Response Patterns + Context Pack.** These are logical content components, not a database model, frontend specification or implementation contract. One Activity Definition may have several response patterns and several reviewed context packs; a pack may be reused where its fit is explicitly reviewed. The tutor selects a suitable teaching approach in context using the full approved [[academy-tutor-architecture-v1.1]]; patterns are guidance, not a fixed script, an exhaustive answer classifier or a restriction to examples. If a response does not match a pattern, the tutor should reason within approved teaching and safety boundaries, acknowledge uncertainty and not invent facts.
 
 The shared AG objective and guided programme order remain constant across contexts. Context changes examples and application, not the required capability or a learner's path. If no suitable reviewed context exists, use an approved general fictional context; do not invent a person's job, organisation, expertise, legal requirements or industry facts. The illustrative examples are Founder-approved within this blueprint; broader reuse requires a fit review and they are not proof of deployed tutor behaviour. Onboarding and the collection, storage and selection of learner context are deliberately deferred until AG and FDE content and dependent activities are considered together.
 
