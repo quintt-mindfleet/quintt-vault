@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-270]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-275]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -68,6 +68,8 @@ Nex presents minimised denied-request context to the Founder, who may approve th
 
 Before release, test authorised requests and refusals, cross-organisation access attempts, and each kill-switch pause scope including in-flight actions, user messaging and Founder-approved restart. If a required safety or permission test fails, keep the affected persona or capability unavailable until the issue is resolved, retested and approved through the release process. Define scenarios, evidence, release gates and approvers; no tests or operational controls are claimed here. Passing tests is evidence, not proof of complete safety; monitoring, human review and improvement continue.
 
+Use mock or synthetic learners, organisations and records for initial tests wherever possible; real-data use needs separate authorisation and privacy safeguards. For important tests, record the scenario, expected and actual results, and an authorised human review decision without unnecessary private data. Assess changes to models, permissions and charters, and repeat relevant tests before approving the change for use. After a fix, retest the failure and related regression cases. The Founder reviews current-scope persona evidence, with specialist input where needed; separate release approvers and additional independent review remain open. A persona cannot approve its own release evidence. No testing or release is authorised or claimed by this draft.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -84,3 +86,4 @@ Before release, test authorised requests and refusals, cross-organisation access
 | v0.1 | 2026-11-23 | Added Founder decisions on trace correlation, scoped access, failure reasons, audit-event integrity and deferred retention policy. |
 | v0.1 | 2026-11-23 | Added Founder review-queue response options, prioritisation, withdrawal, changed-context and request-scoped approval decisions. |
 | v0.1 | 2026-11-23 | Added Founder release-test and ongoing-oversight decisions. |
+| v0.1 | 2026-11-23 | Added mock/synthetic test data, evidence, change-impact retesting, regression and human review decisions. |
