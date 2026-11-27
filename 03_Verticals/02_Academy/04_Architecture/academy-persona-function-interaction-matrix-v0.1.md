@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-255]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-260]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -56,6 +56,8 @@ These are working categories, not a complete classification scheme. Define owner
 
 Record every persona interaction as a traceable, minimised event including participants, purpose, permission decision and outcome. Storing interaction content requires separate justification and authority; no default full-conversation logging is implied. Define event scope, evidence, retention, access, integrity, privacy and independent audit. When a handoff fails, give an appropriate user explanation, retain a minimised trace and offer an appropriate retry or human route; retries cannot bypass a denial. Group automatic repeats only as previously directed while retaining individual events.
 
+Related requests, handoffs, permission decisions and outcomes should be linked for authorised review, while preserving individual events. Access to traces is limited to people authorised for a specific operational, security or audit purpose; reviewer or administrator status alone does not grant blanket access. Record an appropriate failure reason or category without unnecessary private content. Personas must not alter or delete their own audit events; corrections must be traceable. Define independently controlled integrity and lawful retention and disposition, not an assumption that records are kept forever or cannot be deleted when legally required. Retention periods remain open pending privacy, legal, security and operational review.
+
 Every persona has a human reviewer; the Founder reviews current-scope personas. The Founder's proposed kill switch can pause a capability, persona or all Academy personas, with controlled handling and Founder-approved resumption. Detailed design, test evidence and operational capacity are open. None of these controls is claimed to exist.
 
 ## 5. Open review and reconciliation
@@ -71,3 +73,4 @@ Every persona has a human reviewer; the Founder reviews current-scope personas. 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted initial persona–function interaction matrix from Founder decisions for review and locked-source reconciliation. |
+| v0.1 | 2026-11-23 | Added Founder decisions on trace correlation, scoped access, failure reasons, audit-event integrity and deferred retention policy. |
