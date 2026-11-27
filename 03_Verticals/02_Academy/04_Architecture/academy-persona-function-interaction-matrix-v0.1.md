@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-305]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-310]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -78,6 +78,10 @@ Related requests, handoffs, permission decisions and outcomes should be linked f
 
 Every persona has a human reviewer; the Founder reviews current-scope personas. The Founder's proposed kill switch can pause a capability, persona or all Academy personas, with controlled handling and Founder-approved resumption. Detailed design, test evidence and operational capacity are open. None of these controls is claimed to exist.
 
+### Outages and safe recovery
+
+If Lumi is unavailable, allow authorised written-lesson access where technically possible and explain the interruption. If Orbi is unavailable, explain it and offer an appropriate available human-support request route. If a required permission check cannot be completed, do not permit the protected access or action until it can be checked; distinguish technical check failure from an actual denial without excluding denied persona requests from Founder review. If required interaction tracing is unavailable, do not proceed with the affected interaction until recording is restored or an explicitly approved safe process applies. No alternative process is approved here: define evidence, approver, reconciliation, privacy and essential-support continuity without weakening the trace and denied-request rules. Before continuing after recovery, recheck current context and permissions; Founder approval remains required to restart after a kill-switch pause. Do not automatically replay withdrawn or previously denied requests.
+
 ### Founder review queue
 
 Nex presents minimised denied-request context to the Founder, who may approve that specific request, reject it or request more information; requests remain denied until an authorised decision. Highlight urgent and learner-affecting matters while keeping every denied request available for Founder review. If the user withdraws the underlying request, stop action based on it, mark the item and retain the required trace; the denied request still routes for Founder review, and a later approval must not automatically execute it. Show relevant context changes during review and independently recheck current permission, entitlement, privacy and organisation scope before any authorised execution. Approval is limited to the specific request and scope; standing permissions require a separate governed process. Define priorities, queue capacity, cancellation, availability, notifications and execution safeguards before release.
@@ -117,3 +121,4 @@ Learners, authorised staff and personas may raise concerns through appropriate r
 | v0.1 | 2026-11-23 | Added Founder decisions on governed optional learning memory, independently checked sharing, learner control and current-context rechecks. |
 | v0.1 | 2026-11-23 | Added Founder decisions on minimal memory, sensitive details, cross-programme access, account separation and preference-removal requests. |
 | v0.1 | 2026-11-23 | Added direct human-support request, minimised explained handoff, confirmation and urgent-unavailability decisions. |
+| v0.1 | 2026-11-23 | Added Founder decisions on persona outages, unavailable permission checks, required trace failures and controlled recovery. |
