@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Tutor Architecture Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,20 +9,20 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, designpod, ethicspod, legalpod, pmopod]
 related:
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-tutor-architecture-amendment-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-tutor-architecture-amendment-proposal-v0.1.md"
 tags: [academy, tutor, architecture, amendment, draft]
 ---
 
 # Academy — Tutor Architecture Amendment Proposal
 
-> **Draft for Founder review.** This proposes a controlled update to the locked [[academy-tutor-architecture-v1.0|Tutor Architecture v1.0]] based on later Founder directions. It does not amend that source, approve implementation, change programme content or tutor scripts, select a model or tool, establish compliance, authorise testing, or approve learner release.
+> **Founder-approved proposal, archived after incorporation.** Incorporated into [[academy-tutor-architecture-v1.1|Tutor Architecture v1.1]]; the original source is preserved as [[academy-tutor-architecture-v1.0-superseded-2026-11-23|Tutor Architecture v1.0]]. Approval does not change programme content or tutor scripts, settle open decisions, authorise testing or approve learner release.
 
 ## 1. Authority and preserved direction
 
@@ -72,3 +72,4 @@ If the Founder approves this proposal, incorporate the approved changes into a n
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted Tutor Architecture amendment proposal from Founder-approved style, grounding, memory, testing and fresh-local database directions. |
+| v0.1 | 2026-11-23 | Founder approved proposal; archived after incorporation in Tutor Architecture v1.1. |

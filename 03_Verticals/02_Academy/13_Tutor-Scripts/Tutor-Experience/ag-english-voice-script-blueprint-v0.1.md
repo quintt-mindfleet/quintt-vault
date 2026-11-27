@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-edge-tts-voice-research-and-validation-v0.1]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
   - "[[ag-m01-l01-english-master-script-register-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/Tutor-Experience/ag-english-voice-script-blueprint-v0.1.md"
@@ -27,7 +27,7 @@ tags: [academy, voice-tutor, english, edge-tts, script-blueprint, locked]
 
 The revised [[ag-m01-l01-english-master-script-v0.1]] contains core and branch teaching scripts for Founder review, not production-approved audio. The Founder has authorised this lesson script revision; audio generation, external processing and tooling remain unauthorised.
 
-The source is an approved complete written English lesson. A voice script is a separately reviewed spoken explanation derived from it. English is the authoritative master for later, separately reviewed regional scripts. Prepared audio is reusable and non-interactive; the text tutor remains governed by the full [[academy-tutor-architecture-v1.0]]. No claims of live voice response, new sequence, formal assessment or implemented avatar are implied.
+The source is an approved complete written English lesson. A voice script is a separately reviewed spoken explanation derived from it. English is the authoritative master for later, separately reviewed regional scripts. Prepared audio is reusable and non-interactive; the text tutor remains governed by the full [[academy-tutor-architecture-v1.1]]. No claims of live voice response, new sequence, formal assessment or implemented avatar are implied.
 
 ## 2. The copy-and-paste contract
 

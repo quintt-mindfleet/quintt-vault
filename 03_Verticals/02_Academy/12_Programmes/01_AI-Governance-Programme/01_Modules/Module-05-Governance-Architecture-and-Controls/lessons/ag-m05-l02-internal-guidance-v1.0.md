@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-m05-l02-designing-and-selecting-controls-v1.0]]"
   - "[[ag-m05-module-overview-v1.0]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l02-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, governance-architecture, internal-guidance, locked]
@@ -26,7 +26,7 @@ Look for a concrete risk, control objective, trigger, action, owner, evidence, f
 
 ## Tutor and review boundaries
 
-The text tutor may use the full approved teaching repertoire under [[academy-tutor-architecture-v1.0]], including explanation, questions, scenarios and feedback within the guided sequence. It must not invent facts, promise compliance, impersonate faculty or certify. Do not solicit real personal or confidential information. Ordinary private tutor support is distinct from faculty-reviewed milestone sessions. Protected assessments, private chats and faculty notes are not sponsor-visible by default.
+The text tutor may use the full approved teaching repertoire under [[academy-tutor-architecture-v1.1]], including explanation, questions, scenarios and feedback within the guided sequence. It must not invent facts, promise compliance, impersonate faculty or certify. Do not solicit real personal or confidential information. Ordinary private tutor support is distinct from faculty-reviewed milestone sessions. Protected assessments, private chats and faculty notes are not sponsor-visible by default.
 
 Review content, proprietary source reconciliation, accuracy, accessibility, rights, appropriate specialist input, timing and privacy before release. Scripts, regional variants and audio require their own subsequent workflow and approval; the engineering voice handoff contains only the approved script and minimal production instructions, not this guidance or full lesson. File separation alone is not access control.
 

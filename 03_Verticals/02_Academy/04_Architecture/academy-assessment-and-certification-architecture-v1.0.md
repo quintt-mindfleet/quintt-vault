@@ -16,7 +16,7 @@ persona_routing:
 related:
   - "[[academy-programme-and-content-architecture-v1.0]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[Academy-Platform-Assessment-Engine-v1.0]]"
   - "[[Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]]"
@@ -36,7 +36,7 @@ This Founder-approved architecture sets the intended Academy-wide principles for
 
 The Founder has reviewed and approved this architecture. **Locked** status freezes the approved direction; explicitly open decisions remain unresolved. It is not proof that controls exist, an approved assessment bank, a legal credential claim or authorisation to resume development, database work, publishing or deployment. Development remains paused.
 
-[[academy-programme-and-content-architecture-v1.0]] defines programme outcomes and content lineage; [[academy-learning-experience-architecture-v1.1]] defines the experience; [[academy-tutor-architecture-v1.0]] describes tutor responsibilities; [[academy-authorization-architecture-v1.1]] governs roles and data boundaries. Existing [[Academy-Platform-Assessment-Engine-v1.0]], [[Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]] and [FDE-Capstone-Brief-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/436e513518d78701440f36d52e6a0a2b5344f632/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/Archive/Legacy-Reference/03_Capstone/FDE-Capstone-Brief-v1.0.md) are legacy materials for later reconciliation; this document does not silently supersede or alter them.
+[[academy-programme-and-content-architecture-v1.0]] defines programme outcomes and content lineage; [[academy-learning-experience-architecture-v1.1]] defines the experience; [[academy-tutor-architecture-v1.1]] describes tutor responsibilities; [[academy-authorization-architecture-v1.1]] governs roles and data boundaries. Existing [[Academy-Platform-Assessment-Engine-v1.0]], [[Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]] and [FDE-Capstone-Brief-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/436e513518d78701440f36d52e6a0a2b5344f632/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/Archive/Legacy-Reference/03_Capstone/FDE-Capstone-Brief-v1.0.md) are legacy materials for later reconciliation; this document does not silently supersede or alter them.
 
 ## 2. Principles
 

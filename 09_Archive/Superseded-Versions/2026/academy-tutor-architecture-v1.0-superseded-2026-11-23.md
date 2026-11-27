@@ -1,7 +1,8 @@
 ---
 title: "Quintuple Academy Tutor Architecture"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-tutor-architecture-v1.1]]"
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-11-23
@@ -23,11 +24,13 @@ related:
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-tutor-architecture-v1.0.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-tutor-architecture-v1.0-superseded-2026-11-23.md"
 tags: [academy, tutor-architecture, teaching, ai-governance, teacher-in-the-loop]
 ---
 
 # Quintuple Academy Tutor Architecture
+
+> **Superseded historical version:** replaced by [[academy-tutor-architecture-v1.1]] following Founder approval. Content below is preserved as historical evidence.
 
 ## 1. Purpose and status
 

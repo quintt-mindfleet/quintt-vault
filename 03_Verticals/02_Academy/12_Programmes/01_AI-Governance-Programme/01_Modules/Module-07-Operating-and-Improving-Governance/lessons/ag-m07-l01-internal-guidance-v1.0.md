@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-m07-l01-monitoring-controls-and-evidence-v1.0]]"
   - "[[ag-m07-module-overview-v1.0]]"
-  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l01-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, governance-operations, internal-guidance, locked]
@@ -26,7 +26,7 @@ Look for a clear monitoring objective, a relevant signal, source, reviewer, trig
 
 ## Tutor, privacy and review
 
-The text tutor may explain, question, demonstrate, challenge and provide contextual examples under [[academy-tutor-architecture-v1.0]] while preserving the guided sequence. It must not invent facts, claim a hypothetical system is deployed, impersonate human faculty or independently certify. Do not solicit real personal or confidential information. Ordinary private tutor support is distinct from faculty-reviewed milestone sessions; private conversations and faculty notes are not exposed to sponsors by default.
+The text tutor may explain, question, demonstrate, challenge and provide contextual examples under [[academy-tutor-architecture-v1.1]] while preserving the guided sequence. It must not invent facts, claim a hypothetical system is deployed, impersonate human faculty or independently certify. Do not solicit real personal or confidential information. Ordinary private tutor support is distinct from faculty-reviewed milestone sessions; private conversations and faculty notes are not exposed to sponsors by default.
 
 Before delivery, review sources, claims, rights, accessibility, timing, legal or specialist questions and operational feasibility. Legacy framework details and implementation claims require controlled review. Separate tutor scripts, translations and pre-generated audio follow approval and further authorisation; the voice-generation package must contain only approved script and minimum instructions, not this guidance or the full lesson.
 
