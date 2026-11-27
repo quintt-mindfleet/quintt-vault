@@ -15,7 +15,7 @@ persona_routing:
 related:
   - "[[academy-programme-and-content-architecture-v1.0]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
-  - "[[academy-learning-experience-architecture-v1.0]]"
+  - "[[academy-learning-experience-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[curriculum-source-map-v1.0]]"
   - "[01_Academy-Blueprint](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Academy-Blueprint.md)"

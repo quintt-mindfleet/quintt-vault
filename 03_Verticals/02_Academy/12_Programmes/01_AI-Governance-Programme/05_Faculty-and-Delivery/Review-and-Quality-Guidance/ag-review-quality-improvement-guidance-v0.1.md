@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-learning-experience-architecture-v1.0]]"
+  - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[ag-faculty-review-guidance-v0.1]]"

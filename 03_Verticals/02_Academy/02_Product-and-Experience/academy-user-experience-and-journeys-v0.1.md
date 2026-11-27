@@ -11,7 +11,7 @@ persona_routing: [masterpod, chropod, ctopod, ethicspod, pmopod]
 related:
   - "[[academy-product-definition-and-vision-v0.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
-  - "[[academy-learning-experience-architecture-v1.0]]"
+  - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-tutor-architecture-v1.0]]"
@@ -42,7 +42,7 @@ Experiences are role- and relationship-scoped. B2C and B2B accounts and emails r
 - Applicable privacy, retention, accessibility and explanation of use, and what happens if onboarding is interrupted or resumed.
 - How each path interacts with invitation acceptance, account/email verification and organisation verification. Email verification remains necessary for Academy and programme information and free lessons; organisation verification remains required for organisation paid actions and invitations. The detailed order is open.
 
-A recommendation should give a concise understandable reason based on relevant supplied information or progress and let the user explore other eligible options. It is guidance, not a guaranteed outcome, eligibility override or automatic change to programme order. The onboarding design must respect the locked [[academy-learning-experience-architecture-v1.0|learning experience architecture]] and applicable privacy rules.
+A recommendation should give a concise understandable reason based on relevant supplied information or progress and let the user explore other eligible options. It is guidance, not a guaranteed outcome, eligibility override or automatic change to programme order. The onboarding design must respect the locked [[academy-learning-experience-architecture-v1.1|learning experience architecture]] and applicable privacy rules.
 
 ## 3. Direct learner journey
 

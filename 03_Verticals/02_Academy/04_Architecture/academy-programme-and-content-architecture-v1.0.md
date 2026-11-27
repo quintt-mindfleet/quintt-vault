@@ -14,7 +14,7 @@ persona_routing:
   - ethicspod
   - legalpod
 related:
-  - "[[academy-learning-experience-architecture-v1.0]]"
+  - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
@@ -38,7 +38,7 @@ This Founder-approved architecture defines the shared foundation for designing, 
 
 Locked after Founder review; explicitly open decisions and provisional details remain unresolved. It is not an approved curriculum, a release instruction or evidence of implementation. Development, infrastructure work, publishing, audio generation and external-system changes remain paused pending separate authorisation.
 
-Academy is a governance-first, AI-native learning experience platform, not merely a programme provider. It supports multiple programmes. AI Governance (AG) and Forward Deployed Engineer (FDE) are the first two; Quintuple owns their original programme IP and controls curriculum, faculty and assessment. The [[academy-learning-experience-architecture-v1.0]] governs the learner journey; [[academy-tutor-architecture-v1.0]] governs tutor direction; [[academy-authorization-architecture-v1.1]] governs access. [[academy-assessment-and-certification-architecture-v1.0]] defines the companion assessment and credential boundaries.
+Academy is a governance-first, AI-native learning experience platform, not merely a programme provider. It supports multiple programmes. AI Governance (AG) and Forward Deployed Engineer (FDE) are the first two; Quintuple owns their original programme IP and controls curriculum, faculty and assessment. The [[academy-learning-experience-architecture-v1.1]] governs the learner journey; [[academy-tutor-architecture-v1.0]] governs tutor direction; [[academy-authorization-architecture-v1.1]] governs access. [[academy-assessment-and-certification-architecture-v1.0]] defines the companion assessment and credential boundaries.
 
 ## 2. Programme purpose and relationship
 
