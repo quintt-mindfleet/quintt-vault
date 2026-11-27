@@ -26,6 +26,7 @@ tags: [academy, pmo, executive-dashboard, living]
 | Area | Current position | Executive interpretation |
 |---|---|---|
 | Programme authoring | **Completed — Founder declaration.** AG and FDE programme authoring and English master tutor scripts, including common cues, have been approved. | Authoring approval is not audio production, deployed functionality or learner-release approval. |
+| Programme and audio direction | No prior programming is a general FDE learner-entry requirement; no prior AI/governance experience is a general AG entry requirement. The Founder’s team will generate, QC and approve audio; S3-uploaded audio is considered approved. | Define audio handoff, permissions and traceability; content approval does not establish provider rights, operational readiness or learner release. No audio or S3 work has been done here. |
 | PMO | **Setup completed — Founder declaration.** Workbook exists; the enhanced Markdown baseline is approved. | A PMO system exists; it is not a completed delivery plan or a passed readiness gate. |
 | B2B setup | **Self-registration with safeguards:** free exploration before verification; organisation paid actions and user invitations require Quintuple verification. Founder selected a 24-working-hour timeline starting when required information is submitted. | Verification evidence, clock, exceptions, privacy and operations remain to be designed; this is not a validated service level. |
 | Free access | Email-verified users can see product and programme information and start the first two lessons each in AG and FDE with text and prepared English audio, without AI tutor access. | Clarify account verification versus B2B organisation verification. |
@@ -175,3 +176,4 @@ The workbook holds detailed operational records; the [[academy-pmo-master-index-
 | v0.1 | 2026-11-23 | Recorded tutor grounding, memory, reminders, testing and fresh-local database directions. |
 | v0.1 | 2026-11-23 | Registered Tutor Architecture amendment proposal for Founder review. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of Tutor Architecture v1.1 and preservation of the prior version and approved proposal. |
+| v0.1 | 2026-11-23 | Recorded entry, content correction and team-managed approved-audio handoff directions. |
