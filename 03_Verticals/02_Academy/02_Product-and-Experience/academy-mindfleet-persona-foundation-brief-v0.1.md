@@ -1,0 +1,72 @@
+---
+title: "Academy and MindFleet — Persona Foundation Discussion Brief"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
+related:
+  - "[[academy-product-definition-and-vision-v0.2]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-tutor-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[academy-pmo-master-index-v0.1]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/02_Product-and-Experience/academy-mindfleet-persona-foundation-brief-v0.1.md"
+tags: [academy, mindfleet, personas, governance, discussion, draft]
+---
+
+# Academy and MindFleet — Persona Foundation Discussion Brief
+
+> **Discussion brief, not an approved architecture or release-scope amendment.** Records the Founder's conceptual direction and the five persona-control principles confirmed in discussion. It does not silently amend the locked Academy vision, scope, tutor, authorization, governance or older corpus contract. Support and Ethics persona functions, interfaces, required release evidence and any scope changes require controlled reconciliation and explicit approval. No code, infrastructure, database, model invocation, vault hosting, repo rename, deployment or release is authorised or claimed here.
+
+## 1. Purpose and relationship
+
+The Founder describes **MindFleet** as the envisioned wider governed AI-native operating system. **Academy** is the first vertical and a bounded production foundation for that larger vision: developing Academy can also establish initial reusable persona, platform identity and governance capabilities. The Tutor is a MindFleet persona, not merely a one-purpose chatbot. The Founder also wants Support and Ethics/governance persona capabilities considered as part of the current Academy production-gate discussion. Their exact functions, boundaries, operating mode and relation to the already locked first-release scope remain to be designed and reconciled; the present brief does not declare new runtime services implemented or approved.
+
+Founder, platform admin and operations admin are platform-level roles as defined in the current authorization architecture, distinct from Academy learner and organisation roles. Future platform roles and additional personas must be explicitly designed; do not grant expanded access merely because a role is platform-level. Masterpod is envisioned as a broader, Founder-authorised coordinating persona, not automatic unrestricted access to all records or organisations.
+
+After Academy production, the Founder envisions expanding the wider vault/persona foundation and eventually additional business personas such as COO, CFO, CTO, CMO, PMO and Sales. Academy customer trust could support later MindFleet offerings; the Founder mentioned a possible milestone of at least 100 B2B customers as context, not an approved launch threshold or guarantee. Campus remains a distinct product direction for educational institutions; business use and Distributor OS integration require separately defined scopes, authority and decisions. No future persona, integration or customer migration is in current release merely by being described here.
+
+## 2. Vault as authoring source, production as implemented system
+
+The Founder clarified that the Markdown vault is the present authoring and instruction source and a way to define MindFleet—not an instruction to host the Markdown vault itself as the production tutor's library. Approved written lessons, tutor scripts and other structured content are intended to be converted into governed production records; prepared audio and other file assets are stored separately. Architecture and policy requirements become implemented application behaviour, data structures and controls where appropriate; not every vault document is necessarily a database record or executable rule. Source/version lineage, quality approval, publishing, rollback and access enforcement still need design and testing.
+
+The Founder describes AWS RDS for PostgreSQL as the intended production database direction, with S3 for file storage; a fresh local PostgreSQL database is the selected direction for later separately authorised local development. Exact production database choice and configuration, provider/service fit, migration, continuity, security, residency and cutover require separate review and decisions; existing Aurora is not assumed to be reused. No database, bucket or live content has been inspected or changed in this work.
+
+An AI model has general capabilities from its training; Academy-approved programme material is the primary teaching foundation for the Tutor. The Tutor may use broader model knowledge to clarify, formulate examples and respond within governed curriculum boundaries, identifying uncertainty and avoiding unsupported claims. This does not grant general access to the internal vault or protected materials. Retrieval of approved production content is distinct from model training; no learner-data training is approved. Models, embedding choices, model deployment and access to external information remain open and subject to existing controls.
+
+## 3. Founder-confirmed persona-control principles
+
+1. **Distinct persona identity:** each persona has its own identity, purpose and defined permissions, even if personas use a shared underlying AI model. Runtime identity and storage design remain open.
+2. **Context-specific access:** access is limited to the authorised task, user, organisation, relationship and relevant purpose; default-deny and current account/organisation boundaries remain in force.
+3. **Separate authority:** reading, recommending and taking an action are separately authorised. A persona does not gain authority to mutate records merely by being allowed to read them.
+4. **Out-of-authority requests:** decline or refer to an appropriately authorised person or process and explain the boundary appropriately; an AI persona may not grant itself an exception.
+5. **Controlled governance changes:** personas may propose changes, but cannot change their own rules or permissions independently. Follow authorised human approval, change and execution controls in the locked authorization architecture.
+
+Examples offered by the Founder are Tutor using programme material and scripts; Support using appropriate programme and support information; Ethics using appropriate governance/compliance and programme material; and Masterpod potentially receiving broader Founder-authorised Academy context. These are conceptual examples, **not approved grants**. The actual information, learner consent or other lawful basis, protective limitations, purpose, least privilege and audit for each persona must be defined. Sponsor reporting excludes raw answers, private tutor chats and faculty notes by default; sensitive support access and exceptions follow the approved authorization and governance boundaries.
+
+## 4. Conceptual access flow and safeguards
+
+A request is associated with the requesting person or service, persona, purpose, organisation, relationship and relevant programme context. A governed platform service validates identity and authorisation, retrieves or acts on only permitted data, invokes the appropriate model with the necessary context, and applies the required controls and evidence. This is a **conceptual requirement**, not a selected implementation or proven enforcement mechanism.
+
+The Founder described the AI model as an API-key-like actor accessing data through policy. The design should preserve that intent without assuming the model or a prompt alone can enforce access: Amazon Bedrock Mantle is a model-access path, not itself the PostgreSQL authorization layer. Service/database credentials, persona identity, task-scoped authorization and model invocation are distinct design concerns. The historical audit's signed Mantle request does not prove the currently deployed routing. Different personas may use different models or share a model; the production routing, SDK/HTTP method, permissions, data flow, model terms, India processing target and security tests require separate decisions.
+
+External governance and compliance guardrails are intended to limit and supervise persona behaviour; an AI Ethics persona must not be assumed sufficient as the sole enforcement or final legal authority. Human oversight, technical policy enforcement, data isolation, prompt-injection handling, incident response and appropriately minimised audit records require separately approved design. No learner-data model training is approved. Treat the US/EU exception only as approved for fictional educational project processing, not learner records or review conversations.
+
+## 5. Reconciliation and next work
+
+- Finish reviewing the existing locked [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0|corpus boundary contract]] and related legacy decisions before assuming their supersession or selecting new architectures. It describes an older retrieval setup and remains locked despite relocation; its protections must not be silently removed. The five earlier corpus questions remain unanswered while the broader model is discussed.
+- Assess whether the Founder's Tutor/Support/Ethics and platform-foundation direction requires a controlled revision of [[academy-product-scope-and-first-release-boundary-v0.1|first-release scope]], [[academy-product-definition-and-vision-v0.2|vision]], or other locked sources. Approval of this brief or its publication alone would not amend those sources.
+- Define each current-scope persona's purpose, authorised users, governed knowledge and operational data, actions, escalation, safeguards, supervision and measurable release evidence. Persona authoring in the vault is planned alongside Academy readiness; the wider vault redesign is a post-Academy-production direction and needs separate scope and approval.
+- Define content conversion and approval lineage, tenant and learner separation, access policies, operational audit, model/provider processing, policy changes and incident handling in later authorised requirements work. Do not assume database access is safe or a persona operates correctly because the files exist.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Recorded Founder explanation of Academy as first MindFleet foundation, structured production content and five confirmed persona identity and authority principles. No architecture or release-scope amendment implied. |
