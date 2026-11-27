@@ -1,7 +1,8 @@
 ---
 title: "Academy Persona Naming — Rationale and Guidelines"
 type: vertical-kb
-status: draft
+status: archived
+superseded_by: "[[academy-persona-naming-rationale-and-guidelines-v1.0]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,11 +13,13 @@ related:
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
   - "[[academy-pmo-master-index-v0.1]]"
   - "[[I-equals-MC2]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/02_Product-and-Experience/academy-persona-naming-rationale-and-guidelines-v0.1.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-persona-naming-rationale-and-guidelines-v0.1-archived-2026-11-23.md"
 tags: [academy, mindfleet, personas, naming, draft]
 ---
 
 # Academy Persona Naming — Rationale and Guidelines
+
+> **Archived draft:** see Founder-approved [[academy-persona-naming-rationale-and-guidelines-v1.0]].
 
 > **Draft for Founder review.** Captures the naming perspective and current suggestions so future revisions can follow the same intent. It does not approve the remaining names, change persona authority or release scope, create AI personas, or rename or build a repository. Branding, linguistic, cultural, trademark and availability checks are outstanding.
 
