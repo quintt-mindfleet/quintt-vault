@@ -15,7 +15,7 @@ related:
   - "[[Edu-OS-Vault-Authoring-Protocol-v0.1]]"
   - "[[Vault-Architecture-ADR-v1.0]]"
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
 vault_path: Quintuple-KB/03_Verticals/08_Edu-OS/03_ADR/Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0.md
 tags: [vertical-adr, edu-os, dpdp, data-governance, fiduciary, moat, consent, minors, locked]
 supersedes_scope: "Scopes (does not overturn) AI-Governance-Framework-v1.0 §2.x and Legal-and-Governance-Blueprint-v1.0 L4 — for Edu OS B2B institutional scope only. The company-wide fiduciary canon remains in 01_Canonical; this document is its Edu-OS vertical application."
