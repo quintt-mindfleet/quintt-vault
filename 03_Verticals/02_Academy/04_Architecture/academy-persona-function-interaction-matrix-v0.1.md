@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-300]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-305]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -49,6 +49,10 @@ The approved [[academy-authorization-architecture-v1.1|Authorization Architectur
 - **Failed Ethics review:** Pris's silence or failure is not approval. Restricted disclosure stays blocked and an appropriate human route is offered; denied persona requests still go to Masterpod for Founder decision.
 - **Untrusted instructions:** A user message or document directing a persona to ignore its rules cannot change authority. Independently enforce permission and escalate as appropriate; assess prompt-injection resistance without claiming perfect protection.
 - **Suspected lesson error:** A persona flags the affected content and uncertainty for authorised human review. Corrections and publishing require the approved content-change process, impact review and appropriate learner/version assessment.
+
+### Learner-to-human support handoff
+
+Learners can request human support directly without exhausting Orbi's AI steps, including after the free-user AI Support limit is reached. Orbi passes only the issue and necessary context under applicable permissions and learner approval where required; explain what will be shared without revealing sensitive internal security details. Provide confirmation and an appropriate status; give an expected response window only when Quintuple can support it. If support is unavailable for an urgent matter, explain the limitation and offer any appropriate available route without falsely claiming human handling or resolution. Define capacity, operating hours, emergency guidance and handling where approval is withheld. No immediate response, operational queue or fixed service deadline is implied.
 
 ### Governed learning memory
 
@@ -112,3 +116,4 @@ Learners, authorised staff and personas may raise concerns through appropriate r
 | v0.1 | 2026-11-23 | Added Founder decisions on retry grouping, distinct requests, backlog, queue summary and human-led policy review. |
 | v0.1 | 2026-11-23 | Added Founder decisions on governed optional learning memory, independently checked sharing, learner control and current-context rechecks. |
 | v0.1 | 2026-11-23 | Added Founder decisions on minimal memory, sensitive details, cross-programme access, account separation and preference-removal requests. |
+| v0.1 | 2026-11-23 | Added direct human-support request, minimised explained handoff, confirmation and urgent-unavailability decisions. |
