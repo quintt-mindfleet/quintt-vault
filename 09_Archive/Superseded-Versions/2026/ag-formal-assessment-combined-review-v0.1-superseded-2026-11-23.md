@@ -1,7 +1,8 @@
 ---
 title: "AG and FQP Assessment — Combined Founder Review"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[ag-formal-assessment-combined-review-v0.2]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +13,14 @@ related:
   - "[[ag-applied-project-assessment-v0.1]]"
   - "[[ag-ai-conducted-professional-review-content-v0.1]]"
   - "[[ag-assessment-complete-content-proposal-v0.1]]"
-  - "[[ag-fqp-complete-qualification-proposal-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/03_Assessment-and-Certification/ag-formal-assessment-combined-review-v0.1.md"
+  - "[[ag-fqp-complete-qualification-proposal-v0.1-superseded-2026-11-23]]"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/ag-formal-assessment-combined-review-v0.1-superseded-2026-11-23.md"
 tags: [academy, ai-governance, faculty-qualification, founder-review, locked]
 ---
 
 # AG and FQP — Approved Content and Bounded Consistency Check
+
+> **Superseded historical version:** see [[ag-formal-assessment-combined-review-v0.2]]. Preserved for historical reference; the AG FQP study-gate correction was approved separately.
 
 **Founder-approved and locked.** The Founder reviewed and approved the combined AG and FQP assessment content and directed the AG programme authoring lock. This includes the detailed question examples and changed-fact prompt, six-dimension non-numeric standards, required practice set, assistance, feedback and certificate content, and the role-specific FQP qualification proposals. English-master content is the approved authoring baseline. Locking content does not authorise learner release, operational processes, infrastructure, legal conclusions, real-learner access or audio production.
 
@@ -26,7 +29,7 @@ tags: [academy, ai-governance, faculty-qualification, founder-review, locked]
 1. [[ag-applied-project-assessment-v0.1|Applied Project and college case]] — approved fictional case and task; both the project and Professional Review are required.
 2. [[ag-ai-conducted-professional-review-content-v0.1|AI-conducted Professional Review]] — asynchronous initial text conversation, recorded evidence and independent assessment by an assigned approved human. Approved changed-fact and question examples still require validation before use.
 3. [[ag-assessment-complete-content-proposal-v0.1|AG standards and rules]] — approved evidence requirements, sufficiency, material gaps, assistance, outcomes, feedback, challenge, reassessment and certificate meaning. Required practice comprises the 25 lesson/stage companions, eight module applications and eight-stage integrated application. The content permits disclosed external preparatory help within its stated limits, subject to privacy and tool checks before use.
-4. [[ag-fqp-complete-qualification-proposal-v0.1|FQP qualification content]] — approved role-specific criteria, fictional work, supervised real demonstration for each role and independent Quintuple decision. AG learning and the AG formal standard precede role qualification; FQP study may begin after required AG learning before certificate issuance.
+4. [[ag-fqp-complete-qualification-proposal-v0.1-superseded-2026-11-23|FQP qualification content]] — approved role-specific criteria, fictional work, supervised real demonstration for each role and independent Quintuple decision. AG learning and the AG formal standard precede role qualification; FQP study may begin after required AG learning before certificate issuance.
 
 The v0.1 filenames and the words “proposal” or “draft” in historical titles preserve document lineage, not current approval status. Earlier assessment documents are locked as approved authoring records with prominent precedence notices. Where their historic text describes a human-led initial interview, unapproved college case, open standards or undecided rules, the approved content linked above prevails. Internal assessor content is not learner-facing by default; a folder does not enforce protection. Preparing a final operational learner pack and applying controls remain release tasks, not evidence that this authoring baseline is incomplete.
 

@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[academy-common-cues-english-master-script-v0.1]]"
   - "[[academy-common-voice-cues-and-playback-proposal-v0.1]]"
-  - "[[academy-audio-filename-dictionary-v0.2]]"
+  - "[[academy-audio-filename-dictionary-v0.3]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/Tutor-Experience/academy-common-cues-register-v0.1.md"
 tags: [academy, voice-tutor, common-cues, english, register, locked]
 ---

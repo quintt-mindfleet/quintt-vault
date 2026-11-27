@@ -13,14 +13,14 @@ related:
   - "[[ag-ai-conducted-professional-review-content-v0.1]]"
   - "[[ag-assessment-standards-and-assessor-guidance-v0.1]]"
   - "[[ag-assessment-operations-and-certification-draft-v0.1]]"
-  - "[[ag-formal-assessment-combined-review-v0.1]]"
+  - "[[ag-formal-assessment-combined-review-v0.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/03_Assessment-and-Certification/ag-assessment-complete-content-proposal-v0.1.md"
 tags: [academy, ai-governance, assessment, standards, locked]
 ---
 
 # AG Formal Assessment — Complete Standards and Rules Proposal
 
-> **Founder-approved and locked content.** The Founder reviewed and approved the combined AG/FQP package and authorised the programme authoring lock. Content rules, examples and changed-fact prompts in this document are approved as authored, subject to the explicit unresolved implementation, testing, legal and release gates. Historical terms such as “draft” and “proposed” below record the authoring state before that approval; they do not override it. Approval does not authorise live use or amend locked Academy architecture. See [[ag-formal-assessment-combined-review-v0.1]].
+> **Founder-approved and locked content.** The Founder reviewed and approved the combined AG/FQP package and authorised the programme authoring lock. Content rules, examples and changed-fact prompts in this document are approved as authored, subject to the explicit unresolved implementation, testing, legal and release gates. Historical terms such as “draft” and “proposed” below record the authoring state before that approval; they do not override it. Approval does not authorise live use or amend locked Academy architecture. See [[ag-formal-assessment-combined-review-v0.2]].
 
 
 **Founder-approved assessment content; not permission for live use.** This document sets the approved standards and content rules alongside the [[ag-applied-project-assessment-v0.1|project brief]] and [[ag-ai-conducted-professional-review-content-v0.1|Professional Review content]]. Earlier open-decision wording does not override this approved content.

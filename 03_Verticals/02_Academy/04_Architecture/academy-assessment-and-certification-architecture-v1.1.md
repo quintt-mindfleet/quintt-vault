@@ -33,7 +33,7 @@ tags: [academy, assessment, certification, human-review, governance]
 
 ## 1. Purpose and status
 
-This Founder-approved architecture sets the intended Academy-wide principles for practice, formal assessment, human review and certification. A certificate should represent completion against the programme's defined capability requirements and evidence, not merely content viewed or time spent. Approved programme-specific AG and FDE assessment content is recorded in [[ag-formal-assessment-combined-review-v0.1]] and [[fde-assessment-and-certification-combined-review-v0.1]]; open operational, validation and certificate procedures remain to be resolved before use.
+This Founder-approved architecture sets the intended Academy-wide principles for practice, formal assessment, human review and certification. A certificate should represent completion against the programme's defined capability requirements and evidence, not merely content viewed or time spent. Approved programme-specific AG and FDE assessment content is recorded in [[ag-formal-assessment-combined-review-v0.2]] and [[fde-assessment-and-certification-combined-review-v0.1]]; open operational, validation and certificate procedures remain to be resolved before use.
 
 The Founder has reviewed and approved this architecture. **Locked** status freezes the approved direction; explicitly open decisions remain unresolved. It is not proof that controls exist, an approved assessment bank, a legal credential claim or authorisation to resume development, database work, publishing or deployment. Development remains paused.
 
@@ -150,7 +150,7 @@ When a valid assessment submission is made before the one-year programme entitle
 
 ## 10. Content, review and future work
 
-AG and FDE assessment content was approved as authored; see [[ag-formal-assessment-combined-review-v0.1]] and [[fde-assessment-and-certification-combined-review-v0.1]]. Preserve their programme-specific standards and boundaries. Programme authoring approval is not operational validation, learner release or certificate issuance. Impact-review changes across English content, scripts, assessments, translations, audio and dependent material under [[academy-programme-and-content-architecture-v1.1]]. Review legacy assessment engine, integrity ADR and programme artefacts individually rather than treating them as a fresh-build blueprint or silently superseding them.
+AG and FDE assessment content was approved as authored; see [[ag-formal-assessment-combined-review-v0.2]] and [[fde-assessment-and-certification-combined-review-v0.1]]. Preserve their programme-specific standards and boundaries. Programme authoring approval is not operational validation, learner release or certificate issuance. Impact-review changes across English content, scripts, assessments, translations, audio and dependent material under [[academy-programme-and-content-architecture-v1.1]]. Review legacy assessment engine, integrity ADR and programme artefacts individually rather than treating them as a fresh-build blueprint or silently superseding them.
 
 ## 11. Open decisions and dependencies
 

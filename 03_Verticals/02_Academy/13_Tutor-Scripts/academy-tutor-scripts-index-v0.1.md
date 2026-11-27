@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-audio-filename-dictionary-v0.2]]"
+  - "[[academy-audio-filename-dictionary-v0.3]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/academy-tutor-scripts-index-v0.1.md"
 tags: [academy, tutor, index, locked]
@@ -28,7 +28,7 @@ This is the central location for English master **voice scripts**. The Founder r
 | FDE FQP English | `FQP/FDE/EN/Approved-Scripts/Module-*/` | Eight approved FDE FQP scripts, updated to v0.2; listening remains separate. |
 | Common cues | `Common/EN/Approved-Scripts/` | [[academy-common-cues-english-master-script-v0.1|Approved cue script]], with [[academy-common-cues-register-v0.1|approved trigger register]]; implementation and production remain separate. |
 
-Each script remains a separate English master, grouped by module. Protected AG script registers remain in `04_Tutor-and-Language/Script-Registers/`; the FQP map is also there. Keeping them outside this script folder helps separation but does not enforce security. See [[academy-audio-filename-dictionary-v0.2]] for proposed per-payload filenames and pending identifiers. English is the master; translations require separate review. The Founder approved the [[academy-common-voice-cues-and-playback-proposal-v0.1|common cue and playback direction]]; the [[academy-common-cues-english-master-script-v0.1|cue script]] and [[academy-common-cues-register-v0.1|trigger register]] are approved as written. Full UX mapping and implementation remain separate.
+Each script remains a separate English master, grouped by module. Protected AG script registers remain in `04_Tutor-and-Language/Script-Registers/`; the FQP map is also there. Keeping them outside this script folder helps separation but does not enforce security. See [[academy-audio-filename-dictionary-v0.3]] for the approved initial per-payload object paths and source-script lineage; audio production remains separate. English is the master; translations require separate review. The Founder approved the [[academy-common-voice-cues-and-playback-proposal-v0.1|common cue and playback direction]]; the [[academy-common-cues-english-master-script-v0.1|cue script]] and [[academy-common-cues-register-v0.1|trigger register]] are approved as written. Full UX mapping and implementation remain separate.
 
 ## FDE voice content and remaining gates
 
@@ -120,7 +120,7 @@ The Founder directed one lesson file with separately headed spoken segments. All
 - [[ag-fqp-m02-l02-english-master-script-v0.1]] — Approved script only
 - [[ag-fqp-m03-l01-english-master-script-v0.1]] — Approved script only
 - [[ag-fqp-m03-l02-english-master-script-v0.1]] — Approved script only
-- [[ag-fqp-m04-l01-english-master-script-v0.1]] — Approved script only
+- [[ag-fqp-m04-l01-english-master-script-v0.2]] — Approved script only
 - [[ag-fqp-m04-l02-english-master-script-v0.1]] — Approved script only
 
 ## CHANGELOG
@@ -137,3 +137,4 @@ The Founder directed one lesson file with separately headed spoken segments. All
 | v0.1 | 2026-11-23 | Recorded Founder approval of all 36 FDE scripts and expanded optional branches, and linked quality-corrected v0.2 scripts. Audio is not authorised. |
 | v0.1 | 2026-11-23 | Indexed the common-cue script and trigger register following Founder approval of the direction; wording and production remain separate. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of common cue script and register; production and UX release remain separate. |
+| v0.1 | 2026-11-23 | Updated AG FQP M04 L01 source-script link and approved audio dictionary link after the controlled study-gate correction; no audio was generated. |

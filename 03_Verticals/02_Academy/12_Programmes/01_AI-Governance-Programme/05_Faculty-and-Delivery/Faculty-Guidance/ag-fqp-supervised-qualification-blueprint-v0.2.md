@@ -2,18 +2,19 @@
 title: "AG Faculty Qualification Programme — Supervised Demonstration and Quality Blueprint"
 type: vertical-kb
 status: locked
-version: v0.1
+version: v0.2
+supersedes: "[[ag-fqp-supervised-qualification-blueprint-v0.1-superseded-2026-11-23]]"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-programme-blueprint-v0.1]]"
+  - "[[ag-fqp-programme-blueprint-v0.2]]"
   - "[[ag-fqp-capability-standards-v0.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-supervised-qualification-blueprint-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-supervised-qualification-blueprint-v0.2.md"
 tags: [academy, faculty-development, ai-governance, blueprint, locked]
 ---
 
@@ -35,7 +36,7 @@ Before any real demonstration: define exactly who may authorise a candidate's in
 
 | Stage | Responsible party | Required action and boundary |
 |---|---|---|
-| AG grounding | Candidate; Quintuple confirms the applicable prerequisite | Learn AG before role qualification. Timing of full AG completion and evidence of readiness remain open. |
+| AG grounding | Candidate; authorised Quintuple personnel verify the applicable prerequisite | Verify completion of all AG requirements, including formal assessment, before AG FQP study. Certificate issuance may follow verified completion. If the record is missing or unclear, keep study locked pending resolution. Verification evidence and process remain open. |
 | Fictional preparation | Candidate with authorised trainer/reviewer | Practise the relevant role(s), receive feedback, and address gaps using approved fictional material and training criteria. |
 | Readiness and case selection | Quintuple's authorised qualification decision-maker and designated reviewer | Confirm readiness for a real demonstration, conflicts, learner suitability and protective controls. No direct assignment to candidate. |
 | Authorised routing | Quintuple under a future approved access and disclosure process | Select a suitable case and named supervisor; set task, allowed evidence, limited time/scope, safety stop and fallback. No live processing until all prerequisites are satisfied. |
@@ -78,3 +79,4 @@ For the **candidate** record: candidate and role sought; AG prerequisite evidenc
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial blueprint for Founder review; no operational process or qualification authorised. |
 | v0.1 | 2026-11-23 | Founder approved and locked the blueprint; operational permissions, assessment rules and learner participation remain separate. |
+| v0.2 | 2026-11-23 | Founder approved the scoped AG FQP full-completion study-gate reconciliation; preserved prior version and applicable operational/release gates. |

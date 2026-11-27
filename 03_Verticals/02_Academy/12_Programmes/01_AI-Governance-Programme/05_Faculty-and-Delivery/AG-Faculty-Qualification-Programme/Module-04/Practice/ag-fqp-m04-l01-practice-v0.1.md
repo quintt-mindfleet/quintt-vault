@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-m04-l01-v0.1]]"
+  - "[[ag-fqp-m04-l01-v0.2]]"
   - "[[ag-fqp-practice-and-tutor-guidance-v0.1]]"
   - "[[ag-fqp-fictional-context-packs-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Practice/ag-fqp-m04-l01-practice-v0.1.md"
@@ -17,7 +17,7 @@ tags: [academy, faculty-development, lesson-practice, locked]
 
 # AG FQP M04 L01 — Prepare for supervision without claiming authority
 
-**Founder-approved and locked formative lesson practice; learner release remains separate.** This activity expands the practice in the approved [[ag-fqp-m04-l01-v0.1]]; it does not amend that lesson or establish a formal assessment, pass mark, progression gate or qualification. The learner-facing activity is separate from internal response patterns and fictional context notes. No real learner, customer, employee or sponsor information is needed.
+**Founder-approved and locked formative lesson practice; learner release remains separate.** This activity expands the practice in the approved [[ag-fqp-m04-l01-v0.2]]; it does not amend that lesson or establish a formal assessment, pass mark, progression gate or qualification. The learner-facing activity is separate from internal response patterns and fictional context notes. No real learner, customer, employee or sponsor information is needed.
 
 ## Activity definition
 
@@ -38,7 +38,7 @@ A fictional candidate has learned the AG material and practised explaining a rou
 
 A revision can show responsiveness to feedback, not automatic qualification. Fictional practice precedes a Quintuple-routed real-world demonstration for each role sought, but does not replace it. The candidate cannot independently receive a learner or access real records without the separately approved authorisation and privacy mechanism. Formal assessor demonstration also depends on approved AG assessment rules.
 
-Which part of your answer changed after reflection, and why? Return to [[ag-fqp-m04-l01-v0.1]] or seek support if available. Do not treat a sample response as a formal score or evidence of qualification.
+Which part of your answer changed after reflection, and why? Return to [[ag-fqp-m04-l01-v0.2]] or seek support if available. Do not treat a sample response as a formal score or evidence of qualification.
 
 ## CHANGELOG
 

@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[ag-fqp-practice-and-tutor-guidance-v0.1]]"
-  - "[[ag-fqp-programme-overview-v0.1]]"
+  - "[[ag-fqp-programme-overview-v0.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Guidance/ag-fqp-fictional-context-packs-v0.1.md"
 tags: [academy, faculty-development, fictional-context, locked]
 ---
@@ -34,7 +34,7 @@ tags: [academy, faculty-development, fictional-context, locked]
 | Module 04 | Candidate practiced fiction; candidate access and AG formal assessment rules remain unapproved. | Any current access grant, authorised pilot, approved real-case mechanism or suitable participant. |
 | Integrated | Disclosed fictional session; tutor incorrectly treats transmission as known; fictional training response addresses old address and shop; learner later reveals their assumption. | Real transmission, formal standard, real learner case or permission. |
 
-Where a person suggests another context, ask permission to work with a fictional or sufficiently sanitised version, explicitly identify any new assumptions and keep the approved objective fixed. Do not assume that removing names makes real data anonymous. If a suitable reviewed context is unavailable, use only the general fictional scenario in the relevant approved activity; these activity-specific contexts are approved for their paired activities, not for unrestricted reuse. Candidate qualification and real learner handling are subject to [[ag-fqp-supervised-qualification-blueprint-v0.1]].
+Where a person suggests another context, ask permission to work with a fictional or sufficiently sanitised version, explicitly identify any new assumptions and keep the approved objective fixed. Do not assume that removing names makes real data anonymous. If a suitable reviewed context is unavailable, use only the general fictional scenario in the relevant approved activity; these activity-specific contexts are approved for their paired activities, not for unrestricted reuse. Candidate qualification and real learner handling are subject to [[ag-fqp-supervised-qualification-blueprint-v0.2]].
 
 ## CHANGELOG
 

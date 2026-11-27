@@ -13,7 +13,7 @@ related:
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[ag-faculty-review-guidance-v0.1]]"
   - "[[ag-assessor-review-guidance-v0.1]]"
-  - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
+  - "[[ag-fqp-supervised-qualification-blueprint-v0.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Review-and-Quality-Guidance/ag-review-quality-improvement-guidance-v0.1.md"
 tags: [academy, ai-governance, review-quality, locked]
 ---
@@ -28,7 +28,7 @@ Help Quintuple improve the quality of faculty reviews, assessor decisions and tu
 
 Quality review supports learning and accountability; it is not a surveillance or punishment programme. One error does not prove a pattern, but a material error still needs attention. Likewise, repeated issues should not be hidden in an aggregate score. The Founder currently holds curriculum and faculty/assessment authority; future quality roles, delegations and independent-review capacity remain to be defined. Do not assume a standing quality team or an implemented workflow.
 
-This scope covers quality of **delivery and review**, including raising a possible content issue to the curriculum authority. A full programme-content review system, including separate lesson, activity and tutor-script change governance, has not been approved here. FQP candidate qualification review and learner-outcome quality control in a future supervised demonstration remain separate; see [[ag-fqp-supervised-qualification-blueprint-v0.1]].
+This scope covers quality of **delivery and review**, including raising a possible content issue to the curriculum authority. A full programme-content review system, including separate lesson, activity and tutor-script change governance, has not been approved here. FQP candidate qualification review and learner-outcome quality control in a future supervised demonstration remain separate; see [[ag-fqp-supervised-qualification-blueprint-v0.2]].
 
 ## Shared reasoning pattern
 

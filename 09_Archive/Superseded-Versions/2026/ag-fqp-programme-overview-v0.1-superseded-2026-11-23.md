@@ -1,22 +1,25 @@
 ---
 title: "AG Faculty Qualification Programme — Learning Programme Overview"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[ag-fqp-programme-overview-v0.2]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-programme-blueprint-v0.1]]"
+  - "[[ag-fqp-programme-blueprint-v0.1-superseded-2026-11-23]]"
   - "[[ag-fqp-capability-standards-v0.1]]"
-  - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
+  - "[[ag-fqp-supervised-qualification-blueprint-v0.1-superseded-2026-11-23]]"
   - "[[ag-fqp-integrated-application-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/ag-fqp-programme-overview-v0.1.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/ag-fqp-programme-overview-v0.1-superseded-2026-11-23.md"
 tags: [academy, faculty-development, programme-overview, locked]
 ---
 
 # AG Faculty Qualification Programme — Learning Programme Overview
+
+> **Superseded historical version:** see [[ag-fqp-programme-overview-v0.2]]. Preserved for historical reference; the AG FQP study-gate correction was approved separately.
 
 **Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
 
@@ -29,7 +32,7 @@ tags: [academy, faculty-development, programme-overview, locked]
 | 1 | [[ag-fqp-m01-overview-v0.1]] — shared foundation | All candidates | [[ag-fqp-m01-l01-v0.1]], [[ag-fqp-m01-l02-v0.1]] | [[ag-fqp-m01-application-v0.1]] |
 | 2 | [[ag-fqp-m02-overview-v0.1]] — faculty pathway | Faculty and combined pathways | [[ag-fqp-m02-l01-v0.1]], [[ag-fqp-m02-l02-v0.1]] | [[ag-fqp-m02-application-v0.1]] |
 | 2 | [[ag-fqp-m03-overview-v0.1]] — assessor pathway | Assessor and combined pathways | [[ag-fqp-m03-l01-v0.1]], [[ag-fqp-m03-l02-v0.1]] | [[ag-fqp-m03-application-v0.1]] |
-| 3 | [[ag-fqp-m04-overview-v0.1]] — supervised qualification | All candidates, after their relevant role pathway(s) | [[ag-fqp-m04-l01-v0.1]], [[ag-fqp-m04-l02-v0.1]] | [[ag-fqp-m04-application-v0.1]] |
+| 3 | [[ag-fqp-m04-overview-v0.1]] — supervised qualification | All candidates, after their relevant role pathway(s) | [[ag-fqp-m04-l01-v0.1-superseded-2026-11-23]], [[ag-fqp-m04-l02-v0.1]] | [[ag-fqp-m04-application-v0.1]] |
 
 Candidates seeking both roles study both role pathways before Module 4; the exact order between the role pathways can be decided later. Each revised written lesson includes explanation, worked examples, reflection and formative practice. The lesson-practice companions, module applications, [[ag-fqp-integrated-application-v0.1]], [[ag-fqp-practice-and-tutor-guidance-v0.1]] and [[ag-fqp-fictional-context-packs-v0.1]] are Founder-approved and locked for their stated FQP scope; learner release and deployment remain separate. Each module overview links its two lesson companions.
 

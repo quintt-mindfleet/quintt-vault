@@ -8,9 +8,9 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-qualification-assessment-candidate-brief-v0.1]]"
+  - "[[ag-fqp-qualification-assessment-candidate-brief-v0.2]]"
   - "[[ag-fqp-qualification-assessor-guidance-v0.1]]"
-  - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
+  - "[[ag-fqp-supervised-qualification-blueprint-v0.2]]"
   - "[[ag-assessment-operations-and-certification-draft-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Assessment-and-Qualification/ag-fqp-supervised-demonstration-and-decision-v0.1.md"
 tags: [academy, assessment, faculty-development, supervised-demonstration, locked]
@@ -18,7 +18,7 @@ tags: [academy, assessment, faculty-development, supervised-demonstration, locke
 
 # AG FQP — Draft Supervised Demonstration and Decision Record
 
-> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.1]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.1]].
+> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.2]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.2]].
 
 
 **Internal draft for Founder review; not a real-case authorisation, access grant, approval checklist or production record.** Use these conceptual templates only in fictional authoring review until a separate authorised process exists. They do not define a database schema, retention period, actual person, certificate or assignment.

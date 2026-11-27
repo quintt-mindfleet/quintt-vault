@@ -8,9 +8,9 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-qualification-assessment-candidate-brief-v0.1]]"
+  - "[[ag-fqp-qualification-assessment-candidate-brief-v0.2]]"
   - "[[ag-fqp-capability-standards-v0.1]]"
-  - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
+  - "[[ag-fqp-supervised-qualification-blueprint-v0.2]]"
   - "[[ag-assessment-standards-and-assessor-guidance-v0.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Assessment-and-Qualification/ag-fqp-qualification-assessor-guidance-v0.1.md"
@@ -19,7 +19,7 @@ tags: [academy, assessment, faculty-development, assessor-internal, locked]
 
 # AG FQP — Draft Qualification Standards and Reviewer Guidance
 
-> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.1]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.1]].
+> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.2]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.2]].
 
 
 **Internal draft qualification assessment material for Founder review; not an approved standard, grant of access or operational assessment.** Separate candidate-facing instructions, future protected reviewer content and learner records; folder placement alone does not secure information. The Founder currently holds curriculum and faculty/assessment authority; detailed candidate qualification reviewer authority and conflict arrangements remain to be defined.
