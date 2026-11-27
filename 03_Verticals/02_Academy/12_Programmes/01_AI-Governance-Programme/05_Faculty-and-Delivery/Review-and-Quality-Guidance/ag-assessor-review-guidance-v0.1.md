@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
-  - "[[academy-authorization-architecture-v1.0]]"
+  - "[[academy-authorization-architecture-v1.1]]"
   - "[[ag-fqp-capability-standards-v0.1]]"
   - "[[ag-faculty-review-guidance-v0.1]]"
   - "[[ag-review-quality-improvement-guidance-v0.1]]"

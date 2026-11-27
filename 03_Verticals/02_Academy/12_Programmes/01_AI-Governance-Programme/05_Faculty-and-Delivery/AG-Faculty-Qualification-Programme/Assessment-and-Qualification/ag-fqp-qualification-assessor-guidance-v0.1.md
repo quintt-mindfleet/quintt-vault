@@ -12,7 +12,7 @@ related:
   - "[[ag-fqp-capability-standards-v0.1]]"
   - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
   - "[[ag-assessment-standards-and-assessor-guidance-v0.1]]"
-  - "[[academy-authorization-architecture-v1.0]]"
+  - "[[academy-authorization-architecture-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Assessment-and-Qualification/ag-fqp-qualification-assessor-guidance-v0.1.md"
 tags: [academy, assessment, faculty-development, assessor-internal, locked]
 ---

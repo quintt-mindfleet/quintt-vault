@@ -1,7 +1,8 @@
 ---
 title: "Quintuple Academy Authorization Architecture"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-authorization-architecture-v1.1]]"
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-11-23
@@ -18,11 +19,13 @@ related:
   - "[[Academy-Platform-Data-Model-and-RLS-v1.0]]"
   - "[[vault-renaming-and-organisation-plan-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-authorization-architecture-v1.0.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-authorization-architecture-v1.0-superseded-2026-11-23.md"
 tags: [academy, authorization, governance, access-control, roles, entitlements]
 ---
 
 # Quintuple Academy Authorization Architecture
+
+> **Superseded historical version:** replaced by [[academy-authorization-architecture-v1.1]] following Founder approval. Content below is preserved as historical evidence.
 
 ## 1. Purpose, status and boundary
 

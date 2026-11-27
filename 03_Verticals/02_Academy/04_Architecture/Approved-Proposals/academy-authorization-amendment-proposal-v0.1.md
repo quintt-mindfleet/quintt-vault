@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Authorization Architecture Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,19 +9,19 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, legalpod, ethicspod, pmopod]
 related:
-  - "[[academy-authorization-architecture-v1.0]]"
+  - "[[academy-authorization-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
   - "[[academy-user-experience-and-journeys-v0.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-authorization-amendment-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-authorization-amendment-proposal-v0.1.md"
 tags: [academy, authorization, architecture, amendment, draft]
 ---
 
 # Academy — Authorization Architecture Amendment Proposal
 
-> **Draft for Founder review.** This proposes how to reconcile the locked [[academy-authorization-architecture-v1.0|Authorization Architecture v1.0]] with subsequently approved directions. It does **not** amend that source, approve implementation, settle explicitly open decisions or authorise product, infrastructure or database work. On approval of a specific amendment, apply the applicable versioning and controlled approval process and preserve the prior source and history.
+> **Founder-approved proposal, archived after incorporation.** Incorporated into [[academy-authorization-architecture-v1.1|Authorization Architecture v1.1]]; the original source is preserved as [[academy-authorization-architecture-v1.0-superseded-2026-11-23|Authorization Architecture v1.0]]. Approval does not settle explicitly open decisions or authorise development, implementation or external-system changes.
 
 ## 1. Purpose and preserved boundaries
 
@@ -94,3 +94,4 @@ Founder review should confirm whether the **proposed direction and source change
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted source-specific authorization amendment proposal from Founder-directed seat, email, role, access and assessment decisions. |
+| v0.1 | 2026-11-23 | Founder approved proposal; archived after incorporation in Authorization Architecture v1.1. |

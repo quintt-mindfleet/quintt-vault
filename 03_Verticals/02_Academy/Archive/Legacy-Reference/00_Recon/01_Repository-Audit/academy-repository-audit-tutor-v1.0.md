@@ -17,7 +17,7 @@ related:
   - "[[academy-repository-audit-api-v1.0]]"
   - "[[academy-repository-audit-frontend-v1.0]]"
   - "[[academy-repository-audit-infra-v1.0]]"
-  - "[[academy-authorization-architecture-v1.0]]"
+  - "[[academy-authorization-architecture-v1.0-superseded-2026-11-23]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/Archive/Legacy-Reference/00_Recon/01_Repository-Audit/academy-repository-audit-tutor-v1.0.md"
 tags: [academy, audit, repository-inventory, as-is]
 ---
