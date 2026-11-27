@@ -25,7 +25,7 @@ tags: [academy, pmo, master-index, development-readiness, living]
 
 ## 1. Charter and scope boundary
 
-**Purpose:** guide an already MVP-launched Academy, with substantial existing implementation, from completed programme authoring through a controlled, development-ready production design and later authorised local improvements and new work. Reuse, improve, replace or build new only after evidence-based assessment. The Academy vertical is intended to establish a reusable structural baseline for future verticals after it is agreed and proven.
+**Purpose:** guide an already MVP-launched Academy, with substantial existing implementation, from completed programme authoring through a controlled, development-ready production design and a later authorised fresh local build. The Founder chose fresh product development; existing repositories and audits are lessons learned, not a default implementation to repair. The Academy vertical is intended to establish a reusable structural baseline for future verticals after it is agreed and proven.
 
 **Current work:** discuss Academy product scope and production boundary using the approved product definition and vision. Workstream and document entries below are a **proposed inventory**, not permission to author every item, change product systems or move files.
 
@@ -33,7 +33,9 @@ tags: [academy, pmo, master-index, development-readiness, living]
 
 **Protected foundation:** approved AG and FDE programme content, English master tutor scripts and existing locked Academy architecture are not legacy to be discarded. Other Academy material is historical or legacy to assess individually; do not silently adopt, delete or supersede it. Edu OS and Distributor OS are legacy references for structure/presentation only, not sources of Academy product requirements. The old Academy launch tracker is a historical layout reference, not the active scope or a source of current KPI values.
 
-**Local-only development direction:** future changes to infra, API, tutor, platform and frontend repositories are to be developed and tested locally. Do not push product code remotely or deploy before local tests and applicable prerequisites are cleared; specific development and release actions require appropriate authorisation. This does not prevent publishing authorised vault documentation.
+**Fresh-build and authoring-first direction:** the Founder chose fresh product development across infra, API, tutor, platform and frontend, using existing repository audits as lessons learned. Complete Academy vault authoring and capture all requirements before any development starts; further authorisation is required. Existing systems are not to be deleted or changed as an incidental effect of this decision. The locked product-definition document still describes a component-disposition assessment and needs a separately controlled reconciliation; this PMO record does not amend it.
+
+**Local-only development direction:** future development across infra, API, tutor, platform and frontend is to be performed and tested locally. Do not push product code remotely or deploy before local tests and applicable prerequisites are cleared; specific development and release actions require appropriate authorisation. This does not prevent publishing authorised vault documentation.
 
 **Fresh database direction:** design a new local PostgreSQL database later, rather than assume old curriculum data transfers. Reuse of the existing Cognito user pool and relevant entitlements is intended but the source of each record, user/enrolment mapping and future production replacement require assessment. No database creation, reset, inspection or cutover is authorised by this index.
 
@@ -134,7 +136,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 
 **Recommended order:** (1) agree structure → (2) vision and scope → (3) experiences and governance constraints → (4) reconcile approved architecture and decide ADRs → (5) specifications → (6) data and contracts → (7) local build and test guides → (8) local implementation after separate approval → (9) release evidence and commercial decisions when informed. This is dependency-led: revisit an earlier decision when later design reveals a conflict; do not treat the folder order as a rigid waterfall. PMO and governance run throughout.
 
-**Proposed design-ready exit:** Founder accepts the selected scope, reconciled architectures and necessary ADRs; required specifications describe behaviour and acceptance criteria; data and contracts cover that scope; governance, security and ethical obligations are traced to controls and evidence; local build/test instructions and owners are sufficiently defined; blocking decisions and risks are resolved or explicitly accepted. The final gate criteria remain for Founder approval. Passing a design gate does not itself authorise a product push, deployment or learner release.
+**Proposed design-ready exit:** All Academy requirements have been captured in the vault and the Founder accepts the selected scope, reconciled architectures and necessary ADRs; required specifications describe behaviour and acceptance criteria; data and contracts cover that scope; governance, security and ethical obligations are traced to controls and evidence; local build/test instructions and owners are sufficiently defined; blocking decisions and risks are resolved or explicitly accepted. The final gate criteria remain for Founder approval. Passing a design gate does not itself authorise a product push, deployment or learner release.
 
 ## 7. Decisions, risks and drift
 
@@ -143,6 +145,8 @@ This is an initial inventory for review, not a complete or approved task list. N
 | D-001 | Decision | Founder approved the target Academy folder structure in §4. | Prepare a separate controlled relocation plan before any move. |
 | D-002 | Decision | Retention of existing users, entitlements and enrolments remains deferred; Founder identified three paid AG users. | Assess sources and obligations later under authorised scope. |
 | D-003 | Decision | Fresh local database selected as direction; exact topology and safe production replacement remain undesigned. | Resolve during data/architecture work; no reset now. |
+| D-004 | Decision | Founder selected fresh product development; existing code and audits are lessons learned, not the default codebase to repair. | Complete all Academy vault requirements before development; reconcile affected locked documents under controlled amendment. |
+| D-005 | Decision | First production release is intended to support both direct B2C and organisation-sponsored B2B learners. | Define scope and journeys in detail; preserve approved account and privacy boundaries. |
 | R-001 | Risk | Reusing legacy design or silently changing locked architecture may create conflicting authority. | Reconcile case by case; ADR plus approved amendment where needed. |
 | R-002 | Risk | Workbook and manual Markdown snapshots can diverge. | Update both deliberately and record snapshot date. |
 | R-003 | Risk | A fresh model or mistaken identity mapping could compromise paid-user continuity or required historical records. | Inventory and verify records; test backup/restore and rollback before any cutover. |
@@ -166,3 +170,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded Founder approval of the target folder structure; controlled migration remains separately scoped. |
 | v0.1 | 2026-11-23 | Registered the drafted product definition and vision for Founder review; scope remains separate. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of product definition and vision; scope remains a separate next work unit. |
+| v0.1 | 2026-11-23 | Recorded fresh-development direction, authoring-first constraint and intended B2C/B2B first-release support. |
