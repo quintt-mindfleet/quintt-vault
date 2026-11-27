@@ -21,13 +21,13 @@ tags: [academy, pmo, master-index, development-readiness, living]
 # Academy PMO and Master Index
 
 > **Founder-approved hybrid PMO baseline · Living document · Snapshot 2026-11-23**
-> A single navigation and authoring-control surface combining a document master register with a KPI-led executive dashboard. The Founder has declared the PMO setup completed. The Founder approved this enhanced index and executive dashboard. This does not approve every proposed inventory item, the folder structure or the development plan and readiness gates.
+> A single navigation and authoring-control surface combining a document master register with a KPI-led executive dashboard. The Founder has declared the PMO setup completed. The Founder approved this enhanced index and executive dashboard. The Founder subsequently approved the folder structure below; this does not approve every proposed inventory item, a relocation plan, the development plan or readiness gates.
 
 ## 1. Charter and scope boundary
 
 **Purpose:** guide an already MVP-launched Academy, with substantial existing implementation, from completed programme authoring through a controlled, development-ready production design and later authorised local improvements and new work. Reuse, improve, replace or build new only after evidence-based assessment. The Academy vertical is intended to establish a reusable structural baseline for future verticals after it is agreed and proven.
 
-**Current work:** improve PMO documentation, agree Academy's folder structure and choose the next authorised authoring unit. Workstream and document entries below are a **proposed inventory**, not permission to author every item, change product systems or move files.
+**Current work:** discuss Academy product definition, vision and scope before choosing the next authorised authoring unit. Workstream and document entries below are a **proposed inventory**, not permission to author every item, change product systems or move files.
 
 **Product boundary:** Academy is distinct from Campus. Future Campus may reuse suitable Academy learning and faculty capabilities; the exact boundary and interface remain open. Campus redesign and its other personas are outside the current work.
 
@@ -66,9 +66,27 @@ The seven linked documents below have `status: locked`. Their existence does **n
 | A08 | [[ag-programme-structure-and-learning-path-v1.0|AG programme structure]] and [[fde-programme-structure-and-learning-path-v0.1|FDE programme structure]] | Approved programme foundations; inspect underlying documents for detailed status. |
 | A09 | [[academy-tutor-scripts-index-v0.1|Tutor scripts index]] and [[academy-audio-filename-dictionary-v0.1|audio filename dictionary]] | English master inventory and planned filenames; not produced audio. |
 
-## 4. Proposed documentation structure
+## 4. Founder-approved documentation structure
 
-These are **logical areas, not approved folder names or a migration instruction**. Current physical locations remain unchanged, including `06_Tutor-Scripts`, `07_Programmes` and `01_Architecture`. The new PMO folder is provisional pending structure approval.
+The Founder approved the following target folder names and order. **This records the target structure; it does not execute or authorise an unreviewed bulk relocation.** Current physical locations remain unchanged, including `06_Tutor-Scripts`, `07_Programmes` and `01_Architecture`. A separate controlled migration plan must assess inbound links, collisions, history and status before any move.
+
+```text
+00_PMO-and-Control/
+01_Vision-and-Scope/
+02_Product-and-Experience/
+03_Governance-and-Compliance/
+04_Architecture/
+05_ADR/
+06_Specifications/
+07_Data-Model/
+08_Contracts/
+09_Engineering-and-Build/
+10_Operations-and-Release/
+11_Commercial/
+12_Programmes/
+13_Tutor-Scripts/
+Archive/
+```
 
 | Area | Purpose / completion expectation | Dependency |
 |---|---|---|
@@ -91,7 +109,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 | ID | Deliverable / outcome | Area | Stage | Dependency / next step |
 |---|---|---|---|---|
 | P01 | PMO workbook, guide and dashboard | PMO | Completed setup and hybrid MD baseline approved by Founder | [[academy-pmo-operating-guide-v0.1|Operating guide]] and [[academy-executive-pmo-dashboard-v0.1|dashboard]]. |
-| P02 | Academy folder structure and controlled relocation plan | PMO | Proposed | Agree purposes and paths before moves. |
+| P02 | Academy folder structure and controlled relocation plan | PMO | Structure approved; relocation plan pending | Assess impact, mapping and links before proposing moves. |
 | V01 | Product definition, vision and Campus boundary | Vision | Proposed | P02; agree next work unit. |
 | V02 | Scope, exclusions, first-release boundary and glossary | Vision | Proposed | V01; do not infer final scope. |
 | X01 | Learner, organisation, faculty and assessor journeys | Experience | Proposed | V02; preserve approved human authority and account boundaries. |
@@ -122,7 +140,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 
 | ID | Type | Current position / impact | Next action |
 |---|---|---|---|
-| D-001 | Decision | Final Academy folder structure not agreed. | Founder to decide structure before any move. |
+| D-001 | Decision | Founder approved the target Academy folder structure in §4. | Prepare a separate controlled relocation plan before any move. |
 | D-002 | Decision | Retention of existing users, entitlements and enrolments remains deferred; Founder identified three paid AG users. | Assess sources and obligations later under authorised scope. |
 | D-003 | Decision | Fresh local database selected as direction; exact topology and safe production replacement remain undesigned. | Resolve during data/architecture work; no reset now. |
 | R-001 | Risk | Reusing legacy design or silently changing locked architecture may create conflicting authority. | Reconcile case by case; ADR plus approved amendment where needed. |
@@ -137,7 +155,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate decision:** review the proposed structure and choose the first authoring unit. Do not move programme or script folders, alter old architecture, create infrastructure or begin development as an incidental effect of approving this PMO format.
+**Immediate discussion:** refine the Academy product definition, vision, mission and scope before approving a first authoring unit. Do not move programme or script folders, alter old architecture, create infrastructure or begin development as an incidental effect of approving this PMO format.
 
 ## CHANGELOG
 
@@ -145,3 +163,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 |---|---|---|
 | v0.1 | 2026-11-23 | Created proposed hybrid Academy master index, baseline inventory, sequence, source authority, risks and readiness controls. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the hybrid PMO baseline and clarified that Academy builds on an existing launched MVP. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the target folder structure; controlled migration remains separately scoped. |
