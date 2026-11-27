@@ -114,7 +114,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 | P02 | Academy folder structure and controlled relocation | PMO | Reorganised — Founder authorised | See [[academy-legacy-archive-index-v0.1|archive index]] and updated paths; scope authoring remains open. |
 | V01 | Product definition, vision and Campus boundary | Vision | Locked — Founder approved | [[academy-product-definition-and-vision-v0.1|Product definition and vision]]; detailed scope remains separate. |
 | V02 | Scope, exclusions, first-release boundary and glossary | Vision | Founder-approved and locked | [[academy-product-scope-and-first-release-boundary-v0.1|Scope and release boundary]]; open decisions and architecture reconciliation remain. |
-| X01 | Learner, organisation, faculty and assessor journeys | Experience | Draft — Founder review | [[academy-user-experience-and-journeys-v0.1|User experience and journeys]]; onboarding requirements remain ongoing. |
+| X01 | Learner, organisation, faculty and assessor journeys | Experience | Founder-approved and locked | [[academy-user-experience-and-journeys-v0.1|User experience and journeys]]; onboarding requirements remain ongoing. |
 | G01 | Governance, ethics, privacy, security and compliance requirements | Governance | Proposed | V02; develop alongside architecture and specifications. |
 | A10 | Architecture reconciliation and conflict register | Architecture | Proposed | A01–A09, V02 and programme-level decisions. |
 | A11 | System and component architecture | Architecture | Proposed | A10; preserve locked architecture until amended properly. |
@@ -215,7 +215,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate review:** review the [[academy-user-experience-and-journeys-v0.1|user experience and journeys draft]] against the [[academy-product-scope-and-first-release-boundary-v0.1|approved scope and release boundary]] and [[academy-product-definition-and-vision-v0.1|approved vision]]. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
+**Immediate next authoring:** define governance, ethics, privacy, security and compliance requirements, building on the [[academy-user-experience-and-journeys-v0.1|approved experience journeys]], [[academy-product-scope-and-first-release-boundary-v0.1|approved scope]] and existing locked authorities. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
 
 ## CHANGELOG
 
@@ -252,3 +252,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded organisation, sponsored learner, faculty and assessor experience directions. |
 | v0.1 | 2026-11-23 | Recorded assessment readiness, disclosures and interruption, support tracking, role context, notices and expiry experience. |
 | v0.1 | 2026-11-23 | Recorded journey exceptions and registered the user experience and journeys draft for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval and lock of experience journeys; governance requirements are next. |

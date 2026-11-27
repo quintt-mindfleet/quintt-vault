@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — User Experience and Journeys"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,12 +17,12 @@ related:
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/02_Product-and-Experience/academy-user-experience-and-journeys-v0.1.md"
-tags: [academy, user-experience, journeys, onboarding, draft]
+tags: [academy, user-experience, journeys, onboarding, approved]
 ---
 
 # Quintuple Academy — User Experience and Journeys
 
-> **Draft for Founder review.** This document consolidates experience directions; it is not a screen design, completed specification, implementation, legal opinion or release approval. The [[academy-product-scope-and-first-release-boundary-v0.1|approved scope]] and locked architecture and programme authorities remain in force. Open matters are not decided by examples in this document.
+> **Founder-approved and locked.** This document consolidates experience directions; it is not a screen design, completed specification, implementation, legal opinion or release approval. The [[academy-product-scope-and-first-release-boundary-v0.1|approved scope]] and locked architecture and programme authorities remain in force. Open matters are not decided by examples in this document.
 
 ## 1. Experience principles and boundaries
 
@@ -37,7 +37,7 @@ Experiences are role- and relationship-scoped. B2C and B2B accounts and emails r
 **Do not finalise the wizard prematurely.** Requirements continue throughout Academy authoring. After the wider requirements are captured, determine for each user and role:
 
 - What information is genuinely needed, its purpose and how it informs recommendations or the experience.
-- Whether each item is required, optional or not collected, and when it is requested; no fields or completion rules are approved by this draft.
+- Whether each item is required, optional or not collected, and when it is requested; no fields or completion rules are approved by this document.
 - Which information the user can see, correct or revise, and when Quintuple must review a change—for example, where identity, verification or records are affected.
 - Applicable privacy, retention, accessibility and explanation of use, and what happens if onboarding is interrupted or resumed.
 - How each path interacts with invitation acceptance, account/email verification and organisation verification. Email verification remains necessary for Academy and programme information and free lessons; organisation verification remains required for organisation paid actions and invitations. The detailed order is open.
@@ -117,7 +117,7 @@ A role-scoped home shows authorised assignments and actions: relevant review wor
 
 ## 8. Outstanding design and governance dependencies
 
-This draft deliberately does **not** decide onboarding questions, fields, mandatory data, verification ordering, recommendation algorithms, screen layouts, operational staffing, response times, policy text, statutory basis, detailed renewal terms or assessment thresholds. It describes direction, not completed functionality.
+This document deliberately does **not** decide onboarding questions, fields, mandatory data, verification ordering, recommendation algorithms, screen layouts, operational staffing, response times, policy text, statutory basis, detailed renewal terms or assessment thresholds. It describes direction, not completed functionality.
 
 Before development, author the wizard requirements after wider requirements are captured; reconcile the bundled-seat/credit model and AG FQP timing with locked sources under controlled amendment; develop role permissions and exception flows; define privacy, retention, legal basis and accessibility; establish actual provider/audio suitability and assessment/operational capacity. Decide new-production database recovery and testing during operations authoring. The Founder's previous-system no-restore-test decision applies only to that previous system; no backup or restore is authorised here.
 
@@ -128,3 +128,4 @@ See [[academy-pmo-master-index-v0.1|PMO master index]] for decisions and status.
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Consolidated user journeys and Founder experience directions for review; onboarding data requirements remain ongoing. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved the experience journeys; locked without resolving open requirements or amending other locked authorities. |
