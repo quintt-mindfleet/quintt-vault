@@ -27,7 +27,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|---|---|
 | Programme authoring | **Completed — Founder declaration.** AG and FDE programme authoring and English master tutor scripts, including common cues, have been approved. | Authoring approval is not audio production, deployed functionality or learner-release approval. |
 | PMO | **Setup completed — Founder declaration.** Workbook exists; the enhanced Markdown baseline is approved. | A PMO system exists; it is not a completed delivery plan or a passed readiness gate. |
-| B2B setup | **Founder selected self-registration with safeguards and Quintuple verification of the organisation and registrant authority.** | Verification timing, evidence, privacy, onboarding and permitted actions are not yet designed; approved authorization boundaries remain in force. |
+| B2B setup | **Self-registration with safeguards:** an unverified organisation may explore free access; organisation paid actions and user invitations require Quintuple verification. | Exact free-access entitlement, verification evidence and workflow, privacy and onboarding remain to be designed; approved authorization boundaries remain in force. |
 | Academy development-ready redesign | **Existing MVP launched, with substantial implementation, per Founder;** target folder structure is approved; production redesign scope is not yet baselined. | Founder chose a fresh build; existing repositories and audits are lessons learned. Reconcile approved architectures without silently changing them. |
 | Product development | **Not started or authorised.** Complete all Academy vault requirements before fresh local development across infra, API, tutor, platform and frontend. | No product remote push or deployment before local testing and prerequisites are cleared; further authorisation is required. Vault documentation publication is separate. |
 | Database | **Founder-selected fresh local database direction for later.** | Identity/entitlement reuse, enrolment handling, actual topology and a safe RDS cutover require design and separate authority. Nothing has been reset. |
@@ -99,3 +99,4 @@ The workbook holds detailed operational records; the [[academy-pmo-master-index-
 | v0.1 | 2026-11-23 | Recorded authorised Academy folder reorganisation and historical archive. |
 | v0.1 | 2026-11-23 | Recorded B2B organisation self-registration decision; onboarding details remain open. |
 | v0.1 | 2026-11-23 | Recorded Founder direction for B2B verification alongside self-registration; detailed design remains open. |
+| v0.1 | 2026-11-23 | Recorded the B2B free-access and verification boundary for paid actions and invitations. |
