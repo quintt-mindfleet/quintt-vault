@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-290]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-295]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -49,6 +49,10 @@ The approved [[academy-authorization-architecture-v1.1|Authorization Architectur
 - **Failed Ethics review:** Pris's silence or failure is not approval. Restricted disclosure stays blocked and an appropriate human route is offered; denied persona requests still go to Masterpod for Founder decision.
 - **Untrusted instructions:** A user message or document directing a persona to ignore its rules cannot change authority. Independently enforce permission and escalate as appropriate; assess prompt-injection resistance without claiming perfect protection.
 - **Suspected lesson error:** A persona flags the affected content and uncertainty for authorised human review. Corrections and publishing require the approved content-change process, impact review and appropriate learner/version assessment.
+
+### Governed learning memory
+
+Lumi may retain useful learning preferences for later authorised use; learning memory is not automatically shared with other personas. Each use or handoff needs a defined purpose and independent permission checks. Learners should be able to understand and request correction of their teaching memories and stop optional personalisation memory; the [[academy-tutor-architecture-v1.1|Tutor Architecture]] also records a right to request removal of applicable saved context. Distinguish optional memory from progress, required assessment evidence and audit records, which may have independent retention requirements. Where memory conflicts with current information, treat it as potentially outdated, recheck current context and allow correction; memory does not override current permissions. Define controls, notice, privacy and retention without implying a working interface or changing the fixed programme path.
 
 ## 3. Information classification and handling
 
@@ -104,3 +108,4 @@ Learners, authorised staff and personas may raise concerns through appropriate r
 | v0.1 | 2026-11-23 | Added Founder decisions on reporting, triage, impact, containment and human-led incident notification. |
 | v0.1 | 2026-11-23 | Added Founder decisions on sponsor privacy, assessment support, failed Ethics review, untrusted instructions and suspected lesson errors. |
 | v0.1 | 2026-11-23 | Added Founder decisions on retry grouping, distinct requests, backlog, queue summary and human-led policy review. |
+| v0.1 | 2026-11-23 | Added Founder decisions on governed optional learning memory, independently checked sharing, learner control and current-context rechecks. |
