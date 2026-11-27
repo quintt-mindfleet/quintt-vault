@@ -22,7 +22,7 @@ tags: [ai-governance, academy, content, product-index, index]
 
 > **Function-level outline. Detailed files live in the vertical.**
 >
-> Each entry links to the authoritative file in `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/`. This index is a navigation hub.
+> Each entry links to the authoritative file in `03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/`. This index is a navigation hub.
 >
 > **Note:** Engineering platform docs live in `03_Verticals/02_Academy/`. See [[INDEX-MindFleet-Academy-Engineering]].
 
@@ -209,7 +209,7 @@ tags: [ai-governance, academy, content, product-index, index]
 |-------|------|----------|
 | Function | `02_Functions/03_Engineering-and-Technology/` | Engineering standards, ADRs, infrastructure, audits, build packets |
 | Product | `08_Products/MindFleet-Academy/` | This index + engineering INDEX + status docs |
-| Content Programme | `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/` | Foundation, workstreams, canon layers, delivery toolkit, systems material |
+| Content Programme | `03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/` | Foundation, workstreams, canon layers, delivery toolkit, systems material |
 | Platform Vertical | `03_Verticals/02_Academy/` | Engineering platform (architecture, ADR, specs, build guides) |
 
 ---

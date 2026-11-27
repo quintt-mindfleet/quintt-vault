@@ -38,7 +38,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|---|---|---|---|
 | Programme authoring | Approved programme and English-master authoring | Completed per Founder | Complete — content only | Founder approvals; see [[academy-tutor-scripts-index-v0.1]] and programme registers. |
 | PMO foundation | Workbook and executive control surface | Setup and hybrid Markdown baseline approved by Founder | Complete — setup only | Approved PMO baseline; detailed schedule is not yet established. |
-| Structure and scope | Academy structure and bounded release scope | Structure approved; first release intended to support B2C and B2B; detailed scope open | Scope discussion | Folder moves need a controlled plan; detailed scope remains subject to review. |
+| Structure and scope | Academy structure and bounded release scope | Structure reorganised; first release intended to support B2C and B2B; detailed scope open | Scope discussion | Legacy references are preserved in the [[academy-legacy-archive-index-v0.1|archive]]; detailed scope remains subject to review. |
 | Development-ready design | Coherent approved specs, architecture, data, contracts, governance and build guidance | Not assessed / incomplete | Not ready | Evidence against the agreed design-ready gate in the [[academy-pmo-master-index-v0.1|Master Index]]. |
 | Local build and testing | Approved functionality built and tested locally across applicable repositories | Not authorised or assessed | Deferred | Separate work authorisation and accepted local test evidence. |
 | Remote push / deployment | Product code or runtime leaves local boundary | No authorisation | Blocked by prerequisites | Local tests and applicable prerequisites cleared; separately authorised action. |
@@ -52,7 +52,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|---|---|---|---|---|
 | K01 Programme authoring | Founder approval of programme authoring and master English scripts | Founder declared completed; [[academy-tutor-scripts-index-v0.1|script index]] | Accepted — authoring only | Founder | Maintain approved content; handle release separately. |
 | K02 PMO operating foundation | Workbook and manual executive reporting established | Founder considers PMO completed and approved the hybrid Markdown baseline; [[academy-pmo-control-workbook-v0.1.xlsx|workbook]] and this dashboard exist | Setup and baseline approved | Founder | Maintain and reconcile the PMO as scope decisions are made. |
-| K03 Folder structure | Approved Academy structure and separately controlled migration plan | Target names and order approved; migration plan not yet agreed | Structure approved; migration pending | Founder | Assess mapping and links before proposing moves. |
+| K03 Folder structure | Approved Academy structure and controlled relocation | Worked folders relocated and remaining legacy material archived | Relocation completed; scope authoring open | Founder | Maintain links and avoid treating archived content as current authority. |
 | K04 Product vision and scope | Approved product boundary, release scope, exclusions and dependencies | [[academy-product-definition-and-vision-v0.1|Product definition and vision]] approved and locked; detailed scope not yet authored or approved | Definition approved; scope not started | Founder | Discuss scope before build commitments. |
 | K05 Architecture reconciliation | Map approved architecture to redesigned programmes; resolve conflicts through approved amendments | Seven current Academy architecture/decision documents marked locked; reconciliation not completed | Incomplete | Founder; technical owner TBD | Review compatibility and record any required ADRs/amendments. |
 | K06 Development-ready specifications | Traceable specifications, governance, data, contracts and build/test criteria approved for the selected scope | Scope and complete inventory not yet agreed | Not assessed | Founder; technical owner TBD | Approve the inventory and design-ready criteria. |
@@ -66,7 +66,7 @@ tags: [academy, pmo, executive-dashboard, living]
 | Priority | Decision / dependency | Why it matters | Next action |
 |---|---|---|---|
 | 1 | Product definition, vision and scope | Provides a coherent basis for the target architecture and production scope. | Discuss complete product scope and the production boundary. |
-| 2 | Controlled folder migration | The target structure is approved, but existing paths and links must remain intact until a plan is agreed. | Assess mapping and links separately before moving anything. |
+| 2 | Archive and source boundaries | Earlier Academy material is preserved as historical reference, including repository audits. | Use the [[academy-legacy-archive-index-v0.1|archive index]]; do not treat legacy content as current authority. |
 | 3 | Existing locked architecture reconciliation | New programmes may expose gaps; old approvals cannot be silently rewritten. | Register specific conflicts and seek approval for amendments. |
 | 4 | Identity, enrolments and records | Fresh schema is not proof existing paid-user and account obligations can be discarded. | Defer system inspection and migration decision until authorised. |
 | 5 | Excel dashboard recalculation | Formula cells require Excel-compatible recalculation; Markdown is separate. | Check the workbook in the Founder's Excel environment. |
@@ -95,3 +95,4 @@ The workbook holds detailed operational records; the [[academy-pmo-master-index-
 | v0.1 | 2026-11-23 | Registered draft product definition and vision for review; detailed scope remains open. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of product definition and vision; detailed scope remains open. |
 | v0.1 | 2026-11-23 | Recorded authoring-first fresh-build direction and first-release support for both B2C and B2B. |
+| v0.1 | 2026-11-23 | Recorded authorised Academy folder reorganisation and historical archive. |

@@ -8,7 +8,7 @@
 
 ## Instructions for Listening Review
 
-For each generated voiceover file, listen to the complete audio asset while following the approved written teaching script from `03_Verticals/02_Academy/06_Tutor-Scripts/`. Score each item on the 8 criteria below. Any `FAIL` must be documented in `exceptions.jsonl` with timestamp and segment description.
+For each generated voiceover file, listen to the complete audio asset while following the approved written teaching script from `03_Verticals/02_Academy/13_Tutor-Scripts/`. Score each item on the 8 criteria below. Any `FAIL` must be documented in `exceptions.jsonl` with timestamp and segment description.
 
 ---
 

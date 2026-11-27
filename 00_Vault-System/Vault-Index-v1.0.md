@@ -2117,7 +2117,7 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/P1-Discoverability-Workstream-v1.0.md | no-frontmatter |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Website-Rebuild-State-Addendum-2026-08-20.md | no-frontmatter |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/source-research/I = MC2 - Pressure-Testing the Energy-Intensity and De-Concentration Thesis.md | no-frontmatter |
-| 03_Verticals/02_Academy/05_Release-Records/PH5-self-paced-curriculum-validation.md | no-frontmatter |
+| 03_Verticals/02_Academy/Archive/Legacy-Reference/05_Release-Records/PH5-self-paced-curriculum-validation.md | no-frontmatter |
 | 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-en-v1.0.md | yaml-error: mapping values are not allowed here |
 | 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-en-v1.0.md | yaml-error: mapping values are not allowed here |
 | 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-en-v1.0.md | yaml-error: mapping values are not allowed here |
@@ -2312,7 +2312,7 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Edu-OS-Reconnaissance-Methodology.md | no-frontmatter |
 | 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Series-A-IR-Narrative-Academy.md | no-frontmatter |
 | 03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/migration/_checksum-register-20261113160000.md | no-frontmatter |
-| 03_Verticals/02_Academy/academy-platform-research-report-v1.0.md | no-frontmatter |
+| 03_Verticals/02_Academy/Archive/Legacy-Reference/Root-Documents/academy-platform-research-report-v1.0.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Edu OS Deep Research Vault — 12 Files (2025–2026).md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/edu-os-developer-integration-spec.md | no-frontmatter |

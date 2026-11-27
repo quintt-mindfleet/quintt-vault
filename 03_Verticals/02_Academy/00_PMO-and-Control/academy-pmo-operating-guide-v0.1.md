@@ -19,7 +19,7 @@ tags: [academy, pmo, operating-guide, draft]
 
 ## Purpose and authority
 
-[[academy-pmo-control-workbook-v0.1.xlsx|Open the PMO workbook]] for the detailed registers. [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] is a separately maintained Markdown snapshot. The Founder considers the PMO setup completed. The Founder approved the enhanced [[academy-pmo-master-index-v0.1|master index]] and executive dashboard as a living Academy-specific hybrid baseline; its suitability for other verticals still needs review and use. This provisional PMO folder does not decide the final Academy structure or authorise a bulk move.
+[[academy-pmo-control-workbook-v0.1.xlsx|Open the PMO workbook]] for the detailed registers. [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] is a separately maintained Markdown snapshot. The Founder considers the PMO setup completed. The Founder approved the enhanced [[academy-pmo-master-index-v0.1|master index]] and executive dashboard as a living Academy-specific hybrid baseline; its suitability for other verticals still needs review and use. The Founder approved the Academy structure and authorised the reorganisation recorded in the [[academy-legacy-archive-index-v0.1|archive index]]; this guide does not authorise further unrelated migrations.
 
 Workbook entries track status; they cannot approve architecture, bypass Founder decisions or constitute legal, security or compliance verification. Existing Academy locked documents remain authoritative. Capture significant technical changes in an ADR; seek appropriate approval and amend affected locked documents through the applicable process rather than silently overriding them.
 
@@ -45,3 +45,4 @@ The workbook is an initial operational template, not a finished schedule, comple
 | v0.1 | 2026-11-23 | Created operating guidance for Academy's draft custom workbook and manual dashboard. |
 | v0.1 | 2026-11-23 | Added master-index reconciliation and clarified Founder completion of PMO setup versus review of the enhanced Markdown baseline. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the living hybrid PMO baseline. |
+| v0.1 | 2026-11-23 | Recorded authorised folder reorganisation and archive reference. |

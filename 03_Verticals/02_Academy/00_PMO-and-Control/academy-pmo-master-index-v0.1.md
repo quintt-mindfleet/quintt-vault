@@ -21,7 +21,7 @@ tags: [academy, pmo, master-index, development-readiness, living]
 # Academy PMO and Master Index
 
 > **Founder-approved hybrid PMO baseline · Living document · Snapshot 2026-11-23**
-> A single navigation and authoring-control surface combining a document master register with a KPI-led executive dashboard. The Founder has declared the PMO setup completed. The Founder approved this enhanced index and executive dashboard. The Founder subsequently approved the folder structure below; this does not approve every proposed inventory item, a relocation plan, the development plan or readiness gates.
+> A single navigation and authoring-control surface combining a document master register with a KPI-led executive dashboard. The Founder has declared the PMO setup completed. The Founder approved this enhanced index and executive dashboard. The Founder subsequently approved the folder structure below; this does not approve every proposed inventory item, the development plan or readiness gates. The Founder subsequently authorised the physical reorganisation recorded below.
 
 ## 1. Charter and scope boundary
 
@@ -70,7 +70,7 @@ The seven linked documents below have `status: locked`. Their existence does **n
 
 ## 4. Founder-approved documentation structure
 
-The Founder approved the following target folder names and order. **This records the target structure; it does not execute or authorise an unreviewed bulk relocation.** Current physical locations remain unchanged, including `06_Tutor-Scripts`, `07_Programmes` and `01_Architecture`. A separate controlled migration plan must assess inbound links, collisions, history and status before any move.
+The Founder approved the following folder names and order and subsequently authorised this reorganisation. Approved architectures, programmes and tutor scripts are now under `04_Architecture`, `12_Programmes` and `13_Tutor-Scripts`. Earlier Academy material is preserved under [[academy-legacy-archive-index-v0.1|Archive / Legacy-Reference]], including repository audits. Empty destination folders indicate future authoring areas, not completed documents.
 
 ```text
 00_PMO-and-Control/
@@ -111,7 +111,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 | ID | Deliverable / outcome | Area | Stage | Dependency / next step |
 |---|---|---|---|---|
 | P01 | PMO workbook, guide and dashboard | PMO | Completed setup and hybrid MD baseline approved by Founder | [[academy-pmo-operating-guide-v0.1|Operating guide]] and [[academy-executive-pmo-dashboard-v0.1|dashboard]]. |
-| P02 | Academy folder structure and controlled relocation plan | PMO | Structure approved; relocation plan pending | Assess impact, mapping and links before proposing moves. |
+| P02 | Academy folder structure and controlled relocation | PMO | Reorganised — Founder authorised | See [[academy-legacy-archive-index-v0.1|archive index]] and updated paths; scope authoring remains open. |
 | V01 | Product definition, vision and Campus boundary | Vision | Locked — Founder approved | [[academy-product-definition-and-vision-v0.1|Product definition and vision]]; detailed scope remains separate. |
 | V02 | Scope, exclusions, first-release boundary and glossary | Vision | Proposed | V01; do not infer final scope. |
 | X01 | Learner, organisation, faculty and assessor journeys | Experience | Proposed | V02; preserve approved human authority and account boundaries. |
@@ -142,7 +142,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 
 | ID | Type | Current position / impact | Next action |
 |---|---|---|---|
-| D-001 | Decision | Founder approved the target Academy folder structure in §4. | Prepare a separate controlled relocation plan before any move. |
+| D-001 | Decision | Founder approved the structure in §4 and authorised relocation of worked material and archiving of other Academy legacy files. | Retain history and reconcile paths; future document work needs its own authorisation. |
 | D-002 | Decision | Retention of existing users, entitlements and enrolments remains deferred; Founder identified three paid AG users. | Assess sources and obligations later under authorised scope. |
 | D-003 | Decision | Fresh local database selected as direction; exact topology and safe production replacement remain undesigned. | Resolve during data/architecture work; no reset now. |
 | D-004 | Decision | Founder selected fresh product development; existing code and audits are lessons learned, not the default codebase to repair. | Complete all Academy vault requirements before development; reconcile affected locked documents under controlled amendment. |
@@ -159,7 +159,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate discussion:** define the complete product scope and production boundary against the [[academy-product-definition-and-vision-v0.1|approved product definition and vision]]. Do not move programme or script folders, alter old architecture, create infrastructure or begin development as an incidental effect of approving this PMO format.
+**Immediate discussion:** define the complete product scope and production boundary against the [[academy-product-definition-and-vision-v0.1|approved product definition and vision]]. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
 
 ## CHANGELOG
 
@@ -171,3 +171,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Registered the drafted product definition and vision for Founder review; scope remains separate. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of product definition and vision; scope remains a separate next work unit. |
 | v0.1 | 2026-11-23 | Recorded fresh-development direction, authoring-first constraint and intended B2C/B2B first-release support. |
+| v0.1 | 2026-11-23 | Recorded Founder-authorised Academy folder reorganisation and archive; product development remains paused. |
