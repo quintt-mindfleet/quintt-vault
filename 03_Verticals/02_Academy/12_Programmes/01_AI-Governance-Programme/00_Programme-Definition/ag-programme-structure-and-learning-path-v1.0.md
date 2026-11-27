@@ -11,7 +11,7 @@ related:
   - "[[ag-programme-purpose-and-promise-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-programme-source-and-review-register-v1.0]]"
-  - "[[academy-learning-experience-architecture-v1.0]]"
+  - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/00_Programme-Definition/ag-programme-structure-and-learning-path-v1.0.md"
 tags: [academy, ai-governance, learning-path, programme-structure, locked]
@@ -62,7 +62,7 @@ These IDs are planning labels, not approved permanent identifiers or filenames. 
 
 A lesson should combine relevant explanation, a worked example, practice, tutor support, application and feedback as appropriate—not merely a fixed-length recording. Learners build toward integrated work progressively. The common foundation supports students with fictional scenarios and professionals with approved, sanitised examples, while maintaining the same intended capability standard.
 
-At defined milestones the AI conducts Tutor-led Learning Sessions, with assigned Quintuple faculty review of session evidence. Ordinary private tutor conversations are distinct. A session is learning and feedback by default; formal assessment use requires advance notice, defined standards, review by an assigned approved human assessor and appropriate feedback/challenge or reassessment. Placement, number and capacity remain open; see [[academy-learning-experience-architecture-v1.0]] and [[academy-assessment-and-certification-architecture-v1.0]].
+At defined milestones the AI conducts Tutor-led Learning Sessions, with assigned Quintuple faculty review of session evidence. Ordinary private tutor conversations are distinct. A session is learning and feedback by default; formal assessment use requires advance notice, defined standards, review by an assigned approved human assessor and appropriate feedback/challenge or reassessment. Placement, number and capacity remain open; see [[academy-learning-experience-architecture-v1.1]] and [[academy-assessment-and-certification-architecture-v1.0]].
 
 ## 5. Duration and validation
 

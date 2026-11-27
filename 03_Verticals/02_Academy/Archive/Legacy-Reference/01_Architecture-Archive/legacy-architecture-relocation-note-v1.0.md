@@ -12,7 +12,7 @@ related:
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
-  - "[[academy-learning-experience-architecture-v1.0]]"
+  - "[[academy-learning-experience-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
   - "[[Vault-Master-Architecture-v1.2]]"

@@ -59,7 +59,7 @@ The seven linked documents below have `status: locked`. Their existence does **n
 | ID | Approved Academy foundation | Use in redesign |
 |---|---|---|
 | A01 | [[academy-authorization-architecture-v1.1|Authorization Architecture]] | Roles, permissions and account boundaries. |
-| A02 | [[academy-learning-experience-architecture-v1.0|Learning Experience Architecture]] | Governed learning experience. |
+| A02 | [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture]] | Governed learning experience. |
 | A03 | [[academy-tutor-architecture-v1.0|Tutor Architecture]] | Tutor boundaries and behaviour. |
 | A04 | [[academy-programme-and-content-architecture-v1.0|Programme and Content Architecture]] | Programme/content structure and governance. |
 | A05 | [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture]] | Assessment and certification boundaries; reconcile programme-level decisions before design. |
@@ -274,7 +274,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate review:** review [[academy-learning-experience-amendment-proposal-v0.1|the learning experience amendment proposal]], then continue source-by-source review of remaining locked architectures and propose scoped amendments for Founder approval. [[academy-authorization-architecture-v1.1|Authorization v1.1]] is Founder-approved and locked; its [[academy-authorization-amendment-proposal-v0.1|approved proposal]] is retained for traceability. Review each remaining locked architecture before identifying additional architectures needed for the fresh build. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] is approved, not evidence that reconciliation is complete. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
+**Immediate next authoring:** continue source-by-source review of the remaining locked architectures and propose scoped amendments for Founder approval. [[academy-learning-experience-architecture-v1.1|Learning Experience v1.1]] incorporates the [[academy-learning-experience-amendment-proposal-v0.1|approved proposal]]. [[academy-authorization-architecture-v1.1|Authorization v1.1]] is Founder-approved and locked; its [[academy-authorization-amendment-proposal-v0.1|approved proposal]] is retained for traceability. Review each remaining locked architecture before identifying additional architectures needed for the fresh build. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] is approved, not evidence that reconciliation is complete. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
 
 ## CHANGELOG
 
@@ -336,3 +336,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded learning-architecture review directions on milestones, scheduling, review visibility, revisiting and revisable personalisation. |
 | v0.1 | 2026-11-23 | Recorded milestone progression, interrupted-session, faculty feedback and formative-versus-formal evidence directions. |
 | v0.1 | 2026-11-23 | Registered the learning experience architecture amendment proposal for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval and incorporation of Learning Experience Architecture v1.1; earlier version and approved proposal preserved. Other architectures and open details remain to review. |

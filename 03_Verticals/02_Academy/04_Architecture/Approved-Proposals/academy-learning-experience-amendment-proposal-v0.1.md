@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Learning Experience Architecture Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,20 +9,20 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, designpod, ethicspod, pmopod]
 related:
-  - "[[academy-learning-experience-architecture-v1.0]]"
+  - "[[academy-learning-experience-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
   - "[[academy-user-experience-and-journeys-v0.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-learning-experience-amendment-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-learning-experience-amendment-proposal-v0.1.md"
 tags: [academy, learning-experience, architecture, amendment, draft]
 ---
 
 # Academy — Learning Experience Architecture Amendment Proposal
 
-> **Draft for Founder review.** This proposes updates to the locked [[academy-learning-experience-architecture-v1.0|Learning Experience Architecture v1.0]] using later approved direction. It does not amend the source, change approved programme content, authorise implementation or declare release readiness. If approved, prepare and apply the controlled revision with history and link updates.
+> **Founder-approved proposal, archived after incorporation.** Incorporated into [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture v1.1]]; the original source is preserved as [[academy-learning-experience-architecture-v1.0-superseded-2026-11-23|Learning Experience Architecture v1.0]]. Approval does not change approved programme content, settle open decisions or authorise implementation or learner release.
 
 ## 1. Purpose and authority
 
@@ -71,3 +71,4 @@ If the Founder approves this proposal, apply the approved changes through a cont
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted source-specific learning architecture amendment from Founder-approved experience and milestone directions. |
+| v0.1 | 2026-11-23 | Founder approved proposal; archived after incorporation in Learning Experience Architecture v1.1. |

@@ -11,7 +11,7 @@ related:
   - "[[academy-tutor-scripts-index-v0.1]]"
   - "[[academy-audio-filename-dictionary-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
-  - "[[academy-learning-experience-architecture-v1.0]]"
+  - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/Tutor-Experience/academy-common-voice-cues-and-playback-proposal-v0.1.md"
 tags: [academy, voice-tutor, common-cues, playback, founder-review, draft]
