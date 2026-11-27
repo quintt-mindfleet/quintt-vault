@@ -2,18 +2,19 @@
 title: "AG Faculty Qualification Programme — Programme Blueprint"
 type: vertical-kb
 status: locked
-version: v0.1
+version: v0.2
+supersedes: "[[ag-fqp-programme-blueprint-v0.1-superseded-2026-11-23]]"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[ag-fqp-capability-standards-v0.1]]"
-  - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
+  - "[[ag-fqp-supervised-qualification-blueprint-v0.2]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[ag-graduate-capability-map-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-programme-blueprint-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-programme-blueprint-v0.2.md"
 tags: [academy, faculty-development, ai-governance, blueprint, locked]
 ---
 
@@ -21,7 +22,7 @@ tags: [academy, faculty-development, ai-governance, blueprint, locked]
 
 ## 1. Purpose and status
 
-**Founder-approved and locked blueprint.** Design the Faculty Qualification Programme (FQP) for Quintuple Academy's AI Governance programme. The Founder agreed that candidates learn the actual AG programme first, then undertake faculty and/or assessor preparation, fictional practice, and a supervised real-world demonstration routed by Quintuple. Quintuple reviews the demonstration and quality-controls the learner-facing outcome before a role-qualification decision. This document is a design proposal, not an active programme, assessment scheme, certificate, permission grant or authorisation to involve learners. [[ag-fqp-capability-standards-v0.1]] and [[ag-fqp-supervised-qualification-blueprint-v0.1]] are complementary approved blueprints.
+**Founder-approved and locked blueprint.** Design the Faculty Qualification Programme (FQP) for Quintuple Academy's AI Governance programme. The Founder agreed that candidates learn the actual AG programme first, then undertake faculty and/or assessor preparation, fictional practice, and a supervised real-world demonstration routed by Quintuple. Quintuple reviews the demonstration and quality-controls the learner-facing outcome before a role-qualification decision. This document is a design proposal, not an active programme, assessment scheme, certificate, permission grant or authorisation to involve learners. [[ag-fqp-capability-standards-v0.1]] and [[ag-fqp-supervised-qualification-blueprint-v0.2]] are complementary approved blueprints.
 
 AG remains a complete learning programme, not a short subject crash course replaced by FQP. The provisional **10–20 hours applies to FQP after AG learning**, not to AG plus FQP; no duration is validated. Demonstration and reviewer scheduling may add elapsed time and potentially contact hours. Different prior knowledge and role pathways may require different effort. Validate with the first cohort and measure rather than promise a fixed time or delivery cost.
 
@@ -31,7 +32,7 @@ Prospective faculty or assessors may include educators, professors and business 
 
 **Sequence:** learn the actual AG programme → common FQP preparation → role-specific fictional practice → Quintuple-routed supervised real-world demonstration for the role sought → Quintuple quality review and qualification decision → possible role-specific certificate → separate direct assignment.
 
-Full AG learning is required before qualification. **Open:** whether completion of the whole AG programme is required before starting FQP or may overlap; what evidence of AG learning is sufficient; and whether formal AG certification, when defined, is a separate prerequisite. Do not assume an equivalence or require an unapproved AG certificate. Eligibility, selection and reasonable accessibility support require Founder decisions.
+Before starting AG FQP study, authorised Quintuple personnel verify completion of all AG programme requirements, including formal assessment. Certificate issuance may follow verified completion; it is not an additional study prerequisite. If the record is missing or unclear, keep study locked pending resolution. A provisionally accepted eligible candidate may purchase the AG + AG FQP bundle earlier, but not study FQP before verification. Define evidence, identity matching, selection and accessibility support before operation; do not assume an equivalence or automatic role qualification.
 
 ## 3. Role pathways and outcomes
 
@@ -53,7 +54,7 @@ The following is the approved sequenced **design direction**, not final module t
 | 2. Role, evidence and learner boundaries | Faculty versus assessor; privacy, known/unknown, bias, escalation and permitted access; reviewed sessions versus ordinary private support. | Identify which evidence is relevant, who is responsible and what must not be shared. |
 | 3. Faculty pathway | Explain, question, adapt support to different learner contexts without changing the fixed path; review designated learning evidence and provide constructive feedback. | Fictional teaching and a fictional reviewed-session response; later a Quintuple-routed, supervised real demonstration. |
 | 4. Assessor pathway | Map evidence to advance-disclosed standards; distinguish observation from inference; make and justify a fair judgment, feedback and referral. | Fictional learner submissions and calibration with a qualified reviewer; later a Quintuple-routed, supervised real demonstration. |
-| 5. Supervised demonstration and Quintuple review | Carry out only the approved task under oversight; protect the learner outcome; respond to feedback and review. | Role-specific work product and reviewer-observed evidence, using [[ag-fqp-supervised-qualification-blueprint-v0.1]]. |
+| 5. Supervised demonstration and Quintuple review | Carry out only the approved task under oversight; protect the learner outcome; respond to feedback and review. | Role-specific work product and reviewer-observed evidence, using [[ag-fqp-supervised-qualification-blueprint-v0.2]]. |
 
 ### Indicative effort model to test
 
@@ -75,7 +76,7 @@ A candidate needing development is not automatically failed permanently: a fair 
 
 1. **Curriculum:** AG written lessons are the authoritative subject source; AG practice, approved contexts and tutor rules determine what may be used. Draft teaching cases are not approved Context Packs. AG scripts and audio have separate approvals.
 2. **Formal AG assessment:** methods, standards, evidence, assessor assignments, feedback and challenge/reassessment rules remain to be defined. FQP assessor training can be designed now but must not invent an AG rubric or claim a formal assessment is live.
-3. **Learner protection and authorisation:** controlled access for an unqualified candidate to real learner information requires a proposed, explicitly approved and reconciled authorisation/privacy design before operation; see [[ag-fqp-supervised-qualification-blueprint-v0.1]]. No new access is created by this document.
+3. **Learner protection and authorisation:** controlled access for an unqualified candidate to real learner information requires a proposed, explicitly approved and reconciled authorisation/privacy design before operation; see [[ag-fqp-supervised-qualification-blueprint-v0.2]]. No new access is created by this document.
 4. **Capacity:** the Founder is the initial authority; suitable learner availability, reviewer workload, conflicts, accessibility, turnaround and fallback when no case exists must be tested. A candidate waiting for a suitable case is not automatically qualified.
 5. **Commercial matters:** target segments, pricing and business model are deliberately deferred. No infrastructure, database, learner processing, deployment or external-system changes are authorised.
 
@@ -89,3 +90,4 @@ The Founder approved the blueprint direction. Entry timing, formal rubrics, lear
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial blueprint for Founder review; no operational process or qualification authorised. |
 | v0.1 | 2026-11-23 | Founder approved and locked the blueprint; operational permissions, assessment rules and learner participation remain separate. |
+| v0.2 | 2026-11-23 | Founder approved the scoped AG FQP full-completion study-gate reconciliation; preserved prior version and applicable operational/release gates. |

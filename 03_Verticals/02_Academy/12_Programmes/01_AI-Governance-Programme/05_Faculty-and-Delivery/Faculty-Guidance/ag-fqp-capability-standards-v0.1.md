@@ -8,8 +8,8 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-programme-blueprint-v0.1]]"
-  - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
+  - "[[ag-fqp-programme-blueprint-v0.2]]"
+  - "[[ag-fqp-supervised-qualification-blueprint-v0.2]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
@@ -21,7 +21,7 @@ tags: [academy, faculty-development, ai-governance, blueprint, locked]
 
 ## 1. Purpose and status
 
-**Founder-approved and locked blueprint.** Define observable capabilities for the AG faculty and assessor pathways, not a scored rubric or credential policy. Apply this with [[ag-fqp-programme-blueprint-v0.1]] and [[ag-fqp-supervised-qualification-blueprint-v0.1]]. Completion of preparation does not replace supervised real-world demonstration for the role sought. Evidence for qualification must be evaluated by an authorised Quintuple human; AI may support learning but cannot independently qualify or certify anyone.
+**Founder-approved and locked blueprint.** Define observable capabilities for the AG faculty and assessor pathways, not a scored rubric or credential policy. Apply this with [[ag-fqp-programme-blueprint-v0.2]] and [[ag-fqp-supervised-qualification-blueprint-v0.2]]. Completion of preparation does not replace supervised real-world demonstration for the role sought. Evidence for qualification must be evaluated by an authorised Quintuple human; AI may support learning but cannot independently qualify or certify anyone.
 
 ## 2. Shared foundation — both pathways
 
@@ -62,7 +62,7 @@ Do not train a candidate against fabricated AG pass marks, a purported final rub
 
 Each pathway should use: subject and boundary discussion, fictional practice, feedback and correction, **one or more appropriately supervised real-world demonstrations** and an accountable human review. The minimum number, breadth, repetitions and standards are undecided; one case may not adequately show every capability or cover both roles. Capture candidate action, relevant evidence, reviewer observations, sources and limitations—not a vague impression of confidence. Candidate receives reasoned feedback and an opportunity to address concerns under rules to be defined. A case outcome alone does not prove candidate competence or that an intervention caused learning.
 
-**No provisional access grant is authorised here.** For real learners, the constrained candidate role, case-specific access and involvement, privacy controls, learner notification, quality review and any necessary approval or amendment to locked authorisation rules must be designed before execution. The learner-facing outcome remains with an assigned approved human. See [[ag-fqp-supervised-qualification-blueprint-v0.1]].
+**No provisional access grant is authorised here.** For real learners, the constrained candidate role, case-specific access and involvement, privacy controls, learner notification, quality review and any necessary approval or amendment to locked authorisation rules must be designed before execution. The learner-facing outcome remains with an assigned approved human. See [[ag-fqp-supervised-qualification-blueprint-v0.2]].
 
 ## 6. Design decisions still open
 

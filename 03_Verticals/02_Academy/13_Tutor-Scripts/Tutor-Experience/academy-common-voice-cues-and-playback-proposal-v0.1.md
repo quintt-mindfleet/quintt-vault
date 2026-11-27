@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[academy-tutor-scripts-index-v0.1]]"
-  - "[[academy-audio-filename-dictionary-v0.2]]"
+  - "[[academy-audio-filename-dictionary-v0.3]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"

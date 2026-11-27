@@ -2,7 +2,7 @@
 title: "Academy Voice Tutor — Audio Filename Dictionary"
 type: vertical-kb
 status: superseded
-superseded_by: "[[academy-audio-filename-dictionary-v0.2]]"
+superseded_by: "[[academy-audio-filename-dictionary-v0.2-superseded-2026-11-23]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,7 +17,7 @@ tags: [academy, tutor, audio-naming, locked]
 
 # Academy Voice Tutor — Audio Filename Dictionary
 
-> **Superseded historical version:** replaced by [[academy-audio-filename-dictionary-v0.2]] following Founder approval. Prior naming is retained for historical reference only.
+> **Superseded historical version:** replaced by [[academy-audio-filename-dictionary-v0.2-superseded-2026-11-23]] following Founder approval. Prior naming is retained for historical reference only.
 
 **Founder-approved filename dictionary; proposed names only; no audio files have been created or approved for production.** This is a naming and inventory aid, not a storage schema, production authorisation or evidence of approved voice, rights or processing geography. Founder review, exact script approval, provider/rights/geography checks and audio-production authorisation remain separate. Approval of an AG script is not audio approval. All 25 AG, eight AG FQP, 36 FDE and eight FDE FQP English scripts have been Founder-approved as text.
 
@@ -1377,7 +1377,7 @@ The Founder selected one script file per lesson, with each copyable spoken segme
 | Branch 02 — Different analogy after Segment 05 | `lesson_ag_fqp_m03_l02_en_analogy_02_v0_1.mp3` |
 | Branch 03 — Additional example after Segment 07 | `lesson_ag_fqp_m03_l02_en_examples_03_v0_1.mp3` |
 
-### [[ag-fqp-m04-l01-english-master-script-v0.1]]
+### [[ag-fqp-m04-l01-english-master-script-v0.1-superseded-2026-11-23]]
 
 **Status:** Locked script; audio not authorised.
 

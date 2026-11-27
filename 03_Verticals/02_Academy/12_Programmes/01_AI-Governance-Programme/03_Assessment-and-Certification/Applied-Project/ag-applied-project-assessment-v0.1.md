@@ -18,7 +18,7 @@ tags: [academy, assessment, ai-governance, learner-assessment, locked]
 
 # AG Formal Assessment — Applied Project
 
-> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.1]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.1]].
+> **Founder-approved and locked authoring record.** The Founder approved the combined AG/FQP package and authorised the programme authoring lock. This document preserves earlier assessment authoring; where its historical draft language, undecided rules or human-led interview wording conflicts with subsequent decisions, the approved [[ag-assessment-complete-content-proposal-v0.1]], [[ag-ai-conducted-professional-review-content-v0.1]] and [[ag-fqp-complete-qualification-proposal-v0.2]] govern the respective content. Do not read earlier open decisions as current rules. Approval is not live-use or architecture approval. See [[ag-formal-assessment-combined-review-v0.2]].
 
 
 **Founder-approved learner task; do not issue to learners before release approval.** Both this Applied Project and the [[ag-ai-conducted-professional-review-content-v0.1|Professional Review]] are required. Approval does not permit submission of real information or authorise live assessment.

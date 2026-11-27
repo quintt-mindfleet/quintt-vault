@@ -1,22 +1,25 @@
 ---
 title: "AG FQP M04 L01 — English Master Tutor Script"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[ag-fqp-m04-l01-english-master-script-v0.2]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-m04-l01-v0.1]]"
-  - "[[ag-fqp-m04-l01-english-master-script-register-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/FQP/AG/EN/Approved-Scripts/Module-04-Supervised-Qualification/ag-fqp-m04-l01-english-master-script-v0.1.md"
+  - "[[ag-fqp-m04-l01-v0.1-superseded-2026-11-23]]"
+  - "[[ag-fqp-m04-l01-english-master-script-register-v0.1-superseded-2026-11-23]]"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/ag-fqp-m04-l01-english-master-script-v0.1-superseded-2026-11-23.md"
 tags: [academy, faculty-development, tutor, english, master-script, locked]
 ---
 
 # AG FQP M04 L01 — English Master Tutor Script
 
-**Founder-approved and locked script; audio production and learner release remain separate.** Source: approved written lesson [[ag-fqp-m04-l01-v0.1]]. Each segment and branch below contains spoken words only; headings are identifiers, not speech. Internal source and branch map: [[ag-fqp-m04-l01-english-master-script-register-v0.1]]. Common greetings, closings and choice cues and cue mapping remain deferred until all AG and FDE scripts are complete. Prepared audio cannot hear or respond.
+> **Superseded historical version:** see [[ag-fqp-m04-l01-english-master-script-v0.2]]. Preserved for historical reference; the AG FQP study-gate correction was approved separately.
+
+**Founder-approved and locked script; audio production and learner release remain separate.** Source: approved written lesson [[ag-fqp-m04-l01-v0.1-superseded-2026-11-23]]. Each segment and branch below contains spoken words only; headings are identifiers, not speech. Internal source and branch map: [[ag-fqp-m04-l01-english-master-script-register-v0.1-superseded-2026-11-23]]. Common greetings, closings and choice cues and cue mapping remain deferred until all AG and FDE scripts are complete. Prepared audio cannot hear or respond.
 
 ## Segment 01
 

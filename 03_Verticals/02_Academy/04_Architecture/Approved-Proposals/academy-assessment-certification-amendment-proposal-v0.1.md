@@ -16,7 +16,7 @@ related:
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[ag-assessment-complete-content-proposal-v0.1]]"
-  - "[[ag-formal-assessment-combined-review-v0.1]]"
+  - "[[ag-formal-assessment-combined-review-v0.1-superseded-2026-11-23]]"
   - "[[fde-assessment-and-certification-combined-review-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-assessment-certification-amendment-proposal-v0.1.md"

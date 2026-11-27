@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[fde-m02-u02-l03-grounded-generation-and-citations-v0.1]]"
   - "[[fde-m02-u02-l03-english-master-script-v0.1]]"
-  - "[[academy-audio-filename-dictionary-v0.2]]"
+  - "[[academy-audio-filename-dictionary-v0.3]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/04_Tutor-and-Language/Script-Registers/FDE/Module-02-Applied-AI-and-Agentic-Systems/fde-m02-u02-l03-english-master-script-register-v0.1.md"
 tags: [academy, fde, tutor, english, draft]
 ---

@@ -1,28 +1,31 @@
 ---
 title: "AG FQP — Complete Qualification Assessment Proposal"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[ag-fqp-complete-qualification-proposal-v0.2]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-qualification-assessment-candidate-brief-v0.1]]"
+  - "[[ag-fqp-qualification-assessment-candidate-brief-v0.1-superseded-2026-11-23]]"
   - "[[ag-fqp-qualification-assessor-guidance-v0.1]]"
   - "[[ag-fqp-supervised-demonstration-and-decision-v0.1]]"
   - "[[ag-assessment-complete-content-proposal-v0.1]]"
-  - "[[ag-formal-assessment-combined-review-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Assessment-and-Qualification/ag-fqp-complete-qualification-proposal-v0.1.md"
+  - "[[ag-formal-assessment-combined-review-v0.1-superseded-2026-11-23]]"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/ag-fqp-complete-qualification-proposal-v0.1-superseded-2026-11-23.md"
 tags: [academy, faculty-qualification, assessment, locked]
 ---
 
 # AG FQP — Complete Qualification Assessment Proposal
 
-> **Founder-approved and locked content.** The Founder reviewed and approved the combined AG/FQP package and authorised the programme authoring lock. Content rules, examples and changed-fact prompts in this document are approved as authored, subject to the explicit unresolved implementation, testing, legal and release gates. Historical terms such as “draft” and “proposed” below record the authoring state before that approval; they do not override it. Approval does not authorise live use or amend locked Academy architecture. See [[ag-formal-assessment-combined-review-v0.1]].
+> **Superseded historical version:** see [[ag-fqp-complete-qualification-proposal-v0.2]]. Preserved for historical reference; the AG FQP study-gate correction was approved separately.
+
+> **Founder-approved and locked content.** The Founder reviewed and approved the combined AG/FQP package and authorised the programme authoring lock. Content rules, examples and changed-fact prompts in this document are approved as authored, subject to the explicit unresolved implementation, testing, legal and release gates. Historical terms such as “draft” and “proposed” below record the authoring state before that approval; they do not override it. Approval does not authorise live use or amend locked Academy architecture. See [[ag-formal-assessment-combined-review-v0.1-superseded-2026-11-23]].
 
 
-**Founder-approved qualification content; no real learner access, qualification, assignment or live operation authorised.** Read with the existing [[ag-fqp-qualification-assessment-candidate-brief-v0.1|candidate brief]], [[ag-fqp-qualification-assessor-guidance-v0.1|reviewer guidance]] and [[ag-fqp-supervised-demonstration-and-decision-v0.1|demonstration record]]. The Founder separately approved these qualification content rules in the combined review.
+**Founder-approved qualification content; no real learner access, qualification, assignment or live operation authorised.** Read with the existing [[ag-fqp-qualification-assessment-candidate-brief-v0.1-superseded-2026-11-23|candidate brief]], [[ag-fqp-qualification-assessor-guidance-v0.1|reviewer guidance]] and [[ag-fqp-supervised-demonstration-and-decision-v0.1|demonstration record]]. The Founder separately approved these qualification content rules in the combined review.
 
 ## 1. Candidate pathway and task
 

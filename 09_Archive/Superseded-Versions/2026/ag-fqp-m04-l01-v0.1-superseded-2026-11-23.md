@@ -1,21 +1,24 @@
 ---
 title: "AG FQP M04 L01 — Fictional Practice and Readiness for Supervision"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[ag-fqp-m04-l01-v0.2]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-programme-blueprint-v0.1]]"
+  - "[[ag-fqp-programme-blueprint-v0.1-superseded-2026-11-23]]"
   - "[[ag-fqp-capability-standards-v0.1]]"
-  - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Lessons/ag-fqp-m04-l01-v0.1.md"
+  - "[[ag-fqp-supervised-qualification-blueprint-v0.1-superseded-2026-11-23]]"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/ag-fqp-m04-l01-v0.1-superseded-2026-11-23.md"
 tags: [academy, faculty-development, learner-lesson, locked]
 ---
 
 # AG FQP M04 L01 — Fictional Practice and Readiness for Supervision
+
+> **Superseded historical version:** see [[ag-fqp-m04-l01-v0.2]]. Preserved for historical reference; the AG FQP study-gate correction was approved separately.
 
 **Founder-approved and locked written lesson.** Pathway: Supervised qualification. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 

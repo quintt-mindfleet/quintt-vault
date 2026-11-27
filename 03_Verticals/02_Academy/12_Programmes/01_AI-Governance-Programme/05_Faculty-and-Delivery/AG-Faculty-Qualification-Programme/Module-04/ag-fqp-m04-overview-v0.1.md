@@ -8,9 +8,9 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-fqp-m04-l01-v0.1]]"
+  - "[[ag-fqp-m04-l01-v0.2]]"
   - "[[ag-fqp-m04-l02-v0.1]]"
-  - "[[ag-fqp-programme-blueprint-v0.1]]"
+  - "[[ag-fqp-programme-blueprint-v0.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/ag-fqp-m04-overview-v0.1.md"
 tags: [academy, faculty-development, module-overview, locked]
 ---
@@ -23,7 +23,7 @@ tags: [academy, faculty-development, module-overview, locked]
 
 ## Lessons and order
 
-1. [[ag-fqp-m04-l01-v0.1]]
+1. [[ag-fqp-m04-l01-v0.2]]
 2. [[ag-fqp-m04-l02-v0.1]]
 
 Complete the shared foundation first; undertake the faculty pathway, assessor pathway or both as appropriate; then proceed to the supervised qualification learning. All exercises are fictional formative learning, not formal qualification. The real-world demonstration remains blocked until its required approvals and protections exist. The approved lesson companions are [[ag-fqp-m04-l01-practice-v0.1]] and [[ag-fqp-m04-l02-practice-v0.1]], followed by [[ag-fqp-m04-application-v0.1]]. These are approved formative content; learner release remains separate.

@@ -20,7 +20,7 @@ tags: [academy, assessment, ai-governance, professional-review, locked]
 
 # AG Formal Assessment — AI-Conducted Professional Review Content
 
-> **Founder-approved and locked content.** The Founder reviewed and approved the combined AG/FQP package and authorised the programme authoring lock. Content rules, examples and changed-fact prompts in this document are approved as authored, subject to the explicit unresolved implementation, testing, legal and release gates. Historical terms such as “draft” and “proposed” below record the authoring state before that approval; they do not override it. Approval does not authorise live use or amend locked Academy architecture. See [[ag-formal-assessment-combined-review-v0.1]].
+> **Founder-approved and locked content.** The Founder reviewed and approved the combined AG/FQP package and authorised the programme authoring lock. Content rules, examples and changed-fact prompts in this document are approved as authored, subject to the explicit unresolved implementation, testing, legal and release gates. Historical terms such as “draft” and “proposed” below record the authoring state before that approval; they do not override it. Approval does not authorise live use or amend locked Academy architecture. See [[ag-formal-assessment-combined-review-v0.2]].
 
 
 **Founder-approved review content; not a deployed process or learner-release approval.** This document contains the approved learner, AI-reviewer and human-assessor content. Earlier assessment drafts describing a human-conducted initial conversation or an undecided format are historical; no locked architecture is amended here.

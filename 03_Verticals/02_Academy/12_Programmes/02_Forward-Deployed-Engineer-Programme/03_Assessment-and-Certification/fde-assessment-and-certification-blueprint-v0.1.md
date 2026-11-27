@@ -15,7 +15,7 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
-  - "[[ag-formal-assessment-combined-review-v0.1]]"
+  - "[[ag-formal-assessment-combined-review-v0.2]]"
   - "[[fde-certificate-and-issuance-proposal-v0.1]]"
   - "[[fde-opencode-advisory-audit-scale-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/03_Assessment-and-Certification/fde-assessment-and-certification-blueprint-v0.1.md"
@@ -39,7 +39,7 @@ The Founder agreed the following FDE direction:
 
 The Founder subsequently selected evidence of **at least one relevant actual application run or test** for certification, with no mandatory live demonstration, and 0–4 technical audit ratings with an unable-to-assess option as advisory input to an independent human decision. A walkthrough is not proof of execution. Safe accessible means, evidence verification, formal eligibility and final standards remain to be designed and disclosed. Approval of fictional learning scenarios or formative practice is not automatic approval of a formal assessment case, rubric or learner release.
 
-The shared [[academy-assessment-and-certification-architecture-v1.1]] describes a Professional Review as a structured discussion and review by an authorised assessor. AG's [[ag-formal-assessment-combined-review-v0.1|approved assessment record]] identifies wording to reconcile with its AI-conducted initial conversation and independent human review. The same dependency applies to this proposed FDE model. Do not silently amend the locked shared architecture; reconcile it during separately authorised architecture work before operational use.
+The shared [[academy-assessment-and-certification-architecture-v1.1]] describes a Professional Review as a structured discussion and review by an authorised assessor. AG's [[ag-formal-assessment-combined-review-v0.2|approved assessment record]] identifies wording to reconcile with its AI-conducted initial conversation and independent human review. The same dependency applies to this proposed FDE model. Do not silently amend the locked shared architecture; reconcile it during separately authorised architecture work before operational use.
 
 ## 2. What the assessment should establish
 

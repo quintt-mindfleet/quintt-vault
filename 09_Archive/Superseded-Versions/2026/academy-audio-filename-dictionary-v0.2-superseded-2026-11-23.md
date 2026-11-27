@@ -1,7 +1,8 @@
 ---
 title: "Academy Voice Tutor — Audio Filename Dictionary"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-audio-filename-dictionary-v0.3]]"
 version: v0.2
 supersedes:
   - "[[academy-audio-filename-dictionary-v0.1-superseded-2026-11-23]]"
@@ -12,11 +13,13 @@ agent_scope: internal-exclude
 related:
   - "[[ag-english-voice-script-blueprint-v0.1]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/academy-audio-filename-dictionary-v0.2.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-audio-filename-dictionary-v0.2-superseded-2026-11-23.md"
 tags: [academy, tutor, audio-naming, locked]
 ---
 
 # Academy Voice Tutor — Audio Filename Dictionary
+
+> **Superseded historical version:** see [[academy-audio-filename-dictionary-v0.3]]. Preserved for historical reference; the AG FQP study-gate correction was approved separately.
 
 **Founder-approved object-path and filename dictionary.** These are planned paths, not proof that audio files or an S3 bucket exist. The Founder’s team will generate, quality-check and approve audio; the Founder will upload the approved `Audio/` folder. Audio uploaded under this approved-output process is considered approved audio. Provider identity, rights, terms, processing location, audio production and learner-release gates remain separate; no generation, upload, S3 access or deployment is performed or authorised by this dictionary.
 
@@ -1381,7 +1384,7 @@ The Founder selected one script file per lesson, with each copyable spoken segme
 | Branch 02 — Different analogy after Segment 05 | `Audio/FQP/AG/EN/M3/ag-fqp-m03-l02-en-b02.mp3` |
 | Branch 03 — Additional example after Segment 07 | `Audio/FQP/AG/EN/M3/ag-fqp-m03-l02-en-b03.mp3` |
 
-### [[ag-fqp-m04-l01-english-master-script-v0.1]]
+### [[ag-fqp-m04-l01-english-master-script-v0.1-superseded-2026-11-23]]
 
 **Status:** Locked script; audio generation and release remain separate.
 
