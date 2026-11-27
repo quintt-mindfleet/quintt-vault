@@ -1,7 +1,8 @@
 ---
 title: "Quintuple Academy Programme and Content Architecture"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-programme-and-content-architecture-v1.1]]"
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -23,11 +24,13 @@ related:
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0]]"
   - "[[Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-programme-and-content-architecture-v1.0.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-programme-and-content-architecture-v1.0-superseded-2026-11-23.md"
 tags: [academy, programme-architecture, curriculum, content-governance, localization, voiceover]
 ---
 
 # Quintuple Academy Programme and Content Architecture
+
+> **Superseded historical version:** see Founder-approved [[academy-programme-and-content-architecture-v1.1]]. Preserved for historical reference.
 
 > Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
 

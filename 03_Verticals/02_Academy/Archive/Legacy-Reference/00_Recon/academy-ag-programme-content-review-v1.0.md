@@ -13,7 +13,7 @@ persona_routing:
   - ethicspod
   - legalpod
 related:
-  - "[[academy-programme-and-content-architecture-v1.0]]"
+  - "[[academy-programme-and-content-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-learning-experience-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.0-superseded-2026-11-23]]"
@@ -64,7 +64,7 @@ The Founder has directed one AG programme serving students and working professio
 
 Tier 1 and Tier 2 describe depth, audience, delivery, commercial offer and assessment at the same time. FDE uses strands for a different organising purpose. Renaming both to “modules” without mapping their roles would conceal those differences.
 
-**Recommendation:** use programme → module → lesson → activities as the working structural proposal from [[academy-programme-and-content-architecture-v1.0]], and map each AG topic and activity to it by purpose. Treat proficiency depth and sector context as design attributes to be decided, not assumed equivalents to modules. Test the same grammar against FDE later before locking final terminology.
+**Recommendation:** use programme → module → lesson → activities as the working structural proposal from [[academy-programme-and-content-architecture-v1.0-superseded-2026-11-23]], and map each AG topic and activity to it by purpose. Treat proficiency depth and sector context as design attributes to be decided, not assumed equivalents to modules. Test the same grammar against FDE later before locking final terminology.
 
 ### 4.3 Tier 2 contains an explicit conflict
 

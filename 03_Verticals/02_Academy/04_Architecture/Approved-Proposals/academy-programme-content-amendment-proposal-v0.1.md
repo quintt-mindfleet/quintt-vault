@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Programme and Content Architecture Amendment Proposal"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, designpod, ethicspod, legalpod, pmopod]
 related:
-  - "[[academy-programme-and-content-architecture-v1.0]]"
+  - "[[academy-programme-and-content-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
@@ -17,13 +17,13 @@ related:
   - "[[academy-audio-filename-dictionary-v0.2]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-programme-content-amendment-proposal-v0.1.md"
-tags: [academy, programme, content, architecture, amendment, draft]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-programme-content-amendment-proposal-v0.1.md"
+tags: [academy, programme, content, architecture, amendment, approved]
 ---
 
 # Academy — Programme and Content Architecture Amendment Proposal
 
-> **Draft for Founder review.** This proposes a controlled update to [[academy-programme-and-content-architecture-v1.0|Programme and Content Architecture v1.0]] following the completed AG/FDE authoring and later decisions. It does not amend the source, alter programme content or scripts, authorise audio generation or S3 access, establish provider rights, or approve learner release.
+> **Founder-approved proposal, incorporated into [[academy-programme-and-content-architecture-v1.1]].** This proposal specified a controlled update to [[academy-programme-and-content-architecture-v1.0-superseded-2026-11-23|Programme and Content Architecture v1.0]] following the completed AG/FDE authoring and later decisions. The approved changes are incorporated in v1.1; the proposal does not itself alter programme content or scripts, authorise audio generation or S3 access, establish provider rights, or approve learner release.
 
 ## 1. Authority and preserved principles
 
@@ -31,7 +31,7 @@ English written programme content is the authoritative source of teaching meanin
 
 AG and FDE are distinct programmes, both owned and governed by Quintuple. The Founder declared AG/FDE programme and English-master tutor-script authoring complete. That is not proof of audio creation, operational availability, legal review, tested functionality or learner-release approval. Approved programme-specific sources remain authoritative; this proposal does not redesign the programmes or change the separate AG FQP qualification proposal.
 
-## 2. Source changes proposed
+## 2. Approved source changes
 
 | v1.0 section | Later approved direction to incorporate | Preserved boundary / open work |
 |---|---|---|
@@ -73,3 +73,4 @@ On Founder approval, incorporate the agreed changes into a controlled new locked
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted programme/content amendment from Founder entry, authoring, correction and team-managed audio directions. |
 | v0.1 | 2026-11-23 | Reflected Founder-approved Audio object paths and independent source-version tracking; proposal otherwise remains draft. |
+| v0.1 | 2026-11-23 | Founder approved this proposal; incorporated in controlled locked Programme and Content Architecture v1.1. Open dependencies remain open. |

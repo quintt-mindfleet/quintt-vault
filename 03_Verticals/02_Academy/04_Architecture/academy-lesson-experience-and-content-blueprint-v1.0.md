@@ -16,7 +16,7 @@ persona_routing:
 related:
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-programme-and-content-architecture-v1.0]]"
+  - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
