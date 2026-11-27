@@ -114,7 +114,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 | P02 | Academy folder structure and controlled relocation | PMO | Reorganised — Founder authorised | See [[academy-legacy-archive-index-v0.1|archive index]] and updated paths; scope authoring remains open. |
 | V01 | Product definition, vision and Campus boundary | Vision | Locked — Founder approved | [[academy-product-definition-and-vision-v0.1|Product definition and vision]]; detailed scope remains separate. |
 | V02 | Scope, exclusions, first-release boundary and glossary | Vision | Founder-approved and locked | [[academy-product-scope-and-first-release-boundary-v0.1|Scope and release boundary]]; open decisions and architecture reconciliation remain. |
-| X01 | Learner, organisation, faculty and assessor journeys | Experience | Proposed | V02; preserve approved human authority and account boundaries. |
+| X01 | Learner, organisation, faculty and assessor journeys | Experience | Draft — Founder review | [[academy-user-experience-and-journeys-v0.1|User experience and journeys]]; onboarding requirements remain ongoing. |
 | G01 | Governance, ethics, privacy, security and compliance requirements | Governance | Proposed | V02; develop alongside architecture and specifications. |
 | A10 | Architecture reconciliation and conflict register | Architecture | Proposed | A01–A09, V02 and programme-level decisions. |
 | A11 | System and component architecture | Architecture | Proposed | A10; preserve locked architecture until amended properly. |
@@ -199,6 +199,10 @@ This is an initial inventory for review, not a complete or approved task list. N
 | D-055 | Decision | Users can view their in-Academy support requests and status, with appropriate email follow-up. | Specify status visibility, routing, privacy and accessibility; no unapproved response-time promise. |
 | D-056 | Decision | Provide clearly separated role-specific areas to users with multiple authorised roles, with information and actions restricted to the active authorised context. | Define context selection and enforcement; no automatic role grant or B2C/B2B account merging. |
 | D-057 | Decision | Communicate relevant important changes through in-Academy notices and email where appropriate, with action or impact explained. On paid access expiry show status and the available elective renewal route while retaining access to earned certificates under applicable rules. | Distinguish essential notices from optional reminders; define delivery, expiry, renewal pricing and prior-progress treatment. No automatic charge. |
+| D-058 | Decision | An expired invitation gives a clear message directing the learner to their organisation representative; a payment-success/access-delay issue shows the status known to Academy and routes to Quintuple for investigation rather than asking for immediate repeat payment. | Define resends, new reservations, payment reconciliation and exceptional cases; retain seven-day expiry and payment controls. |
+| D-059 | Decision | Offer appropriate faculty escalation with an explanation of what will be shared and what happens next; if evidence cannot be assessed, explain and direct the learner to the next permitted action. | Define sharing, routing and capacity; ordinary tutor chats are not automatically sent to faculty, and unable-to-assess is not an automatic pass or fail. |
+| D-060 | Decision | Provide an appropriate route to correct onboarding information, with straightforward edits where permitted and Quintuple review where identity, verification or records require it. Explain recommendations concisely and let users explore other eligible options. | Exact onboarding information and correction rules remain open until requirements authoring is complete; recommendations cannot bypass eligibility or alter programme order. |
+| D-061 | Decision | When tutor or audio is unavailable, explain the affected capability and preserve other available authorised content where possible, with support where useful. | Define and test degraded-service behaviour; do not promise availability irrespective of service or entitlement. |
 | R-001 | Risk | Reusing legacy design or silently changing locked architecture may create conflicting authority. | Reconcile case by case; ADR plus approved amendment where needed. |
 | R-002 | Risk | Workbook and manual Markdown snapshots can diverge. | Update both deliberately and record snapshot date. |
 | R-003 | Risk | A fresh model or mistaken identity mapping could compromise paid-user continuity or required historical records. | Inventory and verify records; the Founder declined restoring or testing the previous-system backup. Untested recoverability is a risk; decide new-production recovery and rollback requirements before cutover. |
@@ -211,7 +215,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate next authoring:** define learner, organisation, faculty and assessor journeys against the [[academy-product-scope-and-first-release-boundary-v0.1|approved scope and release boundary]] and [[academy-product-definition-and-vision-v0.1|approved vision]]. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
+**Immediate review:** review the [[academy-user-experience-and-journeys-v0.1|user experience and journeys draft]] against the [[academy-product-scope-and-first-release-boundary-v0.1|approved scope and release boundary]] and [[academy-product-definition-and-vision-v0.1|approved vision]]. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
 
 ## CHANGELOG
 
@@ -247,3 +251,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded onboarding, learner experience, notification and previous-system-only backup-test clarification. |
 | v0.1 | 2026-11-23 | Recorded organisation, sponsored learner, faculty and assessor experience directions. |
 | v0.1 | 2026-11-23 | Recorded assessment readiness, disclosures and interruption, support tracking, role context, notices and expiry experience. |
+| v0.1 | 2026-11-23 | Recorded journey exceptions and registered the user experience and journeys draft for Founder review. |
