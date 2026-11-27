@@ -20,9 +20,9 @@ related:
 
 The Founder has activated a carefully controlled Academy-first naming and organisation programme while all launch work remains paused. This plan is the record of approved Vault-only structural work; it does not authorise product implementation, production changes, deployment, database work, or external-system changes.
 
-The first logical unit, **AI Governance Programme separation**, was Founder-approved and executed on 2026-11-13. It moved the 133-file active programme corpus from a top-level vertical into the Academy parent at `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/`. It retired the 13-file legacy Legal corpus and the legacy GTM doctrine from active use into `09_Archive/Superseded-Versions/2026/`; they are not reused as Quintuple Academy legal or GTM doctrine.
+The first logical unit, **AI Governance Programme separation**, was Founder-approved and executed on 2026-11-13. It moved the 133-file active programme corpus from a top-level vertical into the Academy parent at `03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/`. It retired the 13-file legacy Legal corpus and the legacy GTM doctrine from active use into `09_Archive/Superseded-Versions/2026/`; they are not reused as Quintuple Academy legal or GTM doctrine.
 
-The second logical unit, **FDE Programme separation**, was Founder-approved and executed on 2026-11-13. It moved the complete 135-file FDE programme corpus, including its tracked learner-pack tooling and supporting assets, to `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/`. No FDE content was rewritten, promoted, or executed.
+The second logical unit, **FDE Programme separation**, was Founder-approved and executed on 2026-11-13. It moved the complete 135-file FDE programme corpus, including its tracked learner-pack tooling and supporting assets, to `03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/`. No FDE content was rewritten, promoted, or executed.
 
 The third logical unit, **Academy parent rename**, was Founder-approved and executed on 2026-11-13. It relocated the complete 683-file Academy parent from `03_Verticals/03_MindFleet-Academy-Platform/` to `03_Verticals/02_Academy/`; the two completed programme locations moved intact with it. Current `vault_path` metadata, Tutor-script source metadata, navigation indexes, active Engineering and build references, path-aware TTS tooling, current TTS source manifests, and the generated Vault Index were repaired. Dated recaps, historical Operations evidence, retained historical PMO/build packets, completed results, and TTS environment logs retain their former path evidence.
 
@@ -41,8 +41,8 @@ The original mapping remains historical context only. The Founder has since made
 
 | Former top-level folder | Current or approved destination | Disposition |
 |---|---|---|
-| `03_Verticals/02_MindFleet-Academy` | `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/` | Completed 2026-11-13; programme, not vertical. |
-| `03_Verticals/09_FDE-Programme` | `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/` | Completed 2026-11-13; programme, not vertical. |
+| `03_Verticals/02_MindFleet-Academy` | `03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/` | Completed 2026-11-13; programme, not vertical. |
+| `03_Verticals/09_FDE-Programme` | `03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/` | Completed 2026-11-13; programme, not vertical. |
 | `03_Verticals/03_MindFleet-Academy-Platform` | `03_Verticals/02_Academy/` | Completed 2026-11-13 after both programmes were nested. |
 
 All other Vault naming work remains deferred. Historical and archived documents retain historically accurate wording; live-path changes require individual review rather than blanket replacement.

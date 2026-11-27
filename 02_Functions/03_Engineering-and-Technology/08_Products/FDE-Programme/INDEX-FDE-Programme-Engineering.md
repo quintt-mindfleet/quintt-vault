@@ -111,7 +111,7 @@ tags: [fde-programme, product-index, engineering, index]
 |-------|------|----------|
 | Function | `02_Functions/03_Engineering-and-Technology/` | Engineering standards, ADRs, infrastructure, audits, build packets |
 | Product | `08_Products/FDE-Programme/` | This index |
-| Programme | `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/` | Approved programme lessons and physically archived historical canon, apparatus, capstone, learner pack and tooling |
+| Programme | `03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/` | Approved programme lessons and physically archived historical canon, apparatus, capstone, learner pack and tooling |
 
 ---
 

@@ -4,8 +4,8 @@
 **Authority:** Founder-owned Kaggle batch-audio generation lane  
 **Controlling Documents:**  
 - `07_Operations/Project-Tracking/Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0.md`  
-- `03_Verticals/02_Academy/03_ADR/Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md`
-- `03_Verticals/02_Academy/03_ADR/Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md`
+- `03_Verticals/02_Academy/Archive/Legacy-Reference/03_ADR/Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md`
+- `03_Verticals/02_Academy/Archive/Legacy-Reference/03_ADR/Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md`
 
 ---
 

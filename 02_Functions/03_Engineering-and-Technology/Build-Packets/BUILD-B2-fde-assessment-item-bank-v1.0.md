@@ -82,7 +82,7 @@ needs a founder call on what the item engine actually consumes), any P0 contradi
 
 ## §3 Design contract (written against §1; P0 answers may adjust column lists but not these invariants)
 
-1. **Vault records:** `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/05_Assessment-Pack/<strand-dir>/<chapter-slug>.items.md` — one per lesson, machine-parseable blocks per item: `item_id`, `type`, `stem`, `options` (MCQ), `correct_option` | `canonical_answer`, `rationale`, `outcome_ref`, `source_quote`.
+1. **Vault records:** `03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/05_Assessment-Pack/<strand-dir>/<chapter-slug>.items.md` — one per lesson, machine-parseable blocks per item: `item_id`, `type`, `stem`, `options` (MCQ), `correct_option` | `canonical_answer`, `rationale`, `outcome_ref`, `source_quote`.
 2. **Bank ingestion first** (240 items, authored-and-defect-logged, never silently rewritten), then **gap authoring** to reach 15/lesson — same conventions, same id scheme, continuing sequences (no renumbering ever).
 3. **Split keeps AE-D5's contract:** `learner_content` never carries keys; keys live only in `assessment_item_keys`; emission cross-checks that no record's quote or stem leaks a key field into content columns.
 4. **Emission:** `tools/emit_items.py` sibling of `emit_migration.py` — pinned uuid5 item ids, quote-containment + counts + distribution asserts inside the transaction, checksum register, D4-style readback file.
