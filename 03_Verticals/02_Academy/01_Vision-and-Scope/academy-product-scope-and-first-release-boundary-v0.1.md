@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, chropod, pmopod, ethicspod]
 related:
-  - "[[academy-product-definition-and-vision-v0.1]]"
+  - "[[academy-product-definition-and-vision-v0.2]]"
   - "[[academy-pmo-master-index-v0.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
@@ -27,7 +27,7 @@ tags: [academy, product-scope, first-release, glossary, approved]
 
 ## 1. Purpose and authority
 
-The approved [[academy-product-definition-and-vision-v0.1|Product Definition and Vision]] states why Academy exists: develop how people think and act, not just what they know. This document describes **what the product is intended to cover** and the boundary for its first production release.
+The approved [[academy-product-definition-and-vision-v0.2|Product Definition and Vision]] states why Academy exists: develop how people think and act, not just what they know. This document describes **what the product is intended to cover** and the boundary for its first production release.
 
 Academy has an existing launched MVP, but the Founder has selected **fresh product development** rather than repair of its existing repositories. Prior audits remain historical lessons; no existing product feature is assumed suitable or production-ready. Complete Academy vault authoring and capture requirements before starting development. When later authorised, work across infra, API, tutor, platform and frontend is local-first; no product remote push or deployment before local tests and applicable prerequisites are cleared and the relevant action is authorised.
 

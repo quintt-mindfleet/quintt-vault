@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[academy-pmo-master-index-v0.1]]"
   - "[[academy-repository-audit-summary-v1.0]]"
-  - "[[academy-product-definition-and-vision-v0.1]]"
+  - "[[academy-product-definition-and-vision-v0.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/Archive/academy-legacy-archive-index-v0.1.md"
 tags: [academy, archive, reorganisation, provenance]
 ---

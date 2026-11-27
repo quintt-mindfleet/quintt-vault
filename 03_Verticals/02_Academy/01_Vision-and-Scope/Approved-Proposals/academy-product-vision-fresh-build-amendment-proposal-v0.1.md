@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Product Vision Fresh-Build Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,18 +9,18 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, pmopod]
 related:
-  - "[[academy-product-definition-and-vision-v0.1]]"
+  - "[[academy-product-definition-and-vision-v0.1-superseded-2026-11-23]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Vision-and-Scope/academy-product-vision-fresh-build-amendment-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Vision-and-Scope/Approved-Proposals/academy-product-vision-fresh-build-amendment-proposal-v0.1.md"
 tags: [academy, product-vision, fresh-build, amendment, draft]
 ---
 
 # Academy — Product Vision Fresh-Build Amendment Proposal
 
-> **Draft for Founder review.** This proposes a narrow controlled wording revision to [[academy-product-definition-and-vision-v0.1|the locked Product Definition and Vision]] to reconcile AR-04 in the [[academy-architecture-reconciliation-register-v0.1|approved starting register]]. It does not itself amend the vision, change the MVP, delete repositories, approve development or production, or supersede other approved content.
+> **Founder-approved proposal, archived after incorporation into [[academy-product-definition-and-vision-v0.2]].** This proposed a narrow controlled wording revision to [[academy-product-definition-and-vision-v0.1-superseded-2026-11-23|the locked Product Definition and Vision]] to reconcile AR-04 in the [[academy-architecture-reconciliation-register-v0.1|approved starting register]]. The approved wording is incorporated in v0.2; this proposal does not change the MVP, delete repositories, approve development or production, or supersede other approved content.
 
 ## 1. What needs reconciliation
 
@@ -55,3 +55,4 @@ Approve this precise wording, request changes, or reject it. If approved, publis
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Proposed controlled wording to reconcile the locked product vision with the Founder's fresh-build direction while retaining historical MVP context. |
+| v0.1 | 2026-11-23 | Founder approved the scoped fresh-build wording; incorporated in controlled locked vision v0.2. |
