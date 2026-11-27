@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Product Scope, First-Release Boundary and Glossary"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -18,20 +18,20 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Vision-and-Scope/academy-product-scope-and-first-release-boundary-v0.1.md"
-tags: [academy, product-scope, first-release, glossary, draft]
+tags: [academy, product-scope, first-release, glossary, approved]
 ---
 
 # Quintuple Academy — Product Scope, First-Release Boundary and Glossary
 
-> **Draft for Founder review.** This consolidates decisions made in product-scope discussions and distinguishes intended first-release capabilities from open details. It does not certify implementation, approve pricing, amend locked architecture or programme content, or authorise development, database operations, deployment or learner release. Detailed requirements, design, acceptance criteria and release gates remain to be authored and approved.
+> **Founder-approved and locked.** This consolidates decisions made in product-scope discussions and distinguishes intended first-release capabilities from open details. It does not certify implementation, approve pricing, amend locked architecture or programme content, or authorise development, database operations, deployment or learner release. Detailed requirements, design, acceptance criteria and release gates remain to be authored and approved.
 
 ## 1. Purpose and authority
 
-The approved [[academy-product-definition-and-vision-v0.1|Product Definition and Vision]] states why Academy exists: develop how people think and act, not just what they know. This draft describes **what the product is intended to cover** and the boundary for its first production release.
+The approved [[academy-product-definition-and-vision-v0.1|Product Definition and Vision]] states why Academy exists: develop how people think and act, not just what they know. This document describes **what the product is intended to cover** and the boundary for its first production release.
 
 Academy has an existing launched MVP, but the Founder has selected **fresh product development** rather than repair of its existing repositories. Prior audits remain historical lessons; no existing product feature is assumed suitable or production-ready. Complete Academy vault authoring and capture requirements before starting development. When later authorised, work across infra, API, tutor, platform and frontend is local-first; no product remote push or deployment before local tests and applicable prerequisites are cleared and the relevant action is authorised.
 
-Approved architectures and programme documents remain in force. Two known reconciliation items are: bundled learner seats versus programme-specific seat/credit architecture; and the newer requirement to complete full AG, including formal requirements, before starting AG FQP study versus earlier FQP study timing. Record and obtain controlled amendments where needed; this draft does not silently override either.
+Approved architectures and programme documents remain in force. Two known reconciliation items are: bundled learner seats versus programme-specific seat/credit architecture; and the newer requirement to complete full AG, including formal requirements, before starting AG FQP study versus earlier FQP study timing. Record and obtain controlled amendments where needed; this document does not silently override either.
 
 ## 2. Product scope and first-release summary
 
@@ -45,7 +45,7 @@ Approved architectures and programme documents remain in force. Two known reconc
 | Governance and operations | Authorised human decisions, scoped access, privacy, support, audit, accessibility, provider checks, incident and release processes. | Retention, legal review, security, actual recovery design and operational evidence remain open. |
 | Device and availability | Online initially; AG learning and FDE written learning on supported mobile and desktop; FDE application-building, testing and related work require desktop or laptop. | Browser/device support and accessibility acceptance tests remain to be defined. |
 
-This is a proposed release boundary derived from Founder direction—not proof all scope is already implemented, an approved schedule or a promise of learner outcomes.
+This is the Founder-approved release boundary and direction—not proof all scope is already implemented, an approved schedule or a promise of learner outcomes.
 
 ## 3. Learners, accounts and organisation setup
 
@@ -114,7 +114,7 @@ For self-funded faculty applicants, offer an AG + AG FQP bundle and consider a s
 
 For FDE FQP, experienced technical entrants can apply through the approved questionnaire and fictional practical pre-check without completing or purchasing FDE. Quintuple may recommend completing FDE but does not require it for that route. Teaching experience or a discount does not replace the relevant technical selection or FQP qualification rules. Candidate selection, fictional preparation, supervised real-learner demonstration where required, independent human decision, qualification and later assignment remain distinct.
 
-**Reconciliation required:** the locked AG FQP qualification proposal permits FQP study after required AG learning before certificate issuance while requiring both formal AG components before role qualification. The Founder has now selected full AG completion including formal requirements before FQP study. Clarify certificate-issuance timing and record a controlled amendment; this draft does not alter the locked source.
+**Reconciliation required:** the locked AG FQP qualification proposal permits FQP study after required AG learning before certificate issuance while requiring both formal AG components before role qualification. The Founder has now selected full AG completion including formal requirements before FQP study. Clarify certificate-issuance timing and record a controlled amendment; this document does not alter the locked source.
 
 ## 7. Programme and tutor experience
 
@@ -145,7 +145,7 @@ For FDE FQP, experienced technical entrants can apply through the approved quest
 
 ## 10. Exclusions, later work and release boundary
 
-| Not part of the first-release commitment in this draft | Status / reason |
+| Not part of the first-release commitment in this document | Status / reason |
 |---|---|
 | Full Campus product, other institutional personas and Campus integration | Separate product and later work; potential reuse of Academy does not authorise Campus development. |
 | Externally curated programme marketplace or external assessor appointment | Long-term possibility under Quintuple governance; ownership, review and authority remain undefined. |
@@ -160,7 +160,7 @@ For FDE FQP, experienced technical entrants can apply through the approved quest
 
 ## 11. Glossary
 
-| Term | Meaning in this draft |
+| Term | Meaning in this document |
 |---|---|
 | **B2C / B2B** | Direct personal learner relationship / organisation-sponsored relationship; separate accounts and emails. |
 | **Learner seat** | An organisation's purchased learner allocation that may carry one or multiple programme entitlements; exact bundled accounting awaits architecture reconciliation. |
@@ -177,10 +177,11 @@ For FDE FQP, experienced technical entrants can apply through the approved quest
 
 Before development, reconcile the bundled-seat model and AG FQP timing with locked authorities; define verification evidence and working calendar, business/account lifecycle, eligibility and credit accounting, activation/renewal, assessment operation and accessibility tests. Finalise provider and audio approvals, legal/privacy/retention, release and incident gates, realistic capacity and recovery/rollback design. Clarify whether the Founder's no-restore-test direction for the previous-system backup also applies to the **new production database**. Record actual commercial terms separately; do not import illustrative numbers.
 
-On approval of the product-scope direction, the next authoring layers are product and experience, governance, architecture and ADR reconciliation, specifications, data and contracts, build and operations—under the [[academy-pmo-master-index-v0.1|PMO master index]] and with Founder review at each appropriate boundary.
+The next authoring layers are product and experience, governance, architecture and ADR reconciliation, specifications, data and contracts, build and operations—under the [[academy-pmo-master-index-v0.1|PMO master index]] and with Founder review at each appropriate boundary.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Consolidated Founder scope decisions, exclusions, first-release boundary, known conflicts and glossary as a draft for review. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved the scope; locked without resolving the explicitly open decisions or amending other locked authorities. |
