@@ -14,7 +14,7 @@ persona_routing:
   - legalpod
 related:
   - "[[academy-programme-and-content-architecture-v1.0-superseded-2026-11-23]]"
-  - "[[academy-assessment-and-certification-architecture-v1.0]]"
+  - "[[academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-learning-experience-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.0-superseded-2026-11-23]]"
   - "[[curriculum-source-map-v1.0]]"
@@ -88,7 +88,7 @@ The Founder-reported dairy pilot can make the curriculum distinctive, but report
 
 ### 4.7 Delivery and assessment need to fit the new platform
 
-Existing materials assume three-hour trainer-led sessions, physical papers in Tier 1, and online cohort tools in Tier 2. These assets can inform teaching but must be redesigned into lessons, practice and defined tutor-led learning sessions with Quintuple faculty review. Private tutor support remains distinct. Formal evidence requires advance notice, approved standards and assigned human review as specified in [[academy-assessment-and-certification-architecture-v1.0]].
+Existing materials assume three-hour trainer-led sessions, physical papers in Tier 1, and online cohort tools in Tier 2. These assets can inform teaching but must be redesigned into lessons, practice and defined tutor-led learning sessions with Quintuple faculty review. Private tutor support remains distinct. Formal evidence requires advance notice, approved standards and assigned human review as specified in [[academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23]].
 
 The Tier 2 master estimates two panels of roughly 25 learners with approximately seven minutes per defence; [WS3.6.D4_Capstone-Defence-Protocol](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md) instead describes a 25-minute defence, transitions and 30–45 minutes' preparation per artefact. These are not directly interchangeable plans. Before committing to human assessment at scale, model assessor preparation, review, feedback, reassessment and cost per learner against the eventual evidence requirements. Neither inherited capacity estimate is approved for the redesigned programme.
 

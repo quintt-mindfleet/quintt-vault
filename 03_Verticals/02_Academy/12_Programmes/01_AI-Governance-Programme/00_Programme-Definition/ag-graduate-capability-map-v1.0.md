@@ -15,7 +15,7 @@ persona_routing:
 related:
   - "[[academy-ag-programme-content-review-v1.0]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
-  - "[[academy-assessment-and-certification-architecture-v1.0]]"
+  - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
@@ -59,7 +59,7 @@ The same capability standard is intended for students and working professionals.
 | Design and defend | Produce a coherent, proportionate proposal, explain trade-offs and respond to challenge. This is an educational demonstration, not a claim of enterprise implementation authority. |
 | Recognise and escalate | Identify uncertainty, limits or a need for specialist input; do not invent a legal or technical conclusion. |
 
-Levels describe intended performance, not pass marks or a claim that all learners have achieved them. Evidence examples below are candidate assessment and practice designs; whether any is required, scored, assessed separately or combined into a project remains open under [[academy-assessment-and-certification-architecture-v1.0]]. AI may support learning and assessment administration under approved rules; it does not independently decide certification. Assigned Quintuple-approved human assessors review formal evidence when the assessment policy defines it.
+Levels describe intended performance, not pass marks or a claim that all learners have achieved them. Evidence examples below are candidate assessment and practice designs; whether any is required, scored, assessed separately or combined into a project remains open under [[academy-assessment-and-certification-architecture-v1.1]]. AI may support learning and assessment administration under approved rules; it does not independently decide certification. Assigned Quintuple-approved human assessors review formal evidence when the assessment policy defines it.
 
 ## 4. Graduate capabilities and observable evidence
 

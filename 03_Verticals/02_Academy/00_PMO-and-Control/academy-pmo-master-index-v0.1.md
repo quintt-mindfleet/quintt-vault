@@ -62,7 +62,7 @@ The seven linked documents below have `status: locked`. Their existence does **n
 | A02 | [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture]] | Governed learning experience. |
 | A03 | [[academy-tutor-architecture-v1.1|Tutor Architecture]] | Tutor boundaries and behaviour. |
 | A04 | [[academy-programme-and-content-architecture-v1.1|Programme and Content Architecture]] | Programme/content structure and governance. |
-| A05 | [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture]] | Assessment and certification boundaries; reconcile programme-level decisions before design. |
+| A05 | [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification Architecture]] | Assessment and certification boundaries; reconcile programme-level decisions before design. |
 | A06 | [[academy-lesson-experience-and-content-blueprint-v1.0|Lesson Experience and Content Blueprint]] | Lesson experience and content model. |
 | A07 | [[academy-lesson-and-tutor-delivery-decision-v1.0|Lesson and Tutor Delivery Decision]] | Delivery decisions and dependencies. |
 | A08 | [[ag-programme-structure-and-learning-path-v1.0|AG programme structure]] and [[fde-programme-structure-and-learning-path-v0.1|FDE programme structure]] | Approved programme foundations; inspect underlying documents for detailed status. |
@@ -304,7 +304,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate review:** [[academy-programme-and-content-architecture-v1.1|Programme and Content Architecture v1.1]] incorporates the [[academy-programme-content-amendment-proposal-v0.1|Founder-approved proposal]]. Review the [[academy-assessment-certification-amendment-proposal-v0.1|Assessment and Certification Architecture amendment proposal]], then review each remaining locked architecture before identifying additional fresh-build architectures. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] is approved, not evidence that every reconciliation is complete. Architecture approval does not authorise development, infrastructure, audio production or release.
+**Immediate review:** [[academy-programme-and-content-architecture-v1.1|Programme and Content Architecture v1.1]] incorporates the [[academy-programme-content-amendment-proposal-v0.1|Founder-approved proposal]]. The Founder-approved [[academy-assessment-certification-amendment-proposal-v0.1|assessment amendment]] is incorporated into [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification Architecture v1.1]]. Review the [[academy-lesson-and-tutor-delivery-decision-v1.0|Lesson and Tutor Delivery Decision]] and [[academy-lesson-experience-and-content-blueprint-v1.0|Lesson Experience and Content Blueprint]], then review each remaining locked architecture before identifying additional fresh-build architectures. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] is approved, not evidence that every reconciliation is complete. Architecture approval does not authorise development, infrastructure, audio production or release.
 
 ## CHANGELOG
 
@@ -379,3 +379,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded Founder assessment fairness decisions on improvement, independent challenge, attempts/fees, accommodations and feedback; architecture amendment remains pending review. |
 | v0.1 | 2026-11-23 | Recorded Founder decisions on interrupted reviews, review-window notices, misconduct, incomplete evidence and post-certification errors; assessment architecture amendment remains pending. |
 | v0.1 | 2026-11-23 | Recorded Founder assessment evidence, learner copies, certificate verification, review after expiry and weighting-visibility decisions; registered assessment architecture amendment proposal. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of Assessment and Certification Architecture v1.1; preserved v1.0 and approved proposal, with operational gates still open. |
