@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, ethicspod, pmopod]
 related:
-  - "[[academy-product-definition-and-vision-v0.1]]"
+  - "[[academy-product-definition-and-vision-v0.2]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
