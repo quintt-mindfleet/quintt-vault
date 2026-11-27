@@ -18,7 +18,7 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-learning-experience-architecture-v1.0]]"
   - "[[academy-tutor-architecture-v1.0]]"
-  - "[[academy-authorization-architecture-v1.0]]"
+  - "[[academy-authorization-architecture-v1.1]]"
   - "[[curriculum-source-map-v1.0]]"
   - "[WS-T1-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md)"
   - "[WS-T2-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md)"
@@ -174,7 +174,7 @@ A preliminary cross-module activity estimate is 28 hours of learning and guided 
 
 The internal vault and substrate are not learner-facing and must not be made generally accessible to learners. This includes direct repository/vault access, internal documents and screenshots by default. Teaching should explain transferable principles and the method behind governance, using purpose-written approved conceptual diagrams, fictional or properly sanitised examples, and separately approved real cases where justified.
 
-Before any internal-derived example is released, Quintuple must review disclosure of proprietary architecture, confidential information, personal data, rights and permissions; choose an appropriate fictional/sanitised/verified form; and record approval. English is the authoritative programme-content master. The tutor may receive only approved learner-facing corpus, not general internal vault access, private faculty notes or protected answer keys. Detailed ingestion, access control and operational workflow remain to be specified under [[academy-tutor-architecture-v1.0]] and [[academy-authorization-architecture-v1.0]].
+Before any internal-derived example is released, Quintuple must review disclosure of proprietary architecture, confidential information, personal data, rights and permissions; choose an appropriate fictional/sanitised/verified form; and record approval. English is the authoritative programme-content master. The tutor may receive only approved learner-facing corpus, not general internal vault access, private faculty notes or protected answer keys. Detailed ingestion, access control and operational workflow remain to be specified under [[academy-tutor-architecture-v1.0]] and [[academy-authorization-architecture-v1.1]].
 
 When discussing Quintuple's own governance, distinguish **documented design**, **implemented control**, **observed operation** and **validated claim**. Internal documentation alone does not prove implementation or effective operation. Claims about actual deployment require supporting evidence and permission. Do not imply this draft verifies them.
 
@@ -196,7 +196,7 @@ When discussing Quintuple's own governance, distinguish **documented design**, *
 
 - Develop the formal assessment blueprint from the capability map: evidence, standards, permitted AI assistance, notice, assessor qualification, feedback, challenge and reassessment. No thresholds, pass marks, attempt limits or certificate terms are set here.
 - Tutor-led Learning Sessions are learning and feedback by default, reviewed by assigned Quintuple faculty. They may count as formal evidence only with advance notice, defined standards, assigned approved human assessor and appropriate feedback/challenge or reassessment. Private tutor support is distinct.
-- For B2B, formal assessment access and sponsor reporting follow [[academy-authorization-architecture-v1.0]]; raw answers and private tutor conversations are not shared by default. Earned completion certificates must be independently retainable after removal, with delivery/verification design still open.
+- For B2B, formal assessment access and sponsor reporting follow [[academy-authorization-architecture-v1.1]]; raw answers and private tutor conversations are not shared by default. Earned completion certificates must be independently retainable after removal, with delivery/verification design still open.
 - Source currency, licensed use, sector/legal review and named content approvers must be established before release. No claim of external recognition is made.
 - Test the common standard with students and professionals, including meaningful accommodations and contextual scenarios. Evaluate completion time, evidence quality, tutor behaviour and faculty workload before agreeing duration or delivery scale.
 - Redesign and approve English content before drafting English master tutor scripts, regional scripts or regenerating audio. Development, asset generation, publishing and external system changes require separate approval.

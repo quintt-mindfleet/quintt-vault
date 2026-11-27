@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[academy-learning-experience-architecture-v1.0]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
-  - "[[academy-authorization-architecture-v1.0]]"
+  - "[[academy-authorization-architecture-v1.1]]"
   - "[[ag-faculty-review-guidance-v0.1]]"
   - "[[ag-assessor-review-guidance-v0.1]]"
   - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"

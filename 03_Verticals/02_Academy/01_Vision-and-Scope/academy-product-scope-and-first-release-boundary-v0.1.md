@@ -11,7 +11,7 @@ persona_routing: [masterpod, ctopod, chropod, pmopod, ethicspod]
 related:
   - "[[academy-product-definition-and-vision-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-  - "[[academy-authorization-architecture-v1.0]]"
+  - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.0]]"
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-programme-and-content-architecture-v1.0]]"
@@ -136,7 +136,7 @@ For FDE FQP, experienced technical entrants can apply through the approved quest
 
 ## 9. Governance, support and operations
 
-1. **Authority and privacy:** preserve default-deny, role, relationship, scope and assignment rules in [[academy-authorization-architecture-v1.0]]. Sensitive support access defaults to learner approval, minimum necessary purpose/scope, recording and removal when no longer needed; exceptional grounds and notifications require policy and review.
+1. **Authority and privacy:** preserve default-deny, role, relationship, scope and assignment rules in [[academy-authorization-architecture-v1.1]]. Sensitive support access defaults to learner approval, minimum necessary purpose/scope, recording and removal when no longer needed; exceptional grounds and notifications require policy and review.
 2. **Audit:** record significant governed events—access and role changes, entitlements, payment decisions, assessment assignment/outcome and approved sensitive access—without treating every private tutor conversation as general audit data. Define authorised access, minimisation and retention.
 3. **Data and providers:** India is the target for learner-data storage and AI processing. A previously discussed US/EU exception is limited to fictional educational project processing, not learner records or review conversations. Verify provider, rights, terms, actual processing location and data handling before use. Legal and privacy obligations need qualified review.
 4. **Support:** paid users may use the tutor for simpler support; Quintuple handles complex issues such as payment, access and AI errors. Free and paid users can raise an in-Academy support request, with email follow-up where appropriate. Response commitments and channels remain open.
