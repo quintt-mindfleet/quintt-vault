@@ -178,7 +178,7 @@ Five sources read fresh before authoring.
 | Weekly status report format (RAG + 7 fields) | PMO Blueprint §3A S1 weekly status template | ✅ VERIFIED |
 | 48-hour escalation protocol for 🔴 RED items | PMO Blueprint §5.3 | ✅ VERIFIED |
 | RAG status definitions (🟢/🟡/🔴) | PMO Blueprint §3A S1 | ✅ VERIFIED |
-| Assessment Engine FIRST — Two-Consumer Split mandate | [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] §Two-Consumer Split | ✅ VERIFIED |
+| Assessment Engine FIRST — Two-Consumer Split mandate | [[academy-corpus-and-persona-knowledge-boundary-v1.1]] §Two-Consumer Split | ✅ VERIFIED |
 | GOV-CYC-5v6: 5-vs-6-stage Governance Cycle defect | Traced across Tutor-Architecture CHANGELOG + System-Architecture + G2 canon | ✅ VERIFIED |
 | GAP-04: Blueprint D2 "full vault" wording remediation | [[MindFleet-Academy-Platform-Blueprint]] D2; Tutor-Architecture §Forward Refs | ✅ VERIFIED |
 | Q-2: AI-ML-Infra §2.1 embedding binding broadening | AI-ML-Infrastructure §2.1 (locked) | ✅ VERIFIED |

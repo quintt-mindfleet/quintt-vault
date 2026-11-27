@@ -1,7 +1,8 @@
 ---
 title: "Academy Platform — Corpus Boundary and Ingest Contract"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
 version: v1.0.2
 canon_version: v1.0
 last_updated: 2026-06-01
@@ -22,7 +23,7 @@ related:
   - "[[MindFleet-Academy-Platform-Blueprint]]"
   - "[[Step-3.0-Platform-Recon-2026-06-01]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/Archive/Legacy-Reference/01_Architecture-Archive/Legacy-Reference/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23.md"
 tags: [vertical-kb, academy-platform, corpus-boundary, ingest-contract, rag-pipeline, agent-scope, index-build, locked]
 ---
 
@@ -31,6 +32,8 @@ tags: [vertical-kb, academy-platform, corpus-boundary, ingest-contract, rag-pipe
 > Where this document and those disagree, **the function documents win for what we do next, and this document remains authoritative for what the product is.** The join is maintained in [[Vertical-Core-Docs-Linkage-Registry-v1.0]], which records every divergence explicitly rather than editing this document's frozen decisions.
 
 # Academy Platform — Corpus Boundary and Ingest Contract
+
+> **Superseded historical version:** see [[academy-corpus-and-persona-knowledge-boundary-v1.1]]. Original technical and authority statements below are retained for historical reference, not proof of live deployment.
 
 > **FLAG — parent_document placeholder:** [[Academy-Platform-Master-KB-v1.0]] has not yet been
 > authored. The wikilink is a forward reference. When the Master KB front door is created, it

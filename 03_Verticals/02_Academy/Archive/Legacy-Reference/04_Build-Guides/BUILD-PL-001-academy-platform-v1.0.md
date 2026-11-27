@@ -16,7 +16,7 @@ related:
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
   - "[[Academy-Platform-ADR-P004-Repo-Topology-v1.0]]"
   - "[[Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-Contract-Registry-v1.0]]"
   - "[[Academy-Platform-Infra-Spec-v1.0]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
@@ -30,7 +30,7 @@ related:
 
 > **Governing spec:** [[Academy-Platform-Platform-Spec-v1.0]] (SPEC-PL-001)
 > **Data model authority:** [[Academy-Platform-Data-Model-and-RLS-v1.0]] (SPEC-DM-001 v1.2)
-> **Corpus boundary authority:** [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] (locked v1.0.2)
+> **Corpus boundary authority:** [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] (locked v1.0.2)
 > **Secrets SSOT:** [[Academy-Platform-Infra-Spec-v1.0]] §4 (SPEC-IN-001)
 
 ---

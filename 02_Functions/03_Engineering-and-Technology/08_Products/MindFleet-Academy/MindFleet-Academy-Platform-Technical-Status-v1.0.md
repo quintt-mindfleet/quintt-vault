@@ -60,7 +60,7 @@ approved release target, health checks, a rollback target, and Founder approval.
 Full topology, the Tutor's RAG architecture, and the curriculum corpus boundary are
 documented in [[Academy-Platform-System-Architecture-v1.0]],
 [[Academy-Platform-Tutor-Architecture-v1.0]], and
-[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]. The Tutor grounds only
+[[academy-corpus-and-persona-knowledge-boundary-v1.1]]. The Tutor grounds only
 on `agent_scope: tutor` curriculum documents — it does not ground on operational vault
 content (HR, Finance, Legal, PMO, personas).
 

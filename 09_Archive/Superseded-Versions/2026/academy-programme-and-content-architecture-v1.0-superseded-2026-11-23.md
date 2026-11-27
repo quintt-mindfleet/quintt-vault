@@ -21,7 +21,7 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23]]"
   - "[[curriculum-source-map-v1.0]]"
   - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0]]"
   - "[[Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0]]"
 vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-programme-and-content-architecture-v1.0-superseded-2026-11-23.md"
@@ -76,7 +76,7 @@ The exact terms, depth, identifiers, folder paths and relationship between progr
 | Formal assessment and faculty material | Assessment questions, answer keys, rubrics, project briefs and assessor guidance. | Restricted by purpose and assignment; protected answers are not ordinary tutor teaching content. |
 | Internal and historical material | Drafts, operational notes, outdated or superseded material. | Not automatically learner-facing or available to the tutor merely because it is in the vault. |
 
-Approved programme content establishes what is taught. The English master tutor script establishes how that content is taught conversationally. If they conflict, review and resolve the difference; do not assume a later script is authoritative. The detailed corpus and ingestion design remains open; [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] contains legacy protections that require reconciliation, not silent removal.
+Approved programme content establishes what is taught. The English master tutor script establishes how that content is taught conversationally. If they conflict, review and resolve the difference; do not assume a later script is authoritative. The detailed corpus and ingestion design remains open; [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] contains legacy protections that require reconciliation, not silent removal.
 
 ## 5. Content lineage and master language
 

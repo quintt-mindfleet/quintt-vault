@@ -14,7 +14,7 @@ related:
   - "[[Academy-Platform-Contract-Registry-v1.0]]"
   - "[[Academy-Platform-System-Architecture-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[Observability-and-Audit-Infrastructure-v1.0]]"
   - "[[Distributor-OS-Data-Model-and-RLS-v1.0]]"

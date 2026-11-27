@@ -13,7 +13,7 @@ related:
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[Academy-Platform-Contract-Registry-v1.0]]"
   - "[[Academy-Platform-API-Backend-Spec-v1.0]]"
@@ -35,7 +35,7 @@ Does not own — forward-reference only:
 - Retrieval pipeline internals → [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]] (locked)
 - Inference / model selection → [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]
 - Vector store → [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]
-- Corpus membership / ingest / chunking → [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] + [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]
+- Corpus membership / ingest / chunking → [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] + [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]
 - Assessment → [[Academy-Platform-Assessment-Engine-v1.0]]
 - Escalation state / SLA / routing / resolution → [[Academy-Platform-API-Backend-Spec-v1.0]] §4
 
@@ -92,7 +92,7 @@ enforces tenant isolation transparently via `auth.uid()`.
 - Returns `{ chapter_id, section_heading, source_path, tenant_id, content, score }`
 - No reranking in Phase-1 (P-003 D-B3)
 
-Chunking is an ingest concern ([[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]
+Chunking is an ingest concern ([[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]
 + P-003); the Tutor consumes the index, it does not chunk.
 ## 5. Style Modes — TU-D1 (Prompt-Layer Only)
 Retrieval, citation, faithfulness, and abstention are identical across all modes;

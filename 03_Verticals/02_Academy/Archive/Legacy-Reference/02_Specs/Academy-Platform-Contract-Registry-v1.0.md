@@ -13,7 +13,7 @@ related:
   - "[[Academy-Platform-ADR-P004-Repo-Topology-v1.0]]"
   - "[[Academy-Platform-System-Architecture-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"

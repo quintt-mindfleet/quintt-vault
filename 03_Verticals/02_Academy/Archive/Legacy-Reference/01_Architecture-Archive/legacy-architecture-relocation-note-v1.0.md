@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[Academy-Platform-System-Architecture-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[academy-learning-experience-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.0-superseded-2026-11-23]]"

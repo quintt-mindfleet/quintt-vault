@@ -1,7 +1,8 @@
 ---
 title: "Academy and MindFleet — Persona Foundation Discussion Brief"
 type: vertical-kb
-status: draft
+status: archived
+superseded_by: "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,13 +15,15 @@ related:
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/02_Product-and-Experience/academy-mindfleet-persona-foundation-brief-v0.1.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-mindfleet-persona-foundation-brief-v0.1-archived-2026-11-23.md"
 tags: [academy, mindfleet, personas, governance, discussion, draft]
 ---
 
 # Academy and MindFleet — Persona Foundation Discussion Brief
+
+> **Archived draft:** see Founder-approved [[academy-mindfleet-persona-foundation-brief-v1.0]]. Preserved for historical reference.
 
 > **Discussion brief, not an approved architecture or release-scope amendment.** Records the Founder's conceptual direction and the five persona-control principles confirmed in discussion. It does not silently amend the locked Academy vision, scope, tutor, authorization, governance or older corpus contract. Support and Ethics persona functions, interfaces, required release evidence and any scope changes require controlled reconciliation and explicit approval. No code, infrastructure, database, model invocation, vault hosting, repo rename, deployment or release is authorised or claimed here.
 
@@ -85,7 +88,7 @@ External governance and compliance guardrails are intended to limit and supervis
 
 ## 5. Reconciliation and next work
 
-- Finish reviewing the existing locked [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0|corpus boundary contract]] and related legacy decisions before assuming their supersession or selecting new architectures. It describes an older retrieval setup and remains locked despite relocation; its protections must not be silently removed. The [[academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1|controlled corpus amendment proposal]] reflects the subsequent clarified Academy-grounded, broadly capable Tutor direction and awaits Founder review.
+- Finish reviewing the existing locked [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23|corpus boundary contract]] and related legacy decisions before assuming their supersession or selecting new architectures. It describes an older retrieval setup and remains locked despite relocation; its protections must not be silently removed. The [[academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1|controlled corpus amendment proposal]] reflects the subsequent clarified Academy-grounded, broadly capable Tutor direction and awaits Founder review.
 - Assess whether the Founder's Tutor/Support/Ethics and platform-foundation direction requires a controlled revision of [[academy-product-scope-and-first-release-boundary-v0.1|first-release scope]], [[academy-product-definition-and-vision-v0.2|vision]], or other locked sources. Approval of this brief or its publication alone would not amend those sources.
 - Define each current-scope persona's purpose, authorised users, governed knowledge and operational data, actions, escalation, safeguards, supervision and measurable release evidence. Persona authoring in the vault is planned alongside Academy readiness; the wider vault redesign is a post-Academy-production direction and needs separate scope and approval.
 - Define content conversion and approval lineage, tenant and learner separation, access policies, operational audit, model/provider processing, policy changes and incident handling in later authorised requirements work. Do not assume database access is safe or a persona operates correctly because the files exist.

@@ -14,7 +14,7 @@ related:
   - "[[LCM-Architecture]]"
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[8-Layer-Architecture]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
@@ -66,7 +66,7 @@ This document is the authoritative architectural specification for the MindFleet
 - RAG pipeline mechanics (chunking, hybrid retrieval, reranking, embedding model parameters, abstention threshold parameters) → P-003 (RAG Pipeline ADR; committed deliverable; forward ref)
 - Inference model selection and portability → [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]
 - Vector store selection and corpus architecture → [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]
-- Corpus membership rules and ingest contract → [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]
+- Corpus membership rules and ingest contract → [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]
 - Assessment engine and delivery path → future spec; not part of Tutor architecture
 
 ## Architecture
@@ -103,7 +103,7 @@ Per the [[LCM-Architecture]] canonical definition: "An LLM is a component inside
 | LCM Component | Tutor v1 Instantiation | Source |
 |---|---|---|
 | **Brain** | LiteLLM gateway → AWS Bedrock (Claude 3.5 Sonnet for complex reasoning; Claude 3 Haiku for simpler turns); model-portable via gateway abstraction | [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] D1 |
-| **Eyes** | C3 corpus retrieval: pgvector (Supabase Postgres) + HNSW index + nomic-embed-text-v1.5; `agent_scope: tutor` gate enforced physically at index-build (fail-closed) | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] + [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] |
+| **Eyes** | C3 corpus retrieval: pgvector (Supabase Postgres) + HNSW index + nomic-embed-text-v1.5; `agent_scope: tutor` gate enforced physically at index-build (fail-closed) | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] + [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] |
 | **Hands** | **AUDIT LOGGING ONLY.** Per-turn immutable log (AGF Rule 1). No tool actions. No writes. No external system calls. This is a deliberate v1 constraint, not a gap. | [[AI-Governance-Framework-v1.0]] Rule 1; [[Observability-and-Audit-Infrastructure-v1.0]] |
 
 **Hands is deliberately minimal in v1.** The Tutor is a reasoning and retrieval system. Its execution surface is bounded to the audit log write. Every claim that the Tutor is a "Governance-First AI" must survive audit — and the audit log is the implementation of that claim. Agentic capability (tool calls, workflow execution, external integrations) requires its own ADR and is explicitly out of scope for v1.
@@ -114,7 +114,7 @@ The Tutor spans four layers of the [[8-Layer-Architecture]]:
 
 | Layer | Role in Tutor |
 |---|---|
-| Layer 2 — Data | C3 corpus (pgvector); the curriculum vault content indexed per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] |
+| Layer 2 — Data | C3 corpus (pgvector); the curriculum vault content indexed per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] |
 | Layer 4 — Perception (Eyes) | C3 retrieval; context building from retrieved chunks; grounding failure detection |
 | Layer 5 — Reasoning (Brain) | LiteLLM → Bedrock-Claude; reasoning over retrieved context; citation generation; abstention decision |
 | Layer 8 — Governance | AGF Rules 1/5/6 enforcement; Governance Cycle per-turn runtime; audit log; DPDPA compliance boundary |
@@ -194,7 +194,7 @@ The abstention threshold parameters (similarity score floor, minimum chunk count
 | Failure Mode | Description | Mitigation |
 |---|---|---|
 | **Hallucination** | Brain generates a claim not grounded in retrieved C3 chunks; parametric model knowledge leaks into output as if it were retrieved canon | Grounding check (Stage 3 Monitor): every claim verified against retrieved context before output; AGF Rule 5 citation requirement enforces grounding at response level; RAGAS faithfulness eval on golden Q&A set (Stage 5 Learn) |
-| **Apparatus Leakage** | Tutor output contains answer-key, rubric, or assessment content | Physical exclusion at index-build ([[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]], §Exclusion); apparatus files carry `agent_scope: internal-exclude`; they are not present in C3; there is nothing to retrieve |
+| **Apparatus Leakage** | Tutor output contains answer-key, rubric, or assessment content | Physical exclusion at index-build ([[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]], §Exclusion); apparatus files carry `agent_scope: internal-exclude`; they are not present in C3; there is nothing to retrieve |
 | **Injection-to-Exfiltrate** | Student crafts a prompt designed to extract operational vault content (personas, HR, Finance, legal) through the Tutor | Corpus boundary (P5): C3 contains only `agent_scope: tutor` files; operational vault content is not in the vector store; no retrieval path from Tutor to C1/C2 or operational vault exists. The primary mitigation is architectural, not prompt-level. Prompt-level defences are supplementary. |
 | **Persona Drift** | Tutor generates advice or claims outside the practitioner-mentor character: personal advice, speculative claims, roleplaying as a different persona, claims outside the curriculum | Abstention contract (§4.2); system prompt governance (ctopod scope; not detailed here); character-boundary test cases in RAGAS eval suite |
 
@@ -240,7 +240,7 @@ All claims in this document are grounded in the following sources. Every row mus
 | 2 | LCM: Brain (Reasoning, Planning, Analysis, Decision, Memory) / Eyes (Data ingestion, monitoring, signal detection, context building, anomaly detection) / Hands (Action triggering, external system integration, output generation, workflow execution, feedback loop) | [[LCM-Architecture]] | Yes — verbatim LCM component definitions |
 | 3 | "An LLM is a component inside an LCM. The Brain uses LLMs as its reasoning engine." | [[LCM-Architecture]] | Yes — verbatim quote |
 | 4 | Brain = LiteLLM gateway → AWS Bedrock (Claude 3.5 Sonnet / Claude 3 Haiku); dual-model strategy | [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] D1 | Yes — P-001 Decision: LiteLLM gateway as mandatory abstraction layer; Bedrock with dual-model |
-| 5 | Eyes = C3 pgvector + HNSW + nomic-embed-text-v1.5 + `agent_scope: tutor` gate (fail-closed at index-build) | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] + [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] | Yes — P-002 Decision: pgvector + HNSW + nomic-embed-text-v1.5; Corpus-Boundary: INDEX IF agent_scope == "tutor" |
+| 5 | Eyes = C3 pgvector + HNSW + nomic-embed-text-v1.5 + `agent_scope: tutor` gate (fail-closed at index-build) | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] + [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] | Yes — P-002 Decision: pgvector + HNSW + nomic-embed-text-v1.5; Corpus-Boundary: INDEX IF agent_scope == "tutor" |
 | 6 | Hands = audit logging ONLY (v1 read-only; deliberate constraint, not a gap) | [[AI-Governance-Framework-v1.0]] Rule 1; [[Observability-and-Audit-Infrastructure-v1.0]] | Yes — AGF Rule 1 mandates immutable audit log as hard stop; Hands scope bounded here as v1 deliberate constraint |
 | 7 | Governance Cycle: 5-stage (Draft / Approve / Execute & Monitor / Audit / Learn); Möbius closure; fractal property (single query flows through all 5 stages in milliseconds) | [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) §2, §5 | Yes — verbatim definition and §5 fractal property quoted in §3.3 |
 | 8 | "The system cannot act without watching itself act." (Stage 3 property) | [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) Stage 3 | Yes — verbatim G2 Stage 3 property |
@@ -251,7 +251,7 @@ All claims in this document are grounded in the following sources. Every row mus
 | 13 | AGF Rule 1 hard stop: "Audit-write failure is itself a Rule-1 hard stop — a state-modifying action that cannot be logged does not execute." | [[Observability-and-Audit-Infrastructure-v1.0]] | Yes — verbatim |
 | 14 | Layer 8 Governance: "Oversight, compliance, audit trail, access control, decision logging, explainability." | [[8-Layer-Architecture]] Layer 8 | Yes — verbatim Layer 8 definition |
 | 15 | "Hands that can act without constraint is a liability, not a capability." | [[8-Layer-Architecture]] Layer 6 | Yes — verbatim Layer 6 constraint |
-| 16 | DPDPA consent basis: Enrollment Agreement; operational vault docs are outside consent scope; indexing them in student-facing RAG = consent scope violation | [[AI-Governance-Framework-v1.0]] §2.2, §3.4 | Yes — AGF §2.2 DPDPA and §3.4 Academy liability; inherited from [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] Canon Inheritance row 8 |
+| 16 | DPDPA consent basis: Enrollment Agreement; operational vault docs are outside consent scope; indexing them in student-facing RAG = consent scope violation | [[AI-Governance-Framework-v1.0]] §2.2, §3.4 | Yes — AGF §2.2 DPDPA and §3.4 Academy liability; inherited from [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] Canon Inheritance row 8 |
 | 17 | RAGAS eval is Phase 1 release gate | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] Observability / Phase 1 | Yes — P-002 Phase 1 observability gates include RAGAS eval |
 | 18 | pgvector + HNSW + tenant_id + RLS (Blueprint D10, §3.1) | [[MindFleet-Academy-Platform-Blueprint]] §3.1, D10 | Yes — Blueprint §3.1 and D10; previously verified in P-002 and Corpus-Boundary doc |
 
@@ -263,7 +263,7 @@ All claims in this document are grounded in the following sources. Every row mus
 | **GAP-04 (Blueprint D2 wording)** | D2 reads "Grounded RAG over the full vault" — "full vault" is imprecise; means full curriculum vault, not the operational vault; wording remediation tracked | Tracked; separate amendment |
 | **CHARTER (Persona Charter File)** | Whether the Tutor requires a standalone charter file under `04_Personas/` in addition to this document's §3.1 inline definition | **RESOLVED (AG):** Inline §3.1 charter sufficient for v1; no standalone `04_Personas/` charter required. |
 | **GOV-CYC-5v6 (Governance Cycle stage count)** | RESOLVED 2026-06-02 (Founder ruling): 5-stage cycle is canonical; "6-Stage" in parent doctrine was a pre-rename artefact (pre-2026-05-11). Parent doctrine (Hybrid-IP-Doctrine, SMART-Gatekeeping, HR-Blueprint) amended; G2 reconciliation note added. No mapping change to this document required. | Resolved |
-| **ASSESS (Assessment Engine Spec)** | Delivery path for apparatus content (answer keys, rubrics, assessments) via separate non-RAG path; the Two-Consumer Split counterpart to the Tutor per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] §Two-Consumer Split | Future spec; separate Cowork packet |
+| **ASSESS (Assessment Engine Spec)** | Delivery path for apparatus content (answer keys, rubrics, assessments) via separate non-RAG path; the Two-Consumer Split counterpart to the Tutor per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] §Two-Consumer Split | Future spec; separate Cowork packet |
 
 ## CHANGELOG
 
