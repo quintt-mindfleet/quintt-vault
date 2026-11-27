@@ -147,6 +147,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 | D-003 | Decision | Fresh local database selected as direction; exact topology and safe production replacement remain undesigned. | Resolve during data/architecture work; no reset now. |
 | D-004 | Decision | Founder selected fresh product development; existing code and audits are lessons learned, not the default codebase to repair. | Complete all Academy vault requirements before development; reconcile affected locked documents under controlled amendment. |
 | D-005 | Decision | First production release is intended to support both direct B2C and organisation-sponsored B2B learners. | Define scope and journeys in detail; preserve approved account and privacy boundaries. |
+| D-006 | Decision | Organisations can self-register an Academy account. | Define organisation verification, initial owner authority, invitations and abuse controls; preserve the locked Authorization Architecture. |
 | R-001 | Risk | Reusing legacy design or silently changing locked architecture may create conflicting authority. | Reconcile case by case; ADR plus approved amendment where needed. |
 | R-002 | Risk | Workbook and manual Markdown snapshots can diverge. | Update both deliberately and record snapshot date. |
 | R-003 | Risk | A fresh model or mistaken identity mapping could compromise paid-user continuity or required historical records. | Inventory and verify records; test backup/restore and rollback before any cutover. |
@@ -172,3 +173,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded Founder approval of product definition and vision; scope remains a separate next work unit. |
 | v0.1 | 2026-11-23 | Recorded fresh-development direction, authoring-first constraint and intended B2C/B2B first-release support. |
 | v0.1 | 2026-11-23 | Recorded Founder-authorised Academy folder reorganisation and archive; product development remains paused. |
+| v0.1 | 2026-11-23 | Recorded Founder decision for B2B organisation self-registration; detailed verification and onboarding design remain open. |
