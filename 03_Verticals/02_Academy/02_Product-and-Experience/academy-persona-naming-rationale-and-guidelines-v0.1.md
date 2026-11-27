@@ -47,12 +47,26 @@ Earlier exploration considered modern names with Tamil or South Indian cultural 
 
 The Founder found the overall suggestion acceptable and requested that the perspective and reasoning be recorded for future revisions. This is not evidence that each suggested name is finally approved. Names should be paired with clear functional labels such as “Orbitor — AI Support.”
 
-## 4. Future revision record
+## 4. Full names and conversational short forms
 
-For each new or revised name, document: persona and role; proposed name and pronunciation; source concept and its actual meaning; adaptation and role rationale; alternatives and trade-offs; cultural and brand checks; Founder decision and date; affected interfaces and documents; and any approved transition. Keep superseded reasoning available under the applicable vault lifecycle. Do not treat an existing suggestion as an implementation instruction.
+The Founder proposes giving each persona a full name and a shorter, more personal form by which users can address it and which it can use when introducing itself. The intent is a warmer, more approachable experience while preserving the distinct persona identity.
+
+| Role | Full name | Proposed short form | Status |
+|---|---|---|---|
+| Tutor | Lumitor | **Lumi** | Proposed pair; final individual name and short form remain subject to Founder confirmation. |
+| Support | Orbitor | **Orbi** | Orbitor is the preferred working name; Orbi is a proposed short form. |
+| Ethics | Prismor | **Pris** | Proposed pair; final individual name and short form remain subject to Founder confirmation. |
+| Masterpod | Nexor | **Nex** | Proposed pair; final individual name, short form and relationship to the Masterpod label remain open. |
+
+For illustration: “I'm Lumitor, your AI Tutor. You can call me Lumi.” The short form is another way to refer to the same persona, not a separate identity, role or grant of access. Its friendly tone must not conceal that it is AI or imply a human relationship, professional qualification or independent authority. Define when full names, role labels and short forms are shown, and assess pronunciation, accessibility, confusion and branding before implementation. No persona or interface is created by these examples.
+
+## 5. Future revision record
+
+For each new or revised name, document: persona and role; proposed full and short names and pronunciation; source concept and its actual meaning; adaptation and role rationale; alternatives and trade-offs; cultural and brand checks; Founder decision and date; affected interfaces and documents; and any approved transition. Keep superseded reasoning available under the applicable vault lifecycle. Do not treat an existing suggestion as an implementation instruction.
 
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted naming perspective, rationale, candidate status and guidance for future revisions at Founder request. |
+| v0.1 | 2026-11-23 | Recorded the Founder’s full-name and conversational short-form concept, with candidate pairs and transparency safeguards. |
