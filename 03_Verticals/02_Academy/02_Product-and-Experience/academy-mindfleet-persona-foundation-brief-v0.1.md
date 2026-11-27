@@ -50,6 +50,15 @@ An AI model has general capabilities from its training; Academy-approved program
 
 Examples offered by the Founder are Tutor using programme material and scripts; Support using appropriate programme and support information; Ethics using appropriate governance/compliance and programme material; and Masterpod potentially receiving broader Founder-authorised Academy context. These are conceptual examples, **not approved grants**. The actual information, learner consent or other lawful basis, protective limitations, purpose, least privilege and audit for each persona must be defined. Sponsor reporting excludes raw answers, private tutor chats and faculty notes by default; sensitive support access and exceptions follow the approved authorization and governance boundaries.
 
+### Initial Support and Ethics direction
+
+- **Support:** the initial Support persona answers routine Academy support questions and routes complex issues to authorised Quintuple personnel. Free users may use it for support, while free programme lessons continue to exclude the AI teaching Tutor. AI support has a daily usage limit; the quantity, what counts, reset, notice, exhaustion handling, human escalation and operating capacity remain open. Retain the separately approved support-request route and sensitive support access rules; do not imply a working support agent or unrestricted record access.
+- **Future commercial options:** platform access is currently free and charges apply to programmes. The Founder wants a later commercial discussion after development about whether purchasable extra usage credits or a premium platform subscription might provide additional allowance. These are ideas, not approved fees, plans, rates, entitlements or purchase flows. Any change to free access requires its own scope and commercial decisions.
+- **Ethics/governance:** the initial Ethics persona reviews or flags potential governance concerns and advises authorised humans. Separate system controls enforce permissions. Define the scope, timing, supervision, error handling and evidence; AI advice does not prove compliance or replace human authority or technical enforcement.
+- **Transparency and audit:** identify AI personas as AI and make the appropriate support or escalation route clear. Record persona, purpose, relevant scope, data access or action and outcome while minimising sensitive content. Full conversations and all retrieved data are not recorded by default solely for audit; separately governed assessment or other recording requirements still apply. Audit access, fields, retention and privacy/legal review remain open.
+
+These are Founder directions for scope reconciliation, **not proof that Support or Ethics is already in the locked first-release architecture**. A controlled amendment and release-gate design remain necessary.
+
 ## 4. Conceptual access flow and safeguards
 
 A request is associated with the requesting person or service, persona, purpose, organisation, relationship and relevant programme context. A governed platform service validates identity and authorisation, retrieves or acts on only permitted data, invokes the appropriate model with the necessary context, and applies the required controls and evidence. This is a **conceptual requirement**, not a selected implementation or proven enforcement mechanism.
@@ -70,3 +79,4 @@ External governance and compliance guardrails are intended to limit and supervis
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Recorded Founder explanation of Academy as first MindFleet foundation, structured production content and five confirmed persona identity and authority principles. No architecture or release-scope amendment implied. |
+| v0.1 | 2026-11-23 | Recorded initial routine Support, free-user daily AI-support limit, deferred extra-credit/premium options, advisory Ethics, AI identification and minimised persona audit directions. |
