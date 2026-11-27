@@ -115,7 +115,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 | V01 | Product definition, vision and Campus boundary | Vision | Locked — Founder approved | [[academy-product-definition-and-vision-v0.1|Product definition and vision]]; detailed scope remains separate. |
 | V02 | Scope, exclusions, first-release boundary and glossary | Vision | Founder-approved and locked | [[academy-product-scope-and-first-release-boundary-v0.1|Scope and release boundary]]; open decisions and architecture reconciliation remain. |
 | X01 | Learner, organisation, faculty and assessor journeys | Experience | Founder-approved and locked | [[academy-user-experience-and-journeys-v0.1|User experience and journeys]]; onboarding requirements remain ongoing. |
-| G01 | Governance, ethics, privacy, security and compliance requirements | Governance | Draft — Founder review | [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance requirements]]; qualified review, specifications and evidence remain open. |
+| G01 | Governance, ethics, privacy, security and compliance requirements | Governance | Founder-approved and locked | [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance requirements]]; qualified review, specifications and evidence remain open. |
 | A10 | Architecture reconciliation and conflict register | Architecture | Proposed | A01–A09, V02 and programme-level decisions. |
 | A11 | System and component architecture | Architecture | Proposed | A10; preserve locked architecture until amended properly. |
 | A12 | Decision and ADR registry | ADR | Proposed | Record material decisions and link any approved amendments. |
@@ -232,7 +232,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate review:** review the [[academy-governance-ethics-privacy-security-requirements-v0.1|governance requirements draft]] against the [[academy-user-experience-and-journeys-v0.1|approved experience journeys]], [[academy-product-scope-and-first-release-boundary-v0.1|approved scope]] and existing locked authorities. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
+**Immediate next authoring:** map conflicts and propose controlled architecture and programme reconciliation, using the [[academy-governance-ethics-privacy-security-requirements-v0.1|approved governance requirements]], [[academy-user-experience-and-journeys-v0.1|approved journeys]], [[academy-product-scope-and-first-release-boundary-v0.1|approved scope]] and existing locked authorities. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
 
 ## CHANGELOG
 
@@ -273,3 +273,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded initial governance, privacy, AI, exception and compliance directions; Founder response 1 interpreted as first option. |
 | v0.1 | 2026-11-23 | Recorded governance access, evidence handling, incident response, AI disclosure and release evidence directions. |
 | v0.1 | 2026-11-23 | Recorded fairness, tutor quality, improvement-use, information request and ongoing review directions; registered governance requirements draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval and lock of governance requirements; controlled architecture reconciliation is next. |
