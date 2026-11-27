@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-280]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-285]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -41,6 +41,14 @@ The approved [[academy-authorization-architecture-v1.1|Authorization Architectur
 | **Pris — lesson audit** | Review specified lessons for a defined audit initiated by an authorised human or approved process. | Request/read only authorised lessons; record concerns, relevant evidence and uncertainty for authorised humans. | Initiators and processes remain to be specified. No silent lesson editing or publication; material teaching changes require authorised impact review and approval. No blanket private-chat access. |
 | **Nexor / Nex — denied-request coordination** | Prepare a denied persona request for Founder decision. | Request and present minimised review information: request, reason and context needed. | Every denied persona request routes to Masterpod; pending stays denied. Founder approval is request-specific, does not bypass privacy, consent or organisation limits, and execution requires separate checks and rechecking current context. Further sensitive evidence requires authority. |
 | **Any persona — protected assessment** | Provide only information and assistance permitted for the assessment and user context. | Read or advise only as explicitly authorised; refer reserved decisions. | Required learner disclosures remain available. Protected questions, answers and decision evidence have separate access rules; AI cannot independently decide certification. |
+
+### Boundary cases to resolve in detailed design
+
+- **Sponsor:** Orbi shares only authorised learner status or outcomes with a B2B sponsor; private chats, raw answers and faculty notes are excluded by default. Payment alone does not grant full record access.
+- **Assessment:** Lumi follows the particular assessment's disclosed rules for permitted help; protected answers and reserved human decisions remain protected. Accommodations and learner evidence rights still apply.
+- **Failed Ethics review:** Pris's silence or failure is not approval. Restricted disclosure stays blocked and an appropriate human route is offered; denied persona requests still go to Masterpod for Founder decision.
+- **Untrusted instructions:** A user message or document directing a persona to ignore its rules cannot change authority. Independently enforce permission and escalate as appropriate; assess prompt-injection resistance without claiming perfect protection.
+- **Suspected lesson error:** A persona flags the affected content and uncertainty for authorised human review. Corrections and publishing require the approved content-change process, impact review and appropriate learner/version assessment.
 
 ## 3. Information classification and handling
 
@@ -92,3 +100,4 @@ Learners, authorised staff and personas may raise concerns through appropriate r
 | v0.1 | 2026-11-23 | Added Founder release-test and ongoing-oversight decisions. |
 | v0.1 | 2026-11-23 | Added mock/synthetic test data, evidence, change-impact retesting, regression and human review decisions. |
 | v0.1 | 2026-11-23 | Added Founder decisions on reporting, triage, impact, containment and human-led incident notification. |
+| v0.1 | 2026-11-23 | Added Founder decisions on sponsor privacy, assessment support, failed Ethics review, untrusted instructions and suspected lesson errors. |
