@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Assessment and Certification Architecture Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, designpod, ethicspod, legalpod, pmopod]
 related:
-  - "[[academy-assessment-and-certification-architecture-v1.0]]"
+  - "[[academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
@@ -19,13 +19,13 @@ related:
   - "[[ag-formal-assessment-combined-review-v0.1]]"
   - "[[fde-assessment-and-certification-combined-review-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-assessment-certification-amendment-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-assessment-certification-amendment-proposal-v0.1.md"
 tags: [academy, assessment, certification, architecture, amendment, draft]
 ---
 
 # Academy — Assessment and Certification Architecture Amendment Proposal
 
-> **Draft for Founder review.** This proposes a controlled revision to [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture v1.0]]. It does not amend the locked source, change programme assessment content, approve live assessment or certificate issuance, establish compliance, or authorise product development, processing, infrastructure or release.
+> **Founder-approved proposal, archived after incorporation into [[academy-assessment-and-certification-architecture-v1.1]].** This proposed a controlled revision to [[academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23|Assessment and Certification Architecture v1.0]]. The approved changes are incorporated in v1.1; this proposal does not change programme assessment content, approve live assessment or certificate issuance, establish compliance, or authorise product development, processing, infrastructure or release.
 
 ## 1. Preserve the core
 
@@ -68,3 +68,4 @@ Approve this proposal, request changes, or reject it. If approved, publish a con
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted assessment architecture amendment from approved programme content and Founder assessment-review decisions; operational and release dependencies remain open. |
+| v0.1 | 2026-11-23 | Founder approved proposal; incorporated into locked v1.1 and archived for traceability. Open operational dependencies remain. |

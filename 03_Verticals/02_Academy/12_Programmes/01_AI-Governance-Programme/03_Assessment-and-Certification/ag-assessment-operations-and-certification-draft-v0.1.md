@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-assessment-blueprint-v0.1]]"
   - "[[ag-assessment-standards-and-assessor-guidance-v0.1]]"
-  - "[[academy-assessment-and-certification-architecture-v1.0]]"
+  - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/03_Assessment-and-Certification/ag-assessment-operations-and-certification-draft-v0.1.md"
 tags: [academy, assessment, ai-governance, operations, locked]

@@ -15,7 +15,7 @@ related:
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-assessment-and-certification-architecture-v1.0]]"
+  - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/03_Governance-and-Compliance/academy-governance-ethics-privacy-security-requirements-v0.1.md"
 tags: [academy, governance, ethics, privacy, security, compliance, approved]

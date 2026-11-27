@@ -12,7 +12,7 @@ related:
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
-  - "[[academy-assessment-and-certification-architecture-v1.0]]"
+  - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[ag-fqp-m01-l01-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
@@ -117,7 +117,7 @@ The vision must ultimately be tested with learners and faculty. Candidate areas 
 
 ## 9. Relationship to approved material and open work
 
-This approved document is a product-level expression of Founder direction. The locked [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture]], [[academy-authorization-architecture-v1.1|Authorization Architecture]], [[academy-tutor-architecture-v1.1|Tutor Architecture]], [[academy-programme-and-content-architecture-v1.1|Programme and Content Architecture]] and [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture]] remain in force. Programme-level approved content governs programme-specific learning and assessment. If later scope or design reveals a conflict, record it and seek a controlled amendment; do not silently override locked material.
+This approved document is a product-level expression of Founder direction. The locked [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture]], [[academy-authorization-architecture-v1.1|Authorization Architecture]], [[academy-tutor-architecture-v1.1|Tutor Architecture]], [[academy-programme-and-content-architecture-v1.1|Programme and Content Architecture]] and [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification Architecture]] remain in force. Programme-level approved content governs programme-specific learning and assessment. If later scope or design reveals a conflict, record it and seek a controlled amendment; do not silently override locked material.
 
 Next, separately define the complete product scope and the initial production boundary; map existing MVP capabilities and outstanding evidence; reconcile the target architecture; and develop the detailed specifications, data, contracts and build guidance. The [[academy-pmo-master-index-v0.1|PMO master index]] tracks that work. Product definition is not a decision to move existing folders or begin development.
 
