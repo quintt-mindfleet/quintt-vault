@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-275]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-280]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -70,6 +70,10 @@ Before release, test authorised requests and refusals, cross-organisation access
 
 Use mock or synthetic learners, organisations and records for initial tests wherever possible; real-data use needs separate authorisation and privacy safeguards. For important tests, record the scenario, expected and actual results, and an authorised human review decision without unnecessary private data. Assess changes to models, permissions and charters, and repeat relevant tests before approving the change for use. After a fix, retest the failure and related regression cases. The Founder reviews current-scope persona evidence, with specialist input where needed; separate release approvers and additional independent review remain open. A persona cannot approve its own release evidence. No testing or release is authorised or claimed by this draft.
 
+### Incident response direction
+
+Learners, authorised staff and personas may raise concerns through appropriate routes; a persona's report is a flag, not a final finding. Record materially incorrect responses and out-of-boundary behaviour, assess impact proportionately and route to an authorised human. Where other learners or organisations may be affected, investigate the potentially affected scope without assuming universal impact or granting blanket access. Escalate serious or ongoing concerns promptly for human containment assessment, including the Founder-controlled kill switch under its established authorisation rules. An authorised human determines appropriate user notification in light of privacy obligations and applicable law; assess legal reporting requirements and deadlines separately. Define severity, authorised routes, response targets, evidence and legal/privacy input; no incident service or deadline is established here.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -87,3 +91,4 @@ Use mock or synthetic learners, organisations and records for initial tests wher
 | v0.1 | 2026-11-23 | Added Founder review-queue response options, prioritisation, withdrawal, changed-context and request-scoped approval decisions. |
 | v0.1 | 2026-11-23 | Added Founder release-test and ongoing-oversight decisions. |
 | v0.1 | 2026-11-23 | Added mock/synthetic test data, evidence, change-impact retesting, regression and human review decisions. |
+| v0.1 | 2026-11-23 | Added Founder decisions on reporting, triage, impact, containment and human-led incident notification. |
