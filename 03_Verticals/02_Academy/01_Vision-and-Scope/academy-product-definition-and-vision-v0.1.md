@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Product Definition and Vision"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,12 +17,12 @@ related:
   - "[[ag-fqp-m01-l01-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Vision-and-Scope/academy-product-definition-and-vision-v0.1.md"
-tags: [academy, product-definition, vision, learning, governance, draft]
+tags: [academy, product-definition, vision, learning, governance, approved]
 ---
 
 # Quintuple Academy — Product Definition and Vision
 
-> **Draft for Founder review.** This document translates the Founder's product-definition discussions into a proposed narrative. The product vision is not a statement that every capability is implemented, tested or available to learners. It does not approve product scope, implementation, deployment or learner release, or amend any locked architecture.
+> **Founder-approved and locked.** This document records the approved product definition and vision. It is not a statement that every capability is implemented, tested or available to learners. It does not approve detailed product scope, implementation, deployment or learner release, or amend any other locked architecture.
 
 ## 1. Product definition
 
@@ -108,8 +108,8 @@ Academy's intended differentiation is the **combination** of structured curricul
 - **Existing product, not a greenfield assumption:** the Founder reports that Academy has launched an MVP and substantial components already exist. The target definition does not establish present deployment or production readiness. Existing capabilities must be assessed as retain, improve, replace, build new or unknown against approved scope and verified evidence.
 - **Campus is separate:** Campus is a distinct institutional product. It may later reuse suitable Academy learning and faculty capabilities, subject to a separately defined boundary and integration. This document does not add all institutional faculty operations or Campus personas to Academy's current scope.
 - **Future externally curated curricula:** the Founder envisions others eventually curating curricula for integration under Quintuple governance. IP ownership, review, approval, faculty and assessor authority, access and accountability for that future model are open. It is not an approved immediate marketplace, feature set or production commitment.
-- **Local-first future development:** development across the infra, API, tutor, platform and frontend repositories is intended to occur locally; product remote push and deployment require locally cleared tests, prerequisites and appropriate authority. A fresh local PostgreSQL database is the selected later direction; identity, entitlements, enrolment continuity and production cutover remain separate decisions. This draft authorises none of those actions.
-- **Delivery and commercial boundaries:** audio production, translations, technical implementation, scope, schedule, pricing, compliance sign-off and learner release are separate from this draft. Production outcomes require independent evidence and the applicable Founder decisions.
+- **Local-first future development:** development across the infra, API, tutor, platform and frontend repositories is intended to occur locally; product remote push and deployment require locally cleared tests, prerequisites and appropriate authority. A fresh local PostgreSQL database is the selected later direction; identity, entitlements, enrolment continuity and production cutover remain separate decisions. This approval authorises none of those actions.
+- **Delivery and commercial boundaries:** audio production, translations, technical implementation, scope, schedule, pricing, compliance sign-off and learner release are separate from this approval. Production outcomes require independent evidence and the applicable Founder decisions.
 
 ## 8. How we will know whether the idea is working
 
@@ -117,12 +117,13 @@ The vision must ultimately be tested with learners and faculty. Candidate areas 
 
 ## 9. Relationship to approved material and open work
 
-This draft is a product-level expression of Founder direction. The locked [[academy-learning-experience-architecture-v1.0|Learning Experience Architecture]], [[academy-authorization-architecture-v1.0|Authorization Architecture]], [[academy-tutor-architecture-v1.0|Tutor Architecture]], [[academy-programme-and-content-architecture-v1.0|Programme and Content Architecture]] and [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture]] remain in force. Programme-level approved content governs programme-specific learning and assessment. If later scope or design reveals a conflict, record it and seek a controlled amendment; do not silently override locked material.
+This approved document is a product-level expression of Founder direction. The locked [[academy-learning-experience-architecture-v1.0|Learning Experience Architecture]], [[academy-authorization-architecture-v1.0|Authorization Architecture]], [[academy-tutor-architecture-v1.0|Tutor Architecture]], [[academy-programme-and-content-architecture-v1.0|Programme and Content Architecture]] and [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture]] remain in force. Programme-level approved content governs programme-specific learning and assessment. If later scope or design reveals a conflict, record it and seek a controlled amendment; do not silently override locked material.
 
-Next, after Founder review of this draft, separately define the complete product scope and the initial production boundary; map existing MVP capabilities and outstanding evidence; reconcile the target architecture; and develop the detailed specifications, data, contracts and build guidance. The [[academy-pmo-master-index-v0.1|PMO master index]] tracks that work. Product definition is not a decision to move existing folders or begin development.
+Next, separately define the complete product scope and the initial production boundary; map existing MVP capabilities and outstanding evidence; reconcile the target architecture; and develop the detailed specifications, data, contracts and build guidance. The [[academy-pmo-master-index-v0.1|PMO master index]] tracks that work. Product definition is not a decision to move existing folders or begin development.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted product definition, vision, mission, educational and governance principles for Founder review. |
+| v0.1 | 2026-11-23 | Founder approved and locked product definition and vision; detailed scope, implementation and release remain separate. |

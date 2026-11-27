@@ -27,7 +27,7 @@ tags: [academy, pmo, master-index, development-readiness, living]
 
 **Purpose:** guide an already MVP-launched Academy, with substantial existing implementation, from completed programme authoring through a controlled, development-ready production design and later authorised local improvements and new work. Reuse, improve, replace or build new only after evidence-based assessment. The Academy vertical is intended to establish a reusable structural baseline for future verticals after it is agreed and proven.
 
-**Current work:** review the drafted Academy product definition and vision; detailed product scope remains a separate discussion. Workstream and document entries below are a **proposed inventory**, not permission to author every item, change product systems or move files.
+**Current work:** discuss Academy product scope and production boundary using the approved product definition and vision. Workstream and document entries below are a **proposed inventory**, not permission to author every item, change product systems or move files.
 
 **Product boundary:** Academy is distinct from Campus. Future Campus may reuse suitable Academy learning and faculty capabilities; the exact boundary and interface remain open. Campus redesign and its other personas are outside the current work.
 
@@ -110,7 +110,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 |---|---|---|---|---|
 | P01 | PMO workbook, guide and dashboard | PMO | Completed setup and hybrid MD baseline approved by Founder | [[academy-pmo-operating-guide-v0.1|Operating guide]] and [[academy-executive-pmo-dashboard-v0.1|dashboard]]. |
 | P02 | Academy folder structure and controlled relocation plan | PMO | Structure approved; relocation plan pending | Assess impact, mapping and links before proposing moves. |
-| V01 | Product definition, vision and Campus boundary | Vision | Draft — Founder review | [[academy-product-definition-and-vision-v0.1|Product definition and vision]]; detailed scope remains separate. |
+| V01 | Product definition, vision and Campus boundary | Vision | Locked — Founder approved | [[academy-product-definition-and-vision-v0.1|Product definition and vision]]; detailed scope remains separate. |
 | V02 | Scope, exclusions, first-release boundary and glossary | Vision | Proposed | V01; do not infer final scope. |
 | X01 | Learner, organisation, faculty and assessor journeys | Experience | Proposed | V02; preserve approved human authority and account boundaries. |
 | G01 | Governance, ethics, privacy, security and compliance requirements | Governance | Proposed | V02; develop alongside architecture and specifications. |
@@ -155,7 +155,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate review:** consider [[academy-product-definition-and-vision-v0.1|the draft product definition and vision]]; discuss detailed scope separately. Do not move programme or script folders, alter old architecture, create infrastructure or begin development as an incidental effect of approving this PMO format.
+**Immediate discussion:** define the complete product scope and production boundary against the [[academy-product-definition-and-vision-v0.1|approved product definition and vision]]. Do not move programme or script folders, alter old architecture, create infrastructure or begin development as an incidental effect of approving this PMO format.
 
 ## CHANGELOG
 
@@ -165,3 +165,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded Founder approval of the hybrid PMO baseline and clarified that Academy builds on an existing launched MVP. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the target folder structure; controlled migration remains separately scoped. |
 | v0.1 | 2026-11-23 | Registered the drafted product definition and vision for Founder review; scope remains separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of product definition and vision; scope remains a separate next work unit. |
