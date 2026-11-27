@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Lesson Delivery and Experience Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,8 +9,8 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, designpod, ethicspod, pmopod]
 related:
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
-  - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.0-superseded-2026-11-23]]"
+  - "[[academy-lesson-experience-and-content-blueprint-v1.0-superseded-2026-11-23]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
@@ -18,13 +18,13 @@ related:
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
   - "[[academy-audio-filename-dictionary-v0.2]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-lesson-delivery-experience-amendment-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-lesson-delivery-experience-amendment-proposal-v0.1.md"
 tags: [academy, lesson-delivery, experience, amendment, draft]
 ---
 
 # Academy — Lesson Delivery and Experience Amendment Proposal
 
-> **Draft for Founder review.** Proposes controlled amendments to the locked [[academy-lesson-and-tutor-delivery-decision-v1.0|Lesson and Tutor Delivery Decision v1.0]] and [[academy-lesson-experience-and-content-blueprint-v1.0|Lesson Experience and Content Blueprint v1.0]]. It does not change either source, programme lessons or scripts; approve release or live services; authorise audio generation, S3 access, development or infrastructure; or prove any feature works.
+> **Founder-approved proposal, archived after incorporation into [[academy-lesson-and-tutor-delivery-decision-v1.1]] and [[academy-lesson-experience-and-content-blueprint-v1.1]].** Proposed controlled amendments to the locked [[academy-lesson-and-tutor-delivery-decision-v1.0-superseded-2026-11-23|Lesson and Tutor Delivery Decision v1.0]] and [[academy-lesson-experience-and-content-blueprint-v1.0-superseded-2026-11-23|Lesson Experience and Content Blueprint v1.0]]. The approved changes are incorporated into the controlled v1.1 documents; this proposal does not change programme lessons or scripts, approve release or live services, authorise audio generation, S3 access, development or infrastructure, or prove any feature works.
 
 ## 1. Preserve the approved learning experience
 
@@ -64,3 +64,4 @@ Approve both proposed amendments, request changes, or reject them. On approval, 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted controlled amendments to the lesson delivery decision and lesson experience blueprint from Founder-approved lesson, audio and resilience directions; open design and release gates retained. |
+| v0.1 | 2026-11-23 | Founder approved both amendments; incorporated in the two controlled locked v1.1 documents and archived for traceability. |

@@ -11,7 +11,7 @@ related:
   - "[[ag-m03-l03-risk-treatment-and-residual-risk-v1.0]]"
   - "[[ag-m03-module-overview-v1.0]]"
   - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l03-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, internal-guidance, locked]
 ---
@@ -30,7 +30,7 @@ Accept reasoned alternatives grounded in the stated fictional facts and acknowle
 
 The text tutor may explain, question and provide contextual examples or analogies under [[academy-tutor-architecture-v1.1]]. It must not invent facts, represent a hypothetical as a real Quintuple deployment, present an unreviewed taxonomy claim as validated, change the required lesson sequence, pose as human faculty or independently decide certification. Ordinary private tutor conversations are not automatically faculty-reviewed and must not be exposed to a sponsor. Avoid soliciting real personal or confidential information. Escalation and privacy procedures remain open; no specific request allowance, token limit or availability guarantee is set here.
 
-Separate learner content, tutor guidance, protected assessment material and voice scripts with actual access and publication controls. The script-only engineering handoff must not contain this file or the full lesson, per [[academy-lesson-and-tutor-delivery-decision-v1.0]].
+Separate learner content, tutor guidance, protected assessment material and voice scripts with actual access and publication controls. The script-only engineering handoff must not contain this file or the full lesson, per [[academy-lesson-and-tutor-delivery-decision-v1.1]].
 
 ## Review and sources
 

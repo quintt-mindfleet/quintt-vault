@@ -12,7 +12,7 @@ related:
   - "[[ag-m02-module-overview-v1.0]]"
   - "[[ag-m02-l02-accountability-and-authority-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l03-governance-across-the-lifecycle-v1.0.md"
 tags: [academy, ai-governance, lesson]
 ---

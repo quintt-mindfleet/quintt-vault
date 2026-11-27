@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[ag-english-voice-script-blueprint-v0.1]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
   - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/Tutor-Experience/ag-edge-tts-voice-research-and-validation-v0.1.md"
 tags: [academy, voice-tutor, edge-tts, research, locked]

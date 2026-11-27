@@ -11,7 +11,7 @@ related:
   - "[[ag-m01-l01-beyond-the-model-v1.0]]"
   - "[[ag-m01-module-overview-v1.0]]"
   - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l01-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, internal-guidance, locked]
 ---
@@ -32,7 +32,7 @@ For the understanding check, look for a model as a component producing an output
 
 The text tutor may help explain the concepts, question assumptions and use appropriate examples and analogies under [[academy-tutor-architecture-v1.1]]. Do not assert unprovided case facts, treat guesses as real deployments, change the guided sequence, claim to be human faculty, disclose private conversations to sponsors or make formal certification decisions. If sensitive information is volunteered, do not solicit additional detail; an approved support/privacy process must be defined. No specific request allowance, output-token limit or availability guarantee is set here.
 
-Tutor guidance, learner-facing content, formal assessment material and voice scripts require appropriately separated access and publishing controls. The engineering voice-generation package should contain only approved spoken text and necessary production instructions, not this guidance or the full learner lesson, per [[academy-lesson-and-tutor-delivery-decision-v1.0]].
+Tutor guidance, learner-facing content, formal assessment material and voice scripts require appropriately separated access and publishing controls. The engineering voice-generation package should contain only approved spoken text and necessary production instructions, not this guidance or the full learner lesson, per [[academy-lesson-and-tutor-delivery-decision-v1.1]].
 
 ## Review and evidence
 

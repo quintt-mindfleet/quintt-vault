@@ -11,7 +11,7 @@ related:
   - "[[ag-m06-l01-law-regulation-guidance-and-standards-v1.0]]"
   - "[[ag-m06-module-overview-v1.0]]"
   - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l01-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, legal-context, internal-guidance, locked]
 ---

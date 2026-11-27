@@ -1,7 +1,8 @@
 ---
 title: "Academy Lesson and Tutor Delivery Decision"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-11-23
@@ -9,20 +10,22 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
+  - "[[academy-lesson-experience-and-content-blueprint-v1.0-superseded-2026-11-23]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-lesson-and-tutor-delivery-decision-v1.0.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-lesson-and-tutor-delivery-decision-v1.0-superseded-2026-11-23.md"
 tags: [academy, lesson-delivery, tutor, content-governance, voiceover]
 ---
 
 # Academy Lesson and Tutor Delivery Decision
 
+> **Superseded historical version:** see Founder-approved [[academy-lesson-and-tutor-delivery-decision-v1.1]]. Preserved for historical reference.
+
 ## 1. Founder-approved direction and scope
 
-The Founder approved the following delivery direction. It clarifies [[academy-lesson-experience-and-content-blueprint-v1.0]], [[academy-programme-and-content-architecture-v1.1]] and [[academy-tutor-architecture-v1.1]]; it does not silently rewrite those locked documents or settle their explicitly open technical, assessment or legacy-reconciliation decisions. This decision is documentation, not proof of implementation or permission to develop, migrate databases, publish lessons or generate audio.
+The Founder approved the following delivery direction. It clarifies [[academy-lesson-experience-and-content-blueprint-v1.0-superseded-2026-11-23]], [[academy-programme-and-content-architecture-v1.1]] and [[academy-tutor-architecture-v1.1]]; it does not silently rewrite those locked documents or settle their explicitly open technical, assessment or legacy-reconciliation decisions. This decision is documentation, not proof of implementation or permission to develop, migrate databases, publish lessons or generate audio.
 
 ## 2. The lesson is the book
 

@@ -11,7 +11,7 @@ related:
   - "[[ag-m01-l01-beyond-the-model-v1.0]]"
   - "[[ag-m01-l01-english-master-script-v0.1]]"
   - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Script-Registers/Module-01-AI-as-an-Organisational-System/ag-m01-l01-english-master-script-register-v0.1.md"
 tags: [academy, tutor, english, internal-register, locked]
 ---

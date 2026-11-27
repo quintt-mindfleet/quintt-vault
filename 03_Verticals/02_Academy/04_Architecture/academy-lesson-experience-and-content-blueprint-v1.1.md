@@ -2,7 +2,8 @@
 title: "Academy Lesson Experience and Content Blueprint"
 type: vertical-kb
 status: locked
-version: v1.0
+version: v1.1
+supersedes: "[[academy-lesson-experience-and-content-blueprint-v1.0-superseded-2026-11-23]]"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -21,7 +22,7 @@ related:
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-lesson-experience-and-content-blueprint-v1.0.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-lesson-experience-and-content-blueprint-v1.1.md"
 tags: [academy, learning-experience, lesson-blueprint, content-as-code]
 ---
 
@@ -55,7 +56,7 @@ Programme → Module → Lesson → ordered learning steps
 Programme capability ↔ lessons, practice, project work and assessment evidence
 ```
 
-The programme defines purpose, capability outcomes, authorised sequencing and completion requirements. A module groups related learning. A lesson teaches a coherent objective through ordered steps. A capability can span lessons and a lesson can support multiple capabilities. A project, formal assessment or Tutor-led Learning Session can span lessons or modules; it is not necessarily contained inside any one lesson.
+The programme defines purpose, capability outcomes, authorised sequencing and completion requirements. FDE also has units within modules; programme-specific identifiers and structures remain authoritative. A module groups related learning. A lesson teaches a coherent objective through ordered steps. A capability can span lessons and a lesson can support multiple capabilities. A project, formal assessment or Tutor-led Learning Session can span lessons or modules; it is not necessarily contained inside any one lesson.
 
 Programme-specific progression and unlocking rules, failed-check handling, estimated times, paid-content weights and assessment thresholds are open. Defined order does not itself mean time locks, automatic failures or a fixed number of screens. The Founder-approved seat-credit rules depend on programme-defined weighted completed paid content, set before sale; content progress must not be conflated with mastery or assessment outcome.
 
@@ -73,7 +74,7 @@ The approved common pattern in [[academy-learning-experience-architecture-v1.1]]
 | Check and reflect | Identify understanding and possible support needs. | Understanding check, reflection. |
 | Close and continue | Consolidate and connect to the next lesson; offer review where useful. | Closure. |
 
-A lesson may repeat concept → example → practice as needed, or adapt the order for its educational purpose. Its approved design must still provide the common experience appropriately. Exact mandatory components by lesson type, non-AI alternatives and accessibility requirements are to be decided and tested.
+A lesson may use teaching, examples and practice in its approved educational sequence; relevant written and prepared-audio teaching precedes practice. Its approved design must still provide the common experience appropriately. Exact mandatory components by lesson type, non-AI alternatives and accessibility requirements are to be decided and tested.
 
 ## 5. Candidate controlled step types
 
@@ -125,7 +126,7 @@ This is a concept example, not approved lesson content, an actual delivered sess
 
 ## 8. FDE applicability and lab boundaries
 
-A possible FDE lesson pattern is engineering problem → focused concept → worked code → guided code practice → debugging lab → design trade-off → closure. Use it to test the common blueprint; it does not establish the FDE curriculum or prerequisites.
+An illustrative FDE lesson pattern is engineering problem → focused concept → worked code → guided code practice → debugging lab → design trade-off → closure. This illustration does not replace the approved FDE curriculum or determine its prerequisites.
 
 Code and lab execution introduce extra requirements: supported environment, permissions, isolation, data and secrets handling, safe examples, error handling, cost limits and accessible alternatives. These are **open technical and safety designs**, not authorisation to run learner code or provision infrastructure. The blueprint should represent an activity without asserting a particular sandbox, AWS service or database implementation.
 
@@ -171,6 +172,24 @@ English is the authoritative master language for all programme content. Approved
 
 Track programme/lesson/step and source versions, script language, review, voice/tool and dependent audio as appropriate. A meaningful source change requires impact review of practice, tutor material, regional scripts, audio and assessment; it does not automatically require regenerating everything. Edge-TTS provider, rights, processing geography and compliance with the Founder's AWS-first/India-only learner-data and AI-processing direction remain to be verified before a production workflow is approved.
 
+The Founder’s team generates, quality-checks and approves prepared audio; the Founder personally uploads the approved `Audio/` folder. Uploaded files under this approved-output process are considered approved audio. [[academy-audio-filename-dictionary-v0.2]] specifies approved initial object paths, non-overwriting revision suffixes and linked source-script versions; actual bucket and base URL remain undecided. Script-only sharing must be minimum necessary and excludes full lesson files, internal source material, protected keys and learner data. Audio quality approval does not approve underlying teaching changes, provider terms or learner release. No production or upload is claimed here.
+
+### Learner continuity and clear controls
+
+When the text tutor is temporarily unavailable, authorised written content should remain readable where technically possible, with a notice; required tutor-dependent activities may wait until service returns. When audio is temporarily unavailable, written content remains accessible where authorised and technically possible, with notice. These fallbacks do not remove the first-release prepared-audio requirement or change programme sequence.
+
+On return, offer the learner the last saved lesson position and allow earlier content to be revisited within entitlement and programme rules. If recent progress could not be saved, clearly notify the learner and offer a practical next step where possible. Define save granularity, cross-device behaviour, failure detection, retry and recovery later; do not promise to recover unsaved work or imply that a service exists.
+
+Clearly label required and optional activities. Optional practice must not become an undisclosed prerequisite. Provide an explicit Continue action after required content and applicable activities, preserving programme-specific completion and progression rules. Showing a page, audio ending or selecting Continue alone is not evidence of competence or an automatic formal pass. Exact checks, unlocking and interface design remain open.
+
+Allow learners to report a suspected lesson or tutor-explanation error, acknowledge the report and refer material errors for authorised review and correction under controlled content governance. A report does not itself prove an error or automatically change the curriculum; AI must not silently alter approved teaching. Define triage, authority, privacy and response time.
+
+### Prepared audio and written lesson together
+
+Make the authoritative written lesson and prepared audio accessible together in the lesson. The separately approved script explains the lesson faithfully but need not read it word for word. Written teaching and prepared audio are first-release requirements, and relevant teaching precedes practice. This does not require a fixed screen design, mandatory playback or a time-aligned transcript. Verified users can access each programme's first two lessons free in text and prepared audio without the AI tutor.
+
+Provide play, pause and replay, plus seeking where practical; offer a small range of playback speeds where supported without changing the approved audio file. If the learner leaves a segment, offer to resume from a saved position where practical, with replay. Supported devices, speeds, accessibility, intelligibility, save and recovery require design and testing. Do not promise recovery of an unsaved position or suggest playback is already implemented.
+
 ## 11. Privacy, knowledge boundaries and assessment
 
 - Quintuple's vault and substrate remain internal; learner-facing lessons use approved purpose-written methods, diagrams and fictional or sanitised cases. A real case requires evidence, permission and review. Learners and the ordinary tutor do not receive general internal vault access.
@@ -202,13 +221,14 @@ Learner progress, paid-content completion for sponsored-seat rules, practice evi
 
 ## 14. Open decisions and next steps
 
-1. Review the candidate step types and common experience phases; decide the minimum components and valid variations, including non-AI alternatives and learner controls.
-2. Design milestones, faculty review capacity and formal assessment notice, standards and routes under the companion assessment architecture.
-3. Specify a testable file schema and publication contract, including unique IDs, payloads, references, error cases, permissions, versioning and a representative learner-facing Markdown template.
-4. Test one AG risk-to-control lesson and one illustrative FDE technical lesson for pedagogical fit and authoring practicality; do not treat either as a complete programme.
-5. Define current-version and learner-in-progress change policy, quality/evidence records, tutor evaluations and human review costs.
-6. Check the existing lesson, corpus and tutor legacy documents against the target—including time locks, anti-piracy, source access and sequencing—then seek explicit approval for any amendment or supersession. No legacy decision is silently discarded.
-7. After the blueprint is agreed, design AG modules and lessons; only when development is authorised compare it against the local repositories and database, propose migrations and test a reproducible release.
+AG/FDE programme and English-master script authoring is complete as approved by the Founder; use the approved programme sources and [[academy-tutor-scripts-index-v0.1]]. The AG and FDE examples in this blueprint are illustrative, not replacements for those lessons. Continue to validate and design the following before separately authorised implementation and release:
+
+1. Activity labels, required sequencing and completion checks, non-AI alternatives and accessibility acceptance criteria, without imposing an unapproved universal gate or screen count.
+2. Programme-defined milestone sessions, faculty capacity and assessment notices, standards and human review under the companion architectures.
+3. Testable content and publication contracts, identifiers, payloads, references, permissions, versioning and validation. Steps are conceptual educational building blocks, not an approved schema or one table per paragraph.
+4. Playback and supported speeds/devices, delivery, save and failure recovery, error-report handling and intelligibility testing; provider identity, rights and processing location, bucket and base URL remain open. No offline capability or mandatory audio playback is assumed.
+5. Version transition, learner notice, quality records, tutoring tests and human review costs. Respect controlled correction and enrolled-version rules.
+6. Individually review legacy lesson, corpus and tutor constraints, including time locks, anti-piracy, source access and sequencing; obtain approval for any change or supersession. No legacy decision is silently discarded. Fresh requirements authoring and separately authorised local development are the direction; historical repositories are not the default blueprint.
 
 ## CHANGELOG
 
@@ -216,3 +236,4 @@ Learner progress, paid-content completion for sponsored-seat rules, practice evi
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft captures the Founder-approved guided sequence and proposes experience phases, ordered step types, AG and FDE examples, structured-content principles, privacy boundaries and unresolved implementation decisions. |
 | v1.0 | 2026-11-23 | Founder reviewed and approved locking this document; explicitly open decisions remain unresolved. |
+| v1.1 | 2026-11-23 | Founder approved controlled lesson delivery and experience amendment; recorded completed authoring, audio handoff, learner continuity and playback direction; operational and release gates remain open. |

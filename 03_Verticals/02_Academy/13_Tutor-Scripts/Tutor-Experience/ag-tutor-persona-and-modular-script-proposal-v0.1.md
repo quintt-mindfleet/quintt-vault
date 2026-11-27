@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
   - "[[Human-Voice-Content-Standard-v0.1]]"
   - "[[ag-m01-l01-english-master-script-register-v0.1]]"
   - "[[ag-m01-l01-beyond-the-model-v1.0]]"
@@ -25,7 +25,7 @@ tags: [academy, tutor, english, design-proposal, locked]
 
 **Founder-approved proposal document; the specific name and avatar remain separate decisions.** Propose **Mitra** as the tutor's working name: short, approachable and associated with friendship in several Indian languages. Its linguistic nuance, pronunciation, inclusiveness, existing use, brand clearance and trademark availability have not been checked. It is not an approved name. Alternative directions to test with the Founder include **Tara** and **Veda**; the same clearance and cultural checks apply. The pilot script uses “your AI tutor” so changing the name does not force a script rewrite. An avatar's visual design, name, appearance and voice remain decisions for later review.
 
-The intention is a consistent, approachable **AI tutor persona**, not a human impersonator or a claim that an avatar, memory or voice interaction has been implemented. This proposal applies the approved [[academy-tutor-architecture-v1.1]] and [[academy-lesson-and-tutor-delivery-decision-v1.0]]; it does not supersede them, restrict the tutor to examples, change sequence or authorise a new technical architecture.
+The intention is a consistent, approachable **AI tutor persona**, not a human impersonator or a claim that an avatar, memory or voice interaction has been implemented. This proposal applies the approved [[academy-tutor-architecture-v1.1]] and [[academy-lesson-and-tutor-delivery-decision-v1.1]]; it does not supersede them, restrict the tutor to examples, change sequence or authorise a new technical architecture.
 
 ## Persona: a thoughtful guide
 
