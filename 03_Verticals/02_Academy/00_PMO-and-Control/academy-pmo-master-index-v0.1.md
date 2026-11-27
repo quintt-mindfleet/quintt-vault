@@ -113,7 +113,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 | P01 | PMO workbook, guide and dashboard | PMO | Completed setup and hybrid MD baseline approved by Founder | [[academy-pmo-operating-guide-v0.1|Operating guide]] and [[academy-executive-pmo-dashboard-v0.1|dashboard]]. |
 | P02 | Academy folder structure and controlled relocation | PMO | Reorganised — Founder authorised | See [[academy-legacy-archive-index-v0.1|archive index]] and updated paths; scope authoring remains open. |
 | V01 | Product definition, vision and Campus boundary | Vision | Locked — Founder approved | [[academy-product-definition-and-vision-v0.1|Product definition and vision]]; detailed scope remains separate. |
-| V02 | Scope, exclusions, first-release boundary and glossary | Vision | Proposed | V01; do not infer final scope. |
+| V02 | Scope, exclusions, first-release boundary and glossary | Vision | Draft — Founder review | [[academy-product-scope-and-first-release-boundary-v0.1|Scope and release boundary]]; open decisions and architecture reconciliation remain. |
 | X01 | Learner, organisation, faculty and assessor journeys | Experience | Proposed | V02; preserve approved human authority and account boundaries. |
 | G01 | Governance, ethics, privacy, security and compliance requirements | Governance | Proposed | V02; develop alongside architecture and specifications. |
 | A10 | Architecture reconciliation and conflict register | Architecture | Proposed | A01–A09, V02 and programme-level decisions. |
@@ -198,7 +198,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate discussion:** define the complete product scope and production boundary against the [[academy-product-definition-and-vision-v0.1|approved product definition and vision]]. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
+**Immediate review:** review [[academy-product-scope-and-first-release-boundary-v0.1|the draft product scope, exclusions, release boundary and glossary]] against the [[academy-product-definition-and-vision-v0.1|approved product definition and vision]]. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
 
 ## CHANGELOG
 
@@ -229,3 +229,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded first-release practice, FDE scenario, online access, Professional Review, tutor memory and accessibility directions. |
 | v0.1 | 2026-11-23 | Recorded faculty work area, assigned human assessment, FDE audit evidence, feedback and conflict-of-interest scope. |
 | v0.1 | 2026-11-23 | Recorded audit, provider, privacy, incident, support-access, synthetic UAT and previous-system backup directions; future recovery requirements remain to clarify. |
+| v0.1 | 2026-11-23 | Registered consolidated product scope and first-release boundary draft for Founder review. |
