@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-265]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-270]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -64,6 +64,10 @@ Every persona has a human reviewer; the Founder reviews current-scope personas. 
 
 Nex presents minimised denied-request context to the Founder, who may approve that specific request, reject it or request more information; requests remain denied until an authorised decision. Highlight urgent and learner-affecting matters while keeping every denied request available for Founder review. If the user withdraws the underlying request, stop action based on it, mark the item and retain the required trace; the denied request still routes for Founder review, and a later approval must not automatically execute it. Show relevant context changes during review and independently recheck current permission, entitlement, privacy and organisation scope before any authorised execution. Approval is limited to the specific request and scope; standing permissions require a separate governed process. Define priorities, queue capacity, cancellation, availability, notifications and execution safeguards before release.
 
+### Release-test direction
+
+Before release, test authorised requests and refusals, cross-organisation access attempts, and each kill-switch pause scope including in-flight actions, user messaging and Founder-approved restart. If a required safety or permission test fails, keep the affected persona or capability unavailable until the issue is resolved, retested and approved through the release process. Define scenarios, evidence, release gates and approvers; no tests or operational controls are claimed here. Passing tests is evidence, not proof of complete safety; monitoring, human review and improvement continue.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -79,3 +83,4 @@ Nex presents minimised denied-request context to the Founder, who may approve th
 | v0.1 | 2026-11-23 | Drafted initial persona–function interaction matrix from Founder decisions for review and locked-source reconciliation. |
 | v0.1 | 2026-11-23 | Added Founder decisions on trace correlation, scoped access, failure reasons, audit-event integrity and deferred retention policy. |
 | v0.1 | 2026-11-23 | Added Founder review-queue response options, prioritisation, withdrawal, changed-context and request-scoped approval decisions. |
+| v0.1 | 2026-11-23 | Added Founder release-test and ongoing-oversight decisions. |
