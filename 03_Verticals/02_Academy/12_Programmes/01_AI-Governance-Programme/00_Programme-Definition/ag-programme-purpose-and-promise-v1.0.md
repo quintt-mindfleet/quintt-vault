@@ -11,7 +11,7 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-programme-structure-and-learning-path-v1.0]]"
   - "[[ag-programme-source-and-review-register-v1.0]]"
-  - "[[academy-programme-and-content-architecture-v1.0]]"
+  - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-ag-programme-content-review-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/00_Programme-Definition/ag-programme-purpose-and-promise-v1.0.md"
@@ -26,7 +26,7 @@ tags: [academy, ai-governance, programme-purpose, locked]
 
 This approved document describes the purpose and scope of the redesigned AI Governance (AG) programme. It translates Founder direction into a programme promise; it is not automatically approved learner-facing copy, a certificate specification, or proof that outcomes have been achieved. No development, delivery or publication to learners is authorised by this document.
 
-The Academy is Quintuple's governance-first learning experience platform, with AG and Forward Deployed Engineer (FDE) as separate initial programmes. Quintuple owns its original AG programme IP and controls curriculum, faculty and assessment. The relationship between AG and FDE prerequisites remains open. Refer to [[academy-programme-and-content-architecture-v1.0]] and [[academy-assessment-and-certification-architecture-v1.0]] for the approved Academy-wide foundations; explicitly open decisions remain unresolved.
+The Academy is Quintuple's governance-first learning experience platform, with AG and Forward Deployed Engineer (FDE) as separate initial programmes. Quintuple owns its original AG programme IP and controls curriculum, faculty and assessment. The relationship between AG and FDE prerequisites remains open. Refer to [[academy-programme-and-content-architecture-v1.1]] and [[academy-assessment-and-certification-architecture-v1.0]] for the approved Academy-wide foundations; explicitly open decisions remain unresolved.
 
 ## 2. Why AG exists
 

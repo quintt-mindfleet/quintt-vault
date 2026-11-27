@@ -12,7 +12,7 @@ related:
   - "[[academy-executive-pmo-dashboard-v0.1]]"
   - "[[academy-pmo-operating-guide-v0.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
-  - "[[academy-programme-and-content-architecture-v1.0]]"
+  - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-pmo-master-index-v0.1.md"
 tags: [academy, pmo, master-index, development-readiness, living]
@@ -61,7 +61,7 @@ The seven linked documents below have `status: locked`. Their existence does **n
 | A01 | [[academy-authorization-architecture-v1.1|Authorization Architecture]] | Roles, permissions and account boundaries. |
 | A02 | [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture]] | Governed learning experience. |
 | A03 | [[academy-tutor-architecture-v1.1|Tutor Architecture]] | Tutor boundaries and behaviour. |
-| A04 | [[academy-programme-and-content-architecture-v1.0|Programme and Content Architecture]] | Programme/content structure and governance. |
+| A04 | [[academy-programme-and-content-architecture-v1.1|Programme and Content Architecture]] | Programme/content structure and governance. |
 | A05 | [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture]] | Assessment and certification boundaries; reconcile programme-level decisions before design. |
 | A06 | [[academy-lesson-experience-and-content-blueprint-v1.0|Lesson Experience and Content Blueprint]] | Lesson experience and content model. |
 | A07 | [[academy-lesson-and-tutor-delivery-decision-v1.0|Lesson and Tutor Delivery Decision]] | Delivery decisions and dependencies. |
@@ -289,7 +289,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate review:** review the [[academy-programme-content-amendment-proposal-v0.1|programme and content architecture amendment proposal]], then continue source-by-source review of remaining locked architectures. [[academy-tutor-architecture-v1.1|Tutor Architecture v1.1]] incorporates the [[academy-tutor-architecture-amendment-proposal-v0.1|approved proposal]]. [[academy-learning-experience-architecture-v1.1|Learning Experience v1.1]] incorporates the [[academy-learning-experience-amendment-proposal-v0.1|approved proposal]]. [[academy-authorization-architecture-v1.1|Authorization v1.1]] is Founder-approved and locked; its [[academy-authorization-amendment-proposal-v0.1|approved proposal]] is retained for traceability. Review each remaining locked architecture before identifying additional architectures needed for the fresh build. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] is approved, not evidence that reconciliation is complete. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
+**Immediate review:** [[academy-programme-and-content-architecture-v1.1|Programme and Content Architecture v1.1]] incorporates the [[academy-programme-content-amendment-proposal-v0.1|Founder-approved proposal]]. Continue with [[academy-assessment-and-certification-architecture-v1.0|Assessment and Certification Architecture]] and then review each remaining locked architecture before identifying additional fresh-build architectures. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] is approved, not evidence that every reconciliation is complete. Architecture approval does not authorise development, infrastructure, audio production or release.
 
 ## CHANGELOG
 
@@ -360,3 +360,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded Founder upload, existing audio filename/path mapping, correction, fallback and content approval authority. |
 | v0.1 | 2026-11-23 | Registered programme and content architecture amendment proposal for Founder review. |
 | v0.1 | 2026-11-23 | Recorded Founder-approved Audio folder, object-key and revision naming; dictionary v0.2 replaces v0.1 while actual S3 URL remains open. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of Programme and Content Architecture v1.1 and retained its approved proposal and superseded v1.0. |
