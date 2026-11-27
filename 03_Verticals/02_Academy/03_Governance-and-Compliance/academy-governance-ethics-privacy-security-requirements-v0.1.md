@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Governance, Ethics, Privacy, Security and Compliance Requirements"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -18,12 +18,12 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/03_Governance-and-Compliance/academy-governance-ethics-privacy-security-requirements-v0.1.md"
-tags: [academy, governance, ethics, privacy, security, compliance, draft]
+tags: [academy, governance, ethics, privacy, security, compliance, approved]
 ---
 
 # Quintuple Academy — Governance, Ethics, Privacy, Security and Compliance Requirements
 
-> **Draft for Founder review.** This document consolidates Founder-directed requirements and identifies further work. It is not legal advice, proof of compliance, an implemented control, a production-release decision or an amendment to a locked authority. No development, backup, provider use or external-system action is authorised by this document.
+> **Founder-approved and locked.** This document consolidates Founder-directed requirements and identifies further work. It is not legal advice, proof of compliance, an implemented control, a production-release decision or an amendment to a locked authority. No development, backup, provider use or external-system action is authorised by this document.
 
 ## 1. Purpose, scope and authority
 
@@ -31,7 +31,7 @@ These requirements apply to the intended first-release Academy experience, inclu
 
 Academy is governance-first: learners' privacy, meaningful human oversight and accountable decisions are part of the service, not an optional later layer. Academy qualifications attest programme-defined capabilities, not employment or a complete judgment of a person. Requirements here need detailed specifications, implementation evidence and appropriate review before release. Separate decisions and authorisation are required for development and deployment.
 
-**Known controlled reconciliations:** the newer multi-entitlement learner-seat and programme-specific credit direction must be reconciled with locked authorization; the full-AG-completion-before-AG-FQP-study direction must be reconciled with the locked FQP proposal. Neither conflict is resolved by this draft. No exception or PMO record silently changes locked documents.
+**Known controlled reconciliations:** the newer multi-entitlement learner-seat and programme-specific credit direction must be reconciled with locked authorization; the full-AG-completion-before-AG-FQP-study direction must be reconciled with the locked FQP proposal. Neither conflict is resolved by this document. No exception or PMO record silently changes locked documents.
 
 ## 2. Accountability, decisions and exceptions
 
@@ -122,7 +122,7 @@ Before production release, identify applicable obligations and map each to a con
 | Incident and continuity | Approved incident process, notification review, support, new-system recovery and operational readiness evidence. | Not established; previous-system backup recoverability unverified. |
 | Release | Synthetic-user UAT and all applicable product, security, privacy, assessment and operations gates; Founder release decision and separate action authorisation. | Not ready; gate criteria and evidence remain to be defined and accepted. |
 
-Synthetic UAT may precede broad availability after all gates pass; it does not prove actual learner outcomes or production readiness on its own. Approval of this document would approve its direction, not imply completed legal review, testing, implementation, release or deployment.
+Synthetic UAT may precede broad availability after all gates pass; it does not prove actual learner outcomes or production readiness on its own. Approval of this document establishes its direction, but does not imply completed legal review, testing, implementation, release or deployment.
 
 ## 10. Open authoring and next steps
 
@@ -135,3 +135,4 @@ Maintain decisions and risks in [[academy-pmo-master-index-v0.1|the PMO master i
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Consolidated Founder governance directions and open requirements into a draft for review. |
+| v0.1 | 2026-11-23 | Founder reviewed and approved the governance requirements; locked without resolving open reviews or amending other locked authorities. |
