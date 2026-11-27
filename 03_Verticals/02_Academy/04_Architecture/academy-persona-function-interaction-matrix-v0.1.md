@@ -1,0 +1,73 @@
+---
+title: "Academy Persona–Function Interaction Matrix"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
+related:
+  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
+  - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
+  - "[[academy-persona-naming-rationale-and-guidelines-v1.0]]"
+  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-pmo-master-index-v0.1]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-persona-function-interaction-matrix-v0.1.md"
+tags: [academy, personas, authorization, interactions, draft]
+---
+
+# Academy Persona–Function Interaction Matrix
+
+> **Draft for review, not a grant or an approved release-scope amendment.** This first pass translates Founder decisions into examples requiring detailed policy and reconciliation against locked sources. It does not implement controls or authorise development, infrastructure, deployment, repository changes or release. Support and Ethics inclusion in the locked first-release scope remains for controlled reconciliation.
+
+## 1. How to read this matrix
+
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-255]].
+
+The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
+
+## 2. Initial interactions
+
+| Persona and function | Purpose / permitted information under applicable checks | Interaction | Checks and limits to design |
+|---|---|---|---|
+| **Lumitor / Lumi — programme and lesson content** | Help an entitled learner understand approved programme content, including earlier permitted materials. General model knowledge may explain and create examples without becoming approved Academy fact. | Read task-relevant authorised content; teach and give practice feedback. | Verify learner, programme, entitlement, content version and assessment restrictions. Free lessons do not include teaching Tutor. Tutor cannot independently certify. |
+| **Orbitor / Orbi — support policies and account** | Answer a support request using approved policies and only necessary authorised account facts. | Read necessary facts and advise or route; account changes and refunds are not implied. | Verify identity, purpose, privacy, consent or separately approved limited exceptions, and organisation scope. Free-user AI Support has a daily limit; preserve a human-request route. |
+| **Orbi → Lumi** | Help a user whose support question requires teaching. | Request a handoff with minimised context. | Teaching is available only when the learner is entitled to Tutor access; check both personas separately. Do not use Support as a teaching-Tutor workaround. Without entitlement explain available options. |
+| **Lumi → Prismor / Pris — disclosure review** | Review sensitive or uncertain programme-metadata disclosure using only metadata and context needed. | Request Ethics advice; Pris advises allow/deny, independent controls decide and enforce. | Apply classification and independently check Pris's access, user and organisation context. Uncertainty is not permission. Denied persona requests go to Masterpod for Founder decision. |
+| **Pris — legal and governance policy** | Assess a defined governance question using approved policy and other specifically task-authorised material. | Read necessary material and advise; flag concern and uncertainty for an authorised human. | No blanket access to all legal, confidential or privileged records; assess lawful access and human/legal review where appropriate. Pris does not make binding human judgments or enforce permission itself. |
+| **Pris — lesson audit** | Review specified lessons for a defined audit initiated by an authorised human or approved process. | Request/read only authorised lessons; record concerns, relevant evidence and uncertainty for authorised humans. | Initiators and processes remain to be specified. No silent lesson editing or publication; material teaching changes require authorised impact review and approval. No blanket private-chat access. |
+| **Nexor / Nex — denied-request coordination** | Prepare a denied persona request for Founder decision. | Request and present minimised review information: request, reason and context needed. | Every denied persona request routes to Masterpod; pending stays denied. Founder approval is request-specific, does not bypass privacy, consent or organisation limits, and execution requires separate checks and rechecking current context. Further sensitive evidence requires authority. |
+| **Any persona — protected assessment** | Provide only information and assistance permitted for the assessment and user context. | Read or advise only as explicitly authorised; refer reserved decisions. | Required learner disclosures remain available. Protected questions, answers and decision evidence have separate access rules; AI cannot independently decide certification. |
+
+## 3. Information classification and handling
+
+- **Public:** programme information is public only after an approved publication process and is shared under applicable disclosure rules.
+- **Unpublished/internal:** draft prices, plans and internal programme details remain restricted until authorised for disclosure.
+- **Teaching content:** access to a public title or description does not automatically grant lesson access. Apply task authority and learner entitlement.
+- **Assessment:** distinguish required learner-facing expectations from protected questions, answers and decision evidence. Learner access and formal-assessment rights remain governed by approved sources.
+- **Unknown or uncertain:** do not disclose sensitive material when its classification or permission cannot be established; seek appropriate review. Sensitive or uncertain metadata requests consult Ethics under the Founder direction. Denied persona requests go to Masterpod for Founder decision and remain denied pending review.
+
+These are working categories, not a complete classification scheme. Define owners, labels, approval, reclassification, lawful access and exceptions before implementation.
+
+## 4. Trace, failures and oversight
+
+Record every persona interaction as a traceable, minimised event including participants, purpose, permission decision and outcome. Storing interaction content requires separate justification and authority; no default full-conversation logging is implied. Define event scope, evidence, retention, access, integrity, privacy and independent audit. When a handoff fails, give an appropriate user explanation, retain a minimised trace and offer an appropriate retry or human route; retries cannot bypass a denial. Group automatic repeats only as previously directed while retaining individual events.
+
+Every persona has a human reviewer; the Founder reviews current-scope personas. The Founder's proposed kill switch can pause a capability, persona or all Academy personas, with controlled handling and Founder-approved resumption. Detailed design, test evidence and operational capacity are open. None of these controls is claimed to exist.
+
+## 5. Open review and reconciliation
+
+1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
+2. Reconcile the [[academy-authorization-architecture-v1.1|Authorization Architecture]], locked release scope and relevant Tutor, content and assessment sources individually; propose controlled amendments where necessary.
+3. Specify public classification and disclosure approval; protected assessment and lesson boundaries; and reviewer/legal handling of sensitive information.
+4. Define audit initiation, response, retention, evidence, escalation capacity, in-flight handling and test criteria, including denied, cross-organisation and protected-assessment cases.
+5. Review the complete matrix with the Founder before treating it as approved architecture; separately decide implementation and release.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Drafted initial persona–function interaction matrix from Founder decisions for review and locked-source reconciliation. |
