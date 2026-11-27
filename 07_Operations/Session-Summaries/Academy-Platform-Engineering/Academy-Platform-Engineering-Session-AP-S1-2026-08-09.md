@@ -13,7 +13,7 @@ tags: [session-recap, academy-platform, engineering, ctopod, reactivation, supab
 related:
   - "[[Academy-Platform-Data-Model-and-RLS-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
 ---
 
 # Academy Platform Engineering — Session AP-S1 (2026-08-09 Reactivation)

@@ -12,7 +12,7 @@ governs: "RAG pipeline: chunking, hybrid retrieval, RRF fusion, reranking positi
 related:
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-Contract-Registry-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
@@ -47,7 +47,7 @@ blocked on these parameters. This ADR locks them.
 
 | ID | Decision | Phase-1 Value |
 |---|---|---|
-| **D-A1** | **Strategy** | Section-anchored, heading-aware. Primary boundary = H2/H3 section. Every chunk carries: `chapter_id` (from frontmatter), `section_heading` (verbatim H2/H3 text), `source_path` (vault-relative), `tenant_id`, `agent_scope: tutor` — the complete C5 chunk shape (SPEC-CR-001). Sections at or under target size stay whole. Oversized sections split into overlapping sub-chunks that each retain the parent section's identity (chapter_id + section_heading unchanged). Chunker skips scaffolding (maintenance-note / `Note:` blockquotes, CHANGELOG sections, Canonical-Status blockquotes) per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] §Observability step 5. |
+| **D-A1** | **Strategy** | Section-anchored, heading-aware. Primary boundary = H2/H3 section. Every chunk carries: `chapter_id` (from frontmatter), `section_heading` (verbatim H2/H3 text), `source_path` (vault-relative), `tenant_id`, `agent_scope: tutor` — the complete C5 chunk shape (SPEC-CR-001). Sections at or under target size stay whole. Oversized sections split into overlapping sub-chunks that each retain the parent section's identity (chapter_id + section_heading unchanged). Chunker skips scaffolding (maintenance-note / `Note:` blockquotes, CHANGELOG sections, Canonical-Status blockquotes) per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] §Observability step 5. |
 | **D-A2** | **Size / overlap / ceiling** | Target **512 tokens** · **15% overlap** (~77 tokens) · hard max **768 tokens**. Bounded by nomic-embed-text v1.5 8192-token ceiling (P-001). **Locked deliberately, not provisionally** — re-embedding requires a full index rebuild; this value is expensive to change post-launch. |
 
 ### Group B — Retrieval

@@ -17,7 +17,7 @@ related:
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-System-Architecture-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
@@ -90,7 +90,7 @@ All three ADRs are governed by [[Platform-Architecture-ADR-v1.0]]. Each records 
 |---|---|---|---|---|
 | [[Academy-Platform-System-Architecture-v1.0]] | vertical-kb | living | v1.0.1 | Full platform topology; component layer definitions; forward-ref inventory for pending specs (see §Forward-Ref below) |
 | [[Academy-Platform-Tutor-Architecture-v1.0]] | vertical-kb | living | v1.0.3 | Tutor persona identity (Layer A); per-turn Governance Cycle runtime (5 stages); grounding + citation + abstention contracts; 8-Pillars embodiment; observability requirements |
-| [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] | vertical-kb | locked | v1.0.1 | Corpus partition (C1 internal / C2 apparatus / C3 tutor-facing); ingest contract; `agent_scope: tutor` wall; Two-Consumer Split (Tutor vs Assessment Engine) |
+| [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] | vertical-kb | locked | v1.0.1 | Corpus partition (C1 internal / C2 apparatus / C3 tutor-facing); ingest contract; `agent_scope: tutor` wall; Two-Consumer Split (Tutor vs Assessment Engine) |
 
 ---
 
@@ -112,7 +112,7 @@ The recommended path for a new engineer onboarding to the Academy Platform:
 These are locked. They govern the build. If you believe a decision needs to change, the path is a new ADR — not an edit.
 
 **Step 4 — The corpus wall (the safety boundary)**
-[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] — what the Tutor can and cannot see. C1/C2/C3 partition, `agent_scope` enforcement at index-build, Two-Consumer Split. The corpus boundary is an architectural safety constraint: apparatus files (answer keys, rubrics, assessments) are physically excluded from the Tutor's retrieval path.
+[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] — what the Tutor can and cannot see. C1/C2/C3 partition, `agent_scope` enforcement at index-build, Two-Consumer Split. The corpus boundary is an architectural safety constraint: apparatus files (answer keys, rubrics, assessments) are physically excluded from the Tutor's retrieval path.
 
 **Step 5 — ADR governance framework (before proposing an ADR)**
 [[Platform-Architecture-ADR-v1.0]] — canonical ADR framework. How to write an ADR, what makes a decision ratifiable, the approval chain.
@@ -168,7 +168,7 @@ The Tutor grounds on, and pedagogically embodies, the following canonical framew
 
 **Canon stabilisation note:** G2 is the first Priority-1 canon chapter to reach locked status (2026-06-02). G1, G3, G0, and V3.1.1 remain in draft; the Tutor architecture is grounded on their content as-authored. Lock gates for those chapters are tracked in the Programme Charter. The Tutor build does not wait on canon locks — the architecture is defined; content is stable for implementation purposes.
 
-**RAG corpus boundary:** The Tutor grounds ONLY on the curriculum canon (`agent_scope: tutor` documents in the C3 corpus). It does NOT ground on operational vault documents (HR, Finance, Legal, PMO, personas, or this platform-governance set). This boundary is enforced architecturally at index-build — see [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] for the full ingest contract.
+**RAG corpus boundary:** The Tutor grounds ONLY on the curriculum canon (`agent_scope: tutor` documents in the C3 corpus). It does NOT ground on operational vault documents (HR, Finance, Legal, PMO, personas, or this platform-governance set). This boundary is enforced architecturally at index-build — see [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] for the full ingest contract.
 
 ---
 

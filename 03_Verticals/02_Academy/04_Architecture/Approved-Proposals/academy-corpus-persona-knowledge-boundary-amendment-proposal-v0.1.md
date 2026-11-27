@@ -1,7 +1,7 @@
 ---
 title: "Academy — Corpus and Persona Knowledge Boundary Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,22 +9,22 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
-  - "[[academy-mindfleet-persona-foundation-brief-v0.1]]"
+  - "[[academy-mindfleet-persona-foundation-brief-v0.1-archived-2026-11-23]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1.md"
 tags: [academy, tutor, corpus, persona, knowledge-boundary, amendment, draft]
 ---
 
 # Academy — Corpus and Persona Knowledge Boundary Amendment Proposal
 
-> **Draft for Founder review.** This proposes a controlled revision of the still-locked [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0|legacy Corpus Boundary and Ingest Contract]]. Relocation to a legacy-reference folder did not change its status. The proposal does not itself amend the contract, authorize data ingestion, implement an AI service, change release scope, delete the vault, access AWS or prove compliance. Other legacy ADRs are not automatically superseded.
+> **Founder-approved proposal, archived after incorporation into [[academy-corpus-and-persona-knowledge-boundary-v1.1]].** This proposed a controlled revision of the former [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23|legacy Corpus Boundary and Ingest Contract]]. Relocation to a legacy-reference folder did not change its status. The approved amendment is incorporated into v1.1; this proposal does not authorize data ingestion, implement an AI service, change release scope, delete the vault, access AWS or prove compliance. Other legacy ADRs are not automatically superseded.
 
 ## 1. Purpose and preserved boundaries
 
@@ -65,3 +65,4 @@ Approve the scoped corpus-boundary amendment, request changes, or reject it. Thi
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted controlled review of the locked historical corpus boundary against the Founder's Academy-grounded broadly capable Tutor, structured-content and governed persona directions. |
 | v0.1 | 2026-11-23 | Corrected production AWS-service selection and clarified per-persona human reviewer, Founder as current reviewer and mandatory Founder approval for denied requests. Remains draft. |
+| v0.1 | 2026-11-23 | Founder approved the controlled corpus amendment; incorporated into v1.1, with earlier contract preserved. |

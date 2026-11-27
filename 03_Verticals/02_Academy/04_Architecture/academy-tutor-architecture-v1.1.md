@@ -23,7 +23,7 @@ related:
   - "[[academy-repository-audit-tutor-v1.0]]"
   - "[[academy-repository-audit-summary-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-tutor-architecture-v1.1.md"
 tags: [academy, tutor-architecture, teaching, ai-governance, teacher-in-the-loop]
@@ -42,7 +42,7 @@ Quintuple Academy is an AI-native learning experience platform built as Intellig
 - [[academy-learning-experience-architecture-v1.1]] sets the approved defined programme sequence, common lesson pattern, milestone sessions and teacher-in-the-loop direction. This document expands the tutor's role, not the programme's detailed curriculum or assessment rules.
 - [[academy-authorization-architecture-v1.1]] governs role, identity and data boundaries. The tutor does not independently grant access, change entitlements or acquire assessment or certificate authority.
 - [[academy-repository-audit-tutor-v1.0]] and [[academy-repository-audit-summary-v1.0]] are historical source-only as-is evidence and lessons. They do not verify the live system or prove that this target repertoire is implemented. Fresh development and fresh authoring are the selected direction; old implementation documents are not the fresh-build blueprint, and old repositories remain untouched until a separately authorised later decision.
-- [[Academy-Platform-Tutor-Architecture-v1.0]], [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] and [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] contain legacy tutor, corpus and production LiteLLM decisions. The Founder intends relevant legacy documents to be superseded by appropriate redesigned documents after review. This document does **not** silently supersede, amend or archive them; specific conflicts require an explicit reconciliation and the applicable approval process. In particular, the earlier mandatory production LiteLLM decision conflicts with the new local-only direction.
+- [[Academy-Platform-Tutor-Architecture-v1.0]], [[academy-corpus-and-persona-knowledge-boundary-v1.1]] and [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] contain legacy tutor, corpus and production LiteLLM decisions. The Founder intends relevant legacy documents to be superseded by appropriate redesigned documents after review. This document does **not** silently supersede, amend or archive them; specific conflicts require an explicit reconciliation and the applicable approval process. In particular, the earlier mandatory production LiteLLM decision conflicts with the new local-only direction.
 - [[academy-assessment-and-certification-architecture-v1.1]] governs shared formal-assessment direction and remains under controlled review. The fresh system and detailed corpus/data architectures are not yet authored; this document does not assert a link to a nonexistent document.
 
 ## 3. Founder-approved tutor direction

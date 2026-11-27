@@ -8,7 +8,7 @@ owner: Founder (Anand Ganesan)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
   - "[[Step-3.1.C-Corpus-Boundary]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[Cowork-Operating-Protocol-v1.0]]"

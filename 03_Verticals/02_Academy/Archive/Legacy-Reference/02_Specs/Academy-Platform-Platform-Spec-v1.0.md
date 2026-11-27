@@ -14,7 +14,7 @@ related:
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
   - "[[Academy-Platform-ADR-P004-Repo-Topology-v1.0]]"
   - "[[Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-Data-Model-and-RLS-v1.0]]"
   - "[[Academy-Platform-Contract-Registry-v1.0]]"
   - "[[Academy-Platform-API-Backend-Spec-v1.0]]"

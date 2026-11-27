@@ -15,7 +15,7 @@ related:
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[8-Layer-Architecture]]"
   - "[[MindFleet-Academy-Platform-Blueprint]]"
@@ -157,7 +157,7 @@ Deterministic business logic. Handles all non-Tutor student interactions:
 
 **Governing reference:** [[MindFleet-Academy-Platform-Blueprint]] §5 (Learning Core), §6 (Gamification), §11 (Certificates), D5, D7.
 
-> **FLAG-BACKEND:** No Academy-specific Backend Services spec yet authored. Application data model, API contracts, assessment engine delivery spec (the Two-Consumer Split non-RAG path per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] §Two-Consumer Split), escalation queue SLA, and certificate schema are all pending specification.
+> **FLAG-BACKEND:** No Academy-specific Backend Services spec yet authored. Application data model, API contracts, assessment engine delivery spec (the Two-Consumer Split non-RAG path per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] §Two-Consumer Split), escalation queue SLA, and certificate schema are all pending specification.
 
 ### LiteLLM Gateway — Layer 3 (Intelligence)
 
@@ -181,7 +181,7 @@ The Tutor is a full LCM (Large Cognitive Model) instance: Brain + Eyes + Hands, 
 
 **TAP constraint (v1):** The Tutor's Tool Abstraction Protocol profile is read-only. Only C3 retrieval and audit log writes are permitted. No additional tool actions in v1. Agentic capability requires a separate ADR before implementation.
 
-**Full governing reference:** [[Academy-Platform-Tutor-Architecture-v1.0]] §3.1–§4.2; [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]; [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]].
+**Full governing reference:** [[Academy-Platform-Tutor-Architecture-v1.0]] §3.1–§4.2; [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]; [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]].
 
 ### Data Layer — Supabase Postgres, India Region (Layers 1 + 2)
 
@@ -189,7 +189,7 @@ The single persistent data store for the entire platform. Supabase Postgres, Ind
 
 | Domain | Contents | Governing reference |
 |---|---|---|
-| **C3 pgvector index** | Curriculum corpus chunks; `agent_scope: tutor` documents only; HNSW index; tenant_id + RLS | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] |
+| **C3 pgvector index** | Curriculum corpus chunks; `agent_scope: tutor` documents only; HNSW index; tenant_id + RLS | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] |
 | **Application tables** | Enrollments, modules, lessons, progress, assessments, completions, certificates; tenant_id on every table; RLS enforced | Blueprint D10; **FLAG-DATA-MODEL: Data Model + RLS spec pending** |
 | **Audit log** | Append-only per-turn Tutor interaction record; immutable (AGF Rule 1); serves as Langfuse analytics source | [[Academy-Platform-Tutor-Architecture-v1.0]] §6; [[AI-Governance-Framework-v1.0]] Rule 1; Blueprint §4.3 |
 
@@ -218,7 +218,7 @@ Applied across API Gateway, LiteLLM Gateway, Brain, and Data Layer. Dotted lines
 - **RAGAS CI gate**: Phase 1 release gate; no deployment without RAGAS eval pass
 - **Corpus boundary**: agent_scope: tutor fail-closed at index-build — enforced before embedding, not at query time
 
-**Governing reference:** [[AI-Governance-Framework-v1.0]]; [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md); [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; Blueprint §12 (DPDPA compliance layer).
+**Governing reference:** [[AI-Governance-Framework-v1.0]]; [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md); [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; Blueprint §12 (DPDPA compliance layer).
 
 ---
 
@@ -230,15 +230,15 @@ Applied across API Gateway, LiteLLM Gateway, Brain, and Data Layer. Dotted lines
 | Inference model + LiteLLM gateway | ✅ Specified — locked | [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] |
 | pgvector vector store + HNSW + tenant_id + RLS | ✅ Specified — locked | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] |
 | RAG pipeline (chunking, hybrid retrieval, abstention thresholds) | ✅ Specified — locked | [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]] |
-| Corpus boundary + ingest contract | ✅ Specified — locked | [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] |
-| C3 corpus (curriculum chunks in pgvector) | ✅ Specified — locked | [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] |
+| Corpus boundary + ingest contract | ✅ Specified — locked | [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] |
+| C3 corpus (curriculum chunks in pgvector) | ✅ Specified — locked | [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] |
 | Audit log (append-only per-turn schema) | ✅ Specified — living | [[Academy-Platform-Tutor-Architecture-v1.0]] §6; Blueprint §4.3 |
 | Multi-tenancy seams (tenant_id + RLS) | ✅ Specified — locked | Blueprint D10; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] |
 | LiteLLM gateway (mandatory abstraction) | ✅ Specified — locked | [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] D2 |
 | Frontend (React 19 + TanStack Start / Cloudflare Workers) | ⚑ Forward ref — spec pending | Blueprint §3.1 (stack only) — FLAG-FRONTEND |
 | API / Auth Gateway (Supabase Auth + RLS) | ⚑ Forward ref — spec pending | Blueprint §3.1, D10 (intent only) — FLAG-GATEWAY |
 | Learning core (modules, progress, mastery gate) | ⚑ Forward ref — spec pending | Blueprint §5 (intent only) — FLAG-BACKEND |
-| Assessment engine (apparatus delivery — non-RAG path) | ⚑ Forward ref — spec pending | [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] §Two-Consumer Split (mandate only) |
+| Assessment engine (apparatus delivery — non-RAG path) | ⚑ Forward ref — spec pending | [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] §Two-Consumer Split (mandate only) |
 | Certificate engine (PDF + verify URL) | ⚑ Forward ref — spec pending | Blueprint §11 (intent only) — FLAG-BACKEND |
 | Human escalation queue (abstain → mentor) | ⚑ Forward ref — spec pending | Blueprint D5 (intent only) — FLAG-BACKEND |
 | Gamification (Trophy.so Phase 1) | ⚑ Forward ref — spec pending | Blueprint D4, §6 (stack + data discipline only) |

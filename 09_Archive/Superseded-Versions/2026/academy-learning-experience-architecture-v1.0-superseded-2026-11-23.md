@@ -21,7 +21,7 @@ related:
   - "[[academy-repository-audit-tutor-v1.0]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
 vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-learning-experience-architecture-v1.0-superseded-2026-11-23.md"
 tags: [academy, learning-experience, teacher-in-the-loop, ai-tutor, mastery, governance]
 ---
@@ -42,7 +42,7 @@ Quintuple Academy is an AI-native learning experience platform built as **Intell
 
 - [[academy-authorization-architecture-v1.1]] defines identity, scoped authority, sponsor visibility, entitlements and seat-credit direction. This learning architecture does not replace it.
 - [[academy-repository-audit-summary-v1.0]] and [[academy-repository-audit-tutor-v1.0]] are source-only, Founder-supplied as-is audit evidence; they do not establish that the target experience exists or works. Local verification is deferred.
-- [[Lesson-Module-Architecture-v1.0]], [[Academy-Platform-Tutor-Architecture-v1.0]] and [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] are earlier Academy documents intended for later reconciliation and, where approved, controlled supersession by the appropriate redesigned documents. The lesson document includes time-lock and content-protection rules; the tutor and corpus documents specify legacy constraints. Their treatment requires an explicit mapping and the applicable amendment and supersession process. This document does not silently amend, archive or supersede them. Earlier specifications may conflict with this direction; no blanket authority resolution is implied.
+- [[Lesson-Module-Architecture-v1.0]], [[Academy-Platform-Tutor-Architecture-v1.0]] and [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]] are earlier Academy documents intended for later reconciliation and, where approved, controlled supersession by the appropriate redesigned documents. The lesson document includes time-lock and content-protection rules; the tutor and corpus documents specify legacy constraints. Their treatment requires an explicit mapping and the applicable amendment and supersession process. This document does not silently amend, archive or supersede them. Earlier specifications may conflict with this direction; no blanket authority resolution is implied.
 - The new Academy System Architecture has been discussed but has not yet been authored. This document does not assert a parent link to a nonexistent document.
 
 ## 3. Learning promise and programme ownership

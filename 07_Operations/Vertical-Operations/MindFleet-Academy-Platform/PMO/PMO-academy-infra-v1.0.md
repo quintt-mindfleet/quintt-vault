@@ -15,7 +15,7 @@ related:
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
   - "[[Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0]]"
-  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
   - "[[Academy-Platform-Platform-Spec-v1.0]]"
   - "[[Academy-Platform-Contract-Registry-v1.0]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
