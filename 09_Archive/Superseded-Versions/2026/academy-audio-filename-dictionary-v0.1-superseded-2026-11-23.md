@@ -1,7 +1,8 @@
 ---
 title: "Academy Voice Tutor — Audio Filename Dictionary"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-audio-filename-dictionary-v0.2]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -10,11 +11,13 @@ agent_scope: internal-exclude
 related:
   - "[[ag-english-voice-script-blueprint-v0.1]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/academy-audio-filename-dictionary-v0.1.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-audio-filename-dictionary-v0.1-superseded-2026-11-23.md"
 tags: [academy, tutor, audio-naming, locked]
 ---
 
 # Academy Voice Tutor — Audio Filename Dictionary
+
+> **Superseded historical version:** replaced by [[academy-audio-filename-dictionary-v0.2]] following Founder approval. Prior naming is retained for historical reference only.
 
 **Founder-approved filename dictionary; proposed names only; no audio files have been created or approved for production.** This is a naming and inventory aid, not a storage schema, production authorisation or evidence of approved voice, rights or processing geography. Founder review, exact script approval, provider/rights/geography checks and audio-production authorisation remain separate. Approval of an AG script is not audio approval. All 25 AG, eight AG FQP, 36 FDE and eight FDE FQP English scripts have been Founder-approved as text.
 
