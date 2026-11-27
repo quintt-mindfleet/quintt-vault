@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy — Architecture Reconciliation and Conflict Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -18,12 +18,12 @@ related:
   - "[[academy-legacy-archive-index-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-architecture-reconciliation-register-v0.1.md"
-tags: [academy, architecture, reconciliation, decisions, draft]
+tags: [academy, architecture, reconciliation, decisions, approved]
 ---
 
 # Academy — Architecture Reconciliation and Conflict Register
 
-> **Draft for Founder review.** This is a focused starting register, not a completed audit of all Academy authorities. It records known differences and proposed next actions; it does not amend, supersede, delete or change the status of any source. Source changes require scoped proposals and the applicable controlled approval process. No product development or external-system action is authorised here.
+> **Founder-approved and locked starting register.** This is a focused starting register, not a completed audit of all Academy authorities. It records known differences and proposed next actions; it does not amend, supersede, delete or change the status of any source. Source changes require scoped proposals and the applicable controlled approval process. No product development or external-system action is authorised here.
 
 ## 1. Authority and fresh-build direction
 
@@ -62,7 +62,7 @@ Do not infer that every archived document is obsolete, that a control has been i
 
 ## 4. Open work and review sequence
 
-1. Founder reviews this starting register and identifies omissions or corrections. Approval of this register alone does **not** approve the actual edits in AR-01–AR-05.
+1. Founder has approved this starting register. Approval does **not** approve the actual edits in AR-01–AR-05; omissions and corrections require controlled updates.
 2. Complete a source-by-source review of the seven current locked architecture/decision documents and affected approved programme sources; identify additional material conflicts and dependencies. The historical inventory in §3 is illustrative, not complete.
 3. For each actual change, prepare a scoped proposed amendment and an ADR where appropriate, including source text, impact, preserved rules, open details and required review. Obtain the applicable approval before changing locked documents.
 4. Trace the accepted outcomes into future specifications, data/contract and operational requirements. Keep financial terms, onboarding fields and provider/legal review explicitly open until separately decided.
@@ -73,3 +73,4 @@ Do not infer that every archived document is obsolete, that a control has been i
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created a draft starting register for known seat, credit, FQP and fresh-build reconciliation and listed illustrative historical implementation references. |
+| v0.1 | 2026-11-23 | Founder approved and locked the starting register; source review and approval of individual amendments remain separate. |

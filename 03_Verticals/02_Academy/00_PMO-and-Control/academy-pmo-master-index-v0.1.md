@@ -116,7 +116,7 @@ This is an initial inventory for review, not a complete or approved task list. N
 | V02 | Scope, exclusions, first-release boundary and glossary | Vision | Founder-approved and locked | [[academy-product-scope-and-first-release-boundary-v0.1|Scope and release boundary]]; open decisions and architecture reconciliation remain. |
 | X01 | Learner, organisation, faculty and assessor journeys | Experience | Founder-approved and locked | [[academy-user-experience-and-journeys-v0.1|User experience and journeys]]; onboarding requirements remain ongoing. |
 | G01 | Governance, ethics, privacy, security and compliance requirements | Governance | Founder-approved and locked | [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance requirements]]; qualified review, specifications and evidence remain open. |
-| A10 | Architecture reconciliation and conflict register | Architecture | Starting draft — Founder review | [[academy-architecture-reconciliation-register-v0.1|Reconciliation register]]; source-by-source review and controlled amendments remain. |
+| A10 | Architecture reconciliation and conflict register | Architecture | Starting register approved — reconciliation incomplete | [[academy-architecture-reconciliation-register-v0.1|Reconciliation register]]; source-by-source review and controlled amendments remain. |
 | A11 | System and component architecture | Architecture | Proposed | A10; preserve locked architecture until amended properly. |
 | A12 | Decision and ADR registry | ADR | Proposed | Record material decisions and link any approved amendments. |
 | S01 | Learning, tutor and content specifications | Specs | Proposed | X01, G01, A10; use approved programme sources. |
@@ -241,7 +241,7 @@ These are initial executive items, not a complete risk assessment; detailed reco
 
 At each PMO review: update detailed records in Excel, confirm source evidence, update the master inventory when documents are created or approved, refresh the Markdown dashboard manually and date the snapshot. Protect sensitive personal, payment and credential data. No cross-system connection or automatic refresh is implied.
 
-**Immediate review:** review the [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]]; then complete source-by-source review and prepare scoped amendments for approval against the approved scope, journeys, governance requirements and existing locked authorities. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
+**Immediate next authoring:** review each currently locked architecture for open decisions and conflicts, discuss and propose scoped amendments for Founder approval; only afterward identify additional architectures needed for the fresh build. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] is approved, not evidence that reconciliation is complete. The authorised folder reorganisation does not approve substantive architecture changes, infrastructure or development.
 
 ## CHANGELOG
 
@@ -286,3 +286,4 @@ At each PMO review: update detailed records in Excel, confirm source evidence, u
 | v0.1 | 2026-11-23 | Recorded multi-entitlement seat, programme-credit and AG FQP study-gate clarifications for controlled reconciliation. |
 | v0.1 | 2026-11-23 | Recorded seat reassignment, credit transparency, programme overview and old-MVP direction; blanket legacy supersession requires clarification. |
 | v0.1 | 2026-11-23 | Clarified old MVP implementation documents are historical, not the fresh-build blueprint; registered reconciliation starting draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the starting reconciliation register and the sequence: revisit current locked architectures first, then inventory new architectures. |
