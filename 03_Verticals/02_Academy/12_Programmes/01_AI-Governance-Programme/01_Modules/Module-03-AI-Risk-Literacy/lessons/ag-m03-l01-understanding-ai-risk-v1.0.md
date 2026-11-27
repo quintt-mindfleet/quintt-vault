@@ -11,7 +11,7 @@ related:
   - "[[ag-m03-module-overview-v1.0]]"
   - "[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l01-understanding-ai-risk-v1.0.md"
 tags: [academy, ai-governance, lesson, risk-literacy, locked]
 ---

@@ -14,7 +14,7 @@ related:
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[academy-learning-experience-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.0-superseded-2026-11-23]]"
-  - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
+  - "[[academy-lesson-experience-and-content-blueprint-v1.0-superseded-2026-11-23]]"
   - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Vault-Architecture-ADR-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/Archive/Legacy-Reference/01_Architecture-Archive/legacy-architecture-relocation-note-v1.0.md"

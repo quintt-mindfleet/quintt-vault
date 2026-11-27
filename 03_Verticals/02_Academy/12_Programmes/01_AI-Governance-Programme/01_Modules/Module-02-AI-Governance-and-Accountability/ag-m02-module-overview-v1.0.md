@@ -12,7 +12,7 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-programme-structure-and-learning-path-v1.0]]"
   - "[[ag-m01-module-overview-v1.0]]"
-  - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
+  - "[[academy-lesson-experience-and-content-blueprint-v1.1]]"
   - "[[ag-m02-l01-what-ai-governance-is-v1.0]]"
   - "[[ag-m02-l02-accountability-and-authority-v1.0]]"
   - "[[ag-m02-l03-governance-across-the-lifecycle-v1.0]]"

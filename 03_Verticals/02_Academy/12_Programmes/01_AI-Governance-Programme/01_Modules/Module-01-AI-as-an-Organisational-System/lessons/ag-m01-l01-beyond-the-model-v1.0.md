@@ -12,7 +12,7 @@ related:
   - "[[ag-m01-module-overview-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-m01-l02-ai-in-organisational-workflows-v1.0]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l01-beyond-the-model-v1.0.md"
 tags: [academy, ai-governance, lesson]
 ---

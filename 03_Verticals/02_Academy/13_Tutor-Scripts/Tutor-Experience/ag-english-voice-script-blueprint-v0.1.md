@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[ag-edge-tts-voice-research-and-validation-v0.1]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
   - "[[ag-m01-l01-english-master-script-register-v0.1]]"

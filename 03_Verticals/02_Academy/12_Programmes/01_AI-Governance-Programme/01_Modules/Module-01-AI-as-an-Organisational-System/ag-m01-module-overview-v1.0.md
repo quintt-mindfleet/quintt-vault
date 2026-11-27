@@ -11,7 +11,7 @@ related:
   - "[[ag-programme-purpose-and-promise-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-programme-structure-and-learning-path-v1.0]]"
-  - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
+  - "[[academy-lesson-experience-and-content-blueprint-v1.1]]"
   - "[[ag-m01-l01-beyond-the-model-v1.0]]"
   - "[[ag-m01-l02-ai-in-organisational-workflows-v1.0]]"
   - "[[ag-m01-l03-understanding-an-ai-use-case-v1.0]]"

@@ -11,7 +11,7 @@ related:
   - "[[ag-m04-module-overview-v1.0]]"
   - "[[ag-m04-l02-data-quality-access-and-appropriate-use-v1.0]]"
   - "[V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md)"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l03-privacy-and-data-responsibilities-v1.0.md"
 tags: [academy, ai-governance, data-governance, lesson, locked]
 ---

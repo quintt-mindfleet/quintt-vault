@@ -51,7 +51,7 @@ The legacy source also contains severity ranges, a one-cell mapping claim and pe
 
 The learner follows authored lesson steps and builds a fictional risk register progressively. Written content is the source to read; a separate tutor script, translated versions and audio follow only after approval and separate authorisation. Internal guidance requires enforced access controls and is not automatically learner-facing. Ordinary text-tutor support is distinct from faculty-reviewed milestone sessions. Do not enter personal, customer or confidential workplace data.
 
-Review the lessons for conceptual accuracy, risk terminology, relevance, accessibility, source and rights, practical depth, assessment boundaries and realistic duration before delivery. [[academy-lesson-and-tutor-delivery-decision-v1.0]] records the separate script-only handoff. No scripts, audio, database work or learner publication are authorised here.
+Review the lessons for conceptual accuracy, risk terminology, relevance, accessibility, source and rights, practical depth, assessment boundaries and realistic duration before delivery. [[academy-lesson-and-tutor-delivery-decision-v1.1]] records the separate script-only handoff. No scripts, audio, database work or learner publication are authorised here.
 
 ## CHANGELOG
 

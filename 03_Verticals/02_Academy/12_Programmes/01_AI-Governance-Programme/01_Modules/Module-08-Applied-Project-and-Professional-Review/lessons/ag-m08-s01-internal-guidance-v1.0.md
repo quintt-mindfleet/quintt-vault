@@ -12,7 +12,7 @@ related:
   - "[[ag-m08-module-overview-v1.0]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
-  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-08-Applied-Project-and-Professional-Review/lessons/ag-m08-s01-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, integrated-application, internal-guidance, locked]
 ---
