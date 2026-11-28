@@ -57,6 +57,8 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 
 
+**Next controlled correction:** [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v0.1|Fresh-baseline legacy-reference correction]] proposes 12 exact changes across A11, Infrastructure and AI Teaching; current locked sources remain unchanged pending review. D-435 is already in force.
+
 ## Operating rule
 
 For each work item, link the source, identify the accountable human and status, list actual outstanding decisions, and capture evidence and explicit approval. Review relevant programme/script material without silently modifying it. A Founder-approved document is a source of requirements, not an implementation result. Start development only after the applicable authoring/readiness gate is defined and accepted and the Founder separately authorises the action.
@@ -122,3 +124,4 @@ For each work item, link the source, identify the accountable human and status, 
 | v0.1 | 2026-11-23 | Completed selected-scope P005–P010 clause comparison and drafted dispositions; no source amendment. |
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
+| v0.1 | 2026-11-23 | Recorded D-436 and drafted focused current-source correction implementing D-435. |
