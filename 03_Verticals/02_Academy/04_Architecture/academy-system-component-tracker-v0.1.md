@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-system-and-component-architecture-v0.1]]"
+  - "[[academy-system-and-component-architecture-v1.0]]"
   - "[[academy-operating-architecture-v1.1]]"
   - "[[academy-persona-foundation-architecture-v1.0]]"
   - "[[academy-authoring-tracker-v0.1]]"
@@ -20,7 +20,7 @@ tags: [academy, architecture, systems, components, tracker, draft]
 
 # Academy — System and Component Architecture Tracker
 
-> **Founder-approved starting system list.** The Founder approved the eleven logical system groups as the working list; they may be merged, split or supplemented through review. Components and individual Academy personas are tracked separately, with future MindFleet in a separate section. The Founder has now approved initial system-level designs and specifications for these groups; this is not approval of distinct deployments, database selections, permissions, build instructions or proof that any service exists. [[academy-system-and-component-architecture-v0.1|A11 draft]] remains under review. Development is separately gated.
+> **Founder-approved starting system list.** The Founder approved the eleven logical system groups as the working list; they may be merged, split or supplemented through review. Components and individual Academy personas are tracked separately, with future MindFleet in a separate section. The Founder has now approved initial system-level designs and specifications for these groups; this is not approval of distinct deployments, database selections, permissions, build instructions or proof that any service exists. [[academy-system-and-component-architecture-v1.0|A11 initial logical map]] is approved with conditions; detailed coverage and reconciliation remain open. Development is separately gated.
 
 ## Reading this tracker
 
@@ -44,7 +44,7 @@ A **system** groups a purpose; a **component** is a logical responsibility withi
 
 ## 2. Component register
 
-All component rows below are **inventory candidates**, each mapped to an approved initial system architecture; scope and ownership remain to be assessed during A11. Their inclusion does not grant access or establish a complete implementation design. Each row's source is the linked system's approved foundations and the A11 draft; system-specific dependencies are above. Components may span boundaries but each listed purpose has one primary owner for tracking, not automatic authority.
+All component rows below are **inventory candidates**, each mapped to an approved initial system architecture; scope and ownership remain to be assessed during A11. Their inclusion does not grant access or establish a complete implementation design. Each row's source is the linked system's approved foundations and the initial approved A11 map; detailed component scope and dependencies still require validation. Components may span boundaries but each listed purpose has one primary owner for tracking, not automatic authority.
 
 | ID | Parent | Logical component(s) / boundary | Key relationship |
 |---|---|---|---|
@@ -102,3 +102,4 @@ These are workforce identities to be designed, not separate system deployments. 
 | v0.1 | 2026-11-23 | Recorded Founder approval of all eleven initial system architectures and specifications; detailed component design remains open. |
 | v0.1 | 2026-11-23 | Added four individual Academy persona charter drafts; no persona or tool access is granted. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of four initial persona charters; tool permissions and release remain separate. |
+| v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |

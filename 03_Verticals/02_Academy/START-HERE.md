@@ -7,7 +7,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-executive-pmo-dashboard-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-system-and-component-architecture-v0.1]]", "[[academy-nex-persona-charter-v1.0]]"]
+related: ["[[academy-executive-pmo-dashboard-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-system-and-component-architecture-v1.0]]", "[[academy-nex-persona-charter-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/START-HERE.md"
 tags: [academy, navigation, routing, draft]
 ---
@@ -22,7 +22,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 |---|---|---|
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
-| Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v0.1|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 is draft**, pending an explicit Founder decision. |
+| Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.0|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
 | Find an approved decision | [[academy-pmo-master-index-v0.1|PMO master index]]; [[academy-pmo-decision-register-v0.1|Decision register]] | Master index is authoritative; decision register mirrors it. Trace batches are supporting evidence, not a replacement. |
 | Check build or release | [[academy-development-tracker-v0.1|Development tracker]] and [[academy-test-and-readiness-gate-plan-v1.0|Readiness gate plan]] | Development is paused; initial gate plan is approved but no gate is recorded as passed. Release needs separate approval. |
 | Find programme or audio work | [[academy-fqp-qualification-source-clause-review-v0.1|FQP review]]; [[academy-tutor-scripts-index-v0.1|Tutor scripts index]]; [[academy-audio-filename-dictionary-v0.3|Audio filename dictionary]] | Qualification review is draft; scripts and audio have separate authoring, QC and release requirements. |
@@ -40,7 +40,7 @@ The existing numbered folders are a **location map, not a claim that all content
 | `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.4|Product scope and first-release boundary]]. |
 | `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.3|User experience and journeys]]. |
 | `03_Governance-and-Compliance` | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance, ethics, privacy and security requirements]]. |
-| `04_Architecture` | [[academy-system-and-component-architecture-v0.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
+| `04_Architecture` | [[academy-system-and-component-architecture-v1.0|A11 map]], foundations, system designs, persona charters and reconciliation. |
 | `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
 | `06_Specifications` | Current detailed specifications, logical data and service/tool contracts, and controlled amendment proposals. |
 | `07_Data-Model` | Reserved data-model location; see [[academy-logical-data-lifecycle-specification-v1.0|current logical data lifecycle specification]] in `06_Specifications`. No schema is approved here. |
@@ -94,3 +94,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 |---|---|---|
 | v0.1 | 2026-11-23 | Created one Academy entry point for Founder navigation and agent routing; folder inventory maintained separately from source authority. |
 | v0.1 | 2026-11-23 | Linked the PMO entry point and documented its controlled folder reorganisation. |
+| v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |
