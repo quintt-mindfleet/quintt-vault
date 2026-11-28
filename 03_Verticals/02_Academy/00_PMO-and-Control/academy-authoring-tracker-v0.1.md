@@ -30,6 +30,10 @@ tags: [academy, pmo, authoring, tracker, living]
 
 Status is updated on evidence and relevant human approval. No percentage is inferred from the mixture of summary and detailed rows. For individual system and component statuses use the linked tracker, not a second copy here. [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness and Readiness Register]] tracks work remaining before development authorisation.
 
+## Detailed authoring in progress
+
+- [[academy-identity-account-access-detailed-specification-v0.1|Identity, Accounts and Access detailed specification v0.1]] — draft for selected SYS-01/SYS-03 boundaries, with decision trace and candidate acceptance checks. Open questions and subsequent system groups remain.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -38,3 +42,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Registered first-pass system architecture and specification batch without claiming approval or build readiness. |
 | v0.1 | 2026-11-23 | Recorded initial batch approval and added completeness/readiness tracking. |
 | v0.1 | 2026-11-23 | Registered expanded A11 integration draft for Founder review. |
+| v0.1 | 2026-11-23 | Started first detailed system-group specification and selected decision trace. |
