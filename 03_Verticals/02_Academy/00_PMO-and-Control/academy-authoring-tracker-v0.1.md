@@ -88,6 +88,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-fqp-qualification-source-clause-review-v0.1|AG and FDE FQP Qualification Source-Clause Review]] — draft scoped review of nine approved source documents; gaps and follow-up are not source amendments.
 
+**A11 integrated review:** [[academy-a11-integrated-logical-architecture-review-v0.1|Whole-architecture review and Founder options]] is draft; A11 remains unapproved pending an explicit decision.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -134,3 +136,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied RI/MC batch, drafted ST-01–08 proposal and recorded bounded inventory count; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied ST-01–08 and drafted D-407–423 trace; initial gap inventory complete at scoped integration level, wider work remains. |
 | v0.1 | 2026-11-23 | Approved D-407–423 trace and drafted scoped AG/FDE FQP source-clause review; tests and development remain separate. |
+| v0.1 | 2026-11-23 | Linked integrated A11 review; architecture remains draft pending explicit Founder decision. |
