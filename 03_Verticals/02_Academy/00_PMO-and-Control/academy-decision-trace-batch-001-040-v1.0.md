@@ -66,7 +66,7 @@ tags: [academy, pmo, traceability, decisions, locked]
 ## Next batches and status
 
 - This batch has **40 decision rows reviewed for principal direction**, with targeted gaps/partial coverage called out above. It is not proof of full clause-level programme or legal review.
-- D-041 onward and further decisions are **not systematically traced in this register**; see [[academy-decision-trace-batch-041-080-v0.1|next working batch]]. Continue in bounded groups; check later decisions that modify earlier directions. Do not assign an overall completion percentage based on row count alone.
+- D-041 onward and further decisions are **not systematically traced in this register**; see [[academy-decision-trace-batch-041-080-v1.0|next working batch]]. Continue in bounded groups; check later decisions that modify earlier directions. Do not assign an overall completion percentage based on row count alone.
 - Integrate the approved initial GAP requirements through controlled amendments to locked detailed specifications when approved; original decisions stay authoritative in the meantime.
 
 ## Changelog
