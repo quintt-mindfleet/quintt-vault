@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-decision-trace-batch-081-120-v1.0]]", "[[academy-authorization-architecture-v1.2]]", "[[academy-tutor-architecture-v1.2]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.3]]"]
+related: ["[[academy-decision-trace-batch-081-120-v1.0]]", "[[academy-authorization-architecture-v1.2]]", "[[academy-tutor-architecture-v1.2]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.4]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-identity-learning-session-gap-requirements-v1.0.md"
 tags: [academy, identity, learning, requirements, locked]
 ---
