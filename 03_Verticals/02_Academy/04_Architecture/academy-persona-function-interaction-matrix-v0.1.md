@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-320]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-325]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -106,6 +106,10 @@ Different personas may use different models, each assessed and approved for its 
 
 Lumi uses relevant approved Academy content as the primary teaching source; general model knowledge may help explain and create examples within the corpus boundary. If a material conflict appears, acknowledge uncertainty where appropriate and flag it for human review rather than silently rewriting a lesson. Orbi should say when it cannot confirm an Academy policy answer and offer an appropriate human route rather than inventing policy. Where needed for review and correction, record the approved source and version supporting an important response without automatically logging the full conversation. Define important-response criteria and verify source accuracy; never invent citations or treat general model knowledge as an approved source. Publish corrections through the authorised process and assess affected versions and learners.
 
+### Persona tool use
+
+A persona may request only tools approved for its role and current task. Before a tool reads data or acts, independently check the current user, persona, purpose and applicable scope, including privacy and required consent; a model's request is not permission. Personas do not receive passwords or unrestricted database credentials: platform-managed service credentials and least-privilege design remain to be specified. Tools should return only authorised, necessary information; investigate unexpected excess. A persona can propose a new tool or broader permission but cannot grant it to itself; a human-controlled change process applies. Every denied persona request still routes to Masterpod for Founder decision. Tool inventory, credential design, incident handling and enforcement remain open; no tools or controls are implemented here.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -132,3 +136,4 @@ Lumi uses relevant approved Academy content as the primary teaching source; gene
 | v0.1 | 2026-11-23 | Added Founder decisions on persona outages, unavailable permission checks, required trace failures and controlled recovery. |
 | v0.1 | 2026-11-23 | Added model-per-persona, task-minimisation, approved fallback, training and India processing-target decisions. |
 | v0.1 | 2026-11-23 | Added Founder decisions on approved-content priority, conflict and policy uncertainty, source/version provenance and governed corrections. |
+| v0.1 | 2026-11-23 | Added Founder decisions on scoped tool access, independent checks, separate credentials, minimal results and human-controlled changes. |
