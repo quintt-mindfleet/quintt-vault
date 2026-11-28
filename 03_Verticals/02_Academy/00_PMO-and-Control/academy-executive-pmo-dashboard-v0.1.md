@@ -30,7 +30,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|:---:|---|---|
 | Foundations | 🟢 | Founder accepted the foundation gate for A11 after approved corrections. | Maintain controlled authorities and carry-forward constraints. |
 | Systems and components | 🟠 | The 11 [[academy-system-component-tracker-v0.1|system groups]] now have Founder-approved initial designs and system-level specifications; detailed authoring remains. | Validate source trace and complete the [[academy-authoring-completeness-and-readiness-register-v0.1|remaining authoring work]]. |
-| A11 architecture | 🟠 | [[academy-system-and-component-architecture-v0.1|System/component architecture v0.1]] is a draft. | Review and refine; individually reconcile relevant legacy ADRs before finalising conflicting choices. |
+| A11 architecture | 🟠 | [[academy-system-and-component-architecture-v0.1|Expanded system/component architecture v0.1]] is a draft for Founder review. | Review overall boundaries; individually reconcile relevant legacy ADRs before finalising conflicting choices. |
 | Authoring | 🟠 | AG/FDE programme authoring and English scripts Founder-declared complete; system design, specs, data and contracts remain. | Use [[academy-authoring-tracker-v0.1|Authoring Tracker]] and Master Index. |
 | Development | 🔴 | Development is paused and not authorised; no approved sprint or task baseline. | Approve applicable design/readiness evidence and separately authorise build. |
 | Release | 🔴 | Release is not approved; required evidence and prepared audio remain outstanding. | Define and satisfy release gates separately. |
@@ -80,3 +80,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Recorded Founder approval of the eleven starting system groups; individual designs remain unapproved. |
 | v0.1 | 2026-11-23 | Registered first-pass system and specification drafts for all eleven groups; design approvals, detailed completeness and implementation remain open. |
 | v0.1 | 2026-11-23 | Recorded approved initial system batch; full authoring completeness and readiness remain unassessed. |
+| v0.1 | 2026-11-23 | Expanded A11 integration draft for Founder review; no new architecture approval or build readiness claimed. |
