@@ -106,7 +106,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **A11 companion clauses:** [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Three selected identity/corpus dependency amendments]] are draft; no sources amended and no tests run.
 
-**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v0.1|Handoff]] and [[academy-a12-decision-and-adr-registry-v0.1|A12 registry]] are drafted; A11 reconciliation and conditional source changes remain open in parallel.
+**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.0|A12 registry]] are approved at initial scope (D-433); A11 reconciliation and conditional source changes remain open in parallel.
+
+**Next A12 review:** [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|P005–P010 assessment, voice and contract review]] is draft; selected inherited clauses and version relationships remain to reconcile, with no source amended.
 
 ## Changelog
 
@@ -167,3 +169,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |
 | v0.1 | 2026-11-23 | Drafted A11 closure backlog and selected 26-component reference inventory; source validation and gates remain open. |
 | v0.1 | 2026-11-23 | Clarified A12 authoring is separate from build and drafted the initial decision/ADR registry. |
+| v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
