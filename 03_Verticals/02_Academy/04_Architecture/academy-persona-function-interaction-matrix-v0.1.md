@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-355]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-360]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -171,6 +171,8 @@ User withdrawal, incident handling, safe failure and privacy safeguards remain a
 
 Design common persona capabilities such as identity, permission checks, handoffs and traces with future MindFleet reuse in mind, using Academy as the first concrete vertical. Academy programme, learner and assessment rules must remain identifiable from shared capabilities. Academy approval of a persona does not approve its use or data access in another vertical; each use needs separately approved purpose, information scope and permissions. Before a shared capability change is used, assess impacts on each affected persona and vertical and test and approve it. Technical boundaries and deployment are not selected. Repository naming, creation and building remain separate decisions after core authoring; this draft authorises none of them.
 
+Both shared-platform safeguards and applicable Academy rules must be satisfied for an Academy request. If they appear to conflict, block affected access and refer the conflict for human review and controlled reconciliation; do not let the persona select a convenient rule. Establish missing vertical or organisation context before granting access that depends on it. If a shared capability is unavailable, do not bypass safeguards; keep affected protected interactions unavailable and use only an appropriate separately authorised alternative. Shared platform membership does not authorise copying Academy learner data to another vertical; sharing requires its own approved purpose, permissions and privacy safeguards. Every denied persona request continues through Masterpod for Founder decision.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -204,3 +206,4 @@ Design common persona capabilities such as identity, permission checks, handoffs
 | v0.1 | 2026-11-23 | Added Founder-confirmed initial Nex queue, notification, decision recording, execution-check and pause-recommendation directions. |
 | v0.1 | 2026-11-23 | Added Founder decisions on tool specifications, input validation, duplicate handling, change review and truthful outcomes. |
 | v0.1 | 2026-11-23 | Added shared capability, vertical-specific scope, dependent change review and deferred repository directions. |
+| v0.1 | 2026-11-23 | Added Founder decisions on shared/Academy rule composition, conflicts, missing context, unavailable safeguards and cross-vertical data sharing. |
