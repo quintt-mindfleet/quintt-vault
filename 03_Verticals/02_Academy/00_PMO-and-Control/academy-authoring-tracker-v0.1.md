@@ -49,7 +49,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-decision-trace-batch-041-080-v1.0|Decision Trace D-041–080]] and [[academy-onboarding-governance-gap-requirements-v1.0|Onboarding and Governance Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-081-120-v1.0|Decision Trace D-081–120]] and [[academy-identity-learning-session-gap-requirements-v1.0|Identity and Learning Session Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-121-160-v1.0|Decision Trace D-121–160]] and [[academy-assessment-delivery-gap-requirements-v1.0|Assessment and Delivery Gap Requirements]] — initial batch approved; controlled integration remains.
-- [[academy-decision-trace-batch-161-200-v0.1|Decision Trace D-161–200]] and [[academy-faculty-persona-review-gap-requirements-v0.1|Faculty Entry and Persona Review Gap Requirements]] — new drafts for review.
+- [[academy-decision-trace-batch-161-200-v1.0|Decision Trace D-161–200]] and [[academy-faculty-persona-review-gap-requirements-v1.0|Faculty Entry and Persona Review Gap Requirements]] — initial batch approved; controlled integration remains.
+- [[academy-decision-trace-batch-201-240-v0.1|Decision Trace D-201–240]] and [[academy-persona-disclosure-coordination-gap-requirements-v0.1|Persona Disclosure and Coordination Gap Requirements]] — new drafts for review.
 
 ## Changelog
 
@@ -74,3 +75,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded D-041–080 trace/gap approval and drafted next trace and identity/session gap requirements. |
 | v0.1 | 2026-11-23 | Recorded D-081–120 trace/requirements approval and drafted next trace and assessment/delivery gaps. |
 | v0.1 | 2026-11-23 | Recorded D-121–160 trace/requirements approval and drafted next trace and faculty/persona gaps. |
+| v0.1 | 2026-11-23 | Recorded D-161–200 trace/requirements approval and drafted next trace and persona coordination gaps. |
