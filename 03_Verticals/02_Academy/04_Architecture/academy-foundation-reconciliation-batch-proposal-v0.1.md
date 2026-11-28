@@ -26,6 +26,8 @@ tags: [academy, architecture, reconciliation, governance, draft]
 
 > **Draft for review, not an amendment.** The Founder approved the Operating and Persona foundations. This batch identifies a material open product question and proposes targeted updates that could align existing locked sources with later approved directions. It does not modify or supersede any locked source, approve the interaction matrix or charters, establish A10 completion, choose infrastructure or authorise development. Specialist privacy/security/legal review and later operational specifications remain necessary.
 
+**Later Founder decision:** The Founder selected option B: verified full AG completion before FDE learner study. The recommendation and conditional A wording below are the earlier discussion snapshot and are not the selected direction. See [[academy-ag-completion-before-fde-study-amendment-proposal-v0.1|AG-before-FDE amendment impact proposal]] for open edge cases and controlled reconciliation; no locked sources have yet been amended.
+
 ## 1. What is decided, and what is not
 
 | Item | Source evidence | Assessment / follow-up |
@@ -87,3 +89,4 @@ Replace historical statements that still describe bundled-seat accounting and AG
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Prepared a focused reconciliation batch and conditional AG/FDE decision after approval of the two foundations; no locked sources changed. |
+| v0.1 | 2026-11-23 | Added subsequent Founder decision selecting B; preserved the earlier options as a historical discussion snapshot. |
