@@ -16,7 +16,7 @@ related:
   - "[[academy-operating-architecture-v0.1-archived-2026-11-23]]"
   - "[[academy-persona-foundation-architecture-v0.1-archived-2026-11-23]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-foundational-architecture-coverage-audit-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/03_Architecture-Reviews/academy-foundational-architecture-coverage-audit-v0.1.md"
 tags: [academy, pmo, architecture, coverage, reconciliation, draft]
 ---
 

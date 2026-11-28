@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related: ["[[academy-system-and-component-architecture-v0.1]]", "[[academy-system-specification-batch-index-v0.1]]", "[[academy-cross-system-service-contracts-v1.0]]", "[[academy-authoring-completeness-and-readiness-register-v0.1]]", "[[academy-inherited-technical-decision-review-v1.0]]"]
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-a11-integrated-logical-architecture-review-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/03_Architecture-Reviews/academy-a11-integrated-logical-architecture-review-v0.1.md"
 tags: [academy, a11, architecture, integration, review, draft]
 ---
 

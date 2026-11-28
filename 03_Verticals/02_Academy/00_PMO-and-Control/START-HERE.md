@@ -1,0 +1,62 @@
+---
+title: "Academy PMO — Start Here"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-executive-pmo-dashboard-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-pmo-master-index-v0.1]]", "[[academy-development-tracker-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/START-HERE.md"
+tags: [academy, pmo, navigation, draft]
+---
+
+# Academy PMO — Start Here
+
+**Start with the question, not the filename.** This page points to existing sources; it does not replace them or grant access. For the whole Academy, return to the [Academy Start Here](../START-HERE.md).
+
+## What do you want to know?
+
+| Question | Open | Why |
+|---|---|---|
+| Where do things stand? | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual summary of progress, gates and risks. Read its dated snapshot and follow its evidence links. |
+| What needs my review now? | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]] and [[academy-system-and-component-architecture-v0.1|A11 architecture]] | A11 remains a draft: its initial logical map has not yet been approved. |
+| What authoring is left? | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | Track authoring, outstanding gaps and dependencies; do not infer overall completion from a single count. |
+| What was decided? | [[academy-pmo-master-index-v0.1|Master index]] | Authoritative PMO decision record; [[academy-pmo-decision-register-v0.1|decision register]] is its reference mirror. |
+| What about development? | [[academy-development-tracker-v0.1|Development tracker]] | Separate from authoring. Development remains paused and needs separate authority. |
+| Are we ready to test or release? | [[academy-test-and-readiness-gate-plan-v1.0|Test and readiness gate plan]] | Initial structure approved; no gate has passed, no tests are claimed by this page and release needs separate approval. |
+| What needs attention or could block us? | [[academy-pmo-risk-issue-dependency-register-v0.1|Risk, issue and dependency register]] | Initial register; severity and completeness require assessment. |
+| What about faculty qualification? | [[academy-fqp-qualification-source-clause-review-v0.1|AG/FDE FQP review]] | Draft review of nine qualification sources, not an approval or amendment. |
+
+## Folder map
+
+| Folder | Use it for | Main records |
+|---|---|---|
+| `01_Dashboard/` | Executive position and risks. | [[academy-executive-pmo-dashboard-v0.1|Dashboard]]; [[academy-pmo-risk-issue-dependency-register-v0.1|risk register]]. |
+| `02_Authoring/` | Authoring progress, completeness and the scoped initial gap inventory. | [[academy-authoring-tracker-v0.1|Tracker]]; [[academy-authoring-completeness-and-readiness-register-v0.1|completeness]]; [[academy-gap-integration-progress-count-v0.1|75-ID count]]; [[academy-approved-gap-integration-register-v1.0|historical approved integration plan]]. The 75-ID count is not overall readiness. |
+| `03_Architecture-Reviews/` | Integrated A11 and foundational coverage reviews. | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 review]]; [[academy-foundational-architecture-coverage-audit-v0.1|coverage audit]]; [[academy-foundational-architecture-inventory-and-gap-assessment-v1.0|foundation inventory]]. Architecture documents themselves remain in `04_Architecture`. |
+| `04_Decisions-and-Trace/` | Master index, mirrored decision register and 11 evidence batches, D-001–423. | [[academy-pmo-master-index-v0.1|Master index]]; [[academy-pmo-decision-register-v0.1|decision register]]. These traces check selected principal directions, not every source clause. |
+| `05_Development-and-Gates/` | Development tracking and readiness planning. | [[academy-development-tracker-v0.1|Development tracker]]; [[academy-test-and-readiness-gate-plan-v1.0|gate plan]]. |
+| `06_Programme-Reviews/` | Programme source reviews, currently FQP. | [[academy-fqp-qualification-source-clause-review-v0.1|FQP review]]. Programme source documents remain in `12_Programmes`. |
+| `07_PMO-Guides/` | PMO operating instructions and historical workbook. | [[academy-markdown-pmo-operating-model-v0.1|Markdown operating model]]; [[academy-pmo-operating-guide-v0.1|earlier operating guide]]; [[academy-pmo-control-workbook-v0.1.xlsx|workbook]]. The workbook is stale; Markdown is the operational PMO. |
+| `Approved-Proposals/` | Existing approved foundation-entry proposal. | Approval is limited to each proposal's stated scope. |
+| `Archive/` | Existing historical PMO reference. | Historical material, not automatically current authority. |
+
+## Decision-trace batches
+
+Open a batch only when you need the evidence behind a decision; use the master index for the decision record.
+
+[[academy-decision-trace-batch-001-040-v1.0|D-001-040]] · [[academy-decision-trace-batch-041-080-v1.0|D-041-080]] · [[academy-decision-trace-batch-081-120-v1.0|D-081-120]] · [[academy-decision-trace-batch-121-160-v1.0|D-121-160]] · [[academy-decision-trace-batch-161-200-v1.0|D-161-200]] · [[academy-decision-trace-batch-201-240-v1.0|D-201-240]] · [[academy-decision-trace-batch-241-280-v1.0|D-241-280]] · [[academy-decision-trace-batch-281-320-v1.0|D-281-320]] · [[academy-decision-trace-batch-321-360-v1.0|D-321-360]] · [[academy-decision-trace-batch-361-406-v1.0|D-361-406]] · [[academy-decision-trace-batch-407-423-v1.0|D-407-423]]
+
+## Relocation and maintenance notes
+
+The PMO reorganisation moved existing files without changing their approval status. Basename Obsidian links continue to point to the same documents; no duplicate document copies were created. The 14 locked documents were moved **byte-for-byte** to preserve their frozen content. Consequently their embedded `vault_path` metadata still records their old location; the [[academy-pmo-relocation-path-register-v0.1|relocation path register]] lists both locations. The actual folders above are the current paths. Any consumer that relies on embedded paths must use the register until an authorised metadata/versioning resolution; do not silently edit locked sources. Draft and living documents have their `vault_path` updated for the move. The workbook's contents were not recalculated.
+
+Agents maintaining Academy: use the scoped `AGENTS.md` and update this map's links, status and routing when affected. Run the Academy folder-inventory updater and its `--check` after changes; the updater does **not** automatically update this PMO map, semantic status or file-level links. Check those manually. Navigation neither authorises access nor substitutes for the source's actual status.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Added PMO entry point and categorised current documents into requested folders; preserved locked files and disclosed historical path metadata. |

@@ -36,7 +36,7 @@ The existing numbered folders are a **location map, not a claim that all content
 
 | Folder | Intended use / where to start |
 |---|---|
-| `00_PMO-and-Control` | Working status, decisions, reviews, risks and gates; start with the dashboard and trackers above. |
+| `00_PMO-and-Control` | Working status, decisions, reviews, risks and gates; open the [PMO Start Here](00_PMO-and-Control/START-HERE.md) for its folder map and review queue. |
 | `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.4|Product scope and first-release boundary]]. |
 | `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.3|User experience and journeys]]. |
 | `03_Governance-and-Compliance` | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance, ethics, privacy and security requirements]]. |
@@ -61,7 +61,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 29 |
+| `00_PMO-and-Control` | 31 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
@@ -86,10 +86,11 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 2. For a Founder request, apply the Masterpod coordination lens and relevant approved persona charters; consult the actual sources. Do not claim Nex or any specialist actually ran, communicated, reviewed or accessed a system unless that happened. Nex's approved Academy charter does not grant cross-persona privileges or create a live workforce.
 3. Keep Founder-approved rules, human-reserved decisions and source authority distinct from proposals. Independently authorise each persona handoff, tool and data access; no inherited permissions. Route actual denied persona requests as the applicable governance sources require. Never use navigation to bypass privacy, safety or scope checks.
 4. After Academy files or directories change, update the human-curated links, labels and statuses **when affected**, then run `python3 03_Verticals/02_Academy/academy-update-navigation.py` from the repository root; verify with `python3 03_Verticals/02_Academy/academy-update-navigation.py --check`. The script refreshes only the generated folder inventory, not document status or decisions. If it is not run, the inventory may be stale; there is no background watcher or automatic Obsidian update.
-5. No Academy content is moved by this page. Before a consequential reorganisation, inventory affected files, inbound links and metadata, agree the precise scope and impact, preserve locked/history rules, and validate the move. This pilot is a learning baseline for possible later vault redesign, **not approval to change other vault areas**.
+5. The Academy PMO has been categorised into subfolders; see its [Start Here](00_PMO-and-Control/START-HERE.md) and [[academy-pmo-relocation-path-register-v0.1|locked-document relocation register]] for path limitations. Before further consequential reorganisation, inventory affected files, inbound links and metadata, agree the precise scope and impact, preserve locked/history rules, and validate the move. This pilot is a learning baseline for possible later vault redesign, **not approval to change other vault areas**.
 
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created one Academy entry point for Founder navigation and agent routing; folder inventory maintained separately from source authority. |
+| v0.1 | 2026-11-23 | Linked the PMO entry point and documented its controlled folder reorganisation. |

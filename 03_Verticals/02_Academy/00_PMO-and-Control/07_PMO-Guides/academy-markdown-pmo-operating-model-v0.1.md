@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related: ["[[academy-executive-pmo-dashboard-v0.1]]", "[[academy-pmo-master-index-v0.1]]", "[[academy-pmo-operating-guide-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-development-tracker-v0.1]]", "[[academy-system-component-tracker-v0.1]]", "[[academy-pmo-decision-register-v0.1]]", "[[academy-pmo-risk-issue-dependency-register-v0.1]]"]
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-markdown-pmo-operating-model-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/07_PMO-Guides/academy-markdown-pmo-operating-model-v0.1.md"
 tags: [academy, pmo, markdown, governance, draft]
 ---
 
