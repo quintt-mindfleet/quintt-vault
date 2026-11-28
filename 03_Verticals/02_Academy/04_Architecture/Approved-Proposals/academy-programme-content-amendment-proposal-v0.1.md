@@ -13,7 +13,7 @@ related:
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-audio-filename-dictionary-v0.2-superseded-2026-11-23]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"

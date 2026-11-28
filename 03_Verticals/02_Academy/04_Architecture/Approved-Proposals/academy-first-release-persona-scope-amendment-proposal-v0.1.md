@@ -1,7 +1,7 @@
 ---
 title: "Academy — First-Release Persona Scope Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
-  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
@@ -18,17 +18,17 @@ related:
   - "[[academy-persona-function-interaction-matrix-v0.1]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-first-release-persona-scope-amendment-proposal-v0.1.md"
-tags: [academy, personas, first-release, scope, amendment, draft]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-first-release-persona-scope-amendment-proposal-v0.1.md"
+tags: [academy, personas, first-release, scope, amendment, approved]
 ---
 
 # Academy — First-Release Persona Scope Amendment Proposal
 
-> **Draft for Founder review; not yet approved.** The Founder authorised preparation of a controlled proposal, not an amendment of locked documents, approval of a persona matrix, implementation, infrastructure, repository changes, deployment or release. Existing locked authorities remain in force until individually amended. This proposal concerns the first-release product-scope document; related locked architectures must be assessed and amended separately where necessary.
+> **Founder-approved proposal, archived after incorporation into [[academy-product-scope-and-first-release-boundary-v0.2]].** This approval does not approve the persona matrix, amend other locked authorities, or authorise implementation, infrastructure, repository changes, deployment or release. Related locked architectures must be assessed and amended separately where necessary.
 
 ## 1. Why this proposal is needed
 
-The locked [[academy-product-scope-and-first-release-boundary-v0.1|Product Scope v0.1]] includes a paid text Tutor, human support and governance, but does not explicitly include Orbi, Pris or Nex as first-release AI persona capabilities. Its §4.1 says the first two AG and FDE lessons are free, in text and prepared English audio, **without AI tutor access**, and free users can raise a support request. Its §9.4 says paid users may use the Tutor for simpler support and free and paid users can raise an in-Academy support request, with email follow-up where appropriate. The Founder wants a controlled proposal for a distinct, routine AI Support persona, advisory Ethics and Masterpod review coordination, while preserving those free-learning and human-support safeguards.
+The locked [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|Product Scope v0.1]] includes a paid text Tutor, human support and governance, but does not explicitly include Orbi, Pris or Nex as first-release AI persona capabilities. Its §4.1 says the first two AG and FDE lessons are free, in text and prepared English audio, **without AI tutor access**, and free users can raise a support request. Its §9.4 says paid users may use the Tutor for simpler support and free and paid users can raise an in-Academy support request, with email follow-up where appropriate. The Founder wants a controlled proposal for a distinct, routine AI Support persona, advisory Ethics and Masterpod review coordination, while preserving those free-learning and human-support safeguards.
 
 This is a proposed **product-scope change**, not evidence these personas exist or a declaration that the whole MindFleet operating system or future verticals are in release. The first concrete vertical remains Academy. The [[academy-persona-function-interaction-matrix-v0.1|interaction matrix]] is a draft used to inform detailed requirements, not an approved permission grant.
 
@@ -74,7 +74,7 @@ The intended free Support limit, end-to-end queue, human-support capacity, AI pr
 
 | Source | Existing authority and impact | Controlled follow-up |
 |---|---|---|
-| [[academy-product-scope-and-first-release-boundary-v0.1|Product Scope §§2, 3.1, 4.1, 9–10]] | Describes paid Tutor, verified free experience, human support and significant-event audit, but not these named first-release AI Support, Ethics and Nex capabilities. | This proposal requests a controlled product-scope amendment only. Preserve all other clauses and the earlier version; confirm exact replacement/addition text before promotion. |
+| [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|Product Scope §§2, 3.1, 4.1, 9–10]] | Describes paid Tutor, verified free experience, human support and significant-event audit, but not these named first-release AI Support, Ethics and Nex capabilities. | This proposal requests a controlled product-scope amendment only. Preserve all other clauses and the earlier version; confirm exact replacement/addition text before promotion. |
 | [[academy-authorization-architecture-v1.1|Authorization Architecture]] | Default-deny, human roles, B2B separation, sensitive support approval and specific exceptions remain binding. Persona tool and denied-request directions require explicit interaction with these controls. | Conduct a clause-level comparison and propose a separate amendment if needed. Founder review cannot override privacy, consent, applicable legal obligations or execution checks. |
 | [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements]] | Privacy, legal review, support access and incident obligations remain binding; source does not establish an implemented Ethics persona. | Assess persona-specific oversight, notices, trace retention and scope; propose a controlled amendment where needed, with legal/privacy input. |
 | [[academy-tutor-architecture-v1.1|Tutor Architecture]] and [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus Boundary]] | Define Tutor behaviour, governed memory, approved curriculum grounding and knowledge boundaries. | Compare Support/Tutor handoffs, provenance and model boundaries; propose any needed scoped amendment separately. Do not alter approved lessons or scripts. |
@@ -91,10 +91,11 @@ The intended free Support limit, end-to-end queue, human-support capacity, AI pr
 
 ## 5. Decision requested
 
-The Founder may **approve the proposed product-scope amendment**, request changes, or reject it. Approval would authorise incorporation into a new controlled Product Scope version, archival of the previous scope and proposal, and repair of relevant links, but would **not** automatically amend other locked sources or authorise building, deployment or release. Detailed matrix, affected architectures, operational gates, privacy/legal review and tool contracts still require their own review and approval.
+The Founder approved the proposed product-scope amendment; it is incorporated into [[academy-product-scope-and-first-release-boundary-v0.2|Product Scope v0.2]]. Approval does **not** automatically amend other locked sources or authorise building, deployment or release. Detailed matrix, affected architectures, operational gates, privacy/legal review and tool contracts still require their own review and approval.
 
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the controlled first-release scope amendment proposal after Founder authorised preparation; no locked source changed. |
+| v0.1 | 2026-11-23 | Founder approved proposal; incorporated in Product Scope v0.2 and archived without amending other locked authorities. |
