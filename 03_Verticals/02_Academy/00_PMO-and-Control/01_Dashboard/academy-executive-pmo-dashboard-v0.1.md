@@ -57,7 +57,11 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Gate-plan historical wording:** the locked gate plan predates D-425 and says A11 remains in review. A11 initial logical approval is now recorded; G-A remains **not passed** because source trace, persona coordination and other required coverage remain incomplete. The locked plan is not silently amended.
 
-**Current authoring review:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v0.1|FQP pathway proposal]] and [[academy-persona-workforce-coordination-detailed-specification-v0.1|updated persona coordination draft]] are pending Founder review; their candidate checks are unexecuted. Neither changes readiness or authorises development.
+**Recent authoring approval:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] applied in Assessment v1.8, and [[academy-persona-workforce-coordination-detailed-specification-v1.0|initial persona coordination specification]] approved (D-427). Candidate checks are unexecuted; neither changes readiness or authorises development.
+
+**Historical wording:** locked A11 v1.0 and the initial gate plan predate D-427 and refer to persona coordination as a draft; Persona Coordination v1.0 is now initially approved. The earlier locked sources remain unchanged and this does not pass any gate.
+
+**Next review:** [[academy-fqp-persona-cross-system-boundary-review-v0.1|FQP and persona cross-system boundary review]] is draft, with eight proposed findings and unexecuted checks.
 
 ## Decisions, risks and controls
 
@@ -126,3 +130,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Approved later-decision trace and drafted scoped FQP source-clause review; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |
 | v0.1 | 2026-11-23 | Added coordinated FQP and persona draft review queue; overall readiness unchanged. |
+| v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
