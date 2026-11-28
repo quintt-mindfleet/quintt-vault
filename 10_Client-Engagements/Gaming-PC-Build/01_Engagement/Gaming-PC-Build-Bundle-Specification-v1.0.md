@@ -2,7 +2,7 @@
 title: Gaming PC Build — Client Quotation Specification
 type: vertical-kb
 status: draft
-version: v1.0
+version: v1.1
 last_updated: 2026-11-28
 owner: Anand Ganesan (Founder & MD)
 classification: Internal
@@ -19,10 +19,13 @@ tags: [client-engagement, gaming-pc, quotation, bundle, streaming, procurement]
 
 # Gaming PC Build — Client Quotation Specification
 
-> Records the content of the client-facing quotation issued as
-> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.0.html` (Ref `QTN-GPC-2026-11`, 28 Nov 2026).
-> The HTML is a generated, client-consumable artifact and is git-ignored per the repository's
-> binary-artifact rule; this document is the vault-native record.
+> Records the content of the client-facing pack issued as
+> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.0.pdf` — seven A4 pages, branded with the
+> official Quintuple mark, Ref `QTN-GPC-2026-11`, 28 Nov 2026 — together with the interactive
+> configurator `03_Client-Facing/Gaming-PC-Build-Configurator-v1.0.html`.
+> Both are generated, client-consumable artifacts, git-ignored per the repository's
+> binary-artifact rule; this document is the vault-native record. Hosting and share links are
+> recorded in §9.
 >
 > **Relationship to prior work:** this document extends
 > [[Gaming-PC-Build-Quotation-Options-v1.0]] (the pricing-basis and market analysis) with a
@@ -138,8 +141,64 @@ is sent. No margin has been added — the quotes are cost-plus-assembly.
 6. Decide whether the Model 01 entry price is presented as ₹2,03,290 (complete) or held at
    ₹1,97,300 by dropping the controller.
 
+## §9 — Client-facing deliverables (v1.1)
+
+Two artifacts, one message. The PDF is the document the client reads and keeps; the configurator
+is the thing they play with when they want to change something.
+
+| Artifact | Path (local, git-ignored) | Size | What it is |
+|---|---|---|---|
+| Quotation PDF | `03_Client-Facing/Gaming-PC-Build-Quotation-v1.0.pdf` | 7 pp, 413 KB | Branded A4 document — cover, method, three model pages, customisation page, terms + FAQ |
+| Configurator | `03_Client-Facing/Gaming-PC-Build-Configurator-v1.0.html` | 193 KB | Self-contained HTML/JS form: pick model, package and add-ons, watch the price recalculate |
+
+The earlier `Gaming-PC-Build-Quotation-v1.0.html` is superseded by the PDF and is retained only as
+the build input; do not send it.
+
+### 9.1 — Brand assets
+
+Source of truth is `03_Client-Facing/assets/quintuple-logo.png` (2000 × 2000 RGBA) — the official
+knot mark with the rainbow-gradient wordmark. Derivatives cut for the documents:
+
+| Derivative | Size | Used for |
+|---|---|---|
+| `logo-lockup.png` | 1244 × 1410 | PDF cover and signature block |
+| `logo-mark.png` | 1244 × 1027 | PDF page headers and footer rule |
+| `logo-wordmark.png` / `brand-gradient.png` | full width | Rules and the closing rainbow bar |
+| `logo-lockup-web.png` / `logo-mark-web.png` | 459 × 520 / 140 × 116 | Base64-embedded in the configurator |
+
+**The logo must sit on light backgrounds.** The purple half of the wordmark disappears on dark
+ground; every placement in both artifacts is on white or the `#F6F3FC` tint.
+
+### 9.2 — Hosting (Google Drive)
+
+Both files live in a public, view-only Drive folder so links can be forwarded to the client:
+
+- Folder: https://drive.google.com/drive/folders/1riKU36kJYxpCWPA2fCXmwo9_BCO80TwR
+- PDF: https://drive.google.com/file/d/1vGCDstGSCcWVhptAxgB8UdtHhE7SYlbo/view
+- Configurator: https://drive.google.com/file/d/1tI665on-sYJiskfsGL6oSM0BmeZqFnO3/view
+
+Drive previews the PDF in-browser, but it **will not run the configurator** — Drive serves HTML as
+a download. To give the client a clickable form, host the single file on any static host (Netlify
+Drop is the fastest: drag the file onto `app.netlify.com/drop`, get an HTTPS URL in seconds; the
+file is fully self-contained — no external requests, no build step, works offline). Until then,
+send the PDF and open the configurator yourself while talking to the client.
+
+### 9.3 — Configurator behaviour
+
+- Three model cards (02 carries a "Recommended" pill) × two packages (A system unit / B complete setup).
+- Twelve add-ons, **gated by configuration** — memory and display upgrades only appear where they
+  are physically valid (e.g. the 16 → 32 GB step only on 01·B); switching model or package prunes
+  selections that no longer apply rather than silently carrying them.
+- Sticky summary: line items, running total, client name field, and three actions — WhatsApp
+  (pre-filled message), copy plain-text quote to clipboard, and print-to-PDF with browser chrome
+  hidden by print CSS.
+- Pricing is verified against the PDF by executing the page's own JavaScript against the six
+  headline totals: 01·A ₹1,98,800 · 01·B ₹2,03,290 · 02·A ₹3,46,800 · 02·B ₹3,95,439 ·
+  03·A ₹4,37,800 · 03·B ₹4,96,889.
+
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-28 | Initial record: six bundles, aesthetic specification, streaming bundle, add-ons, draft commercial terms, risks and open decisions. |
+| v1.1 | 2026-11-28 | Official logo adopted; PDF quotation (7 pp, branded) replaces the HTML; interactive configurator added; Drive hosting and share links recorded in §9. |
