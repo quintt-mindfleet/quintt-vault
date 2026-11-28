@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-340]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-345]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -151,6 +151,20 @@ Founder-confirmed directions for later design, not live grants or implemented to
 
 Pris remains advisory. Independent controls decide and enforce permissions, and every denied persona request goes to Masterpod for Founder decision.
 
+### Initial Nex tool directions
+
+Founder-confirmed directions for later design, not live grants or implemented tools. Nex does not replace Founder judgment or bypass independent access controls.
+
+| Candidate tool / purpose | Direction and limits |
+|---|---|
+| Denied-request preparation | Prepare a minimised review item for every denied persona request, including reason and context needed; do not discard requests considered unimportant. Preserve individual events and approved retry grouping. |
+| Urgent notification | Flag urgent or learner-affecting items via an approved method without unnecessary private information. Channel, urgency criteria and delivery capacity remain open. |
+| Founder decision record | An authorised tool records the Founder's approval, rejection or request for more information against the specific request. Nex's recommendation is not the Founder's decision. |
+| Approved-request handling | A separately authorised platform process rechecks current permissions, context and applicable consent before any action. Approval is request-specific, not a standing grant. |
+| Pause recommendation | Alert the Founder and recommend a pause. Only the Founder or separately authorised named people may activate it; restart requires Founder approval. |
+
+User withdrawal, incident handling, safe failure and privacy safeguards remain applicable. No notification channel, kill switch or decision-recording tool is implemented here.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -181,3 +195,4 @@ Pris remains advisory. Independent controls decide and enforce permissions, and 
 | v0.1 | 2026-11-23 | Added Founder decisions on initial Orbi tool directions and failure handling. |
 | v0.1 | 2026-11-23 | Added Founder-confirmed initial Lumi content, progress, activity, practice and handoff tool directions. |
 | v0.1 | 2026-11-23 | Added Founder-confirmed initial Pris policy, scoped material, trace, concern and change-proposal tool directions. |
+| v0.1 | 2026-11-23 | Added Founder-confirmed initial Nex queue, notification, decision recording, execution-check and pause-recommendation directions. |
