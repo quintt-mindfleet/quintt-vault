@@ -9,14 +9,14 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, cfopod, ctopod, legalpod, ethicspod, pmopod]
-related: ["[[academy-sys-10-payments-communications-architecture-v1.0]]", "[[academy-authorization-architecture-v1.2]]", "[[academy-identity-account-access-detailed-specification-v1.2]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.1]]", "[[academy-pmo-master-index-v0.1]]"]
+related: ["[[academy-sys-10-payments-communications-architecture-v1.0]]", "[[academy-authorization-architecture-v1.2]]", "[[academy-identity-account-access-detailed-specification-v1.3]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.1]]", "[[academy-pmo-master-index-v0.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-payments-communications-detailed-specification-v1.1.md"
 tags: [academy, specification, payments, communications, locked]
 ---
 
 # Academy — Payments and Communications Detailed Specification
 
-> **Founder-approved initial specification, not build-ready.** Covers SYS-10/CMP-22–23 and its boundaries with identity, organisation and entitlement. [[academy-authorization-architecture-v1.2|Authorization]], [[academy-sys-10-payments-communications-architecture-v1.0|SYS-10 architecture]], [[academy-identity-account-access-detailed-specification-v1.2|Identity specification]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.1|Organisation/entitlement specification]] govern if this specification conflicts. Selected decision trace is not exhaustive. Proposed states and tests do not constitute implemented services, approved financial terms or authority to transact.
+> **Founder-approved initial specification, not build-ready.** Covers SYS-10/CMP-22–23 and its boundaries with identity, organisation and entitlement. [[academy-authorization-architecture-v1.2|Authorization]], [[academy-sys-10-payments-communications-architecture-v1.0|SYS-10 architecture]], [[academy-identity-account-access-detailed-specification-v1.3|Identity specification]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.1|Organisation/entitlement specification]] govern if this specification conflicts. Selected decision trace is not exhaustive. Proposed states and tests do not constitute implemented services, approved financial terms or authority to transact.
 
 ## 1. Requirements and selected decision trace
 
