@@ -36,6 +36,8 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 | COMPLETE-13 | Test, development-readiness and release gates | [[academy-development-tracker-v0.1|Development Tracker]] | [[academy-test-and-readiness-gate-plan-v1.0|Approved initial test and readiness structure]] groups gate criteria and cases; define fixtures, expected/actual evidence, human review, capacity and explicit gate acceptance. Synthetic/mock data preferred; real data separate authority. | Initial gate structure approved; no gate passed or tests run. |
 | COMPLETE-14 | Storyboard, epics, stories, tasks and sprint readiness | Development Tracker | After specifications and architecture, create traceable user journeys and, if needed, visual storyboards, acceptance criteria, epics and tasks/subtasks; estimate and assign only with real capacity and approval. | Planning structure only. |
 
+**Integrated A11 review:** [[academy-a11-integrated-logical-architecture-review-v0.1|Whole-architecture review]] is draft and recommends conditional initial logical acceptance, not full source coverage or build readiness. A11 remains draft until explicitly approved.
+
 ## Operating rule
 
 For each work item, link the source, identify the accountable human and status, list actual outstanding decisions, and capture evidence and explicit approval. Review relevant programme/script material without silently modifying it. A Founder-approved document is a source of requirements, not an implementation result. Start development only after the applicable authoring/readiness gate is defined and accepted and the Founder separately authorises the action.
@@ -84,3 +86,4 @@ For each work item, link the source, identify the accountable human and status, 
 | v0.1 | 2026-11-23 | Applied RI/MC batch; drafted ST group and scoped count. Wider clause trace and readiness remain incomplete. |
 | v0.1 | 2026-11-23 | Applied ST-01–08 and drafted D-407–423 trace; full programme and architecture clause trace and readiness remain incomplete. |
 | v0.1 | 2026-11-23 | Approved D-407–423 trace; drafted scoped FQP source-clause review. Full trace and readiness remain incomplete. |
+| v0.1 | 2026-11-23 | Linked integrated A11 review; architecture remains draft pending explicit Founder decision. |
