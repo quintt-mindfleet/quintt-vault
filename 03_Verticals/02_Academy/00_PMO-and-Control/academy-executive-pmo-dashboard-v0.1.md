@@ -114,3 +114,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Applied AD-01–04 and drafted AD-05–07 proposal; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Applied AD-05–07 and drafted FP-01–02 proposal; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Applied FP-01–02 and drafted FP-03–05 proposal; no tests run or development authorised. |
+| v0.1 | 2026-11-23 | Applied FP-03–05 and drafted PD-01–05 proposal; no tests run or development authorised. |

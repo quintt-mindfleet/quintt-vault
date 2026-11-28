@@ -39,7 +39,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-content-learning-delivery-detailed-specification-v1.2|Content and Learning Delivery v1.2]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.2|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.7|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.4|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.3|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.7|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.5|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
@@ -76,7 +76,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-faculty-qualification-pending-review-controlled-amendment-proposal-v1.0|Faculty Qualification and Pending Verification Amendment]] — approved and applied to assessment v1.7; candidate checks unexecuted.
 
-- [[academy-persona-review-cost-denial-controlled-amendment-proposal-v0.1|Persona Review, Cost and Denial Amendment Proposal]] — draft for specific review.
+- [[academy-persona-review-cost-denial-controlled-amendment-proposal-v1.0|Persona Review, Cost and Denial Amendment]] — approved and applied to AI teaching v1.3 and support v1.5; candidate checks unexecuted.
+
+- [[academy-persona-disclosure-handoff-continuity-controlled-amendment-proposal-v0.1|Persona Disclosure, Handoff and Continuity Amendment Proposal]] — draft for specific review.
 
 ## Changelog
 
@@ -119,3 +121,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied AD-01–04 and drafted AD-05–07 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied AD-05–07 and drafted FP-01–02 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied FP-01–02 and drafted FP-03–05 proposal; tests and development remain separate. |
+| v0.1 | 2026-11-23 | Applied FP-03–05 and drafted PD-01–05 proposal; tests and development remain separate. |

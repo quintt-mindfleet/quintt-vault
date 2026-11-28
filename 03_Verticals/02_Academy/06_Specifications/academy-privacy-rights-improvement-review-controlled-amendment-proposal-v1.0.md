@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-onboarding-governance-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.4]]", "[[academy-identity-account-access-detailed-specification-v1.5]]", "[[academy-ai-teaching-knowledge-detailed-specification-v1.2]]"]
+related: ["[[academy-onboarding-governance-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.5]]", "[[academy-identity-account-access-detailed-specification-v1.5]]", "[[academy-ai-teaching-knowledge-detailed-specification-v1.3]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-privacy-rights-improvement-review-controlled-amendment-proposal-v1.0.md"
 tags: [academy, privacy, governance, controlled-amendment, locked]
 ---
@@ -23,7 +23,7 @@ tags: [academy, privacy, governance, controlled-amendment, locked]
 
 | Source and existing coverage | Proposed clarification |
 |---|---|
-| **D-076, OG-11**; [[academy-support-governance-trace-safety-detailed-specification-v1.2-archived-2026-11-23|Support v1.2]] SG-17 requires category-level documentation; [[academy-ai-teaching-knowledge-detailed-specification-v1.2|AI Teaching v1.2]] TK-12 prohibits unapproved provider training. | SG-19 adds improvement-use disclosure, minimisation and review, while explicitly preserving the separate training decision and qualified reviews. No new data use is approved. |
+| **D-076, OG-11**; [[academy-support-governance-trace-safety-detailed-specification-v1.2-archived-2026-11-23|Support v1.2]] SG-17 requires category-level documentation; [[academy-ai-teaching-knowledge-detailed-specification-v1.3|AI Teaching v1.3]] TK-12 prohibits unapproved provider training. | SG-19 adds improvement-use disclosure, minimisation and review, while explicitly preserving the separate training decision and qualified reviews. No new data use is approved. |
 | **D-077, OG-12**; [[academy-identity-account-access-detailed-specification-v1.2-archived-2026-11-23|Identity v1.2]] IA-18 routes correction/deletion for verified review. | IA-22 adds clear notice and access requests without assuming universal rights, timelines, immediate deletion or weakening account isolation. |
 | **D-078, OG-13**; [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance Requirements]] §2 already requires change-triggered and periodic control review. | SG-20 brings that direction to the detailed specification; frequency, owner and evidence remain to be specified, and a document is not evidence of review. |
 
