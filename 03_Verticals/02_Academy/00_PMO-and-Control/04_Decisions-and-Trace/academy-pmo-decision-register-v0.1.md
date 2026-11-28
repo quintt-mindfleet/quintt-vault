@@ -443,6 +443,7 @@ tags: [academy, pmo, decisions, living]
 | D-423 | Decision | Founder approved the bounded shared persona governance amendment proposed in PR #603 and directed continued authoring. | [[academy-shared-persona-governance-controlled-amendment-proposal-v1.0|Approved proposal]] applied ST-01–08 to [[academy-support-governance-trace-safety-detailed-specification-v1.8|support v1.8]] and [[academy-identity-account-access-detailed-specification-v1.7|identity v1.7]]; prior versions preserved. The [[academy-gap-integration-progress-count-v0.1|75-ID inventory]] is integrated or crosswalked, not proof of overall readiness; tests, development and release remain separate. |
 | D-424 | Decision | Founder approved the initial D-407–423 decision trace presented in PR #604 and directed continued authoring. | [[academy-decision-trace-batch-407-423-v1.0|Approved trace]] records principal directions and approval scopes only; full programme/architecture clause audit, candidate test execution, development and release remain separate. |
 | D-425 | Decision | Founder approved the Academy PMO organisation and navigation, and approved A11 as the initial logical architecture with the conditions in the integrated review. | [[academy-system-and-component-architecture-v1.0|A11 v1.0]] is approved at logical-map scope only; source trace, inherited ADR reconciliation, detailed design, operational evidence and separate development/release authority remain open. Other draft reviews are not approved by this decision. |
+| D-426 | Decision | Founder approved the Academy PMO decision-and-trace subject navigation and folder organisation presented in PR #611. | [[academy-decision-topic-map-v0.1|Topic map]] is a navigation aid with provisional keyword matches, not approval of each classification, a source amendment, a full decision audit or development/release authority. |
 
 ## Changelog
 
@@ -450,3 +451,4 @@ tags: [academy, pmo, decisions, living]
 |---|---|---|
 | v0.1 | 2026-11-23 | Mirrored the existing D-series decision rows for single-file Markdown reference; Master Index remains authoritative. |
 | v0.1 | 2026-11-23 | Recorded D-425 approving PMO organisation and conditional initial A11 logical architecture; follow-on work and authorisations remain open. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of decision and trace navigation organisation (D-426); keyword categories remain provisional navigation aids. |

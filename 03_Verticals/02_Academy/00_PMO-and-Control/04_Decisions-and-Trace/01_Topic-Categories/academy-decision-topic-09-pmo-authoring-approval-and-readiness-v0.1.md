@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 264; indexed master decisions D-001–425. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 265; indexed master decisions D-001–426. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -321,6 +321,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 - **D-424** — Founder approved the initial D-407–423 decision trace presented in PR #604 and directed continued authoring.
 - **D-425** — Founder approved the Academy PMO organisation and navigation, and approved A11 as the initial logical…
+- **D-426** — Founder approved the Academy PMO decision-and-trace subject navigation and folder organisation presented in PR…
 
 
 <!-- DECISION-IDS:END -->
