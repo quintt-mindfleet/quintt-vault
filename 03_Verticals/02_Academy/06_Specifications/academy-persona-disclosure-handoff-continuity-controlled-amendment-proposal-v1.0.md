@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-persona-disclosure-coordination-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.7]]", "[[academy-identity-account-access-detailed-specification-v1.6]]", "[[academy-persona-foundation-architecture-v1.0]]"]
+related: ["[[academy-persona-disclosure-coordination-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.8]]", "[[academy-identity-account-access-detailed-specification-v1.7]]", "[[academy-persona-foundation-architecture-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-persona-disclosure-handoff-continuity-controlled-amendment-proposal-v1.0.md"
 tags: [academy, persona, disclosure, handoff, controlled-amendment, locked]
 ---
