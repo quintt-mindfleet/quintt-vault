@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 271; indexed master decisions D-001–432. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 272; indexed master decisions D-001–433. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -328,6 +328,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-430** — Founder approved the selected inherited technical clause reconciliation review presented in PR #616 and…
 - **D-431** — Founder approved the provenance and resolution batch in PR #617 and the identity/corpus proposal in PR #618,…
 - **D-432** — Founder clarified that the current goal is authoring only: complete the A11 work needed to move to A12, not…
+- **D-433** — Founder approved the A11-to-A12 authoring handoff and initial A12 decision/ADR registry presented in PR #621…
 
 
 <!-- DECISION-IDS:END -->

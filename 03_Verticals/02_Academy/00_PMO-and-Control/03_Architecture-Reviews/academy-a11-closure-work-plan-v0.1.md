@@ -20,7 +20,7 @@ tags: [academy, a11, architecture, closure, pmo, draft]
 
 Recommend closing **A11 logical architecture authoring** only after an evidence-backed final integrated review confirms its agreed source coverage, component and journey boundaries, and each relevant inherited conflict is resolved or explicitly controlled. Record any consciously deferred design decision with the responsible authority, reason, safe interim constraint and the point before which it must be resolved. An unresolved authority conflict cannot be declared closed just by adding it to a register. Submit the resulting closure recommendation for the Founder's decision.
 
-**A12 entry is an authoring handoff, not a build gate.** The Founder clarified this in D-432. A12 is the decision and ADR registry in the PMO master inventory. A12 registry drafting may proceed while bounded A11 follow-ups and legacy authority checks remain visible; do not imply that starting A12 closes A11 or settles conflicts. Operational evidence is not a prerequisite to drafting A12. See [[academy-a11-to-a12-authoring-handoff-v0.1|the handoff]].
+**A12 entry is an authoring handoff, not a build gate.** The Founder clarified this in D-432. A12 is the decision and ADR registry in the PMO master inventory. A12 registry drafting may proceed while bounded A11 follow-ups and legacy authority checks remain visible; do not imply that starting A12 closes A11 or settles conflicts. Operational evidence is not a prerequisite to drafting A12. See [[academy-a11-to-a12-authoring-handoff-v1.0|the handoff]].
 
 This is separate from **development readiness and release**: schema, actual policy enforcement, provider/location/privacy assessments, human capacity, audio rights, security and recovery tests, live resources and launch approval require their own work and evidence. Closing logical authoring must never be represented as passing those gates.
 
@@ -44,7 +44,7 @@ This is separate from **development readiness and release**: schema, actual poli
 1. **Do now without external access:** complete source/component trace, exact dependency analysis, journey/exception tables and proposed changes using existing authorised vault sources; batch related items and preserve locked versions. The new component inventory is a starting point, not a substitute for manual source verification.
 2. **At an authority boundary:** obtain required co-authoring or accountable-human clarification for inherited source changes and report the specific blocker. Conditional approval is not proof that a third party participated. Prepare exact companion changes for affected source clauses, then secure applicable approvals before applying them.
 3. **Before architecture closure:** perform the integrated review and present a specific recommendation and outstanding decisions. If a genuinely safe deferral is proposed, explain its scope and downstream gate; never conceal an unresolved contradiction.
-4. **A12 authoring handoff:** draft the decision/ADR registry using existing evidence, recording unresolved clauses and restrictions without forcing an implementation decision. A11 closure remains a distinct evidence-based review. Operational evidence and release are later, separately authorised work.
+4. **A12 authoring handoff:** continue the approved initial decision/ADR registry using existing evidence, recording unresolved clauses and restrictions without forcing an implementation decision. A11 closure remains a distinct evidence-based review. Operational evidence and release are later, separately authorised work.
 
 No progress percentage, dates, staffing commitments or operational claims are inferred from this list. The PMO remains the place to track work; the vault is not proof that systems or teams are running.
 
@@ -54,3 +54,4 @@ No progress percentage, dates, staffing commitments or operational claims are in
 |---|---|---|
 | v0.1 | 2026-11-23 | Created explicit A11 logical-authoring closure backlog and separated external authority and operational gates. |
 | v0.1 | 2026-11-23 | Clarified D-432: A12 entry is authoring, can be drafted with controlled carry-forwards and is not a build-readiness gate. |
+| v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
