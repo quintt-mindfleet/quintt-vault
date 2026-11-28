@@ -37,9 +37,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-organisation-programme-entitlement-detailed-specification-v1.3|Organisation, Programme and Entitlement v1.3]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-content-learning-delivery-detailed-specification-v1.1|Content and Learning Delivery v1.1]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
+- [[academy-content-learning-delivery-detailed-specification-v1.2|Content and Learning Delivery v1.2]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.2|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.5|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.4|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.2|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.6|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.4|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
@@ -72,7 +72,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-entry-feedback-certificate-verification-controlled-amendment-proposal-v1.0|Entry, Feedback and Certificate Verification Amendment]] — approved and applied to organisation v1.3 and assessment v1.5; candidate checks unexecuted.
 
-- [[academy-progress-activity-fqp-verification-controlled-amendment-proposal-v0.1|Progress, Activity Labels and FQP Verification Amendment Proposal]] — draft for specific review.
+- [[academy-progress-activity-fqp-verification-controlled-amendment-proposal-v1.0|Progress, Activity Labels and FQP Verification Amendment]] — approved and applied to content v1.2 and assessment v1.6; candidate checks unexecuted.
+
+- [[academy-faculty-qualification-pending-review-controlled-amendment-proposal-v0.1|Faculty Qualification and Pending Verification Amendment Proposal]] — draft for specific review.
 
 ## Changelog
 
@@ -113,3 +115,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied IG-01–03 and drafted IG-05–09 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied IG-05–09 and drafted AD-01–04 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied AD-01–04 and drafted AD-05–07 proposal; tests and development remain separate. |
+| v0.1 | 2026-11-23 | Applied AD-05–07 and drafted FP-01–02 proposal; tests and development remain separate. |
