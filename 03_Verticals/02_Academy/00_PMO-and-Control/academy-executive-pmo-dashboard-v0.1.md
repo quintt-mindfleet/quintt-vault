@@ -108,3 +108,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Applied OG-01–06 and drafted OG-07–10 amendment; no tests executed or development authorised. |
 | v0.1 | 2026-11-23 | Applied OG-07–10 and drafted OG-11–13 proposal; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Applied OG-11–13 and drafted OG-15 proposal; no tests run or development authorised. |
+| v0.1 | 2026-11-23 | Applied OG-15 and drafted IG-01–03 proposal; no tests run or development authorised. |

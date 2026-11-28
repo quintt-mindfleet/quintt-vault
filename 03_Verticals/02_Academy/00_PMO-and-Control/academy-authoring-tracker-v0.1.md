@@ -39,7 +39,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-content-learning-delivery-detailed-specification-v1.1|Content and Learning Delivery v1.1]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.1|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.3|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.3|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.1|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.4|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.4|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
@@ -64,7 +64,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-privacy-rights-improvement-review-controlled-amendment-proposal-v1.0|Privacy Rights, Improvement and Review Amendment]] — approved and applied to support v1.3 and identity v1.3; checks unexecuted.
 
-- [[academy-fairness-assignment-concerns-controlled-amendment-proposal-v0.1|Fairness and Assignment Concerns Amendment Proposal]] — draft for specific review; OG-14 crosswalked to existing OE-14/T14.
+- [[academy-fairness-assignment-concerns-controlled-amendment-proposal-v1.0|Fairness and Assignment Concerns Amendment]] — approved and applied to support and assessment v1.4; OG-14 crosswalked to existing OE-14/T14.
+
+- [[academy-organisation-email-administration-export-controlled-amendment-proposal-v0.1|Organisation Email, Administration and Export Amendment Proposal]] — draft for specific review; IG-04 crosswalked to OE-16/T16.
 
 ## Changelog
 
@@ -101,3 +103,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied OG-01–06 and drafted OG-07–10 governance/privacy/verification proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied OG-07–10 and drafted OG-11–13 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied OG-11–13 and drafted OG-15 fairness/assignment proposal with OG-14 existing-coverage review; tests and development remain separate. |
+| v0.1 | 2026-11-23 | Applied OG-15 and drafted IG-01–03 proposal; IG-04 existing coverage noted; tests and development remain separate. |
