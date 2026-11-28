@@ -14,7 +14,7 @@ related:
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-mindfleet-persona-foundation-brief-v0.1-archived-2026-11-23]]"
   - "[[academy-pmo-master-index-v0.1]]"

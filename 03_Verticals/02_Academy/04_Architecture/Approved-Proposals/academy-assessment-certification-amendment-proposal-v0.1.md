@@ -13,7 +13,7 @@ related:
   - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[ag-assessment-complete-content-proposal-v0.1]]"
   - "[[ag-formal-assessment-combined-review-v0.1-superseded-2026-11-23]]"

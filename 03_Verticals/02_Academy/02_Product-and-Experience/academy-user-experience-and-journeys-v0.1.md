@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, ethicspod, pmopod]
 related:
   - "[[academy-product-definition-and-vision-v0.2]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.2]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
@@ -22,7 +22,7 @@ tags: [academy, user-experience, journeys, onboarding, approved]
 
 # Quintuple Academy — User Experience and Journeys
 
-> **Founder-approved and locked.** This document consolidates experience directions; it is not a screen design, completed specification, implementation, legal opinion or release approval. The [[academy-product-scope-and-first-release-boundary-v0.1|approved scope]] and locked architecture and programme authorities remain in force. Open matters are not decided by examples in this document.
+> **Founder-approved and locked.** This document consolidates experience directions; it is not a screen design, completed specification, implementation, legal opinion or release approval. The [[academy-product-scope-and-first-release-boundary-v0.2|approved scope]] and locked architecture and programme authorities remain in force. Open matters are not decided by examples in this document.
 
 ## 1. Experience principles and boundaries
 
@@ -102,7 +102,7 @@ Users can submit support requests in Academy and see their request status, with 
 
 A faculty candidate sees distinct stages: application, eligibility review, applicable prerequisites, FQP progress and qualification. Quintuple reviews candidates and any claimed discount before self-funded payment. AG FQP study requires completion of the full AG programme including formal requirements; provisional acceptance may permit bundle purchase beforehand. The earlier locked AG FQP proposal has different study timing: controlled reconciliation remains required. Experienced technical FDE FQP applicants may enter through the application and fictional practical pre-check without completing FDE.
 
-An authorised organisation representative can nominate experienced staff and see allowance and high-level nomination/pathway status within approved privacy boundaries. Complimentary access follows Quintuple acceptance for the relevant pathway. Nomination, access, qualification and subsequent assignment are separate; an organisation cannot appoint a Quintuple assessor. The approved allowance and thresholds are in [[academy-product-scope-and-first-release-boundary-v0.1|the scope]].
+An authorised organisation representative can nominate experienced staff and see allowance and high-level nomination/pathway status within approved privacy boundaries. Complimentary access follows Quintuple acceptance for the relevant pathway. Nomination, access, qualification and subsequent assignment are separate; an organisation cannot appoint a Quintuple assessor. The approved allowance and thresholds are in [[academy-product-scope-and-first-release-boundary-v0.2|the scope]].
 
 ### 6.3 Assigned faculty and assessors
 

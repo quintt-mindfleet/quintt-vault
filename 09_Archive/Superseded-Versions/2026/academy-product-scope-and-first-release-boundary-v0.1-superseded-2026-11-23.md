@@ -1,7 +1,8 @@
 ---
 title: "Quintuple Academy — Product Scope, First-Release Boundary and Glossary"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-product-scope-and-first-release-boundary-v0.2]]"
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,11 +18,13 @@ related:
   - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Vision-and-Scope/academy-product-scope-and-first-release-boundary-v0.1.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23.md"
 tags: [academy, product-scope, first-release, glossary, approved]
 ---
 
 # Quintuple Academy — Product Scope, First-Release Boundary and Glossary
+
+> **Superseded historical version:** see [[academy-product-scope-and-first-release-boundary-v0.2]]. Preserved for historical reference.
 
 > **Founder-approved and locked.** This consolidates decisions made in product-scope discussions and distinguishes intended first-release capabilities from open details. It does not certify implementation, approve pricing, amend locked architecture or programme content, or authorise development, database operations, deployment or learner release. Detailed requirements, design, acceptance criteria and release gates remain to be authored and approved.
 

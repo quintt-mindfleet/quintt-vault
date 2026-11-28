@@ -11,7 +11,7 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
   - "[[academy-product-definition-and-vision-v0.2]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
@@ -89,7 +89,7 @@ External governance and compliance guardrails are intended to limit and supervis
 ## 5. Reconciliation and next work
 
 - Finish reviewing the existing locked [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23|corpus boundary contract]] and related legacy decisions before assuming their supersession or selecting new architectures. It describes an older retrieval setup and remains locked despite relocation; its protections must not be silently removed. The [[academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1|controlled corpus amendment proposal]] reflects the subsequent clarified Academy-grounded, broadly capable Tutor direction and awaits Founder review.
-- Assess whether the Founder's Tutor/Support/Ethics and platform-foundation direction requires a controlled revision of [[academy-product-scope-and-first-release-boundary-v0.1|first-release scope]], [[academy-product-definition-and-vision-v0.2|vision]], or other locked sources. Approval of this brief or its publication alone would not amend those sources.
+- Assess whether the Founder's Tutor/Support/Ethics and platform-foundation direction requires a controlled revision of [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|first-release scope]], [[academy-product-definition-and-vision-v0.2|vision]], or other locked sources. Approval of this brief or its publication alone would not amend those sources.
 - Define each current-scope persona's purpose, authorised users, governed knowledge and operational data, actions, escalation, safeguards, supervision and measurable release evidence. Persona authoring in the vault is planned alongside Academy readiness; the wider vault redesign is a post-Academy-production direction and needs separate scope and approval.
 - Define content conversion and approval lineage, tenant and learner separation, access policies, operational audit, model/provider processing, policy changes and incident handling in later authorised requirements work. Do not assume database access is safe or a persona operates correctly because the files exist.
 

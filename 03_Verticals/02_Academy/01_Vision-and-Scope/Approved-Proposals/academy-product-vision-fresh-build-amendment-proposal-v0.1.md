@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, pmopod]
 related:
   - "[[academy-product-definition-and-vision-v0.1-superseded-2026-11-23]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-programme-and-content-architecture-v1.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
@@ -36,7 +36,7 @@ Replace the first bullet in **§7 Product boundaries and future direction** with
 
 Replace the final paragraph of **§9 Relationship to approved material and open work** with:
 
-> Approved product scope and first-release boundaries are recorded in [[academy-product-scope-and-first-release-boundary-v0.1]]. Continue controlled review of existing locked architectures and affected sources, then identify any additional architectures and complete the Academy requirements before separately authorised local development. Author detailed specifications, data, contracts and build guidance against approved decisions; consult historical evidence where useful without assuming implementation reuse. The [[academy-pmo-master-index-v0.1|PMO master index]] tracks this work. Product definition is not permission to alter old repositories, begin development, deploy or release.
+> Approved product scope and first-release boundaries are recorded in [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]. Continue controlled review of existing locked architectures and affected sources, then identify any additional architectures and complete the Academy requirements before separately authorised local development. Author detailed specifications, data, contracts and build guidance against approved decisions; consult historical evidence where useful without assuming implementation reuse. The [[academy-pmo-master-index-v0.1|PMO master index]] tracks this work. Product definition is not permission to alter old repositories, begin development, deploy or release.
 
 ## 3. What remains unchanged
 

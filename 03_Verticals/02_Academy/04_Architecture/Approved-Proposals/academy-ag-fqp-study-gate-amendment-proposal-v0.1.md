@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, ethicspod, legalpod, pmopod]
 related:
   - "[[academy-architecture-reconciliation-register-v0.1]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[ag-fqp-complete-qualification-proposal-v0.1-superseded-2026-11-23]]"
   - "[[ag-fqp-programme-blueprint-v0.1-superseded-2026-11-23]]"
