@@ -2,7 +2,7 @@
 title: Gaming PC Build — Client Quotation Specification
 type: vertical-kb
 status: draft
-version: v1.2
+version: v1.3
 last_updated: 2026-11-28
 owner: Anand Ganesan (Founder & MD)
 classification: Internal
@@ -19,8 +19,8 @@ tags: [client-engagement, gaming-pc, quotation, bundle, streaming, procurement]
 
 # Gaming PC Build — Client Quotation Specification
 
-> Records the content of the client-facing pack issued as
-> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.0.pdf` — seven A4 pages, branded with the
+> Records the content of the client-facing pack issued to **Anu** as
+> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.1.pdf` — seven A4 pages, branded with the
 > official Quintuple mark, Ref `QTN-GPC-2026-11`, 28 Nov 2026 — together with the interactive
 > configurator `03_Client-Facing/Gaming-PC-Build-Configurator-v1.0.html`.
 > Both are generated, client-consumable artifacts, git-ignored per the repository's
@@ -164,11 +164,18 @@ quotation and payment is absorbed at a loss, not passed through.
    **Resolved 28 Nov 2026:** cost-plus at zero margin, no itemised or hidden fee, services line
    left visible. See §6. Revisit if this engagement is expected to carry delivery cost beyond
    standard.
-3. Confirm the client name for the cover ("Prepared for") and rename the engagement folder.
-4. Confirm branding: the document uses **Quintuple**. Correct if the client-facing identity differs.
+3. ~~Confirm the client name for the cover ("Prepared for") and rename the engagement folder.~~
+   **Resolved 28 Nov 2026:** client is **Anu**; the cover now reads "Prepared for · Anu" and the
+   configurator's name field is pre-filled. The engagement folder stays `Gaming-PC-Build` until a
+   surname or company is known.
+4. ~~Confirm branding: the document uses **Quintuple**. Correct if the client-facing identity
+   differs.~~ **Resolved 28 Nov 2026:** "Quintuple Technology" confirmed as the client-facing
+   identity; the official logo lockup is in use on the PDF cover and the configurator header.
 5. Decide whether the "Draft · v1.0" chip on the cover is removed before issue.
-6. Decide whether the Model 01 entry price is presented as ₹2,03,290 (complete) or held at
-   ₹1,97,300 by dropping the controller.
+6. ~~Decide whether the Model 01 entry price is presented as ₹2,03,290 (complete) or held at
+   ₹1,97,300 by dropping the controller.~~ **Resolved 28 Nov 2026:** stays at **₹2,03,290** with
+   the controller included — a build sold as streaming-ready should not ship without a way to play
+   from the sofa.
 
 ## §9 — Client-facing deliverables (v1.1)
 
@@ -177,7 +184,7 @@ is the thing they play with when they want to change something.
 
 | Artifact | Path (local, git-ignored) | Size | What it is |
 |---|---|---|---|
-| Quotation PDF | `03_Client-Facing/Gaming-PC-Build-Quotation-v1.0.pdf` | 7 pp, 413 KB | Branded A4 document — cover, method, three model pages, customisation page, terms + FAQ |
+| Quotation PDF | `03_Client-Facing/Gaming-PC-Build-Quotation-v1.1.pdf` | 7 pp, 413 KB | Branded A4 document — cover, method, three model pages, customisation page, terms + FAQ |
 | Configurator | `03_Client-Facing/Gaming-PC-Build-Configurator-v1.0.html` | 193 KB | Self-contained HTML/JS form: pick model, package and add-ons, watch the price recalculate |
 
 The earlier `Gaming-PC-Build-Quotation-v1.0.html` is superseded by the PDF and is retained only as
@@ -203,8 +210,13 @@ ground; every placement in both artifacts is on white or the `#F6F3FC` tint.
 Both files live in a public, view-only Drive folder so links can be forwarded to the client:
 
 - Folder: https://drive.google.com/drive/folders/1riKU36kJYxpCWPA2fCXmwo9_BCO80TwR
-- PDF: https://drive.google.com/file/d/1vGCDstGSCcWVhptAxgB8UdtHhE7SYlbo/view
-- Configurator: https://drive.google.com/file/d/1tI665on-sYJiskfsGL6oSM0BmeZqFnO3/view
+- PDF: https://drive.google.com/file/d/1X9Tx-KsJrLjfA5XNaMlS_U4ZYnSPu848/view
+- Configurator: https://drive.google.com/file/d/1h8Jh_j_RyYyqtq5f9bfGF2ABul2FoF-T/view
+
+Drive file names are deliberately version-free (`Quintuple-Gaming-PC-Quotation-QTN-GPC-2026-11.pdf`,
+`Quintuple-Build-Configurator.html`): a revision replaces the file rather than accumulating
+`v1.0`/`v1.1` copies in a folder the client can see. The earlier unnamed-client uploads are in the
+bin.
 
 Drive previews the PDF in-browser, but it **will not run the configurator** — Drive serves HTML as
 a download. To give the client a clickable form, host the single file on any static host (Netlify
@@ -232,3 +244,4 @@ send the PDF and open the configurator yourself while talking to the client.
 | v1.0 | 2026-11-28 | Initial record: six bundles, aesthetic specification, streaming bundle, add-ons, draft commercial terms, risks and open decisions. |
 | v1.1 | 2026-11-28 | Official logo adopted; PDF quotation (7 pp, branded) replaces the HTML; interactive configurator added; Drive hosting and share links recorded in §9. |
 | v1.2 | 2026-11-28 | Margin decision recorded: zero, cost-plus, services line visible; per-config cost split added to §6; decision 2 in §8 closed. |
+| v1.3 | 2026-11-28 | Issued to Anu; PDF re-rendered as v1.1 with the client name on the cover; configurator name field pre-filled; Drive links refreshed and stale uploads trashed; decisions 3, 4 and 6 in §8 closed. |
