@@ -1,0 +1,3 @@
+# Client-facing artifacts are generated, not vault-native (see root .gitignore).
+# The HTML quotation is regenerated from the specification in ../01_Engagement/.
+assets/
