@@ -12,8 +12,8 @@ persona_routing: [masterpod, ctopod, chropod, ethicspod, pmopod]
 related:
   - "[[academy-product-definition-and-vision-v0.2]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.3]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.2]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-programme-and-content-architecture-v1.2]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
@@ -48,12 +48,12 @@ The architecture connects approved programme ownership, learners and organisatio
 | Domain | Responsibility / relationships | Principal authority or boundary |
 |---|---|---|
 | Product and programme governance | Define programme purpose, ownership, learning and qualification rules; maintain approved versions and impact-review meaningful changes. | [[academy-programme-and-content-architecture-v1.2|Programme and Content Architecture]] and programme sources; AG and FDE first, not the whole future portfolio. |
-| Learners and organisations | Establish verified identities, separate B2C/B2B relationships, authorised organisation roles and scope. | [[academy-authorization-architecture-v1.1|Authorization Architecture]]; verification, delegation and recovery rules remain applicable. |
+| Learners and organisations | Establish verified identities, separate B2C/B2B relationships, authorised organisation roles and scope. | [[academy-authorization-architecture-v1.2|Authorization Architecture]]; verification, delegation and recovery rules remain applicable. |
 | Entitlements, seats and payment decisions | Determine access and programme validity; one learner seat may carry multiple programme entitlements; programme-weighted credits and separate programme clocks. | Product scope and authorization; preserve applicable payment confirmation, seat-credit rules and open commercial decisions. No payment integration design is selected here. |
 | Teaching, learning and practice | Present the complete authoritative English written lesson, prepared English audio and relevant activities. Lumi provides governed paid text tutoring; the learner follows the approved sequence and may revisit where permitted. | [[academy-learning-experience-architecture-v1.1|Learning Experience]], [[academy-tutor-architecture-v1.1|Tutor]] and [[academy-lesson-and-tutor-delivery-decision-v1.1|Delivery Decision]]. Prepared audio is not live conversational voice. |
 | Assessment and certification | Disclose formal assessment rules and evidence use; assigned approved humans review evidence, decide outcomes and issue credentials through authorised processes. | [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification Architecture]]. Protect answer keys; provide appropriate feedback, challenge, accommodations and handling of interruptions. |
 | Faculty and qualification | Quintuple selects and qualifies faculty/assessors, assigns work and manages conflicts. FQP study, qualification and assignment are distinct. | Applicable AG/FDE FQP programme sources and scope; verified completion of all AG requirements including formal assessment precedes AG FQP study, though certificate issuance may follow. |
-| Support and incidents | Orbi supports routine questions; users retain an appropriate human-support request route. Human staff handle authorised complex issues and incidents. | Scope v0.2 and [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements]]; applicable support-access checks and learner approval remain in force. |
+| Support and incidents | Orbi supports routine questions; users retain an appropriate human-support request route. Human staff handle authorised complex issues and incidents. | Scope v0.2 and [[academy-governance-ethics-privacy-security-requirements-v0.2|Governance Requirements]]; applicable support-access checks and learner approval remain in force. |
 | Personas and governance | Lumi, Orbi, Pris and Nex are distinct AI identities. Pris advises; independent controls enforce. Nex prepares denied persona requests for Founder review. | [[academy-persona-foundation-architecture-v1.0|Persona Foundation Architecture]] and current locked sources; every denied persona request remains blocked and is routed to Masterpod for Founder decision. |
 | Evidence, privacy and oversight | Maintain purpose-appropriate evidence, permitted disclosure, traceability, human review and governed corrections. | Authorization and governance sources; per-interaction trace does not mean unrestricted full-conversation audit. Legal, privacy and retention review remains open. |
 

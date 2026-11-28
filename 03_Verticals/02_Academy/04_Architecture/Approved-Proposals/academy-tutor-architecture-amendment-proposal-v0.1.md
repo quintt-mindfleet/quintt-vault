@@ -11,9 +11,9 @@ persona_routing: [masterpod, chropod, ctopod, designpod, ethicspod, legalpod, pm
 related:
   - "[[academy-tutor-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-tutor-architecture-amendment-proposal-v0.1.md"
@@ -28,7 +28,7 @@ tags: [academy, tutor, architecture, amendment, draft]
 
 Retain the approved seven tutor behaviour families and all 16 teaching styles, their distinctions and cautions. The tutor is clearly AI, not a human or impersonation; it follows approved programme order and assists rather than independently granting permissions, determining formal outcomes or issuing certificates. Ordinary private conversations, designated Tutor-led Learning Sessions and formal assessment evidence remain separate. Every designated session receives assigned Quintuple faculty review, with relevant evidence, AI interpretation and uncertainty distinguished.
 
-The [[academy-learning-experience-architecture-v1.1|approved learning architecture]], [[academy-authorization-architecture-v1.1|authorization]], [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|scope]], [[academy-governance-ethics-privacy-security-requirements-v0.1|governance requirements]] and approved programme and tutor-script content remain authoritative in their domains. This proposal does not automatically amend them, resolve the separate AG FQP study-gate conflict or grant access to protected vault material.
+The [[academy-learning-experience-architecture-v1.1|approved learning architecture]], [[academy-authorization-architecture-v1.1-superseded-2026-11-23|authorization]], [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|scope]], [[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23|governance requirements]] and approved programme and tutor-script content remain authoritative in their domains. This proposal does not automatically amend them, resolve the separate AG FQP study-gate conflict or grant access to protected vault material.
 
 ## 2. Proposed updates by source section
 

@@ -12,7 +12,7 @@ related:
   - "[[ag-fqp-supervised-qualification-blueprint-v0.2]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-capability-standards-v0.1.md"
 tags: [academy, faculty-development, ai-governance, blueprint, locked]
 ---

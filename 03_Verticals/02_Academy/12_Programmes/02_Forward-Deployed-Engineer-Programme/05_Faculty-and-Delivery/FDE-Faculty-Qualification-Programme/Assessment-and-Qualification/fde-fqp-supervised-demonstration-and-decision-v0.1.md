@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[fde-fqp-qualification-candidate-brief-v0.1]]"
   - "[[fde-fqp-qualification-assessor-guidance-v0.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Assessment-and-Qualification/fde-fqp-supervised-demonstration-and-decision-v0.1.md"
 tags: [academy, faculty-development, fde, draft]
 ---

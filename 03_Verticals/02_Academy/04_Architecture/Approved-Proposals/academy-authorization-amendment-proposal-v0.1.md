@@ -13,7 +13,7 @@ related:
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-user-experience-and-journeys-v0.1-superseded-2026-11-23]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-authorization-amendment-proposal-v0.1.md"
 tags: [academy, authorization, architecture, amendment, draft]
@@ -21,7 +21,7 @@ tags: [academy, authorization, architecture, amendment, draft]
 
 # Academy — Authorization Architecture Amendment Proposal
 
-> **Founder-approved proposal, archived after incorporation.** Incorporated into [[academy-authorization-architecture-v1.1|Authorization Architecture v1.1]]; the original source is preserved as [[academy-authorization-architecture-v1.0-superseded-2026-11-23|Authorization Architecture v1.0]]. Approval does not settle explicitly open decisions or authorise development, implementation or external-system changes.
+> **Founder-approved proposal, archived after incorporation.** Incorporated into [[academy-authorization-architecture-v1.1-superseded-2026-11-23|Authorization Architecture v1.1]]; the original source is preserved as [[academy-authorization-architecture-v1.0-superseded-2026-11-23|Authorization Architecture v1.0]]. Approval does not settle explicitly open decisions or authorise development, implementation or external-system changes.
 
 ## 1. Purpose and preserved boundaries
 

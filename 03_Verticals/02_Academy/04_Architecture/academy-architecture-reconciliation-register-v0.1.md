@@ -11,7 +11,7 @@ persona_routing: [masterpod, ctopod, pmopod, ethicspod]
 related:
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-user-experience-and-journeys-v0.2]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.2]]"
   - "[[academy-authorization-architecture-v1.0-superseded-2026-11-23]]"
   - "[[ag-fqp-complete-qualification-proposal-v0.1-superseded-2026-11-23]]"
   - "[[academy-product-definition-and-vision-v0.1-superseded-2026-11-23]]"

@@ -11,10 +11,10 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
   - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-programme-and-content-architecture-v1.2]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.2]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
   - "[[academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-corpus-and-persona-knowledge-boundary-v1.1.md"

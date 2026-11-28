@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
   - "[[academy-persona-naming-rationale-and-guidelines-v1.0]]"
@@ -27,7 +27,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-365]].
 
-The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
+The approved [[academy-authorization-architecture-v1.2|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
 ## 2. Initial interactions
 
@@ -176,7 +176,7 @@ Both shared-platform safeguards and applicable Academy rules must be satisfied f
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
-2. Reconcile the [[academy-authorization-architecture-v1.1|Authorization Architecture]], locked release scope and relevant Tutor, content and assessment sources individually; propose controlled amendments where necessary.
+2. Reconcile the [[academy-authorization-architecture-v1.2|Authorization Architecture]], locked release scope and relevant Tutor, content and assessment sources individually; propose controlled amendments where necessary.
 3. Specify public classification and disclosure approval; protected assessment and lesson boundaries; and reviewer/legal handling of sensitive information.
 4. Define audit initiation, response, retention, evidence, escalation capacity, in-flight handling and test criteria, including denied, cross-organisation and protected-assessment cases.
 5. Review the complete matrix with the Founder before treating it as approved architecture; separately decide implementation and release.

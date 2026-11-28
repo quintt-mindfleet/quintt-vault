@@ -14,7 +14,7 @@ related:
   - "[[academy-programme-and-content-architecture-v1.2]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-lesson-and-tutor-delivery-decision-v1.1.md"
 tags: [academy, lesson-delivery, tutor, content-governance, voiceover]
 ---

@@ -19,7 +19,7 @@ related:
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-programme-and-content-architecture-v1.2]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-lesson-experience-and-content-blueprint-v1.1.md"
@@ -195,7 +195,7 @@ Provide play, pause and replay, plus seeking where practical; offer a small rang
 - Quintuple's vault and substrate remain internal; learner-facing lessons use approved purpose-written methods, diagrams and fictional or sanitised cases. A real case requires evidence, permission and review. Learners and the ordinary tutor do not receive general internal vault access.
 - Separate learner-facing teaching, ordinary tutor context, protected formal questions/keys, and assigned faculty/assessor materials. Location and metadata alone do not enforce permissions; future implementation and verification are required.
 - Distinguish ordinary private tutor support, a disclosed faculty-reviewed Tutor-led Learning Session and formal assessment. A designated session may count as formal evidence only if disclosed beforehand, standards defined, an approved assigned human assessor reviews it and appropriate feedback/challenge or reassessment is available. AI does not independently determine certification.
-- Keep B2C and B2B identities and records separate. Sponsor reporting is limited to approved status and outcomes; private tutor conversations, raw answers and private faculty notes are not visible by default under [[academy-authorization-architecture-v1.1]].
+- Keep B2C and B2B identities and records separate. Sponsor reporting is limited to approved status and outcomes; private tutor conversations, raw answers and private faculty notes are not visible by default under [[academy-authorization-architecture-v1.2]].
 - Define notices, retention, corrections, consent/legal basis where applicable, assignment scope and evaluation safeguards separately; this blueprint does not establish these policies or implement security controls.
 
 ## 12. Quality and future publishing gates
