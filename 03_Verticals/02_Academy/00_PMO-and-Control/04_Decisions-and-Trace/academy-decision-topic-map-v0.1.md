@@ -14,6 +14,8 @@ tags: [academy, pmo, decision-navigation, draft]
 
 # Decisions and traces — find by subject
 
+**Founder approved the subject-navigation organisation (D-426).** The generated keyword matches remain provisional and must be checked against their sources.
+
 **Start here if you know the subject, not the decision number.** The links below browse candidate matches from the current decision wording. A decision can concern several subjects, so it can appear on multiple pages. The previews are shortened and can omit a later clarification or change: **always open the [[academy-pmo-master-index-v0.1|master index]] and search the D-number for the complete decision and its context.** The [[academy-pmo-decision-register-v0.1|decision register]] mirrors those rows; it is not a competing authority.
 
 | Subject | Open this category |
@@ -53,3 +55,4 @@ This refreshes generated sections only and checks sequential IDs. It is not a ba
 |---|---|---|
 | v0.1 | 2026-11-23 | Added subject routes for decisions and traces while keeping authoritative and locked files intact. |
 | v0.1 | 2026-11-23 | Grouped byte-preserved trace batches in their own folder and linked the path register. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of navigation organisation; individual keyword matches remain provisional. |
