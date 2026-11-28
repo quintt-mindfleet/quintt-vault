@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
   - "[[academy-foundational-architecture-inventory-and-gap-assessment-v1.0]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.2]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.3]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-persona-function-interaction-matrix-v0.1]]"
@@ -26,7 +26,7 @@ tags: [academy, personas, authorization, governance, reconciliation, draft]
 
 ## 1. Review basis
 
-Following the [[academy-foundational-architecture-inventory-and-gap-assessment-v1.0|Founder-approved working inventory]], review the [[academy-authorization-architecture-v1.1|Authorization Architecture v1.1]] and [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements v0.1]] against [[academy-product-scope-and-first-release-boundary-v0.2|Product Scope v0.2]], especially §§2, 4.1 and 9.1. Refer to [[academy-persona-function-interaction-matrix-v0.1|the draft interaction matrix]] for examples, not as an approved permission grant. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] remains locked historical evidence, not a completed audit. This focused review does not claim to cover every other architecture, programme document or inherited ADR.
+Following the [[academy-foundational-architecture-inventory-and-gap-assessment-v1.0|Founder-approved working inventory]], review the [[academy-authorization-architecture-v1.1|Authorization Architecture v1.1]] and [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements v0.1]] against [[academy-product-scope-and-first-release-boundary-v0.3|Product Scope v0.2]], especially §§2, 4.1 and 9.1. Refer to [[academy-persona-function-interaction-matrix-v0.1|the draft interaction matrix]] for examples, not as an approved permission grant. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] remains locked historical evidence, not a completed audit. This focused review does not claim to cover every other architecture, programme document or inherited ADR.
 
 ## 2. Authorization Architecture comparison
 

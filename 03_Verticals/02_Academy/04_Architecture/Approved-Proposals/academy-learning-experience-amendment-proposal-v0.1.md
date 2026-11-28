@@ -12,7 +12,7 @@ related:
   - "[[academy-learning-experience-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
-  - "[[academy-user-experience-and-journeys-v0.1]]"
+  - "[[academy-user-experience-and-journeys-v0.1-superseded-2026-11-23]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
@@ -28,7 +28,7 @@ tags: [academy, learning-experience, architecture, amendment, draft]
 
 Retain the existing architecture's core: defined programme order; governed, clearly identified AI support; meaningful practice; designated milestone sessions with assigned Quintuple faculty review; disclosed formal assessment; and accountable human judgment. Ordinary private tutor interactions are not all sent to faculty. A learner's progress or AI inference is not a diagnosis, formal pass or certificate.
 
-The [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|approved scope]], [[academy-user-experience-and-journeys-v0.1|approved journeys]], [[academy-governance-ethics-privacy-security-requirements-v0.1|governance requirements]], [[academy-authorization-architecture-v1.1|authorization v1.1]] and approved programme content provide later directions. This proposal does not silently amend them. Where a programme provides more specific requirements, preserve them; do not invent milestone counts, thresholds, assessment gates or response times.
+The [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|approved scope]], [[academy-user-experience-and-journeys-v0.1-superseded-2026-11-23|approved journeys]], [[academy-governance-ethics-privacy-security-requirements-v0.1|governance requirements]], [[academy-authorization-architecture-v1.1|authorization v1.1]] and approved programme content provide later directions. This proposal does not silently amend them. Where a programme provides more specific requirements, preserve them; do not invent milestone counts, thresholds, assessment gates or response times.
 
 ## 2. Proposed source changes
 

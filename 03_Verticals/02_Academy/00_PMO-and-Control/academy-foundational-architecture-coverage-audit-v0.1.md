@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, chropod, ethicspod, pmopod]
 related:
   - "[[academy-foundational-architecture-inventory-and-gap-assessment-v1.0]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.2]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-foundation-batch-source-review-v0.1]]"
   - "[[academy-operating-architecture-v0.1-archived-2026-11-23]]"
@@ -25,24 +25,27 @@ tags: [academy, pmo, architecture, coverage, reconciliation, draft]
 > **Draft coverage assessment, not a completion gate or independent compliance review.** The Founder requested verification of the Architecture folder while reviewing the two new foundation drafts. This assessment compares current folder files against the approved product scope and selected adjacent authorities. It does not approve PR #544's drafts, alter locked sources, establish that every programme and legacy document was audited, or authorise system/component design, development or release.
 
 
-**Later status:** The Founder subsequently approved [[academy-operating-architecture-v1.0|Operating Architecture v1.0]] and [[academy-persona-foundation-architecture-v1.0|Persona Foundation v1.0]]. The analysis below is a historical draft snapshot; its reconciliation findings and the A11 gate remain open until separately addressed.
+**Later status:** The Founder subsequently approved [[academy-operating-architecture-v1.0-superseded-2026-11-23|Operating Architecture v1.0]] and [[academy-persona-foundation-architecture-v1.0|Persona Foundation v1.0]]. The analysis below is a historical draft snapshot; its reconciliation findings and the A11 gate remain open until separately addressed.
+
+
+**Subsequent controlled change:** The Founder approved the [[academy-ag-completion-before-fde-study-amendment-proposal-v0.1|AG-before-FDE amendment]], incorporated in revised locked sources. Verified full AG completion gates FDE study beyond the first two free preview lessons; verification implementation and unrelated reconciliation remain open. Earlier AG/FDE findings and options below are historical.
 
 ## 1. Verdict and method
 
 **The folder contains substantial approved domain foundations, but the complete Academy-level foundational architecture set is not yet ready to be declared complete.** The cross-Academy operating architecture and shared persona architecture are drafts awaiting Founder review. There are material source-reconciliation questions and portions of Academy scope whose foundation is distributed across documents outside the folder, so a folder-only document count would be misleading.
 
-This assessment inventories `04_Architecture` root files and the `Approved-Proposals` subfolder, then compares their stated scope and selected clauses with [[academy-product-scope-and-first-release-boundary-v0.2|Product Scope v0.2]], [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements]], approved journeys, [[academy-foundation-batch-source-review-v0.1|batch source review]] and [[academy-persona-authorization-governance-source-review-v0.1|persona source review]]. It is a conceptual-coverage review, not proof of correct implementation, a complete source-by-source audit of every programme/FQP lesson or historical ADR, a legal/security opinion or a readiness test. “Covered” below means a relevant approved source addresses the subject at the foundation level, **not** that all details or reconciliation are finished.
+This assessment inventories `04_Architecture` root files and the `Approved-Proposals` subfolder, then compares their stated scope and selected clauses with [[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23|Product Scope v0.2]], [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements]], approved journeys, [[academy-foundation-batch-source-review-v0.1|batch source review]] and [[academy-persona-authorization-governance-source-review-v0.1|persona source review]]. It is a conceptual-coverage review, not proof of correct implementation, a complete source-by-source audit of every programme/FQP lesson or historical ADR, a legal/security opinion or a readiness test. “Covered” below means a relevant approved source addresses the subject at the foundation level, **not** that all details or reconciliation are finished.
 
 ## 2. What is actually in the folder
 
 At this assessment, the root contains **14 Markdown files**:
 
-- **Six locked architecture/boundary documents:** [[academy-authorization-architecture-v1.1|Authorization]], [[academy-learning-experience-architecture-v1.1|Learning Experience]], [[academy-tutor-architecture-v1.1|Tutor]], [[academy-programme-and-content-architecture-v1.1|Programme and Content]], [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification]], and [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus and Persona Knowledge Boundary]].
+- **Six locked architecture/boundary documents:** [[academy-authorization-architecture-v1.1|Authorization]], [[academy-learning-experience-architecture-v1.1|Learning Experience]], [[academy-tutor-architecture-v1.1|Tutor]], [[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23|Programme and Content]], [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification]], and [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus and Persona Knowledge Boundary]].
 - **Two locked related foundations/decisions:** [[academy-lesson-experience-and-content-blueprint-v1.1|Lesson Experience and Content Blueprint]] and [[academy-lesson-and-tutor-delivery-decision-v1.1|Lesson and Tutor Delivery Decision]]. They are not automatically two additional new architecture projects.
 - **One locked starting register:** [[academy-architecture-reconciliation-register-v0.1|Architecture Reconciliation Register]], a historical starting point—not proof reconciliation is complete.
 - **Five drafts:** [[academy-operating-architecture-v0.1-archived-2026-11-23|Academy Operating Architecture]], [[academy-persona-foundation-architecture-v0.1-archived-2026-11-23|Persona Foundation Architecture]], [[academy-persona-function-interaction-matrix-v0.1|Persona–Function Interaction Matrix]], [[academy-persona-authorization-governance-source-review-v0.1|Authorization and Governance Source Review]], and [[academy-foundation-batch-source-review-v0.1|Foundation Batch Source Review]]. Only the first two are the currently proposed new foundational architectures; the other three are a matrix and analysis, not extra approved foundations.
 
-The **nine files** in `Approved-Proposals/` preserve approved amendments after incorporation; they are historical approval records, not nine outstanding architectures. The [[academy-governance-ethics-privacy-security-requirements-v0.1|locked Governance Requirements]] and [[academy-product-scope-and-first-release-boundary-v0.2|locked Product Scope]] live outside `04_Architecture` but are relevant authorities. There is no requirement to move or rename them merely to improve folder coverage.
+The **nine files** in `Approved-Proposals/` preserve approved amendments after incorporation; they are historical approval records, not nine outstanding architectures. The [[academy-governance-ethics-privacy-security-requirements-v0.1|locked Governance Requirements]] and [[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23|locked Product Scope]] live outside `04_Architecture` but are relevant authorities. There is no requirement to move or rename them merely to improve folder coverage.
 
 ## 3. Academy-level domain coverage
 
@@ -59,7 +62,7 @@ The **nine files** in `Approved-Proposals/` preserve approved amendments after i
 | Support, human escalation and Ethics | Scope v0.2 §9.1; Governance Requirements §§4–5; Authorization v1.1 §4.2 | **Approved directions across sources; reconciliation required.** Distinguish existing human support exceptions from Founder decisions on denied persona requests, and advisory Pris from enforcement. Whether a separate support/ethics foundation is needed remains conditional—not established. |
 | Privacy, security, audit and incidents | Governance Requirements §§3–9; Authorization v1.1 §§7–8; Scope v0.2 §9.1 | **Governance foundation exists outside the folder; persona-specific coverage needs review.** Minimise interaction events without blanket private-chat recording. Legal basis, retention, incident operations and specialist review remain open; these do not automatically mean a new foundational architecture is required. |
 | Cross-vertical relationship and knowledge boundary | Corpus Boundary v1.1; Scope v0.2; Operating and Persona Foundation drafts | **Boundary approved in part; integrated foundations still draft.** Academy is the first vertical, not blanket authority over future MindFleet or Campus. Review draft separation of shared principles from vertical-specific permissions. |
-| User experience, accessibility and continuity | [[academy-user-experience-and-journeys-v0.1|Approved journeys]]; learning, lesson/delivery and governance sources | **Conceptual coverage is distributed.** Review whether Academy Operating Architecture adequately maps the human journey, supported devices, continuity and accessibility obligations; interface specification and acceptance tests belong later. |
+| User experience, accessibility and continuity | [[academy-user-experience-and-journeys-v0.1-superseded-2026-11-23|Approved journeys]]; learning, lesson/delivery and governance sources | **Conceptual coverage is distributed.** Review whether Academy Operating Architecture adequately maps the human journey, supported devices, continuity and accessibility obligations; interface specification and acceptance tests belong later. |
 
 ## 4. Material items before closing the foundation layer
 
@@ -83,3 +86,4 @@ No document, source, programme, proposal or repository has been renamed or moved
 |---|---|---|
 | v0.1 | 2026-11-23 | Prepared a focused Academy-level foundation coverage audit and identified draft, reconciliation and later-layer boundaries for Founder review. |
 | v0.1 | 2026-11-23 | Added later foundation-approval status; preserved the analysis as a historical snapshot. |
+| v0.1 | 2026-11-23 | Added later AG-before-FDE controlled amendment status; historical analysis retained. |

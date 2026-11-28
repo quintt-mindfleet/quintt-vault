@@ -23,7 +23,7 @@ tags: [academy, programme, content, architecture, amendment, approved]
 
 # Academy — Programme and Content Architecture Amendment Proposal
 
-> **Founder-approved proposal, incorporated into [[academy-programme-and-content-architecture-v1.1]].** This proposal specified a controlled update to [[academy-programme-and-content-architecture-v1.0-superseded-2026-11-23|Programme and Content Architecture v1.0]] following the completed AG/FDE authoring and later decisions. The approved changes are incorporated in v1.1; the proposal does not itself alter programme content or scripts, authorise audio generation or S3 access, establish provider rights, or approve learner release.
+> **Founder-approved proposal, incorporated into [[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23]].** This proposal specified a controlled update to [[academy-programme-and-content-architecture-v1.0-superseded-2026-11-23|Programme and Content Architecture v1.0]] following the completed AG/FDE authoring and later decisions. The approved changes are incorporated in v1.1; the proposal does not itself alter programme content or scripts, authorise audio generation or S3 access, establish provider rights, or approve learner release.
 
 ## 1. Authority and preserved principles
 

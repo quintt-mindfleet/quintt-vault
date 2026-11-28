@@ -12,7 +12,7 @@ related:
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0-superseded-2026-11-23]]"
   - "[[academy-lesson-experience-and-content-blueprint-v1.0-superseded-2026-11-23]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-programme-and-content-architecture-v1.1]]"
+  - "[[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"

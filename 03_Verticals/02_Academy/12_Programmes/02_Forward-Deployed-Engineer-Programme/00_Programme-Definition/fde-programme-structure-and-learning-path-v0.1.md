@@ -8,9 +8,9 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[fde-programme-purpose-and-promise-v0.1]]"
+  - "[[fde-programme-purpose-and-promise-v0.2]]"
   - "[[fde-graduate-capability-map-v0.1]]"
-  - "[[fde-programme-source-and-review-register-v0.1]]"
+  - "[[fde-programme-source-and-review-register-v0.2]]"
   - "[[academy-lesson-experience-and-content-blueprint-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/00_Programme-Definition/fde-programme-structure-and-learning-path-v0.1.md"
 tags: [academy, fde, programme-definition, learning-path, locked]
@@ -56,7 +56,7 @@ The 12 titles below are descriptive summaries of the current grouping, not new a
 | 05 | F5.2 | Communication; objections and change control; value realisation. |
 | 05 | F5.3 | Validation; demonstration and executive narrative; handover and retrospective. |
 
-See the individually linked [[fde-programme-source-and-review-register-v0.1|source register]] for the 36 actual chapter titles. Review each for beginner accessibility, technical accuracy, value, safe practice and fit; retain and improve minimally where suitable. Splitting, adding, combining or replacing a chapter requires a reason and review. The existing 36-chapter, 12-unit, 120-hour/200-minute-per-chapter structure is an unvalidated source estimate, not an approved new duration or a guarantee that lesson counts are fixed.
+See the individually linked [[fde-programme-source-and-review-register-v0.2|source register]] for the 36 actual chapter titles. Review each for beginner accessibility, technical accuracy, value, safe practice and fit; retain and improve minimally where suitable. Splitting, adding, combining or replacing a chapter requires a reason and review. The existing 36-chapter, 12-unit, 120-hour/200-minute-per-chapter structure is an unvalidated source estimate, not an approved new duration or a guarantee that lesson counts are fixed.
 
 ## 3. Proposed standard programme folders
 

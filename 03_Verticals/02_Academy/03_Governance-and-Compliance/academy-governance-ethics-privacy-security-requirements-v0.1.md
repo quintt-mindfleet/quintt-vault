@@ -10,8 +10,8 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, ethicspod, legalpod, ctopod, pmopod]
 related:
   - "[[academy-product-definition-and-vision-v0.2]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.2]]"
-  - "[[academy-user-experience-and-journeys-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.3]]"
+  - "[[academy-user-experience-and-journeys-v0.2]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
@@ -27,7 +27,7 @@ tags: [academy, governance, ethics, privacy, security, compliance, approved]
 
 ## 1. Purpose, scope and authority
 
-These requirements apply to the intended first-release Academy experience, including B2C and B2B accounts, programmes, onboarding, AI tutor and audio, faculty qualification, assessment, support and operations. They build on the [[academy-product-scope-and-first-release-boundary-v0.2|approved scope]] and [[academy-user-experience-and-journeys-v0.1|approved user journeys]]. The [[academy-authorization-architecture-v1.1|authorization architecture]] and other locked architectures and programme authorities remain in force.
+These requirements apply to the intended first-release Academy experience, including B2C and B2B accounts, programmes, onboarding, AI tutor and audio, faculty qualification, assessment, support and operations. They build on the [[academy-product-scope-and-first-release-boundary-v0.3|approved scope]] and [[academy-user-experience-and-journeys-v0.2|approved user journeys]]. The [[academy-authorization-architecture-v1.1|authorization architecture]] and other locked architectures and programme authorities remain in force.
 
 Academy is governance-first: learners' privacy, meaningful human oversight and accountable decisions are part of the service, not an optional later layer. Academy qualifications attest programme-defined capabilities, not employment or a complete judgment of a person. Requirements here need detailed specifications, implementation evidence and appropriate review before release. Separate decisions and authorisation are required for development and deployment.
 

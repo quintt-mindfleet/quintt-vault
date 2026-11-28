@@ -11,7 +11,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[academy-lesson-experience-and-content-blueprint-v1.1]]"
-  - "[[academy-programme-and-content-architecture-v1.1]]"
+  - "[[academy-programme-and-content-architecture-v1.2]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-authorization-architecture-v1.1]]"
@@ -23,7 +23,7 @@ tags: [academy, lesson-delivery, tutor, content-governance, voiceover]
 
 ## 1. Founder-approved direction and scope
 
-The Founder approved the following delivery direction. It clarifies [[academy-lesson-experience-and-content-blueprint-v1.1]], [[academy-programme-and-content-architecture-v1.1]] and [[academy-tutor-architecture-v1.1]]; it does not silently rewrite those locked documents or settle their explicitly open technical, assessment or legacy-reconciliation decisions. This decision is documentation, not proof of implementation or permission to develop, migrate databases, publish lessons or generate audio.
+The Founder approved the following delivery direction. It clarifies [[academy-lesson-experience-and-content-blueprint-v1.1]], [[academy-programme-and-content-architecture-v1.2]] and [[academy-tutor-architecture-v1.1]]; it does not silently rewrite those locked documents or settle their explicitly open technical, assessment or legacy-reconciliation decisions. This decision is documentation, not proof of implementation or permission to develop, migrate databases, publish lessons or generate audio.
 
 ## 2. The lesson is the book
 

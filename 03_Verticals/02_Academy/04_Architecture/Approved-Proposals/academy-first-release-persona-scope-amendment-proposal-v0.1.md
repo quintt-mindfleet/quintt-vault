@@ -24,7 +24,7 @@ tags: [academy, personas, first-release, scope, amendment, approved]
 
 # Academy — First-Release Persona Scope Amendment Proposal
 
-> **Founder-approved proposal, archived after incorporation into [[academy-product-scope-and-first-release-boundary-v0.2]].** This approval does not approve the persona matrix, amend other locked authorities, or authorise implementation, infrastructure, repository changes, deployment or release. Related locked architectures must be assessed and amended separately where necessary.
+> **Founder-approved proposal, archived after incorporation into [[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23]].** This approval does not approve the persona matrix, amend other locked authorities, or authorise implementation, infrastructure, repository changes, deployment or release. Related locked architectures must be assessed and amended separately where necessary.
 
 ## 1. Why this proposal is needed
 
@@ -91,7 +91,7 @@ The intended free Support limit, end-to-end queue, human-support capacity, AI pr
 
 ## 5. Decision requested
 
-The Founder approved the proposed product-scope amendment; it is incorporated into [[academy-product-scope-and-first-release-boundary-v0.2|Product Scope v0.2]]. Approval does **not** automatically amend other locked sources or authorise building, deployment or release. Detailed matrix, affected architectures, operational gates, privacy/legal review and tool contracts still require their own review and approval.
+The Founder approved the proposed product-scope amendment; it is incorporated into [[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23|Product Scope v0.2]]. Approval does **not** automatically amend other locked sources or authorise building, deployment or release. Detailed matrix, affected architectures, operational gates, privacy/legal review and tool contracts still require their own review and approval.
 
 ## Changelog
 
