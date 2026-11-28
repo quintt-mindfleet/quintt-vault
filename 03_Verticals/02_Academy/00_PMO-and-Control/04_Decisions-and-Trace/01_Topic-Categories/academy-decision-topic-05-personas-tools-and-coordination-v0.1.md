@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 200; indexed master decisions D-001–433. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 201; indexed master decisions D-001–434. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -257,6 +257,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-428** — Founder approved the selected FQP and persona cross-system boundary review in PR #614 and directed continued…
 - **D-429** — Founder approved the coordinated FQP and persona service/data/enforcement contract amendment proposed in PR #615.
 - **D-433** — Founder approved the A11-to-A12 authoring handoff and initial A12 decision/ADR registry presented in PR #621…
+- **D-434** — Founder approved the selected P005–P010 reconciliation review presented in PR #623 and directed the next…
 
 
 <!-- DECISION-IDS:END -->

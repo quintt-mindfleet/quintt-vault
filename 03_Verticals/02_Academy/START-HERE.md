@@ -23,7 +23,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review companion clause proposals | [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Identity/corpus companion clauses]] | Three draft dependencies to keep the conditional identity and corpus changes coherent. |
-| See completed A12 clause review | [[academy-a12-legacy-adr-reconciliation-completed-review-v0.1|Assessment, voice and contract reconciliation]] | Eleven selected clause findings and proposed wording; no source amended. |
+| Review assessment reconciliation | [[academy-p005-assessment-format-controlled-amendment-proposal-v0.1|P005 assessment amendment proposal]] | Draft precise format change and separate 95% source comparison; no source amended. |
+| See completed A12 clause review | [[academy-a12-legacy-adr-reconciliation-completed-review-v1.0|Assessment, voice and contract reconciliation]] | Eleven selected clause findings approved; no source amended. |
 | Review A12 inherited decisions | [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|Assessment, voice and contract ADR review]] | Draft selected P005–P010 review; no source amendments. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.0|approved initial A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
 | Close A11 architecture authoring | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Concrete closure work and 26-component requirement inventory; architecture is not yet fully closed. |
@@ -77,7 +78,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `03_Governance-and-Compliance` | 1 |
 | `04_Architecture` | 43 |
 | `05_ADR` | 0 |
-| `06_Specifications` | 55 |
+| `06_Specifications` | 56 |
 | `07_Data-Model` | 0 |
 | `08_Contracts` | 0 |
 | `09_Engineering-and-Build` | 0 |
@@ -118,3 +119,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Clarified A11-to-A12 authoring transition and linked the first A12 registry draft. |
 | v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
 | v0.1 | 2026-11-23 | Linked completed selected-scope P005–P010 review; dispositions remain draft. |
+| v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
