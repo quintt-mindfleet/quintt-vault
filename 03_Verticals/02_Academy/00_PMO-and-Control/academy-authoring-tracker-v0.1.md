@@ -33,7 +33,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 ## Detailed authoring in progress
 
 - [[academy-identity-account-access-detailed-specification-v1.0|Identity, Accounts and Access detailed specification v1.0]] — Founder-approved initial specification; open questions and unexecuted checks remain.
-- [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona Workforce and Coordination detailed specification v0.1]] — draft for SYS-02 coordination, selected decision trace and candidate checks; individual persona charters remain open.
+- [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona Workforce and Coordination detailed specification v0.1]] — draft for SYS-02 coordination, selected decision trace and candidate checks; four initial individual persona charters are approved, but tool enforcement remains open.
 
 - [[academy-organisation-programme-entitlement-detailed-specification-v1.0|Organisation, Programme and Entitlement v1.0]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
@@ -54,7 +54,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-decision-trace-batch-241-280-v1.0|Decision Trace D-241–280]] and [[academy-persona-review-incident-gap-requirements-v1.0|Persona Review and Incident Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-281-320-v1.0|Decision Trace D-281–320]] and [[academy-persona-memory-support-continuity-gap-requirements-v1.0|Persona Memory, Support and Continuity Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-321-360-v1.0|Decision Trace D-321–360]] and [[academy-shared-persona-tool-governance-gap-requirements-v1.0|Shared Persona and Tool Governance Gap Requirements]] — initial batch approved; controlled integration remains.
-- [[academy-decision-trace-batch-361-406-v0.1|Decision Trace D-361–406]] and [[academy-approved-gap-integration-register-v0.1|Approved Gap Integration Register]] — new planning drafts; integration is not approved by publication.
+- [[academy-decision-trace-batch-361-406-v1.0|Decision Trace D-361–406]] and [[academy-approved-gap-integration-register-v1.0|Approved Gap Integration Register]] — initial trace and planning register approved; individual amendments remain separate.
+- [[academy-faculty-bundle-eligibility-controlled-amendment-proposal-v0.1|Faculty Bundle and Eligibility Amendment Proposal]] — draft for specific controlled review; existing specifications unchanged.
 
 ## Changelog
 
@@ -84,3 +85,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded D-241–280 trace/requirements approval and drafted next trace and memory/support gaps. |
 | v0.1 | 2026-11-23 | Recorded D-281–320 trace/requirements approval and drafted next trace and shared persona/tool governance gaps. |
 | v0.1 | 2026-11-23 | Recorded D-321–360 approval; drafted remaining current decision trace and gap integration plan. |
+| v0.1 | 2026-11-23 | Recorded final snapshot trace/integration plan approval and drafted first specific GAP-01–03 amendment proposal. |
