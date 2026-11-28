@@ -16,6 +16,9 @@ tags: [academy, architecture, identity, corpus, dependencies, draft]
 
 > **Draft dependency and authority check; application is blocked pending unresolved conditions.** D-431 approves [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|IC-01 and IC-02 wording]] subject to authority and dependency checks. This record investigates selected dependencies; it does not perform the amendment, approve additional wording, determine all legacy canon, run tests or authorise development.
 
+
+> **D-435 correction:** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. This document is retained as historical authoring evidence; any statement below treating legacy-only constraints or amendments as necessary must be read subject to D-435. Approved fresh-baseline requirements remain applicable.
+
 ## Founder summary
 
 Your approved direction is recorded. We **have not yet replaced the inherited clauses** because the agreed conditions are not fully met. P002 describes a particular co-authoring route and has contradictory status labels; we have not verified that route was fulfilled or waived. The older documents also repeat related assumptions elsewhere. Replacing only the two visible rows without a controlled dependency plan could leave contradictory instructions in force.
@@ -56,3 +59,4 @@ This inventory is deliberately selected: P001 provider/embedding, Data/RLS admin
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Mapped selected authority and dependency blockers for the approved conditional identity/corpus proposal. |
+| v0.1 | 2026-11-23 | Added D-435 applicability correction; historical content retained for trace. |

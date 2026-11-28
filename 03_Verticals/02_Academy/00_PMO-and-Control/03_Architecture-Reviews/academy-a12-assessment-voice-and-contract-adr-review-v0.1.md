@@ -16,6 +16,9 @@ tags: [academy, a12, assessment, audio, contracts, adr, draft]
 
 > **Selected-clause review for Founder consideration; no source amended.** This extends the [[academy-a12-decision-and-adr-registry-v1.0|approved initial A12 registry]] beyond its P001–P004/Data/RLS starting selection. It examines P005–P010 including both available P008 and P009 versions. It does not establish complete authority history, validate commercial/provider claims, choose technology, change approved curriculum or determine build readiness.
 
+
+> **D-435 correction:** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. This document is retained as historical authoring evidence; any statement below treating legacy-only constraints or amendments as necessary must be read subject to D-435. Approved fresh-baseline requirements remain applicable.
+
 ## 1. Founder summary
 
 Older records contain useful assessment integrity, contract and audio ideas, but also refer to a **capstone/viva**, mandatory recorded names, interactive voice schedules, languages and hardware that do not automatically match the present Academy direction. Prepared lesson audio is **not** the same thing as a live interactive voice tutor. Preserve useful teaching, privacy and independent assessment safeguards without assuming every old detail is a current requirement or automatically cancelled. Recommend resolving the specific clauses in controlled batches and recording the original versions; never silently rewrite the sources.
@@ -47,3 +50,4 @@ The two available P008 and P009 files contain v1.0 and v1.1 labels, and v1.1 bod
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Reviewed selected P005–P010 assessment, contract, interactive voice and prepared audio clauses, including available P008/P009 versions. |
+| v0.1 | 2026-11-23 | Added D-435 applicability correction; historical content retained for trace. |

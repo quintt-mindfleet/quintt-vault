@@ -16,6 +16,9 @@ tags: [academy, a12, assessment, adr, controlled-amendment, draft]
 
 > **Draft amendment for review; not applied.** Follows [[academy-a12-legacy-adr-reconciliation-completed-review-v1.0|the approved selected P005–P010 review]] (D-434). It proposes replacement wording for P005's historical certification format, traces the separate 95% question and identifies dependent clauses. No source is amended, no assessment or test run and no implementation or release authorised.
 
+
+> **D-435 correction:** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. This document is retained as historical authoring evidence; any statement below treating legacy-only constraints or amendments as necessary must be read subject to D-435. Approved fresh-baseline requirements remain applicable.
+
 ## 1. Recommendation
 
 The Founder has already chosen the AG and FDE assessment directions; do not ask those questions again. Recommend explicitly replacing the old mandatory **capstone plus recorded viva** format with references to the approved, programme-specific Applied Project and Professional Review requirements. Preserve the distinction between learning/practice and formal assessment, disclosed assistance, protected evidence, independent human decisions and fair challenge.
@@ -72,3 +75,4 @@ No scenario has been run. Actual authorised testing requires synthetic fixtures 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted narrow P005 format replacement and traced distinct 95% progression/completion formulations and dependencies. |
+| v0.1 | 2026-11-23 | Added D-435 applicability correction; historical content retained for trace. |

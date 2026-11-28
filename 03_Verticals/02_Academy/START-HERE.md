@@ -16,22 +16,17 @@ tags: [academy, navigation, routing, draft]
 
 This is the **single starting point for Academy**. It helps the Founder and authorised agents find the right source; it is a navigation aid, not a new policy, approval, live system or permission to read restricted material. The existing source documents remain authoritative within their stated scopes. This is an Academy pilot and does not change the rest of the vault.
 
+
+**Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
+
 ## Founder: where do I go?
 
 | If you want to… | Open | What it tells you |
 |---|---|---|
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
-| Review companion clause proposals | [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Identity/corpus companion clauses]] | Three draft dependencies to keep the conditional identity and corpus changes coherent. |
-| Review assessment reconciliation | [[academy-p005-assessment-format-controlled-amendment-proposal-v0.1|P005 assessment amendment proposal]] | Draft precise format change and separate 95% source comparison; no source amended. |
-| See completed A12 clause review | [[academy-a12-legacy-adr-reconciliation-completed-review-v1.0|Assessment, voice and contract reconciliation]] | Eleven selected clause findings approved; no source amended. |
-| Review A12 inherited decisions | [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|Assessment, voice and contract ADR review]] | Draft selected P005–P010 review; no source amendments. |
-| Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.0|approved initial A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
+| Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
 | Close A11 architecture authoring | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Concrete closure work and 26-component requirement inventory; architecture is not yet fully closed. |
-| Review application blockers | [[academy-identity-corpus-amendment-application-readiness-v0.1|Identity and corpus application readiness]] | Draft authority and dependency checks; approved wording has not yet been applied. |
-| Review the next proposed amendment | [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] | Approved wording conditional on authority and dependency checks; no source amended yet. |
-| Review the next technical batch | [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Provenance and resolution batch]] | Approved review and recommended direction; no source amendments or tests. |
-| Review unresolved technical decisions | [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] | Selected legacy model, retrieval and database-policy review approved; no technology selected. |
 | Review recent contract authoring | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | Approved additions are applied to three logical designs; candidate checks remain unexecuted. |
 | Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.0|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
 | Find an approved decision | [[academy-decision-topic-map-v0.1|Browse by subject]]; [[academy-pmo-master-index-v0.1|PMO master index]] | Subject matches are provisional. Master index is authoritative; [[academy-pmo-decision-register-v0.1|decision register]] mirrors it and trace batches are supporting evidence. |
@@ -76,7 +71,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
-| `04_Architecture` | 43 |
+| `04_Architecture` | 44 |
 | `05_ADR` | 0 |
 | `06_Specifications` | 56 |
 | `07_Data-Model` | 0 |
@@ -120,3 +115,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
 | v0.1 | 2026-11-23 | Linked completed selected-scope P005–P010 review; dispositions remain draft. |
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
+| v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |

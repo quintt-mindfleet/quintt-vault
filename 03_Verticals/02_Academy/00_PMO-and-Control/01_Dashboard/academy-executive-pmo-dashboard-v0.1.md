@@ -24,13 +24,16 @@ tags: [academy, pmo, executive-dashboard, living]
 > **Manual snapshot · 2026-11-23 · Owner: Founder & MD**
 > Markdown-first reference. This is **not live-calculated**; update it from the linked source registers when records change. The prior dashboard is preserved as [[academy-executive-pmo-dashboard-before-markdown-pmo-v0.1|the historical snapshot]]. The Excel workbook is stale and is not the source of current PMO status.
 
+
+**Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
+
 ## Executive position
 
 | Area | Signal | Current position | Next action |
 |---|:---:|---|---|
 | Foundations | 🟢 | Founder accepted the foundation gate for A11 after approved corrections. | Maintain controlled authorities and carry-forward constraints. |
 | Systems and components | 🟠 | The 11 [[academy-system-component-tracker-v0.1|system groups]] now have Founder-approved initial designs and system-level specifications; detailed authoring remains. | Validate source trace and complete the [[academy-authoring-completeness-and-readiness-register-v0.1|remaining authoring work]]. |
-| A11 architecture | 🟢 | [[academy-system-and-component-architecture-v1.0|A11 v1.0]] approved as the initial logical map with conditions. | Complete source trace and individually reconcile relevant ADRs before conflicting technical choices; no build readiness implied. |
+| A11 architecture | 🟢 | [[academy-system-and-component-architecture-v1.0|A11 v1.0]] approved as the initial logical map with conditions. | Complete current approved-source trace and controlled corrections; D-435 removes legacy-only blockers. |
 | Authoring | 🟠 | AG/FDE programme authoring and English scripts Founder-declared complete; system design, specs, data and contracts remain. | Use [[academy-authoring-tracker-v0.1|Authoring Tracker]] and Master Index. |
 | Development | 🔴 | Development is paused and not authorised; no approved sprint or task baseline. | Approve applicable design/readiness evidence and separately authorise build. |
 | Release | 🔴 | Release is not approved; required evidence and prepared audio remain outstanding. | Define and satisfy release gates separately. |
@@ -63,31 +66,23 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Recent contract approval:** [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] applied 15 logical additions to service, data and enforcement v1.1 (D-429); its 15 candidate checks remain unexecuted.
 
-**Next review:** [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] is approved at selected scope (D-430); P001/P002/P003 and historical RLS require individual treatment, not blanket supersession.
 
-**Next authoring batch:** [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Inherited technical provenance and resolution]] is approved at review/direction scope (D-431); dispositions do not amend sources or choose a production stack. P003 gates and safety scenarios remain unexecuted.
 
-**Next controlled proposal:** [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] is approved subject to authority and dependency conditions (D-431). Its two selected replacements are not applied and six candidate checks are unexecuted.
 
-**Application readiness:** [[academy-identity-corpus-amendment-application-readiness-v0.1|Authority and dependency check]] is draft; conditional source application is blocked pending the identified checks.
 
 **A11 closeout:** [[academy-a11-closure-work-plan-v0.1|Closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] are drafted. All 26 have selected detailed-spec references; full source validation, authority resolution and closure remain open. This is not build readiness.
 
-**A11 companion clauses:** [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Three selected identity/corpus dependency amendments]] are draft; no sources amended and no tests run.
 
-**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.0|A12 registry]] are approved at initial scope (D-433); A11 reconciliation and conditional source changes remain open in parallel.
+**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|A12 registry]] are approved at initial scope (D-433); A11 current-source trace and controlled consistency corrections continue in parallel.
 
-**Next A12 review:** [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|P005–P010 assessment, voice and contract review]] is draft; selected inherited clauses and version relationships remain to reconcile, with no source amended.
 
-**A12 clause review:** [[academy-a12-legacy-adr-reconciliation-completed-review-v1.0|P005–P010 selected-clause review]] is Founder-approved at selected scope (D-434); 11 dispositions and proposed wording do not amend sources. Authority and other A11/A12 reconciliation remain open.
 
-**Next A12 proposal:** [[academy-p005-assessment-format-controlled-amendment-proposal-v0.1|P005 assessment format amendment]] is draft; old 95% progression/completion rules and source authority remain individually unresolved. No source amendment or test executed.
 
 ## Decisions, risks and controls
 
 | Priority | Matter | Current handling |
 |---|---|---|
-| 1 | Historical P001/P002/P003 and RLS | Review each before a conflicting technical decision is finalised; no blanket supersession. |
+| 1 | Fresh-baseline source consistency | Apply D-435: old Academy legacy is historical by default. Correct current documents that carried legacy-only conditions while preserving current safeguards. |
 | 2 | AI workforce identity, policy and traceability | Design each independently enforced access/handoff; no assumption Cognito or database logging supplies full audit automatically. |
 | 3 | Paid-user continuity and recovery | Existing records and backup recoverability not verified by this work; no migration or AWS resource change. |
 | 4 | Audio and provider readiness | Prepared audio required for release; production, rights and data-location checks remain separate. |
@@ -161,3 +156,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
 | v0.1 | 2026-11-23 | Completed selected-scope P005–P010 clause comparison and drafted dispositions; no source amendment. |
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
+| v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |

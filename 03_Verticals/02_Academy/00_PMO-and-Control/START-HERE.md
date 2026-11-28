@@ -16,6 +16,9 @@ tags: [academy, pmo, navigation, draft]
 
 **Start with the question, not the filename.** This page points to existing sources; it does not replace them or grant access. For the whole Academy, return to the [Academy Start Here](../START-HERE.md).
 
+
+**Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
+
 ## What do you want to know?
 
 | Question | Open | Why |
@@ -29,16 +32,9 @@ tags: [academy, pmo, navigation, draft]
 | What needs attention or could block us? | [[academy-pmo-risk-issue-dependency-register-v0.1|Risk, issue and dependency register]] | Initial register; severity and completeness require assessment. |
 | What was approved recently? | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]]; [[academy-persona-workforce-coordination-detailed-specification-v1.0|persona coordination specification]] | Six FQP requirement/check pairs applied to Assessment v1.8; initial persona coordination approved. Candidate checks are unexecuted. |
 | What contract work was approved? | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | 15 logical additions applied to three controlled v1.1 documents; the 15 candidate checks are unexecuted. |
-| What additional A11 clauses need review? | [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Identity/corpus companion proposal]] | Three selected drafts; required authority and dependency checks remain open. |
-| What is the next assessment proposal? | [[academy-p005-assessment-format-controlled-amendment-proposal-v0.1|P005 assessment format proposal]] | Draft controlled change and 95% source trace; no inherited rule silently changed. |
-| What A12 clause review was completed? | [[academy-a12-legacy-adr-reconciliation-completed-review-v1.0|Completed selected-scope review]] | Eleven findings approved at selected scope; authority and application remain open. |
-| What A12 review is next? | [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|Assessment, voice and contract ADR review]] | Draft selected P005–P010 review for Founder consideration. |
-| What is A12 and can authoring proceed? | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.0|approved initial decision/ADR registry]] | A12 initial registry is approved; A11 follow-up continues without build activity. |
+| What is A12 and can authoring proceed? | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|approved initial decision/ADR registry]] | A12 initial registry is approved; A11 follow-up continues without build activity. |
 | How will A11 be closed? | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Conditions, open work and evidence; separate from build/release. |
-| Why are the approved clauses not applied yet? | [[academy-identity-corpus-amendment-application-readiness-v0.1|Application readiness]] | Draft selected authority and dependency blockers; no source changed. |
-| What proposed source changes need review? | [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] | Approved conditional wording, authority conditions and six unexecuted candidate checks. |
 | What is the next technical batch? | [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Provenance and resolution batch]] | Approved review and direction; no inherited source amended. |
-| What needs my review now? | [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] | Approved review of eight selected items; controlled application remains conditional. |
 | What about faculty qualification? | [[academy-fqp-qualification-source-clause-review-v0.1|AG/FDE FQP review]] | Draft review of nine qualification sources, not an approval or amendment. |
 
 ## Folder map
@@ -88,3 +84,4 @@ Agents maintaining Academy: use the scoped `AGENTS.md` and update this map's lin
 | v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
 | v0.1 | 2026-11-23 | Linked completed selected-scope P005–P010 review; dispositions remain draft. |
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
+| v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
