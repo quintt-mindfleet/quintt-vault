@@ -22,7 +22,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 |---|---|---|
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
-| Review the current authoring batch | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v0.1|FQP and persona contract proposal]] | Draft coordinated service, data and enforcement additions; no tests or amendments applied yet. |
+| Review unresolved technical decisions | [[academy-inherited-technical-clause-reconciliation-review-v0.1|Inherited technical clause review]] | Selected legacy model, retrieval and database-policy clauses; draft, no technology selected. |
+| Review recent contract authoring | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | Approved additions are applied to three logical designs; candidate checks remain unexecuted. |
 | Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.0|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
 | Find an approved decision | [[academy-decision-topic-map-v0.1|Browse by subject]]; [[academy-pmo-master-index-v0.1|PMO master index]] | Subject matches are provisional. Master index is authoritative; [[academy-pmo-decision-register-v0.1|decision register]] mirrors it and trace batches are supporting evidence. |
 | Check build or release | [[academy-development-tracker-v0.1|Development tracker]] and [[academy-test-and-readiness-gate-plan-v1.0|Readiness gate plan]] | Development is paused; initial gate plan is approved but no gate is recorded as passed. Release needs separate approval. |
@@ -44,8 +45,8 @@ The existing numbered folders are a **location map, not a claim that all content
 | `04_Architecture` | [[academy-system-and-component-architecture-v1.0|A11 map]], foundations, system designs, persona charters and reconciliation. |
 | `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
 | `06_Specifications` | Current detailed specifications, logical data and service/tool contracts, and controlled amendment proposals. |
-| `07_Data-Model` | Reserved data-model location; see [[academy-logical-data-lifecycle-specification-v1.0|current logical data lifecycle specification]] in `06_Specifications`. No schema is approved here. |
-| `08_Contracts` | Reserved contract location; see [[academy-cross-system-service-contracts-v1.0|current logical service contracts]] and [[academy-persona-tool-contract-batch-v1.0|tool contracts]] in `06_Specifications`. |
+| `07_Data-Model` | Reserved data-model location; see [[academy-logical-data-lifecycle-specification-v1.1|current logical data lifecycle specification]] in `06_Specifications`. No schema is approved here. |
+| `08_Contracts` | Reserved contract location; see [[academy-cross-system-service-contracts-v1.1|current logical service contracts]] and [[academy-persona-tool-contract-batch-v1.0|tool contracts]] in `06_Specifications`. |
 | `09_Engineering-and-Build` | Reserved engineering/build material; no build authority follows from the folder. |
 | `10_Operations-and-Release` | Reserved operations/release material; gates and authorisations are separate. |
 | `11_Commercial` | Commercial work; unresolved terms are not selected by this navigation page. |
@@ -62,7 +63,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 43 |
+| `00_PMO-and-Control` | 44 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
@@ -100,3 +101,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Linked the FQP pathway proposal for Founder review. |
 | v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
 | v0.1 | 2026-11-23 | Linked the current coordinated contract proposal. |
+| v0.1 | 2026-11-23 | Recorded the approved FQP/persona contract amendment applied to three controlled versions; checks unexecuted. |
+| v0.1 | 2026-11-23 | Linked the next inherited technical reconciliation review. |

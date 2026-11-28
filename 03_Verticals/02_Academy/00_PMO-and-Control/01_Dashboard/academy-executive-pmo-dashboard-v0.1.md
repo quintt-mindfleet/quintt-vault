@@ -61,7 +61,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Historical wording:** locked A11 v1.0 and the initial gate plan predate D-427 and refer to persona coordination as a draft; Persona Coordination v1.0 is now initially approved. The earlier locked sources remain unchanged and this does not pass any gate.
 
-**Next review:** [[academy-fqp-persona-cross-system-boundary-review-v1.0|FQP and persona boundary review]] is approved initially; [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v0.1|coordinated contract proposal]] is draft, with 15 proposed additions and unexecuted checks.
+**Recent contract approval:** [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] applied 15 logical additions to service, data and enforcement v1.1 (D-429); its 15 candidate checks remain unexecuted.
+
+**Next review:** [[academy-inherited-technical-clause-reconciliation-review-v0.1|Inherited technical clause review]] is draft; P001/P002/P003 and historical RLS require individual treatment, not blanket supersession.
 
 ## Decisions, risks and controls
 
@@ -132,3 +134,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Added coordinated FQP and persona draft review queue; overall readiness unchanged. |
 | v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
 | v0.1 | 2026-11-23 | Recorded selected boundary review approval and queued coordinated contract amendment proposal. |
+| v0.1 | 2026-11-23 | Recorded the approved FQP/persona contract amendment applied to three controlled versions; checks unexecuted. |

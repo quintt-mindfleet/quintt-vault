@@ -43,8 +43,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
-- [[academy-logical-data-lifecycle-specification-v1.0|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v1.0|PostgreSQL and Boundary Enforcement]] — initial designs approved; no schema, SQL or live policy.
-- [[academy-cross-system-service-contracts-v1.0|Cross-System Service Contracts]] and [[academy-test-and-readiness-gate-plan-v1.0|Test and Readiness Gate Plan]] — initial logical contracts and gate structure approved; no tests run or gates passed.
+- [[academy-logical-data-lifecycle-specification-v1.1|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v1.1|PostgreSQL and Boundary Enforcement]] — initial designs approved; no schema, SQL or live policy.
+- [[academy-cross-system-service-contracts-v1.1|Cross-System Service Contracts]] and [[academy-test-and-readiness-gate-plan-v1.0|Test and Readiness Gate Plan]] — initial logical contracts and gate structure approved; no tests run or gates passed.
 - [[academy-decision-trace-batch-001-040-v1.0|Decision Trace D-001–040]] and [[academy-programme-entry-assessment-gaps-specification-v1.0|Programme Entry and Assessment Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-041-080-v1.0|Decision Trace D-041–080]] and [[academy-onboarding-governance-gap-requirements-v1.0|Onboarding and Governance Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-081-120-v1.0|Decision Trace D-081–120]] and [[academy-identity-learning-session-gap-requirements-v1.0|Identity and Learning Session Gap Requirements]] — initial batch approved; controlled integration remains.
@@ -92,7 +92,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Recent coordinated approval:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] applied AF-30–35 and candidate checks in Assessment v1.8; [[academy-persona-workforce-coordination-detailed-specification-v1.0|initial persona coordination]] approved. Programme/architecture clause trace, contracts, candidate test execution and readiness remain open.
 
-**Current review queue:** [[academy-fqp-persona-cross-system-boundary-review-v1.0|FQP and persona boundary review]] is approved at selected-review scope (D-428). [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v0.1|Coordinated contract amendment]] is draft for Founder review; no locked contracts amended or tests executed.
+**Recent contract approval:** [[academy-fqp-persona-cross-system-boundary-review-v1.0|FQP and persona boundary review]] approved at selected scope (D-428); [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|coordinated amendment]] applied to service, data and enforcement v1.1 (D-429). Candidate checks remain unexecuted; wider reconciliation and readiness remain open.
+
+**Next review:** [[academy-inherited-technical-clause-reconciliation-review-v0.1|Inherited technical clause review]] is draft; eight selected items require provenance and controlled conflict resolution before incompatible technical choices. This is not an all-ADR audit or a source amendment.
 
 ## Changelog
 
@@ -146,3 +148,5 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
 | v0.1 | 2026-11-23 | Added selected FQP/persona cross-system boundary review; contract and readiness work remains open. |
 | v0.1 | 2026-11-23 | Recorded boundary review approval and drafted coordinated service/data/enforcement proposal; tests and readiness remain open. |
+| v0.1 | 2026-11-23 | Applied 15 approved cross-system additions and candidate checks to controlled service/data/enforcement versions; tests not run. |
+| v0.1 | 2026-11-23 | Drafted selected inherited technical-clause reconciliation review; authority, source amendments and readiness remain open. |
