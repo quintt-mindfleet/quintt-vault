@@ -9,7 +9,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, cfopod, ethicspod, legalpod, pmopod]
-related: ["[[academy-pmo-master-index-v0.1]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.1]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.0]]", "[[academy-content-learning-delivery-detailed-specification-v1.0]]", "[[academy-decision-trace-batch-001-040-v1.0]]"]
+related: ["[[academy-pmo-master-index-v0.1]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.1]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.1]]", "[[academy-content-learning-delivery-detailed-specification-v1.1]]", "[[academy-decision-trace-batch-001-040-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-programme-entry-assessment-gaps-specification-v1.0.md"
 tags: [academy, specification, programme, assessment, traceability, locked]
 ---
