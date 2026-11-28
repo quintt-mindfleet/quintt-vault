@@ -25,7 +25,7 @@ tags: [academy, pmo, markdown, governance, draft]
 | [[academy-pmo-decision-register-v0.1|Decision Register]] | Single-file readable mirror of D-series decisions. | Master Index remains source until a controlled migration is agreed. Refresh this mirror after recording decisions; do not let two independent copies diverge. |
 | [[academy-pmo-risk-issue-dependency-register-v0.1|Risk, Issue and Dependency Register]] | Initial RAID view of possible harms, actual problems and prerequisites. | Existing R-001–003 are references to Master Index. New issue/dependency IDs originate here; reconcile related master risk records rather than inventing duplicate IDs. Ratings and ownership unknown until assessed. |
 | [[academy-authoring-tracker-v0.1|Authoring Tracker]] | Vault document authoring, review, approval and next layer. | Summary links to Master Index and architecture tracker. Never mix authoring completion with built functionality. |
-| [[academy-system-component-tracker-v0.1|System and Component Tracker]] | Logical system, component and persona design inventory with dependencies and scope. | Source for architecture design status and the fixed-cohort system KPI; grouping is provisional. |
+| [[academy-system-component-tracker-v0.1|System and Component Tracker]] | Logical system, component and persona design inventory with dependencies and scope. | Source for architecture design status and the fixed-cohort system KPI; the starting grouping is Founder-approved but can be revised through review. |
 | [[academy-development-tracker-v0.1|Development Tracker]] | Epics, features, stories, tasks/subtasks, sprint register and evidence. | No development or sprint authorised. Backlog items require approved requirements and acceptance criteria before commitment. |
 
 ## 2. Operating cadence and traceability
@@ -51,3 +51,4 @@ This initial setup does not claim the older PMO was empty: it preserves its deci
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted Markdown-first PMO file purposes, ownership, snapshot controls and RAG/KPI rules, retaining prior records. |
+| v0.1 | 2026-11-23 | Recorded approval of the starting system grouping; individual system designs remain separate. |
