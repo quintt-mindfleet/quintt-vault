@@ -10,9 +10,9 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
-  - "[[academy-operating-architecture-v1.0]]"
+  - "[[academy-operating-architecture-v1.1]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.2]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.3]]"
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
@@ -31,7 +31,7 @@ tags: [academy, mindfleet, personas, governance, foundation, locked]
 
 A persona is a **distinct AI identity** with a defined purpose, human reviewer and bounded authority. It is more than a model setting or conversational name, but is not a human employee, independent legal authority or a substitute for platform-enforced controls. A persona may use an approved model and approved tools within a particular authorised task; a model, service credential, human user and persona identity are different concepts. The precise implementation and identity representation remain for later design.
 
-Academy is the first concrete vertical for these principles. Common capabilities may later be reused in other MindFleet verticals, but no persona automatically receives a new vertical's information or authority. Applying both shared safeguards and applicable Academy rules is required. If they conflict, block the affected access and seek human review; missing vertical or organisation context must be established before dependent access. The approved [[academy-operating-architecture-v1.0|Academy Operating Architecture]] locates these principles in the Academy-wide operating model.
+Academy is the first concrete vertical for these principles. Common capabilities may later be reused in other MindFleet verticals, but no persona automatically receives a new vertical's information or authority. Applying both shared safeguards and applicable Academy rules is required. If they conflict, block the affected access and seek human review; missing vertical or organisation context must be established before dependent access. The approved [[academy-operating-architecture-v1.1|Academy Operating Architecture]] locates these principles in the Academy-wide operating model.
 
 ### Foundational mental model: a governed AI workforce
 
@@ -125,7 +125,7 @@ The Founder envisages approved persona charters translated into enforceable Post
 
 ## 9. Founder approval and remaining gate
 
-The Founder approved this Persona Foundation and the [[academy-operating-architecture-v1.0|Academy Operating Architecture]]. Approval does not approve the detailed matrix, individual charters, other locked-source amendments or the final A11 gate; outstanding reconciliation remains.
+The Founder approved this Persona Foundation and the [[academy-operating-architecture-v1.1|Academy Operating Architecture]]. Approval does not approve the detailed matrix, individual charters, other locked-source amendments or the final A11 gate; outstanding reconciliation remains.
 
 ## Changelog
 

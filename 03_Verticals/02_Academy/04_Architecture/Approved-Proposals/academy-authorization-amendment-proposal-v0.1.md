@@ -12,7 +12,7 @@ related:
   - "[[academy-authorization-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
-  - "[[academy-user-experience-and-journeys-v0.1]]"
+  - "[[academy-user-experience-and-journeys-v0.1-superseded-2026-11-23]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-authorization-amendment-proposal-v0.1.md"

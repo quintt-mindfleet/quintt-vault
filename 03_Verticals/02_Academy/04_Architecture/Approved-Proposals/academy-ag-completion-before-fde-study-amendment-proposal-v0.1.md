@@ -1,7 +1,7 @@
 ---
 title: "Academy — AG Completion Before FDE Study Amendment Proposal"
 type: vertical-kb
-status: draft
+status: archived
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -9,23 +9,23 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, ethicspod, pmopod]
 related:
-  - "[[academy-product-scope-and-first-release-boundary-v0.2]]"
-  - "[[academy-programme-and-content-architecture-v1.1]]"
-  - "[[academy-operating-architecture-v1.0]]"
-  - "[[academy-user-experience-and-journeys-v0.1]]"
-  - "[[ag-programme-purpose-and-promise-v1.0]]"
-  - "[[fde-programme-purpose-and-promise-v0.1]]"
-  - "[[fde-programme-source-and-review-register-v0.1]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23]]"
+  - "[[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23]]"
+  - "[[academy-operating-architecture-v1.0-superseded-2026-11-23]]"
+  - "[[academy-user-experience-and-journeys-v0.1-superseded-2026-11-23]]"
+  - "[[ag-programme-purpose-and-promise-v1.0-superseded-2026-11-23]]"
+  - "[[fde-programme-purpose-and-promise-v0.1-superseded-2026-11-23]]"
+  - "[[fde-programme-source-and-review-register-v0.1-superseded-2026-11-23]]"
   - "[[academy-foundation-reconciliation-batch-proposal-v0.1]]"
   - "[[academy-ag-fqp-study-gate-amendment-proposal-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-ag-completion-before-fde-study-amendment-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-ag-completion-before-fde-study-amendment-proposal-v0.1.md"
 tags: [academy, ag, fde, entry, reconciliation, draft]
 ---
 
 # Academy — AG Completion Before FDE Study Amendment Proposal
 
-> **Founder entry and preview decisions recorded; controlled source amendment remains in draft.** The Founder selected verified AG completion before FDE learner study, choosing option B in [[academy-foundation-reconciliation-batch-proposal-v0.1|the reconciliation batch]]. This reverses the no-general-prerequisite wording in the locked Programme and Content Architecture and resolves the direction question, but does not itself modify that source or approve every downstream amendment. Do not claim the sources are reconciled, a verification system exists or A11 is open.
+> **Founder-approved proposal, archived following controlled source revisions.** The Founder selected verified AG completion before FDE learner study, choosing option B in [[academy-foundation-reconciliation-batch-proposal-v0.1|the reconciliation batch]]. This proposal is incorporated in revised locked sources; verification implementation, wider reconciliation and the A11 gate remain open. Its body records the proposed treatment at review time, not a live implementation.
 
 ## 1. Selected direction
 
@@ -39,12 +39,12 @@ An FDE learner must have **verified full AG completion, including applicable for
 
 | Affected source | Current language / effect | Proposed treatment, pending controlled amendment approval |
 |---|---|---|
-| [[academy-product-scope-and-first-release-boundary-v0.2|Product Scope v0.2]] §§2 and 4.2 | FDE prerequisites are listed as open; §4.2 says AG completion before FDE is open. §4.1 separately promises two free FDE lessons. | Replace the open FDE-study prerequisite with the Founder-selected verified full AG-completion gate. Preserve the free preview before AG completion, certificate-issuance distinction and existing bundle rules; verification details remain open. Controlled version required. |
-| [[academy-programme-and-content-architecture-v1.1|Programme and Content Architecture v1.1]] §2 | Says AG completion is not a general FDE learning prerequisite; its historical blueprint note groups the older prerequisite with rejected semester assumptions. | Controlled amendment: replace the no-prerequisite statement with the verified-completion-before-FDE-study rule. Keep separate programmes and reject automatic revival of old semester design. Update the historical note to distinguish the new Founder-selected rule from the prior blueprint. |
-| [[academy-operating-architecture-v1.0|Operating Architecture v1.0]] §7 | Records the former scope/architecture discrepancy as unresolved. | Controlled update to reflect the new decision and actual amendment status, without changing other approved foundation principles. |
-| [[ag-programme-purpose-and-promise-v1.0|AG purpose and promise]] §§1 and 7 | Records the AG/FDE prerequisite and equivalent route as open. | Assess controlled clarification of the selected FDE study gate; record that no substitute route is approved for now; do not alter AG programme teaching. |
-| [[fde-programme-purpose-and-promise-v0.1|FDE purpose and promise]] and [[fde-programme-source-and-review-register-v0.1|FDE source and review register]] | Say the AG prerequisite is open or rejected with the legacy semester model. | Check lifecycle status and update or annotate through the correct controlled process. Distinguish the new rule from the old semester structure; preserve substantive FDE teaching. |
-| [[academy-user-experience-and-journeys-v0.1|Approved user journeys]] §§4–5 | Promises the first two free FDE lessons; purchase, programme clocks and enrolment are distinct. | Review journey, B2C and B2B notices, bundle purchase, verification and pending cases reflecting the confirmed preview and gate. Do not change clocks, invitation reservations or purchase timing by assumption. |
+| [[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23|Product Scope v0.2]] §§2 and 4.2 | FDE prerequisites are listed as open; §4.2 says AG completion before FDE is open. §4.1 separately promises two free FDE lessons. | Replace the open FDE-study prerequisite with the Founder-selected verified full AG-completion gate. Preserve the free preview before AG completion, certificate-issuance distinction and existing bundle rules; verification details remain open. Controlled version required. |
+| [[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23|Programme and Content Architecture v1.1]] §2 | Says AG completion is not a general FDE learning prerequisite; its historical blueprint note groups the older prerequisite with rejected semester assumptions. | Controlled amendment: replace the no-prerequisite statement with the verified-completion-before-FDE-study rule. Keep separate programmes and reject automatic revival of old semester design. Update the historical note to distinguish the new Founder-selected rule from the prior blueprint. |
+| [[academy-operating-architecture-v1.0-superseded-2026-11-23|Operating Architecture v1.0]] §7 | Records the former scope/architecture discrepancy as unresolved. | Controlled update to reflect the new decision and actual amendment status, without changing other approved foundation principles. |
+| [[ag-programme-purpose-and-promise-v1.0-superseded-2026-11-23|AG purpose and promise]] §§1 and 7 | Records the AG/FDE prerequisite and equivalent route as open. | Assess controlled clarification of the selected FDE study gate; record that no substitute route is approved for now; do not alter AG programme teaching. |
+| [[fde-programme-purpose-and-promise-v0.1-superseded-2026-11-23|FDE purpose and promise]] and [[fde-programme-source-and-review-register-v0.1-superseded-2026-11-23|FDE source and review register]] | Say the AG prerequisite is open or rejected with the legacy semester model. | Check lifecycle status and update or annotate through the correct controlled process. Distinguish the new rule from the old semester structure; preserve substantive FDE teaching. |
+| [[academy-user-experience-and-journeys-v0.1-superseded-2026-11-23|Approved user journeys]] §§4–5 | Promises the first two free FDE lessons; purchase, programme clocks and enrolment are distinct. | Review journey, B2C and B2B notices, bundle purchase, verification and pending cases reflecting the confirmed preview and gate. Do not change clocks, invitation reservations or purchase timing by assumption. |
 | Related programme materials, approved lessons and scripts | A targeted text search identifies the sources above; it is not a complete audit of every lesson or script. | Search active FDE/AG sources and scripts for contradictory entry promises; assess impact before controlled changes. No automatic teaching rewrite, audio generation or release. Preserve previous sources and approvals. |
 
 **Proposed controlled wording for the principal sources:**
@@ -70,3 +70,4 @@ Present this narrowly scoped amendment package and impacts for Founder approval,
 |---|---|---|
 | v0.1 | 2026-11-23 | Recorded Founder selection of verified AG completion before FDE study and drafted impact review; preview, certificate timing, equivalence and controlled amendments remain open. |
 | v0.1 | 2026-11-23 | Recorded Founder answers on free preview, certificate issuance and no substitute route for now; drafted revised wording for controlled amendment review. |
+| v0.1 | 2026-11-23 | Founder approved the scoped proposal; archived following controlled revisions to listed source documents. |

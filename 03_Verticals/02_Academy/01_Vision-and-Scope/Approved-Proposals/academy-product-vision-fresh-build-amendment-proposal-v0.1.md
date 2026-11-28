@@ -12,7 +12,7 @@ related:
   - "[[academy-product-definition-and-vision-v0.1-superseded-2026-11-23]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
-  - "[[academy-programme-and-content-architecture-v1.1]]"
+  - "[[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Vision-and-Scope/Approved-Proposals/academy-product-vision-fresh-build-amendment-proposal-v0.1.md"
 tags: [academy, product-vision, fresh-build, amendment, draft]

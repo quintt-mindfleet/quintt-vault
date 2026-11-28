@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[fde-programme-source-and-review-register-v0.1]]"
+  - "[[fde-programme-source-and-review-register-v0.2]]"
   - "[[fde-m01-module-overview-v0.1]]"
   - "[[fde-m01-u01-l01-python-as-an-integration-language-v0.1]]"
   - "[[fde-legacy-removal-and-history-index-v0.1|F1.1.1_Python-as-an-Integration-Language]]"

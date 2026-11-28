@@ -8,9 +8,9 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[fde-programme-purpose-and-promise-v0.1]]"
+  - "[[fde-programme-purpose-and-promise-v0.2]]"
   - "[[fde-programme-structure-and-learning-path-v0.1]]"
-  - "[[fde-programme-source-and-review-register-v0.1]]"
+  - "[[fde-programme-source-and-review-register-v0.2]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/00_Programme-Definition/fde-graduate-capability-map-v0.1.md"
 tags: [academy, fde, programme-definition, capabilities, locked]
@@ -56,7 +56,7 @@ These examples are **not** a rubric, mandated deliverables list or decision that
 
 Actual proficiency, minimum evidence and how components combine are not decided here. Formal assessment requires a disclosed standard and an assigned Quintuple-approved human assessor; AI may support under approved rules but does not independently certify. FDE-specific faculty and assessor qualification, safe technical demonstrations, project/IP rights, learner access and certificate rules require later authoring and review; AG qualification does not automatically confer FDE qualification.
 
-Use this map to review the 36 existing chapters and the progressive project design in [[fde-programme-source-and-review-register-v0.1]]. Validate each capability's teaching and practice coverage, technical accuracy, learner accessibility, time and effort before treating the programme as ready for learners. Do not conflate a repository link, successful build or AI-generated explanation with an assessed learner outcome.
+Use this map to review the 36 existing chapters and the progressive project design in [[fde-programme-source-and-review-register-v0.2]]. Validate each capability's teaching and practice coverage, technical accuracy, learner accessibility, time and effort before treating the programme as ready for learners. Do not conflate a repository link, successful build or AI-generated explanation with an assessed learner outcome.
 
 ## CHANGELOG
 

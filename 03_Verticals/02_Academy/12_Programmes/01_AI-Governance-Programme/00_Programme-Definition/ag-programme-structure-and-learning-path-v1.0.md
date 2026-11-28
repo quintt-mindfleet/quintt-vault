@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[ag-programme-purpose-and-promise-v1.0]]"
+  - "[[ag-programme-purpose-and-promise-v1.1]]"
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-programme-source-and-review-register-v1.0]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
@@ -23,7 +23,7 @@ tags: [academy, ai-governance, learning-path, programme-structure, locked]
 
 ## 1. Purpose and design status
 
-This approved document records the Founder's agreed eight-module direction and its learning path; durations and unresolved operational details remain provisional. Use it with [[ag-programme-purpose-and-promise-v1.0]] and [[ag-graduate-capability-map-v1.0]]. Modules, lessons and hours are a planning baseline to test against capability, learner and faculty evidence; they are not a final curriculum, timetable, assessment decision or learner-facing offer. No legacy document is superseded by this draft.
+This approved document records the Founder's agreed eight-module direction and its learning path; durations and unresolved operational details remain provisional. Use it with [[ag-programme-purpose-and-promise-v1.1]] and [[ag-graduate-capability-map-v1.0]]. Modules, lessons and hours are a planning baseline to test against capability, learner and faculty evidence; they are not a final curriculum, timetable, assessment decision or learner-facing offer. No legacy document is superseded by this draft.
 
 The shared proposed grammar is **Programme → Module → Lesson → Activities and evidence**. AG and FDE may use this organisational grammar without sharing content, sequence, duration or assessment. Existing AG tiers and FDE strands describe different legacy concepts; no automatic equivalence is assumed.
 
