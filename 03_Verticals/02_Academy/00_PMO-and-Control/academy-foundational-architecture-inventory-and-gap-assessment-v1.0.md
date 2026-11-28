@@ -1,8 +1,9 @@
 ---
 title: "Academy — Foundational Architecture Inventory and Gap Assessment"
 type: vertical-kb
-status: draft
-version: v0.1
+status: locked
+version: v1.0
+supersedes: "[[academy-foundational-architecture-inventory-and-gap-assessment-v0.1-archived-2026-11-23]]"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -15,13 +16,13 @@ related:
   - "[[academy-authorization-architecture-v1.1]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
   - "[[academy-persona-function-interaction-matrix-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-foundational-architecture-inventory-and-gap-assessment-v0.1.md"
-tags: [academy, pmo, architecture, inventory, reconciliation, draft]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-foundational-architecture-inventory-and-gap-assessment-v1.0.md"
+tags: [academy, pmo, architecture, inventory, reconciliation, approved]
 ---
 
 # Academy — Foundational Architecture Inventory and Gap Assessment
 
-> **Draft inventory for Founder review, not a completed audit or approved architecture.** The Founder directed an Academy operating architecture and a shared persona foundation, targeted reconciliation of existing authorities, and completion of the required foundations before detailed system/component architecture. This assessment proposes boundaries and a sequence; it does not approve new documents, decide that all gaps have been found, change locked sources, authorise a repository action, or permit development, infrastructure, deployment or release.
+> **Founder-approved working authoring plan, not a completed audit or approved architecture.** The Founder approved this inventory and its working sequence: an Academy operating architecture and a shared persona foundation, targeted reconciliation of existing authorities, and completion of required foundations before detailed system/component architecture. The inventory remains open to gaps discovered in review. It does not approve unwritten architectures, change locked sources, authorise a repository action, or permit development, infrastructure, deployment or release.
 
 ## 1. PMO sequence and meaning of the layers
 
@@ -68,7 +69,7 @@ The [[academy-architecture-reconciliation-register-v0.1|approved reconciliation 
 
 ## 4. Proposed order and review points
 
-1. Confirm this inventory and the intended boundaries with the Founder; identify any missing foundational domains. This is inventory approval only, not approval of unwritten architectures.
+1. The Founder approved this working inventory and intended boundaries; identify any missing foundational domains as review proceeds. This is inventory approval only, not approval of unwritten architectures.
 2. Perform a source-by-source comparison of the approved scope, authorization and governance requirements against the four persona directions, with references to exact clauses and material impacts. Check learning, Tutor, content, assessment, lesson and inherited authorities as relevant; preserve all source versions. Present scoped amendment proposals for explicit approval where needed, not a blanket amendment.
 3. Draft the Academy Operating Architecture, linking approved authorities and clearly identifying any unresolved conflicts. Review with the Founder before approval and preserve the source lifecycle.
 4. Draft the Persona Foundation Architecture against the reconciled boundaries, including four distinct identities and human oversight; review and obtain Founder approval separately. The detailed [[academy-persona-function-interaction-matrix-v0.1|interaction matrix]] and persona charters remain separately reviewable.
@@ -77,12 +78,13 @@ The [[academy-architecture-reconciliation-register-v0.1|approved reconciliation 
 
 These steps are an authoring sequence, not a deployment plan or a promise that a legal, security, production-readiness or service test has occurred. Responsibilities and timelines remain open. Development and external actions require separate authority.
 
-## 5. Decisions requested
+## 5. Founder approval and remaining decisions
 
-Confirm or adjust: (1) the two proposed foundational candidates and boundaries; (2) the conditional, not automatic, treatment of additional Support/Ethics foundations; (3) the reconciliation-first order; (4) the reviewed completion gate before A11; and (5) the requirement to reassess other Academy domains before treating the inventory as complete. Founder approval of the inventory would not itself approve the two architectures or any amendment.
+The Founder approved this working inventory and plan. The two foundational candidates and their boundaries, conditional treatment of additional Support/Ethics foundations, reconciliation-first order and acceptance gate before A11 guide authoring. Reassess other Academy domains as review proceeds. This approval does not approve the two unwritten architectures, any amendment or final gate criteria; those require separate Founder review.
 
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted focused foundational inventory and gap assessment following the Founder's layer and sequence decisions. |
+| v1.0 | 2026-11-23 | Founder approved the working inventory and authoring plan; preserved draft, with architecture approval, source reconciliation and final gate criteria still open. |
