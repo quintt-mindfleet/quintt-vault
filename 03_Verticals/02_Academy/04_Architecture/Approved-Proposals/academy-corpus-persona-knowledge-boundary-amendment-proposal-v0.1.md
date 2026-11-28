@@ -11,11 +11,11 @@ persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
   - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23]]"
   - "[[academy-mindfleet-persona-foundation-brief-v0.1-archived-2026-11-23]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/Approved-Proposals/academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1.md"

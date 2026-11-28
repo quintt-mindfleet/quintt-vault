@@ -11,7 +11,7 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, ethicspod]
 related:
   - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-programme-and-content-architecture-v1.2]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
@@ -61,7 +61,7 @@ The Founder's rose-garden story illustrates the difficulty of choosing and conti
 
 Academy is intended for **any learner who can benefit from an approved programme, subject to that programme's entry requirements**. Learning may support meaningful work, entrepreneurship or other purposes beyond employment. AI Governance (AG) and Forward Deployed Engineer (FDE) are the initial programmes, not the limits of the Academy's long-term purpose.
 
-Learners may participate directly or through an organisation-sponsored relationship. Their accounts, records and access remain governed by the approved [[academy-authorization-architecture-v1.1|Authorization Architecture]]: B2C and B2B accounts and emails are separate, and a personal learning record is not transferred to an organisation account. An organisation receives only the information authorised for its relationship, not private tutor conversations or raw answers by default.
+Learners may participate directly or through an organisation-sponsored relationship. Their accounts, records and access remain governed by the approved [[academy-authorization-architecture-v1.2|Authorization Architecture]]: B2C and B2B accounts and emails are separate, and a personal learning record is not transferred to an organisation account. An organisation receives only the information authorised for its relationship, not private tutor conversations or raw answers by default.
 
 Faculty and assessors are also essential participants. Quintuple owns the current AG and FDE curriculum IP and controls their faculty and assessment arrangements. The applicable Faculty Qualification Programmes prepare people for those roles; qualification and assignment are distinct decisions. Organisations do not appoint Quintuple assessors.
 
@@ -118,7 +118,7 @@ The vision must ultimately be tested with learners and faculty. Candidate areas 
 
 ## 9. Relationship to approved material and open work
 
-This approved document is a product-level expression of Founder direction. The locked [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture]], [[academy-authorization-architecture-v1.1|Authorization Architecture]], [[academy-tutor-architecture-v1.1|Tutor Architecture]], [[academy-programme-and-content-architecture-v1.2|Programme and Content Architecture]] and [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification Architecture]] remain in force. Programme-level approved content governs programme-specific learning and assessment. If later scope or design reveals a conflict, record it and seek a controlled amendment; do not silently override locked material.
+This approved document is a product-level expression of Founder direction. The locked [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture]], [[academy-authorization-architecture-v1.2|Authorization Architecture]], [[academy-tutor-architecture-v1.1|Tutor Architecture]], [[academy-programme-and-content-architecture-v1.2|Programme and Content Architecture]] and [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification Architecture]] remain in force. Programme-level approved content governs programme-specific learning and assessment. If later scope or design reveals a conflict, record it and seek a controlled amendment; do not silently override locked material.
 
 Approved product scope and first-release boundaries are recorded in [[academy-product-scope-and-first-release-boundary-v0.3]]. Continue controlled review of existing locked architectures and affected sources, then identify any additional architectures and complete the Academy requirements before separately authorised local development. Author detailed specifications, data, contracts and build guidance against approved decisions; consult historical evidence where useful without assuming implementation reuse. The [[academy-pmo-master-index-v0.1|PMO master index]] tracks this work. Product definition is not permission to alter old repositories, begin development, deploy or release.
 

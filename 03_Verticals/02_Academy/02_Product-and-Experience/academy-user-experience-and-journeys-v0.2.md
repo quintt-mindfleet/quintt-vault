@@ -13,7 +13,7 @@ related:
   - "[[academy-product-definition-and-vision-v0.2]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.3]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
   - "[[academy-pmo-master-index-v0.1]]"

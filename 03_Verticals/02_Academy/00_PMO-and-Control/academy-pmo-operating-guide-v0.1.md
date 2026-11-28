@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[academy-executive-pmo-dashboard-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-pmo-operating-guide-v0.1.md"
 tags: [academy, pmo, operating-guide, draft]
 ---

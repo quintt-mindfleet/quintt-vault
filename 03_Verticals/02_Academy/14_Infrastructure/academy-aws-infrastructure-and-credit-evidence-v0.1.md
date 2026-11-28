@@ -11,7 +11,7 @@ persona_routing: [masterpod, ctopod, cfopod, ethicspod, pmopod]
 related:
   - "[[academy-operating-architecture-v1.1]]"
   - "[[academy-persona-foundation-architecture-v1.0]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
   - "[[Academy-Platform-Infra-Spec-v1.0]]"
   - "[[academy-pmo-master-index-v0.1]]"
@@ -27,7 +27,7 @@ tags: [academy, infrastructure, aws, credits, evidence, draft]
 
 - Pursue a cost-conscious **AWS-first** direction and consider available AWS credits and existing services when evaluating the Academy design. The Founder intends a **PostgreSQL-centred** structured-data and enforceable-policy foundation, translating approved rules and persona charters into real controls, not merely storing their text. A persona is a governed actor, not automatically a customer tenant. Independent checks apply to each task, tool, handoff and data access; database controls do not by themselves secure model calls, files or every application path.
 - PostgreSQL-centred does **not** mean PostgreSQL must be the only database or service. Other AWS services or suitable technologies may be considered when justified by requirements, safety, cost and separately approved architecture; no additional product is selected by the Founder’s historical experiments.
-- Start from the existing fresh local PostgreSQL direction. Evaluate AWS-hosted PostgreSQL, including RDS and Aurora PostgreSQL, later; neither product, one production database instance, nor reuse of any particular existing database is selected. Pooled infrastructure with logical organisation isolation remains the recommended starting direction in [[academy-authorization-architecture-v1.1|Authorization Architecture]]; isolation must be designed and tested.
+- Start from the existing fresh local PostgreSQL direction. Evaluate AWS-hosted PostgreSQL, including RDS and Aurora PostgreSQL, later; neither product, one production database instance, nor reuse of any particular existing database is selected. Pooled infrastructure with logical organisation isolation remains the recommended starting direction in [[academy-authorization-architecture-v1.2|Authorization Architecture]]; isolation must be designed and tested.
 - Reuse or improve existing AWS services **where verified and appropriate**, without assuming that usage means they are suitable, safe, currently active or exclusively Academy resources. Review dependencies and existing learner/payment records before any proposed change. No deletion, migration, restoration, redeployment or resource modification follows.
 - S3 is the intended direction for audio/files. Cognito for human identity, AWS service identities and Bedrock model access are candidates for assessment, not evidence of selection or operation. Confirm actual model/API, service terms, applicable credit usage and India learner-data storage and AI-processing requirements before use. The fictional-project US/EU exception does not automatically extend to learner records.
 - Required foundations and reconciliation precede A11; system/component architecture, data design, executable policies, infrastructure specifications, service selection and release follow separate approvals. [[Academy-Platform-Infra-Spec-v1.0|Historical infrastructure specification]] is reference material and must be individually reconciled; it does not establish current infrastructure.

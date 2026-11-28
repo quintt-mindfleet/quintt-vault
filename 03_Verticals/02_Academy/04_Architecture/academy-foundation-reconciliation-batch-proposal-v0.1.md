@@ -13,8 +13,8 @@ related:
   - "[[academy-persona-foundation-architecture-v1.0]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23]]"
   - "[[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23]]"
-  - "[[academy-authorization-architecture-v1.1]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
+  - "[[academy-authorization-architecture-v1.1-superseded-2026-11-23]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23]]"
   - "[[academy-persona-authorization-governance-source-review-v0.1]]"
   - "[[academy-foundation-batch-source-review-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
@@ -31,6 +31,9 @@ tags: [academy, architecture, reconciliation, governance, draft]
 
 **Subsequent controlled change:** The Founder approved the [[academy-ag-completion-before-fde-study-amendment-proposal-v0.1|AG-before-FDE amendment]], incorporated in revised locked sources. Verified full AG completion gates FDE study beyond the first two free preview lessons; verification implementation and unrelated reconciliation remain open. Earlier AG/FDE findings and options below are historical.
 
+
+**Subsequent Founder approval:** The Founder approved the persona-related amendments in §3 A–B. They are incorporated into [[academy-authorization-architecture-v1.2|Authorization Architecture v1.2]] and [[academy-governance-ethics-privacy-security-requirements-v0.2|Governance Requirements v0.2]]. §3 C historical-status corrections were not included in that approval and remain a separate controlled task. Other text below is the historical proposal snapshot.
+
 ## 1. What is decided, and what is not
 
 | Item | Source evidence | Assessment / follow-up |
@@ -38,8 +41,8 @@ tags: [academy, architecture, reconciliation, governance, draft]
 | Academy operating and persona foundations | [[academy-operating-architecture-v1.0-superseded-2026-11-23|Operating v1.0]]; [[academy-persona-foundation-architecture-v1.0|Persona Foundation v1.0]] | Both Founder-approved. Other locked sources remain effective and need individual reconciliation; approval does not itself close the foundation gate. |
 | **AG completion before FDE learner study** | [[academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23|Scope v0.2]] §4.2 says open; [[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23|Programme and Content v1.1]] §2 says no general AG-completion prerequisite. | Material source difference. Ask the Founder to confirm the intended rule; do not interpret a decision from a bundle purchase. Proposed wording in §2 is conditional. |
 | **AG FQP study** | [[academy-ag-fqp-study-gate-amendment-proposal-v0.1|Founder-approved AG FQP amendment]]; Scope v0.2 §6. | Verified completion of all AG requirements including formal assessment precedes AG FQP study; certificate issuance may follow verified completion. Bundle purchase may precede it. Earlier unresolved-conflict notes in Scope §§1, 6 and 12 and other earlier sources are historical and need controlled contextual correction, not a new approval of the gate. |
-| **Bundled learner seats and programme credits** | [[academy-authorization-architecture-v1.1|Authorization v1.1]] §5; Scope v0.2 §§1, 5, 11–12. | Authorization records one seat with one or multiple programme entitlements and programme-specific credits, including AG removal while FDE remains active. Scope's unresolved reconciliation notes need contextual correction. Credit value, validity, accounting and fractional-credit purchase remain open; do not invent commercial terms. |
-| **Persona governance** | Scope v0.2 §9.1; approved Persona Foundation; [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements]] §§4–5; Authorization §§2, 4, 6–8. | The approved persona direction expands sources previously focused on human roles and Tutor. Propose narrow additive language; preserve current support exceptions and required protections. This review does not establish that every omission is a contradiction. |
+| **Bundled learner seats and programme credits** | [[academy-authorization-architecture-v1.1-superseded-2026-11-23|Authorization v1.1]] §5; Scope v0.2 §§1, 5, 11–12. | Authorization records one seat with one or multiple programme entitlements and programme-specific credits, including AG removal while FDE remains active. Scope's unresolved reconciliation notes need contextual correction. Credit value, validity, accounting and fractional-credit purchase remain open; do not invent commercial terms. |
+| **Persona governance** | Scope v0.2 §9.1; approved Persona Foundation; [[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23|Governance Requirements]] §§4–5; Authorization §§2, 4, 6–8. | The approved persona direction expands sources previously focused on human roles and Tutor. Propose narrow additive language; preserve current support exceptions and required protections. This review does not establish that every omission is a contradiction. |
 
 ## 2. Founder decision required: FDE learner entry
 
@@ -95,3 +98,4 @@ Replace historical statements that still describe bundled-seat accounting and AG
 | v0.1 | 2026-11-23 | Added subsequent Founder decision selecting B; preserved the earlier options as a historical discussion snapshot. |
 | v0.1 | 2026-11-23 | Linked subsequent Founder clarifications on preview, certificate and equivalence. |
 | v0.1 | 2026-11-23 | Added later AG-before-FDE controlled amendment status; historical analysis retained. |
+| v0.1 | 2026-11-23 | Recorded Founder approval and incorporation of persona-related additions only; section C remains separate. |

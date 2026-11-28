@@ -14,7 +14,7 @@ related:
   - "[[fde-practice-and-application-index-v0.1]]"
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[ag-formal-assessment-combined-review-v0.2]]"
   - "[[fde-certificate-and-issuance-proposal-v0.1]]"
   - "[[fde-opencode-advisory-audit-scale-v0.1]]"

@@ -17,7 +17,7 @@ persona_routing:
   - designpod
   - ethicspod
 related:
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-repository-audit-summary-v1.0]]"
   - "[[academy-repository-audit-tutor-v1.0]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
@@ -39,7 +39,7 @@ Quintuple Academy is an AI-native learning experience platform built as **Intell
 
 ## 2. Boundaries and related documents
 
-- [[academy-authorization-architecture-v1.1]] defines identity, scoped authority, sponsor visibility, entitlements and seat-credit direction. This learning architecture does not replace it.
+- [[academy-authorization-architecture-v1.2]] defines identity, scoped authority, sponsor visibility, entitlements and seat-credit direction. This learning architecture does not replace it.
 - [[academy-repository-audit-summary-v1.0]] and [[academy-repository-audit-tutor-v1.0]] are historical source-only audit evidence, not proof that the target experience exists or works. The Founder selected fresh development and fresh authoring rather than repair or automatic reuse. Old MVP implementation documents are references, not the fresh-build blueprint; leave old repositories untouched until a separately authorised later decision.
 - [[Lesson-Module-Architecture-v1.0]], [[Academy-Platform-Tutor-Architecture-v1.0]] and [[academy-corpus-and-persona-knowledge-boundary-v1.1]] are earlier Academy documents intended for later reconciliation and, where approved, controlled supersession by the appropriate redesigned documents. The lesson document includes time-lock and content-protection rules; the tutor and corpus documents specify legacy constraints. Their treatment requires an explicit mapping and the applicable amendment and supersession process. This document does not silently amend, archive or supersede them. Earlier specifications may conflict with this direction; no blanket authority resolution is implied.
 - The new Academy System Architecture has been discussed but has not yet been authored. This document does not assert a parent link to a nonexistent document.

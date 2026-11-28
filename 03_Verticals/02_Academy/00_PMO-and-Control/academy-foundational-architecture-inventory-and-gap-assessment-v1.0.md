@@ -13,7 +13,7 @@ related:
   - "[[academy-pmo-master-index-v0.1]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.3]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
-  - "[[academy-authorization-architecture-v1.1]]"
+  - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
   - "[[academy-persona-function-interaction-matrix-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-foundational-architecture-inventory-and-gap-assessment-v1.0.md"
@@ -44,14 +44,14 @@ This is a focused classification of sources checked for this assessment, **not**
 
 | Approved source | Existing foundation | Review triggered by current scope |
 |---|---|---|
-| [[academy-authorization-architecture-v1.1|Authorization Architecture v1.1]] | Roles, scopes, permission conditions and support boundaries. | Compare specific persona identities, independent tool/handoff checks, Founder denial review and kill switch with existing permission and exception rules. Propose changes only where needed. |
+| [[academy-authorization-architecture-v1.1-superseded-2026-11-23|Authorization Architecture v1.1]] | Roles, scopes, permission conditions and support boundaries. | Compare specific persona identities, independent tool/handoff checks, Founder denial review and kill switch with existing permission and exception rules. Propose changes only where needed. |
 | [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture v1.1]] | Governed learner journey, learning and human involvement. | Check named persona handoffs, free versus paid experience and support against approved journeys. |
 | [[academy-tutor-architecture-v1.1|Tutor Architecture v1.1]] | Tutor teaching, grounding, memory, human oversight and evaluation. | Check Lumi's relationship to other personas, use of tools, disclosure and current scope without weakening teaching or assessment. |
 | [[academy-programme-and-content-architecture-v1.2|Programme and Content Architecture v1.1]] | Programme structure, content layers, access and controlled change. | Check the conceptual interaction between approved content and persona roles, including scoped audits and source lineage. |
 | [[academy-assessment-and-certification-architecture-v1.1|Assessment and Certification Architecture v1.1]] | Assessment, evidence, human decisions and certificates. | Verify persona help, role boundaries and evidence privacy do not contradict disclosed assessment rules or human decisions. |
 | [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus and Persona Knowledge Boundary v1.1]] | Approved teaching foundation, permissible general model knowledge and source-to-production boundaries. | Check that the new persona foundation and function access preserve this boundary; technical retrieval design remains later work. |
 | [[academy-lesson-experience-and-content-blueprint-v1.1|Lesson Experience and Content Blueprint]] and [[academy-lesson-and-tutor-delivery-decision-v1.1|Lesson and Tutor Delivery Decision]] | Approved lesson-experience and delivery foundations/decisions. | Check persona wording, paid/free experience, written/audio delivery and continuity; they are not proposed new architectures. |
-| [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements]] | Locked governance, ethics, privacy, security, assessment and release requirements. | Compare advisory Pris, trace records, human support and incident rules; assess appropriate privacy/legal review and scoped amendments if needed. It is not silently renamed or replaced. |
+| [[academy-governance-ethics-privacy-security-requirements-v0.2|Governance Requirements]] | Locked governance, ethics, privacy, security, assessment and release requirements. | Compare advisory Pris, trace records, human support and incident rules; assess appropriate privacy/legal review and scoped amendments if needed. It is not silently renamed or replaced. |
 | [[academy-product-scope-and-first-release-boundary-v0.3|Product Scope v0.2]] and [[academy-mindfleet-persona-foundation-brief-v1.0|Persona Foundation Brief]] | Approved product scope and conceptual persona direction, respectively. | Scope includes Orbi, Pris, Nex and human-support route; brief is conceptual, not a detailed platform architecture or blanket amendment. Reconcile any stale references through the applicable process. |
 
 The [[academy-architecture-reconciliation-register-v0.1|approved reconciliation register]] is a starting register, not proof of completed reconciliation. Its historical findings must be checked against later approved amendments rather than blindly treated as either open or resolved. Legacy technical ADRs and inherited canon require individual review; older MVP code and specifications are historical context, not a fresh-build blueprint.

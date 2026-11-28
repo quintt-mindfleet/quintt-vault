@@ -11,8 +11,8 @@ persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
   - "[[academy-foundational-architecture-inventory-and-gap-assessment-v1.0]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.3]]"
-  - "[[academy-authorization-architecture-v1.1]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.1]]"
+  - "[[academy-authorization-architecture-v1.1-superseded-2026-11-23]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23]]"
   - "[[academy-persona-function-interaction-matrix-v0.1]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
   - "[[academy-pmo-master-index-v0.1]]"
@@ -24,9 +24,12 @@ tags: [academy, personas, authorization, governance, reconciliation, draft]
 
 > **Draft analysis, not a controlled amendment or a complete audit.** This first pass compares specific clauses of the two locked sources with the Founder-approved first-release persona scope and selected later decisions. It identifies compatible requirements, coverage gaps and issues needing decisions; it does not change either source, confer access, establish legal compliance or authorise development or release. Legal/privacy obligations and operational evidence need appropriate specialist review.
 
+
+**Subsequent status:** Founder-approved persona additions are incorporated in [[academy-authorization-architecture-v1.2|Authorization v1.2]] and [[academy-governance-ethics-privacy-security-requirements-v0.2|Governance Requirements v0.2]]. The analysis below is a historical draft snapshot; detailed privacy, operational and other source reconciliation remain open.
+
 ## 1. Review basis
 
-Following the [[academy-foundational-architecture-inventory-and-gap-assessment-v1.0|Founder-approved working inventory]], review the [[academy-authorization-architecture-v1.1|Authorization Architecture v1.1]] and [[academy-governance-ethics-privacy-security-requirements-v0.1|Governance Requirements v0.1]] against [[academy-product-scope-and-first-release-boundary-v0.3|Product Scope v0.2]], especially §§2, 4.1 and 9.1. Refer to [[academy-persona-function-interaction-matrix-v0.1|the draft interaction matrix]] for examples, not as an approved permission grant. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] remains locked historical evidence, not a completed audit. This focused review does not claim to cover every other architecture, programme document or inherited ADR.
+Following the [[academy-foundational-architecture-inventory-and-gap-assessment-v1.0|Founder-approved working inventory]], review the [[academy-authorization-architecture-v1.1-superseded-2026-11-23|Authorization Architecture v1.1]] and [[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23|Governance Requirements v0.1]] against [[academy-product-scope-and-first-release-boundary-v0.3|Product Scope v0.2]], especially §§2, 4.1 and 9.1. Refer to [[academy-persona-function-interaction-matrix-v0.1|the draft interaction matrix]] for examples, not as an approved permission grant. The [[academy-architecture-reconciliation-register-v0.1|starting reconciliation register]] remains locked historical evidence, not a completed audit. This focused review does not claim to cover every other architecture, programme document or inherited ADR.
 
 ## 2. Authorization Architecture comparison
 
@@ -61,3 +64,4 @@ Additional review is still needed for learning, Tutor, programme/content, assess
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted a focused clause-level comparison of locked authorization and governance requirements against approved persona scope. |
+| v0.1 | 2026-11-23 | Added subsequent approval and source-revision status; preserved original analysis. |
