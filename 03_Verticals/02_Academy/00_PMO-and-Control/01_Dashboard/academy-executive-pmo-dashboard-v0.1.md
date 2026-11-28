@@ -78,6 +78,8 @@ tags: [academy, pmo, executive-dashboard, living]
 
 
 
+**Next controlled correction:** [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v0.1|Fresh-baseline legacy-reference correction]] proposes 12 exact changes across A11, Infrastructure and AI Teaching; current locked sources remain unchanged pending review. D-435 is already in force.
+
 ## Decisions, risks and controls
 
 | Priority | Matter | Current handling |
@@ -157,3 +159,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Completed selected-scope P005–P010 clause comparison and drafted dispositions; no source amendment. |
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
+| v0.1 | 2026-11-23 | Recorded D-436 and drafted focused current-source correction implementing D-435. |
