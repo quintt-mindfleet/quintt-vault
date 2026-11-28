@@ -1,0 +1,95 @@
+---
+title: "Academy — Start Here"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-executive-pmo-dashboard-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-system-and-component-architecture-v0.1]]", "[[academy-nex-persona-charter-v1.0]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/START-HERE.md"
+tags: [academy, navigation, routing, draft]
+---
+
+# Academy — Start Here
+
+This is the **single starting point for Academy**. It helps the Founder and authorised agents find the right source; it is a navigation aid, not a new policy, approval, live system or permission to read restricted material. The existing source documents remain authoritative within their stated scopes. This is an Academy pilot and does not change the rest of the vault.
+
+## Founder: where do I go?
+
+| If you want to… | Open | What it tells you |
+|---|---|---|
+| Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
+| See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
+| Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v0.1|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 is draft**, pending an explicit Founder decision. |
+| Find an approved decision | [[academy-pmo-master-index-v0.1|PMO master index]]; [[academy-pmo-decision-register-v0.1|Decision register]] | Master index is authoritative; decision register mirrors it. Trace batches are supporting evidence, not a replacement. |
+| Check build or release | [[academy-development-tracker-v0.1|Development tracker]] and [[academy-test-and-readiness-gate-plan-v1.0|Readiness gate plan]] | Development is paused; initial gate plan is approved but no gate is recorded as passed. Release needs separate approval. |
+| Find programme or audio work | [[academy-fqp-qualification-source-clause-review-v0.1|FQP review]]; [[academy-tutor-scripts-index-v0.1|Tutor scripts index]]; [[academy-audio-filename-dictionary-v0.3|Audio filename dictionary]] | Qualification review is draft; scripts and audio have separate authoring, QC and release requirements. |
+| Understand the personas | [[academy-nex-persona-charter-v1.0|Nex charter]], [[academy-persona-foundation-architecture-v1.0|Persona foundation]], [[academy-persona-workforce-coordination-detailed-specification-v0.1|coordination draft]] | Approved initial boundaries and proposed coordination; charters do not create live access. |
+
+For present status, use the linked records rather than treating this page as a live dashboard. The initial gap inventory is [[academy-gap-integration-progress-count-v0.1|75 completed of 75 scoped IDs]], not overall Academy completion.
+
+## Academy folder map
+
+The existing numbered folders are a **location map, not a claim that all content is complete or already in its final place**. For example, current logical data and contract documents are in `06_Specifications`, even though `07_Data-Model` and `08_Contracts` exist. Check the source links, not the folder name alone. Empty placeholder directories are not completed work.
+
+| Folder | Intended use / where to start |
+|---|---|
+| `00_PMO-and-Control` | Working status, decisions, reviews, risks and gates; start with the dashboard and trackers above. |
+| `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.4|Product scope and first-release boundary]]. |
+| `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.3|User experience and journeys]]. |
+| `03_Governance-and-Compliance` | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance, ethics, privacy and security requirements]]. |
+| `04_Architecture` | [[academy-system-and-component-architecture-v0.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
+| `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
+| `06_Specifications` | Current detailed specifications, logical data and service/tool contracts, and controlled amendment proposals. |
+| `07_Data-Model` | Reserved data-model location; see [[academy-logical-data-lifecycle-specification-v1.0|current logical data lifecycle specification]] in `06_Specifications`. No schema is approved here. |
+| `08_Contracts` | Reserved contract location; see [[academy-cross-system-service-contracts-v1.0|current logical service contracts]] and [[academy-persona-tool-contract-batch-v1.0|tool contracts]] in `06_Specifications`. |
+| `09_Engineering-and-Build` | Reserved engineering/build material; no build authority follows from the folder. |
+| `10_Operations-and-Release` | Reserved operations/release material; gates and authorisations are separate. |
+| `11_Commercial` | Commercial work; unresolved terms are not selected by this navigation page. |
+| `12_Programmes` | AG, FDE and their faculty qualification programme sources; respect access restrictions and version status. |
+| `13_Tutor-Scripts` | Scripts, approved audio naming and related delivery authoring. |
+| `14_Infrastructure` | [[academy-aws-infrastructure-and-credit-evidence-v0.1|AWS evidence]]; credit snapshot is not a live inventory. |
+| `Archive` | Historical Academy reference, not automatically current authority. Do not change or use it to override current sources without review. |
+
+<!-- ACADEMY-DIRECTORY-INVENTORY:START -->
+
+### Folder inventory (generated)
+
+Counts include regular, non-hidden Markdown files under each folder; they do not indicate approval, access rights or completeness. Run the updater after changes. No file contents or individual filenames are listed.
+
+| Academy folder | Markdown files in folder and subfolders |
+|---|---:|
+| `00_PMO-and-Control` | 29 |
+| `01_Vision-and-Scope` | 3 |
+| `02_Product-and-Experience` | 3 |
+| `03_Governance-and-Compliance` | 1 |
+| `04_Architecture` | 43 |
+| `05_ADR` | 0 |
+| `06_Specifications` | 51 |
+| `07_Data-Model` | 0 |
+| `08_Contracts` | 0 |
+| `09_Engineering-and-Build` | 0 |
+| `10_Operations-and-Release` | 0 |
+| `11_Commercial` | 0 |
+| `12_Programmes` | 376 |
+| `13_Tutor-Scripts` | 85 |
+| `14_Infrastructure` | 1 |
+| `Archive` | 50 |
+
+<!-- ACADEMY-DIRECTORY-INVENTORY:END -->
+
+## Agent route and maintenance
+
+1. Read this map, the repository's `AGENTS.md`, and applicable Academy authority before doing the task. Locate the relevant source, check its status and classification, and observe all access restrictions. A link is not a grant.
+2. For a Founder request, apply the Masterpod coordination lens and relevant approved persona charters; consult the actual sources. Do not claim Nex or any specialist actually ran, communicated, reviewed or accessed a system unless that happened. Nex's approved Academy charter does not grant cross-persona privileges or create a live workforce.
+3. Keep Founder-approved rules, human-reserved decisions and source authority distinct from proposals. Independently authorise each persona handoff, tool and data access; no inherited permissions. Route actual denied persona requests as the applicable governance sources require. Never use navigation to bypass privacy, safety or scope checks.
+4. After Academy files or directories change, update the human-curated links, labels and statuses **when affected**, then run `python3 03_Verticals/02_Academy/academy-update-navigation.py` from the repository root; verify with `python3 03_Verticals/02_Academy/academy-update-navigation.py --check`. The script refreshes only the generated folder inventory, not document status or decisions. If it is not run, the inventory may be stale; there is no background watcher or automatic Obsidian update.
+5. No Academy content is moved by this page. Before a consequential reorganisation, inventory affected files, inbound links and metadata, agree the precise scope and impact, preserve locked/history rules, and validate the move. This pilot is a learning baseline for possible later vault redesign, **not approval to change other vault areas**.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created one Academy entry point for Founder navigation and agent routing; folder inventory maintained separately from source authority. |

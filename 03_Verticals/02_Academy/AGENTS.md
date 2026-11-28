@@ -1,0 +1,8 @@
+# Academy navigation instructions
+
+These instructions apply only within `03_Verticals/02_Academy/` and supplement the repository-root `AGENTS.md`; they do not change its authority or permit work outside the user's authorisation.
+
+- Begin Academy work with `START-HERE.md`, then consult the relevant current sources, status, classification and applicable access restrictions. Navigation links and folder counts are not permissions, approval or evidence of implementation.
+- Apply relevant persona charters as a reasoning/routing lens, not proof of delegation, independent review, live persona communication or access. Distinguish the Academy Nex charter from the broader Masterpod scope; do not infer unapproved hierarchy or inherited authority.
+- When an Academy change affects the entry page's curated routes, labels or status statements, update them against authoritative source records. After any Academy file or directory change, run `python3 03_Verticals/02_Academy/academy-update-navigation.py` from the repository root, then run the same command with `--check`. Include any resulting navigation update in the scoped change. The updater maintains only directory counts; it does not verify semantic accuracy, statuses or access rights. If unable to run it, report that explicitly.
+- Respect locked documents, historical references and versioning. For consequential structural migrations, agree scope and impact first; inventory and repair applicable inbound links and paths without silently rewriting locked sources. The Academy pilot does not authorise vault-wide changes or product development.
