@@ -104,3 +104,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Recorded final snapshot trace/integration register approval; proposed first bounded amendment, with clause trace and readiness incomplete. |
 | v0.1 | 2026-11-23 | Applied faculty-bundle amendment; drafted next FDE scenario/submission amendment. No tests or development authorised. |
 | v0.1 | 2026-11-23 | Applied GAP-04–07 source amendment and drafted GAP-08–10 assessment proposal; no tests run or development authorised. |
+| v0.1 | 2026-11-23 | Applied GAP-08–10 assessment amendment and drafted OG-01–06 proposal; no tests run or development authorised. |

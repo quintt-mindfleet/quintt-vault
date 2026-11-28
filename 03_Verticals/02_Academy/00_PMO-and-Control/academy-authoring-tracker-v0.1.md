@@ -39,7 +39,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-content-learning-delivery-detailed-specification-v1.1|Content and Learning Delivery v1.1]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.0|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.1|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.0|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.0|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.2|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.0|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
@@ -57,7 +57,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-decision-trace-batch-361-406-v1.0|Decision Trace D-361–406]] and [[academy-approved-gap-integration-register-v1.0|Approved Gap Integration Register]] — initial trace and planning register approved; individual amendments remain separate.
 - [[academy-faculty-bundle-eligibility-controlled-amendment-proposal-v1.0|Faculty Bundle and Eligibility Amendment]] — approved and applied to organisation and payments v1.1; four candidate checks unexecuted.
 - [[academy-fde-scenario-submission-delivery-controlled-amendment-proposal-v1.0|FDE Scenario, Submission and Delivery Amendment]] — approved and applied to content and assessment v1.1; four candidate checks unexecuted.
-- [[academy-professional-review-and-fde-audit-controlled-amendment-proposal-v0.1|Professional Review and FDE Audit Amendment Proposal]] — draft for specific controlled review; assessment v1.1 unchanged by the draft.
+- [[academy-professional-review-and-fde-audit-controlled-amendment-proposal-v1.0|Professional Review and FDE Audit Amendment]] — approved and applied to assessment v1.2; candidate checks unexecuted.
+- [[academy-onboarding-role-home-support-controlled-amendment-proposal-v0.1|Onboarding, Role Home and Support Amendment Proposal]] — draft for specific controlled review; three current specifications unchanged by the draft.
 
 ## Changelog
 
@@ -90,3 +91,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded final snapshot trace/integration plan approval and drafted first specific GAP-01–03 amendment proposal. |
 | v0.1 | 2026-11-23 | Applied approved GAP-01–03 amendments to organisation/payments and drafted GAP-04–07 proposal; tests and development remain unexecuted/unauthorised. |
 | v0.1 | 2026-11-23 | Applied approved GAP-04–07 amendment and drafted GAP-08–10 assessment amendment; no tests run. |
+| v0.1 | 2026-11-23 | Applied approved GAP-08–10 assessment amendment and drafted OG-01–06 onboarding/role/support proposal; no tests run. |
