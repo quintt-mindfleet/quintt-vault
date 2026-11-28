@@ -24,27 +24,27 @@ tags: [academy, architecture, systems, components, tracker, draft]
 
 ## Reading this tracker
 
-A **system** groups a purpose; a **component** is a logical responsibility within it. A system or component may be combined, divided or implemented using one or multiple services after architecture and cost/security decisions. IDs remain stable when names change; retire rather than reuse IDs, record splits/merges and update the denominator before reporting progress. The first-release column means **candidate requirement for assessment against approved scope**, not an implemented or separately approved service. Status here concerns each system’s architecture authoring only: **Not separately drafted → Design draft → Founder review → Approved**; **Blocked** includes a reason and dependency. No system-specific design is approved yet; the shared A11 draft does not make every system design a draft or approved.
+A **system** groups a purpose; a **component** is a logical responsibility within it. A system or component may be combined, divided or implemented using one or multiple services after architecture and cost/security decisions. IDs remain stable when names change; retire rather than reuse IDs, record splits/merges and update the denominator before reporting progress. The first-release column means **candidate requirement for assessment against approved scope**, not an implemented or separately approved service. Status here concerns each system’s architecture authoring only: **Not separately drafted → Design draft → Founder review → Approved**; **Blocked** includes a reason and dependency. All eleven system-specific architecture drafts now exist; none is approved. See [[academy-system-specification-batch-index-v0.1|batch index]] for individual specifications and outstanding questions.
 
 ## 1. Founder-approved starting system register
 
 | ID | System / purpose | Scope to assess | System-design status | Key dependencies / evidence |
 |---|---|---|---|---|
-| SYS-01 | Identity and access | First release | Not separately drafted | [[academy-authorization-architecture-v1.2|Authorization]]; separate human/agent identity, current context and point-of-use checks. |
-| SYS-02 | Persona workforce | First release | Not separately drafted | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]]; distinct charters, independently authorised handoffs. |
-| SYS-03 | Learner and organisation management | First release | Not separately drafted | [[academy-product-scope-and-first-release-boundary-v0.4|Product Scope]] §§3, 5; separate accounts, organisation verification and assignments. |
-| SYS-04 | Programme and entitlement management | First release | Not separately drafted | Scope §§4–5; AG/FDE gate, seats, programme-specific credits and validity. |
-| SYS-05 | Content and learning delivery | First release | Not separately drafted | [[academy-programme-and-content-architecture-v1.3|Programme and Content]]; approved text, scripts, prepared audio and source lineage. |
-| SYS-06 | AI teaching and knowledge | First release | Not separately drafted | [[academy-tutor-architecture-v1.2|Tutor]] and [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus Boundary]]; protected data and content admission. |
-| SYS-07 | Assessment, faculty and certification | First release | Not separately drafted | [[academy-assessment-and-certification-architecture-v1.2|Assessment Architecture]]; independent human decisions and assignment. |
-| SYS-08 | Support and governance review | First release | Not separately drafted | Scope §9.1; human support, denied-persona review and independent permissions. |
-| SYS-09 | Trace, safety and oversight | First release | Not separately drafted | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance]]; minimised traces, human pause/restart and incidents. |
-| SYS-10 | Payments and communications | First release | Not separately drafted | Scope §§3–5; trusted payment confirmation, approved communication and privacy. |
-| SYS-11 | Infrastructure and operations | First release | Not separately drafted | [[academy-aws-infrastructure-and-credit-evidence-v0.1|AWS evidence]]; existing-resource assessment, geography, recovery and legacy ADR review. |
+| SYS-01 | Identity and access | First release | [[academy-sys-01-identity-access-architecture-v0.1|Design draft]] | [[academy-authorization-architecture-v1.2|Authorization]]; separate human/agent identity, current context and point-of-use checks. |
+| SYS-02 | Persona workforce | First release | [[academy-sys-02-persona-workforce-architecture-v0.1|Design draft]] | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]]; distinct charters, independently authorised handoffs. |
+| SYS-03 | Learner and organisation management | First release | [[academy-sys-03-learner-organisation-architecture-v0.1|Design draft]] | [[academy-product-scope-and-first-release-boundary-v0.4|Product Scope]] §§3, 5; separate accounts, organisation verification and assignments. |
+| SYS-04 | Programme and entitlement management | First release | [[academy-sys-04-programme-entitlements-architecture-v0.1|Design draft]] | Scope §§4–5; AG/FDE gate, seats, programme-specific credits and validity. |
+| SYS-05 | Content and learning delivery | First release | [[academy-sys-05-content-delivery-architecture-v0.1|Design draft]] | [[academy-programme-and-content-architecture-v1.3|Programme and Content]]; approved text, scripts, prepared audio and source lineage. |
+| SYS-06 | AI teaching and knowledge | First release | [[academy-sys-06-ai-teaching-knowledge-architecture-v0.1|Design draft]] | [[academy-tutor-architecture-v1.2|Tutor]] and [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus Boundary]]; protected data and content admission. |
+| SYS-07 | Assessment, faculty and certification | First release | [[academy-sys-07-assessment-faculty-architecture-v0.1|Design draft]] | [[academy-assessment-and-certification-architecture-v1.2|Assessment Architecture]]; independent human decisions and assignment. |
+| SYS-08 | Support and governance review | First release | [[academy-sys-08-support-governance-architecture-v0.1|Design draft]] | Scope §9.1; human support, denied-persona review and independent permissions. |
+| SYS-09 | Trace, safety and oversight | First release | [[academy-sys-09-trace-safety-architecture-v0.1|Design draft]] | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance]]; minimised traces, human pause/restart and incidents. |
+| SYS-10 | Payments and communications | First release | [[academy-sys-10-payments-communications-architecture-v0.1|Design draft]] | Scope §§3–5; trusted payment confirmation, approved communication and privacy. |
+| SYS-11 | Infrastructure and operations | First release | [[academy-sys-11-infrastructure-operations-architecture-v0.1|Design draft]] | [[academy-aws-infrastructure-and-credit-evidence-v0.1|AWS evidence]]; existing-resource assessment, geography, recovery and legacy ADR review. |
 
 ## 2. Component register
 
-All component rows below are **inventory candidates**, with scope and ownership to be assessed during A11. Their presence does not approve a design or grant access. Each row's source is the linked system's approved foundations and the A11 draft; system-specific dependencies are above. Components may span boundaries but each listed purpose has one primary owner for tracking, not automatic authority.
+All component rows below are **inventory candidates**, each mapped to a system architecture draft; scope and ownership remain to be assessed during A11. Their presence does not approve a design or grant access. Each row's source is the linked system's approved foundations and the A11 draft; system-specific dependencies are above. Components may span boundaries but each listed purpose has one primary owner for tracking, not automatic authority.
 
 | ID | Parent | Logical component(s) / boundary | Key relationship |
 |---|---|---|---|
@@ -98,3 +98,4 @@ These are workforce identities to be designed, not separate system deployments. 
 |---|---|---|
 | v0.1 | 2026-11-23 | Prepared Founder-directed initial system, component and persona inventory, with architecture-only status and future-scope boundary. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the eleven starting system groups; component details and individual system designs remain under review. |
+| v0.1 | 2026-11-23 | Registered draft architectures and specifications for all eleven systems and mapped all 26 component IDs; no individual design is approved. |
