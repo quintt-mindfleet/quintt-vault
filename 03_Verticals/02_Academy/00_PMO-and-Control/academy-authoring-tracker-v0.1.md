@@ -43,7 +43,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-payments-communications-detailed-specification-v1.0|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
-- [[academy-logical-data-lifecycle-specification-v0.1|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v0.1|PostgreSQL and Boundary Enforcement]] — new drafts; no schema, SQL or live policy.
+- [[academy-logical-data-lifecycle-specification-v1.0|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v1.0|PostgreSQL and Boundary Enforcement]] — initial designs approved; no schema, SQL or live policy.
+- [[academy-cross-system-service-contracts-v0.1|Cross-System Service Contracts]] and [[academy-test-and-readiness-gate-plan-v0.1|Test and Readiness Gate Plan]] — new drafts for review; no tests run or gates passed.
 
 ## Changelog
 
@@ -62,3 +63,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded approval of the PR #573 batch and drafted all four Academy persona charters for review. |
 | v0.1 | 2026-11-23 | Recorded four initial charter approvals and drafted inherited technical review and persona tool contracts. |
 | v0.1 | 2026-11-23 | Recorded technical-review/tool-contract approval and drafted logical data and enforcement policy design. |
+| v0.1 | 2026-11-23 | Recorded approval of logical data and enforcement designs; drafted cross-system contracts and test/readiness gate plan. |
