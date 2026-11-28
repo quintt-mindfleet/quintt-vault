@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-360]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-365]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -62,7 +62,7 @@ Save only relevant, authorised learning context, not the entire conversation as 
 
 ## 3. Information classification and handling
 
-- **Public:** programme information is public only after an approved publication process and is shared under applicable disclosure rules.
+- **Public:** programme information is public only after an approved publication process and is shared under applicable disclosure rules. The locked first-release scope also requires email verification before viewing Academy and programme/product information; public classification alone does not waive that requirement.
 - **Unpublished/internal:** draft prices, plans and internal programme details remain restricted until authorised for disclosure.
 - **Teaching content:** access to a public title or description does not automatically grant lesson access. Apply task authority and learner entitlement.
 - **Assessment:** distinguish required learner-facing expectations from protected questions, answers and decision evidence. Learner access and formal-assessment rights remain governed by approved sources.
@@ -207,3 +207,4 @@ Both shared-platform safeguards and applicable Academy rules must be satisfied f
 | v0.1 | 2026-11-23 | Added Founder decisions on tool specifications, input validation, duplicate handling, change review and truthful outcomes. |
 | v0.1 | 2026-11-23 | Added shared capability, vertical-specific scope, dependent change review and deferred repository directions. |
 | v0.1 | 2026-11-23 | Added Founder decisions on shared/Academy rule composition, conflicts, missing context, unavailable safeguards and cross-vertical data sharing. |
+| v0.1 | 2026-11-23 | Clarified that public classification does not waive existing first-release email-verification requirements. |
