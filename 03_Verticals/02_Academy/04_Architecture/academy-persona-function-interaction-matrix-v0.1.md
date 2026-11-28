@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-345]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-350]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -109,6 +109,8 @@ Lumi uses relevant approved Academy content as the primary teaching source; gene
 ### Persona tool use
 
 A persona may request only tools approved for its role and current task. Before a tool reads data or acts, independently check the current user, persona, purpose and applicable scope, including privacy and required consent; a model's request is not permission. Personas do not receive passwords or unrestricted database credentials: platform-managed service credentials and least-privilege design remain to be specified. Tools should return only authorised, necessary information; investigate unexpected excess. A persona can propose a new tool or broader permission but cannot grant it to itself; a human-controlled change process applies. Every denied persona request still routes to Masterpod for Founder decision. Tool inventory, credential design, incident handling and enforcement remain open; no tools or controls are implemented here.
+
+Each tool needs a written specification of its purpose, permitted personas and users, necessary information, actions and checks. Reject incomplete or invalid inputs with a clear, safe error rather than guessing. Design action tools to recognise duplicate requests where appropriate while retaining each attempt's trace; define partial outcomes and safe retry without merging unrelated requests or bypassing denied-request review. Assess tool changes, retain history and test relevant permissions and behaviour before approval. A persona reports only a confirmed outcome, or clearly says it is pending or uncertain; it must not claim success before confirmation. Detailed contracts, idempotency design and implementation remain open.
 
 ### Initial Orbi tool directions
 
@@ -196,3 +198,4 @@ User withdrawal, incident handling, safe failure and privacy safeguards remain a
 | v0.1 | 2026-11-23 | Added Founder-confirmed initial Lumi content, progress, activity, practice and handoff tool directions. |
 | v0.1 | 2026-11-23 | Added Founder-confirmed initial Pris policy, scoped material, trace, concern and change-proposal tool directions. |
 | v0.1 | 2026-11-23 | Added Founder-confirmed initial Nex queue, notification, decision recording, execution-check and pause-recommendation directions. |
+| v0.1 | 2026-11-23 | Added Founder decisions on tool specifications, input validation, duplicate handling, change review and truthful outcomes. |
