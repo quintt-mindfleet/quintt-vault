@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-325]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-330]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -110,6 +110,19 @@ Lumi uses relevant approved Academy content as the primary teaching source; gene
 
 A persona may request only tools approved for its role and current task. Before a tool reads data or acts, independently check the current user, persona, purpose and applicable scope, including privacy and required consent; a model's request is not permission. Personas do not receive passwords or unrestricted database credentials: platform-managed service credentials and least-privilege design remain to be specified. Tools should return only authorised, necessary information; investigate unexpected excess. A persona can propose a new tool or broader permission but cannot grant it to itself; a human-controlled change process applies. Every denied persona request still routes to Masterpod for Founder decision. Tool inventory, credential design, incident handling and enforcement remain open; no tools or controls are implemented here.
 
+### Initial Orbi tool directions
+
+These Founder-confirmed directions require approved design, individual permission checks, implementation and release; they are not existing tools or blanket grants.
+
+| Candidate tool / purpose | Allowed direction and limits |
+|---|---|
+| Published programme information | Request an authorised lookup of published programme descriptions, eligibility and approved public information. Public metadata does not grant lesson access. |
+| Learner's own support status | Look up the learner's own request status after identity and permission checks, returning only necessary authorised facts. |
+| Human-support submission | At the learner's request, submit a support request with necessary context, applicable authorisation and learner approval where required; explain sharing and confirm status. Any urgent exception needs separate design. |
+| Refund or account-change question | Explain approved policy and route the request; do not execute a refund or account change merely because Orbi can discuss it. |
+
+If a tool request fails, explain non-completion and an appropriate next step without guessing success. Distinguish technical failures from denials, and route every denied persona request to Masterpod for Founder decision. Apply minimised traces and safe retry rules.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -137,3 +150,4 @@ A persona may request only tools approved for its role and current task. Before 
 | v0.1 | 2026-11-23 | Added model-per-persona, task-minimisation, approved fallback, training and India processing-target decisions. |
 | v0.1 | 2026-11-23 | Added Founder decisions on approved-content priority, conflict and policy uncertainty, source/version provenance and governed corrections. |
 | v0.1 | 2026-11-23 | Added Founder decisions on scoped tool access, independent checks, separate credentials, minimal results and human-controlled changes. |
+| v0.1 | 2026-11-23 | Added Founder decisions on initial Orbi tool directions and failure handling. |
