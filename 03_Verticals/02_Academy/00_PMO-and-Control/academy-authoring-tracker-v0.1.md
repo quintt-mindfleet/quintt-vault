@@ -42,7 +42,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-ai-teaching-knowledge-detailed-specification-v1.0|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.0|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.0|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.0|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
-- [[academy-inherited-technical-decision-review-v0.1|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v0.1|Persona Tool Contract Batch]] — draft for review; no technical amendment or tool grant.
+- [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
+- [[academy-logical-data-lifecycle-specification-v0.1|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v0.1|PostgreSQL and Boundary Enforcement]] — new drafts; no schema, SQL or live policy.
 
 ## Changelog
 
@@ -60,3 +61,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded approval of three initial detailed groups and drafted payment, infrastructure and conceptual data/interface batch. |
 | v0.1 | 2026-11-23 | Recorded approval of the PR #573 batch and drafted all four Academy persona charters for review. |
 | v0.1 | 2026-11-23 | Recorded four initial charter approvals and drafted inherited technical review and persona tool contracts. |
+| v0.1 | 2026-11-23 | Recorded technical-review/tool-contract approval and drafted logical data and enforcement policy design. |
