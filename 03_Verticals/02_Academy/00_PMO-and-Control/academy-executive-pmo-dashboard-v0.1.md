@@ -29,7 +29,7 @@ tags: [academy, pmo, executive-dashboard, living]
 | Area | Signal | Current position | Next action |
 |---|:---:|---|---|
 | Foundations | 🟢 | Founder accepted the foundation gate for A11 after approved corrections. | Maintain controlled authorities and carry-forward constraints. |
-| Systems and components | 🟠 | Founder approved the 11 starting [[academy-system-component-tracker-v0.1|system groups]]; individual components and system designs remain to be reviewed. | Review completeness, groupings and dependencies; develop A11 in related batches. |
+| Systems and components | 🟠 | The 11 approved [[academy-system-component-tracker-v0.1|system groups]] now have first-pass designs and specifications; individual documents remain unapproved. | Review the [[academy-system-specification-batch-index-v0.1|coordinated draft batch]], component completeness and dependencies. |
 | A11 architecture | 🟠 | [[academy-system-and-component-architecture-v0.1|System/component architecture v0.1]] is a draft. | Review and refine; individually reconcile relevant legacy ADRs before finalising conflicting choices. |
 | Authoring | 🟠 | AG/FDE programme authoring and English scripts Founder-declared complete; system design, specs, data and contracts remain. | Use [[academy-authoring-tracker-v0.1|Authoring Tracker]] and Master Index. |
 | Development | 🔴 | Development is paused and not authorised; no approved sprint or task baseline. | Approve applicable design/readiness evidence and separately authorise build. |
@@ -43,10 +43,11 @@ tags: [academy, pmo, executive-dashboard, living]
 | KPI | Formula and scope | Current | Visual | Signal | Source / limitation |
 |---|---|---:|---|:---:|---|
 | Planned cross-domain foundations approved | 2 approved / 2 planned foundation documents | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | Operating and Persona Foundation approved; not all implementation or technical ADRs. |
+| Initial system architecture drafts authored | 11 drafts / 11 approved starting groups | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟠 | [[academy-system-specification-batch-index-v0.1|Batch index]]; coverage of the starting group list only, not approval or completeness. |
 | A11 top-level architecture approved | 0 approved / 1 current A11 document | **0%** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | 🟠 | [[academy-system-and-component-architecture-v0.1|A11 v0.1]] is a draft. |
 | Individual system designs approved | 0 individually approved / 11 approved starting groups | **0%** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | 🟠 | [[academy-system-component-tracker-v0.1|System tracker]]; denominator is the approved starting list and may change when groups merge/split. List approval ≠ design approval. |
 | Academy persona charters approved | 0 individually approved / 4 first-release persona charters | **0%** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | 🟠 | Lumi, Orbi, Pris, Nex; shared persona foundation is approved, individual charters are not. |
-| Specifications / data / contracts | Accepted deliverables / agreed complete inventory | **N/A** | — | ⚪ | Inventory and denominator not yet agreed. |
+| Specifications / data / contracts | Accepted deliverables / agreed complete specification inventory | **N/A** | — | ⚪ | Eleven initial system-level drafts exist; complete detailed specification inventory and denominator not yet agreed. |
 | Development readiness | Passed approved readiness gates / required gates | **N/A** | — | 🔴 | Development not authorised; gate inventory not final. |
 | Sprint delivery | Accepted committed stories / committed stories | **N/A** | — | ⚪ | No sprint or committed stories; empty backlog is not completion. |
 | Release readiness | Passed applicable release gates / agreed applicable gates | **N/A** | — | 🔴 | No release approval or full gate baseline. |
@@ -77,3 +78,4 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|---|---|
 | v0.1 | 2026-11-23 | Rebuilt manual executive snapshot as Markdown-first KPI and gate view; preserved previous dashboard as historical. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the eleven starting system groups; individual designs remain unapproved. |
+| v0.1 | 2026-11-23 | Registered first-pass system and specification drafts for all eleven groups; design approvals, detailed completeness and implementation remain open. |
