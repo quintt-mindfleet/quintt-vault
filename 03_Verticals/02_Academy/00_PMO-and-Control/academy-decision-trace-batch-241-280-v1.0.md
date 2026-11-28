@@ -34,7 +34,7 @@ tags: [academy, pmo, traceability, decisions, locked]
 | D-251 | Programme information public only after approved publication — TC-03, [[academy-content-learning-delivery-detailed-specification-v1.1|CD-01]]. | Publication owner and current classification need verification. |
 | D-252 | Draft prices, unpublished plans/internal programme details restricted until authorised — TC §1–2, PD-02. | Define audience and classification; no blanket permanent secrecy. |
 | D-253 | Public metadata does not authorise lesson content — TC-01/03, PD-02. | Apply current learner entitlement, free-preview and persona task scope. |
-| D-254 | Distinguish disclosed assessment expectations from protected questions/answers/decision evidence — [[academy-assessment-faculty-certificate-detailed-specification-v1.1|AF-02/04/10]]. | Do not categorically deny learner their own authorised evidence or outcome. |
+| D-254 | Distinguish disclosed assessment expectations from protected questions/answers/decision evidence — [[academy-assessment-faculty-certificate-detailed-specification-v1.2|AF-02/04/10]]. | Do not categorically deny learner their own authorised evidence or outcome. |
 | D-255 | Missing classification/permission blocks sensitive disclosure, seek review — PD-02, SG-05/06. | Uncertainty is not approval; actual denial remains subject to Founder review. |
 | D-256 | Correlate original request, handoffs, decisions/outcome with distinct retry events — SG-08, PW-13 draft. | Correlation, retention and scoped authorised access open. |
 | D-257 | Trace access limited to authorised operational/security/audit purpose — SG-09. | Reviewer/admin status alone does not grant blanket access. |
