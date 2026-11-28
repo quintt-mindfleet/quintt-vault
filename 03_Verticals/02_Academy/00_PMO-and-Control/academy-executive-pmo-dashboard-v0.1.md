@@ -29,7 +29,7 @@ tags: [academy, pmo, executive-dashboard, living]
 | Area | Signal | Current position | Next action |
 |---|:---:|---|---|
 | Foundations | 🟢 | Founder accepted the foundation gate for A11 after approved corrections. | Maintain controlled authorities and carry-forward constraints. |
-| Systems and components | 🟠 | Initial 11-group [[academy-system-component-tracker-v0.1|logical inventory]] prepared; individual system designs not yet approved. | Review completeness, groupings and dependencies; develop A11 in related batches. |
+| Systems and components | 🟠 | Founder approved the 11 starting [[academy-system-component-tracker-v0.1|system groups]]; individual components and system designs remain to be reviewed. | Review completeness, groupings and dependencies; develop A11 in related batches. |
 | A11 architecture | 🟠 | [[academy-system-and-component-architecture-v0.1|System/component architecture v0.1]] is a draft. | Review and refine; individually reconcile relevant legacy ADRs before finalising conflicting choices. |
 | Authoring | 🟠 | AG/FDE programme authoring and English scripts Founder-declared complete; system design, specs, data and contracts remain. | Use [[academy-authoring-tracker-v0.1|Authoring Tracker]] and Master Index. |
 | Development | 🔴 | Development is paused and not authorised; no approved sprint or task baseline. | Approve applicable design/readiness evidence and separately authorise build. |
@@ -44,7 +44,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|---|---:|---|:---:|---|
 | Planned cross-domain foundations approved | 2 approved / 2 planned foundation documents | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | Operating and Persona Foundation approved; not all implementation or technical ADRs. |
 | A11 top-level architecture approved | 0 approved / 1 current A11 document | **0%** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | 🟠 | [[academy-system-and-component-architecture-v0.1|A11 v0.1]] is a draft. |
-| Candidate system designs approved | 0 individually approved / 11 initial candidate groups | **0%** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | 🟠 | [[academy-system-component-tracker-v0.1|System tracker]]; denominator is provisional and may change when groups merge/split. Inventory approval ≠ design approval. |
+| Individual system designs approved | 0 individually approved / 11 approved starting groups | **0%** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | 🟠 | [[academy-system-component-tracker-v0.1|System tracker]]; denominator is the approved starting list and may change when groups merge/split. List approval ≠ design approval. |
 | Academy persona charters approved | 0 individually approved / 4 first-release persona charters | **0%** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | 🟠 | Lumi, Orbi, Pris, Nex; shared persona foundation is approved, individual charters are not. |
 | Specifications / data / contracts | Accepted deliverables / agreed complete inventory | **N/A** | — | ⚪ | Inventory and denominator not yet agreed. |
 | Development readiness | Passed approved readiness gates / required gates | **N/A** | — | 🔴 | Development not authorised; gate inventory not final. |
@@ -76,3 +76,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Rebuilt manual executive snapshot as Markdown-first KPI and gate view; preserved previous dashboard as historical. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the eleven starting system groups; individual designs remain unapproved. |
