@@ -1,0 +1,37 @@
+---
+title: "Academy — Authoring Tracker"
+type: vertical-kb
+status: living
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-pmo-master-index-v0.1]]", "[[academy-system-component-tracker-v0.1]]", "[[academy-development-tracker-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-authoring-tracker-v0.1.md"
+tags: [academy, pmo, authoring, tracker, living]
+---
+
+# Academy — Authoring Tracker
+
+> Tracks vault **authoring and approvals**, not software implementation. The [[academy-pmo-master-index-v0.1|Master Index]] retains the full established deliverable register and decision history; this is a working summary, not a replacement or complete inventory. No schedule or authoring estimate is inferred.
+
+| ID | Workstream | Current evidence | Status | Next step / gate |
+|---|---|---|---|---|
+| AUTH-01 | Academy-wide Operating Foundation | [[academy-operating-architecture-v1.1|Operating Architecture]] | Founder-approved | Maintain controlled changes. |
+| AUTH-02 | Shared Persona Foundation | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Founder-approved | Maintain controlled changes; individual charters separate. |
+| AUTH-03 | Foundation completion | [[academy-foundation-closure-and-a11-entry-proposal-v0.1|Approved closure]] | Accepted for A11 entry | Carry legacy ADR constraints forward. |
+| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v0.1|Initial A11 draft]] | Draft — not approved | Review and design in batches from [[academy-system-component-tracker-v0.1|system/component tracker]]. |
+| AUTH-05 | Individual Academy persona charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Not approved | Define Lumi, Orbi, Pris and Nex charters in appropriate later authoring batch. |
+| AUTH-06 | Specifications and acceptance criteria | [[academy-pmo-master-index-v0.1|Master Index]] S01–S04 | Proposed | Establish inventory after architecture; do not assume specs are complete. |
+| AUTH-07 | Data models and contracts | Master Index D01–D02, C01 | Proposed / deferred | Follow approved architecture and specifications; reconcile RLS before schema decisions. |
+| AUTH-08 | Build guidance, tests and release evidence | Master Index B01–B02 and release gates | Proposed | Define evidence and seek separate development/release authority. |
+| AUTH-09 | AG/FDE programme authoring and English scripts | [[academy-tutor-scripts-index-v0.1|Scripts index]] and approved programme sources | Founder-declared completed — authoring only | Audio production, provider rights and learner release remain separate. |
+
+Status is updated on evidence and relevant human approval. No percentage is inferred from the mixture of summary and detailed rows. For individual system and component statuses use the linked tracker, not a second copy here.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created authoring-only summary linked to existing approved sources and architecture inventory. |

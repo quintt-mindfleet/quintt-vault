@@ -17,6 +17,8 @@ tags: [academy, pmo, operating-guide, draft]
 
 # Academy PMO Workbook Operating Guide
 
+> **Current direction:** The Founder now uses Markdown as the day-to-day PMO reference. See [[academy-markdown-pmo-operating-model-v0.1|Markdown PMO operating model]]. The workbook is stale; this older guide describes the original hybrid setup and does not make Excel the current status source. The guide remains historical pending controlled review.
+
 ## Purpose and authority
 
 [[academy-pmo-control-workbook-v0.1.xlsx|Open the PMO workbook]] for the detailed registers. [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] is a separately maintained Markdown snapshot. The Founder considers the PMO setup completed. The Founder approved the enhanced [[academy-pmo-master-index-v0.1|master index]] and executive dashboard as a living Academy-specific hybrid baseline; its suitability for other verticals still needs review and use. The Founder approved the Academy structure and authorised the reorganisation recorded in the [[academy-legacy-archive-index-v0.1|archive index]]; this guide does not authorise further unrelated migrations.
@@ -46,3 +48,4 @@ The workbook is an initial operational template, not a finished schedule, comple
 | v0.1 | 2026-11-23 | Added master-index reconciliation and clarified Founder completion of PMO setup versus review of the enhanced Markdown baseline. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the living hybrid PMO baseline. |
 | v0.1 | 2026-11-23 | Recorded authorised folder reorganisation and archive reference. |
+| v0.1 | 2026-11-23 | Added Markdown-first direction and stale-workbook notice; retained original hybrid guidance for history. |
