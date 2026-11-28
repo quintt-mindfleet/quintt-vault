@@ -32,6 +32,31 @@ A persona is a **distinct AI identity** with a defined purpose, human reviewer a
 
 Academy is the first concrete vertical for these principles. Common capabilities may later be reused in other MindFleet verticals, but no persona automatically receives a new vertical's information or authority. Applying both shared safeguards and applicable Academy rules is required. If they conflict, block the affected access and seek human review; missing vertical or organisation context must be established before dependent access. The proposed [[academy-operating-architecture-v0.1|Academy Operating Architecture]] locates these principles in the Academy-wide operating model.
 
+### Foundational mental model: a governed AI workforce
+
+MindFleet is envisioned as an AI-native operating system in which AI personas and, potentially, delegated agents carry out meaningful work under human governance. Academy is the first bounded proof of that direction: the Tutor is an active teaching workforce capability, not merely a static chatbot or a requirement to staff a conventional cohort-training centre. This is a conceptual foundation, not proof of a live system, staffing model, economies of scale or release readiness.
+
+Think of a governed work request as **who → for whom and why → may do what → using which resources → who reviews → what happened**:
+
+- **Who:** an identifiable AI persona or separately identifiable delegated agent acts, distinct from the model, a service credential and the human requester. A shared model or service must not erase the ability to attribute actions to the actual authorised actor.
+- **For whom and why:** the user, purpose, task and applicable vertical, organisation and other context define the boundary. An actor is not itself automatically a tenant; a tenant identifies an applicable customer boundary. Shared infrastructure does not share authority or learner records.
+- **May do what:** a human-approved charter defines purpose, responsibilities and limits; approved requirements are translated into enforceable rules and checked independently at the relevant data, tool and action boundaries. Read, advise, request and act are separate. An instruction or charter text alone is not the enforcement mechanism.
+- **Using which resources:** approved content, tools, services and models provide task-limited capabilities. A persona does not receive unrestricted credentials or authority from a handoff; recipients and each operation are independently checked. Production identity and infrastructure choices remain open.
+- **Who reviews:** a named accountable human reviews according to the risks and rules; routine authorised responses need not each be preapproved. Human reserved decisions remain human, including independent authorised formal assessment and certification. AI may teach, support practice and offer advisory assessment input; it does not independently decide formal outcomes or certify.
+- **What happened:** record minimised linked evidence of the actor, relevant context and purpose, permission decision and outcome, including protected data access or action as appropriate. Handoffs must link the sender and recipient without inheriting privileges. Separate audit visibility, conversation content and retention are governed by purpose and privacy.
+
+**Example:** A learner asks Lumi for an explanation. The platform establishes the learner and Lumi, checks the programme entitlement and purpose, and permits only appropriate lesson access. Lumi teaches within its charter. If Lumi asks another agent for help, the recipient is checked separately and receives only needed context. A denied persona request stays denied and goes to Nex for Founder review. Records link the participating identities, decision and outcome without automatically preserving the whole conversation. This describes required behaviour, not an implemented workflow.
+
+### Growth and existing persona source material
+
+The Founder envisions **13 personas, 117 leads** (including orchestrators, personas and specialists), and **615 ground-worker specialists** for the wider MindFleet workforce. These figures express future vision; their relationships, overlap, allocation, identity granularity and deployment are not yet defined or approved. Academy's four named personas are its present scope, not a commitment to build the wider workforce now. Extend common identity, permission, oversight, trace and lifecycle principles to future actors only under separately approved scope; no automatic cross-vertical access follows.
+
+The vault already has **13 persona directories** in `04_Personas/`, with scope, prompt and routing material: [[masterpod-Scope-v1.0|masterpod]], [[researchpod-Scope-v1.0|researchpod]], [[ctopod-Scope-v1.0|ctopod]], [[chropod-Scope-v1.0|chropod]], [[cfopod-Scope-v1.0|cfopod]], [[salespod-Scope-v1.0|salespod]], [[cmopod-Scope-v1.0|cmopod]], [[pmopod-Scope-v1.0|pmopod]], [[legalpod-Scope-v1.0|legalpod]], [[supportpod-Scope-v1.0|supportpod]], [[designpod-Scope-v1.0|designpod]], [[ethicspod-Scope-v1.0|ethicspod]] and [[coopod-Scope-v1.0|coopod/Thaarai]]. Their frontmatter statuses differ, and some content contains historical operational claims or internal status wording that needs verification. They are legacy source material for the redesign, not proof of running agents or automatic Academy charters. Preserve their existing statuses and authorities; review each relevant document and reconcile any conflicts before reuse or amendment. No automatic one-to-one mapping of Lumi, Orbi, Pris or Nex to an older persona is established here.
+
+### From foundation to later work
+
+This foundation articulates the shared mental model and non-negotiable boundaries. After required foundational acceptance and reconciliation, **A11 system/component architecture** can define the identity, authorization, trace and integration approach; specifications, data structures, executable rules and contracts follow. Individual persona charters and agent designs can be developed as a coordinated persona workstream aligned with those layers, if subsequently agreed; this draft does not create a new formal PMO phase or settle its sequence. Review existing legacy sources before defining each persona; decisions about repositories, models, services and deployment remain separate.
+
 ## 2. Current-scope identities and human accountability
 
 | Persona | Role and purpose | What it does not determine |
@@ -107,3 +132,4 @@ Review identity and role boundaries, collaboration and Founder oversight, task-l
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted shared persona foundation from approved scope and Founder directions for batch review. |
 | v0.1 | 2026-11-23 | Linked Founder PostgreSQL-centred enforceable-policy direction; implementation remains open. |
+| v0.1 | 2026-11-23 | Articulated the governed AI workforce mental model, future vision, traceable identity and legacy persona review boundaries. |
