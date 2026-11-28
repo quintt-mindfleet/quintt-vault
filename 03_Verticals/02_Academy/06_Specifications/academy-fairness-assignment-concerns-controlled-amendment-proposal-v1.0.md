@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-onboarding-governance-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.4]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.4]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.2]]"]
+related: ["[[academy-onboarding-governance-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.4]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.5]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-fairness-assignment-concerns-controlled-amendment-proposal-v1.0.md"
 tags: [academy, fairness, assessment, controlled-amendment, locked]
 ---
@@ -25,7 +25,7 @@ tags: [academy, fairness, assessment, controlled-amendment, locked]
 |---|---|
 | **D-074, OG-15**; [[academy-assessment-faculty-certificate-detailed-specification-v1.3-archived-2026-11-23|Assessment v1.3]] AF-03/07–09 | AF-03 already requires conflict review and an independent assigned human; AF-07 addresses unassessable evidence and AF-08 assessment challenges. AF-23 adds the faculty/assessor route to disclose assignment concerns before proceeding; it does not replace these safeguards or programme challenge rules. |
 | **D-074, OG-15**; [[academy-support-governance-trace-safety-detailed-specification-v1.3-archived-2026-11-23|Support v1.3]] SG-01/03/15 | Human support and scoped handoff already exist. SG-21 makes the general learner unfair-treatment concern route and outcome explicit, including but not limited to assessment challenges. |
-| **D-080, OG-14**; [[academy-organisation-programme-entitlement-detailed-specification-v1.2|Organisation v1.2]] OE-14 and OE-T14 | Existing requirement already says final entitlement removal ends allocation and the removed programme's credit is assessed; OE-T14 checks distinct AG then final FDE removal. **No duplicate amendment recommended.** Allocation reuse, credit value and accounting remain open; this is source comparison, not evidence of an executed check or complete lifecycle trace. |
+| **D-080, OG-14**; [[academy-organisation-programme-entitlement-detailed-specification-v1.3|Organisation v1.3]] OE-14 and OE-T14 | Existing requirement already says final entitlement removal ends allocation and the removed programme's credit is assessed; OE-T14 checks distinct AG then final FDE removal. **No duplicate amendment recommended.** Allocation reuse, credit value and accounting remain open; this is source comparison, not evidence of an executed check or complete lifecycle trace. |
 | [[academy-assessment-and-certification-architecture-v1.2|Assessment Architecture]], [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance Requirements]] | Existing human decision, fairness, challenge, privacy and conflict rules continue to govern. No blanket access to evidence, guaranteed timing or automatic decision is created. |
 
 ## 2. Exact approved additions
