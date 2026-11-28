@@ -95,6 +95,8 @@ Use mock or synthetic data for initial testing wherever possible. Before release
 - Determine separately whether any Support or Ethics foundation is genuinely missing after source reconciliation; do not assume a separate foundation is necessary or ruled out.
 - Repository name and boundaries, component/system architecture, interfaces, data design, model/provider and infrastructure decisions follow core authoring and separate approvals. No runtime, data access, service, tests or deployment is implied by this draft.
 
+The Founder envisages approved persona charters translated into enforceable PostgreSQL-centred policies, not merely stored text. The [[academy-aws-infrastructure-and-credit-evidence-v0.1|draft infrastructure reference]] captures this AWS-first direction. Independent controls remain necessary at tools, service and file boundaries; policy implementation and service identity design follow the foundation gate.
+
 ## 9. Founder review
 
 Review identity and role boundaries, collaboration and Founder oversight, task-limited knowledge, human support exceptions, traceability, kill switch and future vertical separation together with [[academy-operating-architecture-v0.1|Academy Operating Architecture]]. Approval of either draft does not approve the other, the detailed matrix, other locked-source amendments or the final A11 gate.
@@ -104,3 +106,4 @@ Review identity and role boundaries, collaboration and Founder oversight, task-l
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted shared persona foundation from approved scope and Founder directions for batch review. |
+| v0.1 | 2026-11-23 | Linked Founder PostgreSQL-centred enforceable-policy direction; implementation remains open. |
