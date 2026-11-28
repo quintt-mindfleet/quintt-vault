@@ -11,8 +11,8 @@ persona_routing: [masterpod, ctopod, chropod, ethicspod, pmopod]
 related:
   - "[[academy-foundational-architecture-inventory-and-gap-assessment-v1.0]]"
   - "[[academy-persona-authorization-governance-source-review-v0.1]]"
-  - "[[academy-operating-architecture-v0.1]]"
-  - "[[academy-persona-foundation-architecture-v0.1]]"
+  - "[[academy-operating-architecture-v0.1-archived-2026-11-23]]"
+  - "[[academy-persona-foundation-architecture-v0.1-archived-2026-11-23]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.2]]"
   - "[[academy-learning-experience-architecture-v1.1]]"
   - "[[academy-tutor-architecture-v1.1]]"
@@ -29,6 +29,9 @@ tags: [academy, foundation, architecture, reconciliation, source-review, draft]
 # Academy — Foundation Architecture Batch Source Review
 
 > **Focused draft review, not a completed vault audit, approval or amendment.** This records the checked sources and material dependencies used to draft the two proposed foundational architectures together. The sources remain authoritative in their domains; identified differences need controlled review. No implementation, repository action, provider choice or release follows.
+
+
+**Later status:** The Founder subsequently approved [[academy-operating-architecture-v1.0|Operating Architecture v1.0]] and [[academy-persona-foundation-architecture-v1.0|Persona Foundation v1.0]]. The analysis below is a historical draft snapshot; its reconciliation findings and the A11 gate remain open until separately addressed.
 
 ## 1. Reviewed foundations
 
@@ -56,7 +59,7 @@ These documents remain locked; this source review does **not** supersede or sele
 
 ## 3. Boundary and next work
 
-The [[academy-operating-architecture-v0.1|Academy Operating Architecture]] and [[academy-persona-foundation-architecture-v0.1|Persona Foundation Architecture]] are draft foundations informed by these sources. They do not choose a system decomposition, override locked technical decisions, or make the related [[academy-persona-function-interaction-matrix-v0.1|interaction matrix]] an approved authority. This review is focused on those listed sources; it does not claim full programme-by-programme, legal, privacy, security or vault-wide validation. Check affected programme/FQP sources and other inherited canon independently and obtain separate Founder approval for each actual locked-source amendment.
+The [[academy-operating-architecture-v0.1-archived-2026-11-23|Academy Operating Architecture]] and [[academy-persona-foundation-architecture-v0.1-archived-2026-11-23|Persona Foundation Architecture]] are draft foundations informed by these sources. They do not choose a system decomposition, override locked technical decisions, or make the related [[academy-persona-function-interaction-matrix-v0.1|interaction matrix]] an approved authority. This review is focused on those listed sources; it does not claim full programme-by-programme, legal, privacy, security or vault-wide validation. Check affected programme/FQP sources and other inherited canon independently and obtain separate Founder approval for each actual locked-source amendment.
 
 Before A11, reconcile material source differences and obtain Founder acceptance of required foundations and the foundation gate under the approved [[academy-foundational-architecture-inventory-and-gap-assessment-v1.0|working inventory]]. The AG/FDE prerequisite discrepancy is distinct from the already approved AG FQP study gate. Repository name, code, infrastructure, migration, audio and deployment remain separately authorised work.
 
@@ -65,3 +68,4 @@ Before A11, reconcile material source differences and obtain Founder acceptance 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Recorded focused source checks, source-level differences and legacy technical ADR dependencies for the foundational architecture draft batch. |
+| v0.1 | 2026-11-23 | Added later foundation-approval status; preserved the analysis as a historical snapshot. |
