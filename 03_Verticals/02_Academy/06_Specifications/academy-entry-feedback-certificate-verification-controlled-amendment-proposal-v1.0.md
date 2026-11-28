@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-assessment-delivery-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.5]]", "[[academy-assessment-and-certification-architecture-v1.2]]"]
+related: ["[[academy-assessment-delivery-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.6]]", "[[academy-assessment-and-certification-architecture-v1.2]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-entry-feedback-certificate-verification-controlled-amendment-proposal-v1.0.md"
 tags: [academy, entry, assessment, certificate, controlled-amendment, locked]
 ---
