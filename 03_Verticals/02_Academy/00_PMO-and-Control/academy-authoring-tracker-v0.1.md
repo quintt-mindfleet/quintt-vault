@@ -22,9 +22,9 @@ tags: [academy, pmo, authoring, tracker, living]
 | AUTH-02 | Shared Persona Foundation | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Founder-approved | Maintain controlled changes; individual charters separate. |
 | AUTH-03 | Foundation completion | [[academy-foundation-closure-and-a11-entry-proposal-v0.1|Approved closure]] | Accepted for A11 entry | Carry legacy ADR constraints forward. |
 | AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v0.1|Initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11 approved initial system designs]] | System batch approved; expanded A11 draft for Founder review | Validate source coverage and reconcile applicable ADRs. |
-| AUTH-05 | Individual Academy persona charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Not approved | Define Lumi, Orbi, Pris and Nex charters in appropriate later authoring batch. |
+| AUTH-05 | Individual Academy persona charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]]; [[academy-lumi-persona-charter-v0.1|Lumi]], [[academy-orbi-persona-charter-v0.1|Orbi]], [[academy-pris-persona-charter-v0.1|Pris]], [[academy-nex-persona-charter-v0.1|Nex]] | Four drafts — not approved | Founder review, detailed tool/policy and release work remain. |
 | AUTH-06 | Specifications and acceptance criteria | [[academy-system-specification-batch-index-v0.1|11 approved initial system-level specifications]]; Master Index S01–S04 | Initial batch approved — not complete | Validate detailed requirements against sources; data/contracts and operational evidence remain open. |
-| AUTH-07 | Data models and contracts | [[academy-data-boundaries-and-interface-contracts-draft-v0.1|Conceptual data and interface draft]]; Master Index D01–D02, C01 | Conceptual draft — not approved or build-ready | Complete entities and individual contracts, reconcile RLS before schema decisions. |
+| AUTH-07 | Data models and contracts | [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Approved conceptual data and interface boundaries]]; Master Index D01–D02, C01 | Conceptual boundaries approved — not build-ready | Complete entities and individual contracts, reconcile RLS before schema decisions. |
 | AUTH-08 | Build guidance, tests and release evidence | Master Index B01–B02 and release gates | Proposed | Define evidence and seek separate development/release authority. |
 | AUTH-09 | AG/FDE programme authoring and English scripts | [[academy-tutor-scripts-index-v0.1|Scripts index]] and approved programme sources | Founder-declared completed — authoring only | Audio production, provider rights and learner release remain separate. |
 
@@ -40,7 +40,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-content-learning-delivery-detailed-specification-v1.0|Content and Learning Delivery v1.0]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
 - [[academy-ai-teaching-knowledge-detailed-specification-v1.0|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.0|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.0|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
-- [[academy-payments-communications-detailed-specification-v0.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v0.1|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v0.1|Data Boundaries and Interface Contracts]] — new coordinated draft batch for review.
+- [[academy-payments-communications-detailed-specification-v1.0|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 ## Changelog
 
@@ -56,3 +56,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Started content and learning-delivery detailed group; other detailed drafts remain in review. |
 | v0.1 | 2026-11-23 | Recorded approval of organisation and content detail and drafted three further related groups in a batch. |
 | v0.1 | 2026-11-23 | Recorded approval of three initial detailed groups and drafted payment, infrastructure and conceptual data/interface batch. |
+| v0.1 | 2026-11-23 | Recorded approval of the PR #573 batch and drafted all four Academy persona charters for review. |
