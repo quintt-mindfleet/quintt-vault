@@ -11,7 +11,7 @@ persona_routing: [masterpod, chropod, ctopod, designpod, ethicspod, legalpod, pm
 related:
   - "[[academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23]]"
   - "[[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23]]"
-  - "[[academy-learning-experience-architecture-v1.1]]"
+  - "[[academy-learning-experience-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-authorization-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-architecture-reconciliation-register-v0.1]]"
@@ -25,7 +25,7 @@ tags: [academy, assessment, certification, architecture, amendment, draft]
 
 # Academy — Assessment and Certification Architecture Amendment Proposal
 
-> **Founder-approved proposal, archived after incorporation into [[academy-assessment-and-certification-architecture-v1.1]].** This proposed a controlled revision to [[academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23|Assessment and Certification Architecture v1.0]]. The approved changes are incorporated in v1.1; this proposal does not change programme assessment content, approve live assessment or certificate issuance, establish compliance, or authorise product development, processing, infrastructure or release.
+> **Founder-approved proposal, archived after incorporation into [[academy-assessment-and-certification-architecture-v1.1-superseded-2026-11-23]].** This proposed a controlled revision to [[academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23|Assessment and Certification Architecture v1.0]]. The approved changes are incorporated in v1.1; this proposal does not change programme assessment content, approve live assessment or certificate issuance, establish compliance, or authorise product development, processing, infrastructure or release.
 
 ## 1. Preserve the core
 

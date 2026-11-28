@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-learning-experience-architecture-v1.1]]"
+  - "[[academy-learning-experience-architecture-v1.2]]"
   - "[[academy-authorization-architecture-v1.2]]"
   - "[[ag-fqp-capability-standards-v0.1]]"
   - "[[ag-assessor-review-guidance-v0.1]]"
@@ -25,7 +25,7 @@ tags: [academy, ai-governance, review-quality, locked]
 
 Help an assigned, qualified Quintuple faculty member make a careful, supportive review of a learner's relevant work. Faculty reviews every **designated** Tutor-led Learning Session: the AI conducts the scheduled session and the learner is told in advance that relevant evidence will be reviewed. The faculty member examines its brief and relevant supporting evidence where needed and authorised. Ordinary private text-tutor support is not automatically reviewed; recorded voice is prepared teaching, not a live listening participant. Faculty may also handle appropriate escalations under separately approved arrangements.
 
-The aim is to cultivate the learner's independent governance judgment—not require agreement with the faculty member or use the tutor's confidence as proof. A formative review does not by itself determine an assessment outcome. Faculty qualification does not confer assessor authority. When material is intended to count formally, the prior disclosure, standards and explicitly assigned approved assessor required by [[academy-assessment-and-certification-architecture-v1.1]] apply; do not convert a session retroactively.
+The aim is to cultivate the learner's independent governance judgment—not require agreement with the faculty member or use the tutor's confidence as proof. A formative review does not by itself determine an assessment outcome. Faculty qualification does not confer assessor authority. When material is intended to count formally, the prior disclosure, standards and explicitly assigned approved assessor required by [[academy-assessment-and-certification-architecture-v1.2]] apply; do not convert a session retroactively.
 
 ## A reasoning pattern, not an inflexible checklist
 

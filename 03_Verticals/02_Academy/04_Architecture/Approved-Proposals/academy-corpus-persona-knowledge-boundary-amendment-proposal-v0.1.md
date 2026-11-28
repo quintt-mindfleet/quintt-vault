@@ -10,9 +10,9 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23]]"
-  - "[[academy-tutor-architecture-v1.1]]"
+  - "[[academy-tutor-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-authorization-architecture-v1.1-superseded-2026-11-23]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-programme-and-content-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23]]"

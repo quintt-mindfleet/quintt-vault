@@ -11,7 +11,7 @@ related:
   - "[[fde-assessment-and-certification-combined-review-v0.1]]"
   - "[[fde-independent-human-decision-standards-v0.1]]"
   - "[[fde-professional-review-learner-brief-v0.1]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/03_Assessment-and-Certification/Certification/fde-certificate-and-issuance-proposal-v0.1.md"
 tags: [academy, fde, certification, certificate, draft]
 ---

@@ -12,7 +12,7 @@ related:
   - "[[fde-programme-structure-and-learning-path-v0.1]]"
   - "[[fde-graduate-capability-map-v0.1]]"
   - "[[fde-programme-source-and-review-register-v0.2]]"
-  - "[[academy-programme-and-content-architecture-v1.2]]"
+  - "[[academy-programme-and-content-architecture-v1.3]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/00_Programme-Definition/fde-programme-purpose-and-promise-v0.2.md"
 tags: [academy, fde, programme-definition, purpose, locked]
 ---

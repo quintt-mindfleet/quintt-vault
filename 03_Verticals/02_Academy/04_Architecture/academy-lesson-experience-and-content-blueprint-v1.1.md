@@ -15,10 +15,10 @@ persona_routing:
   - ethicspod
   - legalpod
 related:
-  - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-tutor-architecture-v1.1]]"
-  - "[[academy-programme-and-content-architecture-v1.2]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-learning-experience-architecture-v1.2]]"
+  - "[[academy-tutor-architecture-v1.2]]"
+  - "[[academy-programme-and-content-architecture-v1.3]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
   - "[[academy-authorization-architecture-v1.2]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
@@ -32,7 +32,7 @@ tags: [academy, learning-experience, lesson-blueprint, content-as-code]
 
 This Founder-approved blueprint specifies the intended **learner experience first**, and a proposed way to author that experience as ordered, structured content for future delivery. It applies across Quintuple Academy programmes, including AI Governance (AG) and Forward Deployed Engineer (FDE), without requiring identical subjects, activities, timings or assessments.
 
-The Founder has approved the central principle: **learners follow the programme's guided lesson sequence; the tutor adapts explanations and practice within that sequence and does not dynamically redesign the required lesson path.** Learners may revisit material. This direction is consistent with [[academy-learning-experience-architecture-v1.1]] and [[academy-tutor-architecture-v1.1]]. The Founder has reviewed and approved this blueprint. Explicitly open decisions and illustrative details—including step types, authoring fields, software behaviour and validation examples—remain subject to later design; this is not an implemented technical specification.
+The Founder has approved the central principle: **learners follow the programme's guided lesson sequence; the tutor adapts explanations and practice within that sequence and does not dynamically redesign the required lesson path.** Learners may revisit material. This direction is consistent with [[academy-learning-experience-architecture-v1.2]] and [[academy-tutor-architecture-v1.2]]. The Founder has reviewed and approved this blueprint. Explicitly open decisions and illustrative details—including step types, authoring fields, software behaviour and validation examples—remain subject to later design; this is not an implemented technical specification.
 
 Development, database changes, migrations, deployment, content release and audio generation remain paused. No SQL, frontend renderer, validator, tutor integration or publication system is created by this document. [[Lesson-Module-Architecture-v1.0]] contains legacy sequencing, time-lock, IP-protection and ingestion assumptions; its treatment requires explicit mapping and controlled review. This blueprint does not amend or supersede it, and does not assert those controls exist in the current system.
 
@@ -62,7 +62,7 @@ Programme-specific progression and unlocking rules, failed-check handling, estim
 
 ## 4. Common experience phases
 
-The approved common pattern in [[academy-learning-experience-architecture-v1.1]] is purpose, concept, tutor interaction, practice, understanding check, and continue or revisit. The phases below are a proposed design aid, not an additional mandatory screen sequence:
+The approved common pattern in [[academy-learning-experience-architecture-v1.2]] is purpose, concept, tutor interaction, practice, understanding check, and continue or revisit. The phases below are a proposed design aid, not an additional mandatory screen sequence:
 
 | Phase | Experience and purpose | Possible step types |
 |---|---|---|

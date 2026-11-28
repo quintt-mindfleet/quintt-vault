@@ -12,9 +12,9 @@ persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
   - "[[academy-operating-architecture-v1.1]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.3]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.4]]"
   - "[[academy-authorization-architecture-v1.2]]"
-  - "[[academy-governance-ethics-privacy-security-requirements-v0.2]]"
+  - "[[academy-governance-ethics-privacy-security-requirements-v0.3]]"
   - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
   - "[[academy-persona-function-interaction-matrix-v0.1]]"
   - "[[academy-persona-naming-rationale-and-guidelines-v1.0]]"

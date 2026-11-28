@@ -11,7 +11,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-m02-l01-what-ai-governance-is-v1.0]]"
   - "[[ag-m02-module-overview-v1.0]]"
-  - "[[academy-tutor-architecture-v1.1]]"
+  - "[[academy-tutor-architecture-v1.2]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l01-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, internal-guidance]
@@ -29,7 +29,7 @@ Accept reasoned answers grounded in the stated fictional facts. These are guidan
 
 ## Text tutor boundaries
 
-The text tutor may explain, question and provide context-appropriate examples or analogies under [[academy-tutor-architecture-v1.1]]. It must not invent scenario facts, claim Quintuple's actual systems are described, modify the guided sequence, pose as human faculty or independently decide certification. Ordinary tutor conversations are not automatically faculty-reviewed and must not be exposed to a sponsor. Avoid soliciting real personal or confidential data; escalation and privacy procedures remain open. No specific request allowance, token limit or availability guarantee is set here.
+The text tutor may explain, question and provide context-appropriate examples or analogies under [[academy-tutor-architecture-v1.2]]. It must not invent scenario facts, claim Quintuple's actual systems are described, modify the guided sequence, pose as human faculty or independently decide certification. Ordinary tutor conversations are not automatically faculty-reviewed and must not be exposed to a sponsor. Avoid soliciting real personal or confidential data; escalation and privacy procedures remain open. No specific request allowance, token limit or availability guarantee is set here.
 
 Separate learner content, tutor guidance, protected assessment material and voice scripts through actual access and publication controls. A script-only production handoff must not include this guidance or the full lesson, per [[academy-lesson-and-tutor-delivery-decision-v1.1]].
 

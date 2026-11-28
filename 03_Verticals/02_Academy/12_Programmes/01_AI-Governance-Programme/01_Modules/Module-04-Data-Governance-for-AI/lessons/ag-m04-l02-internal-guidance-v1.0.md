@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-m04-l02-data-quality-access-and-appropriate-use-v1.0]]"
   - "[[ag-m04-module-overview-v1.0]]"
-  - "[[academy-tutor-architecture-v1.1]]"
+  - "[[academy-tutor-architecture-v1.2]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l02-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, data-governance, internal-guidance, locked]
@@ -28,7 +28,7 @@ Accept reasoned alternatives grounded in the fictional scenario and acknowledge 
 
 ## Text tutor boundaries
 
-The text tutor may explain, question and provide context-appropriate examples or analogies under [[academy-tutor-architecture-v1.1]]. It must not invent case facts, present a hypothetical as Quintuple's deployed system, offer unqualified legal conclusions, change the required sequence, pose as human faculty or independently decide certification. Ordinary private tutor conversations are not automatically faculty-reviewed and must not be exposed to a sponsor. Avoid soliciting real personal or confidential information; direct learners to appropriate support when a process exists. Privacy, escalation and actual usage controls remain open.
+The text tutor may explain, question and provide context-appropriate examples or analogies under [[academy-tutor-architecture-v1.2]]. It must not invent case facts, present a hypothetical as Quintuple's deployed system, offer unqualified legal conclusions, change the required sequence, pose as human faculty or independently decide certification. Ordinary private tutor conversations are not automatically faculty-reviewed and must not be exposed to a sponsor. Avoid soliciting real personal or confidential information; direct learners to appropriate support when a process exists. Privacy, escalation and actual usage controls remain open.
 
 Separate learner content, tutor guidance, protected assessment material and voice scripts using actual access and publication controls. A script-only engineering handoff must not include this file or the full lesson, per [[academy-lesson-and-tutor-delivery-decision-v1.1]].
 
