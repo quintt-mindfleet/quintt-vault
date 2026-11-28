@@ -21,14 +21,14 @@ tags: [academy, pmo, authoring, tracker, living]
 | AUTH-01 | Academy-wide Operating Foundation | [[academy-operating-architecture-v1.1|Operating Architecture]] | Founder-approved | Maintain controlled changes. |
 | AUTH-02 | Shared Persona Foundation | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Founder-approved | Maintain controlled changes; individual charters separate. |
 | AUTH-03 | Foundation completion | [[academy-foundation-closure-and-a11-entry-proposal-v0.1|Approved closure]] | Accepted for A11 entry | Carry legacy ADR constraints forward. |
-| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v0.1|Initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11-system draft batch]] | Drafts — not approved | Review grouped architectures and reconcile applicable ADRs. |
+| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v0.1|Initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11 approved initial system designs]] | System batch approved; A11 map draft | Validate source coverage and reconcile applicable ADRs. |
 | AUTH-05 | Individual Academy persona charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Not approved | Define Lumi, Orbi, Pris and Nex charters in appropriate later authoring batch. |
-| AUTH-06 | Specifications and acceptance criteria | [[academy-system-specification-batch-index-v0.1|11 system-level draft specifications]]; Master Index S01–S04 | First-pass drafts — not approved or complete | Validate against sources and approved system architecture; detailed criteria, data/contracts and operational evidence remain open. |
+| AUTH-06 | Specifications and acceptance criteria | [[academy-system-specification-batch-index-v0.1|11 approved initial system-level specifications]]; Master Index S01–S04 | Initial batch approved — not complete | Validate detailed requirements against sources; data/contracts and operational evidence remain open. |
 | AUTH-07 | Data models and contracts | Master Index D01–D02, C01 | Proposed / deferred | Follow approved architecture and specifications; reconcile RLS before schema decisions. |
 | AUTH-08 | Build guidance, tests and release evidence | Master Index B01–B02 and release gates | Proposed | Define evidence and seek separate development/release authority. |
 | AUTH-09 | AG/FDE programme authoring and English scripts | [[academy-tutor-scripts-index-v0.1|Scripts index]] and approved programme sources | Founder-declared completed — authoring only | Audio production, provider rights and learner release remain separate. |
 
-Status is updated on evidence and relevant human approval. No percentage is inferred from the mixture of summary and detailed rows. For individual system and component statuses use the linked tracker, not a second copy here.
+Status is updated on evidence and relevant human approval. No percentage is inferred from the mixture of summary and detailed rows. For individual system and component statuses use the linked tracker, not a second copy here. [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness and Readiness Register]] tracks work remaining before development authorisation.
 
 ## Changelog
 
@@ -36,3 +36,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 |---|---|---|
 | v0.1 | 2026-11-23 | Created authoring-only summary linked to existing approved sources and architecture inventory. |
 | v0.1 | 2026-11-23 | Registered first-pass system architecture and specification batch without claiming approval or build readiness. |
+| v0.1 | 2026-11-23 | Recorded initial batch approval and added completeness/readiness tracking. |

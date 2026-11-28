@@ -15,7 +15,7 @@ tags: [academy, specifications, architecture, traceability, questions, draft]
 
 # Academy — System Specification Batch Index and Open Questions
 
-> **Full first-pass draft batch, not a completed specification set or a build-ready approval.** At the Founder's request, all eleven approved starting system groups and all 26 currently inventoried component IDs have an initial logical architecture and system-level specification draft. Approved foundations and existing decision history remain authoritative. This is not proof that every one of the 387 decisions, programme lesson, user journey, data contract, persona charter, ADR or release obligation has been individually traced or independently verified. Drafts may contain omissions or source conflicts; evaluate and resolve them before approval or implementation.
+> **Founder-approved initial batch, not a completed specification set or a build-ready approval.** The Founder approved the eleven initial logical system architectures and eleven initial system-level specifications, covering all 26 currently inventoried component IDs; the reviewed drafts are preserved. The open decisions and later detailed work remain open. Approved foundations and existing decision history remain authoritative. This is not proof that every recorded decision, programme lesson, user journey, data contract, persona charter, ADR or release obligation has been individually traced or independently verified. Approved initial documents may contain omissions or source conflicts; identify them and use controlled amendments before implementation.
 
 ## 1. Cross-system boundaries
 
@@ -28,19 +28,19 @@ These are logical relationships, not physical service topology or an API design.
 
 ## 2. Review register
 
-| System | Logical architecture draft | Specification draft | Primary components |
+| System | Approved initial architecture | Approved initial specification | Primary components |
 |---|---|---|---|
-| SYS-01 — Identity and Access | [[academy-sys-01-identity-access-architecture-v0.1|Architecture draft]] | [[academy-sys-01-identity-access-specification-v0.1|Specification draft]] | CMP-01–03 |
-| SYS-02 — Persona Workforce | [[academy-sys-02-persona-workforce-architecture-v0.1|Architecture draft]] | [[academy-sys-02-persona-workforce-specification-v0.1|Specification draft]] | CMP-11–12 |
-| SYS-03 — Learner and Organisation | [[academy-sys-03-learner-organisation-architecture-v0.1|Architecture draft]] | [[academy-sys-03-learner-organisation-specification-v0.1|Specification draft]] | CMP-04–05 |
-| SYS-04 — Programme and Entitlements | [[academy-sys-04-programme-entitlements-architecture-v0.1|Architecture draft]] | [[academy-sys-04-programme-entitlements-specification-v0.1|Specification draft]] | CMP-06–08 |
-| SYS-05 — Content and Delivery | [[academy-sys-05-content-delivery-architecture-v0.1|Architecture draft]] | [[academy-sys-05-content-delivery-specification-v0.1|Specification draft]] | CMP-09–10, CMP-26 |
-| SYS-06 — AI Teaching and Knowledge | [[academy-sys-06-ai-teaching-knowledge-architecture-v0.1|Architecture draft]] | [[academy-sys-06-ai-teaching-knowledge-specification-v0.1|Specification draft]] | CMP-13–14 |
-| SYS-07 — Assessment, Faculty and Certification | [[academy-sys-07-assessment-faculty-architecture-v0.1|Architecture draft]] | [[academy-sys-07-assessment-faculty-specification-v0.1|Specification draft]] | CMP-15–17 |
-| SYS-08 — Support and Governance | [[academy-sys-08-support-governance-architecture-v0.1|Architecture draft]] | [[academy-sys-08-support-governance-specification-v0.1|Specification draft]] | CMP-18–19 |
-| SYS-09 — Trace and Safety | [[academy-sys-09-trace-safety-architecture-v0.1|Architecture draft]] | [[academy-sys-09-trace-safety-specification-v0.1|Specification draft]] | CMP-20–21 |
-| SYS-10 — Payments and Communications | [[academy-sys-10-payments-communications-architecture-v0.1|Architecture draft]] | [[academy-sys-10-payments-communications-specification-v0.1|Specification draft]] | CMP-22–23 |
-| SYS-11 — Infrastructure and Operations | [[academy-sys-11-infrastructure-operations-architecture-v0.1|Architecture draft]] | [[academy-sys-11-infrastructure-operations-specification-v0.1|Specification draft]] | CMP-24–25 |
+| SYS-01 — Identity and Access | [[academy-sys-01-identity-access-architecture-v1.0|Architecture v1.0]] | [[academy-sys-01-identity-access-specification-v1.0|Specification v1.0]] | CMP-01–03 |
+| SYS-02 — Persona Workforce | [[academy-sys-02-persona-workforce-architecture-v1.0|Architecture v1.0]] | [[academy-sys-02-persona-workforce-specification-v1.0|Specification v1.0]] | CMP-11–12 |
+| SYS-03 — Learner and Organisation | [[academy-sys-03-learner-organisation-architecture-v1.0|Architecture v1.0]] | [[academy-sys-03-learner-organisation-specification-v1.0|Specification v1.0]] | CMP-04–05 |
+| SYS-04 — Programme and Entitlements | [[academy-sys-04-programme-entitlements-architecture-v1.0|Architecture v1.0]] | [[academy-sys-04-programme-entitlements-specification-v1.0|Specification v1.0]] | CMP-06–08 |
+| SYS-05 — Content and Delivery | [[academy-sys-05-content-delivery-architecture-v1.0|Architecture v1.0]] | [[academy-sys-05-content-delivery-specification-v1.0|Specification v1.0]] | CMP-09–10, CMP-26 |
+| SYS-06 — AI Teaching and Knowledge | [[academy-sys-06-ai-teaching-knowledge-architecture-v1.0|Architecture v1.0]] | [[academy-sys-06-ai-teaching-knowledge-specification-v1.0|Specification v1.0]] | CMP-13–14 |
+| SYS-07 — Assessment, Faculty and Certification | [[academy-sys-07-assessment-faculty-architecture-v1.0|Architecture v1.0]] | [[academy-sys-07-assessment-faculty-specification-v1.0|Specification v1.0]] | CMP-15–17 |
+| SYS-08 — Support and Governance | [[academy-sys-08-support-governance-architecture-v1.0|Architecture v1.0]] | [[academy-sys-08-support-governance-specification-v1.0|Specification v1.0]] | CMP-18–19 |
+| SYS-09 — Trace and Safety | [[academy-sys-09-trace-safety-architecture-v1.0|Architecture v1.0]] | [[academy-sys-09-trace-safety-specification-v1.0|Specification v1.0]] | CMP-20–21 |
+| SYS-10 — Payments and Communications | [[academy-sys-10-payments-communications-architecture-v1.0|Architecture v1.0]] | [[academy-sys-10-payments-communications-specification-v1.0|Specification v1.0]] | CMP-22–23 |
+| SYS-11 — Infrastructure and Operations | [[academy-sys-11-infrastructure-operations-architecture-v1.0|Architecture v1.0]] | [[academy-sys-11-infrastructure-operations-specification-v1.0|Specification v1.0]] | CMP-24–25 |
 
 ## 3. Consolidated open decisions and design work
 
@@ -59,10 +59,11 @@ Separate later decisions include pricing, fractional credit accounting, payment 
 
 ## 4. Review and sequencing
 
-The Founder requested one coordinated drafting pass; each of the 22 documents is a draft for grouped review, not automatically locked. Validate each architecture and specification against its exact source clauses and dependent programme material, then approve or request scoped corrections. Specifications must not finalise a conflicting system decision before relevant ADR reconciliation. Data models, API/tool contracts, persona charters, individual work items, safety and release evidence follow the agreed design gates. No database, AWS resource, code, audio, learner record or release is changed by this documentation batch.
+The Founder approved the coordinated first-pass batch; the 22 documents are locked as initial system-level authorities. Validate their coverage against exact source clauses and dependent programme material, then propose controlled corrections where necessary. This approval does not settle the open decisions in §3. Specifications must not finalise a conflicting system decision before relevant ADR reconciliation. Data models, API/tool contracts, persona charters, individual work items, safety and release evidence follow the agreed design gates. No database, AWS resource, code, audio, learner record or release is changed by this documentation batch.
 
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed coordinated first-pass drafts for all eleven systems and 26 components, with cross-system responsibilities and consolidated open questions. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the initial 22-document batch; detailed completeness, open decisions and later delivery gates remain. |

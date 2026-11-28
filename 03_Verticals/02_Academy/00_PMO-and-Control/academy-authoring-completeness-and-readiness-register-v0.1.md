@@ -1,0 +1,47 @@
+---
+title: "Academy — Authoring Completeness and Readiness Register"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+persona_routing: [masterpod, ctopod, ethicspod, pmopod]
+related: ["[[academy-system-specification-batch-index-v0.1]]", "[[academy-system-component-tracker-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-development-tracker-v0.1]]", "[[academy-pmo-master-index-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-authoring-completeness-and-readiness-register-v0.1.md"
+tags: [academy, pmo, authoring, completeness, readiness, draft]
+---
+
+# Academy — Authoring Completeness and Readiness Register
+
+> **Working completeness register, not a development-ready certificate.** The Founder approved the initial system architecture and specification batch and directed completion of all authoring required for Academy. Approval of an initial system-level pass does not itself prove every requirement has been captured, tested or implemented. This register exposes the work needed to establish that evidence; it does not invent delivery dates, technical solutions, owners or approvals.
+
+## Work remaining to make authoring build-ready
+
+| ID | Deliverable / coverage | Existing starting point | Remaining evidence / next work | Status |
+|---|---|---|---|---|
+| COMPLETE-01 | Full decision-to-requirement trace | [[academy-pmo-decision-register-v0.1|Decision Register]]; [[academy-system-specification-batch-index-v0.1|11-system batch]] | Map all applicable Founder decisions and current locked source clauses to explicit requirements; flag superseded/conditional decisions, omissions, conflicts and untestable language. Do not count a generic document link as clause-level trace. | Not yet complete. |
+| COMPLETE-02 | A11 overall system and boundary map | [[academy-system-and-component-architecture-v0.1|A11 map]] | Review whole-system interactions, trust boundaries, error paths and responsibilities against approved system documents. A11 map itself remains draft. | Draft. |
+| COMPLETE-03 | Full component requirements and exceptions | [[academy-system-component-tracker-v0.1|26-component tracker]] and 11 initial specs | Check every component for inputs/outputs, applicable user and AI identities, lifecycle, allowed/denied cases, dependencies, errors and review; author additional requirements without inventing settled decisions. | Initial coverage; detail and validation open. |
+| COMPLETE-04 | Human and AI identity / policy / denial lifecycle | SYS-01, SYS-02, SYS-08, SYS-09 initial approved docs | Define verified context, service/actor attribution, policy enforcement at all paths, queue outage, urgency, audit and failure handling. Reconcile existing human-support exceptions. | Detail and open decisions remain. |
+| COMPLETE-05 | Individual persona and tool charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Draft four persona charters, human reviewer responsibilities, purpose-limited tools and human-controlled changes; review applicable legacy sources. No inherited privilege. | Not yet approved. |
+| COMPLETE-06 | Learner, organisation, entitlements, payment and notices | SYS-03, SYS-04, SYS-10 initial approved docs | Specify account and invitation states, clocks, verification evidence, credits, payment confirmation, disputes and notices; preserve separate accounts, FDE preview and AG completion gate. Commercial terms not yet selected. | Detail and decisions remain. |
+| COMPLETE-07 | Content, audio, learning and retrieval | SYS-05 and SYS-06 initial approved docs | Trace lessons and scripts to governed content/versioning, audio workflow, access, optional memory, retrieval security, source lineage and evaluation. Reconcile applicable ADRs and preserve approved content. | Detail, source review and ADRs remain. |
+| COMPLETE-08 | Assessment, faculty, FQP and certificates | SYS-07 initial approved docs | Specify assignment and evidence lifecycles, authorised human decisions, challenge/accommodations, AG FQP and FDE FQP distinctions, certificate retention and learner notices. | Detail and operational review remain. |
+| COMPLETE-09 | Data models and protected data lifecycles | [[academy-pmo-master-index-v0.1|PMO D01–D02]] | Define entities, ownership, policy points, data classification, migration/continuity, retention and recovery with privacy/security review; reconcile legacy data/RLS source first. | Not yet authored as current design. |
+| COMPLETE-10 | API, service and persona/tool contracts | PMO C01; SYS-01/02/06/08/09 | Define authentication, purpose, minimum inputs/outputs, independent authorization, idempotency, failure semantics, tracing, versioning and handoff boundaries. | Not yet authored as current contracts. |
+| COMPLETE-11 | Security, privacy, accessibility and provider evidence | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance Requirements]] | Qualified review of lawful basis/notices, India data flows, threat model, retention, accessibility criteria, incident response and provider terms; no legal or compliance claim without evidence. | Not assessed / incomplete. |
+| COMPLETE-12 | Technical ADR and infrastructure reconciliation | [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0|P001]], [[Academy-Platform-ADR-P002-Vector-Store-v1.0|P002]], [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0|P003]] | Individually review old commitments, status, inherited canon and related legacy RLS, assessment and voice ADRs before incompatible technical choices; verify AWS usage, model geography, credits and costs separately. | Open; no blanket supersession. |
+| COMPLETE-13 | Test, development-readiness and release gates | [[academy-development-tracker-v0.1|Development Tracker]] | Define test cases/fixtures, expected results, risk/failure cases, human review, traceability, capacity, recovery and explicit gate acceptance. Synthetic/mock data preferred; real data separate authority. | Not yet defined or passed. |
+| COMPLETE-14 | Storyboard, epics, stories, tasks and sprint readiness | Development Tracker | After specifications and architecture, create traceable user journeys and, if needed, visual storyboards, acceptance criteria, epics and tasks/subtasks; estimate and assign only with real capacity and approval. | Planning structure only. |
+
+## Operating rule
+
+For each work item, link the source, identify the accountable human and status, list actual outstanding decisions, and capture evidence and explicit approval. Review relevant programme/script material without silently modifying it. A Founder-approved document is a source of requirements, not an implementation result. Start development only after the applicable authoring/readiness gate is defined and accepted and the Founder separately authorises the action.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Established remaining authoring and readiness work after approval of initial system batch; no completeness claim. |
