@@ -32,14 +32,14 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 ## Detailed authoring in progress
 
-- [[academy-identity-account-access-detailed-specification-v1.0|Identity, Accounts and Access detailed specification v1.0]] — Founder-approved initial specification; open questions and unexecuted checks remain.
+- [[academy-identity-account-access-detailed-specification-v1.1|Identity, Accounts and Access detailed specification v1.1]] — Founder-approved initial specification; open questions and unexecuted checks remain.
 - [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona Workforce and Coordination detailed specification v0.1]] — draft for SYS-02 coordination, selected decision trace and candidate checks; four initial individual persona charters are approved, but tool enforcement remains open.
 
 - [[academy-organisation-programme-entitlement-detailed-specification-v1.1|Organisation, Programme and Entitlement v1.1]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
 - [[academy-content-learning-delivery-detailed-specification-v1.1|Content and Learning Delivery v1.1]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.0|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.2|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.0|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.0|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.3|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.1|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
@@ -58,7 +58,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-faculty-bundle-eligibility-controlled-amendment-proposal-v1.0|Faculty Bundle and Eligibility Amendment]] — approved and applied to organisation and payments v1.1; four candidate checks unexecuted.
 - [[academy-fde-scenario-submission-delivery-controlled-amendment-proposal-v1.0|FDE Scenario, Submission and Delivery Amendment]] — approved and applied to content and assessment v1.1; four candidate checks unexecuted.
 - [[academy-professional-review-and-fde-audit-controlled-amendment-proposal-v1.0|Professional Review and FDE Audit Amendment]] — approved and applied to assessment v1.2; candidate checks unexecuted.
-- [[academy-onboarding-role-home-support-controlled-amendment-proposal-v0.1|Onboarding, Role Home and Support Amendment Proposal]] — draft for specific controlled review; three current specifications unchanged by the draft.
+- [[academy-onboarding-role-home-support-controlled-amendment-proposal-v1.0|Onboarding, Role Home and Support Amendment]] — approved and applied to identity v1.1, assessment v1.3 and support v1.1; candidate checks unexecuted.
+
+- [[academy-governance-privacy-verification-controlled-amendment-proposal-v0.1|Governance, Privacy and Verification Amendment Proposal]] — draft for specific review; affected specifications unchanged by draft.
 
 ## Changelog
 
@@ -92,3 +94,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied approved GAP-01–03 amendments to organisation/payments and drafted GAP-04–07 proposal; tests and development remain unexecuted/unauthorised. |
 | v0.1 | 2026-11-23 | Applied approved GAP-04–07 amendment and drafted GAP-08–10 assessment amendment; no tests run. |
 | v0.1 | 2026-11-23 | Applied approved GAP-08–10 assessment amendment and drafted OG-01–06 onboarding/role/support proposal; no tests run. |
+| v0.1 | 2026-11-23 | Applied OG-01–06 and drafted OG-07–10 governance/privacy/verification proposal; tests and development remain separate. |
