@@ -95,3 +95,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Recorded first decision-trace and gap-requirement approval; next 40-row trace drafted, overall trace and readiness incomplete. |
 | v0.1 | 2026-11-23 | Recorded D-041–080 initial trace/gap approval and drafted D-081–120; overall trace and readiness incomplete. |
 | v0.1 | 2026-11-23 | Recorded D-081–120 initial trace/requirements approval and drafted D-121–160; overall trace and readiness incomplete. |
+| v0.1 | 2026-11-23 | Recorded D-121–160 trace/requirements approval and drafted D-161–200; overall trace and readiness incomplete. |

@@ -48,7 +48,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-decision-trace-batch-001-040-v1.0|Decision Trace D-001–040]] and [[academy-programme-entry-assessment-gaps-specification-v1.0|Programme Entry and Assessment Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-041-080-v1.0|Decision Trace D-041–080]] and [[academy-onboarding-governance-gap-requirements-v1.0|Onboarding and Governance Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-081-120-v1.0|Decision Trace D-081–120]] and [[academy-identity-learning-session-gap-requirements-v1.0|Identity and Learning Session Gap Requirements]] — initial batch approved; controlled integration remains.
-- [[academy-decision-trace-batch-121-160-v0.1|Decision Trace D-121–160]] and [[academy-assessment-delivery-gap-requirements-v0.1|Assessment and Delivery Gap Requirements]] — new drafts for review.
+- [[academy-decision-trace-batch-121-160-v1.0|Decision Trace D-121–160]] and [[academy-assessment-delivery-gap-requirements-v1.0|Assessment and Delivery Gap Requirements]] — initial batch approved; controlled integration remains.
+- [[academy-decision-trace-batch-161-200-v0.1|Decision Trace D-161–200]] and [[academy-faculty-persona-review-gap-requirements-v0.1|Faculty Entry and Persona Review Gap Requirements]] — new drafts for review.
 
 ## Changelog
 
@@ -72,3 +73,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded first trace/gap approval and drafted next decision trace and onboarding/governance gap requirements. |
 | v0.1 | 2026-11-23 | Recorded D-041–080 trace/gap approval and drafted next trace and identity/session gap requirements. |
 | v0.1 | 2026-11-23 | Recorded D-081–120 trace/requirements approval and drafted next trace and assessment/delivery gaps. |
+| v0.1 | 2026-11-23 | Recorded D-121–160 trace/requirements approval and drafted next trace and faculty/persona gaps. |
