@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, pmopod]
 related: ["[[academy-system-specification-batch-index-v0.1]]", "[[academy-system-component-tracker-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-development-tracker-v0.1]]", "[[academy-pmo-master-index-v0.1]]"]
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-authoring-completeness-and-readiness-register-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/02_Authoring/academy-authoring-completeness-and-readiness-register-v0.1.md"
 tags: [academy, pmo, authoring, completeness, readiness, draft]
 ---
 

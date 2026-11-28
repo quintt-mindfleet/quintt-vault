@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related: ["[[academy-decision-trace-batch-407-423-v1.0]]", "[[academy-gap-integration-progress-count-v0.1]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.7]]", "[[ag-fqp-complete-qualification-proposal-v0.2]]", "[[fde-fqp-complete-review-index-v0.1]]"]
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-fqp-qualification-source-clause-review-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/06_Programme-Reviews/academy-fqp-qualification-source-clause-review-v0.1.md"
 tags: [academy, faculty-qualification, source-trace, review, draft]
 ---
 

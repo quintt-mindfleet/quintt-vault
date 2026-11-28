@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related: ["[[academy-approved-gap-integration-register-v1.0]]", "[[academy-authoring-completeness-and-readiness-register-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-shared-persona-governance-controlled-amendment-proposal-v1.0]]"]
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-gap-integration-progress-count-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/02_Authoring/academy-gap-integration-progress-count-v0.1.md"
 tags: [academy, pmo, requirements, progress, draft]
 ---
 
