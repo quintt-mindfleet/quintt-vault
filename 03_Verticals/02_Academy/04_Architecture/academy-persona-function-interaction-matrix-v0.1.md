@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-315]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-320]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -102,6 +102,10 @@ Learners, authorised staff and personas may raise concerns through appropriate r
 
 Different personas may use different models, each assessed and approved for its intended persona and task; models may also be shared. Send only task-needed authorised context, not complete learner records by default. Use a fallback only if separately approved and compliant with applicable privacy, processing-location and permission requirements; do not silently use an unapproved model. Provider training on learner data is not automatically allowed and needs separate explicit review and approval, applicable privacy safeguards and appropriate learner permissions; none is approved. India remains the learner-data processing target. The existing fictional-project-only US/EU exception does not automatically extend to learner data. Provider terms, location, fallback and technical enforcement need verification; no model, provider or production service is selected here.
 
+### Knowledge, uncertainty and provenance
+
+Lumi uses relevant approved Academy content as the primary teaching source; general model knowledge may help explain and create examples within the corpus boundary. If a material conflict appears, acknowledge uncertainty where appropriate and flag it for human review rather than silently rewriting a lesson. Orbi should say when it cannot confirm an Academy policy answer and offer an appropriate human route rather than inventing policy. Where needed for review and correction, record the approved source and version supporting an important response without automatically logging the full conversation. Define important-response criteria and verify source accuracy; never invent citations or treat general model knowledge as an approved source. Publish corrections through the authorised process and assess affected versions and learners.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -127,3 +131,4 @@ Different personas may use different models, each assessed and approved for its 
 | v0.1 | 2026-11-23 | Added direct human-support request, minimised explained handoff, confirmation and urgent-unavailability decisions. |
 | v0.1 | 2026-11-23 | Added Founder decisions on persona outages, unavailable permission checks, required trace failures and controlled recovery. |
 | v0.1 | 2026-11-23 | Added model-per-persona, task-minimisation, approved fallback, training and India processing-target decisions. |
+| v0.1 | 2026-11-23 | Added Founder decisions on approved-content priority, conflict and policy uncertainty, source/version provenance and governed corrections. |
