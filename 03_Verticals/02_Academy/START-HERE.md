@@ -23,6 +23,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review companion clause proposals | [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Identity/corpus companion clauses]] | Three draft dependencies to keep the conditional identity and corpus changes coherent. |
+| Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v0.1|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v0.1|draft A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
 | Close A11 architecture authoring | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Concrete closure work and 26-component requirement inventory; architecture is not yet fully closed. |
 | Review application blockers | [[academy-identity-corpus-amendment-application-readiness-v0.1|Identity and corpus application readiness]] | Draft authority and dependency checks; approved wording has not yet been applied. |
 | Review the next proposed amendment | [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] | Approved wording conditional on authority and dependency checks; no source amended yet. |
@@ -68,7 +69,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 48 |
+| `00_PMO-and-Control` | 50 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
@@ -112,3 +113,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Linked a draft identity and corpus amendment proposal; prior provenance batch remains draft. |
 | v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |
 | v0.1 | 2026-11-23 | Linked A11 authoring closure plan and selected component trace; closure remains open. |
+| v0.1 | 2026-11-23 | Clarified A11-to-A12 authoring transition and linked the first A12 registry draft. |

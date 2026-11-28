@@ -54,6 +54,8 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **A11 companion clauses:** [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Three selected identity/corpus dependency amendments]] are draft; no sources amended and no tests run.
 
+**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v0.1|Handoff]] and [[academy-a12-decision-and-adr-registry-v0.1|A12 registry]] are drafted; A11 reconciliation and conditional source changes remain open in parallel.
+
 ## Operating rule
 
 For each work item, link the source, identify the accountable human and status, list actual outstanding decisions, and capture evidence and explicit approval. Review relevant programme/script material without silently modifying it. A Founder-approved document is a source of requirements, not an implementation result. Start development only after the applicable authoring/readiness gate is defined and accepted and the Founder separately authorises the action.
@@ -114,3 +116,4 @@ For each work item, link the source, identify the accountable human and status, 
 | v0.1 | 2026-11-23 | Added draft identity/corpus clause proposal; no source change or test execution. |
 | v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |
 | v0.1 | 2026-11-23 | Drafted A11 closure backlog and selected 26-component reference inventory; source validation and gates remain open. |
+| v0.1 | 2026-11-23 | Clarified A12 authoring is separate from build and drafted the initial decision/ADR registry. |
