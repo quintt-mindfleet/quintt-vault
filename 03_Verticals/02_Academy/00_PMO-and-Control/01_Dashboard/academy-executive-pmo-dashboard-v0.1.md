@@ -30,7 +30,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|:---:|---|---|
 | Foundations | 🟢 | Founder accepted the foundation gate for A11 after approved corrections. | Maintain controlled authorities and carry-forward constraints. |
 | Systems and components | 🟠 | The 11 [[academy-system-component-tracker-v0.1|system groups]] now have Founder-approved initial designs and system-level specifications; detailed authoring remains. | Validate source trace and complete the [[academy-authoring-completeness-and-readiness-register-v0.1|remaining authoring work]]. |
-| A11 architecture | 🟠 | [[academy-system-and-component-architecture-v0.1|Expanded system/component architecture v0.1]] is a draft for Founder review. | Review overall boundaries; individually reconcile relevant legacy ADRs before finalising conflicting choices. |
+| A11 architecture | 🟢 | [[academy-system-and-component-architecture-v1.0|A11 v1.0]] approved as the initial logical map with conditions. | Complete source trace and individually reconcile relevant ADRs before conflicting technical choices; no build readiness implied. |
 | Authoring | 🟠 | AG/FDE programme authoring and English scripts Founder-declared complete; system design, specs, data and contracts remain. | Use [[academy-authoring-tracker-v0.1|Authoring Tracker]] and Master Index. |
 | Development | 🔴 | Development is paused and not authorised; no approved sprint or task baseline. | Approve applicable design/readiness evidence and separately authorise build. |
 | Release | 🔴 | Release is not approved; required evidence and prepared audio remain outstanding. | Define and satisfy release gates separately. |
@@ -44,7 +44,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|---|---:|---|:---:|---|
 | Planned cross-domain foundations approved | 2 approved / 2 planned foundation documents | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | Operating and Persona Foundation approved; not all implementation or technical ADRs. |
 | Initial system architecture documents authored | 11 documents / 11 approved starting groups | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟠 | [[academy-system-specification-batch-index-v0.1|Batch index]]; coverage of the starting group list only, not completeness. |
-| A11 top-level architecture approved | 0 approved / 1 current A11 document | **0%** | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | 🟠 | [[academy-system-and-component-architecture-v0.1|A11 v0.1]] is a draft. |
+| A11 initial logical map approved | 1 approved / 1 current A11 logical map | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | [[academy-system-and-component-architecture-v1.0|A11 v1.0]] approved at initial logical scope only; not full authoring or readiness. |
 | Initial system designs approved | 11 approved initial designs / 11 approved starting groups | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | [[academy-system-component-tracker-v0.1|System tracker]]; only initial system-level documents; detailed design and denominator changes remain controlled. |
 | Initial Academy persona charters approved | 4 initial charters approved / 4 first-release personas | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | Lumi, Orbi, Pris and Nex; initial charter approval only, not live access, detailed tools or release. |
 | Specifications / data / contracts | Accepted deliverables / agreed complete specification inventory | **N/A** | — | ⚪ | Eleven initial system-level specifications are approved; [[academy-identity-account-access-detailed-specification-v1.7|initial identity details]] approved and [[academy-organisation-programme-entitlement-detailed-specification-v1.3|organisation/entitlement]] and [[academy-content-learning-delivery-detailed-specification-v1.2|content/delivery]] initial details approved; teaching, assessment and support/safety initial details approved; payment and infrastructure initial details and conceptual data/interface boundaries approved; persona coordination remains draft. Complete detailed inventory and denominator are not yet agreed. |
@@ -54,6 +54,8 @@ tags: [academy, pmo, executive-dashboard, living]
 | Release readiness | Passed applicable release gates / agreed applicable gates | **N/A** | — | 🔴 | No release approval or full gate baseline. |
 | Budget / credits | Verified actual and forecast vs approved budget | **N/A** | — | ⚪ | User-supplied AWS credit snapshot is historical/estimated, not a current full budget or cost forecast. |
 | Risks / issues | Rated open risks and resolved issues / assessed scope | **N/A** | — | ⚪ | [[academy-pmo-risk-issue-dependency-register-v0.1|Initial register]]; completeness and severity unassessed. |
+
+**Gate-plan historical wording:** the locked gate plan predates D-425 and says A11 remains in review. A11 initial logical approval is now recorded; G-A remains **not passed** because source trace, persona coordination and other required coverage remain incomplete. The locked plan is not silently amended.
 
 ## Decisions, risks and controls
 
@@ -120,3 +122,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Applied RI/MC batch and drafted ST group; scoped count added; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Applied ST-01–08, completed initial 75-ID integration/crosswalk count and drafted later-decision trace; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Approved later-decision trace and drafted scoped FQP source-clause review; no tests run or development authorised. |
+| v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |

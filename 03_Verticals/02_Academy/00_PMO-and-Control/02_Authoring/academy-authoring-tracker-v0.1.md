@@ -21,7 +21,7 @@ tags: [academy, pmo, authoring, tracker, living]
 | AUTH-01 | Academy-wide Operating Foundation | [[academy-operating-architecture-v1.1|Operating Architecture]] | Founder-approved | Maintain controlled changes. |
 | AUTH-02 | Shared Persona Foundation | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Founder-approved | Maintain controlled changes; individual charters separate. |
 | AUTH-03 | Foundation completion | [[academy-foundation-closure-and-a11-entry-proposal-v0.1|Approved closure]] | Accepted for A11 entry | Carry legacy ADR constraints forward. |
-| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v0.1|Initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11 approved initial system designs]] | System batch approved; expanded A11 draft for Founder review | Validate source coverage and reconcile applicable ADRs. |
+| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v1.0|Approved initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11 approved initial system designs]] | Initial logical map approved with conditions | Validate source coverage and reconcile applicable ADRs; detailed design and development authority remain separate. |
 | AUTH-05 | Individual Academy persona charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]]; [[academy-lumi-persona-charter-v1.0|Lumi]], [[academy-orbi-persona-charter-v1.0|Orbi]], [[academy-pris-persona-charter-v1.0|Pris]], [[academy-nex-persona-charter-v1.0|Nex]] | Four initial charters Founder-approved | Detailed tool/policy, tests and release work remain. |
 | AUTH-06 | Specifications and acceptance criteria | [[academy-system-specification-batch-index-v0.1|11 approved initial system-level specifications]]; Master Index S01–S04 | Initial batch approved — not complete | Validate detailed requirements against sources; data/contracts and operational evidence remain open. |
 | AUTH-07 | Data models and contracts | [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Approved conceptual data and interface boundaries]]; Master Index D01–D02, C01 | Conceptual boundaries approved — not build-ready | Complete entities and individual contracts, reconcile RLS before schema decisions. |
@@ -88,7 +88,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-fqp-qualification-source-clause-review-v0.1|AG and FDE FQP Qualification Source-Clause Review]] — draft scoped review of nine approved source documents; gaps and follow-up are not source amendments.
 
-**A11 integrated review:** [[academy-a11-integrated-logical-architecture-review-v0.1|Whole-architecture review and Founder options]] is draft; A11 remains unapproved pending an explicit decision.
+**A11 integrated review:** [[academy-a11-integrated-logical-architecture-review-v0.1|Whole-architecture review]] remains a draft historical assessment; initial A11 v1.0 is approved with its open conditions (D-425).
 
 ## Changelog
 
@@ -137,3 +137,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied ST-01–08 and drafted D-407–423 trace; initial gap inventory complete at scoped integration level, wider work remains. |
 | v0.1 | 2026-11-23 | Approved D-407–423 trace and drafted scoped AG/FDE FQP source-clause review; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Linked integrated A11 review; architecture remains draft pending explicit Founder decision. |
+| v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |

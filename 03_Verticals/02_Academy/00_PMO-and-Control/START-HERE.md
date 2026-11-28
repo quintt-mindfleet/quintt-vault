@@ -21,7 +21,7 @@ tags: [academy, pmo, navigation, draft]
 | Question | Open | Why |
 |---|---|---|
 | Where do things stand? | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual summary of progress, gates and risks. Read its dated snapshot and follow its evidence links. |
-| What needs my review now? | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]] and [[academy-system-and-component-architecture-v0.1|A11 architecture]] | A11 remains a draft: its initial logical map has not yet been approved. |
+| What is the architecture status? | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]] and [[academy-system-and-component-architecture-v1.0|A11 architecture]] | Initial A11 logical map approved with conditions; detailed authoring and readiness remain open. The review itself remains draft. |
 | What authoring is left? | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | Track authoring, outstanding gaps and dependencies; do not infer overall completion from a single count. |
 | What was decided? | [[academy-pmo-master-index-v0.1|Master index]] | Authoritative PMO decision record; [[academy-pmo-decision-register-v0.1|decision register]] is its reference mirror. |
 | What about development? | [[academy-development-tracker-v0.1|Development tracker]] | Separate from authoring. Development remains paused and needs separate authority. |
@@ -60,3 +60,4 @@ Agents maintaining Academy: use the scoped `AGENTS.md` and update this map's lin
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Added PMO entry point and categorised current documents into requested folders; preserved locked files and disclosed historical path metadata. |
+| v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |

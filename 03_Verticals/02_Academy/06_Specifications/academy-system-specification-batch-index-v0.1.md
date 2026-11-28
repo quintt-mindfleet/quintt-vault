@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
-related: ["[[academy-system-component-tracker-v0.1]]", "[[academy-system-and-component-architecture-v0.1]]", "[[academy-pmo-master-index-v0.1]]", "[[academy-development-tracker-v0.1]]"]
+related: ["[[academy-system-component-tracker-v0.1]]", "[[academy-system-and-component-architecture-v1.0]]", "[[academy-pmo-master-index-v0.1]]", "[[academy-development-tracker-v0.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-system-specification-batch-index-v0.1.md"
 tags: [academy, specifications, architecture, traceability, questions, draft]
 ---

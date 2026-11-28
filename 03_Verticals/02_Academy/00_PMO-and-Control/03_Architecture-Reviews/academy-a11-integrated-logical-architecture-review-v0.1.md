@@ -14,6 +14,8 @@ tags: [academy, a11, architecture, integration, review, draft]
 
 # Academy — A11 Integrated Logical Architecture Review
 
+**Subsequent decision:** Founder approved [[academy-system-and-component-architecture-v1.0|initial A11 v1.0]] and the PMO organisation/navigation (D-425). This review remains a draft historical assessment; approval did not promote this review, the FQP review or other drafts. Its conditions and open follow-up remain applicable.
+
 > **Founder decision requested: initial logical architecture only.** This review assesses A11 as one connected architecture across all 11 systems, 26 mapped components, principal journeys, authority boundaries and dependencies. It does not assert that every source clause, exception, component requirement or operational control has been fully traced. The review is an authoring assessment, not an independent security, legal or operational audit; no live system or test was examined. Publishing it does not approve A11.
 
 ## 1. Executive conclusion
@@ -83,3 +85,4 @@ If A is explicitly approved, preserve this review's draft history, record the de
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Reviewed the 11-system, 26-component A11 logical architecture as an integrated whole; identified cross-system journeys, conditions, limitations and Founder options. |
+| v0.1 | 2026-11-23 | Noted subsequent A11 and PMO organisation approval; review remains draft and open conditions remain. |
