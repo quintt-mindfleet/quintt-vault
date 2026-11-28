@@ -32,10 +32,10 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 ## Detailed authoring in progress
 
-- [[academy-identity-account-access-detailed-specification-v1.3|Identity, Accounts and Access detailed specification v1.3]] — Founder-approved initial specification; open questions and unexecuted checks remain.
+- [[academy-identity-account-access-detailed-specification-v1.4|Identity, Accounts and Access detailed specification v1.4]] — Founder-approved initial specification; open questions and unexecuted checks remain.
 - [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona Workforce and Coordination detailed specification v0.1]] — draft for SYS-02 coordination, selected decision trace and candidate checks; four initial individual persona charters are approved, but tool enforcement remains open.
 
-- [[academy-organisation-programme-entitlement-detailed-specification-v1.1|Organisation, Programme and Entitlement v1.1]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
+- [[academy-organisation-programme-entitlement-detailed-specification-v1.2|Organisation, Programme and Entitlement v1.2]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
 - [[academy-content-learning-delivery-detailed-specification-v1.1|Content and Learning Delivery v1.1]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
@@ -66,7 +66,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-fairness-assignment-concerns-controlled-amendment-proposal-v1.0|Fairness and Assignment Concerns Amendment]] — approved and applied to support and assessment v1.4; OG-14 crosswalked to existing OE-14/T14.
 
-- [[academy-organisation-email-administration-export-controlled-amendment-proposal-v0.1|Organisation Email, Administration and Export Amendment Proposal]] — draft for specific review; IG-04 crosswalked to OE-16/T16.
+- [[academy-organisation-email-administration-export-controlled-amendment-proposal-v1.0|Organisation Email, Administration and Export Amendment]] — approved and applied to organisation v1.2 and identity v1.4; IG-04 crosswalked to OE-16/T16.
+
+- [[academy-milestone-sessions-learning-context-controlled-amendment-proposal-v0.1|Milestone Sessions and Learning Context Amendment Proposal]] — draft for specific review; IG-10 mapped to existing TK-04/T04.
 
 ## Changelog
 
@@ -104,3 +106,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied OG-07–10 and drafted OG-11–13 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied OG-11–13 and drafted OG-15 fairness/assignment proposal with OG-14 existing-coverage review; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied OG-15 and drafted IG-01–03 proposal; IG-04 existing coverage noted; tests and development remain separate. |
+| v0.1 | 2026-11-23 | Applied IG-01–03 and drafted IG-05–09 proposal; tests and development remain separate. |
