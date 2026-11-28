@@ -2,7 +2,7 @@
 title: Gaming PC Build — Client Quotation Specification
 type: vertical-kb
 status: draft
-version: v1.4
+version: v1.5
 last_updated: 2026-11-28
 owner: Anand Ganesan (Founder & MD)
 classification: Internal
@@ -20,7 +20,7 @@ tags: [client-engagement, gaming-pc, quotation, bundle, streaming, procurement]
 # Gaming PC Build — Client Quotation Specification
 
 > Records the content of the client-facing pack issued to **Anu** as
-> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.2.pdf` — seven A4 pages, branded with the
+> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.3.pdf` — seven A4 pages, branded with the
 > official Quintuple mark, Ref `QTN-GPC-2026-11`, 28 Nov 2026 — together with the interactive
 > configurator `03_Client-Facing/Gaming-PC-Build-Configurator-v1.0.html`.
 > Both are generated, client-consumable artifacts, git-ignored per the repository's
@@ -202,7 +202,7 @@ is the thing they play with when they want to change something.
 
 | Artifact | Path (local, git-ignored) | Size | What it is |
 |---|---|---|---|
-| Quotation PDF | `03_Client-Facing/Gaming-PC-Build-Quotation-v1.2.pdf` | 7 pp, 413 KB | Branded A4 document — cover, method, three model pages, customisation page, terms + FAQ |
+| Quotation PDF | `03_Client-Facing/Gaming-PC-Build-Quotation-v1.3.pdf` | 7 pp, 413 KB | Branded A4 document — cover, method, three model pages, customisation page, terms + FAQ |
 | Configurator | `03_Client-Facing/Gaming-PC-Build-Configurator-v1.0.html` | 193 KB | Self-contained HTML/JS form: pick model, package and add-ons, watch the price recalculate |
 
 The earlier `Gaming-PC-Build-Quotation-v1.0.html` is superseded by the PDF and is retained only as
@@ -228,8 +228,8 @@ ground; every placement in both artifacts is on white or the `#F6F3FC` tint.
 Both files live in a public, view-only Drive folder so links can be forwarded to the client:
 
 - Folder: https://drive.google.com/drive/folders/1riKU36kJYxpCWPA2fCXmwo9_BCO80TwR
-- PDF: https://drive.google.com/file/d/1KNPbYw-YOdwVKwc6foAkp30LCs3aTrRF/view
-- Configurator: https://drive.google.com/file/d/1BjXz9nOk0vzPz8koOQyOZuOr29-ErNWe/view
+- PDF: https://drive.google.com/file/d/1SXziIN9nXlv9sYre1bzVAKPXeG9065Nz/view
+- Configurator: https://drive.google.com/file/d/1bK5IHlSd6Fc4QuPfe9Rk8iS44qO7wRSS/view
 
 Drive file names are deliberately version-free (`Quintuple-Gaming-PC-Quotation-QTN-GPC-2026-11.pdf`,
 `Quintuple-Build-Configurator.html`): a revision replaces the file rather than accumulating
@@ -242,6 +242,20 @@ Drop is the fastest: drag the file onto `app.netlify.com/drop`, get an HTTPS URL
 file is fully self-contained — no external requests, no build step, works offline). Until then,
 send the PDF and open the configurator yourself while talking to the client.
 
+### 9.2a — Contact details carried in both artifacts
+
+The engagement has no other contact surface, so the number is printed rather than assumed:
+
+| Where | Text |
+|---|---|
+| PDF cover, footer line | `Prepared by Quintuple Technology · WhatsApp +91 99520 87547` |
+| PDF page 7, closing note | `…answered directly on WhatsApp — +91 99520 87547, quintupletechnology` |
+| Configurator footer | `WhatsApp +91 99520 87547` |
+| Configurator WhatsApp button | routes to `wa.me/919952087547` with the quote pre-filled |
+
+WhatsApp Business identity: username **quintupletechnology**, number **9952087547** (+91). Country
+code must stay in the deep link — without it the link resolves to nothing.
+
 ### 9.3 — Configurator behaviour
 
 - Three model cards (02 carries a "Recommended" pill) × two packages (A system unit / B complete setup).
@@ -251,6 +265,11 @@ send the PDF and open the configurator yourself while talking to the client.
 - Sticky summary: line items, running total, client name field, and three actions — WhatsApp
   (pre-filled message), copy plain-text quote to clipboard, and print-to-PDF with browser chrome
   hidden by print CSS.
+- **The WhatsApp button is routed to Quintuple, not to a blank share sheet.** It opens
+  `https://wa.me/919952087547?text=…` — the business number belonging to *quintupletechnology* —
+  so the client's Send lands in Quintuple's WhatsApp with the full configuration already written
+  out. The mobile bottom bar carries a duplicate WhatsApp button, because that is the action a
+  client reaches for on a phone.
 - Pricing is verified against the PDF by executing the page's own JavaScript against the six
   headline totals: 01·A ₹1,98,800 · 01·B ₹2,03,290 · 02·A ₹3,46,800 · 02·B ₹3,95,439 ·
   03·A ₹4,37,800 · 03·B ₹4,96,889.
@@ -262,5 +281,6 @@ send the PDF and open the configurator yourself while talking to the client.
 | v1.0 | 2026-11-28 | Initial record: six bundles, aesthetic specification, streaming bundle, add-ons, draft commercial terms, risks and open decisions. |
 | v1.1 | 2026-11-28 | Official logo adopted; PDF quotation (7 pp, branded) replaces the HTML; interactive configurator added; Drive hosting and share links recorded in §9. |
 | v1.2 | 2026-11-28 | Margin decision recorded: zero, cost-plus, services line visible; per-config cost split added to §6; decision 2 in §8 closed. |
+| v1.5 | 2026-11-28 | WhatsApp button routed to the business number (+91 99520 87547) instead of a blank share sheet; contact details added to the PDF cover, page 7 and the configurator footer; PDF v1.3 issued. |
 | v1.4 | 2026-11-28 | Payment terms corrected to 100% on order with the reasoning recorded; 50/50 withdrawn as unofferable; PDF v1.2 issued; configurator summary text matched. |
 | v1.3 | 2026-11-28 | Issued to Anu; PDF re-rendered as v1.1 with the client name on the cover; configurator name field pre-filled; Drive links refreshed and stale uploads trashed; decisions 3, 4 and 6 in §8 closed. |
