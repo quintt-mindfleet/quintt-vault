@@ -1,0 +1,145 @@
+---
+title: Gaming PC Build — Client Quotation Specification
+type: vertical-kb
+status: draft
+version: v1.0
+last_updated: 2026-11-28
+owner: Anand Ganesan (Founder & MD)
+classification: Internal
+access: founder-only
+persona_routing:
+  - masterpod
+  - cfopod
+  - ctopod
+related:
+  - "[[Gaming-PC-Build-Quotation-Options-v1.0]]"
+vault_path: Quintuple-KB/10_Client-Engagements/Gaming-PC-Build/01_Engagement/Gaming-PC-Build-Bundle-Specification-v1.0.md
+tags: [client-engagement, gaming-pc, quotation, bundle, streaming, procurement]
+---
+
+# Gaming PC Build — Client Quotation Specification
+
+> Records the content of the client-facing quotation issued as
+> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.0.html` (Ref `QTN-GPC-2026-11`, 28 Nov 2026).
+> The HTML is a generated, client-consumable artifact and is git-ignored per the repository's
+> binary-artifact rule; this document is the vault-native record.
+>
+> **Relationship to prior work:** this document extends
+> [[Gaming-PC-Build-Quotation-Options-v1.0]] (the pricing-basis and market analysis) with a
+> client-facing packaging layer — RGB aesthetic specification, a defined streaming bundle, and
+> commercial terms. The earlier document's status is unchanged and its market analysis still
+> applies. Its package structure is superseded *in presentation* by the six bundles below.
+
+## §1 — What changed from the internal pricing document
+
+Three additions, requested by the Founder:
+
+1. **Aesthetic specification** — every model now carries addressable RGB cooling and a
+   tempered-glass or showcase cabinet. RGB is priced as a line item, not absorbed silently.
+2. **A defined streaming bundle** — display, keyboard/mouse, headset, controller, microphone,
+   speakers, desk mat and UPS, specified per tier rather than left to the client.
+3. **A client-facing document** — six options, two package types, terms and a signature block.
+
+## §2 — Package definitions
+
+| Package | Contents | Rationale |
+|---|---|---|
+| **Option A — System unit** | Tower only, assembled, tested, licensed Windows | For a client who already owns or will separately buy a display and peripherals |
+| **Option B — Complete setup** | Tower + display + input + audio + controller + microphone + UPS | One invoice, one delivery, one support relationship; a desk that streams on day one |
+
+Option B is not a downgrade of Option A unless stated in the notes on the model page. Where a
+specification does differ (Model 01, memory), it is disclosed in the document itself.
+
+## §3 — The six bundles
+
+Prices are GST-inclusive street prices as at 28 November 2026, ₹4,500–₹8,000 of assembly,
+testing and one year of support included in every build.
+
+| # | Model | Package | Core specification | Memory | Display | Total |
+|---|---|---|---|---|---|---|
+| 1 | 01 Essential | A | Ryzen 5 9600X · RX 9060 XT 16GB · 1TB | 32GB | — | **₹1,98,800** |
+| 2 | 01 Essential | B | as above, 16GB · 1TB | 16GB | 24" 1080p 165Hz | **₹2,03,290** |
+| 3 | 02 Performance | A | Ryzen 7 9800X3D · RTX 5070 Ti 16GB · 2TB | 32GB | — | **₹3,46,800** |
+| 4 | 02 Performance | B | as above · 850W | 32GB | 27" 1440p 240Hz IPS | **₹3,95,439** |
+| 5 | 03 Elite | A | Ryzen 7 9800X3D · RTX 5080 16GB (Zotac) · 2TB | 32GB RGB | — | **₹4,37,800** |
+| 6 | 03 Elite | B | RTX 5080 (Galax/PNY) · 2TB | 32GB RGB | 27" 1440p 240Hz QD-OLED | **₹4,96,889** |
+
+### Disclosed compromises and levers
+
+- **Bundle 2 is ₹3,290 above the ₹2,00,000 mark.** Removing the controller (₹5,990) lands it at
+  ₹1,97,300. The document states this openly rather than downgrading the graphics card to hit a
+  round figure.
+- **Bundle 3 vs 6:** the 5080 is roughly 15–18% more frames than the 5070 Ti for 27% more money,
+  with identical 16GB of memory. The Elite tier is justified by the OLED panel and build quality,
+  not by the frame counter.
+- **Bundle 5 specifies Zotac** for its five-year India warranty. Bundle 6 uses Galax/PNY to hold
+  the price inside the band — a deliberate trade of warranty depth for budget.
+
+## §4 — Aesthetic specification (all models)
+
+- Tempered-glass cabinet; Model 03 uses a dual-chamber O11-class showcase.
+- Addressable RGB throughout, controlled from the motherboard and configured before delivery.
+- Model 01: RGB tower air cooler + 3 × RGB fans.
+- Models 02 and 03: 360mm ARGB liquid cooler with an infinity-mirror pump block.
+- Model 03 adds a six-fan ARGB kit and RGB memory.
+- Cable management included; sleeved extension kit is an optional add-on at ₹2,500.
+
+## §5 — Optional additions
+
+| Add-on | Price |
+|---|---|
+| 1080p60 webcam | ₹5,500 |
+| Ring light with desk stand | ₹3,500 |
+| Elgato Stream Deck MK.2 | ₹14,500 |
+| Second 2TB NVMe drive | ₹27,000 |
+| 16GB → 32GB memory (Model 01 · B) | ₹23,000 |
+| Upgrade to 1440p 240Hz IPS display | ₹11,000 |
+| Upgrade to 1440p 240Hz QD-OLED | ₹29,799 |
+| Upgrade to 32" 4K 240Hz QD-OLED | ₹61,200 |
+| Xbox Elite Series 2 controller | ₹14,000 |
+| Capture card (stream a console through the PC) | ₹9,500 |
+| Sleeved cable extension kit | ₹2,500 |
+| Year 2 on-site support | ₹8,000 |
+
+## §6 — Commercial terms as drafted (unconfirmed)
+
+| Term | Value in the document |
+|---|---|
+| Currency | INR, inclusive of 18% GST |
+| Validity | 7 days — to 5 December 2026 |
+| Payment | 50% on order, 50% on delivery |
+| Lead time | 5–7 working days from advance |
+| Delivery and installation | Included within Chennai; outside at actuals |
+| Support | 1 year, assembly-level (remote + Chennai on-site) |
+| Excluded | Desk, chair, monitor arm, software beyond Windows, games, extended warranties |
+
+**These are proposals, not agreed terms.** They require Founder confirmation before the document
+is sent. No margin has been added — the quotes are cost-plus-assembly.
+
+## §7 — Risks carried into the client document
+
+- **Price volatility.** RAM, NAND and GPUs are moving weekly. The 7-day validity and the
+  substitution clause ("equal or better, with approval") are the protections.
+- **GTA VI.** Still console-only as at 28 November 2026; PC version unannounced with unconfirmed
+  Q1 2027 reporting. The quotation does not promise GTA VI performance and does not name it.
+  This must be raised verbally before signing — see [[Gaming-PC-Build-Quotation-Options-v1.0]] §12.
+- **16GB VRAM ceiling** on all three models. Disclosed as the platform-level limit; the builds are
+  future-proofed on socket, PSU headroom and free M.2 slots instead.
+- **₹2L bundle fragility.** Bundle 2 has almost no cushion. Any movement in memory pricing breaks
+  the ceiling; the lever is the controller, then the display.
+
+## §8 — Decisions held by the Founder
+
+1. Confirm or amend the payment terms, lead time and support period in §6.
+2. Confirm the commercial model — cost-plus as drafted, or add margin and state it.
+3. Confirm the client name for the cover ("Prepared for") and rename the engagement folder.
+4. Confirm branding: the document uses **Quintuple**. Correct if the client-facing identity differs.
+5. Decide whether the "Draft · v1.0" chip on the cover is removed before issue.
+6. Decide whether the Model 01 entry price is presented as ₹2,03,290 (complete) or held at
+   ₹1,97,300 by dropping the controller.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-11-28 | Initial record: six bundles, aesthetic specification, streaming bundle, add-ons, draft commercial terms, risks and open decisions. |
