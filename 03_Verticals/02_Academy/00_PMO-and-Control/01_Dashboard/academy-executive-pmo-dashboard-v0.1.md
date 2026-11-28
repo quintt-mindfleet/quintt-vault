@@ -57,6 +57,8 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Gate-plan historical wording:** the locked gate plan predates D-425 and says A11 remains in review. A11 initial logical approval is now recorded; G-A remains **not passed** because source trace, persona coordination and other required coverage remain incomplete. The locked plan is not silently amended.
 
+**Current authoring review:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v0.1|FQP pathway proposal]] and [[academy-persona-workforce-coordination-detailed-specification-v0.1|updated persona coordination draft]] are pending Founder review; their candidate checks are unexecuted. Neither changes readiness or authorises development.
+
 ## Decisions, risks and controls
 
 | Priority | Matter | Current handling |
@@ -123,3 +125,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Applied ST-01–08, completed initial 75-ID integration/crosswalk count and drafted later-decision trace; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Approved later-decision trace and drafted scoped FQP source-clause review; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |
+| v0.1 | 2026-11-23 | Added coordinated FQP and persona draft review queue; overall readiness unchanged. |

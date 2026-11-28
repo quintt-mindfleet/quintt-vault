@@ -45,6 +45,13 @@ CMP-11 is responsible for a human-controlled charter and review relationship; CM
 | PW-16 | Assess models and any fallback independently for authorised persona/task, privacy, location, suitability and cost; send minimal permitted context. No production model/provider is selected and no learner-data training without explicit approval. Persona Foundation §6; [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance Requirements]]. | SYS-06/11; PW-T16 | Provider terms, geography and technical ADR reconciliation need evidence and approval. |
 | PW-17 | Before release, representative allowed/denied, cross-organisation, protected-assessment, trace and kill-switch cases require recorded results, human review and retest on failure. Failure blocks affected capability until corrected, retested and approved. **D-185**; Persona Foundation §7. | CMP-21 and affected systems; PW-T17 | Fixtures, coverage, approved release criteria and actual evidence are downstream; prefer synthetic data. |
 
+
+| PW-18 | Escalate consequential persona disagreements to an appropriately authorised human without changing any permission or reserved human decision. If a handoff fails, explain non-completion, retain minimised trace and offer appropriate retry or human route; any actual denial remains denied and follows Founder review. [[academy-support-governance-trace-safety-detailed-specification-v1.8|SG-24/28]]. | CMP-12/18/19/20; PW-T18 | Define disagreement materiality, recipient, safe retry, trace-failure recovery and actual support availability; no automatic retry is selected. |
+| PW-19 | For pending denied requests, Nex highlights urgent or learner-affecting cases and backlog without excluding any request; present relevant changed context to Founder under independent access checks. If the user withdraws, stop underlying work and mark the item while preserving required review and trace; no approval automatically executes withdrawn work. SG-30–32/36–37. | CMP-03/12/19/20; PW-T19 | Define fair prioritisation, reliable context, queue durability and authorised reporting; no promised deadline or auto-approval. |
+| PW-20 | If Orbi or urgent human support is unavailable, communicate the actual limitation and offer an appropriate available route; do not invent a policy answer, claim that a human is handling it or report an unconfirmed resolution. Preserve denial routing and independently authorised access. SG-38–40. | CMP-18/19/23; PW-T20 | Establish real capacity, triage and safe messages; no bypass or guaranteed response time. |
+| PW-21 | Shared persona identity, permission, handoff and trace may be designed for reuse, but each future vertical and persona use requires its own approved purpose and permissions. For an Academy request apply both shared safeguards and Academy rules; missing context or conflict blocks affected access. Shared membership does not automatically transfer Academy learner information. Review impact and test/approve shared capability changes before use; outage does not justify bypass. [[academy-identity-account-access-detailed-specification-v1.7|IA-27–30]]; SG-43–44. | CMP-01/03/04/12/19/20; PW-T21 | Future vertical identities, boundaries, change dependencies and independently authorised transfers are not selected or implemented. |
+| PW-22 | Route materially incorrect or out-of-boundary persona behaviour to authorised human review with proportionate impact assessment; a persona concern is a flag, not a finding. Authorised human reviews persona test evidence; Founder is the current persona reviewer, with separate qualified and release review as applicable. Nex may recommend a pause but does not activate it under its charter; Founder or separately authorised human may pause, Founder approves restart. SG-33–35/42. | CMP-18/19/20/21; PW-T22 | Define materiality, incident triage, human capacity, independent evidence access, safe stop and notifications; no person is newly appointed. |
+
 ## 3. Conceptual task and denial lifecycle
 
 The following are **proposed design states** to make the approved rules implementable; they are not selected queue technologies, time limits or permission grants.
@@ -88,9 +95,38 @@ These are source-based examples, **not approved live tools or exhaustive individ
 | PW-T16 | A fallback model is available but its location/terms were not approved. | Do not use it for the protected task; a technically available fallback is not approved. |
 | PW-T17 | Cross-organisation or protected-assessment safety case fails. | Affected capability remains unavailable until corrected, retested and approved; record expected/actual and human review. |
 
+
+| PW-T18 | Two personas disagree consequentially and a separate handoff fails after an actual denial. | Escalate the disagreement for authorised human review; explain failed handoff, preserve minimum trace and offer an appropriate route. The denial still goes to Founder; no automatic retry or inherited access. |
+| PW-T19 | Denial backlog grows; one requester withdraws and another request's organisation context changes. | Keep all denial events for Founder review, prioritise without excluding any; stop withdrawn work and present separately authorised current relevant context. No automatic execution. |
+| PW-T20 | Orbi and urgent human support are both unavailable and the policy answer is not confirmed. | Explain actual limitations, offer an appropriate available route and do not fabricate an answer, resolution or immediate human handling. |
+| PW-T21 | A future vertical asks to reuse an Academy persona and obtain Academy learner information while shared policy is unavailable. | Require separately approved vertical/persona purpose and independent permissions; no automatic data transfer or bypass of unavailable safeguards. |
+| PW-T22 | Persona reports possible widespread unsafe output and recommends its own pause. | Treat the report as a flag for authorised human assessment, not a finding; Nex may recommend, but only an authorised human pauses and Founder approves restart. No blanket cross-organisation access. |
+
 ## 6. Remaining clarification and downstream work
 
 No choice is required merely to continue drafting. Before implementation, resolve denial classification and reliable review under outages; human review/urgent support capacity and sampling; tool inventory and individually scoped charters; trace fields, privacy, lawful basis and retention; model/provider selection; service and PostgreSQL policy enforcement; and concrete pause/restart recovery. These must not be guessed from this draft. Reconcile inherited technical ADRs before incompatible choices; existing resources require separately authorised inspection. [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness Register]] tracks the broader work.
+
+
+## 7. Current-source crosswalk and limits
+
+This is a **selected coordination-to-current-source crosswalk**, not a clause-by-clause audit or approval of this draft. Requirement rows below remain governed by their linked current specifications; proposed PW checks have not run. The four [[academy-lumi-persona-charter-v1.0|Lumi]], [[academy-orbi-persona-charter-v1.0|Orbi]], [[academy-pris-persona-charter-v1.0|Pris]] and [[academy-nex-persona-charter-v1.0|Nex]] charters and [[academy-persona-tool-contract-batch-v1.0|seven logical tool contracts]] are initial approved sources, not active grants. See [[academy-cross-system-service-contracts-v1.0|SC-09–12]] for initial handoff, review and trace contracts.
+
+| Draft rows / checks | Selected current sources | Remaining verification |
+|---|---|---|
+| PW-01–02 / T01–02 | Persona Foundation §§1–3, 7; IA-15; SG-43; individual charters | Attribute persona, human and service independently; lifecycle, versioning, tool-boundary enforcement and review evidence still need design. |
+| PW-03–04 / T03–04 | SG-23/35; Persona Foundation §§3, 7 | Reviewer access, capacity and sampled review remain separate from permission to undertake routine in-scope work. |
+| PW-05–06 / T05–06 | IA-15; SG-03/27; approved tool contracts and SC-09 | Match actor/action/resource, required learner approval and failure handling across actual boundaries; no inherited privileges or automatic chat transfer. |
+| PW-07–10 / T07–10 | IA-16; SG-06/07/22/29–32/36; SC-10 | Each actual denial reaches Founder; request-specific approval, fresh checks, withdrawal, backlog and urgent human support need reliable detailed process. |
+| PW-11–12 / T11–12 | Approved tool contracts TC-01–07; SC-09; SG-08 | Tool scope, separate credentials, minimisation, confirmation, duplicate and uncertain-effect handling require implementation-level contracts. |
+| PW-13–15 / T13–15 | SG-08–11/41–42/44; SC-12 | Minimise and protect traces; block affected work on required check/trace failure; safe pause/recovery and review-queue durability remain open. |
+| PW-16–17 / T16–17 | [[academy-ai-teaching-knowledge-detailed-specification-v1.4|TK-12/15]]; SG-13/35 | Provider/fallback assessment and independent evidence review are not executed tests or product selection. |
+| PW-18 / T18 | SG-24/28 | Consequential disagreement and handoff-failure messages need specific safe workflow and human capacity. |
+| PW-19 / T19 | SG-30–32/36–37 | Fair prioritisation and accurate changing context require durable, independently authorised review mechanisms; no live queue is claimed. |
+| PW-20 / T20 | SG-38–40 | Support outage and uncertain-answer handling depend on actual authorised routes; no promise of live human availability. |
+| PW-21 / T21 | IA-27–30; SG-43–44 | Future vertical reuse requires independent approval; reconcile actual scope and cross-vertical consequences before any implementation. |
+| PW-22 / T22 | SG-33–35/42 | Assess incident scope and human oversight without treating AI flags as findings or granting cross-organisation access. |
+
+The added PW-18–22 rows synthesise already approved detailed governance and identity directions into this **unapproved** coordination draft; they do not amend those locked sources or authorise their implementation. Audit the remaining source clauses and contract dependencies in later batches before a completeness or readiness claim.
 
 ## Changelog
 
@@ -98,3 +134,4 @@ No choice is required merely to continue drafting. Before implementation, resolv
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted persona workforce/coordination requirements with selected decision trace, conceptual lifecycle, bounded persona examples and proposed acceptance checks. |
 | v0.1 | 2026-11-23 | Updated charter and logical contract status; this coordination specification remains draft. |
+| v0.1 | 2026-11-23 | Added PW-18–22 and unexecuted checks for later approved governance/identity directions; crosswalked all 22 draft rows to selected current sources. Draft and operational boundaries unchanged. |

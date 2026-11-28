@@ -27,6 +27,7 @@ tags: [academy, pmo, navigation, draft]
 | What about development? | [[academy-development-tracker-v0.1|Development tracker]] | Separate from authoring. Development remains paused and needs separate authority. |
 | Are we ready to test or release? | [[academy-test-and-readiness-gate-plan-v1.0|Test and readiness gate plan]] | Initial structure approved; no gate has passed, no tests are claimed by this page and release needs separate approval. |
 | What needs attention or could block us? | [[academy-pmo-risk-issue-dependency-register-v0.1|Risk, issue and dependency register]] | Initial register; severity and completeness require assessment. |
+| What needs my review now? | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v0.1|FQP pathway proposal]]; [[academy-persona-workforce-coordination-detailed-specification-v0.1|persona coordination draft]] | Six FQP requirement/check pairs are proposed, not applied; the coordination specification and its candidate checks remain draft. |
 | What about faculty qualification? | [[academy-fqp-qualification-source-clause-review-v0.1|AG/FDE FQP review]] | Draft review of nine qualification sources, not an approval or amendment. |
 
 ## Folder map
@@ -62,3 +63,4 @@ Agents maintaining Academy: use the scoped `AGENTS.md` and update this map's lin
 | v0.1 | 2026-11-23 | Added PMO entry point and categorised current documents into requested folders; preserved locked files and disclosed historical path metadata. |
 | v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |
 | v0.1 | 2026-11-23 | Added subject-category navigation for decisions and traces; authoritative records remain unchanged. |
+| v0.1 | 2026-11-23 | Added coordinated FQP and persona authoring batch to the review queue. |
