@@ -42,7 +42,9 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Recent contract approval:** [[academy-fqp-persona-cross-system-boundary-review-v1.0|FQP and persona boundary review]] approved at selected scope (D-428); [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|coordinated amendment]] applied to service, data and enforcement v1.1 (D-429). Candidate checks remain unexecuted; wider reconciliation and readiness remain open.
 
-**Next review:** [[academy-inherited-technical-clause-reconciliation-review-v0.1|Inherited technical clause review]] is draft; eight selected items require provenance and controlled conflict resolution before incompatible technical choices. This is not an all-ADR audit or a source amendment.
+**Next review:** [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] is approved at selected scope (D-430); eight selected items require provenance and controlled conflict resolution before incompatible technical choices. This is not an all-ADR audit or a source amendment.
+
+**Next authoring batch:** [[academy-inherited-technical-provenance-and-resolution-batch-v0.1|Inherited technical provenance and resolution]] is draft for review; proposed dispositions do not amend sources or choose a production stack. P003 gates and safety scenarios remain unexecuted.
 
 ## Operating rule
 
@@ -100,3 +102,4 @@ For each work item, link the source, identify the accountable human and status, 
 | v0.1 | 2026-11-23 | Recorded boundary review approval and drafted coordinated service/data/enforcement proposal; tests and readiness remain open. |
 | v0.1 | 2026-11-23 | Applied 15 approved cross-system additions and candidate checks to controlled service/data/enforcement versions; tests not run. |
 | v0.1 | 2026-11-23 | Drafted selected inherited technical-clause reconciliation review; authority, source amendments and readiness remain open. |
+| v0.1 | 2026-11-23 | Recorded D-430 selected review approval and drafted the next provenance/resolution batch. |
