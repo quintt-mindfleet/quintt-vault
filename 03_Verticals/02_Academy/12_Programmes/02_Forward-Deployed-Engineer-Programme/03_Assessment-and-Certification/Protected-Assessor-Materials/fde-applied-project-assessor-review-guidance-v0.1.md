@@ -12,7 +12,7 @@ related:
   - "[[fde-applied-project-review-index-v0.1]]"
   - "[[fde-assessment-and-certification-blueprint-v0.1]]"
   - "[[fde-graduate-capability-map-v0.1]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/03_Assessment-and-Certification/Protected-Assessor-Materials/fde-applied-project-assessor-review-guidance-v0.1.md"
 tags: [academy, fde, assessment, applied-project, assessor-guidance, draft]
 ---

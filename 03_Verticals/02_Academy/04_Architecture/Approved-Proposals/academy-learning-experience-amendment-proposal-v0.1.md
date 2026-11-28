@@ -22,7 +22,7 @@ tags: [academy, learning-experience, architecture, amendment, draft]
 
 # Academy — Learning Experience Architecture Amendment Proposal
 
-> **Founder-approved proposal, archived after incorporation.** Incorporated into [[academy-learning-experience-architecture-v1.1|Learning Experience Architecture v1.1]]; the original source is preserved as [[academy-learning-experience-architecture-v1.0-superseded-2026-11-23|Learning Experience Architecture v1.0]]. Approval does not change approved programme content, settle open decisions or authorise implementation or learner release.
+> **Founder-approved proposal, archived after incorporation.** Incorporated into [[academy-learning-experience-architecture-v1.1-superseded-2026-11-23|Learning Experience Architecture v1.1]]; the original source is preserved as [[academy-learning-experience-architecture-v1.0-superseded-2026-11-23|Learning Experience Architecture v1.0]]. Approval does not change approved programme content, settle open decisions or authorise implementation or learner release.
 
 ## 1. Purpose and authority
 

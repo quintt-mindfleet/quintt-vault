@@ -32,7 +32,7 @@ tags: [academy, architecture, reconciliation, governance, draft]
 **Subsequent controlled change:** The Founder approved the [[academy-ag-completion-before-fde-study-amendment-proposal-v0.1|AG-before-FDE amendment]], incorporated in revised locked sources. Verified full AG completion gates FDE study beyond the first two free preview lessons; verification implementation and unrelated reconciliation remain open. Earlier AG/FDE findings and options below are historical.
 
 
-**Subsequent Founder approval:** The Founder approved the persona-related amendments in §3 A–B. They are incorporated into [[academy-authorization-architecture-v1.2|Authorization Architecture v1.2]] and [[academy-governance-ethics-privacy-security-requirements-v0.2|Governance Requirements v0.2]]. §3 C historical-status corrections were not included in that approval and remain a separate controlled task. Other text below is the historical proposal snapshot.
+**Subsequent Founder approval:** The Founder approved the persona-related amendments in §3 A–B. They are incorporated into [[academy-authorization-architecture-v1.2|Authorization Architecture v1.2]] and [[academy-governance-ethics-privacy-security-requirements-v0.2-superseded-2026-11-23|Governance Requirements v0.2]]. §3 C historical-status corrections were not included in that approval and remain a separate controlled task. Other text below is the historical proposal snapshot.
 
 ## 1. What is decided, and what is not
 

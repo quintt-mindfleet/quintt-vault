@@ -13,7 +13,7 @@ related:
   - "[[ag-professional-review-assessment-v0.1]]"
   - "[[ag-assessment-standards-and-assessor-guidance-v0.1]]"
   - "[[ag-assessment-operations-and-certification-draft-v0.1]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/03_Assessment-and-Certification/Professional-Review/ag-ai-conducted-professional-review-content-v0.1.md"
 tags: [academy, assessment, ai-governance, professional-review, locked]
 ---
@@ -78,7 +78,7 @@ If a question was misleading, a response was truncated, accessibility was affect
 - Validate the approved question examples and changed-fact prompt; decide comparable variants, reasonable follow-up limits, interruption handling and accommodations before use. Establish assessment integrity without relying on case secrecy.
 - Define project and review assistance disclosure, acknowledgement if any, suspected-misuse handling and fair follow-up, feedback, challenge and reassessment.
 - Define eligibility and certificate meaning, conditions and authority, distinct from technical issuance.
-- The locked [[academy-assessment-and-certification-architecture-v1.1]] §3 describes Professional Review as a structured discussion and review of work by an authorised assessor. The new direction has AI conduct the initial discussion and the assessor review its actual evidence; this wording needs explicit reconciliation, not silent supersession, during later authorised architecture work. Also check the locked tutor and authorisation architectures. Actual access, privacy, retention, safeguards, assessor capacity, fairness and workload testing, and learner-release approval are separate gates. No system, access or external processing is authorised here. Potential time savings are not verified.
+- The locked [[academy-assessment-and-certification-architecture-v1.2]] §3 describes Professional Review as a structured discussion and review of work by an authorised assessor. The new direction has AI conduct the initial discussion and the assessor review its actual evidence; this wording needs explicit reconciliation, not silent supersession, during later authorised architecture work. Also check the locked tutor and authorisation architectures. Actual access, privacy, retention, safeguards, assessor capacity, fairness and workload testing, and learner-release approval are separate gates. No system, access or external processing is authorised here. Potential time savings are not verified.
 
 ## CHANGELOG
 

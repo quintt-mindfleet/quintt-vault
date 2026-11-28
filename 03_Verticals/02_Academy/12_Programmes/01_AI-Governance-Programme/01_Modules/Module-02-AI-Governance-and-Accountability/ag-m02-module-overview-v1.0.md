@@ -44,7 +44,7 @@ The programme's **seven-hour module planning estimate** is unvalidated, not a pr
 
 ## Experience and boundaries
 
-Lessons follow the Founder-approved guided sequence using written learner content, fictional scenarios, worked examples, practice, application and reflection. Text tutor support follows [[academy-tutor-architecture-v1.1]]; ordinary private support is distinct from faculty-reviewed milestone sessions. Separate internal guidance is not automatically learner-facing and file location does not enforce access. No tutor script, translation or audio is created here. Create a separate script-only production handoff only after lesson approval and the applicable production authorisation.
+Lessons follow the Founder-approved guided sequence using written learner content, fictional scenarios, worked examples, practice, application and reflection. Text tutor support follows [[academy-tutor-architecture-v1.2]]; ordinary private support is distinct from faculty-reviewed milestone sessions. Separate internal guidance is not automatically learner-facing and file location does not enforce access. No tutor script, translation or audio is created here. Create a separate script-only production handoff only after lesson approval and the applicable production authorisation.
 
 Harbour Dairy Distribution and the college scenario are fictional; they are not claims about Quintuple's deployment. The use of general concepts does not assert compliance with a specific standard or legal requirement. Learner artefact storage, tutor limits, accessibility testing and release processes remain open. Avoid entering personal or confidential workplace data.
 

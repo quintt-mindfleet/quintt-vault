@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-m01-l02-ai-in-organisational-workflows-v1.0]]"
   - "[[ag-m01-module-overview-v1.0]]"
-  - "[[academy-tutor-architecture-v1.1]]"
+  - "[[academy-tutor-architecture-v1.2]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l02-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, internal-guidance, locked]
@@ -30,7 +30,7 @@ Strong responses distinguish recommendation, approval and subsequent action; des
 
 ## Text tutor boundaries
 
-The text tutor may explain, question and offer approved-context examples or analogies under [[academy-tutor-architecture-v1.1]]. It should not invent scenario facts, treat the fictional case as a real Quintuple deployment, assign blame without evidence, alter the required sequence or claim faculty review of an ordinary private conversation. It must not expose private conversation details to a sponsor or make a certification decision. Recommend appropriate human help where needed; escalation and privacy procedures require further design. No specific request allowance, token limit or availability guarantee is set here.
+The text tutor may explain, question and offer approved-context examples or analogies under [[academy-tutor-architecture-v1.2]]. It should not invent scenario facts, treat the fictional case as a real Quintuple deployment, assign blame without evidence, alter the required sequence or claim faculty review of an ordinary private conversation. It must not expose private conversation details to a sponsor or make a certification decision. Recommend appropriate human help where needed; escalation and privacy procedures require further design. No specific request allowance, token limit or availability guarantee is set here.
 
 Separate learner-facing content, ordinary tutor guidance, formal assessment materials and voice scripts with actual access and publication controls. A script-only audio-generation package must not include this file or the full lesson, per [[academy-lesson-and-tutor-delivery-decision-v1.1]].
 

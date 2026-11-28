@@ -11,7 +11,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-fqp-capability-standards-v0.1]]"
   - "[[ag-fqp-supervised-qualification-blueprint-v0.2]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
   - "[[academy-authorization-architecture-v1.2]]"
   - "[[ag-graduate-capability-map-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-programme-blueprint-v0.2.md"
@@ -42,7 +42,7 @@ Before starting AG FQP study, authorised Quintuple personnel verify completion o
 | Assessor | Apply disclosed formal standards to relevant evidence, reach and explain a fair human judgment, give feedback and refer uncertainty or conflict. | Faculty authority, direct assignment or authority to issue certificates. |
 | Both | Demonstrate the distinct requirements for each role, with shared preparation where appropriate. | A single demonstration automatically proving both competencies. |
 
-Qualification is specific to role and AG programme scope. Quintuple owns the programme, approves faculty and assessors, and assigns work; client organisations cannot appoint them. The Founder is the current curriculum, faculty and assessment authority. [[academy-assessment-and-certification-architecture-v1.1]] and [[academy-authorization-architecture-v1.2]] remain controlling; this blueprint does not amend them.
+Qualification is specific to role and AG programme scope. Quintuple owns the programme, approves faculty and assessors, and assigns work; client organisations cannot appoint them. The Founder is the current curriculum, faculty and assessment authority. [[academy-assessment-and-certification-architecture-v1.2]] and [[academy-authorization-architecture-v1.2]] remain controlling; this blueprint does not amend them.
 
 ## 4. Learning architecture direction
 

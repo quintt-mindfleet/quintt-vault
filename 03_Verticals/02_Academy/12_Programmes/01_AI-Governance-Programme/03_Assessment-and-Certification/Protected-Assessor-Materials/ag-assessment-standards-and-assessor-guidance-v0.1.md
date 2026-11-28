@@ -12,7 +12,7 @@ related:
   - "[[ag-applied-project-assessment-v0.1]]"
   - "[[ag-professional-review-assessment-v0.1]]"
   - "[[ag-assessor-review-guidance-v0.1]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/03_Assessment-and-Certification/Protected-Assessor-Materials/ag-assessment-standards-and-assessor-guidance-v0.1.md"
 tags: [academy, assessment, ai-governance, assessor-internal, locked]
 ---

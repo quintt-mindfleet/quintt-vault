@@ -12,7 +12,7 @@ related:
   - "[[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23]]"
   - "[[academy-authorization-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23]]"
-  - "[[academy-tutor-architecture-v1.1]]"
+  - "[[academy-tutor-architecture-v1.1-superseded-2026-11-23]]"
   - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
   - "[[academy-persona-function-interaction-matrix-v0.1]]"
@@ -77,7 +77,7 @@ The intended free Support limit, end-to-end queue, human-support capacity, AI pr
 | [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|Product Scope §§2, 3.1, 4.1, 9–10]] | Describes paid Tutor, verified free experience, human support and significant-event audit, but not these named first-release AI Support, Ethics and Nex capabilities. | This proposal requests a controlled product-scope amendment only. Preserve all other clauses and the earlier version; confirm exact replacement/addition text before promotion. |
 | [[academy-authorization-architecture-v1.1-superseded-2026-11-23|Authorization Architecture]] | Default-deny, human roles, B2B separation, sensitive support approval and specific exceptions remain binding. Persona tool and denied-request directions require explicit interaction with these controls. | Conduct a clause-level comparison and propose a separate amendment if needed. Founder review cannot override privacy, consent, applicable legal obligations or execution checks. |
 | [[academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23|Governance Requirements]] | Privacy, legal review, support access and incident obligations remain binding; source does not establish an implemented Ethics persona. | Assess persona-specific oversight, notices, trace retention and scope; propose a controlled amendment where needed, with legal/privacy input. |
-| [[academy-tutor-architecture-v1.1|Tutor Architecture]] and [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus Boundary]] | Define Tutor behaviour, governed memory, approved curriculum grounding and knowledge boundaries. | Compare Support/Tutor handoffs, provenance and model boundaries; propose any needed scoped amendment separately. Do not alter approved lessons or scripts. |
+| [[academy-tutor-architecture-v1.1-superseded-2026-11-23|Tutor Architecture]] and [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus Boundary]] | Define Tutor behaviour, governed memory, approved curriculum grounding and knowledge boundaries. | Compare Support/Tutor handoffs, provenance and model boundaries; propose any needed scoped amendment separately. Do not alter approved lessons or scripts. |
 | [[academy-persona-function-interaction-matrix-v0.1|Draft interaction matrix]] | Collects initial Founder-directed examples and open technical controls; it is not locked architecture or a live grant. | Review the matrix and trace each role, function, data class and test to controlling sources. Its publication or this proposal does not approve it. |
 | [[academy-architecture-reconciliation-register-v0.1|Reconciliation Register]] and inherited technical ADRs | Approved register is a starting point, not proof that all historical ADRs are reconciled. | Review legacy technical authorities individually; document conflicts and propose separate amendments where required. No blanket supersession or code reuse. |
 

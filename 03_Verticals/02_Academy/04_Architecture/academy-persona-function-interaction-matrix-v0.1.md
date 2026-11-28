@@ -13,7 +13,7 @@ related:
   - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
   - "[[academy-persona-naming-rationale-and-guidelines-v1.0]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
   - "[[academy-pmo-master-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-persona-function-interaction-matrix-v0.1.md"
 tags: [academy, personas, authorization, interactions, draft]
@@ -56,7 +56,7 @@ Learners can request human support directly without exhausting Orbi's AI steps, 
 
 ### Governed learning memory
 
-Lumi may retain useful learning preferences for later authorised use; learning memory is not automatically shared with other personas. Each use or handoff needs a defined purpose and independent permission checks. Learners should be able to understand and request correction of their teaching memories and stop optional personalisation memory; the [[academy-tutor-architecture-v1.1|Tutor Architecture]] also records a right to request removal of applicable saved context. Distinguish optional memory from progress, required assessment evidence and audit records, which may have independent retention requirements. Where memory conflicts with current information, treat it as potentially outdated, recheck current context and allow correction; memory does not override current permissions. Define controls, notice, privacy and retention without implying a working interface or changing the fixed programme path.
+Lumi may retain useful learning preferences for later authorised use; learning memory is not automatically shared with other personas. Each use or handoff needs a defined purpose and independent permission checks. Learners should be able to understand and request correction of their teaching memories and stop optional personalisation memory; the [[academy-tutor-architecture-v1.2|Tutor Architecture]] also records a right to request removal of applicable saved context. Distinguish optional memory from progress, required assessment evidence and audit records, which may have independent retention requirements. Where memory conflicts with current information, treat it as potentially outdated, recheck current context and allow correction; memory does not override current permissions. Define controls, notice, privacy and retention without implying a working interface or changing the fixed programme path.
 
 Save only relevant, authorised learning context, not the entire conversation as a personalisation profile. Do not automatically turn a sensitive personal circumstance into lasting memory; any justified support need needs a separately defined privacy-aware process. A preference may apply across programmes only where the account context and applicable permissions allow; keep personal-account and organisation-account records and memories separate. When optional memory is stopped, provide a clear way to request removal of applicable saved preferences, subject to privacy rules and separately required records. Define cessation of future use, removal, verification and retention without assuming that stopping memory deletes required evidence.
 

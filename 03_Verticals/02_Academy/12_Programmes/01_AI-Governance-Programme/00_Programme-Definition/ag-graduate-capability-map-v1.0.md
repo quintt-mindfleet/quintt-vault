@@ -14,10 +14,10 @@ persona_routing:
   - legalpod
 related:
   - "[[academy-ag-programme-content-review-v1.0]]"
-  - "[[academy-programme-and-content-architecture-v1.2]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
-  - "[[academy-learning-experience-architecture-v1.1]]"
-  - "[[academy-tutor-architecture-v1.1]]"
+  - "[[academy-programme-and-content-architecture-v1.3]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
+  - "[[academy-learning-experience-architecture-v1.2]]"
+  - "[[academy-tutor-architecture-v1.2]]"
   - "[[academy-authorization-architecture-v1.2]]"
   - "[[curriculum-source-map-v1.0]]"
   - "[WS-T1-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md)"
@@ -59,7 +59,7 @@ The same capability standard is intended for students and working professionals.
 | Design and defend | Produce a coherent, proportionate proposal, explain trade-offs and respond to challenge. This is an educational demonstration, not a claim of enterprise implementation authority. |
 | Recognise and escalate | Identify uncertainty, limits or a need for specialist input; do not invent a legal or technical conclusion. |
 
-Levels describe intended performance, not pass marks or a claim that all learners have achieved them. Evidence examples below are candidate assessment and practice designs; whether any is required, scored, assessed separately or combined into a project remains open under [[academy-assessment-and-certification-architecture-v1.1]]. AI may support learning and assessment administration under approved rules; it does not independently decide certification. Assigned Quintuple-approved human assessors review formal evidence when the assessment policy defines it.
+Levels describe intended performance, not pass marks or a claim that all learners have achieved them. Evidence examples below are candidate assessment and practice designs; whether any is required, scored, assessed separately or combined into a project remains open under [[academy-assessment-and-certification-architecture-v1.2]]. AI may support learning and assessment administration under approved rules; it does not independently decide certification. Assigned Quintuple-approved human assessors review formal evidence when the assessment policy defines it.
 
 ## 4. Graduate capabilities and observable evidence
 
@@ -174,7 +174,7 @@ A preliminary cross-module activity estimate is 28 hours of learning and guided 
 
 The internal vault and substrate are not learner-facing and must not be made generally accessible to learners. This includes direct repository/vault access, internal documents and screenshots by default. Teaching should explain transferable principles and the method behind governance, using purpose-written approved conceptual diagrams, fictional or properly sanitised examples, and separately approved real cases where justified.
 
-Before any internal-derived example is released, Quintuple must review disclosure of proprietary architecture, confidential information, personal data, rights and permissions; choose an appropriate fictional/sanitised/verified form; and record approval. English is the authoritative programme-content master. The tutor may receive only approved learner-facing corpus, not general internal vault access, private faculty notes or protected answer keys. Detailed ingestion, access control and operational workflow remain to be specified under [[academy-tutor-architecture-v1.1]] and [[academy-authorization-architecture-v1.2]].
+Before any internal-derived example is released, Quintuple must review disclosure of proprietary architecture, confidential information, personal data, rights and permissions; choose an appropriate fictional/sanitised/verified form; and record approval. English is the authoritative programme-content master. The tutor may receive only approved learner-facing corpus, not general internal vault access, private faculty notes or protected answer keys. Detailed ingestion, access control and operational workflow remain to be specified under [[academy-tutor-architecture-v1.2]] and [[academy-authorization-architecture-v1.2]].
 
 When discussing Quintuple's own governance, distinguish **documented design**, **implemented control**, **observed operation** and **validated claim**. Internal documentation alone does not prove implementation or effective operation. Claims about actual deployment require supporting evidence and permission. Do not imply this draft verifies them.
 

@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[ag-m06-l02-indian-context-v1.0]]"
   - "[[ag-m06-module-overview-v1.0]]"
-  - "[[academy-tutor-architecture-v1.1]]"
+  - "[[academy-tutor-architecture-v1.2]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l02-internal-guidance-v1.0.md"
 tags: [academy, ai-governance, legal-context, internal-guidance, locked]
@@ -26,7 +26,7 @@ Check that learners identify a proposed data flow, distinguish Act, rules, comme
 
 ## Text tutor and source boundaries
 
-The tutor can explain, question, challenge and provide contextual examples under [[academy-tutor-architecture-v1.1]] while keeping the guided sequence. It must acknowledge uncertainty, avoid case-specific legal conclusions or impersonating a lawyer or faculty, and direct learners to qualified review through appropriate channels. Do not solicit personal or confidential information. Ordinary private tutor support is distinct from faculty-reviewed milestone sessions; no sponsor access to private chats or faculty notes by default.
+The tutor can explain, question, challenge and provide contextual examples under [[academy-tutor-architecture-v1.2]] while keeping the guided sequence. It must acknowledge uncertainty, avoid case-specific legal conclusions or impersonating a lawyer or faculty, and direct learners to qualified review through appropriate channels. Do not solicit personal or confidential information. Ordinary private tutor support is distinct from faculty-reviewed milestone sessions; no sponsor access to private chats or faculty notes by default.
 
 Before learner release, qualified reviewers must verify source versions, amendments, legal status, applicability, commencement and any linked content; review rights, accessibility, timing and audience relevance. Do not reproduce paywalled ISO text without permission or ingest the internal vault. Separate scripts and audio require their own approval; engineering receives only the approved voice script and minimum instructions, not this file or the full lesson. File separation does not enforce permissions.
 

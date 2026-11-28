@@ -12,8 +12,8 @@ related:
   - "[[ag-fqp-programme-blueprint-v0.2]]"
   - "[[ag-fqp-capability-standards-v0.1]]"
   - "[[academy-authorization-architecture-v1.2]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
-  - "[[academy-learning-experience-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
+  - "[[academy-learning-experience-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/Faculty-Guidance/ag-fqp-supervised-qualification-blueprint-v0.2.md"
 tags: [academy, faculty-development, ai-governance, blueprint, locked]
 ---
@@ -28,7 +28,7 @@ Quintuple-approved human faculty or assessors are accountable for their explicit
 
 ## 2. Boundary with existing locked architectures — mandatory reconciliation
 
-[[academy-authorization-architecture-v1.2]] restricts access to work assigned to authorised faculty/assessors; [[academy-assessment-and-certification-architecture-v1.1]] requires an approved explicitly assigned human assessor for formal work. A not-yet-qualified candidate is neither an independently assigned faculty member nor a formal assessor merely because the Founder wants supervised practice. The architectures do not yet define candidate-specific access or delegation for identifiable real learner material.
+[[academy-authorization-architecture-v1.2]] restricts access to work assigned to authorised faculty/assessors; [[academy-assessment-and-certification-architecture-v1.2]] requires an approved explicitly assigned human assessor for formal work. A not-yet-qualified candidate is neither an independently assigned faculty member nor a formal assessor merely because the Founder wants supervised practice. The architectures do not yet define candidate-specific access or delegation for identifiable real learner material.
 
 Before any real demonstration: define exactly who may authorise a candidate's involvement, what narrowly scoped task and evidence are permitted, the purpose and duration of access, supervision and revocation, learner notification and any required choice or consent; obtain appropriate privacy and legal review; and **reconcile through a scoped Founder-approved amendment or other explicit authorised mechanism consistent with the locked architectures**. If that cannot be established, do not use real learner material or run the demonstration. No grant, exception, bypass, database role or access system is implied by this blueprint. File separation does not itself enforce confidentiality.
 

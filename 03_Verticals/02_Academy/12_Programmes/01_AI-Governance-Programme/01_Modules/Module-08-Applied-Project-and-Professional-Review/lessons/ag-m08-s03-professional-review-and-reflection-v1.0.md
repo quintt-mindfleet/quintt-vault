@@ -11,7 +11,7 @@ related:
   - "[[ag-m08-module-overview-v1.0]]"
   - "[[ag-m08-s03-internal-guidance-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
-  - "[[academy-assessment-and-certification-architecture-v1.1]]"
+  - "[[academy-assessment-and-certification-architecture-v1.2]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/01_AI-Governance-Programme/01_Modules/Module-08-Applied-Project-and-Professional-Review/lessons/ag-m08-s03-professional-review-and-reflection-v1.0.md"
 tags: [academy, ai-governance, integrated-application, stage, locked]
 ---
