@@ -22,7 +22,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 |---|---|---|
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
-| Review unresolved technical decisions | [[academy-inherited-technical-clause-reconciliation-review-v0.1|Inherited technical clause review]] | Selected legacy model, retrieval and database-policy clauses; draft, no technology selected. |
+| Review the next technical batch | [[academy-inherited-technical-provenance-and-resolution-batch-v0.1|Provenance and resolution batch]] | Draft evidence, seven proposed dispositions and unexecuted evaluation backlog; no source amendments. |
+| Review unresolved technical decisions | [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] | Selected legacy model, retrieval and database-policy review approved; no technology selected. |
 | Review recent contract authoring | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | Approved additions are applied to three logical designs; candidate checks remain unexecuted. |
 | Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.0|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
 | Find an approved decision | [[academy-decision-topic-map-v0.1|Browse by subject]]; [[academy-pmo-master-index-v0.1|PMO master index]] | Subject matches are provisional. Master index is authoritative; [[academy-pmo-decision-register-v0.1|decision register]] mirrors it and trace batches are supporting evidence. |
@@ -63,7 +64,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 44 |
+| `00_PMO-and-Control` | 45 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
@@ -103,3 +104,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Linked the current coordinated contract proposal. |
 | v0.1 | 2026-11-23 | Recorded the approved FQP/persona contract amendment applied to three controlled versions; checks unexecuted. |
 | v0.1 | 2026-11-23 | Linked the next inherited technical reconciliation review. |
+| v0.1 | 2026-11-23 | Recorded approved selected inherited review and linked the next draft batch. |
