@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-onboarding-governance-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.5]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.7]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]"]
+related: ["[[academy-onboarding-governance-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.6]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.7]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-fairness-assignment-concerns-controlled-amendment-proposal-v1.0.md"
 tags: [academy, fairness, assessment, controlled-amendment, locked]
 ---
