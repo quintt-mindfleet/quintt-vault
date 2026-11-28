@@ -119,3 +119,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Applied PD-01–05 and drafted larger RI/MC proposal; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Applied RI/MC batch and drafted ST group; scoped count added; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Applied ST-01–08, completed initial 75-ID integration/crosswalk count and drafted later-decision trace; no tests run or development authorised. |
+| v0.1 | 2026-11-23 | Approved later-decision trace and drafted scoped FQP source-clause review; no tests run or development authorised. |

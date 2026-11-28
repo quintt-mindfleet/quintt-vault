@@ -84,7 +84,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-shared-persona-governance-controlled-amendment-proposal-v1.0|Shared Persona Governance Amendment]] — approved and applied to support v1.8 and identity v1.7; candidate checks unexecuted. [[academy-gap-integration-progress-count-v0.1|Scoped gap integration count]] tracks completed and pending separately from overall readiness.
 
-- [[academy-decision-trace-batch-407-423-v0.1|Decision Trace D-407–423]] — initial principal-direction and approval-scope draft; not full clause audit.
+- [[academy-decision-trace-batch-407-423-v1.0|Decision Trace D-407–423]] — approved initial principal-direction and approval-scope trace; not full clause audit.
+
+- [[academy-fqp-qualification-source-clause-review-v0.1|AG and FDE FQP Qualification Source-Clause Review]] — draft scoped review of nine approved source documents; gaps and follow-up are not source amendments.
 
 ## Changelog
 
@@ -131,3 +133,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied PD-01–05 and drafted larger RI-01–08/MC-01–07 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied RI/MC batch, drafted ST-01–08 proposal and recorded bounded inventory count; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied ST-01–08 and drafted D-407–423 trace; initial gap inventory complete at scoped integration level, wider work remains. |
+| v0.1 | 2026-11-23 | Approved D-407–423 trace and drafted scoped AG/FDE FQP source-clause review; tests and development remain separate. |
