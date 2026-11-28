@@ -32,7 +32,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 ## Detailed authoring in progress
 
-- [[academy-identity-account-access-detailed-specification-v0.1|Identity, Accounts and Access detailed specification v0.1]] — draft for selected SYS-01/SYS-03 boundaries, with decision trace and candidate acceptance checks. Open questions and subsequent system groups remain.
+- [[academy-identity-account-access-detailed-specification-v1.0|Identity, Accounts and Access detailed specification v1.0]] — Founder-approved initial specification; open questions and unexecuted checks remain.
+- [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona Workforce and Coordination detailed specification v0.1]] — draft for SYS-02 coordination, selected decision trace and candidate checks; individual persona charters remain open.
 
 ## Changelog
 
@@ -43,3 +44,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded initial batch approval and added completeness/readiness tracking. |
 | v0.1 | 2026-11-23 | Registered expanded A11 integration draft for Founder review. |
 | v0.1 | 2026-11-23 | Started first detailed system-group specification and selected decision trace. |
+| v0.1 | 2026-11-23 | Recorded initial identity specification approval and started detailed persona workforce authoring. |
