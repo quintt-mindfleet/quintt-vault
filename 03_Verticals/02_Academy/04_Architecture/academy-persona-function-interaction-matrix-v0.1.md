@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-335]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-340]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -137,6 +137,20 @@ These are Founder-confirmed directions for later design, not live grants or impl
 
 Every denied persona request still goes to Masterpod for Founder decision. Formal assessment and certification retain their independent authorised human decision requirements.
 
+### Initial Pris tool directions
+
+Founder-confirmed directions for later design, not live grants or implemented tools. Each request requires independently checked persona, task, user, organisation, privacy and applicable legal authority.
+
+| Candidate tool / purpose | Direction and limits |
+|---|---|
+| Approved governance policy | Request relevant approved policy for a defined review, subject to Pris's own permission; no blanket legal or governance access. |
+| Programme metadata or lessons | Request only specific authorised material needed for a defined review; authorised lesson-audit initiation, purpose and lesson scope still apply. |
+| Interaction trace | Request a trace for a separately authorised governance or audit purpose with privacy checks. A trace does not automatically include a private conversation. |
+| Concern report | Submit minimised concern, evidence and uncertainty to an authorised human; do not declare a final violation or impose a penalty. |
+| Policy-change proposal | Propose a change for authorised human review and approval through the applicable controlled process; do not self-modify policy or permissions. |
+
+Pris remains advisory. Independent controls decide and enforce permissions, and every denied persona request goes to Masterpod for Founder decision.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -166,3 +180,4 @@ Every denied persona request still goes to Masterpod for Founder decision. Forma
 | v0.1 | 2026-11-23 | Added Founder decisions on scoped tool access, independent checks, separate credentials, minimal results and human-controlled changes. |
 | v0.1 | 2026-11-23 | Added Founder decisions on initial Orbi tool directions and failure handling. |
 | v0.1 | 2026-11-23 | Added Founder-confirmed initial Lumi content, progress, activity, practice and handoff tool directions. |
+| v0.1 | 2026-11-23 | Added Founder-confirmed initial Pris policy, scoped material, trace, concern and change-proposal tool directions. |
