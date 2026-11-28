@@ -92,7 +92,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Recent coordinated approval:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] applied AF-30–35 and candidate checks in Assessment v1.8; [[academy-persona-workforce-coordination-detailed-specification-v1.0|initial persona coordination]] approved. Programme/architecture clause trace, contracts, candidate test execution and readiness remain open.
 
-**Next batch:** [[academy-fqp-persona-cross-system-boundary-review-v0.1|FQP and persona cross-system boundary review]] is draft; eight selected findings and candidate checks require further controlled contract work. No locked contracts amended or tests executed.
+**Current review queue:** [[academy-fqp-persona-cross-system-boundary-review-v1.0|FQP and persona boundary review]] is approved at selected-review scope (D-428). [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v0.1|Coordinated contract amendment]] is draft for Founder review; no locked contracts amended or tests executed.
 
 ## Changelog
 
@@ -145,3 +145,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Drafted six-pair FQP pathway proposal and updated the unapproved persona-coordination draft with later-source crosswalk; no tests run. |
 | v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
 | v0.1 | 2026-11-23 | Added selected FQP/persona cross-system boundary review; contract and readiness work remains open. |
+| v0.1 | 2026-11-23 | Recorded boundary review approval and drafted coordinated service/data/enforcement proposal; tests and readiness remain open. |

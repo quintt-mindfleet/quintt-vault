@@ -22,6 +22,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 |---|---|---|
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
+| Review the current authoring batch | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v0.1|FQP and persona contract proposal]] | Draft coordinated service, data and enforcement additions; no tests or amendments applied yet. |
 | Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.0|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
 | Find an approved decision | [[academy-decision-topic-map-v0.1|Browse by subject]]; [[academy-pmo-master-index-v0.1|PMO master index]] | Subject matches are provisional. Master index is authoritative; [[academy-pmo-decision-register-v0.1|decision register]] mirrors it and trace batches are supporting evidence. |
 | Check build or release | [[academy-development-tracker-v0.1|Development tracker]] and [[academy-test-and-readiness-gate-plan-v1.0|Readiness gate plan]] | Development is paused; initial gate plan is approved but no gate is recorded as passed. Release needs separate approval. |
@@ -67,7 +68,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `03_Governance-and-Compliance` | 1 |
 | `04_Architecture` | 43 |
 | `05_ADR` | 0 |
-| `06_Specifications` | 52 |
+| `06_Specifications` | 53 |
 | `07_Data-Model` | 0 |
 | `08_Contracts` | 0 |
 | `09_Engineering-and-Build` | 0 |
@@ -98,3 +99,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Added topic-based decision navigation. |
 | v0.1 | 2026-11-23 | Linked the FQP pathway proposal for Founder review. |
 | v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
+| v0.1 | 2026-11-23 | Linked the current coordinated contract proposal. |
