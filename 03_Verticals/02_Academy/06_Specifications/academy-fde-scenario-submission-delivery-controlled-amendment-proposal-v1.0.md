@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-approved-gap-integration-register-v1.0]]", "[[academy-programme-entry-assessment-gaps-specification-v1.0]]", "[[academy-content-learning-delivery-detailed-specification-v1.2]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.6]]", "[[fde-industry-scenario-review-index-v0.1]]"]
+related: ["[[academy-approved-gap-integration-register-v1.0]]", "[[academy-programme-entry-assessment-gaps-specification-v1.0]]", "[[academy-content-learning-delivery-detailed-specification-v1.2]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.7]]", "[[fde-industry-scenario-review-index-v0.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-fde-scenario-submission-delivery-controlled-amendment-proposal-v1.0.md"
 tags: [academy, fde, scenarios, assessment, delivery, controlled-amendment, locked]
 ---
