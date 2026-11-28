@@ -51,7 +51,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-decision-trace-batch-121-160-v1.0|Decision Trace D-121–160]] and [[academy-assessment-delivery-gap-requirements-v1.0|Assessment and Delivery Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-161-200-v1.0|Decision Trace D-161–200]] and [[academy-faculty-persona-review-gap-requirements-v1.0|Faculty Entry and Persona Review Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-201-240-v1.0|Decision Trace D-201–240]] and [[academy-persona-disclosure-coordination-gap-requirements-v1.0|Persona Disclosure and Coordination Gap Requirements]] — initial batch approved; controlled integration remains.
-- [[academy-decision-trace-batch-241-280-v0.1|Decision Trace D-241–280]] and [[academy-persona-review-incident-gap-requirements-v0.1|Persona Review and Incident Gap Requirements]] — new drafts for review.
+- [[academy-decision-trace-batch-241-280-v1.0|Decision Trace D-241–280]] and [[academy-persona-review-incident-gap-requirements-v1.0|Persona Review and Incident Gap Requirements]] — initial batch approved; controlled integration remains.
+- [[academy-decision-trace-batch-281-320-v0.1|Decision Trace D-281–320]] and [[academy-persona-memory-support-continuity-gap-requirements-v0.1|Persona Memory, Support and Continuity Gap Requirements]] — new drafts for review.
 
 ## Changelog
 
@@ -78,3 +79,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded D-121–160 trace/requirements approval and drafted next trace and faculty/persona gaps. |
 | v0.1 | 2026-11-23 | Recorded D-161–200 trace/requirements approval and drafted next trace and persona coordination gaps. |
 | v0.1 | 2026-11-23 | Recorded D-201–240 trace/requirements approval and drafted next trace and persona review/incident gaps. |
+| v0.1 | 2026-11-23 | Recorded D-241–280 trace/requirements approval and drafted next trace and memory/support gaps. |
