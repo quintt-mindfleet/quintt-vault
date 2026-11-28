@@ -28,7 +28,8 @@ tags: [academy, pmo, navigation, draft]
 | Are we ready to test or release? | [[academy-test-and-readiness-gate-plan-v1.0|Test and readiness gate plan]] | Initial structure approved; no gate has passed, no tests are claimed by this page and release needs separate approval. |
 | What needs attention or could block us? | [[academy-pmo-risk-issue-dependency-register-v0.1|Risk, issue and dependency register]] | Initial register; severity and completeness require assessment. |
 | What was approved recently? | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]]; [[academy-persona-workforce-coordination-detailed-specification-v1.0|persona coordination specification]] | Six FQP requirement/check pairs applied to Assessment v1.8; initial persona coordination approved. Candidate checks are unexecuted. |
-| What needs my review now? | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v0.1|FQP and persona contract proposal]] | Proposes 15 logical additions and 15 unexecuted checks across service, data and enforcement designs; not yet approved or applied. |
+| What contract work was approved? | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | 15 logical additions applied to three controlled v1.1 documents; the 15 candidate checks are unexecuted. |
+| What needs my review now? | [[academy-inherited-technical-clause-reconciliation-review-v0.1|Inherited technical clause review]] | Eight selected P001/P002/P003 and legacy data/RLS reconciliation items; no source amendment or technology choice. |
 | What about faculty qualification? | [[academy-fqp-qualification-source-clause-review-v0.1|AG/FDE FQP review]] | Draft review of nine qualification sources, not an approval or amendment. |
 
 ## Folder map
@@ -68,3 +69,5 @@ Agents maintaining Academy: use the scoped `AGENTS.md` and update this map's lin
 | v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
 | v0.1 | 2026-11-23 | Added selected cross-system boundary review to the review queue. |
 | v0.1 | 2026-11-23 | Recorded cross-system review approval and linked the coordinated contract proposal. |
+| v0.1 | 2026-11-23 | Recorded the approved FQP/persona contract amendment applied to three controlled versions; checks unexecuted. |
+| v0.1 | 2026-11-23 | Linked the inherited technical clause review for the next authoring batch. |
