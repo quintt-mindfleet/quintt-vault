@@ -67,6 +67,8 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Next authoring batch:** [[academy-inherited-technical-provenance-and-resolution-batch-v0.1|Inherited technical provenance and resolution]] is draft for review; proposed dispositions do not amend sources or choose a production stack. P003 gates and safety scenarios remain unexecuted.
 
+**Next controlled proposal:** [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v0.1|Identity and corpus amendment proposal]] is draft. Its two selected clause replacements and six candidate checks are unapproved and unexecuted; the provenance batch also remains draft.
+
 ## Decisions, risks and controls
 
 | Priority | Matter | Current handling |
@@ -138,3 +140,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Recorded selected boundary review approval and queued coordinated contract amendment proposal. |
 | v0.1 | 2026-11-23 | Recorded the approved FQP/persona contract amendment applied to three controlled versions; checks unexecuted. |
 | v0.1 | 2026-11-23 | Recorded D-430 selected review approval and drafted the next provenance/resolution batch. |
+| v0.1 | 2026-11-23 | Added draft identity/corpus clause proposal; no source change or test execution. |

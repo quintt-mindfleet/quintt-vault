@@ -22,6 +22,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 |---|---|---|
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
+| Review the next proposed amendment | [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v0.1|Identity and corpus amendment proposal]] | Draft replacement wording for inherited identity/context and teaching-corpus clauses; no source amended. |
 | Review the next technical batch | [[academy-inherited-technical-provenance-and-resolution-batch-v0.1|Provenance and resolution batch]] | Draft evidence, seven proposed dispositions and unexecuted evaluation backlog; no source amendments. |
 | Review unresolved technical decisions | [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] | Selected legacy model, retrieval and database-policy review approved; no technology selected. |
 | Review recent contract authoring | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | Approved additions are applied to three logical designs; candidate checks remain unexecuted. |
@@ -70,7 +71,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `03_Governance-and-Compliance` | 1 |
 | `04_Architecture` | 43 |
 | `05_ADR` | 0 |
-| `06_Specifications` | 53 |
+| `06_Specifications` | 54 |
 | `07_Data-Model` | 0 |
 | `08_Contracts` | 0 |
 | `09_Engineering-and-Build` | 0 |
@@ -105,3 +106,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Recorded the approved FQP/persona contract amendment applied to three controlled versions; checks unexecuted. |
 | v0.1 | 2026-11-23 | Linked the next inherited technical reconciliation review. |
 | v0.1 | 2026-11-23 | Recorded approved selected inherited review and linked the next draft batch. |
+| v0.1 | 2026-11-23 | Linked a draft identity and corpus amendment proposal; prior provenance batch remains draft. |
