@@ -98,6 +98,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next authoring batch:** [[academy-inherited-technical-provenance-and-resolution-batch-v0.1|Inherited technical provenance and resolution]] is draft for review; proposed dispositions do not amend sources or choose a production stack. P003 gates and safety scenarios remain unexecuted.
 
+**Next controlled proposal:** [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v0.1|Identity and corpus amendment proposal]] is draft. Its two selected clause replacements and six candidate checks are unapproved and unexecuted; the provenance batch also remains draft.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -153,3 +155,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied 15 approved cross-system additions and candidate checks to controlled service/data/enforcement versions; tests not run. |
 | v0.1 | 2026-11-23 | Drafted selected inherited technical-clause reconciliation review; authority, source amendments and readiness remain open. |
 | v0.1 | 2026-11-23 | Recorded D-430 selected review approval and drafted the next provenance/resolution batch. |
+| v0.1 | 2026-11-23 | Added draft identity/corpus clause proposal; no source change or test execution. |
