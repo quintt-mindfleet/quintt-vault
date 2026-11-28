@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-approved-gap-integration-register-v1.0]]", "[[academy-programme-entry-assessment-gaps-specification-v1.0]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.1]]", "[[academy-payments-communications-detailed-specification-v1.1]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.4]]", "[[ag-fqp-complete-qualification-proposal-v0.2]]", "[[fde-fqp-entry-and-selection-v0.1]]"]
+related: ["[[academy-approved-gap-integration-register-v1.0]]", "[[academy-programme-entry-assessment-gaps-specification-v1.0]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.2]]", "[[academy-payments-communications-detailed-specification-v1.1]]", "[[academy-assessment-faculty-certificate-detailed-specification-v1.4]]", "[[ag-fqp-complete-qualification-proposal-v0.2]]", "[[fde-fqp-entry-and-selection-v0.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-faculty-bundle-eligibility-controlled-amendment-proposal-v1.0.md"
 tags: [academy, faculty, payments, entitlement, controlled-amendment, locked]
 ---
