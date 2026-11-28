@@ -451,6 +451,7 @@ tags: [academy, pmo, decisions, living]
 | D-431 | Decision | Founder approved the provenance and resolution batch in PR #617 and the identity/corpus proposal in PR #618, subject to their stated authority and dependency conditions. | [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Review and recommended direction]] and [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|IC-01/02 replacement wording]] are approved at stated scope. Application awaits authority and dependency checks; no inherited source amended, tests executed, live access, technology selected or development/release authorised. |
 | D-432 | Direction | Founder clarified that the current goal is authoring only: complete the A11 work needed to move to A12, not build anything now. | A12 is the decision and ADR registry in the master authoring inventory. Distinguish A11-to-A12 authoring entry from later development and release gates; carry unresolved conflicts with explicit constraints without silently amending sources. No development or operational authority is granted. |
 | D-433 | Decision | Founder approved the A11-to-A12 authoring handoff and initial A12 decision/ADR registry presented in PR #621 and directed continued work. | [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.0|initial registry]] approved at stated scope; A11 final closure and legacy authority and source amendments remain open. Approval is not operational tests or build/release authority. |
+| D-434 | Decision | Founder approved the selected P005–P010 reconciliation review presented in PR #623 and directed the next authoring work. | [[academy-a12-legacy-adr-reconciliation-completed-review-v1.0|Eleven-finding review]] approved at selected scope; its future wording proposals, source authority and controlled amendments remain separate. No operational work or release is authorised. |
 
 ## Changelog
 
@@ -466,3 +467,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded D-431 conditional approval of provenance direction and identity/corpus proposal; source application and tests remain open. |
 | v0.1 | 2026-11-23 | Recorded D-432: A11-to-A12 is an authoring transition, separate from development and release. |
 | v0.1 | 2026-11-23 | Recorded D-433 approval of initial A11-to-A12 handoff and A12 registry; ongoing reconciliation remains open. |
+| v0.1 | 2026-11-23 | Recorded D-434 approval of selected legacy ADR review; source amendments remain separate. |

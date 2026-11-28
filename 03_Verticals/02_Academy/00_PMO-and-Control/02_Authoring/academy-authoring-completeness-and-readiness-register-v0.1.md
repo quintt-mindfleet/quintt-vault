@@ -58,7 +58,9 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Next A12 review:** [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|P005–P010 assessment, voice and contract review]] is draft; selected inherited clauses and version relationships remain to reconcile, with no source amended.
 
-**A12 clause review:** [[academy-a12-legacy-adr-reconciliation-completed-review-v0.1|P005–P010 selected-clause review]] is completed at its stated scope and draft for review; 11 dispositions and proposed wording do not amend sources. Authority and other A11/A12 reconciliation remain open.
+**A12 clause review:** [[academy-a12-legacy-adr-reconciliation-completed-review-v1.0|P005–P010 selected-clause review]] is Founder-approved at selected scope (D-434); 11 dispositions and proposed wording do not amend sources. Authority and other A11/A12 reconciliation remain open.
+
+**Next A12 proposal:** [[academy-p005-assessment-format-controlled-amendment-proposal-v0.1|P005 assessment format amendment]] is draft; old 95% progression/completion rules and source authority remain individually unresolved. No source amendment or test executed.
 
 ## Operating rule
 
@@ -123,3 +125,4 @@ For each work item, link the source, identify the accountable human and status, 
 | v0.1 | 2026-11-23 | Clarified A12 authoring is separate from build and drafted the initial decision/ADR registry. |
 | v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
 | v0.1 | 2026-11-23 | Completed selected-scope P005–P010 clause comparison and drafted dispositions; no source amendment. |
+| v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
