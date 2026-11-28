@@ -35,9 +35,11 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-identity-account-access-detailed-specification-v1.0|Identity, Accounts and Access detailed specification v1.0]] — Founder-approved initial specification; open questions and unexecuted checks remain.
 - [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona Workforce and Coordination detailed specification v0.1]] — draft for SYS-02 coordination, selected decision trace and candidate checks; individual persona charters remain open.
 
-- [[academy-organisation-programme-entitlement-detailed-specification-v0.1|Organisation, Programme and Entitlement detailed specification v0.1]] — draft for SYS-03/SYS-04 boundaries, selected decision trace and candidate checks.
+- [[academy-organisation-programme-entitlement-detailed-specification-v1.0|Organisation, Programme and Entitlement v1.0]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-content-learning-delivery-detailed-specification-v0.1|Content and Learning Delivery detailed specification v0.1]] — draft for SYS-05 content, approved-audio delivery, access, source lineage and candidate checks.
+- [[academy-content-learning-delivery-detailed-specification-v1.0|Content and Learning Delivery v1.0]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
+
+- [[academy-ai-teaching-knowledge-detailed-specification-v0.1|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v0.1|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v0.1|Support, Governance, Trace and Safety]] — coordinated draft batch for review.
 
 ## Changelog
 
@@ -51,3 +53,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded initial identity specification approval and started detailed persona workforce authoring. |
 | v0.1 | 2026-11-23 | Started organisation, programme and entitlement detailed group; previous persona specification remains a draft. |
 | v0.1 | 2026-11-23 | Started content and learning-delivery detailed group; other detailed drafts remain in review. |
+| v0.1 | 2026-11-23 | Recorded approval of organisation and content detail and drafted three further related groups in a batch. |
