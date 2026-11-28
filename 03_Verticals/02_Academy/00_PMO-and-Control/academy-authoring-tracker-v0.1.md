@@ -39,7 +39,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-content-learning-delivery-detailed-specification-v1.2|Content and Learning Delivery v1.2]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.3|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.7|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.6|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.4|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.7|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.7|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
@@ -80,7 +80,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-persona-disclosure-handoff-continuity-controlled-amendment-proposal-v1.0|Persona Disclosure, Handoff and Continuity Amendment]] — approved and applied to support and identity v1.6; candidate checks unexecuted.
 
-- [[academy-persona-denial-incidents-memory-continuity-controlled-amendment-proposal-v0.1|Persona Denials, Incidents, Memory and Continuity Amendment Proposal]] — larger draft covering RI-01–08 and MC-01–07 for specific review.
+- [[academy-persona-denial-incidents-memory-continuity-controlled-amendment-proposal-v1.0|Persona Denials, Incidents, Memory and Continuity Amendment]] — approved and applied to support v1.7 and AI teaching v1.4; 15 candidate checks unexecuted.
+
+- [[academy-shared-persona-governance-controlled-amendment-proposal-v0.1|Shared Persona Governance Amendment Proposal]] — draft covering ST-01–08, the remaining initial gap group. [[academy-gap-integration-progress-count-v0.1|Scoped gap integration count]] tracks completed and pending separately from overall readiness.
 
 ## Changelog
 
@@ -125,3 +127,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied FP-01–02 and drafted FP-03–05 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied FP-03–05 and drafted PD-01–05 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied PD-01–05 and drafted larger RI-01–08/MC-01–07 proposal; tests and development remain separate. |
+| v0.1 | 2026-11-23 | Applied RI/MC batch, drafted ST-01–08 proposal and recorded bounded inventory count; tests and development remain separate. |

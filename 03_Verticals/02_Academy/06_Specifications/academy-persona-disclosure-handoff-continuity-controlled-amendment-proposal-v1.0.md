@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-persona-disclosure-coordination-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.6]]", "[[academy-identity-account-access-detailed-specification-v1.6]]", "[[academy-persona-foundation-architecture-v1.0]]"]
+related: ["[[academy-persona-disclosure-coordination-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.7]]", "[[academy-identity-account-access-detailed-specification-v1.6]]", "[[academy-persona-foundation-architecture-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-persona-disclosure-handoff-continuity-controlled-amendment-proposal-v1.0.md"
 tags: [academy, persona, disclosure, handoff, controlled-amendment, locked]
 ---
@@ -25,7 +25,7 @@ tags: [academy, persona, disclosure, handoff, controlled-amendment, locked]
 |---|---|
 | **D-224, PD-01**; [[academy-support-governance-trace-safety-detailed-specification-v1.5-archived-2026-11-23|Support v1.5]] SG-05–08 | Existing rows govern advisory Ethics, Founder denial routing and trace. SG-24 makes consequential disagreement escalation explicit without conflating it with ordinary differences or overriding human authority. |
 | **D-234, PD-02**; Support SG-05 and [[academy-content-learning-delivery-detailed-specification-v1.2|Content v1.2]] CD-05/17 | Existing rows protect metadata versus lesson access and keep Pris advisory. SG-25 clarifies classification and consultation, while independent checks and existing email verification remain mandatory. |
-| **D-213, PD-03**; Support SG-11 and [[academy-ai-teaching-knowledge-detailed-specification-v1.3|AI Teaching v1.3]] TK-14 | Existing rows require safe pause, notice and reading where independently permitted. SG-26 specifies accessible, privacy-safe user messaging and appropriate human route; no capacity or restart guarantee. |
+| **D-213, PD-03**; Support SG-11 and [[academy-ai-teaching-knowledge-detailed-specification-v1.4|AI Teaching v1.4]] TK-14 | Existing rows require safe pause, notice and reading where independently permitted. SG-26 specifies accessible, privacy-safe user messaging and appropriate human route; no capacity or restart guarantee. |
 | **D-219, PD-04**; [[academy-identity-account-access-detailed-specification-v1.5-archived-2026-11-23|Identity v1.5]] IA-15 | Existing row requires revocation or expiry to stop affected authorisation; IA-26 makes mid-session continued independently authorised access and in-flight limitations explicit. |
 | **D-223, PD-05**; Support SG-03/08 | Existing support handoffs minimise context and require approval where needed. SG-27 makes receiver identification and independently checked authority explicit for persona/human handoffs. |
 

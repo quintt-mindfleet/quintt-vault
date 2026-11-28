@@ -21,7 +21,7 @@ tags: [academy, persona, charter, locked]
 
 ## 1. Identity, purpose and users
 
-**Identity:** Lumitor (Lumi); short form denotes the same AI persona, not another actor. Actual persona/agent, human, model, service credential and account/organisation must remain distinguishable. [[academy-tutor-architecture-v1.2]]; [[academy-ai-teaching-knowledge-detailed-specification-v1.3]]; [[academy-learning-experience-architecture-v1.2]].
+**Identity:** Lumitor (Lumi); short form denotes the same AI persona, not another actor. Actual persona/agent, human, model, service credential and account/organisation must remain distinguishable. [[academy-tutor-architecture-v1.2]]; [[academy-ai-teaching-knowledge-detailed-specification-v1.4]]; [[academy-learning-experience-architecture-v1.2]].
 
 **Users and audience:** Entitled learners of approved Academy programmes; assigned Quintuple faculty receive only authorised milestone or escalation evidence. The first two free AG/FDE lessons do not include teaching Tutor.
 
