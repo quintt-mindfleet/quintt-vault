@@ -29,9 +29,10 @@ tags: [academy, pmo, navigation, draft]
 | What needs attention or could block us? | [[academy-pmo-risk-issue-dependency-register-v0.1|Risk, issue and dependency register]] | Initial register; severity and completeness require assessment. |
 | What was approved recently? | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]]; [[academy-persona-workforce-coordination-detailed-specification-v1.0|persona coordination specification]] | Six FQP requirement/check pairs applied to Assessment v1.8; initial persona coordination approved. Candidate checks are unexecuted. |
 | What contract work was approved? | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | 15 logical additions applied to three controlled v1.1 documents; the 15 candidate checks are unexecuted. |
-| What proposed source changes need review? | [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v0.1|Identity and corpus amendment proposal]] | Exact proposed identity and corpus wording, authority conditions and six unexecuted candidate checks. |
-| What is the next technical batch? | [[academy-inherited-technical-provenance-and-resolution-batch-v0.1|Provenance and resolution batch]] | Draft evidence and proposed clause-level dispositions; no inherited source amended. |
-| What needs my review now? | [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] | Approved review of eight selected items; see the new draft provenance and controlled-resolution batch below. |
+| Why are the approved clauses not applied yet? | [[academy-identity-corpus-amendment-application-readiness-v0.1|Application readiness]] | Draft selected authority and dependency blockers; no source changed. |
+| What proposed source changes need review? | [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] | Approved conditional wording, authority conditions and six unexecuted candidate checks. |
+| What is the next technical batch? | [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Provenance and resolution batch]] | Approved review and direction; no inherited source amended. |
+| What needs my review now? | [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] | Approved review of eight selected items; controlled application remains conditional. |
 | What about faculty qualification? | [[academy-fqp-qualification-source-clause-review-v0.1|AG/FDE FQP review]] | Draft review of nine qualification sources, not an approval or amendment. |
 
 ## Folder map
@@ -75,3 +76,4 @@ Agents maintaining Academy: use the scoped `AGENTS.md` and update this map's lin
 | v0.1 | 2026-11-23 | Linked the inherited technical clause review for the next authoring batch. |
 | v0.1 | 2026-11-23 | Linked the next technical batch and recorded approval of the selected review. |
 | v0.1 | 2026-11-23 | Linked draft identity and corpus amendment proposal; earlier provenance batch remains draft. |
+| v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |

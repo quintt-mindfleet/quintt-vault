@@ -96,9 +96,11 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next review:** [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] is approved at selected scope (D-430); eight selected items require provenance and controlled conflict resolution before incompatible technical choices. This is not an all-ADR audit or a source amendment.
 
-**Next authoring batch:** [[academy-inherited-technical-provenance-and-resolution-batch-v0.1|Inherited technical provenance and resolution]] is draft for review; proposed dispositions do not amend sources or choose a production stack. P003 gates and safety scenarios remain unexecuted.
+**Next authoring batch:** [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Inherited technical provenance and resolution]] is approved at review/direction scope (D-431); dispositions do not amend sources or choose a production stack. P003 gates and safety scenarios remain unexecuted.
 
-**Next controlled proposal:** [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v0.1|Identity and corpus amendment proposal]] is draft. Its two selected clause replacements and six candidate checks are unapproved and unexecuted; the provenance batch also remains draft.
+**Next controlled proposal:** [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] is approved subject to authority and dependency conditions (D-431). Its two selected replacements are not applied and six candidate checks are unexecuted.
+
+**Application readiness:** [[academy-identity-corpus-amendment-application-readiness-v0.1|Authority and dependency check]] is draft; conditional source application is blocked pending the identified checks.
 
 ## Changelog
 
@@ -156,3 +158,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Drafted selected inherited technical-clause reconciliation review; authority, source amendments and readiness remain open. |
 | v0.1 | 2026-11-23 | Recorded D-430 selected review approval and drafted the next provenance/resolution batch. |
 | v0.1 | 2026-11-23 | Added draft identity/corpus clause proposal; no source change or test execution. |
+| v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |
