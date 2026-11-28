@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-identity-learning-session-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-ai-teaching-knowledge-detailed-specification-v1.3]]", "[[academy-identity-account-access-detailed-specification-v1.5]]", "[[academy-learning-experience-architecture-v1.2]]", "[[academy-assessment-and-certification-architecture-v1.2]]"]
+related: ["[[academy-identity-learning-session-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-ai-teaching-knowledge-detailed-specification-v1.3]]", "[[academy-identity-account-access-detailed-specification-v1.6]]", "[[academy-learning-experience-architecture-v1.2]]", "[[academy-assessment-and-certification-architecture-v1.2]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-milestone-sessions-learning-context-controlled-amendment-proposal-v1.0.md"
 tags: [academy, tutor, learning-session, controlled-amendment, locked]
 ---

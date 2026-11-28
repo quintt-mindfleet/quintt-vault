@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
-related: ["[[academy-persona-foundation-architecture-v1.0]]", "[[academy-authorization-architecture-v1.2]]", "[[academy-sys-02-persona-workforce-architecture-v1.0]]", "[[academy-sys-02-persona-workforce-specification-v1.0]]", "[[academy-identity-account-access-detailed-specification-v1.5]]", "[[academy-pmo-master-index-v0.1]]"]
+related: ["[[academy-persona-foundation-architecture-v1.0]]", "[[academy-authorization-architecture-v1.2]]", "[[academy-sys-02-persona-workforce-architecture-v1.0]]", "[[academy-sys-02-persona-workforce-specification-v1.0]]", "[[academy-identity-account-access-detailed-specification-v1.6]]", "[[academy-pmo-master-index-v0.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-persona-workforce-coordination-detailed-specification-v0.1.md"
 tags: [academy, specification, personas, coordination, governance, traceability, draft]
 ---

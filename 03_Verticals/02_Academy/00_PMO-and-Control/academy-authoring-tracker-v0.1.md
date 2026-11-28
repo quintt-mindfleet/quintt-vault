@@ -32,14 +32,14 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 ## Detailed authoring in progress
 
-- [[academy-identity-account-access-detailed-specification-v1.5|Identity, Accounts and Access detailed specification v1.5]] — Founder-approved initial specification; open questions and unexecuted checks remain.
+- [[academy-identity-account-access-detailed-specification-v1.6|Identity, Accounts and Access detailed specification v1.6]] — Founder-approved initial specification; open questions and unexecuted checks remain.
 - [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona Workforce and Coordination detailed specification v0.1]] — draft for SYS-02 coordination, selected decision trace and candidate checks; four initial individual persona charters are approved, but tool enforcement remains open.
 
 - [[academy-organisation-programme-entitlement-detailed-specification-v1.3|Organisation, Programme and Entitlement v1.3]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
 - [[academy-content-learning-delivery-detailed-specification-v1.2|Content and Learning Delivery v1.2]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.3|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.7|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.5|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.3|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.7|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.6|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
@@ -78,7 +78,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-persona-review-cost-denial-controlled-amendment-proposal-v1.0|Persona Review, Cost and Denial Amendment]] — approved and applied to AI teaching v1.3 and support v1.5; candidate checks unexecuted.
 
-- [[academy-persona-disclosure-handoff-continuity-controlled-amendment-proposal-v0.1|Persona Disclosure, Handoff and Continuity Amendment Proposal]] — draft for specific review.
+- [[academy-persona-disclosure-handoff-continuity-controlled-amendment-proposal-v1.0|Persona Disclosure, Handoff and Continuity Amendment]] — approved and applied to support and identity v1.6; candidate checks unexecuted.
+
+- [[academy-persona-denial-incidents-memory-continuity-controlled-amendment-proposal-v0.1|Persona Denials, Incidents, Memory and Continuity Amendment Proposal]] — larger draft covering RI-01–08 and MC-01–07 for specific review.
 
 ## Changelog
 
@@ -122,3 +124,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Applied AD-05–07 and drafted FP-01–02 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied FP-01–02 and drafted FP-03–05 proposal; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Applied FP-03–05 and drafted PD-01–05 proposal; tests and development remain separate. |
+| v0.1 | 2026-11-23 | Applied PD-01–05 and drafted larger RI-01–08/MC-01–07 proposal; tests and development remain separate. |
