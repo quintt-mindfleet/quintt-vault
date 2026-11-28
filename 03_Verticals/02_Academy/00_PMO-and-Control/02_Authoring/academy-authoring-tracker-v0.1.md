@@ -110,6 +110,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next A12 review:** [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|P005–P010 assessment, voice and contract review]] is draft; selected inherited clauses and version relationships remain to reconcile, with no source amended.
 
+**A12 clause review:** [[academy-a12-legacy-adr-reconciliation-completed-review-v0.1|P005–P010 selected-clause review]] is completed at its stated scope and draft for review; 11 dispositions and proposed wording do not amend sources. Authority and other A11/A12 reconciliation remain open.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -170,3 +172,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Drafted A11 closure backlog and selected 26-component reference inventory; source validation and gates remain open. |
 | v0.1 | 2026-11-23 | Clarified A12 authoring is separate from build and drafted the initial decision/ADR registry. |
 | v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
+| v0.1 | 2026-11-23 | Completed selected-scope P005–P010 clause comparison and drafted dispositions; no source amendment. |
