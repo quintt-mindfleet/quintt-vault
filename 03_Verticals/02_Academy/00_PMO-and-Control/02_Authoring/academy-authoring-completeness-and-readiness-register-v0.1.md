@@ -38,6 +38,8 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Integrated A11 review:** [[academy-a11-integrated-logical-architecture-review-v0.1|Whole-architecture review]] remains a draft historical assessment. A11 initial logical architecture was approved with its conditions (D-425), not full source coverage or build readiness.
 
+**Coordinated follow-up:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v0.1|FQP pathway proposal]] and updated [[academy-persona-workforce-coordination-detailed-specification-v0.1|persona coordination draft]] are pending review. These selected-source additions do not complete COMPLETE-01, 03, 04, 08 or the later gates; no locked source has been amended and no test executed.
+
 ## Operating rule
 
 For each work item, link the source, identify the accountable human and status, list actual outstanding decisions, and capture evidence and explicit approval. Review relevant programme/script material without silently modifying it. A Founder-approved document is a source of requirements, not an implementation result. Start development only after the applicable authoring/readiness gate is defined and accepted and the Founder separately authorises the action.
@@ -88,3 +90,4 @@ For each work item, link the source, identify the accountable human and status, 
 | v0.1 | 2026-11-23 | Approved D-407–423 trace; drafted scoped FQP source-clause review. Full trace and readiness remain incomplete. |
 | v0.1 | 2026-11-23 | Linked integrated A11 review; architecture remains draft pending explicit Founder decision. |
 | v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |
+| v0.1 | 2026-11-23 | Linked coordinated FQP pathway proposal and persona coordination draft crosswalk; broader trace and readiness remain open. |

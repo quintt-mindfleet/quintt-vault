@@ -90,6 +90,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **A11 integrated review:** [[academy-a11-integrated-logical-architecture-review-v0.1|Whole-architecture review]] remains a draft historical assessment; initial A11 v1.0 is approved with its open conditions (D-425).
 
+**Current coordinated authoring batch:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v0.1|FQP pathway amendment proposal]] proposes AF-30–35 and candidate checks for Founder review; it has not been applied. [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona coordination draft]] now includes PW-18–22 and a selected current-source crosswalk; the whole specification remains draft. Programme/architecture clause trace, contracts and readiness remain open.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -138,3 +140,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Approved D-407–423 trace and drafted scoped AG/FDE FQP source-clause review; tests and development remain separate. |
 | v0.1 | 2026-11-23 | Linked integrated A11 review; architecture remains draft pending explicit Founder decision. |
 | v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |
+| v0.1 | 2026-11-23 | Drafted six-pair FQP pathway proposal and updated the unapproved persona-coordination draft with later-source crosswalk; no tests run. |
