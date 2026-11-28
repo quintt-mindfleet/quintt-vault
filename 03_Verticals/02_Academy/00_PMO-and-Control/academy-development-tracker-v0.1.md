@@ -55,10 +55,11 @@ No sprint has been planned or authorised.
 
 ## 5. Readiness before development authorisation
 
-Founder-reviewed system/component architecture, relevant legacy ADR reconciliation, approved specifications and acceptance criteria, data/interface design, privacy and security safeguards, local build/test strategy, capacity and a separately authorised development start are required as applicable. Agree a verifiable readiness checklist rather than treating this placeholder as a passed gate. No remote product push or deployment before applicable tests, gates and separate authority.
+Founder-reviewed system/component architecture, relevant legacy ADR reconciliation, approved specifications and acceptance criteria, data/interface design, privacy and security safeguards, local build/test strategy, capacity and a separately authorised development start are required as applicable. Review the [[academy-test-and-readiness-gate-plan-v0.1|proposed test and readiness gate plan]] rather than treating it or this placeholder as a passed gate. No remote product push or deployment before applicable tests, gates and separate authority.
 
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created separate development planning structure and non-committal epic themes; no sprint or build approved. |
+| v0.1 | 2026-11-23 | Linked proposed test and readiness gates; no development, sprint or gate approval. |
