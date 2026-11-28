@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-310]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-315]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -98,6 +98,10 @@ Use mock or synthetic learners, organisations and records for initial tests wher
 
 Learners, authorised staff and personas may raise concerns through appropriate routes; a persona's report is a flag, not a final finding. Record materially incorrect responses and out-of-boundary behaviour, assess impact proportionately and route to an authorised human. Where other learners or organisations may be affected, investigate the potentially affected scope without assuming universal impact or granting blanket access. Escalate serious or ongoing concerns promptly for human containment assessment, including the Founder-controlled kill switch under its established authorisation rules. An authorised human determines appropriate user notification in light of privacy obligations and applicable law; assess legal reporting requirements and deadlines separately. Define severity, authorised routes, response targets, evidence and legal/privacy input; no incident service or deadline is established here.
 
+### Persona model use
+
+Different personas may use different models, each assessed and approved for its intended persona and task; models may also be shared. Send only task-needed authorised context, not complete learner records by default. Use a fallback only if separately approved and compliant with applicable privacy, processing-location and permission requirements; do not silently use an unapproved model. Provider training on learner data is not automatically allowed and needs separate explicit review and approval, applicable privacy safeguards and appropriate learner permissions; none is approved. India remains the learner-data processing target. The existing fictional-project-only US/EU exception does not automatically extend to learner data. Provider terms, location, fallback and technical enforcement need verification; no model, provider or production service is selected here.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -122,3 +126,4 @@ Learners, authorised staff and personas may raise concerns through appropriate r
 | v0.1 | 2026-11-23 | Added Founder decisions on minimal memory, sensitive details, cross-programme access, account separation and preference-removal requests. |
 | v0.1 | 2026-11-23 | Added direct human-support request, minimised explained handoff, confirmation and urgent-unavailability decisions. |
 | v0.1 | 2026-11-23 | Added Founder decisions on persona outages, unavailable permission checks, required trace failures and controlled recovery. |
+| v0.1 | 2026-11-23 | Added model-per-persona, task-minimisation, approved fallback, training and India processing-target decisions. |
