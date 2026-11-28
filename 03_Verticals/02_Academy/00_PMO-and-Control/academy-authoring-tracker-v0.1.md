@@ -45,7 +45,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
 - [[academy-logical-data-lifecycle-specification-v1.0|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v1.0|PostgreSQL and Boundary Enforcement]] — initial designs approved; no schema, SQL or live policy.
 - [[academy-cross-system-service-contracts-v1.0|Cross-System Service Contracts]] and [[academy-test-and-readiness-gate-plan-v1.0|Test and Readiness Gate Plan]] — initial logical contracts and gate structure approved; no tests run or gates passed.
-- [[academy-decision-trace-batch-001-040-v0.1|Decision Trace D-001–040]] and [[academy-programme-entry-assessment-gaps-specification-v0.1|Programme Entry and Assessment Gap Requirements]] — working drafts; selected gaps need controlled review.
+- [[academy-decision-trace-batch-001-040-v1.0|Decision Trace D-001–040]] and [[academy-programme-entry-assessment-gaps-specification-v1.0|Programme Entry and Assessment Gap Requirements]] — initial batch approved; controlled integration remains.
+- [[academy-decision-trace-batch-041-080-v0.1|Decision Trace D-041–080]] and [[academy-onboarding-governance-gap-requirements-v0.1|Onboarding and Governance Gap Requirements]] — new drafts for review.
 
 ## Changelog
 
@@ -66,3 +67,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded technical-review/tool-contract approval and drafted logical data and enforcement policy design. |
 | v0.1 | 2026-11-23 | Recorded approval of logical data and enforcement designs; drafted cross-system contracts and test/readiness gate plan. |
 | v0.1 | 2026-11-23 | Recorded contracts/gate-plan approval and started decision-level trace with targeted gap draft. |
+| v0.1 | 2026-11-23 | Recorded first trace/gap approval and drafted next decision trace and onboarding/governance gap requirements. |
