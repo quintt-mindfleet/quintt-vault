@@ -20,8 +20,8 @@ tags: [academy, pmo, authoring, tracker, living]
 |---|---|---|---|---|
 | AUTH-01 | Academy-wide Operating Foundation | [[academy-operating-architecture-v1.1|Operating Architecture]] | Founder-approved | Maintain controlled changes. |
 | AUTH-02 | Shared Persona Foundation | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Founder-approved | Maintain controlled changes; individual charters separate. |
-| AUTH-03 | Foundation completion | [[academy-foundation-closure-and-a11-entry-proposal-v0.1|Approved closure]] | Accepted for A11 entry | Carry legacy ADR constraints forward. |
-| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v1.0|Approved initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11 approved initial system designs]] | Initial logical map approved with conditions | Validate source coverage and reconcile applicable ADRs; detailed design and development authority remain separate. |
+| AUTH-03 | Foundation completion | [[academy-foundation-closure-and-a11-entry-proposal-v0.1|Approved closure]] | Accepted for A11 entry | Apply D-435 to legacy applicability; preserve approved fresh foundations. |
+| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v1.0|Approved initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11 approved initial system designs]] | Initial logical map approved with conditions | Validate current approved-source coverage; D-435 removes legacy-only blockers. |
 | AUTH-05 | Individual Academy persona charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]]; [[academy-lumi-persona-charter-v1.0|Lumi]], [[academy-orbi-persona-charter-v1.0|Orbi]], [[academy-pris-persona-charter-v1.0|Pris]], [[academy-nex-persona-charter-v1.0|Nex]] | Four initial charters Founder-approved | Detailed tool/policy, tests and release work remain. |
 | AUTH-06 | Specifications and acceptance criteria | [[academy-system-specification-batch-index-v0.1|11 approved initial system-level specifications]]; Master Index S01–S04 | Initial batch approved — not complete | Validate detailed requirements against sources; data/contracts and operational evidence remain open. |
 | AUTH-07 | Data models and contracts | [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Approved conceptual data and interface boundaries]]; Master Index D01–D02, C01 | Conceptual boundaries approved — not build-ready | Complete entities and individual contracts, reconcile RLS before schema decisions. |
@@ -29,6 +29,9 @@ tags: [academy, pmo, authoring, tracker, living]
 | AUTH-09 | AG/FDE programme authoring and English scripts | [[academy-tutor-scripts-index-v0.1|Scripts index]] and approved programme sources | Founder-declared completed — authoring only | Audio production, provider rights and learner release remain separate. |
 
 Status is updated on evidence and relevant human approval. No percentage is inferred from the mixture of summary and detailed rows. For individual system and component statuses use the linked tracker, not a second copy here. [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness and Readiness Register]] tracks work remaining before development authorisation.
+
+
+**Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
 ## Detailed authoring in progress
 
@@ -94,25 +97,17 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Recent contract approval:** [[academy-fqp-persona-cross-system-boundary-review-v1.0|FQP and persona boundary review]] approved at selected scope (D-428); [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|coordinated amendment]] applied to service, data and enforcement v1.1 (D-429). Candidate checks remain unexecuted; wider reconciliation and readiness remain open.
 
-**Next review:** [[academy-inherited-technical-clause-reconciliation-review-v1.0|Inherited technical clause review]] is approved at selected scope (D-430); eight selected items require provenance and controlled conflict resolution before incompatible technical choices. This is not an all-ADR audit or a source amendment.
 
-**Next authoring batch:** [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Inherited technical provenance and resolution]] is approved at review/direction scope (D-431); dispositions do not amend sources or choose a production stack. P003 gates and safety scenarios remain unexecuted.
 
-**Next controlled proposal:** [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] is approved subject to authority and dependency conditions (D-431). Its two selected replacements are not applied and six candidate checks are unexecuted.
 
-**Application readiness:** [[academy-identity-corpus-amendment-application-readiness-v0.1|Authority and dependency check]] is draft; conditional source application is blocked pending the identified checks.
 
 **A11 closeout:** [[academy-a11-closure-work-plan-v0.1|Closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] are drafted. All 26 have selected detailed-spec references; full source validation, authority resolution and closure remain open. This is not build readiness.
 
-**A11 companion clauses:** [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Three selected identity/corpus dependency amendments]] are draft; no sources amended and no tests run.
 
-**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.0|A12 registry]] are approved at initial scope (D-433); A11 reconciliation and conditional source changes remain open in parallel.
+**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|A12 registry]] are approved at initial scope (D-433); A11 current-source trace and controlled consistency corrections continue in parallel.
 
-**Next A12 review:** [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|P005–P010 assessment, voice and contract review]] is draft; selected inherited clauses and version relationships remain to reconcile, with no source amended.
 
-**A12 clause review:** [[academy-a12-legacy-adr-reconciliation-completed-review-v1.0|P005–P010 selected-clause review]] is Founder-approved at selected scope (D-434); 11 dispositions and proposed wording do not amend sources. Authority and other A11/A12 reconciliation remain open.
 
-**Next A12 proposal:** [[academy-p005-assessment-format-controlled-amendment-proposal-v0.1|P005 assessment format amendment]] is draft; old 95% progression/completion rules and source authority remain individually unresolved. No source amendment or test executed.
 
 ## Changelog
 
@@ -176,3 +171,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
 | v0.1 | 2026-11-23 | Completed selected-scope P005–P010 clause comparison and drafted dispositions; no source amendment. |
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
+| v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |

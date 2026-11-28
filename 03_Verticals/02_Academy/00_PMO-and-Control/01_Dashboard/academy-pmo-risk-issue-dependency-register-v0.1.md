@@ -30,14 +30,14 @@ The existing master index is the source of the three historical risk records; en
 
 | ID | Current issue | Impact / dependency | Next action | Status / owner |
 |---|---|---|---|---|
-| ISS-001 | Prior P001/P002 status cues and their technology decisions need individual reconciliation; P003 is accepted with specific retrieval gates. | Conflicting technical choices cannot be finalised without controlled resolution. | Review each source and inherited canon; seek appropriate approval. | Open; owner TBD. |
+| ISS-001 | Current fresh Academy documents contain older legacy-applicability wording. | D-435 makes old Academy legacy void by default; historical P003 gates are not automatically fresh requirements. | Identify and correct affected current locked sources through controlled versions; preserve approved fresh safeguards. | Open; owner TBD. |
 | ISS-002 | Existing PMO workbook is stale relative to the Markdown records. | It must not be treated as a current source of delivery status. | Maintain Markdown-first reference and decide separately whether to reconcile/export workbook. | Open; owner TBD. |
 
 ## Dependencies
 
 | ID | Dependent work | Prerequisite | Status / next action |
 |---|---|---|---|
-| DEP-001 | Detailed A11 decisions | Relevant legacy ADR and inherited-canon reconciliation before any conflicting choice is finalised | Open; assess each ADR separately. |
+| DEP-001 | Detailed A11 decisions | Current approved fresh Academy sources and applicable non-legacy canonical obligations | Open current-source trace; legacy-only reconciliation is not an entry prerequisite (D-435). |
 | DEP-002 | Development start | Accepted applicable architecture, specs, data/contracts and readiness evidence, plus separate Founder authorisation | Not met / not assessed; no build authorised. |
 | DEP-003 | Learner release | Approved audio, privacy/security, testing, human support/assessment capacity and other release evidence | Not met / not assessed; no release authorised. |
 | DEP-004 | Persona charters and tool use | Approved persona foundation plus individual scope, independent authority and review | Foundation approved; individual charters remain open. |
@@ -47,3 +47,4 @@ The existing master index is the source of the three historical risk records; en
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Established an initial Markdown risk, issue and dependency view without inventing ratings or owners. |
+| v0.1 | 2026-11-23 | Applied D-435 to legacy issue and A11 dependency; current-source corrections remain open. |

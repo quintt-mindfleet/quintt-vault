@@ -16,6 +16,9 @@ tags: [academy, a11, component, trace, architecture, draft]
 
 > **Working trace, not full-source certification or a test result.** Maps every A11 component to named requirements in the nine current detailed specifications, using the requirement row's explicit `CMP-` references including slash and comma continuations. It links the requirement IDs in their source documents; it does not assert those references are complete, that every original decision is independently traced, or that every component is ready to build. This is a reproducible coverage inventory and review aid, not a replacement for source clauses, qualified review or controlled amendment.
 
+
+> **D-435 correction:** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. This document is retained as historical authoring evidence; any statement below treating legacy-only constraints or amendments as necessary must be read subject to D-435. Approved fresh-baseline requirements remain applicable.
+
 ## 1. Reading the trace
 
 Each component is an A11 logical responsibility, not necessarily a separate runtime or privilege. The listed IDs are **existing source rows** mentioning that component, not new requirements. Some rows apply to multiple components. The third column records a selected boundary or unresolved issue; consult the full linked source and its candidate-check column for details and exceptions. Zero or multiple references would not themselves prove a gap or completeness. The 26/26 count below is only coverage by explicit references in this selected corpus, not completion or an architecture-readiness score.
@@ -75,3 +78,4 @@ The source set is the current nine approved Academy detailed specification files
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Mapped explicit references in nine current detailed specifications to all 26 A11 components; recorded scoped closure work and limitations. |
+| v0.1 | 2026-11-23 | Added D-435 applicability correction; historical content retained for trace. |

@@ -16,6 +16,9 @@ tags: [academy, a11, identity, corpus, amendment, draft]
 
 > **Draft companion proposals, not applied or approved.** D-431 conditionally approves IC-01/02 in [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|the primary proposal]], not these additional changes. These candidates address selected dependencies identified in [[academy-identity-corpus-amendment-application-readiness-v0.1|application readiness]]; authority, co-authoring and other dependency conditions remain open. No legacy source is modified, technology selected or test executed.
 
+
+> **D-435 correction:** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. This document is retained as historical authoring evidence; any statement below treating legacy-only constraints or amendments as necessary must be read subject to D-435. Approved fresh-baseline requirements remain applicable.
+
 ## 1. Why additional clauses matter
 
 The same old identity and corpus assumptions appear beyond the two approved target clauses. Changing only the target text could leave an apparently mandatory old helper function, or an exception allowing an untagged document into an index. The following narrow companion edits are proposed to keep safeguards intact and avoid inconsistent instructions. They are **not** an exhaustive rewrite of legacy documents: other mentions, including Data/RLS §3/§6/§7, P002 architecture and provider choices, and P003, still need a clause-specific disposition before application.
@@ -71,3 +74,4 @@ If accepted, the Founder approves only CC-01–03 as wording to be considered fo
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Proposed three selected companion clauses and mapped approved current controls; none applied or tested. |
+| v0.1 | 2026-11-23 | Added D-435 applicability correction; historical content retained for trace. |
