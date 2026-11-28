@@ -294,7 +294,7 @@ VRAM is soldered to the card and cannot be upgraded; DIMM slots are empty and wa
    is a floor, not a recommendation; Q3 is a 15% frame increase for 27% more money.
 2. **Cap inclusion:** confirm whether ₹4,00,000 is a hard ceiling or a target. If hard,
    Q2B at ₹3,84,000 is the recommendation. If it can flex ~4%, Q2B with the OLED panel
-   (₹4,15,800) is a materially better machine for the same client.
+   (₹4,15,300) is a materially better machine for the same client.
 3. **Commercial model unresolved.** Assembly and support are costed at ₹5,000–8,000
    inside each quote. If this is a build with margin, add 8–12% and state a support
    period; if pass-through, reduce the assembly line to a labour fee and make the warranty
