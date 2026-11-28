@@ -2,7 +2,7 @@
 title: Gaming PC Build — Client Quotation Specification
 type: vertical-kb
 status: draft
-version: v1.3
+version: v1.4
 last_updated: 2026-11-28
 owner: Anand Ganesan (Founder & MD)
 classification: Internal
@@ -20,7 +20,7 @@ tags: [client-engagement, gaming-pc, quotation, bundle, streaming, procurement]
 # Gaming PC Build — Client Quotation Specification
 
 > Records the content of the client-facing pack issued to **Anu** as
-> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.1.pdf` — seven A4 pages, branded with the
+> `03_Client-Facing/Gaming-PC-Build-Quotation-v1.2.pdf` — seven A4 pages, branded with the
 > official Quintuple mark, Ref `QTN-GPC-2026-11`, 28 Nov 2026 — together with the interactive
 > configurator `03_Client-Facing/Gaming-PC-Build-Configurator-v1.0.html`.
 > Both are generated, client-consumable artifacts, git-ignored per the repository's
@@ -110,11 +110,27 @@ testing and one year of support included in every build.
 |---|---|
 | Currency | INR, inclusive of 18% GST |
 | Validity | 7 days — to 5 December 2026 |
-| Payment | 50% on order, 50% on delivery |
+| Payment | **100% on order.** No part-payment option. |
 | Lead time | 5–7 working days from advance |
 | Delivery and installation | Included within Chennai; outside at actuals |
 | Support | 1 year, assembly-level (remote + Chennai on-site) |
 | Excluded | Desk, chair, monitor arm, software beyond Windows, games, extended warranties |
+
+### Payment — decided 28 Nov 2026
+
+**Full payment on order.** The drafted 50% / 50% split was corrected by the Founder and is not
+offerable: components are bought new, to order, and 50% would not fund the purchase.
+
+The arithmetic is blunt. At zero margin the component cost is ~98% of the invoice, so *any* split
+that withholds money until delivery means Quintuple finances the build out of its own pocket. Zero
+margin and payment-in-advance are the same decision seen from two sides; the second cannot be
+relaxed without reversing the first.
+
+The client-facing document states it plainly rather than omitting it — an unstated payment term
+defaults to the client's assumption, which is pay-on-delivery, the one outcome that breaks the
+cash flow. The reason is printed next to it: every part is bought new, to order, from authorised
+distributors, and nothing leaves the shelf until the order is confirmed. Lead time stays at 5–7
+working days from clearance of payment.
 
 **These are proposals, not agreed terms.** They require Founder confirmation before the document
 is sent.
@@ -159,7 +175,9 @@ quotation and payment is absorbed at a loss, not passed through.
 
 ## §8 — Decisions held by the Founder
 
-1. Confirm or amend the payment terms, lead time and support period in §6.
+1. ~~Confirm or amend the payment terms, lead time and support period in §6.~~
+   **Resolved 28 Nov 2026:** payment is 100% on order; lead time 5–7 working days from clearance;
+   support 1 year. See §6.
 2. ~~Confirm the commercial model — cost-plus as drafted, or add margin and state it.~~
    **Resolved 28 Nov 2026:** cost-plus at zero margin, no itemised or hidden fee, services line
    left visible. See §6. Revisit if this engagement is expected to carry delivery cost beyond
@@ -184,7 +202,7 @@ is the thing they play with when they want to change something.
 
 | Artifact | Path (local, git-ignored) | Size | What it is |
 |---|---|---|---|
-| Quotation PDF | `03_Client-Facing/Gaming-PC-Build-Quotation-v1.1.pdf` | 7 pp, 413 KB | Branded A4 document — cover, method, three model pages, customisation page, terms + FAQ |
+| Quotation PDF | `03_Client-Facing/Gaming-PC-Build-Quotation-v1.2.pdf` | 7 pp, 413 KB | Branded A4 document — cover, method, three model pages, customisation page, terms + FAQ |
 | Configurator | `03_Client-Facing/Gaming-PC-Build-Configurator-v1.0.html` | 193 KB | Self-contained HTML/JS form: pick model, package and add-ons, watch the price recalculate |
 
 The earlier `Gaming-PC-Build-Quotation-v1.0.html` is superseded by the PDF and is retained only as
@@ -210,8 +228,8 @@ ground; every placement in both artifacts is on white or the `#F6F3FC` tint.
 Both files live in a public, view-only Drive folder so links can be forwarded to the client:
 
 - Folder: https://drive.google.com/drive/folders/1riKU36kJYxpCWPA2fCXmwo9_BCO80TwR
-- PDF: https://drive.google.com/file/d/1X9Tx-KsJrLjfA5XNaMlS_U4ZYnSPu848/view
-- Configurator: https://drive.google.com/file/d/1h8Jh_j_RyYyqtq5f9bfGF2ABul2FoF-T/view
+- PDF: https://drive.google.com/file/d/1KNPbYw-YOdwVKwc6foAkp30LCs3aTrRF/view
+- Configurator: https://drive.google.com/file/d/1BjXz9nOk0vzPz8koOQyOZuOr29-ErNWe/view
 
 Drive file names are deliberately version-free (`Quintuple-Gaming-PC-Quotation-QTN-GPC-2026-11.pdf`,
 `Quintuple-Build-Configurator.html`): a revision replaces the file rather than accumulating
@@ -244,4 +262,5 @@ send the PDF and open the configurator yourself while talking to the client.
 | v1.0 | 2026-11-28 | Initial record: six bundles, aesthetic specification, streaming bundle, add-ons, draft commercial terms, risks and open decisions. |
 | v1.1 | 2026-11-28 | Official logo adopted; PDF quotation (7 pp, branded) replaces the HTML; interactive configurator added; Drive hosting and share links recorded in §9. |
 | v1.2 | 2026-11-28 | Margin decision recorded: zero, cost-plus, services line visible; per-config cost split added to §6; decision 2 in §8 closed. |
+| v1.4 | 2026-11-28 | Payment terms corrected to 100% on order with the reasoning recorded; 50/50 withdrawn as unofferable; PDF v1.2 issued; configurator summary text matched. |
 | v1.3 | 2026-11-28 | Issued to Anu; PDF re-rendered as v1.1 with the client name on the cover; configurator name field pre-filled; Drive links refreshed and stale uploads trashed; decisions 3, 4 and 6 in §8 closed. |
