@@ -46,7 +46,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-logical-data-lifecycle-specification-v1.0|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v1.0|PostgreSQL and Boundary Enforcement]] — initial designs approved; no schema, SQL or live policy.
 - [[academy-cross-system-service-contracts-v1.0|Cross-System Service Contracts]] and [[academy-test-and-readiness-gate-plan-v1.0|Test and Readiness Gate Plan]] — initial logical contracts and gate structure approved; no tests run or gates passed.
 - [[academy-decision-trace-batch-001-040-v1.0|Decision Trace D-001–040]] and [[academy-programme-entry-assessment-gaps-specification-v1.0|Programme Entry and Assessment Gap Requirements]] — initial batch approved; controlled integration remains.
-- [[academy-decision-trace-batch-041-080-v0.1|Decision Trace D-041–080]] and [[academy-onboarding-governance-gap-requirements-v0.1|Onboarding and Governance Gap Requirements]] — new drafts for review.
+- [[academy-decision-trace-batch-041-080-v1.0|Decision Trace D-041–080]] and [[academy-onboarding-governance-gap-requirements-v1.0|Onboarding and Governance Gap Requirements]] — initial batch approved; controlled integration remains.
+- [[academy-decision-trace-batch-081-120-v0.1|Decision Trace D-081–120]] and [[academy-identity-learning-session-gap-requirements-v0.1|Identity and Learning Session Gap Requirements]] — new drafts for review.
 
 ## Changelog
 
@@ -68,3 +69,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded approval of logical data and enforcement designs; drafted cross-system contracts and test/readiness gate plan. |
 | v0.1 | 2026-11-23 | Recorded contracts/gate-plan approval and started decision-level trace with targeted gap draft. |
 | v0.1 | 2026-11-23 | Recorded first trace/gap approval and drafted next decision trace and onboarding/governance gap requirements. |
+| v0.1 | 2026-11-23 | Recorded D-041–080 trace/gap approval and drafted next trace and identity/session gap requirements. |
