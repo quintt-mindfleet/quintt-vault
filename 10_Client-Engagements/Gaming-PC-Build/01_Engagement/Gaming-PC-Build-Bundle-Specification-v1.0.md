@@ -2,7 +2,7 @@
 title: Gaming PC Build — Client Quotation Specification
 type: vertical-kb
 status: draft
-version: v1.1
+version: v1.2
 last_updated: 2026-11-28
 owner: Anand Ganesan (Founder & MD)
 classification: Internal
@@ -117,7 +117,33 @@ testing and one year of support included in every build.
 | Excluded | Desk, chair, monitor arm, software beyond Windows, games, extended warranties |
 
 **These are proposals, not agreed terms.** They require Founder confirmation before the document
-is sent. No margin has been added — the quotes are cost-plus-assembly.
+is sent.
+
+**Margin — decided 28 Nov 2026: zero.** The six totals are components at street cost plus a
+visible assembly/services line and nothing else. The Founder reviewed the split and chose to hold
+cost-plus, with no markup and no hidden build fee, on the grounds that this quotation is a
+relationship entry point rather than a profit event.
+
+| Config | Component cost | Services line | Total | Margin |
+|---|---|---|---|---|
+| 01·A | ₹1,93,800 | ₹5,000 | ₹1,98,800 | ₹0 |
+| 01·B | ₹1,99,290 | ₹4,000 | ₹2,03,290 | ₹0 |
+| 02·A | ₹3,39,800 | ₹7,000 | ₹3,46,800 | ₹0 |
+| 02·B | ₹3,88,439 | ₹7,000 | ₹3,95,439 | ₹0 |
+| 03·A | ₹4,29,800 | ₹8,000 | ₹4,37,800 | ₹0 |
+| 03·B | ₹4,88,889 | ₹8,000 | ₹4,96,889 | ₹0 |
+
+The services line is 1.6–2.5% of the total and must absorb assembly, a 48-hour stress test,
+BIOS/OS/driver setup, RGB profiling, Chennai delivery and installation, and twelve months of
+support. **It is at or below cost.** The consequence is accepted deliberately and recorded here so
+it is not mistaken for an oversight later.
+
+Two notes that follow from it. The Founder's stated preference was to keep any fee folded into
+component prices rather than itemised; at zero margin there is no fee to fold, and the services
+line is left visible because absorbing it would lift component prices above verifiable street
+price — the fastest way to lose a quote comparison. Second, the 7-day validity protects the
+*quote* against component movement but leaves no cushion in the *position*: any price rise between
+quotation and payment is absorbed at a loss, not passed through.
 
 ## §7 — Risks carried into the client document
 
@@ -134,7 +160,10 @@ is sent. No margin has been added — the quotes are cost-plus-assembly.
 ## §8 — Decisions held by the Founder
 
 1. Confirm or amend the payment terms, lead time and support period in §6.
-2. Confirm the commercial model — cost-plus as drafted, or add margin and state it.
+2. ~~Confirm the commercial model — cost-plus as drafted, or add margin and state it.~~
+   **Resolved 28 Nov 2026:** cost-plus at zero margin, no itemised or hidden fee, services line
+   left visible. See §6. Revisit if this engagement is expected to carry delivery cost beyond
+   standard.
 3. Confirm the client name for the cover ("Prepared for") and rename the engagement folder.
 4. Confirm branding: the document uses **Quintuple**. Correct if the client-facing identity differs.
 5. Decide whether the "Draft · v1.0" chip on the cover is removed before issue.
@@ -202,3 +231,4 @@ send the PDF and open the configurator yourself while talking to the client.
 |---|---|---|
 | v1.0 | 2026-11-28 | Initial record: six bundles, aesthetic specification, streaming bundle, add-ons, draft commercial terms, risks and open decisions. |
 | v1.1 | 2026-11-28 | Official logo adopted; PDF quotation (7 pp, branded) replaces the HTML; interactive configurator added; Drive hosting and share links recorded in §9. |
+| v1.2 | 2026-11-28 | Margin decision recorded: zero, cost-plus, services line visible; per-config cost split added to §6; decision 2 in §8 closed. |
