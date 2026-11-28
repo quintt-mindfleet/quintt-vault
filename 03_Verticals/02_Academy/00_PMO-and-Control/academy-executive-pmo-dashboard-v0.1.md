@@ -92,3 +92,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Recorded initial technical-review/tool-contract approval and added logical data/enforcement drafts; readiness remains unassessed. |
 | v0.1 | 2026-11-23 | Recorded initial data/enforcement approvals and linked draft readiness gates; no tests run or development authorised. |
 | v0.1 | 2026-11-23 | Recorded initial contracts and gate-structure approval; started D-001–040 decision trace, with gaps and no readiness pass. |
+| v0.1 | 2026-11-23 | Recorded first decision-trace and gap-requirement approval; next 40-row trace drafted, overall trace and readiness incomplete. |
