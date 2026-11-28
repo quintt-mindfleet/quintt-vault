@@ -40,7 +40,7 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Coordinated follow-up:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] is applied in Assessment v1.8 and [[academy-persona-workforce-coordination-detailed-specification-v1.0|initial persona coordination]] is approved (D-427). They do not complete COMPLETE-01, 03, 04, 08 or later gates; no test executed.
 
-**Next batch:** [[academy-fqp-persona-cross-system-boundary-review-v0.1|FQP and persona cross-system boundary review]] is draft; eight selected findings and candidate checks require further controlled contract work. No locked contracts amended or tests executed.
+**Current review queue:** [[academy-fqp-persona-cross-system-boundary-review-v1.0|FQP and persona boundary review]] is approved at selected-review scope (D-428). [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v0.1|Coordinated contract amendment]] is draft for Founder review; no locked contracts amended or tests executed.
 
 ## Operating rule
 
@@ -95,3 +95,4 @@ For each work item, link the source, identify the accountable human and status, 
 | v0.1 | 2026-11-23 | Linked coordinated FQP pathway proposal and persona coordination draft crosswalk; broader trace and readiness remain open. |
 | v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
 | v0.1 | 2026-11-23 | Added selected FQP/persona cross-system boundary review; contract and readiness work remains open. |
+| v0.1 | 2026-11-23 | Recorded boundary review approval and drafted coordinated service/data/enforcement proposal; tests and readiness remain open. |
