@@ -25,7 +25,7 @@ tags: [academy, personas, authorization, interactions, draft]
 
 ## 1. How to read this matrix
 
-Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-330]].
+Each row describes a purpose and a candidate interaction, not unrestricted access to a function. **Read**, **advise**, **request** and **act** are separate kinds of authority. Access is default-deny; verify the persona, current user, organisation, programme, entitlement, purpose and relevant conditions at the point of access or action. Apply independently governed controls, privacy and any required consent. A receiving persona does not inherit its sender's permissions. Founder decisions and outstanding design details are recorded in [[academy-pmo-master-index-v0.1|PMO decisions D-165–D-335]].
 
 The approved [[academy-authorization-architecture-v1.1|Authorization Architecture]] and other locked sources continue to apply. The matrix is not evidence that any access policy, persona, account, service or log is operating. Resolve conflicts by controlled amendment, not by silently overriding existing authority.
 
@@ -123,6 +123,20 @@ These Founder-confirmed directions require approved design, individual permissio
 
 If a tool request fails, explain non-completion and an appropriate next step without guessing success. Distinguish technical failures from denials, and route every denied persona request to Masterpod for Founder decision. Apply minimised traces and safe retry rules.
 
+### Initial Lumi tool directions
+
+These are Founder-confirmed directions for later design, not live grants or implemented tools. Apply independent current persona, user, programme, entitlement, privacy and organisation checks for each request.
+
+| Candidate tool / purpose | Direction and limits |
+|---|---|
+| Approved lesson content | Request relevant approved content and permitted earlier material for an entitled learner. Free lessons exclude teaching Tutor; no unrestricted programme access follows. |
+| Learner progress | Request only the learner's relevant progress to understand their position in the fixed programme; no blanket history access or dynamic path redesign. |
+| Learning activity | Request recording of authorised learning activity using a governed platform tool. Define eligible events and completion rules; activity does not automatically pass a formal assessment or issue a certificate. |
+| Practice | Use approved practice material and generate suitable examples within programme boundaries and protected-assessment rules; generated examples do not automatically become approved content. |
+| Persona handoff | Request an authorised handoff, for example to Orbi for account support or Pris for governance advice; the recipient's authority is independently checked and does not inherit Lumi's access. |
+
+Every denied persona request still goes to Masterpod for Founder decision. Formal assessment and certification retain their independent authorised human decision requirements.
+
 ## 5. Open review and reconciliation
 
 1. Identify exact function owners, source documents, resources, users, actions, exceptions and independent enforcement points for each row.
@@ -151,3 +165,4 @@ If a tool request fails, explain non-completion and an appropriate next step wit
 | v0.1 | 2026-11-23 | Added Founder decisions on approved-content priority, conflict and policy uncertainty, source/version provenance and governed corrections. |
 | v0.1 | 2026-11-23 | Added Founder decisions on scoped tool access, independent checks, separate credentials, minimal results and human-controlled changes. |
 | v0.1 | 2026-11-23 | Added Founder decisions on initial Orbi tool directions and failure handling. |
+| v0.1 | 2026-11-23 | Added Founder-confirmed initial Lumi content, progress, activity, practice and handoff tool directions. |
