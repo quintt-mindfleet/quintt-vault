@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-decision-trace-batch-041-080-v1.0]]", "[[academy-identity-account-access-detailed-specification-v1.1]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.1]]"]
+related: ["[[academy-decision-trace-batch-041-080-v1.0]]", "[[academy-identity-account-access-detailed-specification-v1.2]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.2]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-onboarding-governance-gap-requirements-v1.0.md"
 tags: [academy, onboarding, governance, requirements, locked]
 ---
