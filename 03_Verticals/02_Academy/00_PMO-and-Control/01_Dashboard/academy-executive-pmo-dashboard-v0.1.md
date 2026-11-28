@@ -75,6 +75,8 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **A11 companion clauses:** [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Three selected identity/corpus dependency amendments]] are draft; no sources amended and no tests run.
 
+**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v0.1|Handoff]] and [[academy-a12-decision-and-adr-registry-v0.1|A12 registry]] are drafted; A11 reconciliation and conditional source changes remain open in parallel.
+
 ## Decisions, risks and controls
 
 | Priority | Matter | Current handling |
@@ -149,3 +151,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Added draft identity/corpus clause proposal; no source change or test execution. |
 | v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |
 | v0.1 | 2026-11-23 | Drafted A11 closure backlog and selected 26-component reference inventory; source validation and gates remain open. |
+| v0.1 | 2026-11-23 | Clarified A12 authoring is separate from build and drafted the initial decision/ADR registry. |
