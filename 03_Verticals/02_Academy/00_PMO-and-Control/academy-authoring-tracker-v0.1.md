@@ -37,6 +37,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-organisation-programme-entitlement-detailed-specification-v0.1|Organisation, Programme and Entitlement detailed specification v0.1]] — draft for SYS-03/SYS-04 boundaries, selected decision trace and candidate checks.
 
+- [[academy-content-learning-delivery-detailed-specification-v0.1|Content and Learning Delivery detailed specification v0.1]] — draft for SYS-05 content, approved-audio delivery, access, source lineage and candidate checks.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -48,3 +50,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Started first detailed system-group specification and selected decision trace. |
 | v0.1 | 2026-11-23 | Recorded initial identity specification approval and started detailed persona workforce authoring. |
 | v0.1 | 2026-11-23 | Started organisation, programme and entitlement detailed group; previous persona specification remains a draft. |
+| v0.1 | 2026-11-23 | Started content and learning-delivery detailed group; other detailed drafts remain in review. |
