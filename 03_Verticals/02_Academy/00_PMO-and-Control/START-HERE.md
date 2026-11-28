@@ -29,6 +29,8 @@ tags: [academy, pmo, navigation, draft]
 | What needs attention or could block us? | [[academy-pmo-risk-issue-dependency-register-v0.1|Risk, issue and dependency register]] | Initial register; severity and completeness require assessment. |
 | What was approved recently? | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]]; [[academy-persona-workforce-coordination-detailed-specification-v1.0|persona coordination specification]] | Six FQP requirement/check pairs applied to Assessment v1.8; initial persona coordination approved. Candidate checks are unexecuted. |
 | What contract work was approved? | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | 15 logical additions applied to three controlled v1.1 documents; the 15 candidate checks are unexecuted. |
+| What additional A11 clauses need review? | [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Identity/corpus companion proposal]] | Three selected drafts; required authority and dependency checks remain open. |
+| How will A11 be closed? | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Conditions, open work and evidence; separate from build/release. |
 | Why are the approved clauses not applied yet? | [[academy-identity-corpus-amendment-application-readiness-v0.1|Application readiness]] | Draft selected authority and dependency blockers; no source changed. |
 | What proposed source changes need review? | [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] | Approved conditional wording, authority conditions and six unexecuted candidate checks. |
 | What is the next technical batch? | [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Provenance and resolution batch]] | Approved review and direction; no inherited source amended. |
@@ -77,3 +79,4 @@ Agents maintaining Academy: use the scoped `AGENTS.md` and update this map's lin
 | v0.1 | 2026-11-23 | Linked the next technical batch and recorded approval of the selected review. |
 | v0.1 | 2026-11-23 | Linked draft identity and corpus amendment proposal; earlier provenance batch remains draft. |
 | v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |
+| v0.1 | 2026-11-23 | Linked A11 authoring closure plan and selected component trace; closure remains open. |

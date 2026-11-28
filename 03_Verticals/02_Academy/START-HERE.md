@@ -22,6 +22,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 |---|---|---|
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
+| Review companion clause proposals | [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Identity/corpus companion clauses]] | Three draft dependencies to keep the conditional identity and corpus changes coherent. |
+| Close A11 architecture authoring | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Concrete closure work and 26-component requirement inventory; architecture is not yet fully closed. |
 | Review application blockers | [[academy-identity-corpus-amendment-application-readiness-v0.1|Identity and corpus application readiness]] | Draft authority and dependency checks; approved wording has not yet been applied. |
 | Review the next proposed amendment | [[academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0|Identity and corpus amendment proposal]] | Approved wording conditional on authority and dependency checks; no source amended yet. |
 | Review the next technical batch | [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Provenance and resolution batch]] | Approved review and recommended direction; no source amendments or tests. |
@@ -66,13 +68,13 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 46 |
+| `00_PMO-and-Control` | 48 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
 | `04_Architecture` | 43 |
 | `05_ADR` | 0 |
-| `06_Specifications` | 54 |
+| `06_Specifications` | 55 |
 | `07_Data-Model` | 0 |
 | `08_Contracts` | 0 |
 | `09_Engineering-and-Build` | 0 |
@@ -109,3 +111,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Recorded approved selected inherited review and linked the next draft batch. |
 | v0.1 | 2026-11-23 | Linked a draft identity and corpus amendment proposal; prior provenance batch remains draft. |
 | v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |
+| v0.1 | 2026-11-23 | Linked A11 authoring closure plan and selected component trace; closure remains open. |

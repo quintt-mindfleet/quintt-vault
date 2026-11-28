@@ -1,0 +1,53 @@
+---
+title: "Academy — A11 Architecture Authoring Closure Work Plan"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.0]]", "[[academy-a11-integrated-logical-architecture-review-v0.1]]", "[[academy-a11-component-requirements-and-dependency-trace-v0.1]]", "[[academy-authoring-completeness-and-readiness-register-v0.1]]", "[[academy-identity-corpus-amendment-application-readiness-v0.1]]", "[[academy-test-and-readiness-gate-plan-v1.0]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/03_Architecture-Reviews/academy-a11-closure-work-plan-v0.1.md"
+tags: [academy, a11, architecture, closure, pmo, draft]
+---
+
+# Academy — A11 Architecture Authoring Closure Work Plan
+
+> **Work plan, not closure or permission to build.** The Founder requested completion of A11 activities. A11's [[academy-system-and-component-architecture-v1.0|initial logical map]] was already approved with conditions (D-425); those conditions have not all been satisfied. This plan turns them into a bounded closeout backlog. It does not treat the request as approval of unseen changes, a waiver of required human co-authoring, an appointment, real-system access or release authority.
+
+## 1. What “close A11” means here
+
+Recommend closing **A11 logical architecture authoring** only after an evidence-backed final integrated review confirms its agreed source coverage, component and journey boundaries, and each relevant inherited conflict is resolved or explicitly controlled. Record any consciously deferred design decision with the responsible authority, reason, safe interim constraint and the point before which it must be resolved. An unresolved authority conflict cannot be declared closed just by adding it to a register. Submit the resulting closure recommendation for the Founder's decision.
+
+This is separate from **development readiness and release**: schema, actual policy enforcement, provider/location/privacy assessments, human capacity, audio rights, security and recovery tests, live resources and launch approval require their own work and evidence. Closing logical authoring must never be represented as passing those gates.
+
+## 2. Closure backlog
+
+| ID | Deliverable and scope | Completion evidence / owner or dependency | Current state |
+|---|---|---|---|
+| AC-01 | Inventory 11 A11 systems and 26 components against current detailed requirements. | [[academy-a11-component-requirements-and-dependency-trace-v0.1|Component trace]] explicitly maps all 26 to requirement references in nine selected specs, with cross-system gaps. Authoring team validates each mapping; references alone are not completeness. | First-pass inventory drafted; content validation and full original-source trace open. |
+| AC-02 | Trace applicable decision and source clauses to requirements, components and exceptions. | Source-by-source ledger identifies clause, decision date/version, destination, coverage, conflict and disposition; covers later decisions, FQP/programme sources, foundations, charters and boundaries, not just keyword matches. Independently check any material omission. | Open; existing trace batches establish principal directions only. |
+| AC-03 | Complete component-level responsibility and exception review. | For each component, record inputs, outputs, actors, lifecycle, allowed/denied/failure and dependencies, with explicit source evidence and scoped controlled changes for gaps. Include cross-component handoffs where relevant, not 26 presumed products. | Open; selected references are not complete specifications. |
+| AC-04 | Reconcile inherited P001/P002/P003, Data/RLS and relevant P004/G5 clauses. | Each affected clause has provenance, authority, exact disposition, dependency and controlled approved application or authorised safe deferral. Preserve P003 gates and other existing safeguards unless specifically amended. | Open. IC-01/02 approved subject to conditions but not applied; [[academy-identity-corpus-amendment-application-readiness-v0.1|authority/dependency record]] identifies open co-authoring/version checks. |
+| AC-05 | Complete cross-system journeys and contracts. | Trace identity/account switching, organisation invitation/departure, payment/entitlement, free preview/FDE, teaching, FQP/assessment/certificate, denials and kill-switch recovery through responsible systems and data boundaries. Resolve ambiguous status, duplicate, race and failure outcomes without inventing policies. | Initial journeys and logical contracts approved; detailed failure/transaction evidence open. |
+| AC-06 | Reconcile detailed data and security boundaries. | Approved logical record lifecycle and access model identify actor, organisation, purpose, allowed/denied, independently enforced boundary and correction/disposal; distinguish database, services, files, tools and audit. Preserve no bypass and protected assessment. | Initial logical data/policy designs approved; inherited clauses, retention, field-level detail and implementation choices open. |
+| AC-07 | Review persona coordination, human responsibilities and governance. | Trace each persona's distinct authority, handoffs, denial routing and Founder pause/restart; identify human review/assessment decision points and unavailable-reviewer route; no assumed staffing or privileges. | Initial coordination and contracts approved; availability and operating capacity not evidenced. |
+| AC-08 | Programme, content and FQP source integration. | Review relevant AG/FDE/FQP source clauses and approved scripts/content for material conflicts; separately propose changes with impact assessment, preserving qualification vs assignment, free preview, prepared audio and human assessment. | Nine-source FQP review remains draft; broader programme source coverage open. |
+| AC-09 | Document unresolved choices and non-authoring dependencies. | Each item has source, impact, decision-maker, decision deadline relative to affected gate and safe default; distinguish genuinely unsettled choices from approved directions. | Open: model/provider/residency terms, identity mechanism, retention, free-support limits, capacity, technical implementation and costs need appropriate evidence/decisions. |
+| AC-10 | Integrated A11 closure review and controlled publication. | Compare evidence for AC-01–09 against original D-425 conditions; resolve inconsistencies, archive any approved predecessor and record exact scope of final Founder decision. Do not silently change locked sources or declare tests passed. | Blocked on prior work and required human authority; no final closure decision recorded. |
+
+## 3. Safe execution sequence
+
+1. **Do now without external access:** complete source/component trace, exact dependency analysis, journey/exception tables and proposed changes using existing authorised vault sources; batch related items and preserve locked versions. The new component inventory is a starting point, not a substitute for manual source verification.
+2. **At an authority boundary:** obtain required co-authoring or accountable-human clarification for inherited source changes and report the specific blocker. Conditional approval is not proof that a third party participated. Prepare exact companion changes for affected source clauses, then secure applicable approvals before applying them.
+3. **Before architecture closure:** perform the integrated review and present a specific recommendation and outstanding decisions. If a genuinely safe deferral is proposed, explain its scope and downstream gate; never conceal an unresolved contradiction.
+4. **After logical closure, separately:** develop implementation details and collect real test, security, legal, privacy, location, accessibility, audio, cost and operational evidence only with applicable authorisation. Release requires its own decision.
+
+No progress percentage, dates, staffing commitments or operational claims are inferred from this list. The PMO remains the place to track work; the vault is not proof that systems or teams are running.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created explicit A11 logical-authoring closure backlog and separated external authority and operational gates. |

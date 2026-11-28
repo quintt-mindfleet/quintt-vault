@@ -50,6 +50,10 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Application readiness:** [[academy-identity-corpus-amendment-application-readiness-v0.1|Authority and dependency check]] is draft; conditional source application is blocked pending the identified checks.
 
+**A11 closeout:** [[academy-a11-closure-work-plan-v0.1|Closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] are drafted. All 26 have selected detailed-spec references; full source validation, authority resolution and closure remain open. This is not build readiness.
+
+**A11 companion clauses:** [[academy-a11-identity-corpus-companion-clause-proposal-v0.1|Three selected identity/corpus dependency amendments]] are draft; no sources amended and no tests run.
+
 ## Operating rule
 
 For each work item, link the source, identify the accountable human and status, list actual outstanding decisions, and capture evidence and explicit approval. Review relevant programme/script material without silently modifying it. A Founder-approved document is a source of requirements, not an implementation result. Start development only after the applicable authoring/readiness gate is defined and accepted and the Founder separately authorises the action.
@@ -109,3 +113,4 @@ For each work item, link the source, identify the accountable human and status, 
 | v0.1 | 2026-11-23 | Recorded D-430 selected review approval and drafted the next provenance/resolution batch. |
 | v0.1 | 2026-11-23 | Added draft identity/corpus clause proposal; no source change or test execution. |
 | v0.1 | 2026-11-23 | Recorded conditional approval of provenance direction and identity/corpus proposal; no source application or test execution. |
+| v0.1 | 2026-11-23 | Drafted A11 closure backlog and selected 26-component reference inventory; source validation and gates remain open. |
