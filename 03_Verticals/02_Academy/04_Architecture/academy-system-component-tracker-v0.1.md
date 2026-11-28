@@ -81,10 +81,10 @@ These are workforce identities to be designed, not separate system deployments. 
 
 | ID | Persona / role | Related components | Charter status |
 |---|---|---|---|
-| PER-01 | Lumitor / Lumi — Tutor | SYS-02, SYS-06 | [[academy-lumi-persona-charter-v0.1|Charter draft]] — not approved. |
-| PER-02 | Orbitor / Orbi — Support | SYS-02, SYS-08 | [[academy-orbi-persona-charter-v0.1|Charter draft]] — not approved. |
-| PER-03 | Prismor / Pris — Ethics advisory | SYS-02, SYS-08 | [[academy-pris-persona-charter-v0.1|Charter draft]] — not approved. |
-| PER-04 | Nexor / Nex — Masterpod coordination and denial review | SYS-02, SYS-08 | [[academy-nex-persona-charter-v0.1|Charter draft]] — not approved. |
+| PER-01 | Lumitor / Lumi — Tutor | SYS-02, SYS-06 | [[academy-lumi-persona-charter-v1.0|Approved initial charter]]; tools and enforcement remain open. |
+| PER-02 | Orbitor / Orbi — Support | SYS-02, SYS-08 | [[academy-orbi-persona-charter-v1.0|Approved initial charter]]; tools and enforcement remain open. |
+| PER-03 | Prismor / Pris — Ethics advisory | SYS-02, SYS-08 | [[academy-pris-persona-charter-v1.0|Approved initial charter]]; tools and enforcement remain open. |
+| PER-04 | Nexor / Nex — Masterpod coordination and denial review | SYS-02, SYS-08 | [[academy-nex-persona-charter-v1.0|Approved initial charter]]; tools and enforcement remain open. |
 
 ## 4. Dependencies and future scope
 
@@ -101,3 +101,4 @@ These are workforce identities to be designed, not separate system deployments. 
 | v0.1 | 2026-11-23 | Registered draft architectures and specifications for all eleven systems and mapped all 26 component IDs; no individual design is approved. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of all eleven initial system architectures and specifications; detailed component design remains open. |
 | v0.1 | 2026-11-23 | Added four individual Academy persona charter drafts; no persona or tool access is granted. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of four initial persona charters; tool permissions and release remain separate. |
