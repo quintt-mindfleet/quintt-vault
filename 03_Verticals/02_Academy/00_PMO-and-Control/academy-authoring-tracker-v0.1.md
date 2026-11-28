@@ -53,7 +53,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-decision-trace-batch-201-240-v1.0|Decision Trace D-201–240]] and [[academy-persona-disclosure-coordination-gap-requirements-v1.0|Persona Disclosure and Coordination Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-241-280-v1.0|Decision Trace D-241–280]] and [[academy-persona-review-incident-gap-requirements-v1.0|Persona Review and Incident Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-281-320-v1.0|Decision Trace D-281–320]] and [[academy-persona-memory-support-continuity-gap-requirements-v1.0|Persona Memory, Support and Continuity Gap Requirements]] — initial batch approved; controlled integration remains.
-- [[academy-decision-trace-batch-321-360-v0.1|Decision Trace D-321–360]] and [[academy-shared-persona-tool-governance-gap-requirements-v0.1|Shared Persona and Tool Governance Gap Requirements]] — new drafts for review.
+- [[academy-decision-trace-batch-321-360-v1.0|Decision Trace D-321–360]] and [[academy-shared-persona-tool-governance-gap-requirements-v1.0|Shared Persona and Tool Governance Gap Requirements]] — initial batch approved; controlled integration remains.
+- [[academy-decision-trace-batch-361-406-v0.1|Decision Trace D-361–406]] and [[academy-approved-gap-integration-register-v0.1|Approved Gap Integration Register]] — new planning drafts; integration is not approved by publication.
 
 ## Changelog
 
@@ -82,3 +83,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded D-201–240 trace/requirements approval and drafted next trace and persona review/incident gaps. |
 | v0.1 | 2026-11-23 | Recorded D-241–280 trace/requirements approval and drafted next trace and memory/support gaps. |
 | v0.1 | 2026-11-23 | Recorded D-281–320 trace/requirements approval and drafted next trace and shared persona/tool governance gaps. |
+| v0.1 | 2026-11-23 | Recorded D-321–360 approval; drafted remaining current decision trace and gap integration plan. |
