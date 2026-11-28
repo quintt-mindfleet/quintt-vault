@@ -78,6 +78,8 @@ The Founder-directed pause can cover a capability, persona or all Academy person
 
 Design common identity, governed collaboration and trace concepts so they may later support MindFleet, but Academy and any future vertical apply their own authorised purposes and boundaries. Shared infrastructure or persona identity does not grant access across verticals. Production model, database, processing services and system decomposition remain unselected; AWS-first, India learner-data storage/processing target, S3 intended for audio/files and fresh local PostgreSQL direction remain as previously recorded. The fictional-project-only US/EU exception does not automatically extend to learner records or review conversations.
 
+The Founder has requested an AWS-first, PostgreSQL-centred enforceable-policy direction and assessment of existing services for safe reuse. The [[academy-aws-infrastructure-and-credit-evidence-v0.1|draft AWS infrastructure and credit reference]] records the supplied usage evidence and open choices; it does not select production services, prove isolation or authorise changes.
+
 ## 7. Dependencies, unresolved questions and next layer
 
 - The [[academy-persona-authorization-governance-source-review-v0.1|draft source review]] identifies targeted authorization and governance questions, including human support exceptions versus Founder review of denied persona requests, trace privacy and kill-switch authority. No other locked source is amended here.
@@ -96,3 +98,4 @@ Review the Academy-wide domain map, ownership, human/AI decision boundaries, cro
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted Academy-wide foundational operating architecture from approved sources and Founder directions for batch review. |
+| v0.1 | 2026-11-23 | Linked Founder AWS-first direction and temporary infrastructure evidence; production choices remain open. |
