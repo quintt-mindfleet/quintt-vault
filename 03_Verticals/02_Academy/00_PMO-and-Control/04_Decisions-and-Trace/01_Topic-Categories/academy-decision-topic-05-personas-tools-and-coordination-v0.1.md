@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 196; indexed master decisions D-001–426. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 197; indexed master decisions D-001–427. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -250,6 +250,10 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-421** — Founder approved the bounded persona disclosure, handoff and continuity amendment proposed in PR #601 and…
 - **D-422** — Founder approved the larger persona denial, incident, memory and continuity amendment proposed in PR #602 and…
 - **D-423** — Founder approved the bounded shared persona governance amendment proposed in PR #603 and directed continued…
+
+#### **No trace batch located** (not evidence of no other trace; check current records)
+
+- **D-427** — Founder approved the FQP qualification pathway controlled amendment and initial Persona Workforce and…
 
 
 <!-- DECISION-IDS:END -->

@@ -14,6 +14,9 @@ tags: [academy, faculty-qualification, source-trace, review, draft]
 
 # Academy — AG and FDE FQP Qualification Source-Clause Review
 
+**Subsequent D-427:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] was approved and applied in [[academy-assessment-faculty-certificate-detailed-specification-v1.8|Assessment v1.8]]; [[academy-persona-workforce-coordination-detailed-specification-v1.0|Persona Coordination v1.0]] was approved initially. This review remains a draft historical snapshot; its original version references and findings describe the time of review. Wider coverage and operational gates remain open.
+
+
 > **Draft review; not an amendment, implementation or release decision.** This batch checks the nine named, Founder-approved AG/FDE FQP qualification source documents below against selected current Academy detailed requirements and candidate checks. It is a section-level review with grouped clauses—not an exhaustive word-by-word trace, all-programme audit or legal/security/accessibility review. Source content remains authoritative; source inclusion does not permit exposing protected guidance or actual learner data. Candidate checks cited or proposed have **not been executed**.
 
 ## 1. How to read this batch
@@ -80,3 +83,4 @@ These are **review findings**, not new approved requirements or executed tests. 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted section-level trace across nine approved AG/FDE FQP qualification sources, six consolidated findings and unexecuted candidate checks. |
+| v0.1 | 2026-11-23 | Noted subsequent D-427 approvals; preserved this review’s original version-specific analysis. |

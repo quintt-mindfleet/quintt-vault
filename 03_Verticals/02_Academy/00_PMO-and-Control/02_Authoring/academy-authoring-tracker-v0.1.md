@@ -33,13 +33,13 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 ## Detailed authoring in progress
 
 - [[academy-identity-account-access-detailed-specification-v1.7|Identity, Accounts and Access detailed specification v1.7]] — Founder-approved initial specification; open questions and unexecuted checks remain.
-- [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona Workforce and Coordination detailed specification v0.1]] — draft for SYS-02 coordination, selected decision trace and candidate checks; four initial individual persona charters are approved, but tool enforcement remains open.
+- [[academy-persona-workforce-coordination-detailed-specification-v1.0|Persona Workforce and Coordination detailed specification v1.0]] — initial SYS-02 requirements and selected trace approved; four initial charters are approved, but candidate tests and tool enforcement remain open.
 
 - [[academy-organisation-programme-entitlement-detailed-specification-v1.3|Organisation, Programme and Entitlement v1.3]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
 - [[academy-content-learning-delivery-detailed-specification-v1.2|Content and Learning Delivery v1.2]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.4|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.7|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.8|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.4|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.8|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.8|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
@@ -90,7 +90,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **A11 integrated review:** [[academy-a11-integrated-logical-architecture-review-v0.1|Whole-architecture review]] remains a draft historical assessment; initial A11 v1.0 is approved with its open conditions (D-425).
 
-**Current coordinated authoring batch:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v0.1|FQP pathway amendment proposal]] proposes AF-30–35 and candidate checks for Founder review; it has not been applied. [[academy-persona-workforce-coordination-detailed-specification-v0.1|Persona coordination draft]] now includes PW-18–22 and a selected current-source crosswalk; the whole specification remains draft. Programme/architecture clause trace, contracts and readiness remain open.
+**Recent coordinated approval:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] applied AF-30–35 and candidate checks in Assessment v1.8; [[academy-persona-workforce-coordination-detailed-specification-v1.0|initial persona coordination]] approved. Programme/architecture clause trace, contracts, candidate test execution and readiness remain open.
+
+**Next batch:** [[academy-fqp-persona-cross-system-boundary-review-v0.1|FQP and persona cross-system boundary review]] is draft; eight selected findings and candidate checks require further controlled contract work. No locked contracts amended or tests executed.
 
 ## Changelog
 
@@ -141,3 +143,5 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Linked integrated A11 review; architecture remains draft pending explicit Founder decision. |
 | v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |
 | v0.1 | 2026-11-23 | Drafted six-pair FQP pathway proposal and updated the unapproved persona-coordination draft with later-source crosswalk; no tests run. |
+| v0.1 | 2026-11-23 | Recorded initial persona-coordination approval and applied FQP pathway amendment (D-427); tests, wider trace and readiness remain open. |
+| v0.1 | 2026-11-23 | Added selected FQP/persona cross-system boundary review; contract and readiness work remains open. |
