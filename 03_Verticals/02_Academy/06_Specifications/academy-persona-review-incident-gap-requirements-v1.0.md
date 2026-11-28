@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-decision-trace-batch-241-280-v1.0]]", "[[academy-persona-tool-contract-batch-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.7]]"]
+related: ["[[academy-decision-trace-batch-241-280-v1.0]]", "[[academy-persona-tool-contract-batch-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.8]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-persona-review-incident-gap-requirements-v1.0.md"
 tags: [academy, persona, incidents, governance, locked]
 ---

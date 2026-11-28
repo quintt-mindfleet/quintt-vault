@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-persona-review-incident-gap-requirements-v1.0]]", "[[academy-persona-memory-support-continuity-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.7]]", "[[academy-ai-teaching-knowledge-detailed-specification-v1.4]]", "[[academy-persona-foundation-architecture-v1.0]]", "[[academy-test-and-readiness-gate-plan-v1.0]]"]
+related: ["[[academy-persona-review-incident-gap-requirements-v1.0]]", "[[academy-persona-memory-support-continuity-gap-requirements-v1.0]]", "[[academy-approved-gap-integration-register-v1.0]]", "[[academy-support-governance-trace-safety-detailed-specification-v1.8]]", "[[academy-ai-teaching-knowledge-detailed-specification-v1.4]]", "[[academy-persona-foundation-architecture-v1.0]]", "[[academy-test-and-readiness-gate-plan-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-persona-denial-incidents-memory-continuity-controlled-amendment-proposal-v1.0.md"
 tags: [academy, persona, denial, incident, memory, continuity, controlled-amendment, locked]
 ---
