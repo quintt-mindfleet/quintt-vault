@@ -22,7 +22,7 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 | ID | Deliverable / coverage | Existing starting point | Remaining evidence / next work | Status |
 |---|---|---|---|---|
 | COMPLETE-01 | Full decision-to-requirement trace | [[academy-pmo-decision-register-v0.1|Decision Register]]; [[academy-system-specification-batch-index-v0.1|11-system batch]] | Map all applicable Founder decisions and current locked source clauses to explicit requirements; flag superseded/conditional decisions, omissions, conflicts and untestable language. Do not count a generic document link as clause-level trace. | Not yet complete. |
-| COMPLETE-02 | A11 overall system and boundary map | [[academy-system-and-component-architecture-v0.1|A11 map]] | Review whole-system interactions, trust boundaries, error paths and responsibilities against approved system documents. A11 map itself remains draft. | Draft. |
+| COMPLETE-02 | A11 overall system and boundary map | [[academy-system-and-component-architecture-v0.1|A11 map]] | Founder review of expanded A11 logical integration draft; validate detailed source coverage and reconcile relevant ADRs before conflicting technical choices. | Draft for Founder review; not approved. |
 | COMPLETE-03 | Full component requirements and exceptions | [[academy-system-component-tracker-v0.1|26-component tracker]] and 11 initial specs | Check every component for inputs/outputs, applicable user and AI identities, lifecycle, allowed/denied cases, dependencies, errors and review; author additional requirements without inventing settled decisions. | Initial coverage; detail and validation open. |
 | COMPLETE-04 | Human and AI identity / policy / denial lifecycle | SYS-01, SYS-02, SYS-08, SYS-09 initial approved docs | Define verified context, service/actor attribution, policy enforcement at all paths, queue outage, urgency, audit and failure handling. Reconcile existing human-support exceptions. | Detail and open decisions remain. |
 | COMPLETE-05 | Individual persona and tool charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Draft four persona charters, human reviewer responsibilities, purpose-limited tools and human-controlled changes; review applicable legacy sources. No inherited privilege. | Not yet approved. |
@@ -45,3 +45,4 @@ For each work item, link the source, identify the accountable human and status, 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Established remaining authoring and readiness work after approval of initial system batch; no completeness claim. |
+| v0.1 | 2026-11-23 | Registered expanded A11 integration draft for Founder review; clause-by-clause trace and downstream work remain open. |
