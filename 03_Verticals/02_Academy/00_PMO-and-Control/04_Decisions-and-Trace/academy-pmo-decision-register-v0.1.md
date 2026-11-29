@@ -458,6 +458,7 @@ tags: [academy, pmo, decisions, living]
 | D-438 | Decision | Founder approved the selected A11 fresh-baseline journey and boundary review presented in PR #627 and directed continued authoring. | [[academy-a11-fresh-baseline-journey-and-boundary-review-v1.0|Eight-journey review]] is approved at its stated scope; wider current-source trace, unresolved details, independent reviews and unexecuted checks remain open. This is not final A11 closure or build, deployment or release authority. |
 | D-439 | Decision | Founder approved the selected AG/FDE formal assessment current-source trace presented in PR #628 and directed continued authoring. | [[academy-ag-fde-formal-assessment-current-source-trace-v1.0|Assessment source trace]] is approved at its stated scope; wider programme trace, unresolved details, independent reviews and unexecuted checks remain open. No locked requirement is amended, and no build, live assessment or release is authorised. |
 | D-440 | Decision | Founder directed drafting in larger batches, aiming for five to ten files per turn rather than one, because all requirements are already in the vault and sequential single-file turns are too slow. | Continue Academy authoring in related batches with source trace, clear review and explicit controlled approval before changing locked documents. File count is a working cadence, not evidence of completeness, approval, implementation or release. |
+| D-441 | Decision | Founder reviewed and approved the selected A11 exception-review batch and its six-item controlled correction proposal presented in PR #630, and directed further authoring. | Five selected traces and their batch index are approved at stated scope; [[academy-a11-fresh-baseline-legacy-reference-correction-batch-2-v1.0|LC2-01–06]] applied to Identity v1.8, Content v1.3 and Persona Coordination v1.1. The earlier AG assessment proposal remains separate and pending; candidate checks, implementation and release are not approved by this decision. |
 
 ## Changelog
 
@@ -480,3 +481,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded D-438 approval of selected journey review, with scope and remaining work unchanged. |
 | v0.1 | 2026-11-23 | Recorded D-439 approval of selected assessment source trace; remaining programme work is separate. |
 | v0.1 | 2026-11-23 | Recorded D-440 direction to batch related Academy drafting; source and approval controls remain. |
+| v0.1 | 2026-11-23 | Recorded D-441 approval of five selected traces and application of six exact corrections to three current sources. |

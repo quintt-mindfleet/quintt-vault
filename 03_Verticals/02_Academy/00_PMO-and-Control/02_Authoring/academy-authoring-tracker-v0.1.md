@@ -35,12 +35,12 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 ## Detailed authoring in progress
 
-- [[academy-identity-account-access-detailed-specification-v1.7|Identity, Accounts and Access detailed specification v1.7]] — Founder-approved initial specification; open questions and unexecuted checks remain.
-- [[academy-persona-workforce-coordination-detailed-specification-v1.0|Persona Workforce and Coordination detailed specification v1.0]] — initial SYS-02 requirements and selected trace approved; four initial charters are approved, but candidate tests and tool enforcement remain open.
+- [[academy-identity-account-access-detailed-specification-v1.8|Identity, Accounts and Access detailed specification v1.8]] — Founder-approved initial specification; open questions and unexecuted checks remain.
+- [[academy-persona-workforce-coordination-detailed-specification-v1.1|Persona Workforce and Coordination detailed specification v1.1]] — initial SYS-02 requirements and selected trace approved; four initial charters are approved, but candidate tests and tool enforcement remain open.
 
 - [[academy-organisation-programme-entitlement-detailed-specification-v1.3|Organisation, Programme and Entitlement v1.3]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-content-learning-delivery-detailed-specification-v1.2|Content and Learning Delivery v1.2]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
+- [[academy-content-learning-delivery-detailed-specification-v1.3|Content and Learning Delivery v1.3]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
 - [[academy-ai-teaching-knowledge-detailed-specification-v1.5|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.8|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.8|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.1|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
@@ -93,7 +93,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **A11 integrated review:** [[academy-a11-integrated-logical-architecture-review-v0.1|Whole-architecture review]] remains a draft historical assessment; initial A11 v1.0 is approved with its open conditions (D-425).
 
-**Recent coordinated approval:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] applied AF-30–35 and candidate checks in Assessment v1.8; [[academy-persona-workforce-coordination-detailed-specification-v1.0|initial persona coordination]] approved. Programme/architecture clause trace, contracts, candidate test execution and readiness remain open.
+**Recent coordinated approval:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] applied AF-30–35 and candidate checks in Assessment v1.8; [[academy-persona-workforce-coordination-detailed-specification-v1.1|initial persona coordination]] approved. Programme/architecture clause trace, contracts, candidate test execution and readiness remain open.
 
 **Recent contract approval:** [[academy-fqp-persona-cross-system-boundary-review-v1.0|FQP and persona boundary review]] approved at selected scope (D-428); [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|coordinated amendment]] applied to service, data and enforcement v1.1 (D-429). Candidate checks remain unexecuted; wider reconciliation and readiness remain open.
 
@@ -117,7 +117,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next controlled review:** [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment controlled proposal]] proposes three AG source-backed requirements/checks and one D-435 correction; Assessment v1.8 remains unchanged pending approval.
 
-**A11 authoring batch:** [[academy-a11-fresh-source-exception-review-batch-v0.1|A11 fresh-source exception review batch]] contains five selected draft traces and a separate six-item controlled correction proposal; prior AG assessment proposal remains separately pending. D-440 calls for larger related authoring batches, not automatic approval.
+**A11 authoring batch:** [[academy-a11-fresh-source-exception-review-batch-v1.0|A11 fresh-source exception review batch]] contains five approved selected traces; its six corrections were applied under D-441. Prior AG assessment proposal remains separately pending. D-440 calls for larger related authoring batches, not automatic approval.
+
+**Next A12 batch:** [[academy-a12-fresh-data-enforcement-review-batch-v0.1|A12 fresh data and enforcement batch]] is draft: four selected current-source reviews and a separate 17-item controlled correction proposal. Existing locked targets remain unchanged pending approval.
 
 ## Changelog
 
