@@ -91,8 +91,8 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 21
-**Current position FEN:** `r3k2r/ppp1n3/2n2p2/8/3p2bp/5N2/qP2QPPP/2R1R1K1 b kq - 2 21`
+**Status:** awaiting Black (AG) — move 23
+**Current position FEN:** `r3k3/ppp1n3/2n2p2/8/3p2b1/5N1r/qP2QP1P/2R1R1K1 w q - 0 23`
 
 ```
 8  r n b q k b n r     Black (AG) at top
@@ -100,7 +100,7 @@ The agent translates these into standard chess notation internally, because that
 6  . . . . p . . .     e6 = Black soldier
 5  . . . . . . . .     (e5 empty — horse stayed)
 4  . . . P P . . .     d4, e4 = White soldiers
-3  . . . . . N . .     f3 White horse (stayed put, blocks g4-e2)
+3  . . . . . N . r     f3 White horse, h3 Black rook
 2  P P P . . P P P
 1  R N B Q K B N R     White (agent) at bottom
    a b c d e f g h
@@ -130,9 +130,12 @@ The agent translates these into standard chess notation internally, because that
 | 18 | Q E2–E4 | Q C5×C4 |
 | 19 | R A1–C1 | Q C4×A2 |
 | 20 | Q E4–E2 | B C8–G4 |
-| 21 | R F1–E1 | — |
+| 21 | R F1–E1 | S H4–H3 |
+| 22 | S G2×H3 | R H8×H3 |
 
 **AG's `H G8–E2` query (move 16).** g8 held the horse (not a bishop), and e2 held my queen — the move was unreachable and would have been a capture of the queen by a piece that could not get there. AG confirmed it was a typo for `H G8–E7`, the honest block on the e-file.
+
+**Moves 22–23 note.** `...h3` was a genuine attacking move (it also opens the g4 bishop's rank). `gxh3` was forced-ish, and the h8 rook recaptured — Black's h-file rook is now deep in my position and Black is a bishop and two soldiers up. Engine (depth 2) says about -8.4; there is no counterplay worth forcing, so the plan is simply to keep the queen active and avoid mate.
 
 **Move 21 note (withdrawn and replaced).** I first announced `Ne5` and AG correctly pointed out that moving the f3 horse unblocks the g4 bishop's line to my queen on e2. A scripted audit of all 21 white moves confirmed it: `Ne5`, `Ng5`, `Nxd4`, `Nxh4`, `Nd2`, `Ne1` all leave the queen hanging to `Bxe2`. `Ne5` was therefore withdrawn *before* it was ever written to this log — no board repair needed. Replacement: `Rfe1`, which defends the queen on e2 and leaves the horse on f3 blocking the diagonal. AG gets credit for the catch.
 
