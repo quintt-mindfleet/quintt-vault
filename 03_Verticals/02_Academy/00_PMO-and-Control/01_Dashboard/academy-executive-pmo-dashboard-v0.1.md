@@ -94,7 +94,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Next logical lifecycle batch:** [[academy-a12-logical-lifecycle-authoring-batch-v1.0|A12 logical lifecycle authoring batch]] contains four approved selected flows and a D-424–443 principal-direction trace (D-444); no implementation or tests. AG assessment amendment remains separately pending.
 
-**Next learning and safety batch:** [[academy-a12-learning-safety-lifecycle-batch-v0.1|Learning, safety and support lifecycle batch]] contains five draft logical lifecycles for learning, memory, assessment, safety and support; no implementation or tests. Prior AG assessment amendment remains separately pending.
+**Next learning and safety batch:** [[academy-a12-learning-safety-lifecycle-batch-v1.0|Learning, safety and support lifecycle batch]] contains five approved selected lifecycles for learning, memory, assessment, safety and support (D-445); no implementation or tests. Prior AG assessment amendment remains separately pending.
+
+**Next component-flow batch:** [[academy-a11-component-flow-authoring-batch-v0.1|A11 component flow authoring batch]] drafts selected principal-flow maps for all 26 A11 components; wider clause/exception coverage and final authoring closure remain open. Prior AG assessment amendment remains separately pending.
 
 ## Decisions, risks and controls
 

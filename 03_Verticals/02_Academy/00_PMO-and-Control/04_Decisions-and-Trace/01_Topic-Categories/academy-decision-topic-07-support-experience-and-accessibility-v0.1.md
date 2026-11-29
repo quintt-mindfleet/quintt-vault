@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 106; indexed master decisions D-001–444. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 107; indexed master decisions D-001–445. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -160,6 +160,10 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-411** — Founder approved the bounded onboarding, role home, readiness and support amendment proposed in PR #591.
 - **D-421** — Founder approved the bounded persona disclosure, handoff and continuity amendment proposed in PR #601 and…
 - **D-422** — Founder approved the larger persona denial, incident, memory and continuity amendment proposed in PR #602 and…
+
+#### **No trace batch located** (not evidence of no other trace; check current records)
+
+- **D-445** — Founder approved the selected A12 learning, memory, assessment, safety and support lifecycle batch presented in…
 
 
 <!-- DECISION-IDS:END -->
