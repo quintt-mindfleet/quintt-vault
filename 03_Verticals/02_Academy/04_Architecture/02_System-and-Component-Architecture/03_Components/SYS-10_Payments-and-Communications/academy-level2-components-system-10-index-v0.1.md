@@ -27,7 +27,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved source-derived architecture (D-483):** [[academy-l2-learning-reminder-eligibility-and-stop-v1.0|Optional learning reminders]].
 
-**New Level 2 handoff drafts for Founder review:** [[academy-l2-organisation-seat-quote-and-payment-verification-v0.1|Organisation seat quote and payment]].
+**Approved Level 2 handoffs (D-489):** [[academy-l2-organisation-seat-quote-and-payment-verification-v1.0|Organisation seat quote and payment]].
 
 ## Foundational source groupings
 

@@ -506,6 +506,7 @@ tags: [academy, pmo, decisions, living]
 | D-486 | Decision | Founder approved the five programme-specific Level 2 architecture drafts from PR #687 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; source coverage, role-cell semantic verification, open decisions and unexecuted checks remain separate from development or release authority. |
 | D-487 | Decision | Founder approved the five AG and FDE Level 2 handoff drafts from PR #689 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; source coverage, role-cell semantic verification, open decisions and unexecuted checks remain separate from development or release authority. |
 | D-488 | Decision | Founder approved the five cross-domain Level 2 handoff drafts from PR #690 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; source coverage, role-cell semantic verification, open decisions and unexecuted checks remain separate from development or release authority. |
+| D-489 | Decision | Founder approved the five organisation, faculty and assessment Level 2 handoff drafts from PR #691 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; source coverage, role-cell semantic verification, open decisions and unexecuted checks remain separate from development or release authority. |
 
 ## Changelog
 
@@ -576,3 +577,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded Founder approval of five programme-specific Level 2 documents at stated scope (D-486). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five AG and FDE Level 2 handoffs at stated scope (D-487). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five cross-domain Level 2 handoffs at stated scope (D-488). |
+| v0.1 | 2026-11-23 | Recorded Founder approval of five organisation, faculty and assessment Level 2 handoffs at stated scope (D-489). |

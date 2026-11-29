@@ -45,7 +45,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved programme-specific handoffs (D-487):** [[academy-l2-ag-assessment-assistance-and-integrity-v1.0|AG assistance and integrity]], [[academy-l2-ag-professional-review-case-and-evidence-v1.0|AG review case and evidence]].
 
-**New Level 2 handoff drafts for Founder review:** [[academy-l2-sponsored-faculty-nomination-and-allowance-v0.1|Sponsored faculty nomination and allowance]], [[academy-l2-self-funded-faculty-entry-and-bundle-boundary-v0.1|Self-funded faculty entry and bundle]], [[academy-l2-fde-project-submission-revision-and-review-version-v0.1|FDE project revision and review version]].
+**Approved Level 2 handoffs (D-489):** [[academy-l2-sponsored-faculty-nomination-and-allowance-v1.0|Sponsored faculty nomination and allowance]], [[academy-l2-self-funded-faculty-entry-and-bundle-boundary-v1.0|Self-funded faculty entry and bundle]], [[academy-l2-fde-project-submission-revision-and-review-version-v1.0|FDE project revision and review version]].
 
 ## Foundational source groupings
 

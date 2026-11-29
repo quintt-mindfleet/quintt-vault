@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 77; indexed master decisions D-001–488. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 78; indexed master decisions D-001–489. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -137,6 +137,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 #### **No trace batch located** (not evidence of no other trace; check current records)
 
 - **D-471** — Founder approved the 12 communications drafts at their stated scope and directed the six-folder architecture…
+- **D-489** — Founder approved the five organisation, faculty and assessment Level 2 handoff drafts from PR #691 and directed…
 
 
 <!-- DECISION-IDS:END -->
