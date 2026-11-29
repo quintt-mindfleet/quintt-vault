@@ -14,6 +14,8 @@ tags: [academy, audit, authoring, architecture, coverage, draft]
 
 # Top-down authoring coverage audit
 
+> **Later status (D-471):** Founder approved the 12 communications drafts at stated scope; controlled version promotion is pending. The counts and review-action statements below are the earlier audit snapshot, not current pending-approval counts. Architecture locations are now mapped in [[academy-architecture-reorganisation-relocation-manifest-v0.1|the relocation manifest]].
+
 ## Answer and counting rules
 
 Founder direction: architecture → system and component specifications → data models and contracts → PostgreSQL schema/table requirements; implementation discussion follows authoring. This is a draft evidence-based working audit, not an approval or readiness determination. The approved architecture is an initial logical baseline, not an approval of a specific implementation or complete schema.
@@ -122,3 +124,4 @@ This audit checked current filenames, frontmatter statuses and selected system/c
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted architecture-to-component, data and contract audit, bounded counts, demonstrated communications gap and next trace work; no approval or implementation. |
+| v0.1 | 2026-11-23 | Added later communications approval and relocation status; historical audit counts retained. |
