@@ -42,7 +42,7 @@ tags: [academy, pmo, primary-view, living]
 | DOC-22 | Level 2 completed/pending inventory | [[academy-level2-completion-inventory-v0.1|File inventory]]; [[academy-level2-authorisation-action-audit-v0.1|Authorisation action mapping]] | Draft progress evidence; source-by-source reconciliation and missing-file count remain open. |
 | DOC-23 | Authorisation role-cell review | [[academy-level2-authorisation-role-cell-reconciliation-v0.1|Source role/action matrix and evidence]] | Draft 59 rows / 272 cells, not full role-cell semantic equivalence. |
 | DOC-24 | Level 2 substantive review | [[academy-level2-semantic-review-batch-v0.1|Eight-source batch]] | Draft; 43 selected source concerns compared with logical responsibilities and approved requirement evidence; not exhaustive. |
-| DOC-25 | Level 2 architecture placement | [[academy-level2-system-architecture-relocation-manifest-v0.1|11-file relocation manifest]]; [[academy-level2-navigation-index-v0.1|actual system architecture routes]] | Existing approved logical system documents moved into Level 2 system folders, byte-preserved. |
+| DOC-25 | Level 2 architecture placement | [[academy-level2-system-architecture-relocation-manifest-v0.1|11-file relocation manifest]]; [[academy-level2-navigation-index-v0.1|actual system architecture routes]] | 12/12 named Level 2 architecture files in place; 26/26 component responsibility rows identified. Further architecture gaps remain unverified. |
 
 **Version lineage:** the [[academy-design-supersession-metadata-correction-proposal-v1.0|approved metadata correction]] maps 22 superseded v1.0 files and v0.1 predecessors to their current v1.1 successors. Historical locked documents may still link to preserved archived versions; use the current index for live routes.
 
@@ -72,3 +72,4 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | Linked Authorisation role-cell review. |
 | v0.1 | 2026-11-23 | Indexed eight-source substantive Level 2 review batch. |
 | v0.1 | 2026-11-23 | Added Level 2 logical-system architecture relocation record. |
+| v0.1 | 2026-11-23 | Recorded the current named Level 2 source-file and component-row counts. |

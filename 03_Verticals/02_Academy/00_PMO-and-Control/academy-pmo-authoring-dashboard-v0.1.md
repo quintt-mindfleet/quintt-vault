@@ -50,6 +50,8 @@ The [[academy-top-down-authoring-coverage-audit-v0.1|draft top-down audit]] maps
 
 **Batch review:** [[academy-level2-semantic-review-batch-v0.1|Eight-source Level 2 review]] adds 43 source-to-responsibility comparisons using existing approved requirements; exhaustive coverage is still open.
 
+**Level 2 file placement:** [[academy-level2-completion-inventory-v0.1|12/12 named architecture sources in place and 26/26 component responsibility rows located]]. No missing file in this named cohort; additional files, if any, cannot be determined before the open source reconciliation.
+
 ## Current architecture review
 
 [[academy-foundation-l2-l4-trace-index-v0.1|Nine-foundation Level 2 and Level 4 trace]] is drafted for review: 46 grouped requirements mapped to responsibility and cross-cutting evidence. Fine-grained authorisation/tenant, policy and failure-path verification remains open; it does not establish system/component completeness.
@@ -79,3 +81,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Linked Authorisation role-cell transcription and three candidate-mapping corrections. |
 | v0.1 | 2026-11-23 | Linked eight-source substantive Level 2 review; completion remains open. |
 | v0.1 | 2026-11-23 | Recorded relocation of 11 logical system architectures into Level 2. |
+| v0.1 | 2026-11-23 | Checked Level 2 source placement and named component rows; additional authoring unknown. |
