@@ -27,7 +27,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 - [[academy-l2-persona-authority-and-handoff-v1.0|Persona authority and governed handoff]] — approved at stated scope (D-473)
 
-**New Level 2 draft:** [[academy-l2-persona-tool-admission-and-action-boundary-v0.1|Persona tool admission and action boundary]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-persona-tool-admission-and-action-boundary-v1.0|Persona tool admission and action boundary]] — approved at stated scope (D-478).
 
 ## Foundational source groupings
 

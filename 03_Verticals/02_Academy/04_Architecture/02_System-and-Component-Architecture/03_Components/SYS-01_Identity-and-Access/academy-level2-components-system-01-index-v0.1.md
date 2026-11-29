@@ -31,6 +31,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Authorisation action architecture:** [[academy-l2-platform-administration-and-sensitive-access-v1.0|Platform administration and sensitive access]] — approved at stated scope (D-474).
 
+**New Level 2 draft:** [[academy-l2-secondary-email-verification-and-recovery-v0.1|Secondary email verification and recovery]] — pending Founder review.
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -64,3 +66,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |
 | v0.1 | 2026-11-23 | Linked new Level 2 action-architecture draft. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle draft. |

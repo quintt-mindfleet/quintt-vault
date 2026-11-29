@@ -28,7 +28,9 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 architecture (D-477):** [[academy-l2-ordered-lesson-content-boundaries-v1.0]].
 
-**New Level 2 drafts:** [[academy-l2-persona-model-selection-and-fallback-boundary-v0.1]].
+**Approved Level 2 architecture (D-478):** [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0]].
+
+**New Level 2 drafts:** [[academy-l2-learning-continuity-and-media-recovery-v0.1]].
 
 ## Foundational inputs and draft traces
 
@@ -84,3 +86,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked style-specific Level 2 architecture draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Linked tool/model Level 2 drafts. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |

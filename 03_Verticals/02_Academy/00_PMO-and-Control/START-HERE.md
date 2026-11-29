@@ -26,7 +26,7 @@ The Founder approved [[academy-communications-specification-batch-v0.1|communica
 
 A development execution register will be prepared later from sufficiently complete requirements; development and release need separate authority. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records supporting file moves. The [[academy-pmo-master-index-v0.1|existing master index]] remains authoritative for decisions. Existing trackers remain transitional source records; their older summaries can be stale. Return to [Academy Start Here](../START-HERE.md).
 
-**Level 2 architecture (D-477):** Founder approved two further documents at stated scope; [[academy-level2-completion-inventory-v0.1|twenty-five source-derived documents]] are approved in total. Full source reconciliation remains open.
+**Level 2 architecture (D-478):** Founder approved two tool/model documents at stated scope; [[academy-level2-completion-inventory-v0.1|twenty-seven source-derived documents]] are approved in total. Full source reconciliation remains open.
 
 ## Changelog
 

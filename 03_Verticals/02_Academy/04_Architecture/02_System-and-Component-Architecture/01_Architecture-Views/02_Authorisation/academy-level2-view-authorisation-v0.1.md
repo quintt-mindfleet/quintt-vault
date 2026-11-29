@@ -24,6 +24,8 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 lifecycle architecture (D-475):** [[academy-l2-persona-denial-decision-and-recheck-v1.0]], [[academy-l2-learner-memory-and-record-boundaries-v1.0]].
 
+**New Level 2 drafts:** [[academy-l2-secondary-email-verification-and-recovery-v0.1]], [[academy-l2-sponsored-seat-reservation-and-credit-v0.1]], [[academy-l2-ag-completion-and-fde-study-gates-v0.1]].
+
 ## Foundational inputs and draft traces
 
 - [[academy-authorization-architecture-v1.2|Authorization source]] → [[academy-foundation-l2-l4-trace-authorization-v0.1|Level 2/4 trace and open findings]]
@@ -64,4 +66,5 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked additional source-derived Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Linked next batch of source-derived Level 2 drafts. |
 | v0.1 | 2026-11-23 | Linked action-level authorisation architecture drafts. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |

@@ -22,7 +22,7 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 lifecycle architecture (D-475):** [[academy-l2-persona-denial-decision-and-recheck-v1.0]], [[academy-l2-learner-memory-and-record-boundaries-v1.0]].
 
-**New Level 2 drafts:** [[academy-l2-persona-tool-admission-and-action-boundary-v0.1]], [[academy-l2-persona-model-selection-and-fallback-boundary-v0.1]].
+**Approved Level 2 architecture (D-478):** [[academy-l2-persona-tool-admission-and-action-boundary-v1.0]], [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0]].
 
 ## Foundational inputs and draft traces
 
