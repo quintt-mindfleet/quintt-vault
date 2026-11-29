@@ -498,6 +498,7 @@ tags: [academy, pmo, decisions, living]
 | D-478 | Decision | Founder approved both Level 2 tool/model boundary drafts from PR #678 and directed future authoring in batches of at least five files. | The two documents are locked v1.0 at stated scope; original drafts are preserved. Larger batches do not replace source-based assessment or authorise invention; open decisions, coverage, testing, development and release remain separate. |
 | D-479 | Decision | Founder approved all five Level 2 lifecycle architecture drafts from PR #679 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; open decisions, source coverage and unexecuted checks remain separate from development or release authority. |
 | D-480 | Decision | Founder approved all five Level 2 boundary architecture drafts from PR #680 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; open decisions, source coverage and unexecuted checks remain separate from development or release authority. |
+| D-481 | Decision | Founder approved the five substantive Level 2 architecture views from PR #681 and directed continuation. | The five views are locked v1.0 at stated scope with prior drafts preserved; further Level 2 coverage, open decisions and unexecuted checks remain. The minimum-five authoring batch direction and separate development and release authority remain in force. |
 
 ## Changelog
 
@@ -560,3 +561,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of two Level 2 documents and increased batch size (D-478). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 lifecycle documents at stated scope (D-479). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 boundary documents at stated scope (D-480). |
+| v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 architecture views at stated scope (D-481). |
