@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 153; indexed master decisions D-001–453. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 154; indexed master decisions D-001–454. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -213,6 +213,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-445** — Founder approved the selected A12 learning, memory, assessment, safety and support lifecycle batch presented in…
 - **D-451** — Founder approved the selected FQP task-source trace batch presented in PR #640 and directed further authoring.
 - **D-452** — Founder approved the selected FDE continuing-project trace batch presented in PR #641 and directed further…
+- **D-454** — Founder approved the selected AG practice source-trace batch presented in PR #643 and directed further authoring.
 
 
 <!-- DECISION-IDS:END -->
