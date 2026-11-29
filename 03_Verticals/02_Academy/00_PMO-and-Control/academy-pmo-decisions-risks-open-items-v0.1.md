@@ -18,7 +18,7 @@ tags: [academy, pmo, primary-view, living]
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-469; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-470; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
@@ -32,6 +32,7 @@ tags: [academy, pmo, primary-view, living]
 | AI model/provider and data location | Open; India learner-data target and fictional-project US/EU exception remain. | Assess each provider, fallback, terms, costs and privacy before use; no provider training on learner data without explicit approval. |
 | Academy observability and operations | Coverage not established. | [[academy-observability-operations-batch-v1.1|Academy observability/operations]] approved at stated scope; thresholds, channels, owners and production choices remain open; no Distributor OS thresholds inherited. |
 | AG amendment and #648 review | Separate drafts pending; neither approved by the PMO reorganisation. | [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG amendment]]; [[academy-a11-authority-followup-batch-v0.1|#648 follow-up]]. |
+| Communication delivery and wording | Draft functional catalogue; provider, legal wording, delivery guarantees, scheduling and retention remain open. | [[academy-communications-specification-batch-v0.1|Review communications drafts]]; no outbound send is authorised. |
 | Audio and release | No recordings, rights confirmation or release approval established here. | Use [[academy-audio-source-manifest-batch-v1.0|audio source manifests]]; verify provider terms, QC and Founder upload separately. |
 | Existing user continuity | Open future migration dependency; no access or cutover authority. | Separately authorise inventory and plan retention, migration, backup and rollback. |
 | Development and live release | Paused; no development, environment, production access or deployment authorisation. | Finish appropriate authoring, assess readiness, obtain separate decisions. |
@@ -51,3 +52,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Recorded observability approval and product-interaction drafts (D-467); remaining authoring continues. |
 | v0.1 | 2026-11-23 | Recorded interaction approval, infrastructure drafts and lineage correction proposal (D-468). |
 | v0.1 | 2026-11-23 | Recorded applied lineage correction and infrastructure approval (D-469). |
+| v0.1 | 2026-11-23 | Added communications authoring and open choices (D-470). |
