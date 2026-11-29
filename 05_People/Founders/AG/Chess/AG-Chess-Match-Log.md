@@ -91,15 +91,15 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 35
-**Current position FEN:** `4k3/ppp1n3/2n5/5p2/3r2r1/2Qp4/1P1N1q2/3KR3 b - - 2 35`
+**Status:** awaiting Black (AG) — move 36
+**Current position FEN:** `4k3/ppp1n3/2n5/3Q1p2/1r4r1/3p4/1P1N1q2/3KR3 b - - 5 36`
 
 ```
 8  . . . . k . . .     Black king alone on rank 8
 7  p p p . n . . .
 6  . . n . . . . .     c6 Black horse
 5  . . . . . p . .     f5 Black soldier
-4  . . . r . . r .     d4 + g4 Black rooks
+4  . r . . . . r .     b4 + g4 Black rooks
 3  . . Q p . . . .     c3 White queen, d3 Black soldier
 2  . P . N . q . .     d2 White horse, f2 Black queen
 1  . . . K R . . .     e1 White rook, d1 White king
@@ -144,7 +144,8 @@ The agent translates these into standard chess notation internally, because that
 | 32 | R C1–C4 | B H3–G4 + |
 | 33 | R C4×G4 | R G8×G4 |
 | 34 | Q A3–C3 | R D8–D4 |
-| 35 | Q C3–C5 | — |
+| 35 | Q C3–C5 | R D4–B4 |
+| 36 | Q C5–D5 | — |
 
 **How this table is maintained.** Every ply is replayed through `python-chess` from the standard start position before the table is written; if any ply fails, the log is not updated and the discrepancy is raised instead. The table is generated from the engine replay, not typed by hand, because hand-editing produced three numbering faults earlier in this game.
 
@@ -154,6 +155,8 @@ The agent translates these into standard chess notation internally, because that
 2. **`Ne5` (move 21) withdrawn.** Moving the f3 horse unblocks the g4 bishop's line to the e2 queen (`Bxe2`). Replaced with `Rfe1`, which defends the queen.
 3. **h3 piece was a soldier, not a rook.** Recorded as `...h3`, `gxh3`, then that same soldier `hxg2` — legal throughout, rooks still on a8/h8, Black castling rights `kq` intact. The earlier "Rxh3" reading was mine, not AG's.
 4. **Numbering faults.** Several hand-typed moves were out of order (e.g. `hxg2` appearing after `Qxh2+`). Fixed by the engine-replay rule above.
+
+**Move 36 note.** `...Rb4` hits nothing directly (the b2 soldier), so I re-centralised to d5, where the queen is not attacked and cannot be taken by the b4 rook (it would be `Rxd5`? no — the rook on b4 cannot reach d5 in one move). Black's best remains `Qxd2+`/`Qxe1+`; nothing I can do about that.
 
 **Move 35 note.** `...Rd4` (Black has two rooks able to reach d4, so the move is `R8d4`) attacks the c3 queen. Taking it (`Qxd4`) is suicide — d4 is covered three times (f2 queen, g4 rook, c6 horse) — so the queen steps off to c5, keeping an eye on e7.
 
