@@ -91,18 +91,18 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 26 (reconciled)
-**Current position FEN:** `r3k2r/ppp1n3/2nq4/5p2/3p2b1/8/1PQN1PKP/2R1R3 b kq - 0 26`
+**Status:** awaiting Black (AG) — move 28
+**Current position FEN:** `r3k2r/ppp1n3/2n5/5p2/3p2b1/8/1PQN1P1q/2R1RK2 w kq - 0 28`
 
 ```
 8  r . . . k . . r     Black rooks on a8 and h8, castling rights restored
 7  p p p . n . . .
-6  . . n q . . . .     c6 Black horse, d6 Black queen
+6  . . n . . . . .     c6 Black horse
 5  . . . . . p . .     f5 Black soldier
 4  . . . p . . b .     d4 Black soldier, g4 Black bishop
 3  . . . . . . . .     (h3 empty — it was a soldier, not a rook)
-2  . P Q N . P K P     d2 horse, g2 White king, h2 soldier
-1  . . R . R . . .     c1 + e1 White rooks
+2  . P Q N . P . q     d2 horse, h2 Black queen (h2 soldier gone)
+1  . . R . R K . .     c1 + e1 White rooks, f1 White king
    a b c d e f g h
 ```
 
@@ -136,9 +136,12 @@ The agent translates these into standard chess notation internally, because that
 | 24 | Q E4–D3 | Q A2–D5 |
 | 25 | Q D3–C2 | Q D5–D6 |
 | 26 | H F3–D2 | S H3×G2 |
-| 27 | K G1×G2 | — |
+| 27 | K G1×G2 | Q D6×H2 + |
+| 28 | K G2–F1 | — |
 
 **AG's `H G8–E2` query (move 16).** g8 held the horse (not a bishop), and e2 held my queen — the move was unreachable and would have been a capture of the queen by a piece that could not get there. AG confirmed it was a typo for `H G8–E7`, the honest block on the e-file.
+
+**Move 27–28 note.** `Qxh2+` was fully legal and forced `Kf1` (the only legal reply — `Kg1` and `Kf3` are both covered). White's king is now on f1 with no castling rights, so the safety net is gone. Material: Black is a queen + bishop + rook up in practical terms; this is resignable, and it will be a short game.
 
 **Board reconciliation r2 (move 26).** I had mis-tracked the h8 rook: after `...h3` I recorded `gxh3` and then a rook recapture `...Rxh3`, which moved the h8 rook to h3. AG states plainly that **both rooks are still on a8 and h8** and the h3 piece was a soldier all along. Checked: reading it as `...h3`, `gxh3` (White soldier captures the h3 soldier) and then `...hxg2` (that same soldier on h3 takes the g2 soldier) gives a fully legal move sequence with Black still castled-not-moved, rooks on a8/h8, and rights `kq`. Replayed the whole game on that basis — **every ply legal**, FEN above. The log now follows AG's board. Consequence: my king had to recapture on g2, so White has given up castling position (king on g2).
 
