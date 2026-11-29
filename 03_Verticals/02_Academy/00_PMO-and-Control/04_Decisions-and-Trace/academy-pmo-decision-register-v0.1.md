@@ -472,6 +472,7 @@ tags: [academy, pmo, decisions, living]
 | D-452 | Decision | Founder approved the selected FDE continuing-project trace batch presented in PR #641 and directed further authoring. | Five [[academy-fde-continuing-project-trace-batch-v1.0|selected F1–F5 formative handoff traces and their index]] are approved at stated scope; scenario comparability, workload, accessibility and operational authority remain open. The earlier AG learner-assessment amendment remains separately pending; no learner, development or release activity is authorised. |
 | D-453 | Decision | Founder approved the selected FDE scenario-source comparison batch presented in PR #642 and directed further authoring. | Four [[academy-fde-scenario-source-comparison-batch-v1.0|three-pack comparisons, comparability review and index]] are approved at stated source-review scope; equal difficulty, accessibility, assessment suitability and operational authority remain unverified. Earlier AG learner-assessment amendment remains separately pending; no learner, development or release activity is authorised. |
 | D-454 | Decision | Founder approved the selected AG practice source-trace batch presented in PR #643 and directed further authoring. | Four [[academy-ag-practice-source-trace-batch-v1.0|companion source traces, application continuity trace and index]] are approved at stated scope; practice eligibility remains distinct from formal assessment. Broader semantic review and release remain open. Earlier AG learner-assessment amendment remains separately pending; no learner, development or release activity is authorised. |
+| D-455 | Decision | Founder approved the selected Lumi teaching-style evaluation authoring batch presented in PR #644 and directed further authoring. | Four [[academy-lumi-style-evaluation-authoring-batch-v1.0|style maps, behaviour-family review and index]] are approved as selected candidate planning; no model, persona or case was run and no full test suite, build or release is approved. Earlier AG learner-assessment amendment remains separately pending. |
 
 ## Changelog
 
@@ -508,3 +509,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded D-452 selected FDE project handoff approval. |
 | v0.1 | 2026-11-23 | Recorded D-453 selected FDE scenario comparison approval. |
 | v0.1 | 2026-11-23 | Recorded D-454 selected AG practice source-trace approval. |
+| v0.1 | 2026-11-23 | Recorded D-455 selected Lumi evaluation planning approval. |
