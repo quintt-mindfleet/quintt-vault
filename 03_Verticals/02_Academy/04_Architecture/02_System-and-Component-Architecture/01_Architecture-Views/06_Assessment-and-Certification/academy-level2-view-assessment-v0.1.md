@@ -26,6 +26,8 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 architecture (D-477):** [[academy-l2-assessment-evidence-rights-and-certificate-review-v1.0]].
 
+**New Level 2 drafts:** [[academy-l2-ag-completion-and-fde-study-gates-v0.1]], [[academy-l2-assessment-fairness-and-review-handoffs-v0.1]].
+
 ## Foundational inputs and draft traces
 
 - [[academy-assessment-and-certification-architecture-v1.2|Assessment source]] → [[academy-foundation-l2-l4-trace-assessment-v0.1|Level 2/4 trace and open findings]]
@@ -67,3 +69,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked action-level authorisation architecture drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |

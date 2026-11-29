@@ -25,7 +25,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-data-service-and-operational-boundaries-v1.0|Data, service and operational boundaries]] — approved at stated scope (D-474).
 
-**New Level 2 draft:** [[academy-l2-persona-model-selection-and-fallback-boundary-v0.1|Persona model selection and fallback boundary]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0|Persona model selection and fallback boundary]] — approved at stated scope (D-478).
 
 ## Foundational source groupings
 
