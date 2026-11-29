@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 61; indexed master decisions D-001–445. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 62; indexed master decisions D-001–446. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -118,6 +118,10 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-429** — Founder approved the coordinated FQP and persona service/data/enforcement contract amendment proposed in PR #615.
 - **D-430** — Founder approved the selected inherited technical clause reconciliation review presented in PR #616 and…
 - **D-442** — Founder approved the selected A12 fresh data and enforcement review batch and its 17-item controlled…
+
+#### **No trace batch located** (not evidence of no other trace; check current records)
+
+- **D-446** — Founder approved the selected A11 component-flow authoring batch presented in PR #635 and directed further…
 
 
 <!-- DECISION-IDS:END -->
