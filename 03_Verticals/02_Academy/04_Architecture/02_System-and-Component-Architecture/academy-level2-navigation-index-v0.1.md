@@ -18,6 +18,8 @@ This is an index of existing source documents, not a new approved architecture o
 
 **Current status:** [[academy-level2-completion-inventory-v0.1|Completed and pending file inventory]] and [[academy-level2-authorisation-action-audit-v0.1|59-action Authorisation matrix boundary mapping]] and [[academy-level2-authorisation-role-cell-reconciliation-v0.1|role-cell review]] record work and remaining reconciliation; neither is a completed semantic review.
 
+**New batch:** [[academy-level2-semantic-review-batch-v0.1|Eight-source Level 2 substantive review]] compares 43 grouped source concerns to logical responsibility and existing approved requirement evidence; it is not exhaustive or an approval.
+
 ## Seven architecture views
 
 | View | Existing foundational sources | Navigation |
@@ -61,3 +63,4 @@ No Level 4 reorganisation, source-content edit, database, application, environme
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
 | v0.1 | 2026-11-23 | Linked Level 2 file inventory and Authorisation action mapping. |
 | v0.1 | 2026-11-23 | Linked Authorisation role-cell review. |
+| v0.1 | 2026-11-23 | Linked eight-source Level 2 review batch. |
