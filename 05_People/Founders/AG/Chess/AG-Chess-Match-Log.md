@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.4
-canon_version: v1.4
+version: v1.5
+canon_version: v1.5
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -84,29 +84,31 @@ The agent translates these into standard chess notation internally, because that
 |---|---|---|---|---|---|
 | 1 | 2026-11-29 | White | Black | 1–0, mate on move 31 | **AG** |
 | 2 | 2026-11-29 | **agent** (White) | **AG** (Black) | restarted | — |
-| 2R | 2026-11-29 | **agent** (White) | **AG** (Black) | in progress | — |
+| 2R | 2026-11-29 | **agent** (White) | **AG** (Black) | 1–0 to AG, mate on move 41 | **AG** |
 
 ---
 
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 41
-**Current position FEN:** `8/p3k3/2p5/5p2/1n4r1/8/1r1N1q2/2K5 b - - 1 41`
+**Result:** **0–1 — AG wins by checkmate** (41 moves / 82 ply). Game 2 complete 2026-11-29.
+**Final position FEN:** `8/p3k3/2p5/5p2/1n4r1/8/1r1q4/2K5 w - - 0 42`
 
 ```
-8  . . . . . . . .     (rank 8 empty)
-7  p . . . k . . .     e7 Black king; b7 empty
-6  . . p . . . . .     c6 Black soldier (took my queen)
-5  . . . . . p . .     f5 Black soldier
-4  . n . . . . r .     b4 Black horse, g4 Black rook
-3  . . . . . . . .     (d3 empty)
-2  . r . N . q . .     b2 Black rook, d2 White horse, f2 Black queen
-1  . . K . . . .     c1 White king
+8  . . . . . . . .
+7  p . . . k . . .
+6  . . p . . . . .
+5  . . . . . p . .
+4  . n . . . . r .
+3  . . . . . . . .
+2  . r . q . . . .
+1  . . K . . . . .
    a b c d e f g h
 ```
 
-### 3.1 Move log — Game 2 (restarted 2026-11-29, reconciled 2026-11-29)
+**Final move:** 41...**Q F2×D2 #** — queen takes the horse on d2 with mate. White king on c1: d1 covered by the d2 queen, b1/c2 covered by the b2 rook, b2 covered by the rook, d2 occupied by the checking queen. No block, no capture, no flight square.
+
+### 3.1 Move log — Game 2 (agent White, AG Black)
 
 | Move | White (agent) | Black (AG) |
 |---|---|---|
@@ -116,7 +118,7 @@ The agent translates these into standard chess notation internally, because that
 | 4 | H G1–F3 | B F8–B4 + |
 | 5 | S C2–C3 | B B4–A5 |
 | 6 | B F1–D3 | S H7–H5 |
-| 7 | K E1–G1 | S F7–F6 |
+| 7 | O–O (K G1, R F1) | S F7–F6 |
 | 8 | S E5×F6 | Q D8×F6 |
 | 9 | B C1–E3 | S E6–E5 |
 | 10 | S C3–C4 | S E5×D4 |
@@ -150,40 +152,23 @@ The agent translates these into standard chess notation internally, because that
 | 38 | Q D3–B5 + | S C7–C6 |
 | 39 | Q B5×C6 + | S B7×C6 |
 | 40 | R E1×E7 + | K E8×E7 |
-| 41 | K D1–C1 | — |
+| 41 | K D1–C1 | **Q F2×D2 #** |
 
-**How this table is maintained.** Every ply is replayed through `python-chess` from the standard start position before the table is written; if any ply fails, the log is not updated and the discrepancy is raised instead. The table is generated from the engine replay, not typed by hand, because hand-editing produced three numbering faults earlier in this game.
+**Validation.** The full 82-ply sequence replays without error through `python-chess` from the standard start, and the final position reports `is_checkmate() == True`. (Note: the record for move 34 is `R D8–D4`, disambiguated as `R8d4` since the g4 rook could also reach d4.)
 
-**Corrections made during play (board repairs, not wins):**
+### 3.2 What went wrong (agent's post-mortem)
 
-1. **`Qxc6+` withdrawn (move 29).** AG pointed out that **c6 is covered twice** — the e7 horse and the b7 soldier. Verified: `attackers(BLACK,'c6') == ['b7','e7']`. The queen would have been lost for a horse. Replaced with `Qc5`.
-2. **`Ne5` (move 21) withdrawn.** Moving the f3 horse unblocks the g4 bishop's line to the e2 queen (`Bxe2`). Replaced with `Rfe1`, which defends the queen.
-3. **h3 piece was a soldier, not a rook.** Recorded as `...h3`, `gxh3`, then that same soldier `hxg2` — legal throughout, rooks still on a8/h8, Black castling rights `kq` intact. The earlier "Rxh3" reading was mine, not AG's.
-4. **Numbering faults.** Several hand-typed moves were out of order (e.g. `hxg2` appearing after `Qxh2+`). Fixed by the engine-replay rule above.
+1. **Move 15 `B G5–F6` was a blunder** — it attacked nothing useful, traded a bishop for a soldier, and handed Black a tempo.
+2. **`B D3–C4` (move 17) hung for nothing** once my queen left e2 for e4 — I asserted c4 was defended and then moved the defender. Black took it with the queen, and from there the material slide was irreversible.
+3. **I never contested the h-file.** `...h5-h4-h3` walked into my position unopposed and became the attack.
+4. **Two illegal/unsound announcements were caught by AG, not me:** `Ne5` (unblocked the g4 bishop's line to my queen) and `Qxc6+` (c6 covered by both a soldier and a horse). My own verification only checked move legality against the engine, not whether it hung material — AG was doing that job for me.
+5. **Bookkeeping was worse than the chess.** Hand-editing the move table produced misnumbered and out-of-order rows, rooks on the wrong squares, and a phantom `Rxh3`. Fixed only when I made the table generated-from-engine-replay only.
 
-**Move 41 note.** Queenless and rookless. `Kc1` was the choice because every knight move allowed `Rxb1#`/`Qxf1#` immediately; `Kc1` is the only square where the mate is not already on the board.
+### 3.3 What to change in Game 3
 
-**Move 40 note.** Queen gone, as AG said — `...bxc6`. My scripted mate-in-1 audit left only two moves: `Re2` (allows `Qxe2+` then `Rxd2#`) and `Rxe7+`. Played `Rxe7+`: it wins the e7 horse with check and forces `Kxe7`, after which my rook is gone but the mate threat is at least delayed. Material is now hopeless (Black: queen, 2 rooks, horse, soldiers vs a horse and a rook's worth of nothing).
-
-**Move 39 note.** `...c6` blocked the check and attacked the queen. `Qe5` and `Qxf5` both allow `Qxd2#` immediately, so I took the blocking soldier with check: `Qxc6+`. c6 is covered by the b7 soldier and the e7 horse, so this repeats the mistake AG caught earlier — but there is no move that both keeps the queen and stops mate, so the check is spent as a tempo rather than as a win.
-
-**Move 38 note.** `...Nb4` attacks the d3 queen. I checked the whole board for safety: only `Qb5+` gives check *and* leaves no Black capture available at all (every other candidate either hangs the queen or allows `Qxd2#`). The check forces a block or king move.
-
-**Move 37 note.** Black's plan was clearly `Qxd2#` (scripted check: with me to move, the null-move search shows `Qxd2#` as mate in one). I audited every legal queen/rook move for "does Black still have mate in 1 after it" and only ten survived: `Qg8+ Qd8+ Qf7+ Qd7+ Qxc6+ Qa5 Qxd3 Qg2 Rxe7+ Re2`. Chose `Qxd3`, which removes the d3 soldier, keeps the queen central, and buys a tempo.
-
-**Move 36 note.** `...Rb4` hits nothing directly (the b2 soldier), so I re-centralised to d5, where the queen is not attacked and cannot be taken by the b4 rook (it would be `Rxd5`? no — the rook on b4 cannot reach d5 in one move). Black's best remains `Qxd2+`/`Qxe1+`; nothing I can do about that.
-
-**Move 35 note.** `...Rd4` (Black has two rooks able to reach d4, so the move is `R8d4`) attacks the c3 queen. Taking it (`Qxd4`) is suicide — d4 is covered three times (f2 queen, g4 rook, c6 horse) — so the queen steps off to c5, keeping an eye on e7.
-
-**Move 34 note.** Rook traded for bishop, so material is now hopeless (Black: queen + rook + 2 soldiers for a soldier). `Qc3` is the only queen square that neither hangs to `Rxa4`/`Rxd3` nor allows an immediate mate; every move allows `Qxd2+`/`Qxe1+` anyway, so the aim is simply to last a few more moves.
-
-**Move 33 note.** `...Bg4+` was answered by `Rxg4` — the c4 rook takes the bishop, and it is *not* a check, so Black can recapture with `...Rxg4` from g8 or `...fxg4`. My reasoning: giving up a rook for the bishop is bad, but the alternatives were worse (`Kc1` walks into `Qxe1#`, `Nf3`/`Re2` lose the piece with check anyway). This is the last real decision point of a lost game.
-
-**Move 32 note.** `...Qxf2` won the f2 soldier without check. `Rc4` is the only real activity: rook to the fourth rank, off the d-file where the d8 rook lurks, and it does not offer any capture.
-
-**Move 31 note.** `...d3+` is a real check. `Qxd3` loses the queen to `Rxd3` (the d8 rook covers d3), and `Kf3`/`Ke3` walk into `Qxf2#`-type lines with 8-10 checks available. `Kd1` was chosen because it was the reply with the shortest follow-up list for Black.
-
-**Verdict on the position.** Material: Black has queen + bishop + 2 soldiers for a bishop. Objectively winning for Black; White's practical aim is only to not lose quickly. No engine depth advantage to claim — the sandbox has no Stockfish binary.
+- **Before every move: audit captures, not just legality.** A one-line script that lists every reply that takes an undefended or under-defended piece, and refuses to submit a move that loses material for nothing.
+- Use AG's letters to echo back the move, but keep the engine replay as the only writer of the table.
+- Defend the h-file and the f2/d2 complex earlier — both games were lost through the same weaknesses.
 
 ## 4. GAME 1 — ARCHIVE (AG wins, checkmate)
 
@@ -251,5 +236,6 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.5 | 2026-11-29 | Game 2 completed: AG wins by checkmate on move 41 (`Qxd2#`). Full 82-ply log validated against `python-chess`; post-mortem and Game 3 lessons added. |
 | v1.4 | 2026-11-29 | First Game 2 attempt abandoned at move 9 after the physical board desynchronised from the log (misplaced horse at move 6, then two photographs that did not match the logged position). Game 2 restarted from the standard position with the agent as White. New rule: the log is the single source of truth and the board is reset from it, never the reverse. |
 | v1.3 | 2026-11-29 | Correction logged: AG had physically placed the White horse on D2 instead of C3 while blocking the check, which invalidated the agent's `B C1xF4`. AG repaired the board from the move log; `C1xF4` was withdrawn and replaced by the true move order — `H D5xC3`, then `S B2xC3`. Board diagram and FEN now reflect the corrected position. |
