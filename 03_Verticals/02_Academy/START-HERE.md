@@ -21,6 +21,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Current PMO direction (D-465):** Use the [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] to reach the three primary views. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records approved moves; development planning remains deferred.
 
+**Current batch (D-470):** [[academy-communications-specification-batch-v0.1|Communications functional specifications]] drafted for review.
+
 **Latest approval (D-469):** [[academy-infrastructure-design-batch-v1.0|Infrastructure design requirements]] approved at stated scope; implementation choices remain open. [[academy-design-supersession-metadata-correction-proposal-v1.0|Earlier design version-history corrections]] have been applied.
 
 ## Founder: where do I go?
@@ -104,7 +106,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `03_Governance-and-Compliance` | 42 |
 | `04_Architecture` | 103 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 80 |
+| `06_Specifications` | 92 |
 | `07_Data-Model` | 10 |
 | `08_Contracts` | 9 |
 | `09_Engineering-and-Build` | 21 |
