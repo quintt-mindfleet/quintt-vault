@@ -33,14 +33,14 @@ tags: [academy, pmo, primary-view, living]
 | System and component specifications | Selected cohorts approved | 11 initial system specifications and 11 component specifications; [[academy-component-specification-authoring-plan-v1.0|working cohort plan]]. Coverage is not overall completeness. |
 | Data and contracts | Selected designs approved | Five logical dictionaries, four logical contract groups and [[academy-developer-design-shared-conventions-v1.0|ten detailed designs]]; open choices and checks remain. |
 | Programme and scripts | Founder-declared complete and locked inputs | [[academy-tutor-scripts-index-v0.1|Scripts index]]; no routine re-authoring. Audio production and release are separate. |
-| Remaining requirements | Assessment prepared; completeness not established | [[academy-requirements-authoring-inventory-assessment-v0.1|15 candidate areas]], including infrastructure and operations. [[academy-observability-operations-batch-v0.1|Twelve observability/operations drafts]] are ready for review; other authoring remains open. |
+| Remaining requirements | Assessment prepared; completeness not established | [[academy-requirements-authoring-inventory-assessment-v0.1|15 candidate areas]], including infrastructure and operations. [[academy-observability-operations-batch-v1.0|Twelve observability/operations documents]] approved at stated scope; [[academy-experience-interaction-batch-v0.1|12 interaction documents]] are drafts for review. Other authoring remains open. |
 | Development / live release | Not authorised / not passed | No approved execution register or sprint. Build, local setup, migration and production release each need separate authority. |
 
 **Do not use a total completion percentage:** there is no agreed complete deliverable denominator. No candidate tests or gates have been passed. The two historical pending items—[[academy-a11-authority-followup-batch-v0.1|#648 review]] and [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment amendment]]—remain separately pending.
 
 ## Immediate next work
 
-Review [[academy-observability-operations-batch-v0.1|the observability/operations batch]], then use the [[academy-pmo-documentation-master-index-v0.1|documentation index]] and [[academy-requirements-authoring-inventory-assessment-v0.1|authoring assessment]] to continue the remaining substantive requirements, starting with real gaps and necessary decisions, not new programme reviews. Confirm concrete scope with Founder before treating an assessment as a final technical choice. Review Academy observability as its own requirements, not a copy of Distributor OS. Record decisions and evidence in the [[academy-pmo-decisions-risks-open-items-v0.1|open-items view]].
+Review [[academy-experience-interaction-batch-v0.1|the product interaction batch]], then use the [[academy-pmo-documentation-master-index-v0.1|documentation index]] and [[academy-requirements-authoring-inventory-assessment-v0.1|authoring assessment]] to continue the remaining substantive requirements, starting with real gaps and necessary decisions, not new programme reviews. Confirm concrete scope with Founder before treating an assessment as a final technical choice. Review Academy observability as its own requirements, not a copy of Distributor OS. Record decisions and evidence in the [[academy-pmo-decisions-risks-open-items-v0.1|open-items view]].
 
 **Maintenance:** update this manual snapshot whenever underlying approvals or scope materially change; provide links and dated evidence. Founder owns decisions; day-to-day maintenance is performed by the authorised vault operator, not an invented app or agent. Previous dashboard and trackers remain linked in the [[academy-pmo-documentation-master-index-v0.1|index]] as transitional source records, not extra primary views.
 
@@ -50,3 +50,4 @@ Review [[academy-observability-operations-batch-v0.1|the observability/operation
 |---|---|---|
 | v0.1 | 2026-11-23 | Established primary PMO view following D-465; no build or release authority. |
 | v0.1 | 2026-11-23 | Recorded PMO approval and draft observability batch; remaining authoring continues (D-466). |
+| v0.1 | 2026-11-23 | Recorded observability approval and product-interaction drafts (D-467); remaining authoring continues. |
