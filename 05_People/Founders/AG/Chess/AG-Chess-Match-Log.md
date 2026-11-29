@@ -91,8 +91,8 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 6
-**Current position FEN:** `r1bqk1nr/ppp2ppp/2n1p3/b2pP3/3P4/2PB1N2/PP3PPP/RNBQK2R b KQkq - 2 6`
+**Status:** awaiting Black (AG) — move 7
+**Current position FEN:** `r1bqk1nr/ppp2pp1/2n1p3/b2pP2p/3P4/2PB1N2/PP3PPP/RNBQ1RK1 b kq - 1 7`
 
 ```
 8  r n b q k b n r     Black (AG) at top
@@ -115,7 +115,8 @@ The agent translates these into standard chess notation internally, because that
 | 3 | S E4–E5 | H B8–C6 |
 | 4 | H G1–F3 | B F8–B4 + |
 | 5 | S C2–C3 | B B4–A5 |
-| 6 | B F1–D3 | — |
+| 6 | B F1–D3 | S H7–H5 |
+| 7 | O–O (K G1, R F1) | — |
 
 **Rollback r1 (2026-11-29).** AG clarified that only move 1 had actually been played on the physical board: `1. S E2-E4 S E7-E6`. My reply had jumped ahead and also announced `S D2-D4`, `...S D7-D5`, `...S C7-C5` and `S C2-C3` — those were never played by AG and never moved on the physical board, so all of them are struck. The log is rolled back to the position after 1...S E7-E6 and replayed from there. This is the reverse of the usual procedure (board resets from the log); here the *log* was wrong because I wrote moves into it that AG had not made. Rule added: never append a speculative line to the move table — only moves AG has confirmed.
 
