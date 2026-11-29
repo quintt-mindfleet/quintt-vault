@@ -1,0 +1,44 @@
+---
+title: "Academy — Candidate Verification: Seats, Credits and Eligibility"
+type: vertical-kb
+status: locked
+version: v1.0
+supersedes: "[[academy-candidate-verification-entitlement-v0.1]]"
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]", "[[academy-test-and-readiness-gate-plan-v1.1]]", "[[academy-a11-selected-exception-review-batch-v1.0]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/05_Development-and-Gates/academy-candidate-verification-entitlement-v1.0.md"
+tags: [academy, verification, candidate-checks, authoring, locked]
+---
+
+# Academy — Candidate Verification: Seats, Credits and Eligibility
+
+> **Founder-approved selected planning (D-448); none of the cases below has been executed.** These selected examples translate approved source clauses to reviewable expectations, without choosing tooling or inventing operational test data. They are not exhaustive, implementation evidence, an amendment, a release gate pass or permission to build.
+
+## Sources and interpretation
+
+[[academy-organisation-programme-entitlement-detailed-specification-v1.3|Approved detailed specification]] provides the referenced OE requirements and its own candidate checks. The [[academy-test-and-readiness-gate-plan-v1.1|gate plan]] governs later evidence; the [[academy-a11-selected-exception-review-batch-v1.0|selected exception reviews]] provide additional boundaries. Approved current sources prevail if a shorthand below omits a qualification.
+
+## Selected cases — not run
+
+| Case | Source requirement / candidate check | Setup | Expected boundary | Evidence and remaining design |
+|---|---|---|---|---|
+| EN-01 | OE-04–05/T04–05 | One invitation selects both AG and FDE; it expires before acceptance. | Reserve one learner seat, not two; expiry releases reservation and a resend requires fresh checks. | Entitlements, reservation, expiry and independently verified result; exact timestamp and concurrency remain open. |
+| EN-02 | OE-08–10/T08–10 | FDE learner bundle is purchased before full AG completion. | Purchase is not AG completion; first two FDE lessons follow free rules and later FDE study requires verified full AG completion plus applicable entitlement. | Separate purchase, completion, entitlement and lesson facts; certificate may be pending. |
+| EN-03 | OE-10–11/T10–11 | Learner views preview, purchases, then starts paid programme in same account. | Preview and purchase alone do not start one-year paid validity; preserve eligible preview progress in the same account and version. | Distinct event facts; define paid-start event, timing and authorised version transition. |
+| EN-04 | OE-13/T13 | Formal removal at 20%, 50%, and just above 50% paid programme progress. | Respect inclusive boundaries: full credit at 20%, half at 50%, none above 50%. | Authorised per-programme progress and approved paid-content weights; weights and precision remain open. |
+| EN-05 | OE-14–16/T14–16 | Learner has two programme entitlements; AG is removed while FDE remains, then learner is temporarily suspended. | Assess AG credit separately while the seat and FDE entitlement remain; suspension does not automatically create credit or pause validity. | Distinct programme entitlements, formal removal and suspension; do not infer that FDE eligibility is waived. |
+| EN-06 | OE-17/19/T17/19 | Sponsorship ends after certificate earned; an experienced applicant seeks FDE FQP. | Earned certificate remains independently retainable; experienced FDE FQP follows its separate application and practical pre-check. | Separate learner, qualification and assignment facts; no automatic record transfer or faculty appointment. |
+
+## Before future execution
+
+Specify authorised actors, concrete prerequisites, realistic fixtures and current version; prefer synthetic data and separately authorise real data. For each run record expected and actual outcome, source/version, reviewer, defects, fixes and retest evidence under appropriate access and retention controls. A failed required safety check blocks the affected capability pending correction, retest and separate approval. Independent privacy, legal, security and human-capacity review remain separate; no system or provider was accessed here.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Drafted six selected source-anchored candidate cases; no execution. |
+| v1.0 | 2026-11-23 | Founder approved selected planning scope (D-448); cases remain unexecuted and further review and authority are separate. |

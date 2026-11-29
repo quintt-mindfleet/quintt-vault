@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 221; indexed master decisions D-001–447. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 222; indexed master decisions D-001–448. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -278,6 +278,10 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 #### [[academy-decision-trace-batch-424-443-v1.0|D-424-443 trace]]
 
 - **D-431** — Founder approved the provenance and resolution batch in PR #617 and the identity/corpus proposal in PR #618,…
+
+#### **No trace batch located** (not evidence of no other trace; check current records)
+
+- **D-448** — Founder approved the selected candidate verification authoring batch presented in PR #637 and directed further…
 
 
 <!-- DECISION-IDS:END -->

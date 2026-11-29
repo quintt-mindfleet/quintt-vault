@@ -79,7 +79,9 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Next exception review batch:** [[academy-a11-selected-exception-review-batch-v1.0|A11 selected exception review batch]] contains five approved selected failure and recovery reviews (D-447); no executed tests, final A11 closure or release. Prior AG assessment amendment remains separately pending.
 
-**Next candidate verification batch:** [[academy-candidate-verification-authoring-batch-v0.1|Candidate verification authoring batch]] drafts 30 selected source-anchored cases across five files; none has run and no readiness or release is implied. The earlier AG assessment amendment remains separately pending.
+**Next candidate verification batch:** [[academy-candidate-verification-authoring-batch-v1.0|Candidate verification authoring batch]] contains 30 approved selected source-anchored planning cases across five files (D-448); none has run and no readiness or release is implied. The earlier AG assessment amendment remains separately pending.
+
+**Next audio source batch:** [[academy-audio-source-manifest-batch-v0.1|Audio source manifest batch]] drafts five structural manifests for 77 approved lesson/FQP scripts and 48 cues; planned keys are not recordings and production remains separately authorised. The earlier AG assessment amendment remains separately pending.
 
 ## Operating rule
 
