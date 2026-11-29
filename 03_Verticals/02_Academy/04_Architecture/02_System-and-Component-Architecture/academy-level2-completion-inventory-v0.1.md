@@ -16,17 +16,17 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
 
-## Current batch — five substantive Level 2 architecture views
+## Five substantive Level 2 architecture views approved (D-481)
 
-Five existing Level 2 view files have been expanded from navigation into **draft architecture**, each setting out system/component responsibilities, governed handoffs, failure boundaries and unresolved decisions while linking the shared approved sources:
+Five existing Level 2 view files were expanded from navigation into substantive architecture and approved at stated scope (D-481), each setting out system/component responsibilities, governed handoffs, failure boundaries and unresolved decisions while linking the shared approved sources:
 
-1. [[academy-level2-view-operating-v0.1|Operating]] — governed learner and operating transitions.
-2. [[academy-level2-view-authorisation-v0.1|Authorisation]] — identity, source role/action decisions and enforcement.
-3. [[academy-level2-view-persona-v0.1|Persona Foundation]] — identity, charter, task, tool, model, denial and pause boundaries.
-4. [[academy-level2-view-learning-v0.1|Learning Experience]] — onboarding, lesson, practice, milestone, human assessment and continuity.
-5. [[academy-level2-view-programme-v0.1|Programme and Content]] — source, admission, delivery, media, correction and release.
+1. [[academy-level2-view-operating-v1.0|Operating]] — governed learner and operating transitions.
+2. [[academy-level2-view-authorisation-v1.0|Authorisation]] — identity, source role/action decisions and enforcement.
+3. [[academy-level2-view-persona-v1.0|Persona Foundation]] — identity, charter, task, tool, model, denial and pause boundaries.
+4. [[academy-level2-view-learning-v1.0|Learning Experience]] — onboarding, lesson, practice, milestone, human assessment and continuity.
+5. [[academy-level2-view-programme-v1.0|Programme and Content]] — source, admission, delivery, media, correction and release.
 
-These are five **existing draft view files substantively authored in place**, not five new systems or approved source copies. The remaining two views, Assessment and Tutor, are still navigation-oriented and need equivalent substantive authoring. The previously reviewed five component documents are approved at stated scope (D-480). Full clause-level nine-foundation coverage and authorisation role-cell semantic equivalence are still open; view authoring does not prove implementation or test execution.
+These are five **approved existing views**, not five new systems or copies of source files. The remaining [[academy-level2-view-assessment-v0.1|Assessment]] and [[academy-level2-view-tutor-v0.1|Tutor]] views are now substantive drafts in progress; they are not yet a complete minimum-five review batch. Further genuine gaps still need investigation before assembling that batch. The previously reviewed five component documents are approved at stated scope (D-480). Full clause-level nine-foundation coverage and authorisation role-cell semantic equivalence are still open; view authoring does not prove implementation or test execution.
 
 ## Five Level 2 boundary documents approved (D-480)
 
@@ -123,7 +123,7 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 | [[academy-system-and-component-architecture-v1.1|Integrated system/component architecture]] | 1 | Locked; Level 2 logical register, 11 systems and 26 components. |
 | Eleven individual logical system architecture documents, listed below | 11 | Locked; moved byte-for-byte to the corresponding Level 2 system folders; content and approval unchanged. |
 | Eleven system specifications and eleven grouped component specifications, linked from the [[academy-level2-navigation-index-v0.1|Level 2 navigation]] | 22 | Locked at stated scope; supporting Level 3 specifications, not 22 additional Level 2 architectures. |
-| Seven architecture views, eleven system indexes, eleven component indexes and one main index | 30 | Draft; five views now include substantive architecture for review, two remain navigation-oriented. Indexes provide navigation; no new approval is implied. |
+| Seven architecture views, eleven system indexes, eleven component indexes and one main index | 30 | Five views approved at stated scope (D-481); Assessment and Tutor views are substantive drafts in progress. Indexes remain draft navigation. |
 
 | System | Approved logical system architecture | Level 2 component route |
 |---|---|---|
@@ -180,3 +180,4 @@ Previously locked sources were not rewritten. Eleven newly approved Level 2 draf
 | v0.1 | 2026-11-23 | Recorded D-478 approval and five source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Recorded D-479 approval and five new source-derived Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-480 approval and substantive authoring in five existing Level 2 architecture views. |
+| v0.1 | 2026-11-23 | Recorded D-481 view approvals and progress on the two remaining views; the next minimum-five batch remains incomplete. |

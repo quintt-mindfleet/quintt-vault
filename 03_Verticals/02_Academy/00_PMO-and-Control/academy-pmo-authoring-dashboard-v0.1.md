@@ -82,7 +82,7 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **Level 2 approval (D-480):** [[academy-level2-completion-inventory-v0.1|Five Level 2 boundary documents]] are approved at stated scope. Full foundation coverage and role-cell semantic verification remain open.
 
-**Current Level 2 batch (D-480):** Five existing Level 2 views now contain substantive draft architecture for Founder review; Assessment and Tutor views remain navigation-oriented. [[academy-level2-completion-inventory-v0.1|See the batch and outstanding coverage]].
+**Level 2 views (D-481):** Five substantive views are approved at stated scope; Assessment and Tutor have been substantively drafted as work in progress. A further minimum-five review batch and full foundation coverage remain open. [[academy-level2-completion-inventory-v0.1|See the batch and outstanding coverage]].
 
 ## Changelog
 
@@ -115,3 +115,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Recorded D-478 and five new Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Recorded D-479 approval and five new Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-480 approval and substantive authoring in five Level 2 architecture views. |
+| v0.1 | 2026-11-23 | Recorded D-481 view approvals and progress on the two remaining views; the next minimum-five batch remains incomplete. |

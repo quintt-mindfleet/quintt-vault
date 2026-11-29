@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # Tutor — Level 2 view
 
-This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
+This **draft Level 2 architecture view** synthesises source-linked responsibilities. It remains pending Founder review; the grouped trace is not exhaustive reconciliation or evidence of implementation.
 
 **Level 2 architecture:** [[academy-l2-tutor-teaching-and-context-v1.0]] supplements the existing system architecture.
 
@@ -33,6 +33,22 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 **Approved Level 2 architecture (D-479):** [[academy-l2-learning-continuity-and-media-recovery-v1.0]].
 
 **Approved Level 2 architecture (D-480):** [[academy-l2-content-release-dependency-and-withdrawal-v1.0]], [[academy-l2-sensitive-support-access-and-review-v1.0]].
+
+## Level 2 Tutor architecture — draft for review
+
+The [[academy-tutor-architecture-v1.2|Tutor Foundation]], [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus Boundary]] and [[academy-lesson-experience-and-content-blueprint-v1.1|Lesson Blueprint]] remain authoritative. This view brings their logical responsibilities together; it is not a new service, model selection or implementation.
+
+| Stage | Logical handoff | Boundary and response |
+|---|---|---|
+| Begin | SYS-01 verifies actor and current context; SYS-04 establishes programme entitlement; SYS-06 provides Lumi for an authorised learning purpose. | First two AG/FDE lessons are free in written and prepared English audio after email verification, without teaching Tutor. Paid Tutor access is entitlement-dependent; FDE study beyond preview requires verified full AG completion, certificate may be pending. Disclose that Lumi is AI. |
+| Ground the response | SYS-05 supplies the approved lesson/version and SYS-06 retrieves only material authorised for the purpose and actor. | Approved teaching content is primary; permitted general knowledge may support it but does not rewrite curriculum. Protect assessment keys and private faculty material. Signal uncertainty and refer possible errors for human review, not silent correction. |
+| Teach | SYS-06 selects appropriate behaviour from the seven families and 16 styles, subject to learner preferences and context. | Learners may ask to change approach; do not impersonate a human or override instructions and safeguards. Style selection is not proof of competence, consent or permission. [[academy-l2-tutor-style-selection-and-safeguards-v1.0|Style safeguards]] gives the approved detail. |
+| Remember and record | SYS-06 distinguishes revisable relevant learning preferences from conversations, progress, reviewed-session evidence and formal assessment records; SYS-09 records appropriate decisions and actions. | Do not automatically store whole chats, sensitive circumstances or share memory between personas. The learner can inspect, correct or remove applicable saved context and stop optional personalisation; assessment and audit records have separate purposes and rules. |
+| Milestone or assessment | SYS-06 conducts designated learning sessions and passes relevant responses, observations and uncertainty to SYS-07 for assigned faculty review. | Tell the learner beforehand; only specifically designated sessions meeting formal notice, standards, evidence, assigned assessor and feedback conditions can count formally. AI never independently decides certification. Underlying authorised evidence remains available for human review. |
+| Handoff or act | SYS-08 routes support and persona denials; SYS-01 and the target independently check each requested read, advice, handoff or action. | Denied persona requests remain denied and go via Nex/Masterpod to Founder. A request-specific decision is followed by fresh privacy, consent, organisation, context and execution checks. Handoff transfers no authority. |
+| Continuity | SYS-05 may offer authorised written reading when Tutor or audio is unavailable; SYS-08 explains support options. SYS-09 coordinates controlled pause and recovery. | If required permission or trace fails, block the affected interaction absent an approved safe alternative. Do not claim saved progress if not confirmed; recheck permissions on recovery and obtain Founder approval to restart after a kill switch. |
+
+**Open:** minimal risk-focused test cases and acceptance criteria, session schedules and reviewer capacity, privacy/retention, provider and processing location verification, support limits, and production model/fallback selection. Unlimited Tutor is planned for entitled learners; cost aggregation must not require full chats, and no extra fee or cap has been selected. No model, audio, tests, infrastructure or release is authorised by this view. See [[academy-l2-tutor-teaching-and-context-v1.0|teaching and context]], [[academy-l2-learner-memory-and-record-boundaries-v1.0|memory boundaries]] and [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0|model boundary]].
 
 ## Foundational inputs and draft traces
 
@@ -90,3 +106,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked tool/model Level 2 drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Expanded navigation into a substantive source-linked Level 2 architecture draft. |

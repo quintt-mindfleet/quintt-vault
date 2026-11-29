@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # Assessment and Certification — Level 2 view
 
-This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
+This **draft Level 2 architecture view** synthesises source-linked responsibilities. It remains pending Founder review; the grouped trace is not exhaustive reconciliation or evidence of implementation.
 
 **Related Level 2 architecture documents:** [[academy-l2-formal-assessment-and-certification-v1.0]], [[academy-l2-faculty-qualification-and-assignment-v1.0]].
 
@@ -29,6 +29,21 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 **Approved Level 2 architecture (D-479):** [[academy-l2-ag-completion-and-fde-study-gates-v1.0]], [[academy-l2-assessment-fairness-and-review-handoffs-v1.0]].
 
 **Approved Level 2 architecture (D-480):** [[academy-l2-content-release-dependency-and-withdrawal-v1.0]].
+
+## Level 2 assessment and certification architecture — draft for review
+
+The [[academy-assessment-and-certification-architecture-v1.2|Assessment Foundation]] governs this view; [[academy-l2-formal-assessment-and-certification-v1.0|formal assessment]] and [[academy-l2-assessment-fairness-and-review-handoffs-v1.0|fairness and review handoffs]] provide shared detail. This is a logical synthesis, not an assessment bank or operating service.
+
+| Transition | Logical responsibility and handoff | Protection or unresolved boundary |
+|---|---|---|
+| Define and disclose | SYS-04 and SYS-07 relate approved programme capabilities, evidence and standards; SYS-05 delivers notices and learning material. | Tell learners before evidence counts, including the formal purpose, recording where applicable, standards, permitted help and human role. Practice is not formal by default. |
+| Reviewed learning session | SYS-06 conducts the designated session; SYS-07 routes relevant responses, AI observations and uncertainty to assigned faculty for review. | The faculty member can inspect underlying evidence and challenge the brief. It counts formally only with advance notice, defined evidence and standards, an assigned approved assessor and a feedback/challenge route. Ordinary private tutoring is not automatically shared. |
+| Submit formal evidence | SYS-07 receives programme-defined work, checks the applicable submission and assignment context and protects evidence; SYS-01 independently authorises access. | A pre-expiry submission may be assessed later without granting ongoing general access. Interruption is not automatic failure. Sponsor reporting does not by default expose answers, private chats or faculty notes. |
+| Independent decision | Quintuple approves and assigns the human assessor, who considers relevant evidence and applies the programme standard; AI observations are advisory. | Manage conflicts and provide feedback and an appropriate challenge/reassessment route. Misconduct requires human review. FDE requires evidence of at least one relevant actual run or test, not necessarily a live demo; 0–4 technical audit ratings are not an automatic pass. AG requires its approved project and Professional Review standard. Both initial Professional Reviews are asynchronous recorded AI conversations, followed by independent human assessment. |
+| Completion and certificate | SYS-07 records the accountable decision and separately authorised certificate action; SYS-04 uses verified full AG completion for applicable FDE access even if certificate issuance is pending. | Neither purchase, content progress, a single run, AI score nor a certificate request itself proves completion. A departing sponsored learner retains an independently retainable earned certificate through a separately defined process. |
+| Challenge, correction and retention | SYS-08 routes permitted support; SYS-07 retains relevant evidence and decision history under the applicable approved process; SYS-09 traces actions with minimum necessary detail. | Record access, corrections and lawful disposal remain subject to privacy, legal and retention review. Do not erase a decision trail or promise indefinite retention. |
+
+**Failure boundary:** If identity, permission or required trace cannot be established, block the affected evidence access or decision; do not bypass controls during an outage. Recovery rechecks assignment and scope. Exact review windows, appeals, certificate authority, retention, capacity and operational procedures remain open. No assessment, review, test or issuance is claimed. See [[academy-l2-assessment-evidence-rights-and-certificate-review-v1.0|evidence and certificate review]] and [[academy-l2-faculty-qualification-and-assignment-v1.0|faculty qualification and assignment]].
 
 ## Foundational inputs and draft traces
 
@@ -73,3 +88,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Expanded navigation into a substantive source-linked Level 2 architecture draft. |
