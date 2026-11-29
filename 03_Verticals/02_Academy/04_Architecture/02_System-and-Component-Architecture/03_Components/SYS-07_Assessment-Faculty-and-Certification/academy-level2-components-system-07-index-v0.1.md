@@ -29,6 +29,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 - [[academy-l2-formal-assessment-and-certification-v1.0|Formal assessment and certification]] — approved at stated scope (D-473)
 - [[academy-l2-faculty-qualification-and-assignment-v1.0|Faculty qualification and assignment]] — approved at stated scope (D-473)
 
+**Authorisation action-architecture draft:** [[academy-l2-teaching-assessment-and-entitlement-authorisation-v0.1|Teaching, assessment and entitlement authorisation]] — pending Founder review.
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -72,3 +74,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |
+| v0.1 | 2026-11-23 | Linked new Level 2 action-architecture draft. |

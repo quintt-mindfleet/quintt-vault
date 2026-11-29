@@ -50,6 +50,8 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Current Level 2 batch (D-473):** Founder approved the preceding eleven architecture documents at stated scope. [[academy-level2-completion-inventory-v0.1|Five further Level 2 drafts]] await review; exhaustive foundation coverage and authorisation role-cell reconciliation remain open.
 
+**Authorisation architecture:** [[academy-level2-completion-inventory-v0.1|Three additional action-level Level 2 drafts]] map the approved matrix actions to logical boundaries. Five earlier drafts also remain pending Founder approval; detailed role-cell semantic equivalence remains open.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -73,3 +75,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Linked first two substantive Level 2 architecture drafts; full foundation reconciliation remains open. |
 | v0.1 | 2026-11-23 | Recorded second Level 2 architecture drafting batch and open verification. |
 | v0.1 | 2026-11-23 | Recorded D-473 approval and next five Level 2 drafts. |
+| v0.1 | 2026-11-23 | Added action-level authorisation architecture batch; earlier drafts remain pending. |

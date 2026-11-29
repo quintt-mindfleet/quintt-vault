@@ -24,7 +24,9 @@ This is an index of existing source documents, not a new approved architecture o
 
 **Substantive Level 2 authoring:** [[academy-level2-completion-inventory-v0.1|Eleven approved documents]] add component and cross-system detail from the foundations. The Founder approved these at stated scope (D-473); the nine-source completeness check remains open.
 
-**Next authoring batch:** [[academy-level2-completion-inventory-v0.1|Five Level 2 architecture drafts]] are ready for Founder review; the preceding eleven are approved at stated scope (D-473).
+**Previous authoring batch:** [[academy-level2-completion-inventory-v0.1|Five Level 2 architecture drafts]] remain ready for Founder review; the preceding eleven are approved at stated scope (D-473).
+
+**Authorisation architecture:** [[academy-level2-completion-inventory-v0.1|Three additional action-level drafts]] map the source matrices to logical enforcement boundaries; the source retains authority for exact role cells.
 
 ## Seven architecture views
 
@@ -54,13 +56,13 @@ This is an index of existing source documents, not a new approved architecture o
 | SYS-10 Payments and Communications | CMP-22, CMP-23 | [[academy-level2-system-10-index-v0.1|system]] / [[academy-level2-components-system-10-index-v0.1|components]] | [[academy-sys-10-payments-communications-architecture-v1.0|system design]] / [[academy-sys-10-payments-communications-specification-v1.0|specification]] |
 | SYS-11 Infrastructure and Operations | CMP-24, CMP-25 | [[academy-level2-system-11-index-v0.1|system]] / [[academy-level2-components-system-11-index-v0.1|components]] | [[academy-sys-11-infrastructure-operations-architecture-v1.0|system design]] / [[academy-sys-11-infrastructure-operations-specification-v1.0|specification]] |
 
-**Components:** the approved Level 2 component architecture is defined in the shared integrated map, which covers all 26 logical responsibilities. Component folders now also contain eleven source-derived approved architecture documents and five further drafts; they supplement, not replace, approved sources. Eleven grouped component specifications remain in the specifications folder and may span more than one system; their links are in the component routes. Do not duplicate or reclassify them as individually approved architecture files.
+**Components:** the approved Level 2 component architecture is defined in the shared integrated map, which covers all 26 logical responsibilities. Component folders now also contain eleven source-derived approved architecture documents and eight further drafts; they supplement, not replace, approved sources. Eleven grouped component specifications remain in the specifications folder and may span more than one system; their links are in the component routes. Do not duplicate or reclassify them as individually approved architecture files.
 
 [[academy-level2-system-architecture-relocation-manifest-v0.1|Relocation manifest]] records the actual system-file moves.
 
 ## What is and is not complete
 
-The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing logical system architecture files have been moved byte-for-byte to the Level 2 system folders; grouped component specs remain in their existing Level 3 location. No locked source was redrafted; eleven Level 2 details are approved at stated scope (D-473), and five further details remain draft. The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
+The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing logical system architecture files have been moved byte-for-byte to the Level 2 system folders; grouped component specs remain in their existing Level 3 location. No locked source was redrafted; eleven Level 2 details are approved at stated scope (D-473), and eight further details remain draft. The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
 
 **Not proven complete:** the earlier trace is not clause-by-clause and does not establish whether the existing 11/26 are sufficient. In particular, authorisation/tenant action-level mapping, privileged controls, consent and retention, persona lifecycle, publishing, notices and recovery need further validation. Source-derived gaps are being drafted within the existing system/component boundaries under the Founder’s direction. Material conflicts and changes to locked sources require controlled Founder decisions.
 
@@ -78,3 +80,4 @@ No Level 4 reorganisation, source-content edit, database, application, environme
 | v0.1 | 2026-11-23 | Added source placement and component-responsibility count. |
 | v0.1 | 2026-11-23 | Updated component routes for eleven new source-derived architecture drafts. |
 | v0.1 | 2026-11-23 | Recorded D-473 approval and linked next five architecture drafts. |
+| v0.1 | 2026-11-23 | Linked three additional action-level architecture drafts. |
