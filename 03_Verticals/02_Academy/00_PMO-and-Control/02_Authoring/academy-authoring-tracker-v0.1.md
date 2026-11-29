@@ -46,8 +46,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 - [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.1|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
-- [[academy-logical-data-lifecycle-specification-v1.1|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v1.1|PostgreSQL and Boundary Enforcement]] — initial designs approved; no schema, SQL or live policy.
-- [[academy-cross-system-service-contracts-v1.1|Cross-System Service Contracts]] and [[academy-test-and-readiness-gate-plan-v1.0|Test and Readiness Gate Plan]] — initial logical contracts and gate structure approved; no tests run or gates passed.
+- [[academy-logical-data-lifecycle-specification-v1.2|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v1.2|PostgreSQL and Boundary Enforcement]] — initial designs approved; no schema, SQL or live policy.
+- [[academy-cross-system-service-contracts-v1.2|Cross-System Service Contracts]] and [[academy-test-and-readiness-gate-plan-v1.1|Test and Readiness Gate Plan]] — initial logical contracts and gate structure approved; no tests run or gates passed.
 - [[academy-decision-trace-batch-001-040-v1.0|Decision Trace D-001–040]] and [[academy-programme-entry-assessment-gaps-specification-v1.0|Programme Entry and Assessment Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-041-080-v1.0|Decision Trace D-041–080]] and [[academy-onboarding-governance-gap-requirements-v1.0|Onboarding and Governance Gap Requirements]] — initial batch approved; controlled integration remains.
 - [[academy-decision-trace-batch-081-120-v1.0|Decision Trace D-081–120]] and [[academy-identity-learning-session-gap-requirements-v1.0|Identity and Learning Session Gap Requirements]] — initial batch approved; controlled integration remains.
@@ -104,7 +104,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 **A11 closeout:** [[academy-a11-closure-work-plan-v0.1|Closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] are drafted. All 26 have selected detailed-spec references; full source validation, authority resolution and closure remain open. This is not build readiness.
 
 
-**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|A12 registry]] are approved at initial scope (D-433); A11 current-source trace and controlled consistency corrections continue in parallel.
+**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.2|A12 registry]] are approved at initial scope (D-433); A11 current-source trace and controlled consistency corrections continue in parallel.
 
 
 
@@ -119,7 +119,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **A11 authoring batch:** [[academy-a11-fresh-source-exception-review-batch-v1.0|A11 fresh-source exception review batch]] contains five approved selected traces; its six corrections were applied under D-441. Prior AG assessment proposal remains separately pending. D-440 calls for larger related authoring batches, not automatic approval.
 
-**Next A12 batch:** [[academy-a12-fresh-data-enforcement-review-batch-v0.1|A12 fresh data and enforcement batch]] is draft: four selected current-source reviews and a separate 17-item controlled correction proposal. Existing locked targets remain unchanged pending approval.
+**Next A12 batch:** [[academy-a12-fresh-data-enforcement-review-batch-v1.0|A12 fresh data and enforcement batch]] was approved at selected scope and 17 corrections applied to five controlled next versions (D-442); wider trace remains open.
+
+**Next programme batch:** [[academy-programme-source-authoring-batch-v0.1|Programme source authoring batch]] contains five draft source maps, a crosswalk, audio checklist and authoring backlog. The AG assessment amendment remains separately pending.
 
 ## Changelog
 

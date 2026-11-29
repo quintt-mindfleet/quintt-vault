@@ -26,8 +26,9 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
-| Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review the next A12 batch | [[academy-a12-fresh-data-enforcement-review-batch-v0.1|A12 fresh data and enforcement batch]] | Four selected traces and one separate exact correction proposal; draft. |
+| Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.2|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
+| Review the programme source batch | [[academy-programme-source-authoring-batch-v0.1|Programme source authoring batch]] | Five AG, FDE, FQP, audio and planning artifacts; draft. |
+| Review the next A12 batch | [[academy-a12-fresh-data-enforcement-review-batch-v1.0|A12 fresh data and enforcement batch]] | Four selected traces approved; 17 corrections applied to five next versions (D-442). |
 | Review the next A11 batch | [[academy-a11-fresh-source-exception-review-batch-v1.0|A11 fresh-source exception review batch]] | Five selected traces approved; six exact corrections applied to three next versions (D-441). |
 | Review AG assessment updates | [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment controlled proposal]] | Three source-backed additions/checks and one legacy-reference correction; draft for approval. |
 | Review AG/FDE assessment source trace | [[academy-ag-fde-formal-assessment-current-source-trace-v1.0|AG/FDE formal assessment trace]] | Selected programme-to-specification trace approved (D-439); details and independent checks remain open. |
@@ -36,7 +37,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | Review recent contract authoring | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | Approved additions are applied to three logical designs; candidate checks remain unexecuted. |
 | Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.1|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
 | Find an approved decision | [[academy-decision-topic-map-v0.1|Browse by subject]]; [[academy-pmo-master-index-v0.1|PMO master index]] | Subject matches are provisional. Master index is authoritative; [[academy-pmo-decision-register-v0.1|decision register]] mirrors it and trace batches are supporting evidence. |
-| Check build or release | [[academy-development-tracker-v0.1|Development tracker]] and [[academy-test-and-readiness-gate-plan-v1.0|Readiness gate plan]] | Development is paused; initial gate plan is approved but no gate is recorded as passed. Release needs separate approval. |
+| Check build or release | [[academy-development-tracker-v0.1|Development tracker]] and [[academy-test-and-readiness-gate-plan-v1.1|Readiness gate plan]] | Development is paused; initial gate plan is approved but no gate is recorded as passed. Release needs separate approval. |
 | Find programme or audio work | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway proposal]]; [[academy-fqp-qualification-source-clause-review-v0.1|FQP review]]; [[academy-tutor-scripts-index-v0.1|Tutor scripts index]]; [[academy-audio-filename-dictionary-v0.3|Audio filename dictionary]] | FQP amendment approved/applied; source review remains draft. Scripts and audio have separate authoring, QC and release requirements. |
 | Understand the personas | [[academy-nex-persona-charter-v1.0|Nex charter]], [[academy-persona-foundation-architecture-v1.0|Persona foundation]], [[academy-persona-workforce-coordination-detailed-specification-v1.1|approved coordination]] | Approved initial boundaries and coordination; charters do not create live access. |
 
@@ -55,8 +56,8 @@ The existing numbered folders are a **location map, not a claim that all content
 | `04_Architecture` | [[academy-system-and-component-architecture-v1.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
 | `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
 | `06_Specifications` | Current detailed specifications, logical data and service/tool contracts, and controlled amendment proposals. |
-| `07_Data-Model` | Reserved data-model location; see [[academy-logical-data-lifecycle-specification-v1.1|current logical data lifecycle specification]] in `06_Specifications`. No schema is approved here. |
-| `08_Contracts` | Reserved contract location; see [[academy-cross-system-service-contracts-v1.1|current logical service contracts]] and [[academy-persona-tool-contract-batch-v1.0|tool contracts]] in `06_Specifications`. |
+| `07_Data-Model` | Reserved data-model location; see [[academy-logical-data-lifecycle-specification-v1.2|current logical data lifecycle specification]] in `06_Specifications`. No schema is approved here. |
+| `08_Contracts` | Reserved contract location; see [[academy-cross-system-service-contracts-v1.2|current logical service contracts]] and [[academy-persona-tool-contract-batch-v1.0|tool contracts]] in `06_Specifications`. |
 | `09_Engineering-and-Build` | Reserved engineering/build material; no build authority follows from the folder. |
 | `10_Operations-and-Release` | Reserved operations/release material; gates and authorisations are separate. |
 | `11_Commercial` | Commercial work; unresolved terms are not selected by this navigation page. |
@@ -73,7 +74,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 65 |
+| `00_PMO-and-Control` | 71 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |

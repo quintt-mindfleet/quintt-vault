@@ -52,17 +52,17 @@ tags: [academy, pmo, executive-dashboard, living]
 | Initial Academy persona charters approved | 4 initial charters approved / 4 first-release personas | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | Lumi, Orbi, Pris and Nex; initial charter approval only, not live access, detailed tools or release. |
 | Specifications / data / contracts | Accepted deliverables / agreed complete specification inventory | **N/A** | — | ⚪ | Eleven initial system-level specifications are approved; [[academy-identity-account-access-detailed-specification-v1.8|initial identity details]] approved and [[academy-organisation-programme-entitlement-detailed-specification-v1.3|organisation/entitlement]] and [[academy-content-learning-delivery-detailed-specification-v1.3|content/delivery]] initial details approved; teaching, assessment and support/safety initial details approved; payment and infrastructure initial details and conceptual data/interface boundaries approved; persona coordination remains draft. Complete detailed inventory and denominator are not yet agreed. |
 | Initial approved gap integration | Reviewed IDs in fixed 75-ID inventory; applied or crosswalked | **75 completed / 0 pending** | — | 🟠 | [[academy-gap-integration-progress-count-v0.1|Scoped count]]: 72 addressed through approved additions, 3 crosswalked to existing coverage; source-level audit and other work remain. Not overall authoring completeness or executed tests. |
-| Development readiness | Passed approved readiness gates / required gates | **N/A** | — | 🔴 | Development not authorised; [[academy-test-and-readiness-gate-plan-v1.0|initial gate structure]] is approved, but no gate has passed. |
+| Development readiness | Passed approved readiness gates / required gates | **N/A** | — | 🔴 | Development not authorised; [[academy-test-and-readiness-gate-plan-v1.1|initial gate structure]] is approved, but no gate has passed. |
 | Sprint delivery | Accepted committed stories / committed stories | **N/A** | — | ⚪ | No sprint or committed stories; empty backlog is not completion. |
 | Release readiness | Passed applicable release gates / agreed applicable gates | **N/A** | — | 🔴 | No release approval or full gate baseline. |
 | Budget / credits | Verified actual and forecast vs approved budget | **N/A** | — | ⚪ | User-supplied AWS credit snapshot is historical/estimated, not a current full budget or cost forecast. |
 | Risks / issues | Rated open risks and resolved issues / assessed scope | **N/A** | — | ⚪ | [[academy-pmo-risk-issue-dependency-register-v0.1|Initial register]]; completeness and severity unassessed. |
 
-**Gate-plan historical wording:** the locked gate plan predates D-425 and says A11 remains in review. A11 initial logical approval is now recorded; G-A remains **not passed** because source trace, persona coordination and other required coverage remain incomplete. The locked plan is not silently amended.
+**Gate plan:** v1.1 corrects the earlier locked plan’s stale A11/persona status and legacy-only prerequisites (D-442). G-A remains **not passed** because wider current-source trace and required coverage remain incomplete.
 
 **Recent authoring approval:** [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]] applied in Assessment v1.8, and [[academy-persona-workforce-coordination-detailed-specification-v1.1|initial persona coordination specification]] approved (D-427). Candidate checks are unexecuted; neither changes readiness or authorises development.
 
-**Historical wording:** locked A11 v1.0 and the initial gate plan predate D-427 and refer to persona coordination as a draft; Persona Coordination v1.0 is now initially approved. The earlier locked sources remain unchanged and this does not pass any gate.
+**Historical wording:** locked A11 v1.0 and Gate Plan v1.0 predate D-427 and refer to persona coordination as a draft; Persona Coordination v1.1 is now current. Archived prior sources remain unchanged and no gate is thereby passed.
 
 **Recent contract approval:** [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] applied 15 logical additions to service, data and enforcement v1.1 (D-429); its 15 candidate checks remain unexecuted.
 
@@ -73,7 +73,7 @@ tags: [academy, pmo, executive-dashboard, living]
 **A11 closeout:** [[academy-a11-closure-work-plan-v0.1|Closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] are drafted. All 26 have selected detailed-spec references; full source validation, authority resolution and closure remain open. This is not build readiness.
 
 
-**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|A12 registry]] are approved at initial scope (D-433); A11 current-source trace and controlled consistency corrections continue in parallel.
+**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.2|A12 registry]] are approved at initial scope (D-433); A11 current-source trace and controlled consistency corrections continue in parallel.
 
 
 
@@ -88,7 +88,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **A11 authoring batch:** [[academy-a11-fresh-source-exception-review-batch-v1.0|A11 fresh-source exception review batch]] contains five approved selected traces; its six corrections were applied under D-441. Prior AG assessment proposal remains separately pending. D-440 calls for larger related authoring batches, not automatic approval.
 
-**Next A12 batch:** [[academy-a12-fresh-data-enforcement-review-batch-v0.1|A12 fresh data and enforcement batch]] is draft: four selected current-source reviews and a separate 17-item controlled correction proposal. Existing locked targets remain unchanged pending approval.
+**Next A12 batch:** [[academy-a12-fresh-data-enforcement-review-batch-v1.0|A12 fresh data and enforcement batch]] was approved at selected scope and 17 corrections applied to five controlled next versions (D-442); wider trace remains open.
+
+**Next programme batch:** [[academy-programme-source-authoring-batch-v0.1|Programme source authoring batch]] contains five draft source maps, a crosswalk, audio checklist and authoring backlog. The AG assessment amendment remains separately pending.
 
 ## Decisions, risks and controls
 
