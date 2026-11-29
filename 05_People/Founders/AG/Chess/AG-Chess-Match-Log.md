@@ -100,7 +100,7 @@ The agent translates these into standard chess notation internally, because that
 6  . . n . . . . .     c6 Black horse
 5  . . . . . p . .     f5 Black soldier
 4  . . . . . . r .     g4 Black rook
-3  . . Q p . . . .     c3 White queen, d3 Black soldier
+3  . . . Q . . . .     d3 White queen (took the Black soldier)
 2  . r . N . q . .     b2 Black rook, d2 White horse, f2 Black queen
 1  . . . K R . . .     e1 White rook, d1 White king
    a b c d e f g h
