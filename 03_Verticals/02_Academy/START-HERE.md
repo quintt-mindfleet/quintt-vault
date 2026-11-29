@@ -21,6 +21,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Current PMO direction (D-465):** Use the [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] to reach the three primary views. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records approved moves; development planning remains deferred.
 
+**Current authoring batch (D-466):** [[academy-observability-operations-batch-v0.1|Academy observability and operations drafts]]; remaining requirements authoring continues.
+
 ## Founder: where do I go?
 
 | If you want to… | Open | What it tells you |
@@ -67,7 +69,7 @@ For present status, use the linked records rather than treating this page as a l
 
 ## Academy folder map
 
-The existing numbered folders are a **location map, not a claim that all content is complete or already in its final place**. For example, current logical data and contract documents are in `06_Specifications`, even though `07_Data-Model` and `08_Contracts` exist. Check the source links, not the folder name alone. Empty placeholder directories are not completed work.
+The existing numbered folders are a **location map, not a claim that all content is complete or already in its final place**. Foundational data and service boundary specifications are in `06_Specifications`; detailed designs are in `07_Data-Model` and `08_Contracts`. Check the source links, not the folder name alone. Empty placeholder directories are not completed work.
 
 | Folder | Intended use / where to start |
 |---|---|
@@ -78,10 +80,10 @@ The existing numbered folders are a **location map, not a claim that all content
 | `04_Architecture` | [[academy-system-and-component-architecture-v1.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
 | `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
 | `06_Specifications` | Current detailed specifications, logical data and service/tool contracts, and controlled amendment proposals. |
-| `07_Data-Model` | Reserved data-model location; see [[academy-logical-data-lifecycle-specification-v1.2|current logical data lifecycle specification]] in `06_Specifications`. No schema is approved here. |
-| `08_Contracts` | Reserved contract location; see [[academy-cross-system-service-contracts-v1.2|current logical service contracts]] and [[academy-persona-tool-contract-batch-v1.0|tool contracts]] in `06_Specifications`. |
+| `07_Data-Model` | Five approved logical dictionaries and five detailed data designs; [[academy-developer-design-shared-conventions-v1.0|design index]] links them. Physical implementation and open choices remain separate. |
+| `08_Contracts` | Approved logical and detailed operation-contract groups; [[academy-developer-design-shared-conventions-v1.0|design index]] links the current cohort. Protocol and implementation remain open. |
 | `09_Engineering-and-Build` | Reserved engineering/build material; no build authority follows from the folder. |
-| `10_Operations-and-Release` | Reserved operations/release material; gates and authorisations are separate. |
+| `10_Operations-and-Release` | [[academy-observability-operations-batch-v0.1|Draft observability and operations requirements]]; gates and authorisations remain separate. |
 | `11_Commercial` | Commercial work; unresolved terms are not selected by this navigation page. |
 | `12_Programmes` | AG, FDE and their faculty qualification programme sources; respect access restrictions and version status. |
 | `13_Tutor-Scripts` | Scripts, approved audio naming and related delivery authoring. |
@@ -106,7 +108,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `07_Data-Model` | 10 |
 | `08_Contracts` | 9 |
 | `09_Engineering-and-Build` | 21 |
-| `10_Operations-and-Release` | 0 |
+| `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 406 |
 | `13_Tutor-Scripts` | 98 |
