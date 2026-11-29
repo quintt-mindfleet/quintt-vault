@@ -7,7 +7,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-executive-pmo-dashboard-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-system-and-component-architecture-v1.1]]", "[[academy-nex-persona-charter-v1.0]]"]
+related: ["[[academy-pmo-authoring-dashboard-v0.1]]", "[[academy-pmo-documentation-master-index-v0.1]]", "[[academy-pmo-decisions-risks-open-items-v0.1]]", "[[academy-system-and-component-architecture-v1.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/START-HERE.md"
 tags: [academy, navigation, routing, draft]
 ---
@@ -19,7 +19,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
-**Current PMO direction (D-464):** Founder approved three primary PMO views now and a development register later. Review the [[academy-pmo-file-disposition-assessment-v0.1|file-by-file disposition]] and [[academy-requirements-authoring-inventory-assessment-v0.1|remaining authoring assessment]] before any moves. The earlier execution batch is deferred draft material.
+**Current PMO direction (D-465):** Use the [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] to reach the three primary views. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records approved moves; development planning remains deferred.
 
 ## Founder: where do I go?
 
@@ -29,14 +29,14 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | Review detailed data and contract designs | [[academy-developer-design-shared-conventions-v1.0|Ten-file developer data and contract design batch]] | Five data designs, four operation contracts and common conventions approved at stated scope (D-463); open choices remain. |
 | Discuss the build design | [[academy-build-design-discussion-v0.1|Build design discussion]] | Proposed starting application shape and open design choices; no build authority. |
 | See remaining developer-facing authoring | [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] | Approved initial five components and working cohort (D-460); programme/scripts remain locked inputs. |
-| Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
+| Get the overall picture | [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] | Three primary PMO views show current status, documentation and decisions; follow links for evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.3|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review the next A11 authority follow-up | [[academy-a11-authority-followup-batch-v0.1|A11 authority follow-up and replay reconciliation]] | Draft replay reconciliation and four further selected journeys. |
+| Review the pending A11 authority follow-up | [[academy-a11-authority-followup-batch-v0.1|A11 authority follow-up and replay reconciliation]] | Draft replay reconciliation and four further selected journeys. |
 | Review A11 authority traces | [[academy-a11-selected-authority-trace-batch-v1.0|A11 selected authority and journey traces]] | Five approved decision-to-clause journey comparisons (D-458); not closure. |
 | Review A11 source inventory | [[academy-a11-selected-source-clause-inventory-batch-v1.0|A11 selected source-clause inventory]] | Approved inventories of nine detailed specifications (D-457); semantic review remains open. |
-| Review the next authoring workstreams | [[academy-authoring-workstreams-batch-v1.0|Academy authoring workstreams and stories]] | Five approved workstreams and 20 documentation stories (D-456); unscheduled. |
+| Review earlier authoring workstreams | [[academy-authoring-workstreams-batch-v1.0|Academy authoring workstreams and stories]] | Five approved workstreams and 20 documentation stories (D-456); unscheduled. |
 | Review Lumi teaching evaluation planning | [[academy-lumi-style-evaluation-authoring-batch-v1.0|Lumi style evaluation authoring batch]] | 16 candidate style examples and seven families approved as planning (D-455); none executed. |
 | Review AG practice source traces | [[academy-ag-practice-source-trace-batch-v1.0|AG practice source trace batch]] | 25 companion challenges and application continuity approved (D-454); not assessment. |
 | Review FDE scenario source comparisons | [[academy-fde-scenario-source-comparison-batch-v1.0|FDE scenario source comparison batch]] | Twelve fictional packs across five approved selected reviews (D-453); no equivalence or learner testing claimed. |
@@ -45,13 +45,13 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | Review open decisions and source links | [[academy-a12-open-decisions-and-source-consistency-batch-v1.0|A12 open decisions and source consistency batch]] | Four decision briefs approved and exact registry link correction applied (D-450). |
 | Review audio source manifests | [[academy-audio-source-manifest-batch-v1.0|Audio source manifest batch]] | Four script inventories and common cues approved (D-449); no audio generation. |
 | Review candidate verification cases | [[academy-candidate-verification-authoring-batch-v1.0|Candidate verification authoring batch]] | Thirty selected cases in five files approved as planning (D-448); not executed or readiness evidence. |
-| Review the next exception batch | [[academy-a11-selected-exception-review-batch-v1.0|A11 selected exception review batch]] | Five selected failure and recovery reviews approved (D-447); not implementation or final closure. |
+| Review selected exception batch | [[academy-a11-selected-exception-review-batch-v1.0|A11 selected exception review batch]] | Five selected failure and recovery reviews approved (D-447); not implementation or final closure. |
 | Review the A11 component flow batch | [[academy-a11-component-flow-authoring-batch-v1.0|A11 component flow authoring batch]] | Five selected maps spanning all 26 responsibilities approved (D-446); not final closure. |
-| Review the next learning and safety batch | [[academy-a12-learning-safety-lifecycle-batch-v1.0|Learning, safety and support lifecycle batch]] | Five selected learning, memory, assessment, safety and support flows approved (D-445). |
-| Review the next logical lifecycle batch | [[academy-a12-logical-lifecycle-authoring-batch-v1.0|A12 logical lifecycle authoring batch]] | Four logical lifecycles and decision trace approved (D-444); authoring only. |
+| Review selected learning and safety batch | [[academy-a12-learning-safety-lifecycle-batch-v1.0|Learning, safety and support lifecycle batch]] | Five selected learning, memory, assessment, safety and support flows approved (D-445). |
+| Review selected logical lifecycle batch | [[academy-a12-logical-lifecycle-authoring-batch-v1.0|A12 logical lifecycle authoring batch]] | Four logical lifecycles and decision trace approved (D-444); authoring only. |
 | Review the programme source batch | [[academy-programme-source-authoring-batch-v1.0|Programme source authoring batch]] | Five selected AG, FDE, FQP, audio and planning artifacts approved (D-443). |
-| Review the next A12 batch | [[academy-a12-fresh-data-enforcement-review-batch-v1.0|A12 fresh data and enforcement batch]] | Four selected traces approved; 17 corrections applied to five next versions (D-442). |
-| Review the next A11 batch | [[academy-a11-fresh-source-exception-review-batch-v1.0|A11 fresh-source exception review batch]] | Five selected traces approved; six exact corrections applied to three next versions (D-441). |
+| Review selected A12 batch | [[academy-a12-fresh-data-enforcement-review-batch-v1.0|A12 fresh data and enforcement batch]] | Four selected traces approved; 17 corrections applied to five next versions (D-442). |
+| Review selected A11 batch | [[academy-a11-fresh-source-exception-review-batch-v1.0|A11 fresh-source exception review batch]] | Five selected traces approved; six exact corrections applied to three next versions (D-441). |
 | Review AG assessment updates | [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment controlled proposal]] | Three source-backed additions/checks and one legacy-reference correction; draft for approval. |
 | Review AG/FDE assessment source trace | [[academy-ag-fde-formal-assessment-current-source-trace-v1.0|AG/FDE formal assessment trace]] | Selected programme-to-specification trace approved (D-439); details and independent checks remain open. |
 | Review A11 fresh journeys | [[academy-a11-fresh-baseline-journey-and-boundary-review-v1.0|Journey and boundary review]] | Eight selected journeys approved (D-438); further source trace remains. |
@@ -96,20 +96,20 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 173 |
+| `00_PMO-and-Control` | 11 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
-| `03_Governance-and-Compliance` | 1 |
-| `04_Architecture` | 44 |
-| `05_ADR` | 0 |
+| `03_Governance-and-Compliance` | 41 |
+| `04_Architecture` | 103 |
+| `05_ADR` | 5 |
 | `06_Specifications` | 80 |
 | `07_Data-Model` | 10 |
 | `08_Contracts` | 9 |
-| `09_Engineering-and-Build` | 1 |
+| `09_Engineering-and-Build` | 21 |
 | `10_Operations-and-Release` | 0 |
 | `11_Commercial` | 0 |
-| `12_Programmes` | 376 |
-| `13_Tutor-Scripts` | 85 |
+| `12_Programmes` | 406 |
+| `13_Tutor-Scripts` | 98 |
 | `14_Infrastructure` | 1 |
 | `Archive` | 50 |
 

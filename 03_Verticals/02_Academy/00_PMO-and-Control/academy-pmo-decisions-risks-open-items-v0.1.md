@@ -1,0 +1,48 @@
+---
+title: "Academy — Decisions, Risks and Open Items"
+type: vertical-kb
+status: living
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-pmo-authoring-dashboard-v0.1]]", "[[academy-pmo-documentation-master-index-v0.1]]", "[[academy-pmo-master-index-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-pmo-decisions-risks-open-items-v0.1.md"
+tags: [academy, pmo, primary-view, living]
+---
+
+# Academy — Decisions, Risks and Open Items
+
+**Purpose:** concise current issues and decisions that affect Academy authoring. This is a manually maintained summary, not a second decision ledger or a legal/security review. Founder makes decisions; authorised vault operator updates the view and links evidence. No technical or operational owner is appointed here.
+
+## Where decisions live
+
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-465; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+
+## Current open items
+
+| Item | Status / impact | Next action and source |
+|---|---|---|
+| Requirements completeness | Open; no approved overall denominator or development-ready determination. | Use [[academy-requirements-authoring-inventory-assessment-v0.1|candidate authoring inventory]] and confirm actual gaps against current sources. |
+| Application shape, repository and stack | Open; proposed modular approach is not approved. | Review [[academy-build-design-discussion-v0.1|build design discussion]] and choose when sufficient evidence exists. |
+| PostgreSQL trusted context and independent enforcement | Open design; policy requirements exist, implementation not selected. | Resolve trusted identity, roles, pooling and non-database boundaries in [[academy-postgresql-enforcement-policy-design-v1.2|policy design]] and [[academy-developer-design-shared-conventions-v1.0|detailed designs]]. |
+| Data lifecycle, money precision and timing | Open where source designs say so. | Determine applicable retention, privacy review, credit and expiry precision; do not invent legal or commercial terms. |
+| AI model/provider and data location | Open; India learner-data target and fictional-project US/EU exception remain. | Assess each provider, fallback, terms, costs and privacy before use; no provider training on learner data without explicit approval. |
+| Academy observability and operations | Coverage not established. | Determine Academy-specific metrics, alerts, response and recovery requirements; no Distributor OS thresholds inherited. |
+| AG amendment and #648 review | Separate drafts pending; neither approved by the PMO reorganisation. | [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG amendment]]; [[academy-a11-authority-followup-batch-v0.1|#648 follow-up]]. |
+| Audio and release | No recordings, rights confirmation or release approval established here. | Use [[academy-audio-source-manifest-batch-v1.0|audio source manifests]]; verify provider terms, QC and Founder upload separately. |
+| Existing user continuity | Open future migration dependency; no access or cutover authority. | Separately authorise inventory and plan retention, migration, backup and rollback. |
+| Development and live release | Paused; no development, environment, production access or deployment authorisation. | Finish appropriate authoring, assess readiness, obtain separate decisions. |
+
+## Risks and source registers
+
+[[academy-pmo-risk-issue-dependency-register-v0.1|Existing risk/issue/dependency register]] retains R-001–003, ISS-001–002 and DEP-001–004. Ratings and technical ownership are unassessed. Apply D-435: old Academy legacy is historical by default; outdated legacy-only blockers in older records do not become current requirements. DEP-004's old statement that individual charters remain open is stale: the four initial Academy charters are approved at stated scope; tools and operational authorisation remain separate. The stale workbook is not a current status source.
+
+When an item changes, record the decision in the existing authoritative master and refresh the mirror and topic maps; link the decision and update this view and [[academy-pmo-authoring-dashboard-v0.1|dashboard]]. Never convert an unassessed risk or candidate control into a pass.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Established primary PMO view following D-465; no build or release authority. |
