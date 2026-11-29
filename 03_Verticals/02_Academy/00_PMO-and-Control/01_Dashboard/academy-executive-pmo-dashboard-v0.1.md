@@ -86,6 +86,8 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Next controlled review:** [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment controlled proposal]] proposes three AG source-backed requirements/checks and one D-435 correction; Assessment v1.8 remains unchanged pending approval.
 
+**A11 authoring batch:** [[academy-a11-fresh-source-exception-review-batch-v0.1|A11 fresh-source exception review batch]] contains five selected draft traces and a separate six-item controlled correction proposal; prior AG assessment proposal remains separately pending. D-440 calls for larger related authoring batches, not automatic approval.
+
 ## Decisions, risks and controls
 
 | Priority | Matter | Current handling |
