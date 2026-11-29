@@ -7,7 +7,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-development-execution-backlog-v0.1]]", "[[academy-development-evidence-and-status-protocol-v0.1]]", "[[academy-developer-design-shared-conventions-v1.0]]"]
+related: ["[[academy-development-execution-backlog-v0.1]]", "[[academy-development-evidence-and-status-protocol-v0.1]]", "[[academy-developer-design-shared-conventions-v1.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/09_Engineering-and-Build/Deferred-Development-Planning/academy-arena-opencode-execution-protocol-v0.1.md"
 tags: [academy, development-planning, pmo, draft]
 ---

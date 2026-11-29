@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 67; indexed master decisions D-001–468. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 68; indexed master decisions D-001–469. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -127,6 +127,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-461** — Founder approved the fifteen selected component, data dictionary and logical operation-contract files presented…
 - **D-462** — Founder directed drafting all ten proposed developer-ready data-model and contract design files together before…
 - **D-463** — Founder approved the ten detailed Academy data and contract designs from PR #652 and directed authoring in…
+- **D-469** — Founder approved the twelve infrastructure design requirements and the controlled supersession metadata…
 
 
 <!-- DECISION-IDS:END -->
