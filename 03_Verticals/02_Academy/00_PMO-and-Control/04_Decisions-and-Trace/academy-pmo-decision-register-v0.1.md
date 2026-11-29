@@ -466,6 +466,7 @@ tags: [academy, pmo, decisions, living]
 | D-446 | Decision | Founder approved the selected A11 component-flow authoring batch presented in PR #635 and directed further authoring. | Five [[academy-a11-component-flow-authoring-batch-v1.0|component flow maps and their index]] are approved at stated selected scope; wider source and exception coverage and final A11 closure remain open. The earlier AG assessment amendment remains separately pending; no development, deployment, system testing or release is authorised. |
 | D-447 | Decision | Founder approved the selected A11 exception review batch presented in PR #636 and directed further authoring. | Five [[academy-a11-selected-exception-review-batch-v1.0|selected exception reviews and their index]] are approved at stated authoring scope; wider exception/source coverage and final A11 closure remain open. The earlier AG assessment amendment remains separately pending; no development, deployment, system testing or release is authorised. |
 | D-448 | Decision | Founder approved the selected candidate verification authoring batch presented in PR #637 and directed further authoring. | Five [[academy-candidate-verification-authoring-batch-v1.0|selected verification case files and their index]] are approved as planning only; all cases remain unexecuted, broader coverage and A11 closure remain open. The earlier AG assessment amendment remains separately pending; no development, deployment, system testing or release is authorised. |
+| D-449 | Decision | Founder approved the selected audio source-manifest batch presented in PR #638 and directed further authoring. | Five [[academy-audio-source-manifest-batch-v1.0|structural source manifests and their index]] are approved at stated scope; 918 planned keys are not recordings, and provider, listening, production and release checks remain open. The earlier AG assessment amendment remains separately pending; no audio generation, deployment or release is authorised. |
 
 ## Changelog
 
@@ -496,3 +497,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded D-446 selected A11 component-flow approval. |
 | v0.1 | 2026-11-23 | Recorded D-447 selected exception review approval. |
 | v0.1 | 2026-11-23 | Recorded D-448 selected verification planning approval. |
+| v0.1 | 2026-11-23 | Recorded D-449 selected audio source manifest approval. |

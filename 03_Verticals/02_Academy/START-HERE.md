@@ -27,7 +27,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.2|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review audio source manifests | [[academy-audio-source-manifest-batch-v0.1|Audio source manifest batch]] | Four script inventories and common cues; draft, no audio generation. |
+| Review open decisions and source links | [[academy-a12-open-decisions-and-source-consistency-batch-v0.1|A12 open decisions and source consistency batch]] | Four decision briefs and one exact registry link correction; draft. |
+| Review audio source manifests | [[academy-audio-source-manifest-batch-v1.0|Audio source manifest batch]] | Four script inventories and common cues approved (D-449); no audio generation. |
 | Review candidate verification cases | [[academy-candidate-verification-authoring-batch-v1.0|Candidate verification authoring batch]] | Thirty selected cases in five files approved as planning (D-448); not executed or readiness evidence. |
 | Review the next exception batch | [[academy-a11-selected-exception-review-batch-v1.0|A11 selected exception review batch]] | Five selected failure and recovery reviews approved (D-447); not implementation or final closure. |
 | Review the A11 component flow batch | [[academy-a11-component-flow-authoring-batch-v1.0|A11 component flow authoring batch]] | Five selected maps spanning all 26 responsibilities approved (D-446); not final closure. |
@@ -80,7 +81,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 98 |
+| `00_PMO-and-Control` | 104 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
