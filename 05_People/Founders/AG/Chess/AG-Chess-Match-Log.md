@@ -90,18 +90,18 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 7
-**Current position FEN:** `rnbqk2r/pppp2pp/4pp2/4P3/1bPP4/2P2N2/P4PPP/R1BQKB1R b KQkq - 0 7`
+**Status:** awaiting Black (AG) — move 8
+**Current position FEN:** `rnbqk2r/pppp2pp/4pp2/4P3/2PP4/2b2N2/P2Q1PPP/R1B1KB1R b KQkq - 1 8`
 
 ```
 8  r n b q k . . r     Black (AG) at top, king e8
 7  p p p p . . p p
 6  . . . . p p . .
 5  . . . . P . . .     e5 = White soldier
-4  . b P P . . . .     b4 = Black bishop
-3  . . P . . N . .     c3 = White soldier (from b2), f3 = White horse
-2  P . . . . P P P
-1  R . B Q K B . R     White (agent) at bottom
+4  . . P P . . . .
+3  . . b . . N . .     c3 = Black bishop (checking), f3 = White horse
+2  P . . Q . P P P     d2 = White queen (blocking)
+1  R . B . K B . R     White (agent) at bottom, king e1
    a b c d e f g h
    a b c d e f g h
 ```
@@ -116,7 +116,8 @@ The agent translates these into standard chess notation internally, because that
 | 4 | H G1–F3 | S F7–F6 |
 | 5 | S C2–C4 | B F8–B4 + |
 | 6 | H B1–C3 (blocks check) | H D5×C3 |
-| 7 | S B2×C3 | — |
+| 7 | S B2×C3 | B B4×C3 + |
+| 8 | Q D1–D2 | — |
 
 **Note on notation columns:** the left data column is always White's move, the right is always Black's — but who is who changes per match, so the header names the player, not just the colour.
 
