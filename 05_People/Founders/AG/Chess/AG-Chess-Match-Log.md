@@ -1,0 +1,189 @@
+---
+title: AG — Chess Match Log
+type: personal-record
+status: living
+version: v1.0
+canon_version: v1.0
+last_updated: 2026-11-29
+owner: Anand Ganesan (AG, Founder & MD)
+classification: Closed IP
+access: Founder only · masterpod (play/record context only)
+persona_routing:
+  - chropod
+related:
+  - "[[AG-Founder-Profile-Index]]"
+  - "[[AG-Cognitive-Profile]]"
+vault_path: Quintuple-KB/05_People/Founders/AG/Chess/AG-Chess-Match-Log.md
+tags: [personal, closed-ip, chess, gameplay-log, cognition]
+---
+
+# AG — Chess Match Log
+
+> [!abstract] Purpose
+> Persistent record of chess matches between AG (over a physical board) and the agent. The vault holds **everything** — move history, position state, agreed rules, and the agent's own working notes. Chat carries **only moves**. This file exists so the agent never has to reconstruct a game from conversation memory.
+
+> [!warning] Closed IP
+> Founder-personal gameplay record. Not a Canonical or Operational document. No business authority is drawn from this file.
+
+---
+
+## 1. THE AGREED PROTOCOL (as of v1.0)
+
+These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
+
+### 1.1 Sides
+
+| | Side | Notes |
+|---|---|---|
+| AG | **White** | Plays on the physical board, states the move |
+| Agent | **Black** | Replies with its move only |
+
+Sides stay fixed for a match. Swapping sides is only by explicit agreement, and it is recorded below as a new match.
+
+### 1.2 Piece letters (AG's notation)
+
+| Letter | English piece | Standard symbol |
+|---|---|---|
+| **K** | King | K |
+| **Q** | Queen | Q |
+| **B** | Bishop | B |
+| **H** | Horse | N (knight) |
+| **R** | Rook | R |
+| **S** | Soldier | Pawn (P) |
+
+Files are **a–h** (left to right from White's view), ranks are **1–8** (1 nearest White). So `e2`–`e3` is a Soldier stepping forward one square on White's king-file.
+
+### 1.3 Move syntax
+
+- Normal: `S E2 - E3`
+- Capture: `H C6 x B8`
+- Castling: `K E1 - G1 (0-0)` or `K E1 - C1 (0-0-0)`
+- Check: append `+`. Mate: append `#`
+- Promotion: `S E7 - E8 = Q`
+- Resignation: `resign`
+
+### 1.4 Behaviour rules both sides accepted
+
+1. **Legality gate.** Every move is checked against the position *before* it is accepted. An illegal move is refused, with the reason in one or two lines, and the position is **unchanged** until a legal move arrives.
+2. **Chat is moves only.** No coaching, no "here's what you should play", no analysis in chat. Tournament discipline. Analysis and reasoning live in this file, not in the conversation.
+3. **Vault is the record.** The position in §3 of this file is the agent's working state. If the physical board and this record disagree, play **stops** and both sides reconcile from the last agreed move.
+4. **No takebacks** unless AG grants one, and the grant is logged.
+5. **Pins count.** A piece may not move if doing so exposes its own king — this was the exact error that had to be corrected twice in Game 1.
+
+### 1.5 Standing arrangement for Game 2
+
+- Sides: AG White, agent Black.
+- Chat output: the agent prints its move and the running move list. Nothing else.
+- All verification of legality happens here, in the vault, before the agent answers.
+
+---
+
+## 2. MATCH REGISTER
+
+| # | Date | AG | Agent | Result | Winner |
+|---|---|---|---|---|---|
+| 1 | 2026-11-29 | White | Black | 1–0, mate on move 31 | **AG** |
+| 2 | in progress | White | Black | — | — |
+
+---
+
+## 3. GAME 2 — LIVE STATE
+
+**Status:** awaiting White's first move
+**Start position FEN:** `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1`
+
+```
+8  r n b q k b n r
+7  p p p p p p p p
+6  . . . . . . . .
+5  . . . . . . . .
+4  . . . . . . . .
+3  . . . . . . . .
+2  P P P P P P P P
+1  R N B Q K B N R
+   a b c d e f g h
+```
+
+### 3.1 Move log — Game 2
+
+| Move | White (AG) | Black (agent) |
+|---|---|---|
+| — | — | — |
+
+### 3.2 Agent's thinking notes for Game 2
+
+*(updated after real games start; kept here so the chat stays clean)*
+
+**Lessons from Game 1, in priority order**
+
+1. **Do not leave the queenside undefended while grabbing pawns.** The Game 1 collapse began with `...Nbd7-Nc5` and the horse on c6/b8 infiltration. The c6 hole opened because `...c6` was played to block a check and never reinforced.
+2. **Rooks on open files need to be *placed*, not drifted.** `Rf8-d8-e8` walked into `Rxe8#`. Before any major-piece move, check what enemy piece gains a line from the destination.
+3. **Trade clarity.** In Game 1 the agent won a bishop and horse pair but spent the tempo, letting White's queen own the light squares.
+4. **King safety audit every 3rd move:** is anything on the g8–h8 diagonal, is the f7/h7 wall intact, are rooks still mutually defending.
+
+---
+
+## 4. GAME 1 — ARCHIVE (AG wins, checkmate)
+
+**Result:** 1–0. White mated by `R E1 x E8 #`. Side note for the record: two illegal attempts were made by the agent during the game (`S F7-F5` blocked by its own horse and pinned by the bishop on b3; `R F8-E8` into an occupied square). Both were caught and withdrawn before AG moved it on the board — the legality gate worked.
+
+| Move | White (AG) | Black (agent) |
+|---|---|---|
+| 1 | S E2–E3 | S E7–E5 |
+| 2 | H G1–H3 | S D7–D5 |
+| 3 | H B1–C3 | H G8–F6 |
+| 4 | B F1–B5 + | S C7–C6 |
+| 5 | B B5–A4 | B F8–E7 |
+| 6 | S E3–E4 | S D5×E4 |
+| 7 | S D2–D3 | K E8–G8 (0-0) |
+| 8 | K E1–G1 (0-0) | B C8–G4 |
+| 9 | S F2–F3 | B G4–H5 |
+| 10 | S D3×E4 | S B7–B5 |
+| 11 | B A4–B3 | S B5–B4 |
+| 12 | H C3–A4 | H B8–D7 |
+| 13 | Q D1–E1 | H D7–C5 |
+| 14 | H A4×C5 | B E7×C5 |
+| 15 | B C1–E3 | B C5×E3 |
+| 16 | Q E1×E3 | Q D8–E7 |
+| 17 | R A1–D1 | R F8–D8 |
+| 18 | S C2–C3 | ~~S F7–F5~~ → R D8–E8 |
+| 19 | S G2–G4 | B H5–G6 |
+| 20 | S G4–G5 | Q E7–D7 |
+| 21 | H H3–F2 | H F6–D5 |
+| 22 | S E4×D5 | S C6×D5 |
+| 23 | B B3×D5 | R A8–B8 |
+| 24 | H F2–G4 | ~~R F8–E8~~ → Q D7–E7 |
+| 25 | R F1–E1 | Q E7–D7 |
+| 26 | H G4×E5 | Q D7–E7 |
+| 27 | H E5–C6 | Q E7–C7 |
+| 28 | H C6×B8 | Q C7×B8 |
+| 29 | Q E3–C5 | B G6–H5 |
+| 30 | S C3×B4 | Q B8–B6 |
+| 31 | **R E1×E8 #** | — |
+
+**Pattern verdict:** White played the e4/e3 + f3 structure, blocked the g4 pin with f3, kicked the bishop with g4/g5, then converted a horse infiltration (c6 → b8) into a queen trade that pulled Black's queen away from the e-file. The mate was a back-rank issue Black created voluntarily by walking `Rf8-d8-e8` onto an open file with f7 still blocked by its own soldier.
+
+---
+
+## 5. VALIDATION PROCEDURE (agent-side, before answering any move)
+
+Every proposed move is checked against the live position with a real chess engine, never from memory:
+
+```bash
+PYTHONPATH=/tmp/pclib python3 - <<'EOF'
+import chess
+b = chess.Board("<current FEN>")
+b.push_san("<candidate in standard notation>")
+print("legal:", b.fen(), "check:", b.is_check(), "mate:", b.is_checkmate())
+EOF
+```
+
+`python-chess` gives: legality, pin detection, castling rights, en-passant, ambiguous-notation detection, and checkmate verification. The SQL-style reasoning failure mode of Game 1 — a move that *looks* possible — is eliminated by running the engine rather than eyeballing the board.
+
+---
+
+## 6. CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
