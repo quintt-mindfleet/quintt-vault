@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 149; indexed master decisions D-001–443. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 150; indexed master decisions D-001–444. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -201,11 +201,15 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-422** — Founder approved the larger persona denial, incident, memory and continuity amendment proposed in PR #602 and…
 - **D-423** — Founder approved the bounded shared persona governance amendment proposed in PR #603 and directed continued…
 
-#### **No trace batch located** (not evidence of no other trace; check current records)
+#### [[academy-decision-trace-batch-424-443-v1.0|D-424-443 trace]]
 
 - **D-424** — Founder approved the initial D-407–423 decision trace presented in PR #604 and directed continued authoring.
 - **D-426** — Founder approved the Academy PMO decision-and-trace subject navigation and folder organisation presented in PR…
 - **D-439** — Founder approved the selected AG/FDE formal assessment current-source trace presented in PR #628 and directed…
+
+#### **No trace batch located** (not evidence of no other trace; check current records)
+
+- **D-444** — Founder approved the selected A12 logical lifecycle authoring batch and D-424–443 decision trace presented in…
 
 
 <!-- DECISION-IDS:END -->

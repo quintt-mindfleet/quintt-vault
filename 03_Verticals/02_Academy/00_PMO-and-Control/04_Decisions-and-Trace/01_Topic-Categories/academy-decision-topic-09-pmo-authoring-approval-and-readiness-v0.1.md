@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 281; indexed master decisions D-001–443. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 282; indexed master decisions D-001–444. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -317,7 +317,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-422** — Founder approved the larger persona denial, incident, memory and continuity amendment proposed in PR #602 and…
 - **D-423** — Founder approved the bounded shared persona governance amendment proposed in PR #603 and directed continued…
 
-#### **No trace batch located** (not evidence of no other trace; check current records)
+#### [[academy-decision-trace-batch-424-443-v1.0|D-424-443 trace]]
 
 - **D-424** — Founder approved the initial D-407–423 decision trace presented in PR #604 and directed continued authoring.
 - **D-425** — Founder approved the Academy PMO organisation and navigation, and approved A11 as the initial logical…
@@ -338,6 +338,10 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-441** — Founder reviewed and approved the selected A11 exception-review batch and its six-item controlled correction…
 - **D-442** — Founder approved the selected A12 fresh data and enforcement review batch and its 17-item controlled…
 - **D-443** — Founder approved the selected programme-source authoring batch presented in PR #632 and directed further authoring.
+
+#### **No trace batch located** (not evidence of no other trace; check current records)
+
+- **D-444** — Founder approved the selected A12 logical lifecycle authoring batch and D-424–443 decision trace presented in…
 
 
 <!-- DECISION-IDS:END -->

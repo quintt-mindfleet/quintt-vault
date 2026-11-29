@@ -71,7 +71,9 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Next programme batch:** [[academy-programme-source-authoring-batch-v1.0|Programme source authoring batch]] contains five approved selected maps/crosswalks, an audio checklist and an authoring backlog (D-443). The AG assessment amendment remains separately pending.
 
-**Next logical lifecycle batch:** [[academy-a12-logical-lifecycle-authoring-batch-v0.1|A12 logical lifecycle authoring batch]] contains four draft flows and a D-424–443 principal-direction trace; no implementation or tests. AG assessment amendment remains separately pending.
+**Next logical lifecycle batch:** [[academy-a12-logical-lifecycle-authoring-batch-v1.0|A12 logical lifecycle authoring batch]] contains four approved selected flows and a D-424–443 principal-direction trace (D-444); no implementation or tests. AG assessment amendment remains separately pending.
+
+**Next learning and safety batch:** [[academy-a12-learning-safety-lifecycle-batch-v0.1|Learning, safety and support lifecycle batch]] contains five draft logical lifecycles for learning, memory, assessment, safety and support; no implementation or tests. Prior AG assessment amendment remains separately pending.
 
 ## Operating rule
 

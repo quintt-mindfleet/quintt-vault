@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 61; indexed master decisions D-001–443. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 61; indexed master decisions D-001–444. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -111,7 +111,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 - **D-407** — Founder approved the initial D-361–406 decision trace and approved-gap integration planning register presented…
 
-#### **No trace batch located** (not evidence of no other trace; check current records)
+#### [[academy-decision-trace-batch-424-443-v1.0|D-424-443 trace]]
 
 - **D-425** — Founder approved the Academy PMO organisation and navigation, and approved A11 as the initial logical…
 - **D-428** — Founder approved the selected FQP and persona cross-system boundary review in PR #614 and directed continued…
