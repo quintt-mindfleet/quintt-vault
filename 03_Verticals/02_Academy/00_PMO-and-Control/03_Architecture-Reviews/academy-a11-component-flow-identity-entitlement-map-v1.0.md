@@ -1,0 +1,42 @@
+---
+title: "Academy — A11 Component Flow — Identity and Entitlements"
+type: vertical-kb
+status: locked
+version: v1.0
+supersedes: "[[academy-a11-component-flow-identity-entitlement-map-v0.1]]"
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.1]]", "[[academy-identity-account-access-detailed-specification-v1.8]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]", "[[academy-organisation-seat-invitation-lifecycle-v1.0]]", "[[academy-payment-entitlement-reconciliation-lifecycle-v1.0]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/03_Architecture-Reviews/academy-a11-component-flow-identity-entitlement-map-v1.0.md"
+tags: [academy, a11, components, source-trace, locked]
+---
+
+# Academy — A11 Component Flow — Identity and Entitlements
+
+> **Founder-approved selected component-to-lifecycle authoring map (D-446), not final A11 closure or implementation proof.** Component ownership is logical, not a grant or service topology. Each row names principal approved sources and remaining authoring; cited candidate checks are unexecuted. The D-435 fresh-build decision makes old Academy legacy historical by default while preserving current Academy and applicable non-legacy requirements.
+
+## Scope and sources
+
+This selected map covers CMP-01–08 using [[academy-system-and-component-architecture-v1.1|A11 v1.1]], [[academy-identity-account-access-detailed-specification-v1.8|Identity v1.8]] (IA), [[academy-organisation-programme-entitlement-detailed-specification-v1.3|Organisation v1.3]] (OE) and [[academy-postgresql-enforcement-policy-design-v1.2|Policy v1.2]] (EP). [[academy-organisation-seat-invitation-lifecycle-v1.0|Invitation lifecycle]] and [[academy-payment-entitlement-reconciliation-lifecycle-v1.0|Payment lifecycle]] are approved logical descriptions, not evidence of running services.
+
+| Component | Input → logical responsibility → result | Selected source boundary / open authoring |
+|---|---|---|
+| CMP-01 Human sign-in | Human and email → verify identity/current account → scoped signed-in context. | IA-01/02/04–10/12: personal and each sponsored account stay separate; define recovery, association race and trusted expiry without assuming an identity provider. |
+| CMP-02 Persona/service identity | Persona, requester, task and credential → identify actual distinct actor and context → attributable operation request. | IA-15; [[academy-persona-workforce-coordination-detailed-specification-v1.1|PW-01/05]]: persona/model/service/human are distinct; exact trusted binding and service credentials remain to design. |
+| CMP-03 Policy decisions | Actual actor, action, resource, purpose, current context/entitlement → independently check each protected operation → scoped allow, actual denial or unavailable check. | IA-15/16/26/28–30, EP-01–03: explicit restriction/default deny; a failed check blocks affected work, not an automatic actual denial. Define DB, file and tool enforcement separately. |
+| CMP-04 Accounts and organisation | Verified human/organisation facts → maintain distinct account and verified relationship → current context for authorised decisions. | IA-01/11/14 and OE-01–03: sponsor is not automatically entitled to chats, raw answers or faculty notes; owner replacement and privacy-safe proof remain open. |
+| CMP-05 Invitations and cohorts | Authorised organisation, address, entitlement and seat facts → verify eligibility and reserve → issue/accept/cancel/expire. | OE-04–07: one invitation reserves one seat, expiry seven days; duplicate address and final-seat races require safe design and independently authorised facts. |
+| CMP-06 Enrolment and validity | Accepted invitation or eligible direct account, entitlement and programme start → maintain paid validity → supply current eligibility fact. | OE-07/09–11/16: start differs from purchase and preview; suspension does not automatically pause validity. Define start event, actual clock and notice. |
+| CMP-07 Seats and credits | Authorised removal and approved per-programme weighted paid-progress → calculate programme credit and allocation outcome. | OE-13–16: ≤20% full, >20–50% half, >50% none; multiple entitlements may occupy one seat. Weights, precision, credit value and expiry remain open. |
+| CMP-08 AG/FDE eligibility | Independently verified full AG completion plus current FDE entitlement → evaluate beyond-preview FDE study. | OE-09/19 and [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-27/28]]: certificate can be pending; external substitute or provisional bundle is not completion. FDE FQP experienced entry is separate. |
+
+**Selected cross-component scenario, unexecuted:** two invitations race for the final seat while one address belongs to an existing account. Each check must protect privacy and prevent duplicate confirmed reservation; technical atomicity and recovery are unselected. This map does not establish full source/exception coverage.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Drafted selected component flow and open authoring boundaries; no implementation or tests performed. |
+| v1.0 | 2026-11-23 | Founder approved selected authoring scope (D-446); unresolved boundaries, wider trace and checks remain open. |

@@ -127,7 +127,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next learning and safety batch:** [[academy-a12-learning-safety-lifecycle-batch-v1.0|Learning, safety and support lifecycle batch]] contains five approved selected lifecycles for learning, memory, assessment, safety and support (D-445); no implementation or tests. Prior AG assessment amendment remains separately pending.
 
-**Next component-flow batch:** [[academy-a11-component-flow-authoring-batch-v0.1|A11 component flow authoring batch]] drafts selected principal-flow maps for all 26 A11 components; wider clause/exception coverage and final authoring closure remain open. Prior AG assessment amendment remains separately pending.
+**Next component-flow batch:** [[academy-a11-component-flow-authoring-batch-v1.0|A11 component flow authoring batch]] contains approved selected principal-flow maps for all 26 A11 components (D-446); wider clause/exception coverage and final authoring closure remain open. Prior AG assessment amendment remains separately pending.
+
+**Next exception review batch:** [[academy-a11-selected-exception-review-batch-v0.1|A11 selected exception review batch]] contains five selected draft failure and recovery reviews; no executed tests, final A11 closure or release. Prior AG assessment amendment remains separately pending.
 
 ## Changelog
 
