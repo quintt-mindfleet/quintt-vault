@@ -25,7 +25,7 @@ tags: [academy, pmo, primary-view, living]
 | Item | Status / impact | Next action and source |
 |---|---|---|
 | Requirements completeness | Open; no approved overall denominator or development-ready determination. | Use [[academy-requirements-authoring-inventory-assessment-v0.1|candidate authoring inventory]] and confirm actual gaps against current sources. |
-| Architecture-to-schema coverage | All 11 systems and 26 components have grouped specification files; downstream coverage and clause trace remain incomplete. | [[academy-top-down-authoring-coverage-audit-v0.1|Draft audit]]; validate gaps and establish final table and file inventory. |
+| Architecture-to-schema coverage | All 11 systems and 26 components have grouped specification files. [[academy-foundation-l2-l4-trace-index-v0.1|Nine-source Level 2/4 review]] maps grouped requirements; fine-grained coverage and clause trace remain incomplete. | [[academy-top-down-authoring-coverage-audit-v0.1|Draft audit]]; validate gaps and establish final table and file inventory. |
 | Design lineage metadata | Corrected in v1.1 successors (D-469); substantive approvals unchanged. | [[academy-design-supersession-metadata-correction-proposal-v1.0|Approved correction and lineage mapping]]; archived v1.0 retains its historical self-reference. |
 | Application shape, repository and stack | Open; proposed modular approach is not approved. | Review [[academy-build-design-discussion-v0.1|build design discussion]] and choose when sufficient evidence exists. |
 | PostgreSQL trusted context and independent enforcement | Open design; policy requirements exist, implementation not selected. | Resolve trusted identity, roles, pooling and non-database boundaries in [[academy-postgresql-enforcement-policy-design-v1.2|policy design]] and [[academy-developer-design-shared-conventions-v1.1|detailed designs]]. |
@@ -56,3 +56,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Added communications authoring and open choices (D-470). |
 | v0.1 | 2026-11-23 | Linked draft top-down coverage audit and outstanding trace. |
 | v0.1 | 2026-11-23 | Recorded communications approval and pending controlled promotion (D-471). |
+| v0.1 | 2026-11-23 | Linked foundational Level 2/4 review and its remaining coverage limits. |

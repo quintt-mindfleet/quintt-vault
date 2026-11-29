@@ -27,8 +27,11 @@ The Founder-directed top-down authoring sequence is: **foundational architecture
 
 These are documentation categories, not six production services. System specifications are under [[academy-system-specification-batch-index-v0.1|Academy specifications]]; the [[academy-top-down-authoring-coverage-audit-v0.1|draft coverage audit]] identifies existing mappings and unverified gaps. [[academy-architecture-reorganisation-relocation-manifest-v0.1|Relocation manifest]] maps every prior location and preserved hash; embedded paths in moved files are historical. The later build-design discussion will consider repository and deployable boundaries; the number of logical systems or components does not predetermine the number of repositories. Development, environments, database execution, deployment and release require separate authorisation.
 
+**Current review:** [[academy-foundation-l2-l4-trace-index-v0.1|Nine-foundation Level 2 and Level 4 trace]] is drafted for review. It maps responsibilities and control evidence but does not yet prove full clause-level coverage.
+
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Added navigation for the Founder-directed architecture organisation and top-down sequence. |
+| v0.1 | 2026-11-23 | Linked the nine-source Level 2 and Level 4 draft trace. |

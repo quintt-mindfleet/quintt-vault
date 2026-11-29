@@ -42,6 +42,10 @@ tags: [academy, pmo, primary-view, living]
 
 The [[academy-top-down-authoring-coverage-audit-v0.1|draft top-down audit]] maps all 11 systems and 26 logical components to the selected specifications and relevant data/contract designs. It counts 53 selected existing files (41 approved, 12 draft) and identifies one proposed communications design addition; the 13 actions are a minimum working list, not the complete outstanding count. Clause-level coverage and the final PostgreSQL table inventory remain open.
 
+## Current architecture review
+
+[[academy-foundation-l2-l4-trace-index-v0.1|Nine-foundation Level 2 and Level 4 trace]] is drafted for review: 46 grouped requirements mapped to responsibility and cross-cutting evidence. Fine-grained authorisation/tenant, policy and failure-path verification remains open; it does not establish system/component completeness.
+
 ## Immediate next work
 
 Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first on foundational-to-system/component trace; apply controlled promotion to the approved communications batch. Then complete the architecture-to-schema clause traces; use the [[academy-pmo-documentation-master-index-v0.1|documentation index]] and [[academy-requirements-authoring-inventory-assessment-v0.1|authoring assessment]] to continue the remaining substantive requirements, starting with real gaps and necessary decisions, not new programme reviews. Confirm concrete scope with Founder before treating an assessment as a final technical choice. Complete remaining Academy-specific requirements and resolve actual decisions rather than copying Distributor OS. Record decisions and evidence in the [[academy-pmo-decisions-risks-open-items-v0.1|open-items view]].
@@ -60,3 +64,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Linked the draft communications functional batch; remaining authoring continues (D-470). |
 | v0.1 | 2026-11-23 | Linked the draft architecture-to-schema audit and bounded file-action count. |
 | v0.1 | 2026-11-23 | Recorded architecture organisation and communications approval; controlled promotion pending (D-471). |
+| v0.1 | 2026-11-23 | Linked nine-source architecture and cross-cutting draft trace. |
