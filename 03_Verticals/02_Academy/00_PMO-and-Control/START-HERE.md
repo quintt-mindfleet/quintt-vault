@@ -66,6 +66,8 @@ tags: [academy, pmo, navigation, draft]
 
 **Next discussion:** [[academy-build-design-discussion-v0.1|Build design discussion]] compares a modular application with alternatives; no design choice, local setup or development has been authorised.
 
+**New developer-design batch (D-462):** [[academy-developer-design-shared-conventions-v0.1|Ten-file developer data and contract design batch]] links all ten draft designs. Design approval and environment setup remain separate.
+
 ## Folder map
 
 | Folder | Use it for | Main records |

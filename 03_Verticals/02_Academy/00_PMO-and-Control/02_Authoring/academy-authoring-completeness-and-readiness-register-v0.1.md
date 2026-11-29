@@ -24,6 +24,8 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Working cohort status (D-461):** [[academy-authoring-tracker-v0.1|all 20 planned files are authored and approved]] at their stated scope. This is a bounded working cohort, not an overall completeness or development-readiness claim.
 
+**Developer data and contract designs (D-462):** [[academy-developer-design-shared-conventions-v0.1|Ten-file developer data and contract design batch]] now links ten newly authored draft files: five PostgreSQL-oriented data designs, four operation-contract proposals and shared conventions. These are pending Founder review, retain material open design and privacy choices, and do not establish development readiness or authorise environment setup.
+
 ## Work remaining to make authoring build-ready
 
 | ID | Deliverable / coverage | Existing starting point | Remaining evidence / next work | Status |

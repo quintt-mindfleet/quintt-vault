@@ -24,6 +24,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | If you want to… | Open | What it tells you |
 |---|---|---|
 | Review the 15 approved requirements files | [[academy-authoring-tracker-v0.1|Developer-facing cohort status]] | Six components, five data dictionaries and four contract files approved at stated scope (D-461). |
+| Review detailed data and contract designs | [[academy-developer-design-shared-conventions-v0.1|Ten-file developer data and contract design batch]] | Five data proposals, four operation contracts and common conventions; draft, with open decisions. |
 | Discuss the build design | [[academy-build-design-discussion-v0.1|Build design discussion]] | Proposed starting application shape and open design choices; no build authority. |
 | See remaining developer-facing authoring | [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] | Approved initial five components and working cohort (D-460); programme/scripts remain locked inputs. |
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
@@ -100,8 +101,8 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `04_Architecture` | 44 |
 | `05_ADR` | 0 |
 | `06_Specifications` | 80 |
-| `07_Data-Model` | 5 |
-| `08_Contracts` | 4 |
+| `07_Data-Model` | 10 |
+| `08_Contracts` | 9 |
 | `09_Engineering-and-Build` | 1 |
 | `10_Operations-and-Release` | 0 |
 | `11_Commercial` | 0 |
