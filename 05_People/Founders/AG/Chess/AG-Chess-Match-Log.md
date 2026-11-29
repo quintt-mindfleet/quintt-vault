@@ -99,7 +99,7 @@ The agent translates these into standard chess notation internally, because that
 7  p p p . n . . .
 6  . . n . . . . .     c6 Black horse
 5  . . . . . p . .     f5 Black soldier
-4  . . . . . . . .     (d4 empty — soldier ran to d3)
+4  . . . . . . R .     g4 White rook, d4 empty
 3  Q . . p . . . .     a3 White queen, d3 Black soldier
 2  . P . N . q . .     d2 White horse, f2 Black queen
 1  . . . K R . . .     e1 White rook, d1 White king
