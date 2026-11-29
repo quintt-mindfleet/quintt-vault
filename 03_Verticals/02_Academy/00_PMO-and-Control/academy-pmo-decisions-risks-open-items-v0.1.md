@@ -44,6 +44,8 @@ tags: [academy, pmo, primary-view, living]
 
 When an item changes, record the decision in the existing authoritative master and refresh the mirror and topic maps; link the decision and update this view and [[academy-pmo-authoring-dashboard-v0.1|dashboard]]. Never convert an unassessed risk or candidate control into a pass.
 
+**Level 2 authoring in progress:** [[academy-l2-lesson-delivery-and-content-lineage-v0.1|Lesson delivery and lineage]] and [[academy-l2-tutor-teaching-and-context-v0.1|Tutor teaching and context]] are two new drafts addressing detail missing from initial systems. The full nine-foundation assessment and total further file count remain open.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -64,3 +66,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Added eight-source selected substantive review and retained completeness limitation. |
 | v0.1 | 2026-11-23 | Recorded logical system file placement; coverage remains to be established. |
 | v0.1 | 2026-11-23 | Recorded Level 2 placement check without implying full architecture completeness. |
+| v0.1 | 2026-11-23 | Linked first two substantive Level 2 architecture drafts; full foundation reconciliation remains open. |

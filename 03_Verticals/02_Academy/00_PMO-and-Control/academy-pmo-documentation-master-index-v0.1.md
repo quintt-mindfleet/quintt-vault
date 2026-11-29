@@ -54,6 +54,8 @@ tags: [academy, pmo, primary-view, living]
 
 **Maintenance:** update source, status, remaining work and evidence when documents or decisions change. Add deliverables when a real gap is confirmed; do not use this grouped index as an invented exhaustive denominator. For immediate status use [[academy-pmo-authoring-dashboard-v0.1|dashboard]]; for open decisions use [[academy-pmo-decisions-risks-open-items-v0.1|open items]].
 
+**Level 2 authoring in progress:** [[academy-l2-lesson-delivery-and-content-lineage-v0.1|Lesson delivery and lineage]] and [[academy-l2-tutor-teaching-and-context-v0.1|Tutor teaching and context]] are two new drafts addressing detail missing from initial systems. The full nine-foundation assessment and total further file count remain open.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -73,3 +75,4 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | Indexed eight-source substantive Level 2 review batch. |
 | v0.1 | 2026-11-23 | Added Level 2 logical-system architecture relocation record. |
 | v0.1 | 2026-11-23 | Recorded the current named Level 2 source-file and component-row counts. |
+| v0.1 | 2026-11-23 | Linked first two substantive Level 2 architecture drafts; full foundation reconciliation remains open. |
