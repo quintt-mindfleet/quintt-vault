@@ -27,7 +27,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review the next A11 batch | [[academy-a11-fresh-source-exception-review-batch-v0.1|A11 fresh-source exception review batch]] | Five selected exception traces and one separate exact-correction proposal; drafts. |
+| Review the next A12 batch | [[academy-a12-fresh-data-enforcement-review-batch-v0.1|A12 fresh data and enforcement batch]] | Four selected traces and one separate exact correction proposal; draft. |
+| Review the next A11 batch | [[academy-a11-fresh-source-exception-review-batch-v1.0|A11 fresh-source exception review batch]] | Five selected traces approved; six exact corrections applied to three next versions (D-441). |
 | Review AG assessment updates | [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment controlled proposal]] | Three source-backed additions/checks and one legacy-reference correction; draft for approval. |
 | Review AG/FDE assessment source trace | [[academy-ag-fde-formal-assessment-current-source-trace-v1.0|AG/FDE formal assessment trace]] | Selected programme-to-specification trace approved (D-439); details and independent checks remain open. |
 | Review A11 fresh journeys | [[academy-a11-fresh-baseline-journey-and-boundary-review-v1.0|Journey and boundary review]] | Eight selected journeys approved (D-438); further source trace remains. |
@@ -37,7 +38,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | Find an approved decision | [[academy-decision-topic-map-v0.1|Browse by subject]]; [[academy-pmo-master-index-v0.1|PMO master index]] | Subject matches are provisional. Master index is authoritative; [[academy-pmo-decision-register-v0.1|decision register]] mirrors it and trace batches are supporting evidence. |
 | Check build or release | [[academy-development-tracker-v0.1|Development tracker]] and [[academy-test-and-readiness-gate-plan-v1.0|Readiness gate plan]] | Development is paused; initial gate plan is approved but no gate is recorded as passed. Release needs separate approval. |
 | Find programme or audio work | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway proposal]]; [[academy-fqp-qualification-source-clause-review-v0.1|FQP review]]; [[academy-tutor-scripts-index-v0.1|Tutor scripts index]]; [[academy-audio-filename-dictionary-v0.3|Audio filename dictionary]] | FQP amendment approved/applied; source review remains draft. Scripts and audio have separate authoring, QC and release requirements. |
-| Understand the personas | [[academy-nex-persona-charter-v1.0|Nex charter]], [[academy-persona-foundation-architecture-v1.0|Persona foundation]], [[academy-persona-workforce-coordination-detailed-specification-v1.0|approved coordination]] | Approved initial boundaries and coordination; charters do not create live access. |
+| Understand the personas | [[academy-nex-persona-charter-v1.0|Nex charter]], [[academy-persona-foundation-architecture-v1.0|Persona foundation]], [[academy-persona-workforce-coordination-detailed-specification-v1.1|approved coordination]] | Approved initial boundaries and coordination; charters do not create live access. |
 
 For present status, use the linked records rather than treating this page as a live dashboard. The initial gap inventory is [[academy-gap-integration-progress-count-v0.1|75 completed of 75 scoped IDs]], not overall Academy completion.
 
@@ -72,13 +73,13 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 60 |
+| `00_PMO-and-Control` | 65 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
 | `04_Architecture` | 44 |
 | `05_ADR` | 0 |
-| `06_Specifications` | 59 |
+| `06_Specifications` | 60 |
 | `07_Data-Model` | 0 |
 | `08_Contracts` | 0 |
 | `09_Engineering-and-Build` | 0 |
