@@ -91,18 +91,18 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 28
-**Current position FEN:** `r3k2r/ppp1n3/2n5/5p2/3p2b1/8/1PQN1P1q/2R1RK2 w kq - 0 28`
+**Status:** awaiting Black (AG) — move 29
+**Current position FEN:** `r3k2r/ppp1n3/2n5/5p2/3p4/7b/1PQNKP1q/2R1R3 w kq - 2 29`
 
 ```
 8  r . . . k . . r     Black rooks on a8 and h8, castling rights restored
 7  p p p . n . . .
 6  . . n . . . . .     c6 Black horse
 5  . . . . . p . .     f5 Black soldier
-4  . . . p . . b .     d4 Black soldier, g4 Black bishop
-3  . . . . . . . .     (h3 empty — it was a soldier, not a rook)
-2  . P Q N . P . q     d2 horse, h2 Black queen (h2 soldier gone)
-1  . . R . R K . .     c1 + e1 White rooks, f1 White king
+4  . . . p . . . .     d4 Black soldier
+3  . . . . . . . b     h3 Black bishop (checking, pins towards e2)
+2  . P Q N K P . q     d2 horse, e2 White king, h2 Black queen
+1  . . R . R . . .     c1 + e1 White rooks
    a b c d e f g h
 ```
 
@@ -137,7 +137,8 @@ The agent translates these into standard chess notation internally, because that
 | 25 | Q D3–C2 | Q D5–D6 |
 | 26 | H F3–D2 | S H3×G2 |
 | 27 | K G1×G2 | Q D6×H2 + |
-| 28 | K G2–F1 | — |
+| 28 | K G2–F1 | B G4–H3 + |
+| 29 | K F1–E2 | — |
 
 **AG's `H G8–E2` query (move 16).** g8 held the horse (not a bishop), and e2 held my queen — the move was unreachable and would have been a capture of the queen by a piece that could not get there. AG confirmed it was a typo for `H G8–E7`, the honest block on the e-file.
 
