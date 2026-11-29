@@ -19,7 +19,7 @@ tags: [academy, pmo, navigation, draft]
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
-**New working draft:** [[academy-development-execution-batch-v0.1|Development execution batch]] links the proposed backlog, workflow and evidence rules; no build is authorised.
+**Current PMO direction (D-464):** Founder approved three primary PMO views now and a development register later. Review the [[academy-pmo-file-disposition-assessment-v0.1|file-by-file disposition]] and [[academy-requirements-authoring-inventory-assessment-v0.1|remaining authoring assessment]] before any moves. The earlier execution batch is deferred draft material.
 
 ## What do you want to know?
 

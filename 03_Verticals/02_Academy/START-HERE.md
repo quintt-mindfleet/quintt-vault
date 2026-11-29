@@ -19,7 +19,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
-**New working draft:** [[academy-development-execution-batch-v0.1|Development execution batch]] links the proposed Arena → OpenCode workflow and first task packs. No build is authorised.
+**Current PMO direction (D-464):** Founder approved three primary PMO views now and a development register later. Review the [[academy-pmo-file-disposition-assessment-v0.1|file-by-file disposition]] and [[academy-requirements-authoring-inventory-assessment-v0.1|remaining authoring assessment]] before any moves. The earlier execution batch is deferred draft material.
 
 ## Founder: where do I go?
 
@@ -96,7 +96,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 171 |
+| `00_PMO-and-Control` | 173 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
