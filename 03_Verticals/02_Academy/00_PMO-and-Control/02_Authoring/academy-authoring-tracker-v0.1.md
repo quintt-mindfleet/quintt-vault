@@ -149,7 +149,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next authoring planning batch:** [[academy-authoring-workstreams-batch-v1.0|Academy authoring workstreams and stories]] sets out 20 approved planning stories across five workstreams (D-456); no sprint, operational authority or overall completion percentage. The earlier AG learner-assessment amendment remains separately pending.
 
-**A11 source evidence in draft:** [[academy-a11-selected-source-clause-inventory-batch-v0.1|A11 selected source-clause inventory]] inventories nine selected detailed-specification requirement tables. Clause-level semantic review and A11-W01 remain open; this is not an authoring-completion or readiness measure.
+**A11 selected source evidence approved (D-457):** [[academy-a11-selected-source-clause-inventory-batch-v1.0|A11 selected source-clause inventory]] inventories nine selected detailed-specification requirement tables. Clause-level semantic review and A11-W01 remain open; this is not an authoring-completion or readiness measure.
+
+**Selected A11 journey traces in draft:** [[academy-a11-selected-authority-trace-batch-v0.1|A11 selected authority and journey traces]] compares five bounded journeys to decisions and current clauses; wider source coverage and A11 closure remain open.
 
 ## Changelog
 
