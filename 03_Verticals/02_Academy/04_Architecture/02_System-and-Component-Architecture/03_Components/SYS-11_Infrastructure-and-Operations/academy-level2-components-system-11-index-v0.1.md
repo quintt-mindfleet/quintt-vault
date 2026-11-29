@@ -21,7 +21,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-24 | Protected data, files and model interfaces | [[academy-component-spec-payments-operations-v1.0|component specification]] |
 | CMP-25 | Monitoring, security, backup and recovery | [[academy-component-spec-payments-operations-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-11-infrastructure-operations-architecture-v1.0|SYS-11 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. No separate component-architecture document has been assumed or created.
+**Actual approved component responsibility definitions:** [[academy-sys-11-infrastructure-operations-architecture-v1.0|SYS-11 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
 
 ## Foundational source groupings
 

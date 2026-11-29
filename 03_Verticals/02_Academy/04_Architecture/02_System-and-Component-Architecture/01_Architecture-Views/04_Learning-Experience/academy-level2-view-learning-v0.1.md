@@ -18,6 +18,8 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **New actual Level 2 draft:** [[academy-l2-lesson-delivery-and-content-lineage-v0.1]] supplements the existing system architecture.
 
+**Related Level 2 architecture drafts:** [[academy-l2-learner-onboarding-and-milestones-v0.1]], [[academy-l2-formal-assessment-and-certification-v0.1]].
+
 ## Foundational inputs and draft traces
 
 - [[academy-learning-experience-architecture-v1.2|Learning source]] → [[academy-foundation-l2-l4-trace-learning-v0.1|Level 2/4 trace and open findings]]
@@ -58,3 +60,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
 | v0.1 | 2026-11-23 | Added direct links to relocated approved system architecture files. |
 | v0.1 | 2026-11-23 | Linked newly drafted Level 2 architecture detail. |
+| v0.1 | 2026-11-23 | Linked additional source-derived Level 2 drafts for review. |

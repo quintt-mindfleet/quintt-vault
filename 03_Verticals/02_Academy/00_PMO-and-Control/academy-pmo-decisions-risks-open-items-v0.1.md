@@ -46,6 +46,8 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Level 2 authoring in progress:** [[academy-l2-lesson-delivery-and-content-lineage-v0.1|Lesson delivery and lineage]] and [[academy-l2-tutor-teaching-and-context-v0.1|Tutor teaching and context]] are two new drafts addressing detail missing from initial systems. The full nine-foundation assessment and total further file count remain open.
 
+**Level 2 substantive authoring:** [[academy-level2-completion-inventory-v0.1|Eleven new source-derived architecture drafts]] are now in component folders (two in the first batch, nine in the second). They require Founder review; full nine-foundation coverage and further file count are not established.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -67,3 +69,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Recorded logical system file placement; coverage remains to be established. |
 | v0.1 | 2026-11-23 | Recorded Level 2 placement check without implying full architecture completeness. |
 | v0.1 | 2026-11-23 | Linked first two substantive Level 2 architecture drafts; full foundation reconciliation remains open. |
+| v0.1 | 2026-11-23 | Recorded second Level 2 architecture drafting batch and open verification. |

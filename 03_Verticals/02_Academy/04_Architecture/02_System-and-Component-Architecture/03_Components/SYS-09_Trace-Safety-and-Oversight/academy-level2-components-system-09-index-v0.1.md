@@ -21,7 +21,11 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-20 | Minimised linked events and scoped review | [[academy-component-spec-support-safety-v1.0|component specification]] |
 | CMP-21 | Pause, restart and incident response | [[academy-component-spec-support-safety-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-09-trace-safety-architecture-v1.0|SYS-09 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. No separate component-architecture document has been assumed or created.
+**Actual approved component responsibility definitions:** [[academy-sys-09-trace-safety-architecture-v1.0|SYS-09 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
+
+**Additional substantive Level 2 drafts:**
+
+- [[academy-l2-trace-pause-and-recovery-v0.1|Trace, pause and recovery]] — draft
 
 ## Foundational source groupings
 
@@ -55,3 +59,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
+| v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |

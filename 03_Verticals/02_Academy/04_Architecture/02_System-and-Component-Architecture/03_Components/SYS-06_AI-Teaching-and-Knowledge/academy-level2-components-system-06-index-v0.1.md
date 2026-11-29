@@ -21,9 +21,11 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-13 | Tutor interaction and optional learner context | [[academy-component-spec-tutor-retrieval-v1.0|component specification]] |
 | CMP-14 | Scoped content retrieval | [[academy-component-spec-tutor-retrieval-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-06-ai-teaching-knowledge-architecture-v1.0|SYS-06 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. No separate component-architecture document has been assumed or created.
+**Actual approved component responsibility definitions:** [[academy-sys-06-ai-teaching-knowledge-architecture-v1.0|SYS-06 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
 
 **New Level 2 detail for review:** [[academy-l2-tutor-teaching-and-context-v0.1]] (draft; supplements but does not supersede the approved source).
+
+**Shared Level 2 draft:** [[academy-l2-corpus-admission-and-scoped-retrieval-v0.1]] describes cross-system responsibilities; stored once in its primary component folder.
 
 ## Foundational source groupings
 
@@ -63,3 +65,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new draft Level 2 component architecture detail. |
+| v0.1 | 2026-11-23 | Linked shared cross-system architecture draft. |
