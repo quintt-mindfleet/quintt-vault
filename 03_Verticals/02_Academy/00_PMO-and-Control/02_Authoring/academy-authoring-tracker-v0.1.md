@@ -35,6 +35,10 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Current priority (D-459):** [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] records the approved first five developer-facing component files and planned component, data and contract work (D-460). Approved programme and tutor-script files are complete inputs, not a recurring review stream. Build design, readiness, local configuration and development follow separately; earlier programme-review stories do not create a new mandatory reconciliation.
 
+## Development execution authoring — draft (D-463)
+
+[[academy-development-execution-batch-v0.1|Twelve-file working batch]] proposes the task-to-prompt-to-evidence loop, a starting backlog and development-to-production gates for Founder review. No task or gate is accepted; execution remains separately authorised.
+
 ## Developer-facing authoring cohort — current status (D-461)
 
 **20 of 20 planned substantive files authored and Founder-approved:** five initial component specifications (D-460), then six component specifications, five logical data dictionaries and four logical contract files (D-461). This is only the approved working cohort, not a claim that every Academy requirement is complete or development-ready. The working cohort may need a controlled amendment or further file if a material gap is discovered. No candidate checks are executed. Programme and tutor scripts remain complete locked inputs, not a recurring source-review stream.
@@ -67,7 +71,7 @@ The [[academy-component-specification-authoring-plan-v1.0|approved cohort plan]]
 
 **Next:** [[academy-build-design-discussion-v0.1|Build design discussion]] sets out an initial application-shape recommendation and open choices for Founder discussion. It is not a build decision or readiness pass.
 
-**Developer data and contract designs (D-462):** [[academy-developer-design-shared-conventions-v0.1|Ten-file developer data and contract design batch]] now links ten newly authored draft files: five PostgreSQL-oriented data designs, four operation-contract proposals and shared conventions. These are pending Founder review, retain material open design and privacy choices, and do not establish development readiness or authorise environment setup.
+**Developer data and contract designs (D-463):** [[academy-developer-design-shared-conventions-v1.0|Ten approved designs]] comprise five PostgreSQL-oriented data designs, four operation-contract designs and shared conventions. Approval is at stated scope; open choices and unexecuted checks remain. This does not establish readiness or authorise setup.
 
 ## Detailed authoring in progress
 
