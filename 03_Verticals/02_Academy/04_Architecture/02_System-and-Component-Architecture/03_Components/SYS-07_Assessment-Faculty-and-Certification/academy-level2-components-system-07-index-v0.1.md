@@ -43,6 +43,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved programme-specific Level 2 architecture (D-486):** [[academy-l2-fde-professional-review-conversation-boundary-v1.0|FDE Professional Review conversation]], [[academy-l2-fde-capability-evidence-and-human-outcome-v1.0|FDE capability evidence and human outcome]].
 
+**New programme-specific handoff drafts for Founder review:** [[academy-l2-ag-assessment-assistance-and-integrity-v0.1|AG assistance and integrity]], [[academy-l2-ag-professional-review-case-and-evidence-v0.1|AG review case and evidence]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -93,3 +95,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 draft(s) for review. |
 | v0.1 | 2026-11-23 | Linked five programme-specific Level 2 drafts for Founder review. |
 | v0.1 | 2026-11-23 | Linked programme-specific Level 2 drafts for review. |
+| v0.1 | 2026-11-23 | Linked programme-specific Level 2 handoff drafts for review. |

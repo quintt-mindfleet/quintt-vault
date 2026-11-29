@@ -44,6 +44,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved programme-specific Level 2 architecture (D-486):** [[academy-l2-ag-risk-knowledge-and-internal-ip-boundary-v1.0|AG risk teaching and internal IP]], [[academy-l2-ag-formative-practice-and-eligibility-handoff-v1.0|AG practice and eligibility]], [[academy-l2-fde-progressive-project-and-practice-boundary-v1.0|FDE progressive practice]].
 
+**New programme-specific handoff drafts for Founder review:** [[academy-l2-fde-local-project-practice-safety-boundary-v0.1|FDE local project practice safety]], [[academy-l2-fde-guidance-source-and-mock-integration-v0.1|FDE guidance and mock integration]], [[academy-l2-fde-evaluation-evidence-and-value-handoff-v0.1|FDE evaluation and value handoff]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -102,3 +104,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary draft. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary draft(s) for review. |
 | v0.1 | 2026-11-23 | Linked programme-specific Level 2 drafts for review. |
+| v0.1 | 2026-11-23 | Linked programme-specific Level 2 handoff drafts for review. |

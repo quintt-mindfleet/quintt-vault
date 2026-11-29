@@ -92,7 +92,7 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **Level 2 approval (D-486):** [[academy-level2-completion-inventory-v0.1|Five programme-specific learning, content and assessment architectures]] are approved at stated scope. Full foundational coverage and role-cell reconciliation remain open.
 
-**Next Level 2 batch:** [[academy-level2-completion-inventory-v0.1|Selected nine-foundation comparison]] has not yet established five distinct missing handoffs. Continue clause and role-cell reconciliation before authoring; no new batch is claimed.
+**Current Level 2 batch:** [[academy-level2-completion-inventory-v0.1|Five AG and FDE handoff drafts]] await Founder review after further programme-source investigation. Full foundation coverage and role-cell reconciliation remain open.
 
 ## Changelog
 
@@ -132,3 +132,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Recorded D-484 approval and linked five programme-specific Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-485 approval and linked five further programme-specific Level 2 drafts. |
 | v0.1 | 2026-11-23 | Recorded D-486 approval and selected next-batch investigation; no new batch established. |
+| v0.1 | 2026-11-23 | Linked five further programme-specific Level 2 drafts for review. |
