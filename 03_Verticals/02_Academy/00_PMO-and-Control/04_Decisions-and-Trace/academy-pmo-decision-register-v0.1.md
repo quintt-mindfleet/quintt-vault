@@ -464,6 +464,7 @@ tags: [academy, pmo, decisions, living]
 | D-444 | Decision | Founder approved the selected A12 logical lifecycle authoring batch and D-424–443 decision trace presented in PR #633, and directed further authoring. | Four logical lifecycle artifacts, [[academy-decision-trace-batch-424-443-v1.0|principal-direction trace]] and [[academy-a12-logical-lifecycle-authoring-batch-v1.0|batch index]] are approved at their stated scope; unresolved design and unexecuted checks remain. The earlier AG assessment amendment is separately pending; no build, live activity or release is authorised. |
 | D-445 | Decision | Founder approved the selected A12 learning, memory, assessment, safety and support lifecycle batch presented in PR #634, and directed further authoring. | Five selected [[academy-a12-learning-safety-lifecycle-batch-v1.0|logical lifecycle artifacts and their index]] are approved at stated authoring scope; unresolved design and unexecuted checks remain. The earlier AG assessment controlled amendment remains separately pending; no learner, service, build or release activity is authorised. |
 | D-446 | Decision | Founder approved the selected A11 component-flow authoring batch presented in PR #635 and directed further authoring. | Five [[academy-a11-component-flow-authoring-batch-v1.0|component flow maps and their index]] are approved at stated selected scope; wider source and exception coverage and final A11 closure remain open. The earlier AG assessment amendment remains separately pending; no development, deployment, system testing or release is authorised. |
+| D-447 | Decision | Founder approved the selected A11 exception review batch presented in PR #636 and directed further authoring. | Five [[academy-a11-selected-exception-review-batch-v1.0|selected exception reviews and their index]] are approved at stated authoring scope; wider exception/source coverage and final A11 closure remain open. The earlier AG assessment amendment remains separately pending; no development, deployment, system testing or release is authorised. |
 
 ## Changelog
 
@@ -492,3 +493,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded D-444 approval of four selected logical lifecycles and D-424–443 trace. |
 | v0.1 | 2026-11-23 | Recorded D-445 approval of five selected learning, memory, assessment, safety and support lifecycles. |
 | v0.1 | 2026-11-23 | Recorded D-446 selected A11 component-flow approval. |
+| v0.1 | 2026-11-23 | Recorded D-447 selected exception review approval. |
