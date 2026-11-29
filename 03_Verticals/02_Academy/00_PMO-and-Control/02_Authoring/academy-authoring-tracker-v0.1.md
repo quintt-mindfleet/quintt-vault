@@ -33,6 +33,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
+**Current priority (D-459):** [[academy-component-specification-authoring-plan-v0.1|Component, data and contract authoring plan]] drafts the first five developer-facing component files and proposes the remaining component, data and contract work. Approved programme and tutor-script files are complete inputs, not a recurring review stream. Build design, readiness, local configuration and development follow separately; earlier programme-review stories do not create a new mandatory reconciliation.
+
 ## Detailed authoring in progress
 
 - [[academy-identity-account-access-detailed-specification-v1.8|Identity, Accounts and Access detailed specification v1.8]] — Founder-approved initial specification; open questions and unexecuted checks remain.
