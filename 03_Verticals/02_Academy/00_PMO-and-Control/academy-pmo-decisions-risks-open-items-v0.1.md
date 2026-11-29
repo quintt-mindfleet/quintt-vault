@@ -18,13 +18,14 @@ tags: [academy, pmo, primary-view, living]
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-467; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-468; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
 | Item | Status / impact | Next action and source |
 |---|---|---|
 | Requirements completeness | Open; no approved overall denominator or development-ready determination. | Use [[academy-requirements-authoring-inventory-assessment-v0.1|candidate authoring inventory]] and confirm actual gaps against current sources. |
+| Design lineage metadata | 22 approved v1.0 documents incorrectly self-reference in `supersedes`; content approval remains unchanged. | [[academy-design-supersession-metadata-correction-proposal-v0.1|Review scoped correction proposal]]; originals are locked and untouched. |
 | Application shape, repository and stack | Open; proposed modular approach is not approved. | Review [[academy-build-design-discussion-v0.1|build design discussion]] and choose when sufficient evidence exists. |
 | PostgreSQL trusted context and independent enforcement | Open design; policy requirements exist, implementation not selected. | Resolve trusted identity, roles, pooling and non-database boundaries in [[academy-postgresql-enforcement-policy-design-v1.2|policy design]] and [[academy-developer-design-shared-conventions-v1.0|detailed designs]]. |
 | Data lifecycle, money precision and timing | Open where source designs say so. | Determine applicable retention, privacy review, credit and expiry precision; do not invent legal or commercial terms. |
@@ -48,3 +49,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Established primary PMO view following D-465; no build or release authority. |
 | v0.1 | 2026-11-23 | Linked draft observability authoring and D-466; decisions and completion remain open. |
 | v0.1 | 2026-11-23 | Recorded observability approval and product-interaction drafts (D-467); remaining authoring continues. |
+| v0.1 | 2026-11-23 | Recorded interaction approval, infrastructure drafts and lineage correction proposal (D-468). |
