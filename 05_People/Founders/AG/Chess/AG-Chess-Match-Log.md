@@ -91,8 +91,8 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 8
-**Current position FEN:** `r1bqk1nr/ppp3p1/2n1pP2/b2p3p/3P4/2PB1N2/PP3PPP/RNBQ1RK1 b kq - 0 8`
+**Status:** awaiting Black (AG) — move 9
+**Current position FEN:** `r1b1k1nr/ppp3p1/2n1pq2/b2p3p/3P4/2PBBN2/PP3PPP/RN1Q1RK1 b kq - 1 9`
 
 ```
 8  r n b q k b n r     Black (AG) at top
@@ -117,7 +117,8 @@ The agent translates these into standard chess notation internally, because that
 | 5 | S C2–C3 | B B4–A5 |
 | 6 | B F1–D3 | S H7–H5 |
 | 7 | O–O (K G1, R F1) | S F7–F6 |
-| 8 | S E5×F6 | — |
+| 8 | S E5×F6 | Q D8×F6 |
+| 9 | B C1–E3 | — |
 
 **AG's `F2–F3` query (move 7).** AG announced `F2–F3`; f2 held a White soldier and f3 a White horse, and no Black piece could reach f2, so it was rejected and confirmed as `S F7–F6`.
 
