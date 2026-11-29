@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # Level 2 — System and component architecture navigation
 
-This is an index of existing source documents, not a new approved architecture or a completed semantic reconciliation. It organises the approved integrated map under seven architectural views and provides routes to the **11 existing logical systems and 26 existing logical components**. The 11 system designs and 11 grouped component specifications remain in their current Level 3 locations, with their original approval and version history. Folder counts do not decide product architecture, build topology, repositories or number of components.
+This is an index of existing source documents, not a new approved architecture or a completed semantic reconciliation. It organises the approved integrated map under seven architectural views and provides routes to the **11 existing logical systems and 26 existing logical components**. The 11 existing logical system architecture files now sit in their Level 2 system folders; the 11 grouped component specifications remain in their Level 3 location. All retain their existing approval and version history. Folder counts do not decide product architecture, build topology, repositories or number of components.
 
 **Current status:** [[academy-level2-completion-inventory-v0.1|Completed and pending file inventory]] and [[academy-level2-authorisation-action-audit-v0.1|59-action Authorisation matrix boundary mapping]] and [[academy-level2-authorisation-role-cell-reconciliation-v0.1|role-cell review]] record work and remaining reconciliation; neither is a completed semantic review.
 
@@ -34,7 +34,7 @@ This is an index of existing source documents, not a new approved architecture o
 
 ## System and component inventory
 
-| System | Existing logical components | Level 2 navigation | Existing system design / specification |
+| System | Existing logical components | Level 2 navigation | System architecture / specification |
 |---|---|---|---|
 | SYS-01 Identity and Access | CMP-01, CMP-02, CMP-03 | [[academy-level2-system-01-index-v0.1|system]] / [[academy-level2-components-system-01-index-v0.1|components]] | [[academy-sys-01-identity-access-architecture-v1.0|system design]] / [[academy-sys-01-identity-access-specification-v1.0|specification]] |
 | SYS-02 Persona Workforce | CMP-11, CMP-12 | [[academy-level2-system-02-index-v0.1|system]] / [[academy-level2-components-system-02-index-v0.1|components]] | [[academy-sys-02-persona-workforce-architecture-v1.0|system design]] / [[academy-sys-02-persona-workforce-specification-v1.0|specification]] |
@@ -48,9 +48,13 @@ This is an index of existing source documents, not a new approved architecture o
 | SYS-10 Payments and Communications | CMP-22, CMP-23 | [[academy-level2-system-10-index-v0.1|system]] / [[academy-level2-components-system-10-index-v0.1|components]] | [[academy-sys-10-payments-communications-architecture-v1.0|system design]] / [[academy-sys-10-payments-communications-specification-v1.0|specification]] |
 | SYS-11 Infrastructure and Operations | CMP-24, CMP-25 | [[academy-level2-system-11-index-v0.1|system]] / [[academy-level2-components-system-11-index-v0.1|components]] | [[academy-sys-11-infrastructure-operations-architecture-v1.0|system design]] / [[academy-sys-11-infrastructure-operations-specification-v1.0|specification]] |
 
+**Components:** the approved Level 2 component architecture is defined in the shared integrated map, which covers all 26 logical responsibilities. The component folders contain navigation; no separate component-architecture documents were found. Eleven grouped component specifications remain in the specifications folder and may span more than one system; their links are in the component routes. Do not duplicate or reclassify them as individually approved architecture files.
+
+[[academy-level2-system-architecture-relocation-manifest-v0.1|Relocation manifest]] records the actual system-file moves.
+
 ## What is and is not complete
 
-The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing grouped component specs and system designs are linked, not redrafted or reclassified. The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
+The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing logical system architecture files have been moved byte-for-byte to the Level 2 system folders; grouped component specs remain in their existing Level 3 location. No source was redrafted. The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
 
 **Not proven complete:** the earlier trace is not clause-by-clause and does not establish whether the existing 11/26 are sufficient. In particular, authorisation/tenant action-level mapping, privileged controls, consent and retention, persona lifecycle, publishing, notices and recovery need further validation. No new system or architecture file is invented to fill a suspected gap. Bring any verified gap or conflict to the Founder before authoring or amending a source.
 
@@ -64,3 +68,4 @@ No Level 4 reorganisation, source-content edit, database, application, environme
 | v0.1 | 2026-11-23 | Linked Level 2 file inventory and Authorisation action mapping. |
 | v0.1 | 2026-11-23 | Linked Authorisation role-cell review. |
 | v0.1 | 2026-11-23 | Linked eight-source Level 2 review batch. |
+| v0.1 | 2026-11-23 | Recorded placement of actual approved logical system architecture files into Level 2 folders. |

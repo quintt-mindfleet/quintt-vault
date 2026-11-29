@@ -33,8 +33,23 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 The corpus boundary and lesson blueprint appear in all applicable views without copying their source files. Level 4 requirements remain in their current authoritative locations, referenced from the linked traces; Level 4 organisation is not performed in this Level 2 work. Any genuinely missing responsibility or conflict is an open finding to discuss with the Founder, not permission to redraft.
 
+## Approved logical system architecture files
+
+The actual approved files are stored once in their respective Level 2 system folders; these links do not imply exclusive ownership by this foundation.
+
+- [[academy-sys-01-identity-access-architecture-v1.0|SYS-01 system architecture]]
+- [[academy-sys-02-persona-workforce-architecture-v1.0|SYS-02 system architecture]]
+- [[academy-sys-03-learner-organisation-architecture-v1.0|SYS-03 system architecture]]
+- [[academy-sys-04-programme-entitlements-architecture-v1.0|SYS-04 system architecture]]
+- [[academy-sys-07-assessment-faculty-architecture-v1.0|SYS-07 system architecture]]
+- [[academy-sys-08-support-governance-architecture-v1.0|SYS-08 system architecture]]
+- [[academy-sys-09-trace-safety-architecture-v1.0|SYS-09 system architecture]]
+- [[academy-sys-10-payments-communications-architecture-v1.0|SYS-10 system architecture]]
+- [[academy-sys-11-infrastructure-operations-architecture-v1.0|SYS-11 system architecture]]
+
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
+| v0.1 | 2026-11-23 | Added direct links to relocated approved system architecture files. |

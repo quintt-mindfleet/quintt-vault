@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # SYS-05 — Content and Delivery
 
-**Level 2 authority:** [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]]. **Related Level 3 sources:** [[academy-sys-05-content-delivery-architecture-v1.0|approved system design]] and [[academy-sys-05-content-delivery-specification-v1.0|approved system specification]]. They remain at their existing locations and retain their original scope and status.
+**Level 2 authority:** [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]]. **Approved logical system architecture (in this folder):** [[academy-sys-05-content-delivery-architecture-v1.0|open system architecture]]. **Related Level 3 source:** [[academy-sys-05-content-delivery-specification-v1.0|approved system specification]]. The architecture was relocated without content changes; the system specification remains in its existing location. Both retain their original scope and status.
 
 **Components:** [[academy-level2-components-system-05-index-v0.1|component navigation for this system]].
 
@@ -56,3 +56,4 @@ These rows come from the grouped source traces, not a verified exhaustive clause
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
+| v0.1 | 2026-11-23 | Linked approved logical architecture relocated into this Level 2 folder; its content is unchanged. |

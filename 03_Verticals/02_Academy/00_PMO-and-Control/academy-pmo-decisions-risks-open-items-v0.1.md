@@ -18,14 +18,14 @@ tags: [academy, pmo, primary-view, living]
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-471; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-472; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
 | Item | Status / impact | Next action and source |
 |---|---|---|
 | Requirements completeness | Open; no approved overall denominator or development-ready determination. | Use [[academy-requirements-authoring-inventory-assessment-v0.1|candidate authoring inventory]] and confirm actual gaps against current sources. |
-| Architecture-to-schema coverage | All 11 systems and 26 components have grouped specification files. [[academy-level2-navigation-index-v0.1|Level 2 navigation]] connects the existing approved sources; [[academy-foundation-l2-l4-trace-index-v0.1|nine-source Level 2/4 review]] maps grouped requirements. [[academy-level2-authorisation-action-audit-v0.1|59 matrix actions]] have candidate boundaries and related approved requirement references; [[academy-level2-authorisation-role-cell-reconciliation-v0.1|272 source role/action cells]] are transcribed; role-cell semantic comparison remains incomplete; [[academy-level2-semantic-review-batch-v0.1|eight-source review]] checks selected substantive groups, not exhaustive coverage. | [[academy-top-down-authoring-coverage-audit-v0.1|Draft audit]]; validate gaps and establish final table and file inventory. |
+| Architecture-to-schema coverage | All 11 systems and 26 components have grouped specification files. [[academy-level2-navigation-index-v0.1|Level 2 navigation]] connects existing approved sources; 11 actual logical system architecture files now reside in their Level 2 folders; [[academy-foundation-l2-l4-trace-index-v0.1|nine-source Level 2/4 review]] maps grouped requirements. [[academy-level2-authorisation-action-audit-v0.1|59 matrix actions]] have candidate boundaries and related approved requirement references; [[academy-level2-authorisation-role-cell-reconciliation-v0.1|272 source role/action cells]] are transcribed; role-cell semantic comparison remains incomplete; [[academy-level2-semantic-review-batch-v0.1|eight-source review]] checks selected substantive groups, not exhaustive coverage. | [[academy-top-down-authoring-coverage-audit-v0.1|Draft audit]]; validate gaps and establish final table and file inventory. |
 | Design lineage metadata | Corrected in v1.1 successors (D-469); substantive approvals unchanged. | [[academy-design-supersession-metadata-correction-proposal-v1.0|Approved correction and lineage mapping]]; archived v1.0 retains its historical self-reference. |
 | Application shape, repository and stack | Open; proposed modular approach is not approved. | Review [[academy-build-design-discussion-v0.1|build design discussion]] and choose when sufficient evidence exists. |
 | PostgreSQL trusted context and independent enforcement | Open design; policy requirements exist, implementation not selected. | Resolve trusted identity, roles, pooling and non-database boundaries in [[academy-postgresql-enforcement-policy-design-v1.2|policy design]] and [[academy-developer-design-shared-conventions-v1.1|detailed designs]]. |
@@ -62,3 +62,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Updated action-level supporting evidence; role-cell and other source trace remain open. |
 | v0.1 | 2026-11-23 | Linked Authorisation role-cell review and preserved completeness warning. |
 | v0.1 | 2026-11-23 | Added eight-source selected substantive review and retained completeness limitation. |
+| v0.1 | 2026-11-23 | Recorded logical system file placement; coverage remains to be established. |

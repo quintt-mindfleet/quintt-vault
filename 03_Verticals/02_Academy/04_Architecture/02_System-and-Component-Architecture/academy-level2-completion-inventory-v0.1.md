@@ -21,11 +21,11 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 | File / group | Number of files | Status and Level |
 |---|---:|---|
 | [[academy-system-and-component-architecture-v1.1|Integrated system/component architecture]] | 1 | Locked; Level 2 logical register, 11 systems and 26 components. |
-| Eleven individual system architecture/design documents, listed below | 11 | Locked; currently kept in Level 3 system designs and linked to the Level 2 register. |
+| Eleven individual logical system architecture documents, listed below | 11 | Locked; moved byte-for-byte to the corresponding Level 2 system folders; content and approval unchanged. |
 | Eleven system specifications and eleven grouped component specifications, linked from the [[academy-level2-navigation-index-v0.1|Level 2 navigation]] | 22 | Locked at stated scope; supporting Level 3 specifications, not 22 additional Level 2 architectures. |
 | Seven architecture views, eleven system indexes, eleven component indexes and one main index | 30 | Draft navigation files; no new approval of architecture or separate mandatory specification is implied. |
 
-| System | Approved Level 3 system architecture | Level 2 component route |
+| System | Approved logical system architecture | Level 2 component route |
 |---|---|---|
 | SYS-01 Identity and Access | [[academy-sys-01-identity-access-architecture-v1.0|System architecture]] | [[academy-level2-components-system-01-index-v0.1|Components]] |
 | SYS-02 Persona Workforce | [[academy-sys-02-persona-workforce-architecture-v1.0|System architecture]] | [[academy-level2-components-system-02-index-v0.1|Components]] |
@@ -57,7 +57,7 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Level 4:** cross-cutting sources are referenced by the grouped traces, but detailed Level 4 organisation and coverage remain separate. Founder approval of the twelve communications files is recorded in D-471; controlled version promotion is still pending and does not count as a Level 2 architecture gap. AG amendment and #648 remain separately pending, not presumed prerequisites.
 
-No existing approved source was rewritten, moved, or promoted. No test, database or build was performed. The 59-row matrix is action-name mapping, not a completed role-cell semantic review; the eight other source reviews have selected substantive comparisons, but remain grouped rather than exhaustive clause-level reviews.
+No existing approved source was rewritten or promoted. Eleven logical system architectures were later moved byte-for-byte as recorded in [[academy-level2-system-architecture-relocation-manifest-v0.1|the relocation manifest]]. No test, database or build was performed. The 59-row matrix is action-name mapping, not a completed role-cell semantic review; the eight other source reviews have selected substantive comparisons, but remain grouped rather than exhaustive clause-level reviews.
 
 ## Changelog
 
@@ -67,3 +67,4 @@ No existing approved source was rewritten, moved, or promoted. No test, database
 | v0.1 | 2026-11-23 | Updated Authorisation inventory after action-specific supporting-evidence check; role-cell and other source reconciliation still open. |
 | v0.1 | 2026-11-23 | Linked Authorisation source role-cell transcription and evidence; detailed semantic review remains open. |
 | v0.1 | 2026-11-23 | Linked batch of eight selected substantive source reviews; exhaustive Level 2 coverage remains open. |
+| v0.1 | 2026-11-23 | Recorded relocation of 11 actual system architecture files into Level 2 folders; no substantive change. |
