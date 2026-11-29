@@ -91,17 +91,17 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 1
-**Current position FEN:** `rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1`
+**Status:** awaiting Black (AG) — move 3
+**Current position FEN:** `rnbqkbnr/pp3ppp/4p3/2ppP3/3P4/2P5/PP3PPP/RNBQKBNR b KQkq - 0 4`
 
 ```
 8  r n b q k b n r     Black (AG) at top
-7  p p p p p p p p
-6  . . . . . . . .
+7  p p p p . p p p
+6  . . . . p . . .     e6 = Black soldier
 5  . . . . . . . .
-4  . . . . P . . .     e4 = White soldier
+4  . . . P P . . .     d4, e4 = White soldiers
 3  . . . . . . . .
-2  P P P P . P P P
+2  P P P . . P P P
 1  R N B Q K B N R     White (agent) at bottom
    a b c d e f g h
 ```
@@ -110,7 +110,12 @@ The agent translates these into standard chess notation internally, because that
 
 | Move | White (agent) | Black (AG) |
 |---|---|---|
-| 1 | S E2–E4 | — |
+| 1 | S E2–E4 | S E7–E6 |
+| 2 | S D2–D4 | S D7–D5 |
+| 3 | S E4–E5 | S C7–C5 |
+| 4 | S C2–C3 | — |
+
+**Ambiguity in AG's move-1 message (recorded for the log's own sake):** AG sent `E7–D6` and then `E7–E6` in the same message. Treated as a correction — the second line is the move played. `E7–D6` was never accepted, so no board reset was needed; flagging it here only so the sequence is auditable.
 
 **Note on notation columns:** the left data column is always White's move, the right is always Black's — but who is who changes per match, so the header names the player, not just the colour.
 
