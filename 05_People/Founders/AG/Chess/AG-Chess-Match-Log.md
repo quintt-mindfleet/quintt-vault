@@ -91,8 +91,8 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 10
-**Current position FEN:** `r1b1k1nr/ppp3p1/2n2q2/b2pp2p/2PP4/3BBN2/PP3PPP/RN1Q1RK1 b kq - 0 10`
+**Status:** awaiting Black (AG) — move 11
+**Current position FEN:** `r1b1k1nr/ppp3p1/2n2q2/b2p2Bp/2Pp4/3B1N2/PP3PPP/RN1Q1RK1 b kq - 1 11`
 
 ```
 8  r n b q k b n r     Black (AG) at top
@@ -119,7 +119,10 @@ The agent translates these into standard chess notation internally, because that
 | 7 | O–O (K G1, R F1) | S F7–F6 |
 | 8 | S E5×F6 | Q D8×F6 |
 | 9 | B C1–E3 | S E6–E5 |
-| 10 | S C3–C4 | — |
+| 10 | S C3–C4 | S E5×D4 |
+| 11 | B E3–G5 | — |
+
+**Engine note (move 11).** No Stockfish binary is reachable in this sandbox (`pip install stockfish` returns the Python wrapper only; no NNUE file and no network to fetch one). Stand-in: a purpose-written alpha-beta searcher over `python-chess` (material + piece-square tables, quiescence) kept at `/tmp/eng2.py`. It is a weak guide, not an authority — legality is still checked by `python-chess` alone. At depth 4 after 10...exd4 it preferred `Bg5` (~-5) over `cxd5` (~-85) and `Bc1`.
 
 **AG's `F2–F3` query (move 7).** AG announced `F2–F3`; f2 held a White soldier and f3 a White horse, and no Black piece could reach f2, so it was rejected and confirmed as `S F7–F6`.
 
