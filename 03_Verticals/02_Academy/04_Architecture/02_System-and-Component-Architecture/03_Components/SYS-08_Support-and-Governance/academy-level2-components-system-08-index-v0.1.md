@@ -31,6 +31,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-sensitive-support-access-and-review-v1.0|Sensitive support access and review]] — approved at stated scope (D-480).
 
+**New source-derived drafts for Founder review:** [[academy-l2-pris-disclosure-and-lesson-audit-v0.1|Pris disclosure and lesson-scoped audit]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -60,3 +62,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked new substantive Level 2 draft. |
 | v0.1 | 2026-11-23 | Linked next source-derived Level 2 lifecycle draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary draft. |
+| v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary draft(s) for review. |
