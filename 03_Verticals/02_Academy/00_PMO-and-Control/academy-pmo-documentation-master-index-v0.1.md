@@ -78,7 +78,9 @@ tags: [academy, pmo, primary-view, living]
 
 **Level 2 approval (D-483):** [[academy-level2-completion-inventory-v0.1|Five source-derived component boundaries and the controlled view amendment]] are approved at stated scope; the prior view is preserved. Full nine-foundation coverage and role-cell semantic equivalence remain open.
 
-**Current Level 2 review batch:** [[academy-level2-completion-inventory-v0.1|Five source-derived boundary drafts]] await Founder review. The preceding batch and view correction are approved under D-483; full coverage and role-cell reconciliation remain open.
+**Level 2 approval (D-484):** [[academy-level2-completion-inventory-v0.1|Five source-derived boundary documents]] are approved at stated scope. Full coverage and role-cell reconciliation remain open.
+
+**Current Level 2 batch:** [[academy-level2-completion-inventory-v0.1|Five programme-specific assessment and faculty qualification architecture drafts]] await Founder review. D-484 approved the previous five; full foundational coverage and role-cell reconciliation remain open.
 
 ## Changelog
 
@@ -114,3 +116,4 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | Recorded Founder approval of Assessment and Tutor views at stated scope (D-482); further Level 2 coverage remains open. |
 | v0.1 | 2026-11-23 | Linked five boundary drafts and a controlled amendment proposal for review. |
 | v0.1 | 2026-11-23 | Recorded D-483 approval and linked five further Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Recorded D-484 approval and linked five programme-specific Level 2 drafts for review. |

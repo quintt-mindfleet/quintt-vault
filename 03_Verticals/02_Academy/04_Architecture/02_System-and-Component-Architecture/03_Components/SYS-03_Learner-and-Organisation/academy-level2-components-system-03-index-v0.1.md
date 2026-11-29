@@ -31,7 +31,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-sponsored-seat-reservation-and-credit-v1.0|Sponsored seat reservation and credit lifecycle]] — approved at stated scope (D-479).
 
-**New Level 2 draft(s) for Founder review:** [[academy-l2-organisation-owner-transfer-and-closure-v0.1|Organisation owner transfer and closure]], [[academy-l2-organisation-report-generation-and-export-v0.1|Organisation reporting and export]].
+**Approved Level 2 architecture (D-484):** [[academy-l2-organisation-owner-transfer-and-closure-v1.0|Organisation owner transfer and closure]], [[academy-l2-organisation-report-generation-and-export-v1.0|Organisation reporting and export]].
 
 ## Foundational source groupings
 

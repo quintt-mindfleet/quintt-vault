@@ -33,7 +33,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved source-derived architecture (D-483):** [[academy-l2-pris-disclosure-and-lesson-audit-v1.0|Pris disclosure and lesson-scoped audit]].
 
-**New Level 2 draft(s) for Founder review:** [[academy-l2-orbi-support-allowance-and-human-route-v0.1|Orbi allowance and human route]].
+**Approved Level 2 architecture (D-484):** [[academy-l2-orbi-support-allowance-and-human-route-v1.0|Orbi allowance and human route]].
 
 ## Foundational source groupings
 
