@@ -19,6 +19,8 @@ tags: [academy, pmo, navigation, draft]
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
+**New working draft:** [[academy-development-execution-batch-v0.1|Development execution batch]] links the proposed backlog, workflow and evidence rules; no build is authorised.
+
 ## What do you want to know?
 
 | Question | Open | Why |
@@ -66,7 +68,7 @@ tags: [academy, pmo, navigation, draft]
 
 **Next discussion:** [[academy-build-design-discussion-v0.1|Build design discussion]] compares a modular application with alternatives; no design choice, local setup or development has been authorised.
 
-**New developer-design batch (D-462):** [[academy-developer-design-shared-conventions-v0.1|Ten-file developer data and contract design batch]] links all ten draft designs. Design approval and environment setup remain separate.
+**Developer-design batch (D-463):** [[academy-developer-design-shared-conventions-v1.0|Ten approved designs]] retain open choices. Environment setup remains separate.
 
 ## Folder map
 
