@@ -39,7 +39,9 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved Level 2 architecture (D-484):** [[academy-l2-fde-project-evidence-intake-and-review-v1.0|FDE evidence intake and review]].
 
-**New programme-specific drafts for Founder review:** [[academy-l2-ag-formal-evidence-and-human-decision-v0.1|AG formal evidence and human decision]], [[academy-l2-ag-fqp-supervised-demonstration-v0.1|AG FQP supervised demonstration]], [[academy-l2-fde-fqp-selection-and-practical-precheck-v0.1|FDE FQP selection and pre-check]], [[academy-l2-fde-fqp-role-demonstration-and-learner-protection-v0.1|FDE FQP supervised roles]], [[academy-l2-fde-advisory-project-audit-boundary-v0.1|FDE advisory audit boundary]].
+**Approved programme-specific Level 2 architecture (D-485):** [[academy-l2-ag-formal-evidence-and-human-decision-v1.0|AG formal evidence and human decision]], [[academy-l2-ag-fqp-supervised-demonstration-v1.0|AG FQP supervised demonstration]], [[academy-l2-fde-fqp-selection-and-practical-precheck-v1.0|FDE FQP selection and pre-check]], [[academy-l2-fde-fqp-role-demonstration-and-learner-protection-v1.0|FDE FQP supervised roles]], [[academy-l2-fde-advisory-project-audit-boundary-v1.0|FDE advisory audit boundary]].
+
+**New programme-specific Level 2 drafts for Founder review:** [[academy-l2-fde-professional-review-conversation-boundary-v0.1|FDE Professional Review conversation]], [[academy-l2-fde-capability-evidence-and-human-outcome-v0.1|FDE capability evidence and human outcome]].
 
 ## Foundational source groupings
 
@@ -90,3 +92,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 draft(s) for review. |
 | v0.1 | 2026-11-23 | Linked five programme-specific Level 2 drafts for Founder review. |
+| v0.1 | 2026-11-23 | Linked programme-specific Level 2 drafts for review. |

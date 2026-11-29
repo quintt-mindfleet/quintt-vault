@@ -18,13 +18,23 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 ## Current batch — five programme-specific Level 2 drafts for review
 
-1. [[academy-l2-ag-formal-evidence-and-human-decision-v0.1|AG formal evidence and human decision]] — approved practice eligibility, project and Professional Review, six-dimension human decision.
-2. [[academy-l2-ag-fqp-supervised-demonstration-v0.1|AG faculty qualification supervised demonstration]] — distinct fictional readiness, role-specific supervised demonstration and human qualification.
-3. [[academy-l2-fde-fqp-selection-and-practical-precheck-v0.1|FDE FQP selection and practical pre-check]] — experienced entry, fictional paper pre-check and separate study/qualification.
-4. [[academy-l2-fde-fqp-role-demonstration-and-learner-protection-v0.1|FDE FQP role demonstration and learner protection]] — faculty/assessor demonstrations, supervision and separate candidate/learner outcomes.
-5. [[academy-l2-fde-advisory-project-audit-boundary-v0.1|FDE advisory project audit and human verification]] — untrusted project material, proposed static audit, limited disclosure and human verification.
+1. [[academy-l2-ag-risk-knowledge-and-internal-ip-boundary-v0.1|AG risk teaching and internal IP boundary]] — approved 40-risk lesson, scoped retrieval and protected internal guidance.
+2. [[academy-l2-ag-formative-practice-and-eligibility-handoff-v0.1|AG formative practice and assessment eligibility]] — required practice set without confusing formative learning, mastery or formal passing.
+3. [[academy-l2-fde-progressive-project-and-practice-boundary-v0.1|FDE progressive project and formative practice]] — authorised F1–F5 learning, scenario context and later formal evidence.
+4. [[academy-l2-fde-professional-review-conversation-boundary-v0.1|FDE Professional Review conversation]] — disclosed neutral AI conversation, scoped resources and human review.
+5. [[academy-l2-fde-capability-evidence-and-human-outcome-v0.1|FDE capability evidence and human outcome]] — candidate indicators distinguished from an approved final rubric, actual-run evidence and human decision.
 
-These five **draft** Level 2 architectures connect the approved generic assessment/faculty boundaries to programme-specific approved sources referenced by the foundations. They do not change curriculum, standards or scripts, add systems, authorise learner data, implement a tool or approve release. Candidate tests remain unexecuted, and complete nine-foundation and role-cell semantic reconciliation remain open. The five previous boundary drafts are approved at stated scope under D-484.
+The five source-linked **draft** architectures develop programme-specific handoffs from approved foundations and programme content; they do not change approved lessons, scripts or standards, create systems or authorise implementation. Final FDE indicators and operational conditions remain open where the source marks them proposed. The prior five architecture drafts are approved at stated scope under D-485. Full nine-foundation coverage and role-cell semantic equivalence are not established; candidate checks remain unexecuted.
+
+## Five programme-specific Level 2 architectures approved (D-485)
+
+1. [[academy-l2-ag-formal-evidence-and-human-decision-v1.0|AG formal evidence and human decision]] — approved practice eligibility, project and Professional Review, six-dimension human decision.
+2. [[academy-l2-ag-fqp-supervised-demonstration-v1.0|AG faculty qualification supervised demonstration]] — distinct fictional readiness, role-specific supervised demonstration and human qualification.
+3. [[academy-l2-fde-fqp-selection-and-practical-precheck-v1.0|FDE FQP selection and practical pre-check]] — experienced entry, fictional paper pre-check and separate study/qualification.
+4. [[academy-l2-fde-fqp-role-demonstration-and-learner-protection-v1.0|FDE FQP role demonstration and learner protection]] — faculty/assessor demonstrations, supervision and separate candidate/learner outcomes.
+5. [[academy-l2-fde-advisory-project-audit-boundary-v1.0|FDE advisory project audit and human verification]] — untrusted project material, proposed static audit, limited disclosure and human verification.
+
+Founder approved these five Level 2 architectures at stated scope (D-485); they connect the approved generic assessment/faculty boundaries to programme-specific approved sources referenced by the foundations. They do not change curriculum, standards or scripts, add systems, authorise learner data, implement a tool or approve release. Candidate tests remain unexecuted, and complete nine-foundation and role-cell semantic reconciliation remain open. The five previous boundary drafts are approved at stated scope under D-484.
 
 ## Five Level 2 boundary documents approved (D-484)
 
@@ -155,7 +165,7 @@ Nine additional approved Level 2 documents cover identity/address lifecycle, sco
 | Named systems | **11 of 11** each have an approved logical system architecture in their matching system folder. |
 | Named components | **26 of 26** have a responsibility row in the corresponding system architecture and are also in the integrated map. The component routes link directly to those actual definitions. |
 | Missing files in this named 12-file cohort | **0.** This does not establish that the cohort fully covers every foundational requirement. |
-| Individual component-architecture files | **47 separate, grouped approved component architecture files and five new drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
+| Individual component-architecture files | **52 separate, grouped approved component architecture files and five new drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
 | Additional Level 2 files needed beyond the named cohort | **Not yet determinable** until remaining foundation-to-Level-2 reconciliation identifies a concrete uncovered responsibility or conflict. Do not create speculative files or treat the existing approval as exhaustive completeness. |
 | Grouped component specifications | **11 approved files** exist in the specifications folder. They are Level 3 supporting specifications, not eleven missing Level 2 architecture files; some cover components from multiple systems. |
 
@@ -198,7 +208,7 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 | [[academy-assessment-and-certification-architecture-v1.2|Assessment and certification]] | [[academy-foundation-l2-l4-trace-assessment-v0.1|Grouped trace]]; [[academy-level2-semantic-review-assessment-v0.1|selected substantive review]] | Verify evidence, assigned human decisions, FQP, conflicts, feedback, challenges and certificate control. |
 | [[academy-tutor-architecture-v1.2|Tutor]] | [[academy-foundation-l2-l4-trace-tutor-v0.1|Grouped trace]]; [[academy-level2-semantic-review-tutor-v0.1|selected substantive review]] | Verify seven behaviour families/16 styles, permitted retrieval, learner control, evidence boundaries and evaluation ownership. |
 
-**Missing Level 2 source files:** number **not yet established**. Forty-seven source-derived component Level 2 documents are approved at their stated scope (D-473–D-480, D-483–D-484), with five new programme-specific drafts awaiting review; the Authorisation view correction is also approved under D-483; any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
+**Missing Level 2 source files:** number **not yet established**. Fifty-two source-derived component Level 2 documents are approved at their stated scope (D-473–D-480, D-483–D-485), and five new programme-specific drafts await review; the Authorisation view correction is also approved under D-483; any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
 
 **Level 4:** cross-cutting sources are referenced by the grouped traces, but detailed Level 4 organisation and coverage remain separate. Founder approval of the twelve communications files is recorded in D-471; controlled version promotion is still pending and does not count as a Level 2 architecture gap. AG amendment and #648 remain separately pending, not presumed prerequisites.
 
@@ -231,3 +241,4 @@ Previously locked sources were preserved; the approved Authorisation view amendm
 | v0.1 | 2026-11-23 | Added five source-derived boundary drafts and one proposed controlled view amendment for Founder review. |
 | v0.1 | 2026-11-23 | Recorded D-483 approval and five source-derived Level 2 boundary drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-484 approval and five programme-specific Level 2 drafts for review. |
+| v0.1 | 2026-11-23 | Recorded D-485 approval and five further programme-specific Level 2 drafts for review. |

@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 198; indexed master decisions D-001–484. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 199; indexed master decisions D-001–485. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -258,6 +258,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-455** — Founder approved the selected Lumi teaching-style evaluation authoring batch presented in PR #644 and directed…
 - **D-472** — Founder reiterated that existing Level 1 and Level 2 architecture documents must be completed and organised in…
 - **D-476** — Founder approved the Level 2 Tutor style-selection and safeguards draft from PR #676 and directed continuation.
+- **D-485** — Founder approved the five programme-specific Level 2 architecture drafts from PR #686 and directed continuation.
 
 
 <!-- DECISION-IDS:END -->
