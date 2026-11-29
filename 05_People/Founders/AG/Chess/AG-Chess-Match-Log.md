@@ -168,7 +168,9 @@ The agent translates these into standard chess notation internally, because that
 
 - **Before every move: audit captures, not just legality.** A one-line script that lists every reply that takes an undefended or under-defended piece, and refuses to submit a move that loses material for nothing.
 - Use AG's letters to echo back the move, but keep the engine replay as the only writer of the table.
-- Defend the h-file and the f2/d2 complex earlier — both games were lost through the same weaknesses.
+- Defend the h-file and the f2/d2 complex earlier — **both** games were lost through the same weaknesses (Game 1: queen-and-horse infiltration; Game 2: the h-file push and the f2/d2 mate).
+
+**Standing commitment from AG (2026-11-29):** *"next time you must play better."* Judge it objectively at the end of Game 3 against these markers: (a) no unforced loss of a piece or exchange, (b) an explicit pre-move capture audit on every turn, (c) the move table never diverges from AG's board, (d) a game that lasts longer than Game 2's 41 moves unless there is a concrete win in hand.
 
 ## 4. GAME 1 — ARCHIVE (AG wins, checkmate)
 
