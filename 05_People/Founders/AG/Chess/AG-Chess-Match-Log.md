@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.2
-canon_version: v1.2
+version: v1.3
+canon_version: v1.3
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.2)
+## 1. THE AGREED PROTOCOL (as of v1.3)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -91,17 +91,17 @@ The agent translates these into standard chess notation internally, because that
 
 **Colours:** agent White · AG Black
 **Status:** awaiting Black (AG) — move 7
-**Current position FEN:** `rnbqk2r/pppp2pp/4pp2/4P3/1bPP1B2/2N2N2/PP3PPP/R2QKB1R b KQkq - 0 7`
+**Current position FEN:** `rnbqk2r/pppp2pp/4pp2/4P3/1bPP4/2P2N2/P4PPP/R1BQKB1R b KQkq - 0 7`
 
 ```
 8  r n b q k . . r     Black (AG) at top, king e8
 7  p p p p . . p p
 6  . . . . p p . .
-5  . . . . P . . .     e5 = White soldier (Black's d5 horse left)
-4  . b P P . B . .     b4 = Black bishop, f4 = White bishop
-3  . . N . . N . .     c3, f3 = White horses
-2  P P . . . P P P
-1  R . . Q K B . R     White (agent) at bottom
+5  . . . . P . . .     e5 = White soldier
+4  . b P P . . . .     b4 = Black bishop
+3  . . P . . N . .     c3 = White soldier (from b2), f3 = White horse
+2  P . . . . P P P
+1  R . B Q K B . R     White (agent) at bottom
    a b c d e f g h
    a b c d e f g h
 ```
@@ -115,8 +115,8 @@ The agent translates these into standard chess notation internally, because that
 | 3 | S E4–E5 | H F6–D5 |
 | 4 | H G1–F3 | S F7–F6 |
 | 5 | S C2–C4 | B F8–B4 + |
-| 6 | H B1–C3 | H D5–F4 |
-| 7 | B C1×F4 | — |
+| 6 | H B1–C3 (blocks check) | H D5×C3 |
+| 7 | S B2×C3 | — |
 
 **Note on notation columns:** the left data column is always White's move, the right is always Black's — but who is who changes per match, so the header names the player, not just the colour.
 
@@ -201,3 +201,4 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.3 | 2026-11-29 | Correction logged: AG had physically placed the White horse on D2 instead of C3 while blocking the check, which invalidated the agent's `B C1xF4`. AG repaired the board from the move log; `C1xF4` was withdrawn and replaced by the true move order — `H D5xC3`, then `S B2xC3`. Board diagram and FEN now reflect the corrected position. |
