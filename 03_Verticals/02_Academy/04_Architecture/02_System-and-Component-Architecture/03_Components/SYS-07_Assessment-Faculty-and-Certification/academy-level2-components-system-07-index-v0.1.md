@@ -43,7 +43,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved programme-specific Level 2 architecture (D-486):** [[academy-l2-fde-professional-review-conversation-boundary-v1.0|FDE Professional Review conversation]], [[academy-l2-fde-capability-evidence-and-human-outcome-v1.0|FDE capability evidence and human outcome]].
 
-**New programme-specific handoff drafts for Founder review:** [[academy-l2-ag-assessment-assistance-and-integrity-v0.1|AG assistance and integrity]], [[academy-l2-ag-professional-review-case-and-evidence-v0.1|AG review case and evidence]].
+**Approved programme-specific handoffs (D-487):** [[academy-l2-ag-assessment-assistance-and-integrity-v1.0|AG assistance and integrity]], [[academy-l2-ag-professional-review-case-and-evidence-v1.0|AG review case and evidence]].
 
 ## Foundational source groupings
 
