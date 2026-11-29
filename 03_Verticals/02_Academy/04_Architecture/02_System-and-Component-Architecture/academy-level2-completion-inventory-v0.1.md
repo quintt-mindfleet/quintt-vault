@@ -16,15 +16,25 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
 
-## Current batch — five programme-specific Level 2 drafts for Founder review
+## Current batch — five cross-domain Level 2 drafts for Founder review
 
-1. [[academy-l2-ag-assessment-assistance-and-integrity-v0.1|AG assessment assistance and integrity]] — separate project preparation from formal-review assistance and human misconduct handling.
-2. [[academy-l2-ag-professional-review-case-and-evidence-v0.1|AG Professional Review case and evidence]] — authorised case and project context, changed fact, neutral interaction and human review.
-3. [[academy-l2-fde-local-project-practice-safety-boundary-v0.1|FDE local project practice safety]] — teaching Tutor versus coding agent, unavailable environment and honest F1 handoff.
-4. [[academy-l2-fde-guidance-source-and-mock-integration-v0.1|FDE fictional guidance and mock integration]] — validated fictional input, source-supported suggestions, untrusted instructions and F3 mock authority.
-5. [[academy-l2-fde-evaluation-evidence-and-value-handoff-v0.1|FDE evaluation evidence and value handoff]] — F4 actual versus simulated evaluation, fictional diagnostics and F5 value claims.
+1. [[academy-l2-paid-programme-start-validity-and-expiry-v0.1|Paid programme start, validity and expiry]] — independently started programme periods, sponsorship, FDE eligibility and expiry.
+2. [[academy-l2-tutor-usage-and-cost-attribution-v0.1|Tutor usage and cost attribution]] — programme/entitlement aggregation without retaining full chats merely for costing.
+3. [[academy-l2-onboarding-context-and-recommendation-correction-v0.1|Onboarding context and recommendation correction]] — revisable learner context, authorised edits and recommendations without new entry barriers.
+4. [[academy-l2-personal-data-request-and-record-boundaries-v0.1|Personal-data requests and record boundaries]] — scoped requests across independently governed record types, without prescribing legal outcomes.
+5. [[academy-l2-incident-triage-containment-and-recovery-v0.1|Incident triage, containment and recovery]] — human-led cross-system incident handling, minimised evidence and controlled restart.
 
-These five **draft** component boundary documents develop distinct cross-system or programme-stage handoffs from named approved foundations and programme content. Existing generic Level 2 coverage and the specific further connection are identified in each file. They add no systems or components, do not revise approved lessons or assessment, and do not authorise implementation, external tools, real data, assessment or release. Candidate checks are unexecuted. Nine-foundation completeness, all role-cell equivalence and remaining file count are not established.
+These five **draft** logical handoff architectures identify their source and existing Level 2 coverage. They introduce no system, role, data-collection authority or infrastructure and do not select open operational or legal policy. Programme clocks and privacy requests do not imply implementation; candidate checks remain unexecuted. Full nine-foundation source coverage, semantic role-cell equivalence and the remaining file count remain unverified.
+
+## Five programme-specific Level 2 handoffs approved (D-487)
+
+1. [[academy-l2-ag-assessment-assistance-and-integrity-v1.0|AG assessment assistance and integrity]] — separate project preparation from formal-review assistance and human misconduct handling.
+2. [[academy-l2-ag-professional-review-case-and-evidence-v1.0|AG Professional Review case and evidence]] — authorised case and project context, changed fact, neutral interaction and human review.
+3. [[academy-l2-fde-local-project-practice-safety-boundary-v1.0|FDE local project practice safety]] — teaching Tutor versus coding agent, unavailable environment and honest F1 handoff.
+4. [[academy-l2-fde-guidance-source-and-mock-integration-v1.0|FDE fictional guidance and mock integration]] — validated fictional input, source-supported suggestions, untrusted instructions and F3 mock authority.
+5. [[academy-l2-fde-evaluation-evidence-and-value-handoff-v1.0|FDE evaluation evidence and value handoff]] — F4 actual versus simulated evaluation, fictional diagnostics and F5 value claims.
+
+Founder approved these five component boundary documents at stated scope (D-487); they develop distinct cross-system or programme-stage handoffs from named approved foundations and programme content. Existing generic Level 2 coverage and the specific further connection are identified in each file. They add no systems or components, do not revise approved lessons or assessment, and do not authorise implementation, external tools, real data, assessment or release. Candidate checks are unexecuted. Nine-foundation completeness, all role-cell equivalence and remaining file count are not established.
 
 ## Five programme-specific Level 2 architectures approved (D-486)
 
@@ -81,7 +91,7 @@ These are five **approved existing views**, not five new systems or copies of so
 
 ## Earlier next-batch investigation after D-486 — selected source clauses
 
-The Founder directed another substantive batch of at least five, without creating files merely for count. This comparison examines **selected** clauses in each foundation against later approved Level 2 details, not every clause or role cell. At that point it had not established five distinct missing handoffs; the current batch above follows further programme-source investigation. Do not treat the following existing coverage, or open Level 3/policy decisions, as proof of completeness. Continue source-by-source reconciliation before choosing a batch.
+The Founder directed another substantive batch of at least five, without creating files merely for count. This comparison examines **selected** clauses in each foundation against later approved Level 2 details, not every clause or role cell. At that point it had not established five distinct missing handoffs; the D-487 batch above followed further programme-source investigation. Do not treat the following existing coverage, or open Level 3/policy decisions, as proof of completeness. Continue source-by-source reconciliation before choosing a batch.
 
 | Foundation and selected source | Existing Level 2 detail checked | Why no additional document is yet justified by this comparison; next check |
 |---|---|---|
@@ -95,7 +105,7 @@ The Founder directed another substantive batch of at least five, without creatin
 | [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus]] §2: admission, exclusions and correction | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Admission/retrieval]] separates approved material, protected assessment, independent access, correction and lineage. | Index, provider and retention choices remain open. Compare each persona's permitted sources and conflicts without inferring a grant from corpus membership. |
 | [[academy-lesson-experience-and-content-blueprint-v1.1|Lesson Blueprint]] §§3–6 and 9–10: guided sequence and media lineage | [[academy-l2-ordered-lesson-content-boundaries-v1.0|Ordered content]] and [[academy-l2-lesson-delivery-and-content-lineage-v1.0|Lesson delivery]] preserve teaching-before-practice, source order, separate media and learner controls. | Candidate step vocabulary is not an approved screen contract. Compare remaining accessibility, failure and continuity clauses without inventing unlock rules. |
 
-**Next action after this selected comparison:** continue clause-level comparison, including the exact authorisation cells and relevant programme-specific sources. The current five-draft batch above follows further investigation; its publication does not establish overall coverage. Escalate any material conflict for a controlled amendment. This is progress evidence, not a substitute for the requested architecture batch or proof of implementation, tests, legal review or full coverage.
+**Next action after this selected comparison:** continue clause-level comparison, including the exact authorisation cells and relevant programme-specific sources. The subsequent D-487 batch above followed further investigation; its approval does not establish overall coverage. Escalate any material conflict for a controlled amendment. This is progress evidence, not a substitute for the requested architecture batch or proof of implementation, tests, legal review or full coverage.
 
 ## Next-batch gap investigation — preliminary, not a batch
 
@@ -193,7 +203,7 @@ Nine additional approved Level 2 documents cover identity/address lifecycle, sco
 | Named systems | **11 of 11** each have an approved logical system architecture in their matching system folder. |
 | Named components | **26 of 26** have a responsibility row in the corresponding system architecture and are also in the integrated map. The component routes link directly to those actual definitions. |
 | Missing files in this named 12-file cohort | **0.** This does not establish that the cohort fully covers every foundational requirement. |
-| Individual component-architecture files | **57 separate, grouped approved component architecture files and five new drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
+| Individual component-architecture files | **62 separate, grouped approved component architecture files and five new drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
 | Additional Level 2 files needed beyond the named cohort | **Not yet determinable** until remaining foundation-to-Level-2 reconciliation identifies a concrete uncovered responsibility or conflict. Do not create speculative files or treat the existing approval as exhaustive completeness. |
 | Grouped component specifications | **11 approved files** exist in the specifications folder. They are Level 3 supporting specifications, not eleven missing Level 2 architecture files; some cover components from multiple systems. |
 
@@ -236,7 +246,7 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 | [[academy-assessment-and-certification-architecture-v1.2|Assessment and certification]] | [[academy-foundation-l2-l4-trace-assessment-v0.1|Grouped trace]]; [[academy-level2-semantic-review-assessment-v0.1|selected substantive review]] | Verify evidence, assigned human decisions, FQP, conflicts, feedback, challenges and certificate control. |
 | [[academy-tutor-architecture-v1.2|Tutor]] | [[academy-foundation-l2-l4-trace-tutor-v0.1|Grouped trace]]; [[academy-level2-semantic-review-tutor-v0.1|selected substantive review]] | Verify seven behaviour families/16 styles, permitted retrieval, learner control, evidence boundaries and evaluation ownership. |
 
-**Missing Level 2 source files:** number **not yet established**. Fifty-seven source-derived component Level 2 documents are approved at their stated scope (D-473–D-480, D-483–D-486), and five new drafts await review; the Authorisation view correction is also approved under D-483; any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
+**Missing Level 2 source files:** number **not yet established**. Sixty-two source-derived component Level 2 documents are approved at their stated scope (D-473–D-480, D-483–D-487), and five new drafts await review; the Authorisation view correction is also approved under D-483; any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
 
 **Level 4:** cross-cutting sources are referenced by the grouped traces, but detailed Level 4 organisation and coverage remain separate. Founder approval of the twelve communications files is recorded in D-471; controlled version promotion is still pending and does not count as a Level 2 architecture gap. AG amendment and #648 remain separately pending, not presumed prerequisites.
 
@@ -272,3 +282,4 @@ Previously locked sources were preserved; the approved Authorisation view amendm
 | v0.1 | 2026-11-23 | Recorded D-485 approval and five further programme-specific Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-486 and a selected nine-foundation next-batch comparison; five new distinct gaps not yet established. |
 | v0.1 | 2026-11-23 | Added five source-derived AG and FDE Level 2 handoff drafts for Founder review. |
+| v0.1 | 2026-11-23 | Recorded D-487 approval and added five cross-domain Level 2 handoff drafts for review. |

@@ -32,6 +32,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved Level 2 architecture (D-484):** [[academy-l2-complimentary-access-and-administrative-override-v1.0|Complimentary access and override]].
 
+**New Level 2 handoff draft for Founder review:** [[academy-l2-paid-programme-start-validity-and-expiry-v0.1|Paid programme start and validity]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -62,3 +64,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked new substantive Level 2 draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 draft(s) for review. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 handoff draft for review. |

@@ -29,6 +29,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-trace-access-correction-and-disposal-v1.0|Trace access, correction and lawful disposal]] — approved at stated scope (D-480).
 
+**New Level 2 handoff draft for Founder review:** [[academy-l2-incident-triage-containment-and-recovery-v0.1|Incident triage and recovery]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -63,3 +65,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary draft. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 handoff draft for review. |
