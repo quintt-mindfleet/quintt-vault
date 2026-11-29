@@ -91,18 +91,18 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 30
-**Current position FEN:** `3rk1r1/ppp1n3/2n5/8/3p4/Q6b/1P1NKP1q/2R1R3 b - - 7 30`
+**Status:** awaiting Black (AG) — move 31
+**Current position FEN:** `3rk1r1/ppp1n3/2n5/5p2/8/Q2p3b/1P1N1P1q/2RKR3 b - - 1 31`
 
 ```
 8  . . . r k . r .     Black rooks d8 + g8 (castling rights gone)
 7  p p p . n . . .
 6  . . n . . . . .     c6 Black horse
 5  . . . . . p . .     f5 Black soldier
-4  . . . p . . . .     d4 Black soldier
-3  Q . . . . . . b     a3 White queen, h3 Black bishop
-2  . P . N K P . q     d2 White horse, e2 White king, h2 Black queen
-1  . . R . R . . .     c1 + e1 White rooks
+4  . . . . . . . .     (d4 empty — soldier ran to d3)
+3  Q . . p . . . b     a3 White queen, d3 Black soldier, h3 Black bishop
+2  . P . N . P . q     d2 White horse, h2 Black queen (e2 empty)
+1  . . R K R . . .     c1 + e1 White rooks, d1 White king
    a b c d e f g h
 ```
 
@@ -139,7 +139,8 @@ The agent translates these into standard chess notation internally, because that
 | 27 | K G2–F1 | B G4–H3 + |
 | 28 | K F1–E2 | R H8–G8 |
 | 29 | Q C2–C5 | R A8–D8 |
-| 30 | Q C5–A3 | — |
+| 30 | Q C5–A3 | S D4–D3 + |
+| 31 | K E2–D1 | — |
 
 **How this table is maintained.** Every ply is replayed through `python-chess` from the standard start position before the table is written; if any ply fails, the log is not updated and the discrepancy is raised instead. The table is generated from the engine replay, not typed by hand, because hand-editing produced three numbering faults earlier in this game.
 
@@ -149,6 +150,8 @@ The agent translates these into standard chess notation internally, because that
 2. **`Ne5` (move 21) withdrawn.** Moving the f3 horse unblocks the g4 bishop's line to the e2 queen (`Bxe2`). Replaced with `Rfe1`, which defends the queen.
 3. **h3 piece was a soldier, not a rook.** Recorded as `...h3`, `gxh3`, then that same soldier `hxg2` — legal throughout, rooks still on a8/h8, Black castling rights `kq` intact. The earlier "Rxh3" reading was mine, not AG's.
 4. **Numbering faults.** Several hand-typed moves were out of order (e.g. `hxg2` appearing after `Qxh2+`). Fixed by the engine-replay rule above.
+
+**Move 31 note.** `...d3+` is a real check. `Qxd3` loses the queen to `Rxd3` (the d8 rook covers d3), and `Kf3`/`Ke3` walk into `Qxf2#`-type lines with 8-10 checks available. `Kd1` was chosen because it was the reply with the shortest follow-up list for Black.
 
 **Verdict on the position.** Material: Black has queen + bishop + 2 soldiers for a bishop. Objectively winning for Black; White's practical aim is only to not lose quickly. No engine depth advantage to claim — the sandbox has no Stockfish binary.
 
