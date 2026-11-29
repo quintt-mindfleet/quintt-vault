@@ -90,17 +90,17 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** move 1 played by White (agent); awaiting Black
-**Current position FEN:** `rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1`
+**Status:** awaiting Black (AG) — move 2
+**Current position FEN:** `rnbqkbnr/pppp1ppp/4p3/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2`
 
 ```
 8  r n b q k b n r     Black (AG) at top
-7  p p p p p p p p
-6  . . . . . . . .
+7  p p p p . p p p
+6  . . . . p . . .
 5  . . . . . . . .
-4  . . . . P . . .     e4 = White soldier
+4  . . . P P . . .     d4, e4 = White soldiers
 3  . . . . . . . .
-2  P P P P . P P P
+2  P P P . . P P P
 1  R N B Q K B N R     White (agent) at bottom
    a b c d e f g h
 ```
@@ -109,7 +109,8 @@ The agent translates these into standard chess notation internally, because that
 
 | Move | White (agent) | Black (AG) |
 |---|---|---|
-| 1 | S E2–E4 | — |
+| 1 | S E2–E4 | S E7–E6 |
+| 2 | S D2–D4 | — |
 
 **Note on notation columns:** the left data column is always White's move, the right is always Black's — but who is who changes per match, so the header names the player, not just the colour.
 
@@ -193,4 +194,4 @@ EOF
 |---|---|---|
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
-| v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Move 1 played (1.e4). FEN and board diagram updated to the live position. |
+| v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
