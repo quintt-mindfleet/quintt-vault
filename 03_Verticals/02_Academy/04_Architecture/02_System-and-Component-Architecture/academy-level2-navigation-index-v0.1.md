@@ -48,7 +48,7 @@ This is an index of source documents and approved views, not a new approved arch
 
 **Latest approval (D-485):** [[academy-level2-completion-inventory-v0.1|Five programme-specific Level 2 architectures]] are approved at stated scope.
 
-**Current batch:** [[academy-level2-completion-inventory-v0.1|Five programme-specific Level 2 architecture drafts]] await Founder review.
+**Latest approval (D-486):** [[academy-level2-completion-inventory-v0.1|Five programme-specific Level 2 architectures]] are approved at stated scope.
 
 ## Seven architecture views
 

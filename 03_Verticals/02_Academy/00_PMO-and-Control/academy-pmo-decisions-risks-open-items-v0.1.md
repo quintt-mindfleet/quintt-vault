@@ -18,7 +18,7 @@ tags: [academy, pmo, primary-view, living]
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-485; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-486; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
@@ -72,7 +72,9 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Level 2 approval (D-485):** [[academy-level2-completion-inventory-v0.1|Five programme-specific assessment and faculty qualification architectures]] are approved at stated scope. Full foundational coverage and role-cell reconciliation remain open.
 
-**Current Level 2 batch:** [[academy-level2-completion-inventory-v0.1|Five programme-specific learning, content and assessment drafts]] await Founder review. D-485 approved the previous five; full foundation coverage and role-cell reconciliation remain open.
+**Level 2 approval (D-486):** [[academy-level2-completion-inventory-v0.1|Five programme-specific learning, content and assessment architectures]] are approved at stated scope. Full foundational coverage and role-cell reconciliation remain open.
+
+**Next Level 2 batch:** [[academy-level2-completion-inventory-v0.1|Selected nine-foundation comparison]] has not yet established five distinct missing handoffs. Continue clause and role-cell reconciliation before authoring; no new batch is claimed.
 
 ## Changelog
 
@@ -111,3 +113,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Recorded D-483 approval and linked five further Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-484 approval and linked five programme-specific Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-485 approval and linked five further programme-specific Level 2 drafts. |
+| v0.1 | 2026-11-23 | Recorded D-486 approval and selected next-batch investigation; no new batch established. |
