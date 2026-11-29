@@ -21,7 +21,7 @@ tags: [academy, pmo, authoring, tracker, living]
 | AUTH-01 | Academy-wide Operating Foundation | [[academy-operating-architecture-v1.1|Operating Architecture]] | Founder-approved | Maintain controlled changes. |
 | AUTH-02 | Shared Persona Foundation | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] | Founder-approved | Maintain controlled changes; individual charters separate. |
 | AUTH-03 | Foundation completion | [[academy-foundation-closure-and-a11-entry-proposal-v0.1|Approved closure]] | Accepted for A11 entry | Apply D-435 to legacy applicability; preserve approved fresh foundations. |
-| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v1.0|Approved initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11 approved initial system designs]] | Initial logical map approved with conditions | Validate current approved-source coverage; D-435 removes legacy-only blockers. |
+| AUTH-04 | A11 system/component architecture | [[academy-system-and-component-architecture-v1.1|Approved initial A11 map]] and [[academy-system-specification-batch-index-v0.1|11 approved initial system designs]] | Initial logical map approved with conditions | Validate current approved-source coverage; D-435 removes legacy-only blockers. |
 | AUTH-05 | Individual Academy persona charters | [[academy-persona-foundation-architecture-v1.0|Persona Foundation]]; [[academy-lumi-persona-charter-v1.0|Lumi]], [[academy-orbi-persona-charter-v1.0|Orbi]], [[academy-pris-persona-charter-v1.0|Pris]], [[academy-nex-persona-charter-v1.0|Nex]] | Four initial charters Founder-approved | Detailed tool/policy, tests and release work remain. |
 | AUTH-06 | Specifications and acceptance criteria | [[academy-system-specification-batch-index-v0.1|11 approved initial system-level specifications]]; Master Index S01–S04 | Initial batch approved — not complete | Validate detailed requirements against sources; data/contracts and operational evidence remain open. |
 | AUTH-07 | Data models and contracts | [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Approved conceptual data and interface boundaries]]; Master Index D01–D02, C01 | Conceptual boundaries approved — not build-ready | Complete entities and individual contracts, reconcile RLS before schema decisions. |
@@ -42,8 +42,8 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 - [[academy-content-learning-delivery-detailed-specification-v1.2|Content and Learning Delivery v1.2]] — Founder-approved initial detailed specification; open details and unexecuted checks remain.
 
-- [[academy-ai-teaching-knowledge-detailed-specification-v1.4|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.8|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.8|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
-- [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.0|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
+- [[academy-ai-teaching-knowledge-detailed-specification-v1.5|AI Teaching and Knowledge]]; [[academy-assessment-faculty-certificate-detailed-specification-v1.8|Assessment, Faculty and Certificate]]; [[academy-support-governance-trace-safety-detailed-specification-v1.8|Support, Governance, Trace and Safety]] — Founder-approved initial details; open decisions and unexecuted checks remain.
+- [[academy-payments-communications-detailed-specification-v1.1|Payments and Communications]]; [[academy-infrastructure-operations-detailed-specification-v1.1|Infrastructure and Operations]]; [[academy-data-boundaries-and-interface-contracts-draft-v1.0|Data Boundaries and Interface Contracts]] — Founder-approved at stated initial/conceptual scope; detailed contracts, reconciliation and gates remain.
 
 - [[academy-inherited-technical-decision-review-v1.0|Inherited Technical Decision Review]] and [[academy-persona-tool-contract-batch-v1.0|Persona Tool Contract Batch]] — initial review/contracts approved; no source amendment, implemented tool or grant.
 - [[academy-logical-data-lifecycle-specification-v1.1|Logical Data and Lifecycle]] and [[academy-postgresql-enforcement-policy-design-v1.1|PostgreSQL and Boundary Enforcement]] — initial designs approved; no schema, SQL or live policy.
@@ -109,7 +109,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 
 
-**Next controlled correction:** [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v0.1|Fresh-baseline legacy-reference correction]] proposes 12 exact changes across A11, Infrastructure and AI Teaching; current locked sources remain unchanged pending review. D-435 is already in force.
+**Next controlled correction:** [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline legacy-reference correction]] applied 12 approved corrections to A11 v1.1, Infrastructure v1.1 and AI Teaching v1.5 (D-437); D-435 remains in force.
+
+**Next A11 review:** [[academy-a11-fresh-baseline-journey-and-boundary-review-v0.1|Fresh-baseline journey review]] is draft; eight selected journeys use current contracts, with wider source/exception coverage still open.
 
 ## Changelog
 
@@ -175,3 +177,4 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
 | v0.1 | 2026-11-23 | Recorded D-436 and drafted focused current-source correction implementing D-435. |
+| v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |

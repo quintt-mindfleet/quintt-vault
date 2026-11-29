@@ -33,7 +33,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|:---:|---|---|
 | Foundations | 🟢 | Founder accepted the foundation gate for A11 after approved corrections. | Maintain controlled authorities and carry-forward constraints. |
 | Systems and components | 🟠 | The 11 [[academy-system-component-tracker-v0.1|system groups]] now have Founder-approved initial designs and system-level specifications; detailed authoring remains. | Validate source trace and complete the [[academy-authoring-completeness-and-readiness-register-v0.1|remaining authoring work]]. |
-| A11 architecture | 🟢 | [[academy-system-and-component-architecture-v1.0|A11 v1.0]] approved as the initial logical map with conditions. | Complete current approved-source trace and controlled corrections; D-435 removes legacy-only blockers. |
+| A11 architecture | 🟢 | [[academy-system-and-component-architecture-v1.1|A11 v1.1]] approved as the initial logical map with conditions. | Complete current approved-source trace and controlled corrections; D-435 removes legacy-only blockers. |
 | Authoring | 🟠 | AG/FDE programme authoring and English scripts Founder-declared complete; system design, specs, data and contracts remain. | Use [[academy-authoring-tracker-v0.1|Authoring Tracker]] and Master Index. |
 | Development | 🔴 | Development is paused and not authorised; no approved sprint or task baseline. | Approve applicable design/readiness evidence and separately authorise build. |
 | Release | 🔴 | Release is not approved; required evidence and prepared audio remain outstanding. | Define and satisfy release gates separately. |
@@ -47,7 +47,7 @@ tags: [academy, pmo, executive-dashboard, living]
 |---|---|---:|---|:---:|---|
 | Planned cross-domain foundations approved | 2 approved / 2 planned foundation documents | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | Operating and Persona Foundation approved; not all implementation or technical ADRs. |
 | Initial system architecture documents authored | 11 documents / 11 approved starting groups | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟠 | [[academy-system-specification-batch-index-v0.1|Batch index]]; coverage of the starting group list only, not completeness. |
-| A11 initial logical map approved | 1 approved / 1 current A11 logical map | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | [[academy-system-and-component-architecture-v1.0|A11 v1.0]] approved at initial logical scope only; not full authoring or readiness. |
+| A11 initial logical map approved | 1 approved / 1 current A11 logical map | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | [[academy-system-and-component-architecture-v1.1|A11 v1.1]] approved at initial logical scope only; not full authoring or readiness. |
 | Initial system designs approved | 11 approved initial designs / 11 approved starting groups | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | [[academy-system-component-tracker-v0.1|System tracker]]; only initial system-level documents; detailed design and denominator changes remain controlled. |
 | Initial Academy persona charters approved | 4 initial charters approved / 4 first-release personas | **100%** | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 🟢 | Lumi, Orbi, Pris and Nex; initial charter approval only, not live access, detailed tools or release. |
 | Specifications / data / contracts | Accepted deliverables / agreed complete specification inventory | **N/A** | — | ⚪ | Eleven initial system-level specifications are approved; [[academy-identity-account-access-detailed-specification-v1.7|initial identity details]] approved and [[academy-organisation-programme-entitlement-detailed-specification-v1.3|organisation/entitlement]] and [[academy-content-learning-delivery-detailed-specification-v1.2|content/delivery]] initial details approved; teaching, assessment and support/safety initial details approved; payment and infrastructure initial details and conceptual data/interface boundaries approved; persona coordination remains draft. Complete detailed inventory and denominator are not yet agreed. |
@@ -78,7 +78,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 
 
-**Next controlled correction:** [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v0.1|Fresh-baseline legacy-reference correction]] proposes 12 exact changes across A11, Infrastructure and AI Teaching; current locked sources remain unchanged pending review. D-435 is already in force.
+**Next controlled correction:** [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline legacy-reference correction]] applied 12 approved corrections to A11 v1.1, Infrastructure v1.1 and AI Teaching v1.5 (D-437); D-435 remains in force.
+
+**Next A11 review:** [[academy-a11-fresh-baseline-journey-and-boundary-review-v0.1|Fresh-baseline journey review]] is draft; eight selected journeys use current contracts, with wider source/exception coverage still open.
 
 ## Decisions, risks and controls
 
@@ -160,3 +162,4 @@ tags: [academy, pmo, executive-dashboard, living]
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
 | v0.1 | 2026-11-23 | Recorded D-436 and drafted focused current-source correction implementing D-435. |
+| v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |

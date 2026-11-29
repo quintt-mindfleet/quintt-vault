@@ -7,7 +7,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-executive-pmo-dashboard-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-system-and-component-architecture-v1.0]]", "[[academy-nex-persona-charter-v1.0]]"]
+related: ["[[academy-executive-pmo-dashboard-v0.1]]", "[[academy-authoring-tracker-v0.1]]", "[[academy-system-and-component-architecture-v1.1]]", "[[academy-nex-persona-charter-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/START-HERE.md"
 tags: [academy, navigation, routing, draft]
 ---
@@ -25,11 +25,12 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 |---|---|---|
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
-| Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v0.1|Fresh-baseline correction proposal]] | Twelve exact updates in three approved sources; D-435 is already in force. |
+| Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
+| Review A11 fresh journeys | [[academy-a11-fresh-baseline-journey-and-boundary-review-v0.1|Journey and boundary review]] | Eight selected journeys checked against current contracts; draft, further source trace remains. |
 | Close A11 architecture authoring | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Concrete closure work and 26-component requirement inventory; architecture is not yet fully closed. |
 | Review recent contract authoring | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | Approved additions are applied to three logical designs; candidate checks remain unexecuted. |
-| Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.0|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
+| Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.1|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
 | Find an approved decision | [[academy-decision-topic-map-v0.1|Browse by subject]]; [[academy-pmo-master-index-v0.1|PMO master index]] | Subject matches are provisional. Master index is authoritative; [[academy-pmo-decision-register-v0.1|decision register]] mirrors it and trace batches are supporting evidence. |
 | Check build or release | [[academy-development-tracker-v0.1|Development tracker]] and [[academy-test-and-readiness-gate-plan-v1.0|Readiness gate plan]] | Development is paused; initial gate plan is approved but no gate is recorded as passed. Release needs separate approval. |
 | Find programme or audio work | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway proposal]]; [[academy-fqp-qualification-source-clause-review-v0.1|FQP review]]; [[academy-tutor-scripts-index-v0.1|Tutor scripts index]]; [[academy-audio-filename-dictionary-v0.3|Audio filename dictionary]] | FQP amendment approved/applied; source review remains draft. Scripts and audio have separate authoring, QC and release requirements. |
@@ -47,7 +48,7 @@ The existing numbered folders are a **location map, not a claim that all content
 | `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.4|Product scope and first-release boundary]]. |
 | `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.3|User experience and journeys]]. |
 | `03_Governance-and-Compliance` | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance, ethics, privacy and security requirements]]. |
-| `04_Architecture` | [[academy-system-and-component-architecture-v1.0|A11 map]], foundations, system designs, persona charters and reconciliation. |
+| `04_Architecture` | [[academy-system-and-component-architecture-v1.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
 | `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
 | `06_Specifications` | Current detailed specifications, logical data and service/tool contracts, and controlled amendment proposals. |
 | `07_Data-Model` | Reserved data-model location; see [[academy-logical-data-lifecycle-specification-v1.1|current logical data lifecycle specification]] in `06_Specifications`. No schema is approved here. |
@@ -68,7 +69,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 52 |
+| `00_PMO-and-Control` | 53 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
@@ -118,3 +119,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
 | v0.1 | 2026-11-23 | Linked the focused fresh-baseline correction proposal. |
+| v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |

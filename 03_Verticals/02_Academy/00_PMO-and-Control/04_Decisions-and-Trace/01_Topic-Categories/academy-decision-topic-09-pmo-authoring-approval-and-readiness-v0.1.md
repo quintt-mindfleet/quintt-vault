@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 274; indexed master decisions D-001–436. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 275; indexed master decisions D-001–437. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -331,6 +331,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-433** — Founder approved the A11-to-A12 authoring handoff and initial A12 decision/ADR registry presented in PR #621…
 - **D-434** — Founder approved the selected P005–P010 reconciliation review presented in PR #623 and directed the next…
 - **D-436** — Founder approved the fresh-build legacy applicability decision and A12 registry correction presented in PR #625…
+- **D-437** — Founder approved the fresh-baseline controlled correction batch presented in PR #626 and directed continued…
 
 
 <!-- DECISION-IDS:END -->
