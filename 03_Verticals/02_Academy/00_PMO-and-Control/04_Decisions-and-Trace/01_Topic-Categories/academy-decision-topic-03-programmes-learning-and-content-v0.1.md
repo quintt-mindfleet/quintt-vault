@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 193; indexed master decisions D-001–448. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 194; indexed master decisions D-001–449. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -253,6 +253,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 #### **No trace batch located** (not evidence of no other trace; check current records)
 
 - **D-445** — Founder approved the selected A12 learning, memory, assessment, safety and support lifecycle batch presented in…
+- **D-449** — Founder approved the selected audio source-manifest batch presented in PR #638 and directed further authoring.
 
 
 <!-- DECISION-IDS:END -->

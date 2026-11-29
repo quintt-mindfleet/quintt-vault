@@ -102,7 +102,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Next candidate verification batch:** [[academy-candidate-verification-authoring-batch-v1.0|Candidate verification authoring batch]] contains 30 approved selected source-anchored planning cases across five files (D-448); none has run and no readiness or release is implied. The earlier AG assessment amendment remains separately pending.
 
-**Next audio source batch:** [[academy-audio-source-manifest-batch-v0.1|Audio source manifest batch]] drafts five structural manifests for 77 approved lesson/FQP scripts and 48 cues; planned keys are not recordings and production remains separately authorised. The earlier AG assessment amendment remains separately pending.
+**Next audio source batch:** [[academy-audio-source-manifest-batch-v1.0|Audio source manifest batch]] contains five approved selected structural manifests for 77 lesson/FQP scripts and 48 cues (D-449); planned keys are not recordings and production remains separately authorised. The earlier AG assessment amendment remains separately pending.
+
+**Next decisions and source batch:** [[academy-a12-open-decisions-and-source-consistency-batch-v0.1|A12 open decisions and source consistency batch]] contains four draft decision-preparation briefs and a specific link-only correction proposal; no locked registry change is applied. The earlier AG assessment amendment remains separately pending.
 
 ## Decisions, risks and controls
 

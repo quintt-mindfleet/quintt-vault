@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 286; indexed master decisions D-001–448. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 287; indexed master decisions D-001–449. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -346,6 +346,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-446** — Founder approved the selected A11 component-flow authoring batch presented in PR #635 and directed further…
 - **D-447** — Founder approved the selected A11 exception review batch presented in PR #636 and directed further authoring.
 - **D-448** — Founder approved the selected candidate verification authoring batch presented in PR #637 and directed further…
+- **D-449** — Founder approved the selected audio source-manifest batch presented in PR #638 and directed further authoring.
 
 
 <!-- DECISION-IDS:END -->
