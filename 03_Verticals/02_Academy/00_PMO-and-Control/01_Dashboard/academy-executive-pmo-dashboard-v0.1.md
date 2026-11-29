@@ -33,6 +33,8 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Next:** [[academy-build-design-discussion-v0.1|Build design discussion]] sets out an initial application-shape recommendation and open choices for Founder discussion. It is not a build decision or readiness pass.
 
+**Developer data and contract designs (D-462):** [[academy-developer-design-shared-conventions-v0.1|Ten-file developer data and contract design batch]] now links ten newly authored draft files: five PostgreSQL-oriented data designs, four operation-contract proposals and shared conventions. These are pending Founder review, retain material open design and privacy choices, and do not establish development readiness or authorise environment setup.
+
 ## Executive position
 
 | Area | Signal | Current position | Next action |
