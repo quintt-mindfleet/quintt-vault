@@ -24,7 +24,7 @@ tags: [academy, pmo, navigation, draft]
 | Question | Open | Why |
 |---|---|---|
 | Where do things stand? | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual summary of progress, gates and risks. Read its dated snapshot and follow its evidence links. |
-| What is the architecture status? | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]] and [[academy-system-and-component-architecture-v1.0|A11 architecture]] | Initial A11 logical map approved with conditions; detailed authoring and readiness remain open. The review itself remains draft. |
+| What is the architecture status? | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]] and [[academy-system-and-component-architecture-v1.1|A11 architecture]] | Initial A11 logical map approved with conditions; detailed authoring and readiness remain open. The review itself remains draft. |
 | What authoring is left? | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | Track authoring, outstanding gaps and dependencies; do not infer overall completion from a single count. |
 | What was decided? | [[academy-pmo-master-index-v0.1|Master index]] | Authoritative PMO decision record; [[academy-pmo-decision-register-v0.1|decision register]] is its reference mirror. |
 | What about development? | [[academy-development-tracker-v0.1|Development tracker]] | Separate from authoring. Development remains paused and needs separate authority. |
@@ -32,8 +32,9 @@ tags: [academy, pmo, navigation, draft]
 | What needs attention or could block us? | [[academy-pmo-risk-issue-dependency-register-v0.1|Risk, issue and dependency register]] | Initial register; severity and completeness require assessment. |
 | What was approved recently? | [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway amendment]]; [[academy-persona-workforce-coordination-detailed-specification-v1.0|persona coordination specification]] | Six FQP requirement/check pairs applied to Assessment v1.8; initial persona coordination approved. Candidate checks are unexecuted. |
 | What contract work was approved? | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | 15 logical additions applied to three controlled v1.1 documents; the 15 candidate checks are unexecuted. |
-| What fresh-source correction is next? | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v0.1|Fresh-baseline correction proposal]] | Twelve exact changes to remove obsolete legacy-only conditions while retaining approved controls. |
+| What fresh-source correction is next? | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved changes applied to three current versions while retaining approved controls. |
 | What is A12 and can authoring proceed? | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|approved initial decision/ADR registry]] | A12 initial registry is approved; A11 follow-up continues without build activity. |
+| What is the next A11 authoring review? | [[academy-a11-fresh-baseline-journey-and-boundary-review-v0.1|Fresh journey and boundary review]] | Eight selected current-source journeys, not final closure. |
 | How will A11 be closed? | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Conditions, open work and evidence; separate from build/release. |
 | What is the next technical batch? | [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Provenance and resolution batch]] | Approved review and direction; no inherited source amended. |
 | What about faculty qualification? | [[academy-fqp-qualification-source-clause-review-v0.1|AG/FDE FQP review]] | Draft review of nine qualification sources, not an approval or amendment. |
@@ -87,3 +88,4 @@ Agents maintaining Academy: use the scoped `AGENTS.md` and update this map's lin
 | v0.1 | 2026-11-23 | Recorded approval of selected P005–P010 clause review; source amendments remain separate. |
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
 | v0.1 | 2026-11-23 | Linked the focused fresh-baseline correction proposal. |
+| v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |

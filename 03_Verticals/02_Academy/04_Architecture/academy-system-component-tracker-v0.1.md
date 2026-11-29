@@ -8,7 +8,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-system-and-component-architecture-v1.0]]"
+  - "[[academy-system-and-component-architecture-v1.1]]"
   - "[[academy-operating-architecture-v1.1]]"
   - "[[academy-persona-foundation-architecture-v1.0]]"
   - "[[academy-authoring-tracker-v0.1]]"
@@ -20,7 +20,7 @@ tags: [academy, architecture, systems, components, tracker, draft]
 
 # Academy — System and Component Architecture Tracker
 
-> **Founder-approved starting system list.** The Founder approved the eleven logical system groups as the working list; they may be merged, split or supplemented through review. Components and individual Academy personas are tracked separately, with future MindFleet in a separate section. The Founder has now approved initial system-level designs and specifications for these groups; this is not approval of distinct deployments, database selections, permissions, build instructions or proof that any service exists. [[academy-system-and-component-architecture-v1.0|A11 initial logical map]] is approved with conditions; detailed coverage and reconciliation remain open. Development is separately gated.
+> **Founder-approved starting system list.** The Founder approved the eleven logical system groups as the working list; they may be merged, split or supplemented through review. Components and individual Academy personas are tracked separately, with future MindFleet in a separate section. The Founder has now approved initial system-level designs and specifications for these groups; this is not approval of distinct deployments, database selections, permissions, build instructions or proof that any service exists. [[academy-system-and-component-architecture-v1.1|A11 initial logical map]] is approved with conditions; detailed coverage and reconciliation remain open. Development is separately gated.
 
 ## Reading this tracker
 
@@ -58,7 +58,7 @@ All component rows below are **inventory candidates**, each mapped to an approve
 | CMP-08 | SYS-04 | AG completion verification and FDE-study eligibility | Free FDE preview before completion; verified full AG completion beyond preview. Verification process open. |
 | CMP-09 | SYS-05 | Approved content and version lineage | Vault authoring separate from production structured records. |
 | CMP-10 | SYS-05 | Written lessons, audio assets and progress | SYS-11 files; no audio production implied. |
-| CMP-11 | SYS-02 | Persona charter, status and human-review relationships | Human-controlled change; individual charters not approved. |
+| CMP-11 | SYS-02 | Persona charter, status and human-review relationships | Human-controlled change; four initial individual charters approved, actual permissions separate. |
 | CMP-12 | SYS-02 | Task coordination, handoff and tool request | Independent recipient checks; no inherited authority. |
 | CMP-13 | SYS-06 | Tutor interaction and permitted learner context | Lumi; entitlements, privacy and optional revisable memory. |
 | CMP-14 | SYS-06 | Authorised content retrieval and grounding | Legacy P001–P003 individually reviewed before conflicting decisions. |
@@ -103,3 +103,4 @@ These are workforce identities to be designed, not separate system deployments. 
 | v0.1 | 2026-11-23 | Added four individual Academy persona charter drafts; no persona or tool access is granted. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of four initial persona charters; tool permissions and release remain separate. |
 | v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |
+| v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |

@@ -7,14 +7,14 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-system-and-component-architecture-v1.0]]", "[[academy-a11-integrated-logical-architecture-review-v0.1]]", "[[academy-a11-component-requirements-and-dependency-trace-v0.1]]", "[[academy-authoring-completeness-and-readiness-register-v0.1]]", "[[academy-identity-corpus-amendment-application-readiness-v0.1]]", "[[academy-test-and-readiness-gate-plan-v1.0]]"]
+related: ["[[academy-system-and-component-architecture-v1.1]]", "[[academy-a11-integrated-logical-architecture-review-v0.1]]", "[[academy-a11-component-requirements-and-dependency-trace-v0.1]]", "[[academy-authoring-completeness-and-readiness-register-v0.1]]", "[[academy-identity-corpus-amendment-application-readiness-v0.1]]", "[[academy-test-and-readiness-gate-plan-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/03_Architecture-Reviews/academy-a11-closure-work-plan-v0.1.md"
 tags: [academy, a11, architecture, closure, pmo, draft]
 ---
 
 # Academy — A11 Architecture Authoring Closure Work Plan
 
-> **Work plan, not closure or permission to build.** The Founder requested completion of A11 activities. A11's [[academy-system-and-component-architecture-v1.0|initial logical map]] was already approved with conditions (D-425); those conditions have not all been satisfied. This plan turns them into a bounded closeout backlog. It does not treat the request as approval of unseen changes, a waiver of required human co-authoring, an appointment, real-system access or release authority.
+> **Work plan, not closure or permission to build.** The Founder requested completion of A11 activities. A11's [[academy-system-and-component-architecture-v1.1|initial logical map]] was already approved with conditions (D-425); those conditions have not all been satisfied. This plan turns them into a bounded closeout backlog. It does not treat the request as approval of unseen changes, a waiver of required human co-authoring, an appointment, real-system access or release authority.
 
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
@@ -59,3 +59,4 @@ No progress percentage, dates, staffing commitments or operational claims are in
 | v0.1 | 2026-11-23 | Clarified D-432: A12 entry is authoring, can be drafted with controlled carry-forwards and is not a build-readiness gate. |
 | v0.1 | 2026-11-23 | Recorded D-433 initial A12 handoff and registry approval; A11 follow-up and source reconciliation remain open. |
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
+| v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |
