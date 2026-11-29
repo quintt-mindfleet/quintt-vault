@@ -46,6 +46,8 @@ This is an index of source documents and approved views, not a new approved arch
 
 **Latest approval (D-484):** [[academy-level2-completion-inventory-v0.1|Five Level 2 boundary documents]] are approved at stated scope.
 
+**Latest approval (D-485):** [[academy-level2-completion-inventory-v0.1|Five programme-specific Level 2 architectures]] are approved at stated scope.
+
 **Current batch:** [[academy-level2-completion-inventory-v0.1|Five programme-specific Level 2 architecture drafts]] await Founder review.
 
 ## Seven architecture views
@@ -113,3 +115,4 @@ No Level 4 reorganisation, source-content edit, database, application, environme
 | v0.1 | 2026-11-23 | Linked six source-derived architecture and amendment drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-483 and linked five new Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-484 and linked five programme-specific Level 2 drafts. |
+| v0.1 | 2026-11-23 | Recorded D-485 and linked five further programme-specific Level 2 drafts. |
