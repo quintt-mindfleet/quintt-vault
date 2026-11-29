@@ -22,7 +22,9 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved architecture (D-474):** [[academy-l2-payment-status-and-learner-communications-v1.0]], [[academy-l2-programme-content-change-and-localisation-v1.0]].
 
-**Next Level 2 lifecycle drafts:** [[academy-l2-learner-memory-and-record-boundaries-v0.1]], [[academy-l2-reviewed-learning-session-evidence-v0.1]].
+**Approved Level 2 lifecycle architecture (D-475):** [[academy-l2-learner-memory-and-record-boundaries-v1.0]], [[academy-l2-reviewed-learning-session-evidence-v1.0]].
+
+**New Tutor Level 2 draft:** [[academy-l2-tutor-style-selection-and-safeguards-v0.1|Style selection and safeguards]].
 
 ## Foundational inputs and draft traces
 
@@ -75,3 +77,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked additional source-derived Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Linked next batch of source-derived Level 2 drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
+| v0.1 | 2026-11-23 | Linked style-specific Level 2 architecture draft. |

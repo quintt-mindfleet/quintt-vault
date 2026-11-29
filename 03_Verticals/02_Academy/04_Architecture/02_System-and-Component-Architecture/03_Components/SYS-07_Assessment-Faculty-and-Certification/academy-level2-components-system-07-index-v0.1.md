@@ -31,7 +31,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Authorisation action architecture:** [[academy-l2-teaching-assessment-and-entitlement-authorisation-v1.0|Teaching, assessment and entitlement authorisation]] — approved at stated scope (D-474).
 
-**New Level 2 draft:** [[academy-l2-reviewed-learning-session-evidence-v0.1|Reviewed learning session evidence]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-reviewed-learning-session-evidence-v1.0|Reviewed learning session evidence]] — approved at stated scope (D-475).
 
 ## Foundational source groupings
 

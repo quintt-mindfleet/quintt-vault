@@ -27,7 +27,9 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Shared Level 2 architecture:** [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0]] describes cross-system responsibilities; stored once in its primary component folder.
 
-**New Level 2 draft:** [[academy-l2-learner-memory-and-record-boundaries-v0.1|Learner memory and record boundaries]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-learner-memory-and-record-boundaries-v1.0|Learner memory and record boundaries]] — approved at stated scope (D-475).
+
+**New Level 2 draft:** [[academy-l2-tutor-style-selection-and-safeguards-v0.1|Tutor style selection and safeguards]] — pending Founder review.
 
 ## Foundational source groupings
 
@@ -69,3 +71,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked new draft Level 2 component architecture detail. |
 | v0.1 | 2026-11-23 | Linked shared cross-system architecture draft. |
 | v0.1 | 2026-11-23 | Linked next source-derived Level 2 lifecycle draft. |
+| v0.1 | 2026-11-23 | Linked new style-selection Level 2 architecture draft. |
