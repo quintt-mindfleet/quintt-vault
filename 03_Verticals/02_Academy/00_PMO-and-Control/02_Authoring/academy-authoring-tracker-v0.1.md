@@ -137,7 +137,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next decisions and source batch:** [[academy-a12-open-decisions-and-source-consistency-batch-v1.0|A12 open decisions and source consistency batch]] contains four approved decision-preparation briefs; the specified link-only correction was applied to registry v1.3 (D-450). The earlier AG assessment amendment remains separately pending.
 
-**Next FQP task source batch:** [[academy-fqp-task-source-trace-batch-v0.1|FQP task source trace batch]] contains five selected draft entry, fictional task and supervision traces; no candidate, learner or operational review occurred. The earlier AG learner-assessment amendment remains separately pending.
+**Next FQP task source batch:** [[academy-fqp-task-source-trace-batch-v1.0|FQP task source trace batch]] contains five approved selected entry, fictional task and supervision traces (D-451); no candidate, learner or operational review occurred. The earlier AG learner-assessment amendment remains separately pending.
+
+**Next FDE project batch:** [[academy-fde-continuing-project-trace-batch-v0.1|FDE continuing project trace batch]] contains five selected draft F1–F5 formative project handoff traces; no actual learner, environment, build or release. The earlier AG learner-assessment amendment remains separately pending.
 
 ## Changelog
 

@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 288; indexed master decisions D-001–450. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 289; indexed master decisions D-001–451. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -348,6 +348,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-448** — Founder approved the selected candidate verification authoring batch presented in PR #637 and directed further…
 - **D-449** — Founder approved the selected audio source-manifest batch presented in PR #638 and directed further authoring.
 - **D-450** — Founder approved the selected open-decision briefs and exact A12 current-link correction presented in PR #639,…
+- **D-451** — Founder approved the selected FQP task-source trace batch presented in PR #640 and directed further authoring.
 
 
 <!-- DECISION-IDS:END -->
