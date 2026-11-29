@@ -16,9 +16,11 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
 
-**New actual Level 2 draft:** [[academy-l2-tutor-teaching-and-context-v0.1]] supplements the existing system architecture.
+**Level 2 architecture:** [[academy-l2-tutor-teaching-and-context-v1.0]] supplements the existing system architecture.
 
-**Related Level 2 architecture drafts:** [[academy-l2-corpus-admission-and-scoped-retrieval-v0.1]], [[academy-l2-persona-authority-and-handoff-v0.1]].
+**Related Level 2 architecture documents:** [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0]], [[academy-l2-persona-authority-and-handoff-v1.0]].
+
+**Next batch, draft for review:** [[academy-l2-payment-status-and-learner-communications-v0.1]], [[academy-l2-programme-content-change-and-localisation-v0.1]].
 
 ## Foundational inputs and draft traces
 
@@ -69,3 +71,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Added direct links to relocated approved system architecture files. |
 | v0.1 | 2026-11-23 | Linked newly drafted Level 2 architecture detail. |
 | v0.1 | 2026-11-23 | Linked additional source-derived Level 2 drafts for review. |
+| v0.1 | 2026-11-23 | Linked next batch of source-derived Level 2 drafts. |

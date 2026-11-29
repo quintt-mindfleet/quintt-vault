@@ -22,15 +22,17 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-10 | Written/audio delivery and progress | [[academy-component-spec-content-experience-v1.0|component specification]] |
 | CMP-26 | Learner, organisation, faculty and Founder experiences | [[academy-component-spec-content-experience-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-05-content-delivery-architecture-v1.0|SYS-05 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
+**Actual approved component responsibility definitions:** [[academy-sys-05-content-delivery-architecture-v1.0|SYS-05 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture documents, where listed here, supplement those approved sources; see each document for status.
 
-**New Level 2 detail for review:** [[academy-l2-lesson-delivery-and-content-lineage-v0.1]] (draft; supplements but does not supersede the approved source).
+**Level 2 detail approved at stated scope:** [[academy-l2-lesson-delivery-and-content-lineage-v1.0]] (approved at stated scope; supplements but does not supersede the earlier source).
 
-**Additional substantive Level 2 drafts:**
+**Additional substantive Level 2 architecture:**
 
-- [[academy-l2-learner-onboarding-and-milestones-v0.1|Learner onboarding and milestone experience]] — draft
+- [[academy-l2-learner-onboarding-and-milestones-v1.0|Learner onboarding and milestone experience]] — approved at stated scope (D-473)
 
-- [[academy-l2-corpus-admission-and-scoped-retrieval-v0.1|Corpus admission and scoped retrieval]] — draft
+- [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Corpus admission and scoped retrieval]] — approved at stated scope (D-473)
+
+**Next Level 2 draft:** [[academy-l2-programme-content-change-and-localisation-v0.1|Programme content change and localisation]] — pending Founder review.
 
 ## Foundational source groupings
 
@@ -84,3 +86,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new draft Level 2 component architecture detail. |
 | v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |
+| v0.1 | 2026-11-23 | Linked new substantive Level 2 draft. |

@@ -21,11 +21,11 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-04 | Accounts and organisation verification | [[academy-component-spec-accounts-organisations-v1.0|component specification]] |
 | CMP-05 | Invitations, cohorts and assignments | [[academy-component-spec-invitations-seats-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-03-learner-organisation-architecture-v1.0|SYS-03 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
+**Actual approved component responsibility definitions:** [[academy-sys-03-learner-organisation-architecture-v1.0|SYS-03 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture documents, where listed here, supplement those approved sources; see each document for status.
 
-**Additional substantive Level 2 drafts:**
+**Additional substantive Level 2 architecture:**
 
-- [[academy-l2-organisation-seats-and-entitlements-v0.1|Organisation, invitations and entitlement boundaries]] — draft
+- [[academy-l2-organisation-seats-and-entitlements-v1.0|Organisation, invitations and entitlement boundaries]] — approved at stated scope (D-473)
 
 ## Foundational source groupings
 

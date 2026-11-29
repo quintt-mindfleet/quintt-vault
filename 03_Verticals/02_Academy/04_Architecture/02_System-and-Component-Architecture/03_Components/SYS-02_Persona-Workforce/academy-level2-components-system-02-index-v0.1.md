@@ -21,11 +21,11 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-11 | Persona and reviewer lifecycle | [[academy-component-spec-persona-coordination-v1.0|component specification]] |
 | CMP-12 | Task coordination and handoff | [[academy-component-spec-persona-coordination-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-02-persona-workforce-architecture-v1.0|SYS-02 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
+**Actual approved component responsibility definitions:** [[academy-sys-02-persona-workforce-architecture-v1.0|SYS-02 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture documents, where listed here, supplement those approved sources; see each document for status.
 
-**Additional substantive Level 2 drafts:**
+**Additional substantive Level 2 architecture:**
 
-- [[academy-l2-persona-authority-and-handoff-v0.1|Persona authority and governed handoff]] — draft
+- [[academy-l2-persona-authority-and-handoff-v1.0|Persona authority and governed handoff]] — approved at stated scope (D-473)
 
 ## Foundational source groupings
 

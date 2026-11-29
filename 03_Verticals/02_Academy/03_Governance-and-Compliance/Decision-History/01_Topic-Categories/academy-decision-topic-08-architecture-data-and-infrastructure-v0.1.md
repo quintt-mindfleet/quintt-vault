@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 70; indexed master decisions D-001–472. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 71; indexed master decisions D-001–473. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -130,6 +130,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-469** — Founder approved the twelve infrastructure design requirements and the controlled supersession metadata…
 - **D-471** — Founder approved the 12 communications drafts at their stated scope and directed the six-folder architecture…
 - **D-472** — Founder reiterated that existing Level 1 and Level 2 architecture documents must be completed and organised in…
+- **D-473** — Founder approved the eleven Level 2 architecture drafts from PRs #671 and #672 and directed the next authoring…
 
 
 <!-- DECISION-IDS:END -->
