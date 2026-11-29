@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 303; indexed master decisions D-001–465. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 304; indexed master decisions D-001–466. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -363,6 +363,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-463** — Founder approved the ten detailed Academy data and contract designs from PR #652 and directed authoring in…
 - **D-464** — Founder approved the proposed three primary Academy PMO views now and a fourth development execution register…
 - **D-465** — Founder approved the proposed PMO file dispositions and directed controlled reorganisation and establishment of…
+- **D-466** — Founder approved the reorganised Academy PMO views and directed continuing the remaining Academy requirements…
 
 
 <!-- DECISION-IDS:END -->
