@@ -36,7 +36,9 @@ This is an index of existing source documents, not a new approved architecture o
 
 **Latest approval (D-478):** [[academy-level2-completion-inventory-v0.1|Two tool and model boundary documents]] are approved at stated scope.
 
-**Current batch:** [[academy-level2-completion-inventory-v0.1|Five Level 2 lifecycle drafts]] await Founder review.
+**Latest approval (D-479):** [[academy-level2-completion-inventory-v0.1|Five Level 2 lifecycle documents]] are approved at stated scope.
+
+**Current batch:** [[academy-level2-completion-inventory-v0.1|Five Level 2 boundary drafts]] await Founder review.
 
 ## Seven architecture views
 
@@ -72,7 +74,7 @@ This is an index of existing source documents, not a new approved architecture o
 
 ## What is and is not complete
 
-The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing logical system architecture files have been moved byte-for-byte to the Level 2 system folders; grouped component specs remain in their existing Level 3 location. No locked source was redrafted; twenty-seven Level 2 details are approved at stated scope (D-473–D-478). The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
+The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing logical system architecture files have been moved byte-for-byte to the Level 2 system folders; grouped component specs remain in their existing Level 3 location. No locked source was redrafted; thirty-two Level 2 details are approved at stated scope (D-473–D-479). The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
 
 **Not proven complete:** the earlier trace is not clause-by-clause and does not establish whether the existing 11/26 are sufficient. In particular, authorisation/tenant action-level mapping, privileged controls, consent and retention, persona lifecycle, publishing, notices and recovery need further validation. Source-derived gaps are being drafted within the existing system/component boundaries under the Founder’s direction. Material conflicts and changes to locked sources require controlled Founder decisions.
 
@@ -96,3 +98,4 @@ No Level 4 reorganisation, source-content edit, database, application, environme
 | v0.1 | 2026-11-23 | Recorded D-476 and linked the next two Level 2 drafts. |
 | v0.1 | 2026-11-23 | Recorded D-477 and linked new tool/model architecture drafts. |
 | v0.1 | 2026-11-23 | Recorded D-478 approval and linked five new Level 2 drafts. |
+| v0.1 | 2026-11-23 | Recorded D-479 approval and linked five new boundary drafts. |

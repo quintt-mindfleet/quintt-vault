@@ -78,7 +78,9 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **Level 2 approval (D-478):** [[academy-level2-completion-inventory-v0.1|Two tool/model boundary documents]] are approved at stated scope. Full foundation coverage and role-cell semantic verification remain open.
 
-**Current Level 2 batch (D-478):** The preceding tool/model files are approved at stated scope. [[academy-level2-completion-inventory-v0.1|Five new Level 2 lifecycle drafts]] await review; full foundation coverage and role-cell semantic verification remain open.
+**Level 2 approval (D-479):** [[academy-level2-completion-inventory-v0.1|Five Level 2 lifecycle documents]] are approved at stated scope; full foundation coverage and role-cell semantic verification remain open.
+
+**Current Level 2 batch (D-479):** Five prior lifecycle documents are approved at stated scope; [[academy-level2-completion-inventory-v0.1|five new Level 2 boundary drafts]] await review. Full foundation coverage and role-cell semantic verification remain open.
 
 ## Changelog
 
@@ -109,3 +111,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Recorded D-476 approval and two new Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-477 approval and new tool/model boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-478 and five new Level 2 lifecycle drafts. |
+| v0.1 | 2026-11-23 | Recorded D-479 approval and five new Level 2 boundary drafts. |

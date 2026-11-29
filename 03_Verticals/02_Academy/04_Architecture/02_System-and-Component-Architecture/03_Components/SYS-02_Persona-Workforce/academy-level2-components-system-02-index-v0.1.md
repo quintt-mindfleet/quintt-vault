@@ -29,6 +29,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-persona-tool-admission-and-action-boundary-v1.0|Persona tool admission and action boundary]] — approved at stated scope (D-478).
 
+**New Level 2 draft:** [[academy-l2-persona-charter-change-and-review-v0.1|Persona charter change and human review]] — pending Founder review.
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -57,4 +59,5 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary draft. |

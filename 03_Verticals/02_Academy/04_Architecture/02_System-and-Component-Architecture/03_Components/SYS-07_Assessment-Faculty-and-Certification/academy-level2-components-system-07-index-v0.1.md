@@ -35,7 +35,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-assessment-evidence-rights-and-certificate-review-v1.0|Assessment evidence rights and certificate review]] — approved at stated scope (D-477).
 
-**New Level 2 draft:** [[academy-l2-assessment-fairness-and-review-handoffs-v0.1|Assessment fairness and review handoffs]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-assessment-fairness-and-review-handoffs-v1.0|Assessment fairness and review handoffs]] — approved at stated scope (D-479).
 
 ## Foundational source groupings
 
