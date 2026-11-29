@@ -35,35 +35,37 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Current priority (D-459):** [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] records the approved first five developer-facing component files and planned component, data and contract work (D-460). Approved programme and tutor-script files are complete inputs, not a recurring review stream. Build design, readiness, local configuration and development follow separately; earlier programme-review stories do not create a new mandatory reconciliation.
 
-## Developer-facing authoring cohort — current status (D-460)
+## Developer-facing authoring cohort — current status (D-461)
 
-**20 of 20 planned substantive files now exist:** five component specifications are Founder-approved; the remaining **15 are newly drafted and await Founder review**. This is only the approved working cohort, not a claim that every Academy requirement is complete or development-ready. The working cohort may need a controlled amendment or further file if a material gap is discovered. No candidate checks are executed. Programme and tutor scripts remain complete locked inputs, not a recurring source-review stream.
+**20 of 20 planned substantive files authored and Founder-approved:** five initial component specifications (D-460), then six component specifications, five logical data dictionaries and four logical contract files (D-461). This is only the approved working cohort, not a claim that every Academy requirement is complete or development-ready. The working cohort may need a controlled amendment or further file if a material gap is discovered. No candidate checks are executed. Programme and tutor scripts remain complete locked inputs, not a recurring source-review stream.
 
-### Six component specifications — draft
+### Six component specifications — approved (D-461)
 
-- [[academy-component-spec-content-experience-v0.1|Content Experience]]
-- [[academy-component-spec-persona-coordination-v0.1|Persona Coordination]]
-- [[academy-component-spec-tutor-retrieval-v0.1|Tutor Retrieval]]
-- [[academy-component-spec-assessment-qualification-v0.1|Assessment Qualification]]
-- [[academy-component-spec-support-safety-v0.1|Support Safety]]
-- [[academy-component-spec-payments-operations-v0.1|Payments Operations]]
+- [[academy-component-spec-content-experience-v1.0|Content Experience]]
+- [[academy-component-spec-persona-coordination-v1.0|Persona Coordination]]
+- [[academy-component-spec-tutor-retrieval-v1.0|Tutor Retrieval]]
+- [[academy-component-spec-assessment-qualification-v1.0|Assessment Qualification]]
+- [[academy-component-spec-support-safety-v1.0|Support Safety]]
+- [[academy-component-spec-payments-operations-v1.0|Payments Operations]]
 
-### Five detailed logical data dictionaries — draft
+### Five detailed logical data dictionaries — approved (D-461)
 
-- [[academy-data-dictionary-identity-organisation-v0.1|Identity Organisation]]
-- [[academy-data-dictionary-entitlement-payment-v0.1|Entitlement Payment]]
-- [[academy-data-dictionary-content-learning-v0.1|Content Learning]]
-- [[academy-data-dictionary-assessment-qualification-v0.1|Assessment Qualification]]
-- [[academy-data-dictionary-persona-safety-v0.1|Persona Safety]]
+- [[academy-data-dictionary-identity-organisation-v1.0|Identity Organisation]]
+- [[academy-data-dictionary-entitlement-payment-v1.0|Entitlement Payment]]
+- [[academy-data-dictionary-content-learning-v1.0|Content Learning]]
+- [[academy-data-dictionary-assessment-qualification-v1.0|Assessment Qualification]]
+- [[academy-data-dictionary-persona-safety-v1.0|Persona Safety]]
 
-### Four logical operation-contract files — draft
+### Four logical operation-contract files — approved (D-461)
 
-- [[academy-operation-contracts-identity-policy-v0.1|Identity Policy]]
-- [[academy-operation-contracts-organisation-payment-v0.1|Organisation Payment]]
-- [[academy-operation-contracts-learning-assessment-v0.1|Learning Assessment]]
-- [[academy-operation-contracts-persona-safety-v0.1|Persona Safety]]
+- [[academy-operation-contracts-identity-policy-v1.0|Identity Policy]]
+- [[academy-operation-contracts-organisation-payment-v1.0|Organisation Payment]]
+- [[academy-operation-contracts-learning-assessment-v1.0|Learning Assessment]]
+- [[academy-operation-contracts-persona-safety-v1.0|Persona Safety]]
 
 The [[academy-component-specification-authoring-plan-v1.0|approved cohort plan]] retains its approval-time statuses; this living section is the current view. Remaining build/design decisions, qualified review and final completeness require separate consideration; local environment setup and development have not been authorised. The earlier AG assessment amendment and PR #648 review batch remain separately pending.
+
+**Next:** [[academy-build-design-discussion-v0.1|Build design discussion]] sets out an initial application-shape recommendation and open choices for Founder discussion. It is not a build decision or readiness pass.
 
 ## Detailed authoring in progress
 

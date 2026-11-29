@@ -62,7 +62,9 @@ tags: [academy, pmo, navigation, draft]
 
 **Current Founder direction (D-459):** [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] prioritises component specifications, then data and contracts. Programme and tutor scripts are complete locked inputs; build designs and readiness follow separately.
 
-**Current cohort (D-460):** [[academy-authoring-tracker-v0.1|Developer-facing cohort status]] links the 15 newly drafted component, data and contract files; all await review.
+**Current cohort (D-461):** [[academy-authoring-tracker-v0.1|Developer-facing cohort status]] links all 15 newly approved component, data and contract files.
+
+**Next discussion:** [[academy-build-design-discussion-v0.1|Build design discussion]] compares a modular application with alternatives; no design choice, local setup or development has been authorised.
 
 ## Folder map
 
