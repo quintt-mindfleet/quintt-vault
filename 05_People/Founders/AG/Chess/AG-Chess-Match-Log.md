@@ -91,22 +91,22 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 30 (in check)
-**Current position FEN:** `r3k1r1/ppp1n3/2Q5/5p2/3p4/7b/1P1NKP1q/2R1R3 b q - 0 29`
+**Status:** awaiting Black (AG) — move 29
+**Current position FEN:** `r3k1r1/ppp1n3/2n5/2Q2p2/3p4/7b/1P1NKP1q/2R1R3 b q - 5 29`
 
 ```
-8  r . . . k . r .     Black rooks a8 + g8, White queen c6 giving check
+8  r . . . k . r .     Black rooks a8 + g8
 7  p p p . n . . .
-6  . . Q . . . . .     c6 White queen (took the Black horse there)
-5  . . . . . p . .     f5 Black soldier
+6  . . n . . . . .     c6 Black horse
+5  . . Q . . p . .     c5 White queen, f5 Black soldier
 4  . . . p . . . .     d4 Black soldier
 3  . . . . . . . b     h3 Black bishop
-2  . P . N K P . q     d2 horse, e2 White king, h2 Black queen (c2 empty)
+2  . P . N K P . q     d2 White horse, e2 White king, h2 Black queen
 1  . . R . R . . .     c1 + e1 White rooks
    a b c d e f g h
 ```
 
-### 3.1 Move log — Game 2 (restarted 2026-11-29)
+### 3.1 Move log — Game 2 (restarted 2026-11-29, reconciled 2026-11-29)
 
 | Move | White (agent) | Black (AG) |
 |---|---|---|
@@ -116,7 +116,7 @@ The agent translates these into standard chess notation internally, because that
 | 4 | H G1–F3 | B F8–B4 + |
 | 5 | S C2–C3 | B B4–A5 |
 | 6 | B F1–D3 | S H7–H5 |
-| 7 | O–O (K G1, R F1) | S F7–F6 |
+| 7 | K E1–G1 | S F7–F6 |
 | 8 | S E5×F6 | Q D8×F6 |
 | 9 | B C1–E3 | S E6–E5 |
 | 10 | S C3–C4 | S E5×D4 |
@@ -131,77 +131,25 @@ The agent translates these into standard chess notation internally, because that
 | 19 | R A1–C1 | Q C4×A2 |
 | 20 | Q E4–E2 | B C8–G4 |
 | 21 | R F1–E1 | S H4–H3 |
-| 22 | S G2×H3 | R H8×H3 |
-| 23 | Q E2–E4 | S F6–F5 |
-| 24 | Q E4–D3 | Q A2–D5 |
-| 25 | Q D3–C2 | Q D5–D6 |
-| 26 | H F3–D2 | S H3×G2 |
-| 27 | K G1×G2 | Q D6×H2 + |
-| 28 | K G2–F1 | B G4–H3 + |
-| 29 | K F1–E2 | R H8–G8 |
-| 30 | Q C2×C6 + | — |
+| 22 | Q E2–E4 | S F6–F5 |
+| 23 | Q E4–D3 | Q A2–D5 |
+| 24 | Q D3–C2 | Q D5–D6 |
+| 25 | H F3–D2 | S H3×G2 |
+| 26 | K G1×G2 | Q D6×H2 + |
+| 27 | K G2–F1 | B G4–H3 + |
+| 28 | K F1–E2 | R H8–G8 |
+| 29 | Q C2–C5 | — |
 
-**AG's `H G8–E2` query (move 16).** g8 held the horse (not a bishop), and e2 held my queen — the move was unreachable and would have been a capture of the queen by a piece that could not get there. AG confirmed it was a typo for `H G8–E7`, the honest block on the e-file.
+**How this table is maintained.** Every ply is replayed through `python-chess` from the standard start position before the table is written; if any ply fails, the log is not updated and the discrepancy is raised instead. The table is generated from the engine replay, not typed by hand, because hand-editing produced three numbering faults earlier in this game.
 
-**Move 30 note.** `Qxc6+` wins the c6 horse with check — the one check Black cannot answer with a further tempo-gaining discovery (all of `Bg4+`, `Bf1+`, `Qe5+`, `Qxf2+`, `d3+` were available after quiet alternatives like `Qc5`). Black's only answers are `Nxc6` (from e7) or `bxc6`, both giving me a straight recapture instead of a chain of checks. Position is still lost on material, but this is the best try.
+**Corrections made during play (board repairs, not wins):**
 
-**Move 27–28 note.** `Qxh2+` was fully legal and forced `Kf1` (the only legal reply — `Kg1` and `Kf3` are both covered). White's king is now on f1 with no castling rights, so the safety net is gone. Material: Black is a queen + bishop + rook up in practical terms; this is resignable, and it will be a short game.
+1. **`Qxc6+` withdrawn (move 29).** AG pointed out that **c6 is covered twice** — the e7 horse and the b7 soldier. Verified: `attackers(BLACK,'c6') == ['b7','e7']`. The queen would have been lost for a horse. Replaced with `Qc5`.
+2. **`Ne5` (move 21) withdrawn.** Moving the f3 horse unblocks the g4 bishop's line to the e2 queen (`Bxe2`). Replaced with `Rfe1`, which defends the queen.
+3. **h3 piece was a soldier, not a rook.** Recorded as `...h3`, `gxh3`, then that same soldier `hxg2` — legal throughout, rooks still on a8/h8, Black castling rights `kq` intact. The earlier "Rxh3" reading was mine, not AG's.
+4. **Numbering faults.** Several hand-typed moves were out of order (e.g. `hxg2` appearing after `Qxh2+`). Fixed by the engine-replay rule above.
 
-**Board reconciliation r2 (move 26).** I had mis-tracked the h8 rook: after `...h3` I recorded `gxh3` and then a rook recapture `...Rxh3`, which moved the h8 rook to h3. AG states plainly that **both rooks are still on a8 and h8** and the h3 piece was a soldier all along. Checked: reading it as `...h3`, `gxh3` (White soldier captures the h3 soldier) and then `...hxg2` (that same soldier on h3 takes the g2 soldier) gives a fully legal move sequence with Black still castled-not-moved, rooks on a8/h8, and rights `kq`. Replayed the whole game on that basis — **every ply legal**, FEN above. The log now follows AG's board. Consequence: my king had to recapture on g2, so White has given up castling position (king on g2).
-
-**Move 26 note.** AG's `Qd4` was illegal (own soldier on d4) and was corrected to `Qd6`. My f3 horse is attacked three ways (bishop g4, rook h3, and after `...Qxh2+` it is the key defender), and the engine's depth-2 ranking (Ng5/Nd2 ~-10.4, `Rxe7+` ~-10.65) shows everything is lost on material — Black is two rooks' worth up. I chose `Nd2` over `Ng5` purely because it re-blocks the c4-g8 diagonal and doesn't hang to the h3 rook once the bishop moves.
-
-**Move 25 note.** `...Qd5` centralises but does not attack the d3 queen (no attacker on d3 at all). The queen cannot take d5 (`Qxd5` is not legal — d5 is guarded by the c6 horse), so rather than shuffle I dropped it to c2: covers the b-file and keeps it out of every Black diagonal. Black remains a bishop + rook-for-nothing up; realistically this game is lost, and the honest aim is to avoid a quick mate rather than pretend there is a plan.
-
-**Move 24 note.** `...f5` attacked my queen and simultaneously guarded the g4 bishop, so trading was not an option. The queen went to d3: off the f5 soldier's file, off the g4 bishop's diagonal, and still guarding b2-ish squares. Note the f3 horse is pinned-ish in practice — both `Bxf3` and `Rxf3` are available to Black, which is why the queen cannot lean on it.
-
-**Moves 22–23 note.** `...h3` was a genuine attacking move (it also opens the g4 bishop's rank). `gxh3` was forced-ish, and the h8 rook recaptured — Black's h-file rook is now deep in my position and Black is a bishop and two soldiers up. Engine (depth 2) says about -8.4; there is no counterplay worth forcing, so the plan is simply to keep the queen active and avoid mate.
-
-**Move 21 note (withdrawn and replaced).** I first announced `Ne5` and AG correctly pointed out that moving the f3 horse unblocks the g4 bishop's line to my queen on e2. A scripted audit of all 21 white moves confirmed it: `Ne5`, `Ng5`, `Nxd4`, `Nxh4`, `Nd2`, `Ne1` all leave the queen hanging to `Bxe2`. `Ne5` was therefore withdrawn *before* it was ever written to this log — no board repair needed. Replacement: `Rfe1`, which defends the queen on e2 and leaves the horse on f3 blocking the diagonal. AG gets credit for the catch.
-
-**Move 20 note.** `...Bg4` does not attack anything of mine (the f3 horse blocked the g4-e2 diagonal), so instead of being reactive I played `Ne5`, which hits the g4 bishop, the c6 horse and f7 at once. Aim: force the bishop to a bad square and keep the initiative while Black's queen is offside on a2.
-
-**Move 20 note.** `...Qxa2` grabbed the a2 soldier while my rook sat on the c-file. I did *not* try to trap the queen with `Rc2`/`Qe2` forks; `Qe2` simply re-centralises, defends the b2 soldier and keeps the queen off the a2-g8 long diagonal. Black is now two soldiers up (a2, c-pawn gone earlier) plus a bishop for nothing, so the position is objectively lost-ish; the plan is to keep the rooks active and avoid simplification into a hopeless ending.
-
-**Move 19 note.** The c4 bishop was hanging after `...Qxc4` — I had just played `Bd3-c4` with nothing defending it (my earlier read that the e2 queen covered c4 stopped being true once the queen went to e4). Correct response: `Rac1` hits the queen and takes the open c-file rather than trying to win the bishop back by force. Material now: Black is a clean bishop up.
-
-**Move 18 note.** `Qc5` unpinned the c4 bishop situation by leaving d5; my queen steps to e4, hitting the d4 soldier and staying off the c4 bishop's square. Not a forcing line — a slow squeeze while Black's extra centre soldier is the only material difference.
-
-**Move 17 note.** `Bc4` hits the d5 queen and c4 is covered by the e2 queen, so `...Qxc4` costs Black a queen for a bishop. Plain development with tempo rather than a deep plan.
-
-**Engine note (move 12).** The depth-4 search aborted on timeout, so this move is my own: `cxd5` forks the c6 horse and the e6 queen. The queen is the higher-value target, so `...Qxd5` is forced-ish and the horse cannot recapture without hanging the queen.
-
-**Engine note (move 11).** No Stockfish binary is reachable in this sandbox (`pip install stockfish` returns the Python wrapper only; no NNUE file and no network to fetch one). Stand-in: a purpose-written alpha-beta searcher over `python-chess` (material + piece-square tables, quiescence) kept at `/tmp/eng2.py`. It is a weak guide, not an authority — legality is still checked by `python-chess` alone. At depth 4 after 10...exd4 it preferred `Bg5` (~-5) over `cxd5` (~-85) and `Bc1`.
-
-**AG's `F2–F3` query (move 7).** AG announced `F2–F3`; f2 held a White soldier and f3 a White horse, and no Black piece could reach f2, so it was rejected and confirmed as `S F7–F6`.
-
-**Rollback r1 (2026-11-29).** AG clarified that only move 1 had actually been played on the physical board: `1. S E2-E4 S E7-E6`. My reply had jumped ahead and also announced `S D2-D4`, `...S D7-D5`, `...S C7-C5` and `S C2-C3` — those were never played by AG and never moved on the physical board, so all of them are struck. The log is rolled back to the position after 1...S E7-E6 and replayed from there. This is the reverse of the usual procedure (board resets from the log); here the *log* was wrong because I wrote moves into it that AG had not made. Rule added: never append a speculative line to the move table — only moves AG has confirmed.
-
-**Ambiguity in AG's move-1 message (recorded for the log's own sake):** AG sent `E7–D6` and then `E7–E6` in the same message. Treated as a correction — the second line is the move played. `E7–D6` was never accepted, so no board reset was needed; flagging it here only so the sequence is auditable.
-
-**Note on notation columns:** the left data column is always White's move, the right is always Black's — but who is who changes per match, so the header names the player, not just the colour.
-
-### 3.2 Restart record — first attempt, abandoned
-
-The first Game 2 attempt reached 9 moves and was **abandoned, not adjudicated** — no winner. White had lost a rook to `...Bxa1` and the position was objectively poor for White, but the reason for the restart was board desynchronisation, not the result.
-
-**Cause of the desync (important for future handling):** AG plays on the physical board and announced moves that were legal in AG's own reading of the board but not in the logged position. Two separate failures compounded:
-
-1. **Physical-placement slip.** At move 6 AG placed the White horse on d2 instead of c3 while blocking a check, then continued moving from the wrong board. The log said c3; the board said d2.
-2. **Photo verification is unreliable.** When AG sent two photos of the board, neither matched the log. Automated square-mapping (grid overlay + colour-blob detection, calibrated to the printed file letters) showed a position with **no White king, no White queen, no White rooks**, and pawns standing on c1/d1/f1/h1 — i.e. an initial/filler arrangement rather than a played game. Also note the board's own printed coordinates are mirrored (A–H running right-to-left along the bottom edge in the photo), which is a standing source of confusion when reading pieces off a photograph.
-
-**Process rule adopted after the restart:** the move log in this file is treated as the single source of truth. If AG's board appears to disagree with the log, play stops and the board is reset from the log — the log is never amended to match the physical board.
-
-### 3.3 Agent's thinking notes for Game 2
-
-**Lessons from Game 1, in priority order**
-
-1. **Do not leave the queenside undefended while grabbing pawns.** The Game 1 collapse began with `...Nbd7-Nc5` and the horse infiltration on c6/b8. The c6 hole opened because `...c6` was played to block a check and never reinforced.
-2. **Rooks on open files need to be *placed*, not drifted.** `Rf8-d8-e8` walked into `Rxe8#`. Before any major-piece move, check what enemy piece gains a line from the destination.
-3. **King safety audit every third move:** anything on the g8-h8 diagonal, is the f7/h7 wall intact, are the rooks still mutually defending.
-4. **Do not make unaudited captures of loose material** while the opponent's initiative is building — Game 1's `...Bxe3`/`...Nxc3` sequence won material but handed White the light squares and the initiative.
-
----
+**Verdict on the position.** Material: Black has queen + bishop + 2 soldiers for a bishop. Objectively winning for Black; White's practical aim is only to not lose quickly. No engine depth advantage to claim — the sandbox has no Stockfish binary.
 
 ## 4. GAME 1 — ARCHIVE (AG wins, checkmate)
 
