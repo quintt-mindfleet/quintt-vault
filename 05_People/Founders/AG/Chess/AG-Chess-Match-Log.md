@@ -92,7 +92,7 @@ The agent translates these into standard chess notation internally, because that
 
 **Colours:** agent White · AG Black
 **Status:** awaiting Black (AG) — move 41
-**Current position FEN:** `8/p3k3/2p5/5p2/1n4r1/8/1r1N1q2/2KN4 w - - 1 41`
+**Current position FEN:** `8/p3k3/2p5/5p2/1n4r1/8/1r1N1q2/2K5 b - - 1 41`
 
 ```
 8  . . . . . . . .     (rank 8 empty)
@@ -102,7 +102,7 @@ The agent translates these into standard chess notation internally, because that
 4  . n . . . . r .     b4 Black horse, g4 Black rook
 3  . . . . . . . .     (d3 empty)
 2  . r . N . q . .     b2 Black rook, d2 White horse, f2 Black queen
-1  . . K N . . .     c1 White king, d2 horse
+1  . . K . . . .     c1 White king
    a b c d e f g h
 ```
 
