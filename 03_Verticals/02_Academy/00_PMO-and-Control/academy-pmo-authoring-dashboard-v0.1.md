@@ -42,6 +42,10 @@ tags: [academy, pmo, primary-view, living]
 
 The [[academy-top-down-authoring-coverage-audit-v0.1|draft top-down audit]] maps all 11 systems and 26 logical components to the selected specifications and relevant data/contract designs. It counts 53 selected existing files (41 approved, 12 draft) and identifies one proposed communications design addition; the 13 actions are a minimum working list, not the complete outstanding count. Clause-level coverage and the final PostgreSQL table inventory remain open.
 
+## Level 2 organisation
+
+[[academy-level2-navigation-index-v0.1|Level 2 navigation]] provides seven architecture views and links to all nine foundation sources, 11 existing systems, 26 existing components and their existing Level 3 files. No source documents were redrafted or relocated; navigation is draft and is not a completeness finding.
+
 ## Current architecture review
 
 [[academy-foundation-l2-l4-trace-index-v0.1|Nine-foundation Level 2 and Level 4 trace]] is drafted for review: 46 grouped requirements mapped to responsibility and cross-cutting evidence. Fine-grained authorisation/tenant, policy and failure-path verification remains open; it does not establish system/component completeness.
@@ -65,3 +69,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Linked the draft architecture-to-schema audit and bounded file-action count. |
 | v0.1 | 2026-11-23 | Recorded architecture organisation and communications approval; controlled promotion pending (D-471). |
 | v0.1 | 2026-11-23 | Linked nine-source architecture and cross-cutting draft trace. |
+| v0.1 | 2026-11-23 | Added Level 2 organisation and links to existing sources; detailed coverage remains open. |

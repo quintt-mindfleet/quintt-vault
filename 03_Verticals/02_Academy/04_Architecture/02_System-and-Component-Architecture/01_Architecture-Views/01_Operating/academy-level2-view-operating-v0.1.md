@@ -1,0 +1,39 @@
+---
+title: "Academy Level 2 — Operating architecture view"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.1]]", "[[academy-operating-architecture-v1.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/01_Architecture-Views/01_Operating/academy-level2-view-operating-v0.1.md"
+tags: [academy, architecture, navigation, level-2, draft]
+---
+
+# Operating — Level 2 view
+
+This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
+
+## Foundational inputs and draft traces
+
+- [[academy-operating-architecture-v1.1|Operating source]] → [[academy-foundation-l2-l4-trace-operating-v0.1|Level 2/4 trace and open findings]]
+
+## Mapped responsibilities
+
+| Source section | Requirement grouping | Logical systems and component navigation |
+|---|---|---|
+| [[academy-operating-architecture-v1.1|Operating]] §2–3 | Quintuple owns programme, faculty and assessment; direct and sponsored learner relationships stay separate. | [[academy-level2-system-03-index-v0.1|SYS-03]] / [[academy-level2-components-system-03-index-v0.1|CMP-04, CMP-05]]; [[academy-level2-system-07-index-v0.1|SYS-07]] / [[academy-level2-components-system-07-index-v0.1|CMP-15, CMP-16]] |
+| [[academy-operating-architecture-v1.1|Operating]] §3–4 | Manage the learner journey from account/invitation, entitlement and learning to assessment and certificate. | [[academy-level2-system-03-index-v0.1|SYS-03]] / [[academy-level2-components-system-03-index-v0.1|CMP-04, CMP-05]]; [[academy-level2-system-04-index-v0.1|SYS-04]] / [[academy-level2-components-system-04-index-v0.1|CMP-06, CMP-07, CMP-08]]; [[academy-level2-system-05-index-v0.1|SYS-05]] / [[academy-level2-components-system-05-index-v0.1|CMP-09, CMP-10, CMP-26]]; [[academy-level2-system-07-index-v0.1|SYS-07]] / [[academy-level2-components-system-07-index-v0.1|CMP-15, CMP-17]] |
+| [[academy-operating-architecture-v1.1|Operating]] §3–5 | Lumi, Orbi, Pris and Nex have distinct purposes; independent checks, human oversight and denied-request review. | [[academy-level2-system-02-index-v0.1|SYS-02]] / [[academy-level2-components-system-02-index-v0.1|CMP-11, CMP-12]]; [[academy-level2-system-06-index-v0.1|SYS-06]] / [[academy-level2-components-system-06-index-v0.1|CMP-13, CMP-14]]; [[academy-level2-system-08-index-v0.1|SYS-08]] / [[academy-level2-components-system-08-index-v0.1|CMP-18, CMP-19]]; [[academy-level2-system-09-index-v0.1|SYS-09]] / [[academy-level2-components-system-09-index-v0.1|CMP-20, CMP-21]] |
+| [[academy-operating-architecture-v1.1|Operating]] §5–6 | Govern knowledge, permitted disclosure, trace, human corrections and production lineage. | [[academy-level2-system-05-index-v0.1|SYS-05]] / [[academy-level2-components-system-05-index-v0.1|CMP-09]]; [[academy-level2-system-06-index-v0.1|SYS-06]] / [[academy-level2-components-system-06-index-v0.1|CMP-14]]; [[academy-level2-system-09-index-v0.1|SYS-09]] / [[academy-level2-components-system-09-index-v0.1|CMP-20]]; [[academy-level2-system-11-index-v0.1|SYS-11]] / [[academy-level2-components-system-11-index-v0.1|CMP-24]] |
+| [[academy-operating-architecture-v1.1|Operating]] §6–7 | Use AWS-first direction and independently protected storage, model interfaces and operational safeguards without assuming services. | [[academy-level2-system-11-index-v0.1|SYS-11]] / [[academy-level2-components-system-11-index-v0.1|CMP-24, CMP-25]]; [[academy-level2-system-09-index-v0.1|SYS-09]] / [[academy-level2-components-system-09-index-v0.1|CMP-21]] |
+
+The corpus boundary and lesson blueprint appear in all applicable views without copying their source files. Level 4 requirements remain in their current authoritative locations, referenced from the linked traces; Level 4 organisation is not performed in this Level 2 work. Any genuinely missing responsibility or conflict is an open finding to discuss with the Founder, not permission to redraft.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
