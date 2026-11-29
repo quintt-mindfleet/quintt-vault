@@ -474,6 +474,7 @@ tags: [academy, pmo, decisions, living]
 | D-454 | Decision | Founder approved the selected AG practice source-trace batch presented in PR #643 and directed further authoring. | Four [[academy-ag-practice-source-trace-batch-v1.0|companion source traces, application continuity trace and index]] are approved at stated scope; practice eligibility remains distinct from formal assessment. Broader semantic review and release remain open. Earlier AG learner-assessment amendment remains separately pending; no learner, development or release activity is authorised. |
 | D-455 | Decision | Founder approved the selected Lumi teaching-style evaluation authoring batch presented in PR #644 and directed further authoring. | Four [[academy-lumi-style-evaluation-authoring-batch-v1.0|style maps, behaviour-family review and index]] are approved as selected candidate planning; no model, persona or case was run and no full test suite, build or release is approved. Earlier AG learner-assessment amendment remains separately pending. |
 | D-456 | Decision | Founder approved the selected authoring workstreams and stories batch presented in PR #645 and directed further authoring. | Five [[academy-authoring-workstreams-batch-v1.0|workstreams and index]] are approved as unscheduled authoring planning only; no future output, staffing, development, external access or release is approved. Earlier AG learner-assessment amendment remains separately pending. |
+| D-457 | Decision | Founder approved the selected A11 source-clause inventory batch presented in PR #646 and directed further authoring. | Five [[academy-a11-selected-source-clause-inventory-batch-v1.0|inventories and index]] are approved as selected evidence preparation; source consistency, independent semantic review, A11 closure, implementation, tests and release remain open. The earlier AG learner-assessment amendment remains separately pending. |
 
 ## Changelog
 
@@ -512,3 +513,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded D-454 selected AG practice source-trace approval. |
 | v0.1 | 2026-11-23 | Recorded D-455 selected Lumi evaluation planning approval. |
 | v0.1 | 2026-11-23 | Recorded D-456 authoring workstreams planning approval. |
+| v0.1 | 2026-11-23 | Recorded D-457 selected A11 source inventory approval. |
