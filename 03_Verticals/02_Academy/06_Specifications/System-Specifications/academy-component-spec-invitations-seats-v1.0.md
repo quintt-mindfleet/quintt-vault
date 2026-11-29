@@ -1,0 +1,53 @@
+---
+title: "Academy — Component Specification: CMP-05/07: Invitations, seat allocation and credits"
+type: vertical-kb
+status: locked
+version: v1.0
+supersedes: "[[academy-component-spec-invitations-seats-v0.1]]"
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.1]]", "[[academy-logical-data-lifecycle-specification-v1.2]]", "[[academy-cross-system-service-contracts-v1.2]]", "[[academy-component-specification-authoring-plan-v1.0]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/System-Specifications/academy-component-spec-invitations-seats-v1.0.md"
+tags: [academy, component, specification, developer-requirements, locked]
+---
+
+# Component specification — CMP-05/07: Invitations, seat allocation and credits
+
+> **Founder-approved selected developer-facing authoring (D-460), not implementation or permission to build.** This adds bounded operational detail to the existing approved logical sources; it does not amend them. Logical components do not imply separate services, APIs, tables or technology choices. Source obligations take precedence; unresolved design matters stay open.
+
+**Governing selected sources:** [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-04/05/12–18]]; [[academy-identity-account-access-detailed-specification-v1.8|IA-12/13]]; [[academy-cross-system-service-contracts-v1.2|SC-03/04]]. The system-design starting point is [[academy-system-and-component-architecture-v1.1|A11]]; details and checks below are limited to the stated scope, not a full source audit.
+
+## Operations and boundaries
+
+| Operation | Necessary trusted facts / actor | Required outcome | Failure, exception or unresolved design |
+|---|---|---|---|
+| Issue invitation | Verified organisation, authorised owner/admin or specifically delegated coordinator, eligible address, applicable payment, seat and selected programme entitlements | Reserve one learner seat for the invitation, which can include AG and FDE; issue for seven days. | Already-associated addresses and duplicate pending invitations rejected without exposing account details. IA-12/13; OE-04/05. |
+| Expire / cancel / resend | Current invitation/reservation and authorised event | Expiry or cancellation before acceptance releases reservation; expired learner directed to organisation representative. Resend is a new invitation and reservation with fresh checks and seven-day expiry. | Define race-safe acceptance/expiry, transaction boundaries and time precision; no claim an implementation exists. OE-05; SC-03. |
+| Remove programme entitlement | Authorised formal removal, affected programme, approved paid-content progress weights | 0–20% inclusive yields full credit; >20–50% inclusive half; >50% none. A seat may retain other programme entitlement; final removal ends allocation. | Suspension is not formal removal; do not calculate credit from generic progress. Credit value, precision, expiry and reversal remain open. OE-13/14/16. |
+| Apply credit and assign seat | Same-programme credit fact, eligible learner seat and selected entitlements | Two halves for the same programme may combine; programme credit may contribute to its eligible bundle component only. | A credit is not the other programme entitlement, standalone FDE purchase or access. Recheck prerequisites and available credit. OE-15. |
+
+## Invariants and data boundaries
+
+- The reservation is not a confirmed enrolment, qualification or automatic access grant. No organisation can appoint Quintuple faculty by issuing an invitation.
+- Programme-specific weighted paid-content definitions must be set before sale; weights, credit financial valuation and expiration are not chosen here.
+- Organisation nomination/complimentary allowance under OE-18 is separate from qualification and later assignment; implement its source rules as a separately detailed flow, not as implicit access from seat possession.
+
+## Candidate acceptance scenarios — not executed
+
+1. Two simultaneous eligible invitations for the last seat → no duplicate reservation effect; actual concurrency mechanism remains open (SC-T04).
+2. Cancel before acceptance, then resend → release old reservation; perform new checks and issue a new seven-day invitation (OE-T05).
+3. Formal removal at 20%, just over 20%, 50% and just over 50% → full, half, half, none respectively (OE-T13).
+4. AG removed from a seat that still carries FDE → calculate only AG credit; retain seat/FDE entitlement subject to current access checks (OE-T14).
+
+## Dependencies and decision boundary
+
+The later data dictionary must define independently authorised facts, relationships, lifecycle and retention; later contracts must define trusted ownership, concurrency, duplicate prevention and honest outcomes without changing the requirements above. Privacy/security review, specific model and provider choices, exact schema, protocols and operational design are separate. Required tests and Founder approval of development remain later. Programme and tutor-script source files are complete/locked inputs, not reopened by this draft.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Drafted bounded developer-facing component responsibilities, exceptions and candidate scenarios. |
+| v1.0 | 2026-11-23 | Founder approved this selected component authoring or working plan (D-460); build, operational actions and later outputs remain separate. |

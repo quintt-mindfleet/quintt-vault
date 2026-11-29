@@ -60,7 +60,9 @@ tags: [academy, pmo, navigation, draft]
 | What is the next technical batch? | [[academy-inherited-technical-provenance-and-resolution-batch-v1.0|Provenance and resolution batch]] | Approved review and direction; no inherited source amended. |
 | What about faculty qualification? | [[academy-fqp-qualification-source-clause-review-v0.1|AG/FDE FQP review]] | Draft review of nine qualification sources, not an approval or amendment. |
 
-**Current Founder direction (D-459):** [[academy-component-specification-authoring-plan-v0.1|Component, data and contract authoring plan]] prioritises component specifications, then data and contracts. Programme and tutor scripts are complete locked inputs; build designs and readiness follow separately.
+**Current Founder direction (D-459):** [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] prioritises component specifications, then data and contracts. Programme and tutor scripts are complete locked inputs; build designs and readiness follow separately.
+
+**Current cohort (D-460):** [[academy-authoring-tracker-v0.1|Developer-facing cohort status]] links the 15 newly drafted component, data and contract files; all await review.
 
 ## Folder map
 

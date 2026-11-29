@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 297; indexed master decisions D-001–459. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 298; indexed master decisions D-001–460. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -357,6 +357,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-457** — Founder approved the selected A11 source-clause inventory batch presented in PR #646 and directed further…
 - **D-458** — Founder approved the selected A11 authority and journey trace batch presented in PR #647 and directed further…
 - **D-459** — Founder clarified the redesign sequence and directed accelerated remaining authoring: specifications and…
+- **D-460** — Founder approved the five component specifications and the component/data/contract working plan presented in PR…
 
 
 <!-- DECISION-IDS:END -->
