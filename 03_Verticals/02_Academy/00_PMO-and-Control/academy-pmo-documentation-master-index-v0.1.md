@@ -1,0 +1,50 @@
+---
+title: "Academy — Documentation Master Index"
+type: vertical-kb
+status: living
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-pmo-authoring-dashboard-v0.1]]", "[[academy-pmo-decisions-risks-open-items-v0.1]]", "[[academy-requirements-authoring-inventory-assessment-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-pmo-documentation-master-index-v0.1.md"
+tags: [academy, pmo, primary-view, living]
+---
+
+# Academy — Documentation Master Index
+
+**Purpose:** one route to Academy documentation by layer. “Approved” means approval at the linked source's stated scope, not proof of overall coverage or a system being built. Where this index and a source frontmatter or later decision differ, inspect the source and authoritative decision history, then correct this living view. Maintained by the authorised vault operator on changes; Founder decides scope and approvals.
+
+| ID | Required documentation / purpose | Source or route | Current position and remaining work |
+|---|---|---|---|
+| DOC-01 | Vision and first-release scope | [[academy-product-definition-and-vision-v0.2|Vision]]; [[academy-product-scope-and-first-release-boundary-v0.4|scope]] | Approved baseline. Trace current later decisions; no overall closure claim. |
+| DOC-02 | User experience and journeys | [[academy-user-experience-and-journeys-v0.3|Journeys]]; [[academy-component-spec-content-experience-v1.0|content experience]] | Approved baseline; detailed screen, state and accessibility design requires assessment. |
+| DOC-03 | Governance and safeguards | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance requirements]]; [[academy-postgresql-enforcement-policy-design-v1.2|enforcement design]] | Approved at stated scope; privacy, retention and operational technical detail remain open. |
+| DOC-04 | Architecture and system map | [[academy-system-and-component-architecture-v1.1|System/component map]]; [[academy-system-specification-batch-index-v0.1|11 system design/specification index]] | Initial architecture and system cohort approved with conditions; review actual gaps. |
+| DOC-05 | Personas and boundaries | [[academy-persona-foundation-architecture-v1.0|Persona foundation]]; [[academy-lumi-persona-charter-v1.0|Lumi]], [[academy-orbi-persona-charter-v1.0|Orbi]], [[academy-pris-persona-charter-v1.0|Pris]], [[academy-nex-persona-charter-v1.0|Nex]] | Four charters approved at stated scope. Operational model/tool/provider choices remain separate. |
+| DOC-06 | Detailed systems and components | [[academy-component-specification-authoring-plan-v1.0|Component cohort]]; [[academy-authoring-tracker-v0.1|existing detailed status]] | 11 component specs approved; verify full scope, flows and acceptance details, not just counts. |
+| DOC-07 | Data models | [[academy-developer-design-shared-conventions-v1.0|Detailed data design index]]; [[academy-data-dictionary-identity-organisation-v1.0|logical dictionary example]] | Five dictionaries and five PostgreSQL-oriented designs approved at scope; schema/trust context and other choices remain open. |
+| DOC-08 | Operation and service contracts | [[academy-developer-design-shared-conventions-v1.0|Detailed contracts index]]; [[academy-cross-system-service-contracts-v1.2|cross-system contracts]] | Four logical and four detailed groups approved at scope; transport, exact integrations and related choices remain open. |
+| DOC-09 | Application build design / ADRs | [[academy-build-design-discussion-v0.1|Build design discussion]]; [[academy-a12-decision-and-adr-registry-v1.3|A12 decision/ADR registry]] | Registry approved initially; application shape is a draft hypothesis; repo, stack and topology unselected. |
+| DOC-10 | Infrastructure and operations | [[academy-infrastructure-operations-detailed-specification-v1.1|Infrastructure requirements]]; [[academy-aws-infrastructure-and-credit-evidence-v0.1|AWS credit evidence]] | Initial requirements approved; detailed production infrastructure, backup, recovery and cost design remain to assess. |
+| DOC-11 | Academy metrics, alerts and runbooks | [[academy-requirements-authoring-inventory-assessment-v0.1|Candidate authoring RA-12–13]] | Not yet shown complete; define Academy-specific catalogue and responses after checking existing content. No live monitoring claimed. |
+| DOC-12 | Assessment and qualification | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|Assessment specification]]; [[academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0|FQP pathway]] | Approved at stated scope; [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG proposal]] remains separately pending. |
+| DOC-13 | AG/FDE programmes, scripts and prepared audio | [[academy-tutor-scripts-index-v0.1|Script index]]; [[academy-audio-source-manifest-batch-v1.0|audio manifests]] | Programmes and scripts complete locked inputs; manifests approved as planning, not recordings. Rights, QC, upload and release are separate. |
+| DOC-14 | Verification, migration and release | [[academy-test-and-readiness-gate-plan-v1.1|Initial gate plan]]; [[academy-candidate-verification-authoring-batch-v1.0|candidate checks]] | Planning only; no tests or gates passed. Migration, cutover and release require further design and authority. |
+| DOC-15 | Remaining product/technical requirements | [[academy-requirements-authoring-inventory-assessment-v0.1|Authoring assessment RA-01–15]] | Candidate gap inventory; inspect existing sources before deciding new files or completeness. |
+| DOC-16 | Development PMO | [[academy-development-execution-batch-v0.1|Deferred execution drafts]] | Prepare later from the completed, agreed requirements; no execution authority, task approval or sprint. |
+
+## Supporting records, not additional primary dashboards
+
+- [[academy-authoring-tracker-v0.1|Existing authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|completeness register]] remain transitional sources; historic summaries may be stale. This index is a navigational synthesis and does not change approval.
+- [[academy-pmo-master-index-v0.1|Existing PMO master]] remains authoritative for the D-series decision rows; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-pmo-file-disposition-assessment-v0.1|File disposition]] and [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] explain supporting material and paths.
+- Supporting reviews are organised under Architecture, Programmes, Tutor Experience, Governance and Engineering as appropriate. A review/trace is evidence of its stated scope, not a substitute for a product specification.
+
+**Maintenance:** update source, status, remaining work and evidence when documents or decisions change. Add deliverables when a real gap is confirmed; do not use this grouped index as an invented exhaustive denominator. For immediate status use [[academy-pmo-authoring-dashboard-v0.1|dashboard]]; for open decisions use [[academy-pmo-decisions-risks-open-items-v0.1|open items]].
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Established primary PMO view following D-465; no build or release authority. |

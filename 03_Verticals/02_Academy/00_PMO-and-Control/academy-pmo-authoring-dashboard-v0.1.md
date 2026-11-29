@@ -1,0 +1,51 @@
+---
+title: "Academy — PMO Dashboard"
+type: vertical-kb
+status: living
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-pmo-documentation-master-index-v0.1]]", "[[academy-pmo-decisions-risks-open-items-v0.1]]", "[[academy-requirements-authoring-inventory-assessment-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/academy-pmo-authoring-dashboard-v0.1.md"
+tags: [academy, pmo, primary-view, living]
+---
+
+# Academy — PMO Dashboard
+
+**Current position · 2026-11-23 · Manual snapshot.** Academy is in requirements authoring. The Founder approved the three-view PMO model and the relocation map; the development execution register is for later. Updating this dashboard does not change the authority of the linked records.
+
+## The three PMO views
+
+| Your question | Open |
+|---|---|
+| Where are we now; what is next? | **This dashboard** |
+| What Academy documentation exists or remains? | [[academy-pmo-documentation-master-index-v0.1|Documentation master index]] |
+| What decisions, risks or blockers need attention? | [[academy-pmo-decisions-risks-open-items-v0.1|Decisions, risks and open items]] |
+
+## Position at a glance
+
+| Area | Status | Evidence / meaning |
+|---|---|---|
+| Vision and scope | Approved baseline | [[academy-product-definition-and-vision-v0.2|Vision]] and [[academy-product-scope-and-first-release-boundary-v0.4|scope]]; later decisions and controlled amendments remain applicable. |
+| Architecture | Initial design approved with conditions | [[academy-system-and-component-architecture-v1.1|System/component architecture]]; implementation topology and other choices remain open. |
+| System and component specifications | Selected cohorts approved | 11 initial system specifications and 11 component specifications; [[academy-component-specification-authoring-plan-v1.0|working cohort plan]]. Coverage is not overall completeness. |
+| Data and contracts | Selected designs approved | Five logical dictionaries, four logical contract groups and [[academy-developer-design-shared-conventions-v1.0|ten detailed designs]]; open choices and checks remain. |
+| Programme and scripts | Founder-declared complete and locked inputs | [[academy-tutor-scripts-index-v0.1|Scripts index]]; no routine re-authoring. Audio production and release are separate. |
+| Remaining requirements | Assessment prepared; completeness not established | [[academy-requirements-authoring-inventory-assessment-v0.1|15 candidate areas]], including Academy-specific observability, infrastructure and operations. Confirm existing coverage before adding requirements. |
+| Development / live release | Not authorised / not passed | No approved execution register or sprint. Build, local setup, migration and production release each need separate authority. |
+
+**Do not use a total completion percentage:** there is no agreed complete deliverable denominator. No candidate tests or gates have been passed. The two historical pending items—[[academy-a11-authority-followup-batch-v0.1|#648 review]] and [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment amendment]]—remain separately pending.
+
+## Immediate next work
+
+Use the [[academy-pmo-documentation-master-index-v0.1|documentation index]] and [[academy-requirements-authoring-inventory-assessment-v0.1|authoring assessment]] to choose the next substantive product/design batch, starting with real gaps and necessary decisions, not new programme reviews. Confirm concrete scope with Founder before treating an assessment as a final technical choice. Review Academy observability as its own requirements, not a copy of Distributor OS. Record decisions and evidence in the [[academy-pmo-decisions-risks-open-items-v0.1|open-items view]].
+
+**Maintenance:** update this manual snapshot whenever underlying approvals or scope materially change; provide links and dated evidence. Founder owns decisions; day-to-day maintenance is performed by the authorised vault operator, not an invented app or agent. Previous dashboard and trackers remain linked in the [[academy-pmo-documentation-master-index-v0.1|index]] as transitional source records, not extra primary views.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Established primary PMO view following D-465; no build or release authority. |

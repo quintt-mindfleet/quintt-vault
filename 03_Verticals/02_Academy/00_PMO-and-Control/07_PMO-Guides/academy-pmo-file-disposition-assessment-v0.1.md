@@ -14,7 +14,9 @@ tags: [academy, pmo, assessment, proposal, draft]
 
 # PMO file-by-file disposition proposal
 
-**Review proposal only.** Founder approved the three-primary-files-now and fourth-development-register-later model (D-464), not the specific paths, moves, status changes or creation of product systems below. This snapshot inventories **173 files present before these two assessment drafts**. It is not an instruction to move or delete files. All destinations are relative to `03_Verticals/02_Academy/`; proposed subfolders may not yet exist. Filenames remain unchanged unless a later controlled decision authorises otherwise.
+**Founder approved the mapped dispositions (D-465); see [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] for actual paths and checksums.** The text below is the original proposal snapshot, retained for context.
+
+**Original proposal:** Founder approved the three-primary-files-now and fourth-development-register-later model (D-464), not the specific paths, moves, status changes or creation of product systems below. This snapshot inventories **173 files present before these two assessment drafts**. It is not an instruction to move or delete files. All destinations are relative to `03_Verticals/02_Academy/`; proposed subfolders may not yet exist. Filenames remain unchanged unless a later controlled decision authorises otherwise.
 
 ## Intended user-facing control surface
 
