@@ -93,7 +93,9 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Next AG practice batch:** [[academy-ag-practice-source-trace-batch-v1.0|AG practice source trace batch]] contains approved selected lesson-companion and application source traces (D-454), not learner completion or assessment. The earlier AG learner-assessment amendment remains separately pending.
 
-**Next Lumi evaluation batch:** [[academy-lumi-style-evaluation-authoring-batch-v0.1|Lumi style evaluation authoring batch]] drafts source-linked style and behaviour evaluation examples; none executed and no model or release approved. The earlier AG learner-assessment amendment remains separately pending.
+**Next Lumi evaluation batch:** [[academy-lumi-style-evaluation-authoring-batch-v1.0|Lumi style evaluation authoring batch]] contains approved selected source-linked style and behaviour evaluation examples (D-455); none executed and no model or release approved. The earlier AG learner-assessment amendment remains separately pending.
+
+**Next authoring planning batch:** [[academy-authoring-workstreams-batch-v0.1|Academy authoring workstreams and stories]] drafts 20 selected stories across five workstreams; no sprint, operational authority or overall completion percentage. The earlier AG learner-assessment amendment remains separately pending.
 
 ## Operating rule
 
