@@ -32,7 +32,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved Level 2 architecture (D-484):** [[academy-l2-complimentary-access-and-administrative-override-v1.0|Complimentary access and override]].
 
-**New Level 2 handoff draft for Founder review:** [[academy-l2-paid-programme-start-validity-and-expiry-v0.1|Paid programme start and validity]].
+**Approved Level 2 handoff (D-488):** [[academy-l2-paid-programme-start-validity-and-expiry-v1.0|Paid programme start and validity]].
 
 ## Foundational source groupings
 

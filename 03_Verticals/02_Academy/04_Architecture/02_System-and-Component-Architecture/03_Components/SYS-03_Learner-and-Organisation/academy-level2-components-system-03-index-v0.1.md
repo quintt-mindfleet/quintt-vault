@@ -33,6 +33,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved Level 2 architecture (D-484):** [[academy-l2-organisation-owner-transfer-and-closure-v1.0|Organisation owner transfer and closure]], [[academy-l2-organisation-report-generation-and-export-v1.0|Organisation reporting and export]].
 
+**New Level 2 handoff drafts for Founder review:** [[academy-l2-organisation-verification-and-registrant-authority-v0.1|Organisation verification]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -60,3 +62,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked new Level 2 action-architecture draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 draft(s) for review. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 handoff draft(s) for review. |

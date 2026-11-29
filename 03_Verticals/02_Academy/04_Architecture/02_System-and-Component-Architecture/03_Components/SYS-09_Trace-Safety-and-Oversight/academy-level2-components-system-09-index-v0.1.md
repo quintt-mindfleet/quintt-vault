@@ -29,7 +29,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-trace-access-correction-and-disposal-v1.0|Trace access, correction and lawful disposal]] — approved at stated scope (D-480).
 
-**New Level 2 handoff draft for Founder review:** [[academy-l2-incident-triage-containment-and-recovery-v0.1|Incident triage and recovery]].
+**Approved Level 2 handoff (D-488):** [[academy-l2-incident-triage-containment-and-recovery-v1.0|Incident triage and recovery]].
 
 ## Foundational source groupings
 

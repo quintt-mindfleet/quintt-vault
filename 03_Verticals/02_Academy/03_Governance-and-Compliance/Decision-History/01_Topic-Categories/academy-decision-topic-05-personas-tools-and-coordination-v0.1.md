@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 211; indexed master decisions D-001–487. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 212; indexed master decisions D-001–488. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -271,6 +271,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-478** — Founder approved both Level 2 tool/model boundary drafts from PR #678 and directed future authoring in batches…
 - **D-482** — Founder approved the work presented in PR #682 and directed the next batch.
 - **D-487** — Founder approved the five AG and FDE Level 2 handoff drafts from PR #689 and directed continuation.
+- **D-488** — Founder approved the five cross-domain Level 2 handoff drafts from PR #690 and directed continuation.
 
 
 <!-- DECISION-IDS:END -->

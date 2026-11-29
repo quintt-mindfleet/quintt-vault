@@ -46,7 +46,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved programme-specific handoffs (D-487):** [[academy-l2-fde-local-project-practice-safety-boundary-v1.0|FDE local project practice safety]], [[academy-l2-fde-guidance-source-and-mock-integration-v1.0|FDE guidance and mock integration]], [[academy-l2-fde-evaluation-evidence-and-value-handoff-v1.0|FDE evaluation and value handoff]].
 
-**New Level 2 handoff draft for Founder review:** [[academy-l2-onboarding-context-and-recommendation-correction-v0.1|Onboarding correction and recommendations]].
+**Approved Level 2 handoff (D-488):** [[academy-l2-onboarding-context-and-recommendation-correction-v1.0|Onboarding correction and recommendations]].
 
 ## Foundational source groupings
 

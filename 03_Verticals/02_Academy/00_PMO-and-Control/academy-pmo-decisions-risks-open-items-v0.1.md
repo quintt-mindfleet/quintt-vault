@@ -18,7 +18,7 @@ tags: [academy, pmo, primary-view, living]
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-487; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-488; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
@@ -76,7 +76,9 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Level 2 approval (D-487):** [[academy-level2-completion-inventory-v0.1|Five AG and FDE handoff architectures]] are approved at stated scope. Full foundation coverage and role-cell reconciliation remain open.
 
-**Current Level 2 batch:** [[academy-level2-completion-inventory-v0.1|Five cross-domain handoff drafts]] await Founder review. D-487 approved the previous five; complete foundation coverage and role-cell reconciliation remain open.
+**Level 2 approval (D-488):** [[academy-level2-completion-inventory-v0.1|Five cross-domain handoff architectures]] are approved at stated scope. Complete foundation coverage and role-cell reconciliation remain open.
+
+**Current Level 2 batch:** [[academy-level2-completion-inventory-v0.1|Five organisation, faculty and assessment handoff drafts]] await Founder review. D-488 approved the previous five; complete foundation coverage and role-cell reconciliation remain open.
 
 ## Changelog
 
@@ -118,3 +120,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Recorded D-486 approval and selected next-batch investigation; no new batch established. |
 | v0.1 | 2026-11-23 | Linked five further programme-specific Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-487 and linked five cross-domain Level 2 drafts for review. |
+| v0.1 | 2026-11-23 | Recorded D-488 and linked five Level 2 handoff drafts for review. |
