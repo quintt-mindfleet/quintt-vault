@@ -91,8 +91,8 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 18
-**Current position FEN:** `r1b1k2r/ppp1n3/2n2p2/2q5/2BpQ2p/5N2/PP3PPP/R4RK1 b kq - 5 18`
+**Status:** awaiting Black (AG) — move 19
+**Current position FEN:** `r1b1k2r/ppp1n3/2n2p2/8/2qpQ2p/5N2/PP3PPP/2R2RK1 b kq - 1 19`
 
 ```
 8  r n b q k b n r     Black (AG) at top
@@ -127,9 +127,12 @@ The agent translates these into standard chess notation internally, because that
 | 15 | B G5–F6 | S G7×F6 |
 | 16 | Q D2–E2 + | H G8–E7 |
 | 17 | B D3–C4 | Q D5–C5 |
-| 18 | Q E2–E4 | — |
+| 18 | Q E2–E4 | Q C5×C4 |
+| 19 | R A1–C1 | — |
 
 **AG's `H G8–E2` query (move 16).** g8 held the horse (not a bishop), and e2 held my queen — the move was unreachable and would have been a capture of the queen by a piece that could not get there. AG confirmed it was a typo for `H G8–E7`, the honest block on the e-file.
+
+**Move 19 note.** The c4 bishop was hanging after `...Qxc4` — I had just played `Bd3-c4` with nothing defending it (my earlier read that the e2 queen covered c4 stopped being true once the queen went to e4). Correct response: `Rac1` hits the queen and takes the open c-file rather than trying to win the bishop back by force. Material now: Black is a clean bishop up.
 
 **Move 18 note.** `Qc5` unpinned the c4 bishop situation by leaving d5; my queen steps to e4, hitting the d4 soldier and staying off the c4 bishop's square. Not a forcing line — a slow squeeze while Black's extra centre soldier is the only material difference.
 
