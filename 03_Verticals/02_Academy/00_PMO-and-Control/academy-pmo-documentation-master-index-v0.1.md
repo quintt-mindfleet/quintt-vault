@@ -34,8 +34,9 @@ tags: [academy, pmo, primary-view, living]
 | DOC-14 | Verification, migration and release | [[academy-test-and-readiness-gate-plan-v1.1|Initial gate plan]]; [[academy-candidate-verification-authoring-batch-v1.0|candidate checks]] | Planning only; no tests or gates passed. Migration, cutover and release require further design and authority. |
 | DOC-15 | Remaining product/technical requirements | [[academy-requirements-authoring-inventory-assessment-v0.1|Authoring assessment RA-01–15]] | Candidate gap inventory; inspect existing sources before deciding new files or completeness. |
 | DOC-16 | Development PMO | [[academy-development-execution-batch-v0.1|Deferred execution drafts]] | Prepare later from the completed, agreed requirements; no execution authority, task approval or sprint. |
-| DOC-17 | Communications and notices | [[academy-payments-communications-detailed-specification-v1.1|Approved communications requirements]]; [[academy-communications-specification-batch-v0.1|12 detailed draft files]] | Draft message catalogue and delivery contract awaiting review; provider, wording, retention and checks remain open. |
+| DOC-17 | Communications and notices | [[academy-payments-communications-detailed-specification-v1.1|Approved communications requirements]]; [[academy-communications-specification-batch-v0.1|12 detailed draft files]] | Founder-approved at stated scope (D-471); controlled promotion pending; provider, wording, retention and checks remain open. |
 | DOC-18 | Top-down authoring coverage audit | [[academy-top-down-authoring-coverage-audit-v0.1|System/component to data/contract audit]] | Draft, bounded counts and a proposed communications gap; clause-level trace and final table inventory remain open. |
+| DOC-19 | Architecture navigation and relocation | [Architecture Start Here](../04_Architecture/START-HERE.md); [[academy-architecture-reorganisation-relocation-manifest-v0.1|relocation manifest]] | Founder-directed six-folder arrangement; source content and authority unchanged. |
 
 **Version lineage:** the [[academy-design-supersession-metadata-correction-proposal-v1.0|approved metadata correction]] maps 22 superseded v1.0 files and v0.1 predecessors to their current v1.1 successors. Historical locked documents may still link to preserved archived versions; use the current index for live routes.
 
@@ -58,3 +59,4 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | Recorded infrastructure approval and current corrected design links (D-469). |
 | v0.1 | 2026-11-23 | Added Academy communications functional draft batch (D-470). |
 | v0.1 | 2026-11-23 | Added draft top-down authoring coverage audit. |
+| v0.1 | 2026-11-23 | Recorded architecture organisation and communications approval (D-471). |
