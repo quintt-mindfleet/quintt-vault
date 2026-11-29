@@ -70,7 +70,9 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **Authorisation architecture (D-474):** [[academy-level2-completion-inventory-v0.1|Three action-level Level 2 documents]] are approved at stated scope; detailed role-cell semantic equivalence remains open.
 
-**Current Level 2 work (D-474):** Eight prior drafts were approved at stated scope; [[academy-level2-completion-inventory-v0.1|three new lifecycle architecture drafts]] await review. Full foundation coverage and role-cell semantic verification remain open.
+**Level 2 work (D-475):** Founder approved [[academy-level2-completion-inventory-v0.1|three lifecycle architecture documents]] at stated scope. Full foundation coverage and role-cell semantic verification remain open.
+
+**Current Level 2 draft:** [[academy-l2-tutor-style-selection-and-safeguards-v0.1|Tutor style selection and safeguards]] extends the approved architecture using the foundation’s 16 style purposes and cautions. Full nine-foundation coverage and role-cell semantic verification remain open.
 
 ## Changelog
 
@@ -97,3 +99,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Recorded D-473 approval and next five Level 2 drafts. |
 | v0.1 | 2026-11-23 | Added action-level authorisation architecture batch; earlier drafts remain pending. |
 | v0.1 | 2026-11-23 | Recorded D-474 approval and three new Level 2 lifecycle drafts. |
+| v0.1 | 2026-11-23 | Recorded D-475 approval and current Tutor style architecture draft. |

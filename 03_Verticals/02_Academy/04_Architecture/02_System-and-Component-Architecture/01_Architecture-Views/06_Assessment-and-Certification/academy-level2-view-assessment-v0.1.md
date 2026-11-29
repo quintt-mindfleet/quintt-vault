@@ -22,7 +22,7 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved action-level architecture (D-474):** [[academy-l2-teaching-assessment-and-entitlement-authorisation-v1.0]]. The source role cells remain authoritative.
 
-**Next Level 2 lifecycle drafts:** [[academy-l2-reviewed-learning-session-evidence-v0.1]].
+**Approved Level 2 lifecycle architecture (D-475):** [[academy-l2-reviewed-learning-session-evidence-v1.0]].
 
 ## Foundational inputs and draft traces
 
