@@ -27,7 +27,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.3|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review A11 authority traces | [[academy-a11-selected-authority-trace-batch-v0.1|A11 selected authority and journey traces]] | Five draft decision-to-clause journey comparisons; not closure. |
+| Review the next A11 authority follow-up | [[academy-a11-authority-followup-batch-v0.1|A11 authority follow-up and replay reconciliation]] | Draft replay reconciliation and four further selected journeys. |
+| Review A11 authority traces | [[academy-a11-selected-authority-trace-batch-v1.0|A11 selected authority and journey traces]] | Five approved decision-to-clause journey comparisons (D-458); not closure. |
 | Review A11 source inventory | [[academy-a11-selected-source-clause-inventory-batch-v1.0|A11 selected source-clause inventory]] | Approved inventories of nine detailed specifications (D-457); semantic review remains open. |
 | Review the next authoring workstreams | [[academy-authoring-workstreams-batch-v1.0|Academy authoring workstreams and stories]] | Five approved workstreams and 20 documentation stories (D-456); unscheduled. |
 | Review Lumi teaching evaluation planning | [[academy-lumi-style-evaluation-authoring-batch-v1.0|Lumi style evaluation authoring batch]] | 16 candidate style examples and seven families approved as planning (D-455); none executed. |
@@ -89,7 +90,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 152 |
+| `00_PMO-and-Control` | 158 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
