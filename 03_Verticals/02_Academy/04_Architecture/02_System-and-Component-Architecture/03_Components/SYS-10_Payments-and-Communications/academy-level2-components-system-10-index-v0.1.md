@@ -21,7 +21,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-22 | Payment confirmation and disputes | [[academy-component-spec-payments-operations-v1.0|component specification]] |
 | CMP-23 | Authorised notices | [[academy-component-spec-payments-operations-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-10-payments-communications-architecture-v1.0|SYS-10 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. No separate component-architecture document has been assumed or created.
+**Actual approved component responsibility definitions:** [[academy-sys-10-payments-communications-architecture-v1.0|SYS-10 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
 
 ## Foundational source groupings
 

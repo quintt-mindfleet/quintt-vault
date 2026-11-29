@@ -20,6 +20,10 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 Two new actual Level 2 drafts supplement the approved initial architecture: [[academy-l2-lesson-delivery-and-content-lineage-v0.1|lesson delivery and lineage]] and [[academy-l2-tutor-teaching-and-context-v0.1|Tutor teaching and context]]. The first draws on the blueprint, learning experience and programme/content foundations; the second draws on Tutor, corpus and learning experience. They address identified detail missing from initial SYS-05 and SYS-06 documents, without changing locked sources. These drafts have not been approved. They do not complete a full nine-foundation reconciliation; the total number of missing or amended Level 2 documents is still unknown.
 
+## Second substantive authoring batch
+
+Nine additional Level 2 drafts now cover identity/address lifecycle, scoped authorisation, organisation/invitation/entitlements, formal assessment/certification, faculty qualification/assignment, persona authority/handoff, corpus admission/retrieval, trace/pause/recovery, and learner onboarding/milestones. They are stored once in their corresponding component folders and linked from those indexes. Together with the preceding two drafts, **11 new Level 2 documents** have been drafted. None is approved merely by publication. The nine foundations have informed this work, but no exhaustive clause-level coverage or final missing-file count is asserted. The authorisation role-cell semantic comparison and any genuine conflicts or omissions still require reconciliation.
+
 ## Current file count and placement check
 
 | Measured item | Result |
@@ -28,7 +32,7 @@ Two new actual Level 2 drafts supplement the approved initial architecture: [[ac
 | Named systems | **11 of 11** each have an approved logical system architecture in their matching system folder. |
 | Named components | **26 of 26** have a responsibility row in the corresponding system architecture and are also in the integrated map. The component routes link directly to those actual definitions. |
 | Missing files in this named 12-file cohort | **0.** This does not establish that the cohort fully covers every foundational requirement. |
-| Individual component-architecture files | **0 existing separate files.** The 26 components are documented within the approved integrated and system architecture files. A one-file-per-component requirement has not been approved; do not count 26 new files as missing merely because the folders contain links. |
+| Individual component-architecture files | **11 new separate, grouped draft files** supplement component responsibilities documented in the approved integrated and system architecture files. They are not individual approved files for each component. A one-file-per-component requirement has not been approved. |
 | Additional Level 2 files needed beyond the named cohort | **Not yet determinable** until remaining foundation-to-Level-2 reconciliation identifies a concrete uncovered responsibility or conflict. Do not create speculative files or treat the existing approval as exhaustive completeness. |
 | Grouped component specifications | **11 approved files** exist in the specifications folder. They are Level 3 supporting specifications, not eleven missing Level 2 architecture files; some cover components from multiple systems. |
 
@@ -71,7 +75,7 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 | [[academy-assessment-and-certification-architecture-v1.2|Assessment and certification]] | [[academy-foundation-l2-l4-trace-assessment-v0.1|Grouped trace]]; [[academy-level2-semantic-review-assessment-v0.1|selected substantive review]] | Verify evidence, assigned human decisions, FQP, conflicts, feedback, challenges and certificate control. |
 | [[academy-tutor-architecture-v1.2|Tutor]] | [[academy-foundation-l2-l4-trace-tutor-v0.1|Grouped trace]]; [[academy-level2-semantic-review-tutor-v0.1|selected substantive review]] | Verify seven behaviour families/16 styles, permitted retrieval, learner control, evidence boundaries and evaluation ownership. |
 
-**Missing Level 2 source files:** number **not yet established**. No separate new architecture or component file is confirmed as required solely because a responsibility is shared or an action is not listed verbatim in the integrated map. A verified gap must be identified and discussed before any controlled source amendment or new file. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
+**Missing Level 2 source files:** number **not yet established**. Eleven source-derived Level 2 drafts have been authored; any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
 
 **Level 4:** cross-cutting sources are referenced by the grouped traces, but detailed Level 4 organisation and coverage remain separate. Founder approval of the twelve communications files is recorded in D-471; controlled version promotion is still pending and does not count as a Level 2 architecture gap. AG amendment and #648 remain separately pending, not presumed prerequisites.
 
@@ -88,3 +92,4 @@ No existing approved source was rewritten or promoted. Eleven logical system arc
 | v0.1 | 2026-11-23 | Recorded relocation of 11 actual system architecture files into Level 2 folders; no substantive change. |
 | v0.1 | 2026-11-23 | Counted and checked physical Level 2 source placement and 26 component responsibility rows; further gap count remains unverified. |
 | v0.1 | 2026-11-23 | Added first two substantive Level 2 drafts and retained open nine-foundation completeness assessment. |
+| v0.1 | 2026-11-23 | Recorded nine further source-derived Level 2 architecture drafts; verification and approval remain open. |

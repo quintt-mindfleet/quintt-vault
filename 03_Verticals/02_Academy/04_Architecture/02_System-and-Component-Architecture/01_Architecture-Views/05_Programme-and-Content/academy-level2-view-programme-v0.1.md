@@ -16,6 +16,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
 
+**Related Level 2 architecture drafts:** [[academy-l2-lesson-delivery-and-content-lineage-v0.1]], [[academy-l2-corpus-admission-and-scoped-retrieval-v0.1]], [[academy-l2-organisation-seats-and-entitlements-v0.1]].
+
 ## Foundational inputs and draft traces
 
 - [[academy-programme-and-content-architecture-v1.3|Programme source]] → [[academy-foundation-l2-l4-trace-programme-v0.1|Level 2/4 trace and open findings]]
@@ -61,3 +63,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 |---|---|---|
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
 | v0.1 | 2026-11-23 | Added direct links to relocated approved system architecture files. |
+| v0.1 | 2026-11-23 | Linked additional source-derived Level 2 drafts for review. |

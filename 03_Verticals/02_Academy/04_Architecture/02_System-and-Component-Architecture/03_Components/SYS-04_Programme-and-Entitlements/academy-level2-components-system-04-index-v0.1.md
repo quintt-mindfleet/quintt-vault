@@ -22,7 +22,9 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-07 | Seats and programme credits | [[academy-component-spec-invitations-seats-v1.0|component specification]] |
 | CMP-08 | AG completion gate | [[academy-component-spec-enrolment-eligibility-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-04-programme-entitlements-architecture-v1.0|SYS-04 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. No separate component-architecture document has been assumed or created.
+**Actual approved component responsibility definitions:** [[academy-sys-04-programme-entitlements-architecture-v1.0|SYS-04 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
+
+**Shared Level 2 draft:** [[academy-l2-organisation-seats-and-entitlements-v0.1]] describes cross-system responsibilities; stored once in its primary component folder.
 
 ## Foundational source groupings
 
@@ -50,3 +52,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
+| v0.1 | 2026-11-23 | Linked shared cross-system architecture draft. |
