@@ -29,7 +29,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 - [[academy-l2-identity-and-address-lifecycle-v1.0|Identity and address lifecycle]] — approved at stated scope (D-473)
 - [[academy-l2-scoped-authorisation-boundaries-v1.0|Scoped authorisation and protected actions]] — approved at stated scope (D-473)
 
-**Authorisation action-architecture draft:** [[academy-l2-platform-administration-and-sensitive-access-v0.1|Platform administration and sensitive access]] — pending Founder review.
+**Authorisation action architecture:** [[academy-l2-platform-administration-and-sensitive-access-v1.0|Platform administration and sensitive access]] — approved at stated scope (D-474).
 
 ## Foundational source groupings
 

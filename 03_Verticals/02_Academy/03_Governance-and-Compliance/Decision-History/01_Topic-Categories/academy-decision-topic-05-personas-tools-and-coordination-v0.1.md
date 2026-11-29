@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 206; indexed master decisions D-001–473. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 207; indexed master decisions D-001–474. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -266,6 +266,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-459** — Founder clarified the redesign sequence and directed accelerated remaining authoring: specifications and…
 - **D-462** — Founder directed drafting all ten proposed developer-ready data-model and contract design files together before…
 - **D-473** — Founder approved the eleven Level 2 architecture drafts from PRs #671 and #672 and directed the next authoring…
+- **D-474** — Founder reviewed and approved all eight pending Level 2 architecture drafts from PRs #673 and #674 and directed…
 
 
 <!-- DECISION-IDS:END -->

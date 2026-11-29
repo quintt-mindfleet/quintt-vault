@@ -23,7 +23,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Actual approved component responsibility definitions:** [[academy-sys-10-payments-communications-architecture-v1.0|SYS-10 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture documents, where listed here, supplement those approved sources; see each document for status.
 
-**Next Level 2 draft:** [[academy-l2-payment-status-and-learner-communications-v0.1|Payment status and learner communications]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-payment-status-and-learner-communications-v1.0|Payment status and learner communications]] — approved at stated scope (D-474).
 
 ## Foundational source groupings
 

@@ -18,9 +18,11 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Related Level 2 architecture documents:** [[academy-l2-formal-assessment-and-certification-v1.0]], [[academy-l2-faculty-qualification-and-assignment-v1.0]].
 
-**Next batch, draft for review:** [[academy-l2-governed-learner-journey-v0.1]].
+**Approved architecture (D-474):** [[academy-l2-governed-learner-journey-v1.0]].
 
-**Action-level architecture drafts:** [[academy-l2-teaching-assessment-and-entitlement-authorisation-v0.1]]. The source role cells remain authoritative.
+**Approved action-level architecture (D-474):** [[academy-l2-teaching-assessment-and-entitlement-authorisation-v1.0]]. The source role cells remain authoritative.
+
+**Next Level 2 lifecycle drafts:** [[academy-l2-reviewed-learning-session-evidence-v0.1]].
 
 ## Foundational inputs and draft traces
 
@@ -61,3 +63,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked additional source-derived Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Linked next batch of source-derived Level 2 drafts. |
 | v0.1 | 2026-11-23 | Linked action-level authorisation architecture drafts. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |

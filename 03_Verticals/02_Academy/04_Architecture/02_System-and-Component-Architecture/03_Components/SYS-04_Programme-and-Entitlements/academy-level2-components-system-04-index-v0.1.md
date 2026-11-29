@@ -26,7 +26,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Shared Level 2 architecture:** [[academy-l2-organisation-seats-and-entitlements-v1.0]] describes cross-system responsibilities; stored once in its primary component folder.
 
-**Next Level 2 draft:** [[academy-l2-governed-learner-journey-v0.1|Governed learner journey and progression]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-governed-learner-journey-v1.0|Governed learner journey and progression]] — approved at stated scope (D-474).
 
 ## Foundational source groupings
 

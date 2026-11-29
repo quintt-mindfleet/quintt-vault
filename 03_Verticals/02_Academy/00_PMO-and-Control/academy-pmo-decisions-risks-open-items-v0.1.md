@@ -18,7 +18,7 @@ tags: [academy, pmo, primary-view, living]
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-473; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-474; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
@@ -48,9 +48,11 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Level 2 substantive authoring:** [[academy-level2-completion-inventory-v0.1|Eleven source-derived architecture documents approved at stated scope (D-473)]] are now in component folders (two in the first batch, nine in the second). Their approval does not establish exhaustive coverage; full nine-foundation coverage and further file count are not established.
 
-**Current Level 2 batch (D-473):** Founder approved the preceding eleven architecture documents at stated scope. [[academy-level2-completion-inventory-v0.1|Five further Level 2 drafts]] await review; exhaustive foundation coverage and authorisation role-cell reconciliation remain open.
+**Level 2 batch (D-474):** Founder approved the five further architecture documents at stated scope; exhaustive foundation coverage and authorisation role-cell reconciliation remain open.
 
-**Authorisation architecture:** [[academy-level2-completion-inventory-v0.1|Three additional action-level Level 2 drafts]] map the approved matrix actions to logical boundaries. Five earlier drafts also remain pending Founder approval; detailed role-cell semantic equivalence remains open.
+**Authorisation architecture (D-474):** [[academy-level2-completion-inventory-v0.1|Three action-level Level 2 documents]] are approved at stated scope; detailed role-cell semantic equivalence remains open.
+
+**Current Level 2 work (D-474):** Eight prior drafts were approved at stated scope; [[academy-level2-completion-inventory-v0.1|three new lifecycle architecture drafts]] await review. Full foundation coverage and role-cell semantic verification remain open.
 
 ## Changelog
 
@@ -76,3 +78,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Recorded second Level 2 architecture drafting batch and open verification. |
 | v0.1 | 2026-11-23 | Recorded D-473 approval and next five Level 2 drafts. |
 | v0.1 | 2026-11-23 | Added action-level authorisation architecture batch; earlier drafts remain pending. |
+| v0.1 | 2026-11-23 | Recorded D-474 approval and three new Level 2 lifecycle drafts. |

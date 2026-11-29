@@ -32,7 +32,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 - [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Corpus admission and scoped retrieval]] — approved at stated scope (D-473)
 
-**Next Level 2 draft:** [[academy-l2-programme-content-change-and-localisation-v0.1|Programme content change and localisation]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-programme-content-change-and-localisation-v1.0|Programme content change and localisation]] — approved at stated scope (D-474).
 
 ## Foundational source groupings
 
