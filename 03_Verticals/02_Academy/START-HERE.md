@@ -21,7 +21,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Current PMO direction (D-465):** Use the [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] to reach the three primary views. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records approved moves; development planning remains deferred.
 
-**Current authoring batch (D-466):** [[academy-observability-operations-batch-v0.1|Academy observability and operations drafts]]; remaining requirements authoring continues.
+**Current authoring batch (D-467):** [[academy-experience-interaction-batch-v0.1|Academy product interaction drafts]]; [[academy-observability-operations-batch-v1.0|observability and operations]] approved at stated scope.
 
 ## Founder: where do I go?
 
@@ -83,7 +83,7 @@ The existing numbered folders are a **location map, not a claim that all content
 | `07_Data-Model` | Five approved logical dictionaries and five detailed data designs; [[academy-developer-design-shared-conventions-v1.0|design index]] links them. Physical implementation and open choices remain separate. |
 | `08_Contracts` | Approved logical and detailed operation-contract groups; [[academy-developer-design-shared-conventions-v1.0|design index]] links the current cohort. Protocol and implementation remain open. |
 | `09_Engineering-and-Build` | Reserved engineering/build material; no build authority follows from the folder. |
-| `10_Operations-and-Release` | [[academy-observability-operations-batch-v0.1|Draft observability and operations requirements]]; gates and authorisations remain separate. |
+| `10_Operations-and-Release` | [[academy-observability-operations-batch-v1.0|Approved observability and operations requirements]]; gates and authorisations remain separate. |
 | `11_Commercial` | Commercial work; unresolved terms are not selected by this navigation page. |
 | `12_Programmes` | AG, FDE and their faculty qualification programme sources; respect access restrictions and version status. |
 | `13_Tutor-Scripts` | Scripts, approved audio naming and related delivery authoring. |
@@ -100,7 +100,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 |---|---:|
 | `00_PMO-and-Control` | 11 |
 | `01_Vision-and-Scope` | 3 |
-| `02_Product-and-Experience` | 3 |
+| `02_Product-and-Experience` | 15 |
 | `03_Governance-and-Compliance` | 41 |
 | `04_Architecture` | 103 |
 | `05_ADR` | 5 |
