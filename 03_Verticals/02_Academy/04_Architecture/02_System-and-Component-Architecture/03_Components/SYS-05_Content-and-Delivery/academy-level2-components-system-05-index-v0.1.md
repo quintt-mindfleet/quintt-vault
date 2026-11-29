@@ -40,6 +40,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Content release dependencies and withdrawal]] — approved at stated scope (D-480).
 
+**New source-derived drafts for Founder review:** [[academy-l2-progress-disclosure-and-correction-v0.1|Progress disclosure and correction]], [[academy-l2-prepared-audio-segment-and-branch-boundary-v0.1|Audio segment and branch boundary]], [[academy-l2-fde-scenario-choice-and-evidence-continuity-v0.1|FDE scenario choice and evidence continuity]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -96,3 +98,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked next source-derived Level 2 architecture draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary draft. |
+| v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary draft(s) for review. |

@@ -25,6 +25,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-payment-status-and-learner-communications-v1.0|Payment status and learner communications]] — approved at stated scope (D-474).
 
+**New source-derived drafts for Founder review:** [[academy-l2-learning-reminder-eligibility-and-stop-v0.1|Optional learning reminders]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -43,3 +45,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new substantive Level 2 draft. |
+| v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary draft(s) for review. |
