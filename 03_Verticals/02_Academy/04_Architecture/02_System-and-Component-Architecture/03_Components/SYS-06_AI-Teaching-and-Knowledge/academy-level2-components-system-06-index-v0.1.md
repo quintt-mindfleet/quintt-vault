@@ -21,11 +21,11 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-13 | Tutor interaction and optional learner context | [[academy-component-spec-tutor-retrieval-v1.0|component specification]] |
 | CMP-14 | Scoped content retrieval | [[academy-component-spec-tutor-retrieval-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-06-ai-teaching-knowledge-architecture-v1.0|SYS-06 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
+**Actual approved component responsibility definitions:** [[academy-sys-06-ai-teaching-knowledge-architecture-v1.0|SYS-06 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture documents, where listed here, supplement those approved sources; see each document for status.
 
-**New Level 2 detail for review:** [[academy-l2-tutor-teaching-and-context-v0.1]] (draft; supplements but does not supersede the approved source).
+**Level 2 detail approved at stated scope:** [[academy-l2-tutor-teaching-and-context-v1.0]] (approved at stated scope; supplements but does not supersede the earlier source).
 
-**Shared Level 2 draft:** [[academy-l2-corpus-admission-and-scoped-retrieval-v0.1]] describes cross-system responsibilities; stored once in its primary component folder.
+**Shared Level 2 architecture:** [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0]] describes cross-system responsibilities; stored once in its primary component folder.
 
 ## Foundational source groupings
 

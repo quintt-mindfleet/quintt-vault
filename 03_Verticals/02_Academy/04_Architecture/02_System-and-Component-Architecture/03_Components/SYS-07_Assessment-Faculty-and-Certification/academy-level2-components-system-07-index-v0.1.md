@@ -22,12 +22,12 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-16 | Faculty and FQP qualification | [[academy-component-spec-assessment-qualification-v1.0|component specification]] |
 | CMP-17 | Certificates and learner challenge | [[academy-component-spec-assessment-qualification-v1.0|component specification]] |
 
-**Actual approved component responsibility definitions:** [[academy-sys-07-assessment-faculty-architecture-v1.0|SYS-07 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture drafts, where listed here, supplement those approved sources and remain unapproved.
+**Actual approved component responsibility definitions:** [[academy-sys-07-assessment-faculty-architecture-v1.0|SYS-07 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture documents, where listed here, supplement those approved sources; see each document for status.
 
-**Additional substantive Level 2 drafts:**
+**Additional substantive Level 2 architecture:**
 
-- [[academy-l2-formal-assessment-and-certification-v0.1|Formal assessment and certification]] — draft
-- [[academy-l2-faculty-qualification-and-assignment-v0.1|Faculty qualification and assignment]] — draft
+- [[academy-l2-formal-assessment-and-certification-v1.0|Formal assessment and certification]] — approved at stated scope (D-473)
+- [[academy-l2-faculty-qualification-and-assignment-v1.0|Faculty qualification and assignment]] — approved at stated scope (D-473)
 
 ## Foundational source groupings
 

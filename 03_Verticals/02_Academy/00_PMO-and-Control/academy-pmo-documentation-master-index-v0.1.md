@@ -54,9 +54,11 @@ tags: [academy, pmo, primary-view, living]
 
 **Maintenance:** update source, status, remaining work and evidence when documents or decisions change. Add deliverables when a real gap is confirmed; do not use this grouped index as an invented exhaustive denominator. For immediate status use [[academy-pmo-authoring-dashboard-v0.1|dashboard]]; for open decisions use [[academy-pmo-decisions-risks-open-items-v0.1|open items]].
 
-**Level 2 authoring in progress:** [[academy-l2-lesson-delivery-and-content-lineage-v0.1|Lesson delivery and lineage]] and [[academy-l2-tutor-teaching-and-context-v0.1|Tutor teaching and context]] are two new drafts addressing detail missing from initial systems. The full nine-foundation assessment and total further file count remain open.
+**Level 2 authoring in progress:** [[academy-l2-lesson-delivery-and-content-lineage-v1.0|Lesson delivery and lineage]] and [[academy-l2-tutor-teaching-and-context-v1.0|Tutor teaching and context]] are approved at stated scope (D-473), addressing detail missing from initial systems. The full nine-foundation assessment and total further file count remain open.
 
-**Level 2 substantive authoring:** [[academy-level2-completion-inventory-v0.1|Eleven new source-derived architecture drafts]] are now in component folders (two in the first batch, nine in the second). They require Founder review; full nine-foundation coverage and further file count are not established.
+**Level 2 substantive authoring:** [[academy-level2-completion-inventory-v0.1|Eleven source-derived architecture documents approved at stated scope (D-473)]] are now in component folders (two in the first batch, nine in the second). Their approval does not establish exhaustive coverage; full nine-foundation coverage and further file count are not established.
+
+**Current Level 2 batch (D-473):** Founder approved the preceding eleven architecture documents at stated scope. [[academy-level2-completion-inventory-v0.1|Five further Level 2 drafts]] await review; exhaustive foundation coverage and authorisation role-cell reconciliation remain open.
 
 ## Changelog
 
@@ -79,3 +81,4 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | Recorded the current named Level 2 source-file and component-row counts. |
 | v0.1 | 2026-11-23 | Linked first two substantive Level 2 architecture drafts; full foundation reconciliation remains open. |
 | v0.1 | 2026-11-23 | Recorded second Level 2 architecture drafting batch and open verification. |
+| v0.1 | 2026-11-23 | Recorded D-473 approval and next five Level 2 drafts. |
