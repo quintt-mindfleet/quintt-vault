@@ -91,16 +91,16 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 29
-**Current position FEN:** `r3k1r1/ppp1n3/2n5/2Q2p2/3p4/7b/1P1NKP1q/2R1R3 b q - 5 29`
+**Status:** awaiting Black (AG) — move 30
+**Current position FEN:** `3rk1r1/ppp1n3/2n5/8/3p4/Q6b/1P1NKP1q/2R1R3 b - - 7 30`
 
 ```
-8  r . . . k . r .     Black rooks a8 + g8
+8  . . . r k . r .     Black rooks d8 + g8 (castling rights gone)
 7  p p p . n . . .
 6  . . n . . . . .     c6 Black horse
-5  . . Q . . p . .     c5 White queen, f5 Black soldier
+5  . . . . . p . .     f5 Black soldier
 4  . . . p . . . .     d4 Black soldier
-3  . . . . . . . b     h3 Black bishop
+3  Q . . . . . . b     a3 White queen, h3 Black bishop
 2  . P . N K P . q     d2 White horse, e2 White king, h2 Black queen
 1  . . R . R . . .     c1 + e1 White rooks
    a b c d e f g h
@@ -138,7 +138,8 @@ The agent translates these into standard chess notation internally, because that
 | 26 | K G1×G2 | Q D6×H2 + |
 | 27 | K G2–F1 | B G4–H3 + |
 | 28 | K F1–E2 | R H8–G8 |
-| 29 | Q C2–C5 | — |
+| 29 | Q C2–C5 | R A8–D8 |
+| 30 | Q C5–A3 | — |
 
 **How this table is maintained.** Every ply is replayed through `python-chess` from the standard start position before the table is written; if any ply fails, the log is not updated and the discrepancy is raised instead. The table is generated from the engine replay, not typed by hand, because hand-editing produced three numbering faults earlier in this game.
 
