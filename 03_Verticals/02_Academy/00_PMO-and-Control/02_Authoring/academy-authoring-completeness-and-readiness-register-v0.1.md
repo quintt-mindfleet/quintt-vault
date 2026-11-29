@@ -22,7 +22,7 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Current priority (D-459):** [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] records the approved first five developer-facing component files and planned component, data and contract work (D-460). Approved programme and tutor-script files are complete inputs, not a recurring review stream. Build design, readiness, local configuration and development follow separately; earlier programme-review stories do not create a new mandatory reconciliation.
 
-**Working cohort status (D-460):** [[academy-authoring-tracker-v0.1|20 planned files now exist]]: five approved and 15 newly drafted for Founder review. This is a bounded working cohort, not an overall completeness or development-readiness claim.
+**Working cohort status (D-461):** [[academy-authoring-tracker-v0.1|all 20 planned files are authored and approved]] at their stated scope. This is a bounded working cohort, not an overall completeness or development-readiness claim.
 
 ## Work remaining to make authoring build-ready
 
