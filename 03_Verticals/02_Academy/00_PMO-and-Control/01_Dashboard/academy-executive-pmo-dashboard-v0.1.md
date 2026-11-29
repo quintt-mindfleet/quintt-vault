@@ -116,7 +116,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Next Lumi evaluation batch:** [[academy-lumi-style-evaluation-authoring-batch-v1.0|Lumi style evaluation authoring batch]] contains approved selected source-linked style and behaviour evaluation examples (D-455); none executed and no model or release approved. The earlier AG learner-assessment amendment remains separately pending.
 
-**Next authoring planning batch:** [[academy-authoring-workstreams-batch-v0.1|Academy authoring workstreams and stories]] drafts 20 selected stories across five workstreams; no sprint, operational authority or overall completion percentage. The earlier AG learner-assessment amendment remains separately pending.
+**Next authoring planning batch:** [[academy-authoring-workstreams-batch-v1.0|Academy authoring workstreams and stories]] sets out 20 approved planning stories across five workstreams (D-456); no sprint, operational authority or overall completion percentage. The earlier AG learner-assessment amendment remains separately pending.
+
+**A11 source evidence in draft:** [[academy-a11-selected-source-clause-inventory-batch-v0.1|A11 selected source-clause inventory]] inventories nine selected detailed-specification requirement tables. Clause-level semantic review and A11-W01 remain open; this is not an authoring-completion or readiness measure.
 
 ## Decisions, risks and controls
 

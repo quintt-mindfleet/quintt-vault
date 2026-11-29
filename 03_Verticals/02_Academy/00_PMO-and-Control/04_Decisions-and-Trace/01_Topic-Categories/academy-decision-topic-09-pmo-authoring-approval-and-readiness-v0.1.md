@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 293; indexed master decisions D-001–455. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 294; indexed master decisions D-001–456. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -353,6 +353,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-453** — Founder approved the selected FDE scenario-source comparison batch presented in PR #642 and directed further…
 - **D-454** — Founder approved the selected AG practice source-trace batch presented in PR #643 and directed further authoring.
 - **D-455** — Founder approved the selected Lumi teaching-style evaluation authoring batch presented in PR #644 and directed…
+- **D-456** — Founder approved the selected authoring workstreams and stories batch presented in PR #645 and directed further…
 
 
 <!-- DECISION-IDS:END -->
