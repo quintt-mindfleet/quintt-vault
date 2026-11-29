@@ -104,7 +104,7 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 **A11 closeout:** [[academy-a11-closure-work-plan-v0.1|Closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] are drafted. All 26 have selected detailed-spec references; full source validation, authority resolution and closure remain open. This is not build readiness.
 
 
-**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.2|A12 registry]] are approved at initial scope (D-433); A11 current-source trace and controlled consistency corrections continue in parallel.
+**A12 authoring:** D-432 clarifies the immediate transition is authoring, not a build gate. [[academy-a11-to-a12-authoring-handoff-v1.0|Handoff]] and [[academy-a12-decision-and-adr-registry-v1.3|A12 registry]] are approved at initial scope (D-433); A11 current-source trace and controlled consistency corrections continue in parallel.
 
 
 
@@ -135,7 +135,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next audio source batch:** [[academy-audio-source-manifest-batch-v1.0|Audio source manifest batch]] contains five approved selected structural manifests for 77 lesson/FQP scripts and 48 cues (D-449); planned keys are not recordings and production remains separately authorised. The earlier AG assessment amendment remains separately pending.
 
-**Next decisions and source batch:** [[academy-a12-open-decisions-and-source-consistency-batch-v0.1|A12 open decisions and source consistency batch]] contains four draft decision-preparation briefs and a specific link-only correction proposal; no locked registry change is applied. The earlier AG assessment amendment remains separately pending.
+**Next decisions and source batch:** [[academy-a12-open-decisions-and-source-consistency-batch-v1.0|A12 open decisions and source consistency batch]] contains four approved decision-preparation briefs; the specified link-only correction was applied to registry v1.3 (D-450). The earlier AG assessment amendment remains separately pending.
+
+**Next FQP task source batch:** [[academy-fqp-task-source-trace-batch-v0.1|FQP task source trace batch]] contains five selected draft entry, fictional task and supervision traces; no candidate, learner or operational review occurred. The earlier AG learner-assessment amendment remains separately pending.
 
 ## Changelog
 

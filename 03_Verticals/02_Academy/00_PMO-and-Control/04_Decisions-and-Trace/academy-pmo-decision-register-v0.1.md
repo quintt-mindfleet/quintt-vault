@@ -467,6 +467,7 @@ tags: [academy, pmo, decisions, living]
 | D-447 | Decision | Founder approved the selected A11 exception review batch presented in PR #636 and directed further authoring. | Five [[academy-a11-selected-exception-review-batch-v1.0|selected exception reviews and their index]] are approved at stated authoring scope; wider exception/source coverage and final A11 closure remain open. The earlier AG assessment amendment remains separately pending; no development, deployment, system testing or release is authorised. |
 | D-448 | Decision | Founder approved the selected candidate verification authoring batch presented in PR #637 and directed further authoring. | Five [[academy-candidate-verification-authoring-batch-v1.0|selected verification case files and their index]] are approved as planning only; all cases remain unexecuted, broader coverage and A11 closure remain open. The earlier AG assessment amendment remains separately pending; no development, deployment, system testing or release is authorised. |
 | D-449 | Decision | Founder approved the selected audio source-manifest batch presented in PR #638 and directed further authoring. | Five [[academy-audio-source-manifest-batch-v1.0|structural source manifests and their index]] are approved at stated scope; 918 planned keys are not recordings, and provider, listening, production and release checks remain open. The earlier AG assessment amendment remains separately pending; no audio generation, deployment or release is authorised. |
+| D-450 | Decision | Founder approved the selected open-decision briefs and exact A12 current-link correction presented in PR #639, and directed further authoring. | Four [[academy-a12-open-decisions-and-source-consistency-batch-v1.0|decision briefs and correction proposal]] are approved at stated scope. Three link-only replacements were applied to [[academy-a12-decision-and-adr-registry-v1.3|A12 registry v1.3]] with predecessor preserved; no substantive technical, privacy or operational choice was made. Earlier AG assessment amendment remains separately pending. |
 
 ## Changelog
 
@@ -498,3 +499,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded D-447 selected exception review approval. |
 | v0.1 | 2026-11-23 | Recorded D-448 selected verification planning approval. |
 | v0.1 | 2026-11-23 | Recorded D-449 selected audio source manifest approval. |
+| v0.1 | 2026-11-23 | Recorded D-450 brief approval and exact A12 link correction. |
