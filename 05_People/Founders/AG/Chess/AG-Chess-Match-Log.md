@@ -91,17 +91,17 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 29
-**Current position FEN:** `r3k2r/ppp1n3/2n5/5p2/3p4/7b/1PQNKP1q/2R1R3 w kq - 2 29`
+**Status:** awaiting Black (AG) — move 30 (in check)
+**Current position FEN:** `r3k1r1/ppp1n3/2Q5/5p2/3p4/7b/1P1NKP1q/2R1R3 b q - 0 29`
 
 ```
-8  r . . . k . . r     Black rooks on a8 and h8, castling rights restored
+8  r . . . k . r .     Black rooks a8 + g8, White queen c6 giving check
 7  p p p . n . . .
-6  . . n . . . . .     c6 Black horse
+6  . . Q . . . . .     c6 White queen (took the Black horse there)
 5  . . . . . p . .     f5 Black soldier
 4  . . . p . . . .     d4 Black soldier
-3  . . . . . . . b     h3 Black bishop (checking, pins towards e2)
-2  . P Q N K P . q     d2 horse, e2 White king, h2 Black queen
+3  . . . . . . . b     h3 Black bishop
+2  . P . N K P . q     d2 horse, e2 White king, h2 Black queen (c2 empty)
 1  . . R . R . . .     c1 + e1 White rooks
    a b c d e f g h
 ```
@@ -138,9 +138,12 @@ The agent translates these into standard chess notation internally, because that
 | 26 | H F3–D2 | S H3×G2 |
 | 27 | K G1×G2 | Q D6×H2 + |
 | 28 | K G2–F1 | B G4–H3 + |
-| 29 | K F1–E2 | — |
+| 29 | K F1–E2 | R H8–G8 |
+| 30 | Q C2×C6 + | — |
 
 **AG's `H G8–E2` query (move 16).** g8 held the horse (not a bishop), and e2 held my queen — the move was unreachable and would have been a capture of the queen by a piece that could not get there. AG confirmed it was a typo for `H G8–E7`, the honest block on the e-file.
+
+**Move 30 note.** `Qxc6+` wins the c6 horse with check — the one check Black cannot answer with a further tempo-gaining discovery (all of `Bg4+`, `Bf1+`, `Qe5+`, `Qxf2+`, `d3+` were available after quiet alternatives like `Qc5`). Black's only answers are `Nxc6` (from e7) or `bxc6`, both giving me a straight recapture instead of a chain of checks. Position is still lost on material, but this is the best try.
 
 **Move 27–28 note.** `Qxh2+` was fully legal and forced `Kf1` (the only legal reply — `Kg1` and `Kf3` are both covered). White's king is now on f1 with no castling rights, so the safety net is gone. Material: Black is a queen + bishop + rook up in practical terms; this is resignable, and it will be a short game.
 
