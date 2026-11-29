@@ -42,7 +42,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved source-derived architecture (D-483):** [[academy-l2-progress-disclosure-and-correction-v1.0|Progress disclosure and correction]], [[academy-l2-prepared-audio-segment-and-branch-boundary-v1.0|Audio segment and branch boundary]], [[academy-l2-fde-scenario-choice-and-evidence-continuity-v1.0|FDE scenario choice and evidence continuity]].
 
-**New programme-specific Level 2 drafts for Founder review:** [[academy-l2-ag-risk-knowledge-and-internal-ip-boundary-v0.1|AG risk teaching and internal IP]], [[academy-l2-ag-formative-practice-and-eligibility-handoff-v0.1|AG practice and eligibility]], [[academy-l2-fde-progressive-project-and-practice-boundary-v0.1|FDE progressive practice]].
+**Approved programme-specific Level 2 architecture (D-486):** [[academy-l2-ag-risk-knowledge-and-internal-ip-boundary-v1.0|AG risk teaching and internal IP]], [[academy-l2-ag-formative-practice-and-eligibility-handoff-v1.0|AG practice and eligibility]], [[academy-l2-fde-progressive-project-and-practice-boundary-v1.0|FDE progressive practice]].
 
 ## Foundational source groupings
 

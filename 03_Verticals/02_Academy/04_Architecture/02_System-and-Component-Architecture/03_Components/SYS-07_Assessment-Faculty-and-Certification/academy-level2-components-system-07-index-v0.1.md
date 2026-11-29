@@ -41,7 +41,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved programme-specific Level 2 architecture (D-485):** [[academy-l2-ag-formal-evidence-and-human-decision-v1.0|AG formal evidence and human decision]], [[academy-l2-ag-fqp-supervised-demonstration-v1.0|AG FQP supervised demonstration]], [[academy-l2-fde-fqp-selection-and-practical-precheck-v1.0|FDE FQP selection and pre-check]], [[academy-l2-fde-fqp-role-demonstration-and-learner-protection-v1.0|FDE FQP supervised roles]], [[academy-l2-fde-advisory-project-audit-boundary-v1.0|FDE advisory audit boundary]].
 
-**New programme-specific Level 2 drafts for Founder review:** [[academy-l2-fde-professional-review-conversation-boundary-v0.1|FDE Professional Review conversation]], [[academy-l2-fde-capability-evidence-and-human-outcome-v0.1|FDE capability evidence and human outcome]].
+**Approved programme-specific Level 2 architecture (D-486):** [[academy-l2-fde-professional-review-conversation-boundary-v1.0|FDE Professional Review conversation]], [[academy-l2-fde-capability-evidence-and-human-outcome-v1.0|FDE capability evidence and human outcome]].
 
 ## Foundational source groupings
 

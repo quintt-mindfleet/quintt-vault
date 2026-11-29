@@ -503,6 +503,7 @@ tags: [academy, pmo, decisions, living]
 | D-483 | Decision | Founder approved the five Level 2 boundary drafts and the controlled Authorisation view amendment from PR #684 and directed continuation. | The five component documents are locked at stated scope; the prior Authorisation view is preserved and the approved wording is applied in a v1.1 successor. Original drafts are preserved; further foundation coverage, role-cell reconciliation, open decisions and unexecuted checks remain. Separate development and release authority is required. |
 | D-484 | Decision | Founder approved the five Level 2 boundary architecture drafts from PR #685 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; source coverage, role-cell semantic verification, open decisions and unexecuted checks remain separate from development or release authority. |
 | D-485 | Decision | Founder approved the five programme-specific Level 2 architecture drafts from PR #686 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; source coverage, role-cell semantic verification, open decisions and unexecuted checks remain separate from development or release authority. |
+| D-486 | Decision | Founder approved the five programme-specific Level 2 architecture drafts from PR #687 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; source coverage, role-cell semantic verification, open decisions and unexecuted checks remain separate from development or release authority. |
 
 ## Changelog
 
@@ -570,3 +571,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of five Level 2 documents and controlled view amendment (D-483). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 boundary documents at stated scope (D-484). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five programme-specific Level 2 documents at stated scope (D-485). |
+| v0.1 | 2026-11-23 | Recorded Founder approval of five programme-specific Level 2 documents at stated scope (D-486). |
