@@ -1,0 +1,64 @@
+---
+title: "Academy Level 2 — SYS-07 component navigation"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/03_Components/SYS-07_Assessment-Faculty-and-Certification/academy-level2-components-system-07-index-v0.1.md"
+tags: [academy, architecture, navigation, level-2, draft]
+---
+
+# SYS-07 — Component navigation
+
+[[academy-system-and-component-architecture-v1.1|Approved Level 2 register §6]] names the responsibilities below. [[academy-level2-system-07-index-v0.1|System navigation]] provides the source map and downstream system design. Grouped component specifications are **Level 3 links**, not separate component-architecture files or newly authorised designs.
+
+| Component | Logical responsibility | Existing grouped specification (approved at stated scope) |
+|---|---|---|
+| CMP-15 | Formal evidence and assessor assignment | [[academy-component-spec-assessment-qualification-v1.0|component specification]] |
+| CMP-16 | Faculty and FQP qualification | [[academy-component-spec-assessment-qualification-v1.0|component specification]] |
+| CMP-17 | Certificates and learner challenge | [[academy-component-spec-assessment-qualification-v1.0|component specification]] |
+
+## Foundational source groupings
+
+| Component | Foundation and section | Draft source trace |
+|---|---|---|
+| CMP-15 | [[academy-operating-architecture-v1.1|Operating]] §2–3 | [[academy-foundation-l2-l4-trace-operating-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-operating-architecture-v1.1|Operating]] §3–4 | [[academy-foundation-l2-l4-trace-operating-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-authorization-architecture-v1.2|Authorization]] §4.5–4.6; §5 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-learning-experience-architecture-v1.2|Learning]] §7 | [[academy-foundation-l2-l4-trace-learning-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-learning-experience-architecture-v1.2|Learning]] §8–9 | [[academy-foundation-l2-l4-trace-learning-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-lesson-experience-and-content-blueprint-v1.1|Blueprint]] §7–9 | [[academy-foundation-l2-l4-trace-blueprint-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-lesson-experience-and-content-blueprint-v1.1|Blueprint]] §11–13 | [[academy-foundation-l2-l4-trace-blueprint-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-programme-and-content-architecture-v1.3|Programme]] §2–3 | [[academy-foundation-l2-l4-trace-programme-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-programme-and-content-architecture-v1.3|Programme]] §4 | [[academy-foundation-l2-l4-trace-programme-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus]] §2 | [[academy-foundation-l2-l4-trace-corpus-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §2–4 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §5–7 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §5 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §6 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §8–9 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §10–11 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-tutor-architecture-v1.2|Tutor]] §8 | [[academy-foundation-l2-l4-trace-tutor-v0.1|trace and open finding]] |
+| CMP-15 | [[academy-tutor-architecture-v1.2|Tutor]] §9 | [[academy-foundation-l2-l4-trace-tutor-v0.1|trace and open finding]] |
+| CMP-16 | [[academy-operating-architecture-v1.1|Operating]] §2–3 | [[academy-foundation-l2-l4-trace-operating-v0.1|trace and open finding]] |
+| CMP-16 | [[academy-authorization-architecture-v1.2|Authorization]] §4.5–4.6; §5 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-16 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §5–7 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-16 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §10–11 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-16 | [[academy-tutor-architecture-v1.2|Tutor]] §8 | [[academy-foundation-l2-l4-trace-tutor-v0.1|trace and open finding]] |
+| CMP-17 | [[academy-operating-architecture-v1.1|Operating]] §3–4 | [[academy-foundation-l2-l4-trace-operating-v0.1|trace and open finding]] |
+| CMP-17 | [[academy-learning-experience-architecture-v1.2|Learning]] §8–9 | [[academy-foundation-l2-l4-trace-learning-v0.1|trace and open finding]] |
+| CMP-17 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §5 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-17 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §8–9 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-17 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §10–11 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+
+Absence of a row does not establish that the component is unnecessary or has no foundation; grouped traces are incomplete. Level 4 evidence and remaining checks are linked in each trace. No deployed service or independent authority follows from a component.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |

@@ -1,0 +1,48 @@
+---
+title: "Academy Level 2 — SYS-04 component navigation"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/03_Components/SYS-04_Programme-and-Entitlements/academy-level2-components-system-04-index-v0.1.md"
+tags: [academy, architecture, navigation, level-2, draft]
+---
+
+# SYS-04 — Component navigation
+
+[[academy-system-and-component-architecture-v1.1|Approved Level 2 register §6]] names the responsibilities below. [[academy-level2-system-04-index-v0.1|System navigation]] provides the source map and downstream system design. Grouped component specifications are **Level 3 links**, not separate component-architecture files or newly authorised designs.
+
+| Component | Logical responsibility | Existing grouped specification (approved at stated scope) |
+|---|---|---|
+| CMP-06 | Programme enrolment and validity | [[academy-component-spec-enrolment-eligibility-v1.0|component specification]] |
+| CMP-07 | Seats and programme credits | [[academy-component-spec-invitations-seats-v1.0|component specification]] |
+| CMP-08 | AG completion gate | [[academy-component-spec-enrolment-eligibility-v1.0|component specification]] |
+
+## Foundational source groupings
+
+| Component | Foundation and section | Draft source trace |
+|---|---|---|
+| CMP-06 | [[academy-operating-architecture-v1.1|Operating]] §3–4 | [[academy-foundation-l2-l4-trace-operating-v0.1|trace and open finding]] |
+| CMP-06 | [[academy-authorization-architecture-v1.2|Authorization]] §4.5–4.6; §5 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-06 | [[academy-learning-experience-architecture-v1.2|Learning]] §3–5 | [[academy-foundation-l2-l4-trace-learning-v0.1|trace and open finding]] |
+| CMP-06 | [[academy-programme-and-content-architecture-v1.3|Programme]] §2–3 | [[academy-foundation-l2-l4-trace-programme-v0.1|trace and open finding]] |
+| CMP-07 | [[academy-operating-architecture-v1.1|Operating]] §3–4 | [[academy-foundation-l2-l4-trace-operating-v0.1|trace and open finding]] |
+| CMP-07 | [[academy-authorization-architecture-v1.2|Authorization]] §4.5–4.6; §5 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-07 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §6 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+| CMP-08 | [[academy-operating-architecture-v1.1|Operating]] §3–4 | [[academy-foundation-l2-l4-trace-operating-v0.1|trace and open finding]] |
+| CMP-08 | [[academy-authorization-architecture-v1.2|Authorization]] §4.5–4.6; §5 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-08 | [[academy-learning-experience-architecture-v1.2|Learning]] §3–5 | [[academy-foundation-l2-l4-trace-learning-v0.1|trace and open finding]] |
+| CMP-08 | [[academy-programme-and-content-architecture-v1.3|Programme]] §2–3 | [[academy-foundation-l2-l4-trace-programme-v0.1|trace and open finding]] |
+| CMP-08 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §5–7 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+
+Absence of a row does not establish that the component is unnecessary or has no foundation; grouped traces are incomplete. Level 4 evidence and remaining checks are linked in each trace. No deployed service or independent authority follows from a component.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |

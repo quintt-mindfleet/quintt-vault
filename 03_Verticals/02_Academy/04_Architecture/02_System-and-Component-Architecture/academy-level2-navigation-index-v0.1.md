@@ -1,0 +1,59 @@
+---
+title: "Academy Level 2 — system and component navigation"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.1]]", "[[academy-foundation-l2-l4-trace-index-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/academy-level2-navigation-index-v0.1.md"
+tags: [academy, architecture, navigation, level-2, draft]
+---
+
+# Level 2 — System and component architecture navigation
+
+This is an index of existing source documents, not a new approved architecture or a completed semantic reconciliation. It organises the approved integrated map under seven architectural views and provides routes to the **11 existing logical systems and 26 existing logical components**. The 11 system designs and 11 grouped component specifications remain in their current Level 3 locations, with their original approval and version history. Folder counts do not decide product architecture, build topology, repositories or number of components.
+
+## Seven architecture views
+
+| View | Existing foundational sources | Navigation |
+|---|---|---|
+| Operating | [[academy-operating-architecture-v1.1|Operating]] | [[academy-level2-view-operating-v0.1|view]] |
+| Authorisation | [[academy-authorization-architecture-v1.2|Authorization]] | [[academy-level2-view-authorisation-v0.1|view]] |
+| Persona Foundation | [[academy-persona-foundation-architecture-v1.0|Persona]] | [[academy-level2-view-persona-v0.1|view]] |
+| Learning Experience | [[academy-learning-experience-architecture-v1.2|Learning]], [[academy-lesson-experience-and-content-blueprint-v1.1|Blueprint]] | [[academy-level2-view-learning-v0.1|view]] |
+| Programme and Content | [[academy-programme-and-content-architecture-v1.3|Programme]], [[academy-lesson-experience-and-content-blueprint-v1.1|Blueprint]], [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus]] | [[academy-level2-view-programme-v0.1|view]] |
+| Assessment and Certification | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] | [[academy-level2-view-assessment-v0.1|view]] |
+| Tutor | [[academy-tutor-architecture-v1.2|Tutor]], [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus]], [[academy-lesson-experience-and-content-blueprint-v1.1|Blueprint]] | [[academy-level2-view-tutor-v0.1|view]] |
+
+## System and component inventory
+
+| System | Existing logical components | Level 2 navigation | Existing system design / specification |
+|---|---|---|---|
+| SYS-01 Identity and Access | CMP-01, CMP-02, CMP-03 | [[academy-level2-system-01-index-v0.1|system]] / [[academy-level2-components-system-01-index-v0.1|components]] | [[academy-sys-01-identity-access-architecture-v1.0|system design]] / [[academy-sys-01-identity-access-specification-v1.0|specification]] |
+| SYS-02 Persona Workforce | CMP-11, CMP-12 | [[academy-level2-system-02-index-v0.1|system]] / [[academy-level2-components-system-02-index-v0.1|components]] | [[academy-sys-02-persona-workforce-architecture-v1.0|system design]] / [[academy-sys-02-persona-workforce-specification-v1.0|specification]] |
+| SYS-03 Learner and Organisation | CMP-04, CMP-05 | [[academy-level2-system-03-index-v0.1|system]] / [[academy-level2-components-system-03-index-v0.1|components]] | [[academy-sys-03-learner-organisation-architecture-v1.0|system design]] / [[academy-sys-03-learner-organisation-specification-v1.0|specification]] |
+| SYS-04 Programme and Entitlements | CMP-06, CMP-07, CMP-08 | [[academy-level2-system-04-index-v0.1|system]] / [[academy-level2-components-system-04-index-v0.1|components]] | [[academy-sys-04-programme-entitlements-architecture-v1.0|system design]] / [[academy-sys-04-programme-entitlements-specification-v1.0|specification]] |
+| SYS-05 Content and Delivery | CMP-09, CMP-10, CMP-26 | [[academy-level2-system-05-index-v0.1|system]] / [[academy-level2-components-system-05-index-v0.1|components]] | [[academy-sys-05-content-delivery-architecture-v1.0|system design]] / [[academy-sys-05-content-delivery-specification-v1.0|specification]] |
+| SYS-06 AI Teaching and Knowledge | CMP-13, CMP-14 | [[academy-level2-system-06-index-v0.1|system]] / [[academy-level2-components-system-06-index-v0.1|components]] | [[academy-sys-06-ai-teaching-knowledge-architecture-v1.0|system design]] / [[academy-sys-06-ai-teaching-knowledge-specification-v1.0|specification]] |
+| SYS-07 Assessment, Faculty and Certification | CMP-15, CMP-16, CMP-17 | [[academy-level2-system-07-index-v0.1|system]] / [[academy-level2-components-system-07-index-v0.1|components]] | [[academy-sys-07-assessment-faculty-architecture-v1.0|system design]] / [[academy-sys-07-assessment-faculty-specification-v1.0|specification]] |
+| SYS-08 Support and Governance Review | CMP-18, CMP-19 | [[academy-level2-system-08-index-v0.1|system]] / [[academy-level2-components-system-08-index-v0.1|components]] | [[academy-sys-08-support-governance-architecture-v1.0|system design]] / [[academy-sys-08-support-governance-specification-v1.0|specification]] |
+| SYS-09 Trace, Safety and Oversight | CMP-20, CMP-21 | [[academy-level2-system-09-index-v0.1|system]] / [[academy-level2-components-system-09-index-v0.1|components]] | [[academy-sys-09-trace-safety-architecture-v1.0|system design]] / [[academy-sys-09-trace-safety-specification-v1.0|specification]] |
+| SYS-10 Payments and Communications | CMP-22, CMP-23 | [[academy-level2-system-10-index-v0.1|system]] / [[academy-level2-components-system-10-index-v0.1|components]] | [[academy-sys-10-payments-communications-architecture-v1.0|system design]] / [[academy-sys-10-payments-communications-specification-v1.0|specification]] |
+| SYS-11 Infrastructure and Operations | CMP-24, CMP-25 | [[academy-level2-system-11-index-v0.1|system]] / [[academy-level2-components-system-11-index-v0.1|components]] | [[academy-sys-11-infrastructure-operations-architecture-v1.0|system design]] / [[academy-sys-11-infrastructure-operations-specification-v1.0|specification]] |
+
+## What is and is not complete
+
+The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing grouped component specs and system designs are linked, not redrafted or reclassified. The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
+
+**Not proven complete:** the earlier trace is not clause-by-clause and does not establish whether the existing 11/26 are sufficient. In particular, authorisation/tenant action-level mapping, privileged controls, consent and retention, persona lifecycle, publishing, notices and recovery need further validation. No new system or architecture file is invented to fill a suspected gap. Bring any verified gap or conflict to the Founder before authoring or amending a source.
+
+No Level 4 reorganisation, source-content edit, database, application, environment, deployment, tests or production access is included in this Level 2 organisation.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |

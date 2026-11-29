@@ -1,0 +1,53 @@
+---
+title: "Academy Level 2 — SYS-01 component navigation"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/03_Components/SYS-01_Identity-and-Access/academy-level2-components-system-01-index-v0.1.md"
+tags: [academy, architecture, navigation, level-2, draft]
+---
+
+# SYS-01 — Component navigation
+
+[[academy-system-and-component-architecture-v1.1|Approved Level 2 register §6]] names the responsibilities below. [[academy-level2-system-01-index-v0.1|System navigation]] provides the source map and downstream system design. Grouped component specifications are **Level 3 links**, not separate component-architecture files or newly authorised designs.
+
+| Component | Logical responsibility | Existing grouped specification (approved at stated scope) |
+|---|---|---|
+| CMP-01 | Human sign-in | [[academy-component-spec-identity-context-v1.0|component specification]] |
+| CMP-02 | Persona/agent/service identity | [[academy-component-spec-identity-context-v1.0|component specification]] |
+| CMP-03 | Independent authorisation | [[academy-component-spec-policy-enforcement-v1.0|component specification]] |
+
+## Foundational source groupings
+
+| Component | Foundation and section | Draft source trace |
+|---|---|---|
+| CMP-01 | [[academy-authorization-architecture-v1.2|Authorization]] §2–2.2 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-01 | [[academy-authorization-architecture-v1.2|Authorization]] §2.3–2.5 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-01 | [[academy-learning-experience-architecture-v1.2|Learning]] §3–5 | [[academy-foundation-l2-l4-trace-learning-v0.1|trace and open finding]] |
+| CMP-02 | [[academy-authorization-architecture-v1.2|Authorization]] §2–2.2 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-02 | [[academy-persona-foundation-architecture-v1.0|Persona]] §2–3 | [[academy-foundation-l2-l4-trace-persona-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-authorization-architecture-v1.2|Authorization]] §2–2.2 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-authorization-architecture-v1.2|Authorization]] §2.3–2.5 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-authorization-architecture-v1.2|Authorization]] §3–4.2 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-authorization-architecture-v1.2|Authorization]] §4.3–4.4 | [[academy-foundation-l2-l4-trace-authorization-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-persona-foundation-architecture-v1.0|Persona]] §2–3 | [[academy-foundation-l2-l4-trace-persona-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-persona-foundation-architecture-v1.0|Persona]] §3 | [[academy-foundation-l2-l4-trace-persona-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-persona-foundation-architecture-v1.0|Persona]] §4 | [[academy-foundation-l2-l4-trace-persona-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-learning-experience-architecture-v1.2|Learning]] §3–5 | [[academy-foundation-l2-l4-trace-learning-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-learning-experience-architecture-v1.2|Learning]] §10–12 | [[academy-foundation-l2-l4-trace-learning-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-lesson-experience-and-content-blueprint-v1.1|Blueprint]] §11–13 | [[academy-foundation-l2-l4-trace-blueprint-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus]] §2 | [[academy-foundation-l2-l4-trace-corpus-v0.1|trace and open finding]] |
+| CMP-03 | [[academy-assessment-and-certification-architecture-v1.2|Assessment]] §8–9 | [[academy-foundation-l2-l4-trace-assessment-v0.1|trace and open finding]] |
+
+Absence of a row does not establish that the component is unnecessary or has no foundation; grouped traces are incomplete. Level 4 evidence and remaining checks are linked in each trace. No deployed service or independent authority follows from a component.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
