@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.1
-canon_version: v1.1
+version: v1.2
+canon_version: v1.2
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.1)
+## 1. THE AGREED PROTOCOL (as of v1.2)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -72,7 +72,7 @@ The agent translates these into standard chess notation internally, because that
 
 ### 1.5 Standing arrangement
 
-- Colour: agreed per match (Game 1 and Game 2: AG White, agent Black).
+- Colour: agreed per match. Game 1: AG White. Game 2: **agent White, AG Black**.
 - Chat output: the agent prints its move and the running move list. Nothing else.
 - All verification of legality happens here, in the vault, before the agent answers.
 
@@ -83,37 +83,41 @@ The agent translates these into standard chess notation internally, because that
 | # | Date | AG | Agent | Result | Winner |
 |---|---|---|---|---|---|
 | 1 | 2026-11-29 | White | Black | 1–0, mate on move 31 | **AG** |
-| 2 | in progress | White | Black | — | — |
+| 2 | in progress | **agent** (White) | **AG** (Black) | — | — |
 
 ---
 
 ## 3. GAME 2 — LIVE STATE
 
-**Colours:** AG White · agent Black
-**Status:** awaiting White's first move (AG)
-**Start position FEN:** `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1`
+**Colours:** agent White · AG Black
+**Status:** move 1 played by White (agent); awaiting Black
+**Current position FEN:** `rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1`
 
 ```
-8  r n b q k b n r
+8  r n b q k b n r     Black (AG) at top
 7  p p p p p p p p
 6  . . . . . . . .
 5  . . . . . . . .
-4  . . . . . . . .
+4  . . . . P . . .     e4 = White soldier
 3  . . . . . . . .
-2  P P P P P P P P
-1  R N B Q K B N R
+2  P P P P . P P P
+1  R N B Q K B N R     White (agent) at bottom
    a b c d e f g h
 ```
 
 ### 3.1 Move log — Game 2
 
-| Move | White (AG) | Black (agent) |
+| Move | White (agent) | Black (AG) |
 |---|---|---|
-| — | — | — |
+| 1 | S E2–E4 | — |
+
+**Note on notation columns:** the left data column is always White's move, the right is always Black's — but who is who changes per match, so the header names the player, not just the colour.
 
 ### 3.2 Agent's thinking notes for Game 2
 
 *(updated after real games start; kept here so the chat stays clean)*
+
+**Game 2 opening choice:** 1.e4. Chosen for open lines and known theory rather than 1.d4 — with AG holding the physical board, an open, forcing position keeps the move list easy to verify on both sides and avoids the long quiet manoeuvring where the agent's Game 1 error (drifting rooks onto open files) tends to appear.
 
 **Lessons from Game 1, in priority order**
 
@@ -189,3 +193,4 @@ EOF
 |---|---|---|
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
+| v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Move 1 played (1.e4). FEN and board diagram updated to the live position. |
