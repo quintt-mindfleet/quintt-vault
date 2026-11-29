@@ -21,14 +21,14 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Current PMO direction (D-465):** Use the [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] to reach the three primary views. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records approved moves; development planning remains deferred.
 
-**Current authoring batch (D-468):** [[academy-infrastructure-design-batch-v0.1|Infrastructure design requirements drafts]]; [[academy-experience-interaction-batch-v1.0|product interaction specifications]] approved at stated scope.
+**Latest approval (D-469):** [[academy-infrastructure-design-batch-v1.0|Infrastructure design requirements]] approved at stated scope; implementation choices remain open. [[academy-design-supersession-metadata-correction-proposal-v1.0|Earlier design version-history corrections]] have been applied.
 
 ## Founder: where do I go?
 
 | If you want to… | Open | What it tells you |
 |---|---|---|
 | Review the 15 approved requirements files | [[academy-authoring-tracker-v0.1|Developer-facing cohort status]] | Six components, five data dictionaries and four contract files approved at stated scope (D-461). |
-| Review detailed data and contract designs | [[academy-developer-design-shared-conventions-v1.0|Ten-file developer data and contract design batch]] | Five data designs, four operation contracts and common conventions approved at stated scope (D-463); open choices remain. |
+| Review detailed data and contract designs | [[academy-developer-design-shared-conventions-v1.1|Ten-file developer data and contract design batch]] | Five data designs, four operation contracts and common conventions approved at stated scope (D-463); open choices remain. |
 | Discuss the build design | [[academy-build-design-discussion-v0.1|Build design discussion]] | Proposed starting application shape and open design choices; no build authority. |
 | See remaining developer-facing authoring | [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] | Approved initial five components and working cohort (D-460); programme/scripts remain locked inputs. |
 | Get the overall picture | [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] | Three primary PMO views show current status, documentation and decisions; follow links for evidence. |
@@ -80,10 +80,10 @@ The existing numbered folders are a **location map, not a claim that all content
 | `04_Architecture` | [[academy-system-and-component-architecture-v1.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
 | `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
 | `06_Specifications` | Current detailed specifications, logical data and service/tool contracts, and controlled amendment proposals. |
-| `07_Data-Model` | Five approved logical dictionaries and five detailed data designs; [[academy-developer-design-shared-conventions-v1.0|design index]] links them. Physical implementation and open choices remain separate. |
-| `08_Contracts` | Approved logical and detailed operation-contract groups; [[academy-developer-design-shared-conventions-v1.0|design index]] links the current cohort. Protocol and implementation remain open. |
+| `07_Data-Model` | Five approved logical dictionaries and five detailed data designs; [[academy-developer-design-shared-conventions-v1.1|design index]] links them. Physical implementation and open choices remain separate. |
+| `08_Contracts` | Approved logical and detailed operation-contract groups; [[academy-developer-design-shared-conventions-v1.1|design index]] links the current cohort. Protocol and implementation remain open. |
 | `09_Engineering-and-Build` | Reserved engineering/build material; no build authority follows from the folder. |
-| `10_Operations-and-Release` | [[academy-observability-operations-batch-v1.0|Approved observability and operations requirements]]; gates and authorisations remain separate. |
+| `10_Operations-and-Release` | [[academy-observability-operations-batch-v1.1|Approved observability and operations requirements]]; gates and authorisations remain separate. |
 | `11_Commercial` | Commercial work; unresolved terms are not selected by this navigation page. |
 | `12_Programmes` | AG, FDE and their faculty qualification programme sources; respect access restrictions and version status. |
 | `13_Tutor-Scripts` | Scripts, approved audio naming and related delivery authoring. |
