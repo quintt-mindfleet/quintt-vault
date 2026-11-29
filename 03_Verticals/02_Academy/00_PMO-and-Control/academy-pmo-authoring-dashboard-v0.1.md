@@ -38,9 +38,13 @@ tags: [academy, pmo, primary-view, living]
 
 **Do not use a total completion percentage:** there is no agreed complete deliverable denominator. No candidate tests or gates have been passed. The two historical pending items—[[academy-a11-authority-followup-batch-v0.1|#648 review]] and [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment amendment]]—remain separately pending.
 
+## Architecture-to-schema audit
+
+The [[academy-top-down-authoring-coverage-audit-v0.1|draft top-down audit]] maps all 11 systems and 26 logical components to the selected specifications and relevant data/contract designs. It counts 53 selected existing files (41 approved, 12 draft) and identifies one proposed communications design addition; the 13 actions are a minimum working list, not the complete outstanding count. Clause-level coverage and the final PostgreSQL table inventory remain open.
+
 ## Immediate next work
 
-Review [[academy-communications-specification-batch-v0.1|the communications batch]]; then use the [[academy-pmo-documentation-master-index-v0.1|documentation index]] and [[academy-requirements-authoring-inventory-assessment-v0.1|authoring assessment]] to continue the remaining substantive requirements, starting with real gaps and necessary decisions, not new programme reviews. Confirm concrete scope with Founder before treating an assessment as a final technical choice. Complete remaining Academy-specific requirements and resolve actual decisions rather than copying Distributor OS. Record decisions and evidence in the [[academy-pmo-decisions-risks-open-items-v0.1|open-items view]].
+Review [[academy-top-down-authoring-coverage-audit-v0.1|the top-down audit]] and [[academy-communications-specification-batch-v0.1|communications batch]], then complete the architecture-to-schema clause traces; use the [[academy-pmo-documentation-master-index-v0.1|documentation index]] and [[academy-requirements-authoring-inventory-assessment-v0.1|authoring assessment]] to continue the remaining substantive requirements, starting with real gaps and necessary decisions, not new programme reviews. Confirm concrete scope with Founder before treating an assessment as a final technical choice. Complete remaining Academy-specific requirements and resolve actual decisions rather than copying Distributor OS. Record decisions and evidence in the [[academy-pmo-decisions-risks-open-items-v0.1|open-items view]].
 
 **Maintenance:** update this manual snapshot whenever underlying approvals or scope materially change; provide links and dated evidence. Founder owns decisions; day-to-day maintenance is performed by the authorised vault operator, not an invented app or agent. Previous dashboard and trackers remain linked in the [[academy-pmo-documentation-master-index-v0.1|index]] as transitional source records, not extra primary views.
 
@@ -54,3 +58,4 @@ Review [[academy-communications-specification-batch-v0.1|the communications batc
 | v0.1 | 2026-11-23 | Recorded interaction approval, infrastructure drafts and lineage correction proposal (D-468). |
 | v0.1 | 2026-11-23 | Recorded infrastructure approval and applied metadata correction (D-469); remaining authoring is open. |
 | v0.1 | 2026-11-23 | Linked the draft communications functional batch; remaining authoring continues (D-470). |
+| v0.1 | 2026-11-23 | Linked the draft architecture-to-schema audit and bounded file-action count. |
