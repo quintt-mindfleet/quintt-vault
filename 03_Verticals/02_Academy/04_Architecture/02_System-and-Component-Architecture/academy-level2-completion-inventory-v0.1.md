@@ -262,6 +262,8 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 
 Previously locked sources were preserved; the approved Authorisation view amendment was applied in a controlled successor (D-483). Eleven newly approved Level 2 drafts were promoted under D-473. Eleven logical system architectures were later moved byte-for-byte as recorded in [[academy-level2-system-architecture-relocation-manifest-v0.1|the relocation manifest]]. No test, database or build was performed. The 59-row matrix is action-name mapping, not a completed role-cell semantic review; the eight other source reviews have selected substantive comparisons, but remain grouped rather than exhaustive clause-level reviews.
 
+**Operating coverage review in progress:** [[academy-level2-operating-requirement-coverage-review-v0.1|Working Operating requirement-to-Level-2 review]] groups 37 source concerns; 31 have preliminary approved-coverage matches and six need verification. These are reviewer-defined groupings, not a final atomic requirement count; missing and change counts are not established. The other eight foundations still need this review.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -295,3 +297,4 @@ Previously locked sources were preserved; the approved Authorisation view amendm
 | v0.1 | 2026-11-23 | Recorded D-487 approval and added five cross-domain Level 2 handoff drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-488 approval and added five Level 2 handoff drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-489 approval and linked five locked Level 2 handoffs; coverage remains open. |
+| v0.1 | 2026-11-23 | Linked the in-progress Operating foundation requirement coverage review; complete nine-foundation verification remains open. |
