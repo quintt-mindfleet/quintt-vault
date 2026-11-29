@@ -27,7 +27,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.3|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review FQP qualification task sources | [[academy-fqp-task-source-trace-batch-v0.1|FQP task source trace batch]] | Five selected pathway, task and supervision traces; draft, no live qualification. |
+| Review the FDE project handoffs | [[academy-fde-continuing-project-trace-batch-v0.1|FDE continuing project trace batch]] | Five selected F1–F5 formative stage traces; draft, not learner release. |
+| Review FQP qualification task sources | [[academy-fqp-task-source-trace-batch-v1.0|FQP task source trace batch]] | Five selected pathway, task and supervision traces approved (D-451); no live qualification. |
 | Review open decisions and source links | [[academy-a12-open-decisions-and-source-consistency-batch-v1.0|A12 open decisions and source consistency batch]] | Four decision briefs approved and exact registry link correction applied (D-450). |
 | Review audio source manifests | [[academy-audio-source-manifest-batch-v1.0|Audio source manifest batch]] | Four script inventories and common cues approved (D-449); no audio generation. |
 | Review candidate verification cases | [[academy-candidate-verification-authoring-batch-v1.0|Candidate verification authoring batch]] | Thirty selected cases in five files approved as planning (D-448); not executed or readiness evidence. |
@@ -82,7 +83,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 110 |
+| `00_PMO-and-Control` | 116 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
