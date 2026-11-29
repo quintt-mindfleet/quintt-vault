@@ -27,7 +27,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.2|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review the next logical lifecycle batch | [[academy-a12-logical-lifecycle-authoring-batch-v0.1|A12 logical lifecycle authoring batch]] | Four lifecycle drafts and a recent decision trace; authoring only. |
+| Review the next learning and safety batch | [[academy-a12-learning-safety-lifecycle-batch-v0.1|Learning, safety and support lifecycle batch]] | Five selected learning, memory, assessment, safety and support flows; draft. |
+| Review the next logical lifecycle batch | [[academy-a12-logical-lifecycle-authoring-batch-v1.0|A12 logical lifecycle authoring batch]] | Four logical lifecycles and decision trace approved (D-444); authoring only. |
 | Review the programme source batch | [[academy-programme-source-authoring-batch-v1.0|Programme source authoring batch]] | Five selected AG, FDE, FQP, audio and planning artifacts approved (D-443). |
 | Review the next A12 batch | [[academy-a12-fresh-data-enforcement-review-batch-v1.0|A12 fresh data and enforcement batch]] | Four selected traces approved; 17 corrections applied to five next versions (D-442). |
 | Review the next A11 batch | [[academy-a11-fresh-source-exception-review-batch-v1.0|A11 fresh-source exception review batch]] | Five selected traces approved; six exact corrections applied to three next versions (D-441). |
@@ -75,13 +76,13 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 73 |
+| `00_PMO-and-Control` | 74 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
 | `04_Architecture` | 44 |
 | `05_ADR` | 0 |
-| `06_Specifications` | 64 |
+| `06_Specifications` | 69 |
 | `07_Data-Model` | 0 |
 | `08_Contracts` | 0 |
 | `09_Engineering-and-Build` | 0 |

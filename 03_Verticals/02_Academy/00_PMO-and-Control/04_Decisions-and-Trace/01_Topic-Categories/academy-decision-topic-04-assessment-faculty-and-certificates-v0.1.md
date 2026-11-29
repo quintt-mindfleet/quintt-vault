@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 133; indexed master decisions D-001–443. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 133; indexed master decisions D-001–444. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -184,7 +184,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-418** — Founder approved the bounded progress, activity labels and FQP verification amendment proposed in PR #598.
 - **D-419** — Founder approved the bounded faculty qualification and pending verification amendment proposed in PR #599.
 
-#### **No trace batch located** (not evidence of no other trace; check current records)
+#### [[academy-decision-trace-batch-424-443-v1.0|D-424-443 trace]]
 
 - **D-427** — Founder approved the FQP qualification pathway controlled amendment and initial Persona Workforce and…
 - **D-428** — Founder approved the selected FQP and persona cross-system boundary review in PR #614 and directed continued…
