@@ -23,6 +23,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Actual approved component responsibility definitions:** [[academy-sys-06-ai-teaching-knowledge-architecture-v1.0|SYS-06 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. No separate component-architecture document has been assumed or created.
 
+**New Level 2 detail for review:** [[academy-l2-tutor-teaching-and-context-v0.1]] (draft; supplements but does not supersede the approved source).
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -60,3 +62,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
+| v0.1 | 2026-11-23 | Linked new draft Level 2 component architecture detail. |

@@ -16,6 +16,10 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
 
+## Level 2 authoring from Level 1 — first substantive batch
+
+Two new actual Level 2 drafts supplement the approved initial architecture: [[academy-l2-lesson-delivery-and-content-lineage-v0.1|lesson delivery and lineage]] and [[academy-l2-tutor-teaching-and-context-v0.1|Tutor teaching and context]]. The first draws on the blueprint, learning experience and programme/content foundations; the second draws on Tutor, corpus and learning experience. They address identified detail missing from initial SYS-05 and SYS-06 documents, without changing locked sources. These drafts have not been approved. They do not complete a full nine-foundation reconciliation; the total number of missing or amended Level 2 documents is still unknown.
+
 ## Current file count and placement check
 
 | Measured item | Result |
@@ -83,3 +87,4 @@ No existing approved source was rewritten or promoted. Eleven logical system arc
 | v0.1 | 2026-11-23 | Linked batch of eight selected substantive source reviews; exhaustive Level 2 coverage remains open. |
 | v0.1 | 2026-11-23 | Recorded relocation of 11 actual system architecture files into Level 2 folders; no substantive change. |
 | v0.1 | 2026-11-23 | Counted and checked physical Level 2 source placement and 26 component responsibility rows; further gap count remains unverified. |
+| v0.1 | 2026-11-23 | Added first two substantive Level 2 drafts and retained open nine-foundation completeness assessment. |

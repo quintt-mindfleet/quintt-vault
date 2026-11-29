@@ -62,6 +62,8 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **Maintenance:** update this manual snapshot whenever underlying approvals or scope materially change; provide links and dated evidence. Founder owns decisions; day-to-day maintenance is performed by the authorised vault operator, not an invented app or agent. Previous dashboard and trackers remain linked in the [[academy-pmo-documentation-master-index-v0.1|index]] as transitional source records, not extra primary views.
 
+**Level 2 authoring in progress:** [[academy-l2-lesson-delivery-and-content-lineage-v0.1|Lesson delivery and lineage]] and [[academy-l2-tutor-teaching-and-context-v0.1|Tutor teaching and context]] are two new drafts addressing detail missing from initial systems. The full nine-foundation assessment and total further file count remain open.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -82,3 +84,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Linked eight-source substantive Level 2 review; completion remains open. |
 | v0.1 | 2026-11-23 | Recorded relocation of 11 logical system architectures into Level 2. |
 | v0.1 | 2026-11-23 | Checked Level 2 source placement and named component rows; additional authoring unknown. |
+| v0.1 | 2026-11-23 | Linked first two substantive Level 2 architecture drafts; full foundation reconciliation remains open. |
