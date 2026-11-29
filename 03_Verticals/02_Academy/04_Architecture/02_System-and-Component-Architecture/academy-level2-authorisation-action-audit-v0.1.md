@@ -27,15 +27,15 @@ This is a **draft mapping of all 59 action/information rows** in sections 4.1–
 | 05 | §4.1: View platform operational reporting | SYS-01 CMP-03; SYS-09 CMP-20 | [[academy-component-spec-policy-enforcement-v1.0|Grouped component spec]] |
 | 06 | §4.1: View audit records | SYS-01 CMP-03; SYS-09 CMP-20 | [[academy-component-spec-policy-enforcement-v1.0|Grouped component spec]] |
 | 07 | §4.1: Modify or delete audit history | SYS-01 CMP-03; SYS-09 CMP-20 | [[academy-component-spec-policy-enforcement-v1.0|Grouped component spec]] |
-| 08 | §4.1: Suspend a platform administrator | SYS-01 CMP-03; SYS-09 CMP-20; SYS-04 CMP-06/07/08 | [[academy-component-spec-policy-enforcement-v1.0|Grouped component spec]] |
+| 08 | §4.1: Suspend a platform administrator | SYS-01 CMP-03; SYS-09 CMP-20 | [[academy-component-spec-policy-enforcement-v1.0|Grouped component spec]] |
 | 09 | §4.1: Activate emergency access | SYS-01 CMP-03; SYS-09 CMP-20 | [[academy-component-spec-policy-enforcement-v1.0|Grouped component spec]] |
 | 10 | §4.1: Access learner-private content | SYS-01 CMP-03; SYS-09 CMP-20; SYS-08 CMP-18; SYS-06 CMP-13; SYS-05 CMP-09/10/26 | [[academy-component-spec-policy-enforcement-v1.0|Grouped component spec]] |
 | 11 | §4.2: Search user or organisation and view account status | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
 | 12 | §4.2: Assist with account access | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
 | 13 | §4.2: View private tutor conversation | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20; SYS-06 CMP-13 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
 | 14 | §4.2: Correct learner progress | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20; SYS-05 CMP-09/10/26 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
-| 15 | §4.2: Grant temporary support exception | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20; SYS-06 CMP-13 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
-| 16 | §4.2: View support-access history | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20; SYS-06 CMP-13 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
+| 15 | §4.2: Grant temporary support exception | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
+| 16 | §4.2: View support-access history | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
 | 17 | §4.2: Manage platform programme entitlements | SYS-01 CMP-03; SYS-08 CMP-18; SYS-09 CMP-20; SYS-04 CMP-06/07/08 | [[academy-component-spec-support-safety-v1.0|Grouped component spec]] |
 | 18 | §4.3: View organisation profile | SYS-03 CMP-04/05; SYS-01 CMP-03 | [[academy-component-spec-accounts-organisations-v1.0|Grouped component spec]] |
 | 19 | §4.3: Update organisation profile | SYS-03 CMP-04/05; SYS-01 CMP-03 | [[academy-component-spec-accounts-organisations-v1.0|Grouped component spec]] |
@@ -174,3 +174,4 @@ This is an action-name-to-boundary inventory, not a completed role-cell-by-role-
 |---|---|---|
 | v0.1 | 2026-11-23 | Inventoried 59 permission-matrix actions against logical boundaries; no complete semantic reconciliation or operational control claimed. |
 | v0.1 | 2026-11-23 | Added action-specific approved-requirement evidence for 59 matrix entries; open role and condition comparisons remain explicit. |
+| v0.1 | 2026-11-23 | Corrected three keyword-derived candidate cross-boundaries: admin suspension and support exceptions/history do not imply entitlement or Tutor responsibility. |

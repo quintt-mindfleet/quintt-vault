@@ -43,7 +43,7 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 | Foundational source | Existing work | Remaining Level 2 action |
 |---|---|---|
-| [[academy-authorization-architecture-v1.2|Authorisation]] | [[academy-level2-authorisation-action-audit-v0.1|59 matrix actions mapped to candidate boundaries and related approved requirements]] | Verify role cells, full action ownership, email/organisation lifecycle, tenant isolation and open exceptions against current approved detailed sources. |
+| [[academy-authorization-architecture-v1.2|Authorisation]] | [[academy-level2-authorisation-action-audit-v0.1|59 matrix actions mapped to candidate boundaries and related approved requirements]] | [[academy-level2-authorisation-role-cell-reconciliation-v0.1|272 source role/action cells]] transcribed and linked to related evidence; full semantic equivalence, action ownership, email/organisation lifecycle, tenant isolation and open exceptions remain to verify. |
 | [[academy-operating-architecture-v1.1|Operating]] | [[academy-foundation-l2-l4-trace-operating-v0.1|Grouped trace]] | Reconcile each domain, human authority and cross-system handoff; section-level review is not clause-level completion. |
 | [[academy-persona-foundation-architecture-v1.0|Persona foundation]] | [[academy-foundation-l2-l4-trace-persona-v0.1|Grouped trace]] | Verify identity, authorised actions, models/tools, reviews, handoffs, denial and pause ownership. |
 | [[academy-learning-experience-architecture-v1.2|Learning experience]] | [[academy-foundation-l2-l4-trace-learning-v0.1|Grouped trace]] | Verify each learner journey, milestone, exception and responsible component. |
@@ -65,3 +65,4 @@ No existing approved source was rewritten, moved, or promoted. No test, database
 |---|---|---|
 | v0.1 | 2026-11-23 | Inventoried existing Level 2 and related source files and documented remaining reconciliation without inventing missing-file counts. |
 | v0.1 | 2026-11-23 | Updated Authorisation inventory after action-specific supporting-evidence check; role-cell and other source reconciliation still open. |
+| v0.1 | 2026-11-23 | Linked Authorisation source role-cell transcription and evidence; detailed semantic review remains open. |
