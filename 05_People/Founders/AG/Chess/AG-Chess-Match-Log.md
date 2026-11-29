@@ -91,17 +91,17 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 24
-**Current position FEN:** `r3k3/ppp1n3/2n5/5p2/3p2b1/3Q1N1r/qP3P1P/2R1R1K1 b q - 0 24`
+**Status:** awaiting Black (AG) — move 25
+**Current position FEN:** `r3k3/ppp1n3/2n5/3q1p2/3p2b1/5N1r/1PQ2P1P/2R1R1K1 b q - 2 25`
 
 ```
 8  r . . . k . . .     Black (AG) at top — c8, d8, g8, h8 empty
 7  p p p . n . . .
 6  . . n . . . . .     c6 Black horse (e7 Black horse on rank 7)
-5  . . . . . p . .     f5 Black soldier, attacks e4
+5  . . . q . p . .     d5 Black queen, f5 Black soldier
 4  . . . p . . b .     d4 Black soldier, g4 Black bishop
-3  . . . Q . N . r     d3 White queen, f3 White horse, h3 Black rook
-2  q P . . . P . P     a2 Black queen, h2 White soldier
+3  . . . . . N . r     f3 White horse, h3 Black rook
+2  . P Q . . P . P     c2 White queen, h2 White soldier (a2 empty)
 1  . . R . R . K .     c1 + e1 White rooks, g1 White king
    a b c d e f g h
 ```
@@ -133,9 +133,12 @@ The agent translates these into standard chess notation internally, because that
 | 21 | R F1–E1 | S H4–H3 |
 | 22 | S G2×H3 | R H8×H3 |
 | 23 | Q E2–E4 | S F6–F5 |
-| 24 | Q E4–D3 | — |
+| 24 | Q E4–D3 | Q A2–D5 |
+| 25 | Q D3–C2 | — |
 
 **AG's `H G8–E2` query (move 16).** g8 held the horse (not a bishop), and e2 held my queen — the move was unreachable and would have been a capture of the queen by a piece that could not get there. AG confirmed it was a typo for `H G8–E7`, the honest block on the e-file.
+
+**Move 25 note.** `...Qd5` centralises but does not attack the d3 queen (no attacker on d3 at all). The queen cannot take d5 (`Qxd5` is not legal — d5 is guarded by the c6 horse), so rather than shuffle I dropped it to c2: covers the b-file and keeps it out of every Black diagonal. Black remains a bishop + rook-for-nothing up; realistically this game is lost, and the honest aim is to avoid a quick mate rather than pretend there is a plan.
 
 **Move 24 note.** `...f5` attacked my queen and simultaneously guarded the g4 bishop, so trading was not an option. The queen went to d3: off the f5 soldier's file, off the g4 bishop's diagonal, and still guarding b2-ish squares. Note the f3 horse is pinned-ish in practice — both `Bxf3` and `Rxf3` are available to Black, which is why the queen cannot lean on it.
 
