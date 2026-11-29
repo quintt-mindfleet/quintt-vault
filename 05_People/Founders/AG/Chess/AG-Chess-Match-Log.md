@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.3
-canon_version: v1.3
+version: v1.4
+canon_version: v1.4
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.3)
+## 1. THE AGREED PROTOCOL (as of v1.4)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -72,7 +72,7 @@ The agent translates these into standard chess notation internally, because that
 
 ### 1.5 Standing arrangement
 
-- Colour: agreed per match. Game 1: AG White. Game 2: **agent White, AG Black**.
+- Colour: agreed per match. Game 1: AG White. Game 2 (and its restart): **agent White, AG Black**.
 - Chat output: the agent prints its move and the running move list. Nothing else.
 - All verification of legality happens here, in the vault, before the agent answers.
 
@@ -83,57 +83,56 @@ The agent translates these into standard chess notation internally, because that
 | # | Date | AG | Agent | Result | Winner |
 |---|---|---|---|---|---|
 | 1 | 2026-11-29 | White | Black | 1–0, mate on move 31 | **AG** |
-| 2 | in progress | **agent** (White) | **AG** (Black) | — | — |
+| 2 | 2026-11-29 | **agent** (White) | **AG** (Black) | restarted | — |
+| 2R | 2026-11-29 | **agent** (White) | **AG** (Black) | in progress | — |
 
 ---
 
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 9
-**Current position FEN:** `rnbqk2r/pppp2pp/4pp2/4P3/2PP4/5N2/PQ3PPP/b1B1KB1R b Kkq - 1 9`
+**Status:** awaiting Black (AG) — move 1
+**Current position FEN:** `rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1`
 
 ```
-8  r n b q k . . r     Black (AG) at top, king e8
-7  p p p p . . p p
-6  . . . . p p . .
-5  . . . . P . . .     e5 = White soldier
-4  . . P P . . . .
-3  . . . . . N . .     f3 = White horse
-2  P Q . . . P P P     b2 = White queen, a2/c2/d2/e2/f2/g2/h2 soldiers
-1  b . B . K B . R     a1 = Black bishop, White king e1, a-file rook gone
-   a b c d e f g h
+8  r n b q k b n r     Black (AG) at top
+7  p p p p p p p p
+6  . . . . . . . .
+5  . . . . . . . .
+4  . . . . P . . .     e4 = White soldier
+3  . . . . . . . .
+2  P P P P . P P P
+1  R N B Q K B N R     White (agent) at bottom
    a b c d e f g h
 ```
 
-### 3.1 Move log — Game 2
+### 3.1 Move log — Game 2 (restarted 2026-11-29)
 
 | Move | White (agent) | Black (AG) |
 |---|---|---|
-| 1 | S E2–E4 | S E7–E6 |
-| 2 | S D2–D4 | H G8–F6 |
-| 3 | S E4–E5 | H F6–D5 |
-| 4 | H G1–F3 | S F7–F6 |
-| 5 | S C2–C4 | B F8–B4 + |
-| 6 | H B1–C3 (blocks check) | H D5×C3 |
-| 7 | S B2×C3 | B B4×C3 + |
-| 8 | Q D1–D2 | B C3×A1 |
-| 9 | Q D2–B2 | — |
+| 1 | S E2–E4 | — |
 
 **Note on notation columns:** the left data column is always White's move, the right is always Black's — but who is who changes per match, so the header names the player, not just the colour.
 
-### 3.2 Agent's thinking notes for Game 2
+### 3.2 Restart record — first attempt, abandoned
 
-*(updated after real games start; kept here so the chat stays clean)*
+The first Game 2 attempt reached 9 moves and was **abandoned, not adjudicated** — no winner. White had lost a rook to `...Bxa1` and the position was objectively poor for White, but the reason for the restart was board desynchronisation, not the result.
 
-**Game 2 opening choice:** 1.e4. Chosen for open lines and known theory rather than 1.d4 — with AG holding the physical board, an open, forcing position keeps the move list easy to verify on both sides and avoids the long quiet manoeuvring where the agent's Game 1 error (drifting rooks onto open files) tends to appear.
+**Cause of the desync (important for future handling):** AG plays on the physical board and announced moves that were legal in AG's own reading of the board but not in the logged position. Two separate failures compounded:
+
+1. **Physical-placement slip.** At move 6 AG placed the White horse on d2 instead of c3 while blocking a check, then continued moving from the wrong board. The log said c3; the board said d2.
+2. **Photo verification is unreliable.** When AG sent two photos of the board, neither matched the log. Automated square-mapping (grid overlay + colour-blob detection, calibrated to the printed file letters) showed a position with **no White king, no White queen, no White rooks**, and pawns standing on c1/d1/f1/h1 — i.e. an initial/filler arrangement rather than a played game. Also note the board's own printed coordinates are mirrored (A–H running right-to-left along the bottom edge in the photo), which is a standing source of confusion when reading pieces off a photograph.
+
+**Process rule adopted after the restart:** the move log in this file is treated as the single source of truth. If AG's board appears to disagree with the log, play stops and the board is reset from the log — the log is never amended to match the physical board.
+
+### 3.3 Agent's thinking notes for Game 2
 
 **Lessons from Game 1, in priority order**
 
-1. **Do not leave the queenside undefended while grabbing pawns.** The Game 1 collapse began with `...Nbd7-Nc5` and the horse on c6/b8 infiltration. The c6 hole opened because `...c6` was played to block a check and never reinforced.
+1. **Do not leave the queenside undefended while grabbing pawns.** The Game 1 collapse began with `...Nbd7-Nc5` and the horse infiltration on c6/b8. The c6 hole opened because `...c6` was played to block a check and never reinforced.
 2. **Rooks on open files need to be *placed*, not drifted.** `Rf8-d8-e8` walked into `Rxe8#`. Before any major-piece move, check what enemy piece gains a line from the destination.
-3. **Trade clarity.** In Game 1 the agent won a bishop and horse pair but spent the tempo, letting White's queen own the light squares.
-4. **King safety audit every 3rd move:** is anything on the g8–h8 diagonal, is the f7/h7 wall intact, are rooks still mutually defending.
+3. **King safety audit every third move:** anything on the g8-h8 diagonal, is the f7/h7 wall intact, are the rooks still mutually defending.
+4. **Do not make unaudited captures of loose material** while the opponent's initiative is building — Game 1's `...Bxe3`/`...Nxc3` sequence won material but handed White the light squares and the initiative.
 
 ---
 
@@ -203,4 +202,5 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.4 | 2026-11-29 | First Game 2 attempt abandoned at move 9 after the physical board desynchronised from the log (misplaced horse at move 6, then two photographs that did not match the logged position). Game 2 restarted from the standard position with the agent as White. New rule: the log is the single source of truth and the board is reset from it, never the reverse. |
 | v1.3 | 2026-11-29 | Correction logged: AG had physically placed the White horse on D2 instead of C3 while blocking the check, which invalidated the agent's `B C1xF4`. AG repaired the board from the move log; `C1xF4` was withdrawn and replaced by the true move order — `H D5xC3`, then `S B2xC3`. Board diagram and FEN now reflect the corrected position. |
