@@ -48,6 +48,8 @@ The [[academy-top-down-authoring-coverage-audit-v0.1|draft top-down audit]] maps
 
 **Completion inventory:** [[academy-level2-completion-inventory-v0.1|Existing versus pending Level 2 files]]; [[academy-level2-authorisation-action-audit-v0.1|59 Authorisation actions mapped to candidate boundaries and related approved requirement clauses]]. [[academy-level2-authorisation-role-cell-reconciliation-v0.1|Role-cell review]] records 272 source matrix cells; semantic comparison remains open. Full action/role reconciliation across the nine sources remains open; no missing-file count is established.
 
+**Batch review:** [[academy-level2-semantic-review-batch-v0.1|Eight-source Level 2 review]] adds 43 source-to-responsibility comparisons using existing approved requirements; exhaustive coverage is still open.
+
 ## Current architecture review
 
 [[academy-foundation-l2-l4-trace-index-v0.1|Nine-foundation Level 2 and Level 4 trace]] is drafted for review: 46 grouped requirements mapped to responsibility and cross-cutting evidence. Fine-grained authorisation/tenant, policy and failure-path verification remains open; it does not establish system/component completeness.
@@ -75,3 +77,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Linked Level 2 inventory and Authorisation matrix action mapping; remaining reconciliation explicit. |
 | v0.1 | 2026-11-23 | Updated progress on Authorisation action-level evidence; Level 2 completeness remains open. |
 | v0.1 | 2026-11-23 | Linked Authorisation role-cell transcription and three candidate-mapping corrections. |
+| v0.1 | 2026-11-23 | Linked eight-source substantive Level 2 review; completion remains open. |
