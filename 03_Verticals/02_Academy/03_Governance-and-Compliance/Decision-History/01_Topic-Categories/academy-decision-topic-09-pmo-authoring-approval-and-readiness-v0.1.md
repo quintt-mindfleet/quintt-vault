@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 320; indexed master decisions D-001–482. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 321; indexed master decisions D-001–483. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -380,6 +380,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-480** — Founder approved all five Level 2 boundary architecture drafts from PR #680 and directed continuation.
 - **D-481** — Founder approved the five substantive Level 2 architecture views from PR #681 and directed continuation.
 - **D-482** — Founder approved the work presented in PR #682 and directed the next batch.
+- **D-483** — Founder approved the five Level 2 boundary drafts and the controlled Authorisation view amendment from PR #684…
 
 
 <!-- DECISION-IDS:END -->

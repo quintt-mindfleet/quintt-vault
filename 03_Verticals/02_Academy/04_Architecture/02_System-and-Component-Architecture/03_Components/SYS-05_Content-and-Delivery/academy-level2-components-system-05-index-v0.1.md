@@ -40,7 +40,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Content release dependencies and withdrawal]] — approved at stated scope (D-480).
 
-**New source-derived drafts for Founder review:** [[academy-l2-progress-disclosure-and-correction-v0.1|Progress disclosure and correction]], [[academy-l2-prepared-audio-segment-and-branch-boundary-v0.1|Audio segment and branch boundary]], [[academy-l2-fde-scenario-choice-and-evidence-continuity-v0.1|FDE scenario choice and evidence continuity]].
+**Approved source-derived architecture (D-483):** [[academy-l2-progress-disclosure-and-correction-v1.0|Progress disclosure and correction]], [[academy-l2-prepared-audio-segment-and-branch-boundary-v1.0|Audio segment and branch boundary]], [[academy-l2-fde-scenario-choice-and-evidence-continuity-v1.0|FDE scenario choice and evidence continuity]].
 
 ## Foundational source groupings
 
