@@ -33,6 +33,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-reviewed-learning-session-evidence-v1.0|Reviewed learning session evidence]] — approved at stated scope (D-475).
 
+**New Level 2 draft:** [[academy-l2-assessment-evidence-rights-and-certificate-review-v0.1|Assessment evidence rights and certificate review]] — pending Founder review.
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -78,3 +80,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |
 | v0.1 | 2026-11-23 | Linked new Level 2 action-architecture draft. |
 | v0.1 | 2026-11-23 | Linked next source-derived Level 2 lifecycle draft. |
+| v0.1 | 2026-11-23 | Linked next source-derived Level 2 architecture draft. |

@@ -34,6 +34,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-programme-content-change-and-localisation-v1.0|Programme content change and localisation]] — approved at stated scope (D-474).
 
+**New Level 2 draft:** [[academy-l2-ordered-lesson-content-boundaries-v0.1|Ordered lesson content boundaries]] — pending Founder review.
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -87,3 +89,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked new draft Level 2 component architecture detail. |
 | v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |
 | v0.1 | 2026-11-23 | Linked new substantive Level 2 draft. |
+| v0.1 | 2026-11-23 | Linked next source-derived Level 2 architecture draft. |

@@ -29,7 +29,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-learner-memory-and-record-boundaries-v1.0|Learner memory and record boundaries]] — approved at stated scope (D-475).
 
-**New Level 2 draft:** [[academy-l2-tutor-style-selection-and-safeguards-v0.1|Tutor style selection and safeguards]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-tutor-style-selection-and-safeguards-v1.0|Tutor style selection and safeguards]] — approved at stated scope (D-476).
 
 ## Foundational source groupings
 

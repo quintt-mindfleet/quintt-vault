@@ -16,11 +16,18 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
 
-## Current batch — Tutor style application draft
+## Current batch — two Level 2 drafts for Founder review
 
-[[academy-l2-tutor-style-selection-and-safeguards-v0.1|Tutor style selection and safeguards]] is a new substantive Level 2 draft within SYS-06. Foundation §§4–6 specifies each of 16 style purposes and cautions; the approved Tutor Level 2 document groups them by family but does not spell out every style's application boundary. The draft adds that detail without substituting for the source, changing curriculum, assuming an implemented Tutor or converting the selected minimal test approach into a comprehensive suite.
+- [[academy-l2-ordered-lesson-content-boundaries-v0.1|Ordered lesson content boundaries]] — SYS-05: guided order, proposed authoring categories and step vocabulary, governed publication and lab limits, derived from Blueprint §§3–6, 8–9, 11–13.
+- [[academy-l2-assessment-evidence-rights-and-certificate-review-v0.1|Assessment evidence rights and certificate review]] — SYS-07: submitted-work copy, minimum-disclosure certificate verification and post-issuance human review, derived from Assessment §§8–9 and Authorization §§4.4–4.5.
 
-The prior three lifecycle documents are approved at stated scope (D-475). **One** new document is proposed in this batch; it is not a final missing-file count. Role-cell semantic equivalence and full nine-foundation coverage remain open.
+Both are drafts that extend existing approved systems; they do not replace programmes, source role cells or open decisions. The Tutor style document is approved at stated scope (D-476). **Two** is the current batch count, not the total remaining Level 2 work; exhaustive nine-foundation coverage and authorisation role-cell equivalence are still open.
+
+## Tutor style application approved (D-476)
+
+[[academy-l2-tutor-style-selection-and-safeguards-v1.0|Tutor style selection and safeguards]] is an approved Level 2 architecture within SYS-06 (D-476). Foundation §§4–6 specifies each of 16 style purposes and cautions; the approved Tutor Level 2 document groups them by family but does not spell out every style's application boundary. The approved document adds that detail without substituting for the source, changing curriculum, assuming an implemented Tutor or converting the selected minimal test approach into a comprehensive suite.
+
+The prior three lifecycle documents are approved at stated scope (D-475). The Founder approved this document at stated scope (D-476); it is not a final missing-file count. Role-cell semantic equivalence and full nine-foundation coverage remain open.
 
 ## Three Level 2 lifecycle documents approved (D-475)
 
@@ -64,7 +71,7 @@ Nine additional approved Level 2 documents cover identity/address lifecycle, sco
 | Named systems | **11 of 11** each have an approved logical system architecture in their matching system folder. |
 | Named components | **26 of 26** have a responsibility row in the corresponding system architecture and are also in the integrated map. The component routes link directly to those actual definitions. |
 | Missing files in this named 12-file cohort | **0.** This does not establish that the cohort fully covers every foundational requirement. |
-| Individual component-architecture files | **22 separate, grouped approved files and 1 new draft** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
+| Individual component-architecture files | **23 separate, grouped approved files and 2 further drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
 | Additional Level 2 files needed beyond the named cohort | **Not yet determinable** until remaining foundation-to-Level-2 reconciliation identifies a concrete uncovered responsibility or conflict. Do not create speculative files or treat the existing approval as exhaustive completeness. |
 | Grouped component specifications | **11 approved files** exist in the specifications folder. They are Level 3 supporting specifications, not eleven missing Level 2 architecture files; some cover components from multiple systems. |
 
@@ -107,7 +114,7 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 | [[academy-assessment-and-certification-architecture-v1.2|Assessment and certification]] | [[academy-foundation-l2-l4-trace-assessment-v0.1|Grouped trace]]; [[academy-level2-semantic-review-assessment-v0.1|selected substantive review]] | Verify evidence, assigned human decisions, FQP, conflicts, feedback, challenges and certificate control. |
 | [[academy-tutor-architecture-v1.2|Tutor]] | [[academy-foundation-l2-l4-trace-tutor-v0.1|Grouped trace]]; [[academy-level2-semantic-review-tutor-v0.1|selected substantive review]] | Verify seven behaviour families/16 styles, permitted retrieval, learner control, evidence boundaries and evaluation ownership. |
 
-**Missing Level 2 source files:** number **not yet established**. Twenty-two source-derived Level 2 documents are approved at their stated scope (D-473–D-475); any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
+**Missing Level 2 source files:** number **not yet established**. Twenty-three source-derived Level 2 documents are approved at their stated scope (D-473–D-476); any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
 
 **Level 4:** cross-cutting sources are referenced by the grouped traces, but detailed Level 4 organisation and coverage remain separate. Founder approval of the twelve communications files is recorded in D-471; controlled version promotion is still pending and does not count as a Level 2 architecture gap. AG amendment and #648 remain separately pending, not presumed prerequisites.
 
@@ -129,3 +136,4 @@ Previously locked sources were not rewritten. Eleven newly approved Level 2 draf
 | v0.1 | 2026-11-23 | Added three action-level Level 2 architecture drafts; retained exact source role cells and open semantic verification. |
 | v0.1 | 2026-11-23 | Recorded D-474 approval of eight Level 2 documents and three new lifecycle drafts. |
 | v0.1 | 2026-11-23 | Recorded D-475 and new Tutor style application architecture draft. |
+| v0.1 | 2026-11-23 | Recorded D-476 approval and two additional source-derived Level 2 drafts. |
