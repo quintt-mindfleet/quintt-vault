@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # SYS-06 — Component navigation
 
-[[academy-system-and-component-architecture-v1.1|Approved Level 2 register §6]] names the responsibilities below. [[academy-level2-system-06-index-v0.1|System navigation]] provides the source map and downstream system design. Grouped component specifications are **Level 3 links**, not separate component-architecture files or newly authorised designs.
+[[academy-system-and-component-architecture-v1.1|Approved Level 2 register §6]] names the responsibilities below. [[academy-level2-system-06-index-v0.1|System navigation]] provides the source map and approved logical system architecture. Grouped component specifications are **Level 3 links**, not separate component-architecture files or newly authorised designs.
 
 | Component | Logical responsibility | Existing grouped specification (approved at stated scope) |
 |---|---|---|
@@ -56,3 +56,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
+| v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |

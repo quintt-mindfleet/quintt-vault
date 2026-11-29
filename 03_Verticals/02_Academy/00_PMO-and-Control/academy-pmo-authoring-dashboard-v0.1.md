@@ -44,7 +44,7 @@ The [[academy-top-down-authoring-coverage-audit-v0.1|draft top-down audit]] maps
 
 ## Level 2 organisation
 
-[[academy-level2-navigation-index-v0.1|Level 2 navigation]] provides seven architecture views and links to all nine foundation sources, 11 existing systems, 26 existing components and their existing Level 3 files. No source documents were redrafted or relocated; navigation is draft and is not a completeness finding.
+[[academy-level2-navigation-index-v0.1|Level 2 navigation]] provides seven architecture views and links to all nine foundation sources, 11 existing systems, 26 existing components and their existing Level 3 files. The 11 logical system architecture files have subsequently been moved byte-for-byte into their Level 2 system folders; no source was redrafted. Navigation is draft and is not a completeness finding.
 
 **Completion inventory:** [[academy-level2-completion-inventory-v0.1|Existing versus pending Level 2 files]]; [[academy-level2-authorisation-action-audit-v0.1|59 Authorisation actions mapped to candidate boundaries and related approved requirement clauses]]. [[academy-level2-authorisation-role-cell-reconciliation-v0.1|Role-cell review]] records 272 source matrix cells; semantic comparison remains open. Full action/role reconciliation across the nine sources remains open; no missing-file count is established.
 
@@ -78,3 +78,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Updated progress on Authorisation action-level evidence; Level 2 completeness remains open. |
 | v0.1 | 2026-11-23 | Linked Authorisation role-cell transcription and three candidate-mapping corrections. |
 | v0.1 | 2026-11-23 | Linked eight-source substantive Level 2 review; completion remains open. |
+| v0.1 | 2026-11-23 | Recorded relocation of 11 logical system architectures into Level 2. |

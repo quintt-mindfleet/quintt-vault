@@ -22,7 +22,7 @@ This is a navigation page, not a fourth dashboard. The three primary PMO views a
 
 [[academy-infrastructure-design-batch-v1.0|Infrastructure design requirements]] and [[academy-experience-interaction-batch-v1.0|product interaction specifications]] are approved at stated scope; [[academy-design-supersession-metadata-correction-proposal-v1.0|the earlier lineage correction]] has been applied (D-469).
 
-The Founder approved [[academy-communications-specification-batch-v0.1|communications functional specifications]] at stated scope (D-471); their controlled version promotion remains pending. The [architecture navigation](../04_Architecture/START-HERE.md) follows the Founder-directed top-down structure.
+The Founder approved [[academy-communications-specification-batch-v0.1|communications functional specifications]] at stated scope (D-471); their controlled version promotion remains pending. The [architecture navigation](../04_Architecture/START-HERE.md) follows the Founder-directed top-down structure; [[academy-level2-system-architecture-relocation-manifest-v0.1|the Level 2 relocation manifest]] records the logical system files.
 
 A development execution register will be prepared later from sufficiently complete requirements; development and release need separate authority. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records supporting file moves. The [[academy-pmo-master-index-v0.1|existing master index]] remains authoritative for decisions. Existing trackers remain transitional source records; their older summaries can be stale. Return to [Academy Start Here](../START-HERE.md).
 
@@ -31,3 +31,4 @@ A development execution register will be prepared later from sufficiently comple
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Simplified navigation after approved reorganisation (D-465); earlier page preserved as [[academy-pmo-start-here-before-reorganisation-v0.1|historical snapshot]]. |
+| v0.1 | 2026-11-23 | Linked the Level 2 system architecture relocation manifest. |

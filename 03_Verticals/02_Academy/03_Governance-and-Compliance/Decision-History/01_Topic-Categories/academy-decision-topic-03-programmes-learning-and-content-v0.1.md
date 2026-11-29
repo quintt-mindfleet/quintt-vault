@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 196; indexed master decisions D-001–471. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 197; indexed master decisions D-001–472. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -256,6 +256,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-449** — Founder approved the selected audio source-manifest batch presented in PR #638 and directed further authoring.
 - **D-453** — Founder approved the selected FDE scenario-source comparison batch presented in PR #642 and directed further…
 - **D-455** — Founder approved the selected Lumi teaching-style evaluation authoring batch presented in PR #644 and directed…
+- **D-472** — Founder reiterated that existing Level 1 and Level 2 architecture documents must be completed and organised in…
 
 
 <!-- DECISION-IDS:END -->
