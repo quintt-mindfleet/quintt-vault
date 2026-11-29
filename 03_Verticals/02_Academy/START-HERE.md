@@ -27,7 +27,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review A11 fresh journeys | [[academy-a11-fresh-baseline-journey-and-boundary-review-v0.1|Journey and boundary review]] | Eight selected journeys checked against current contracts; draft, further source trace remains. |
+| Review AG/FDE assessment source trace | [[academy-ag-fde-formal-assessment-current-source-trace-v0.1|AG/FDE formal assessment trace]] | Draft selected programme-to-specification trace; details and independent checks remain open. |
+| Review A11 fresh journeys | [[academy-a11-fresh-baseline-journey-and-boundary-review-v1.0|Journey and boundary review]] | Eight selected journeys approved (D-438); further source trace remains. |
 | Close A11 architecture authoring | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Concrete closure work and 26-component requirement inventory; architecture is not yet fully closed. |
 | Review recent contract authoring | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | Approved additions are applied to three logical designs; candidate checks remain unexecuted. |
 | Review the overall architecture | [[academy-a11-integrated-logical-architecture-review-v0.1|A11 integrated review]], then [[academy-system-and-component-architecture-v1.1|A11 map]] | Review of the 11 systems and 26 responsibilities. **A11 initial logical map is approved** with conditions; detailed authoring and readiness remain open. |
@@ -69,7 +70,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
-| `00_PMO-and-Control` | 53 |
+| `00_PMO-and-Control` | 54 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 3 |
 | `03_Governance-and-Compliance` | 1 |
