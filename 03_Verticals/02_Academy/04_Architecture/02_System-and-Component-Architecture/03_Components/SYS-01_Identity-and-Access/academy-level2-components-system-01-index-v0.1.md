@@ -29,6 +29,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 - [[academy-l2-identity-and-address-lifecycle-v1.0|Identity and address lifecycle]] — approved at stated scope (D-473)
 - [[academy-l2-scoped-authorisation-boundaries-v1.0|Scoped authorisation and protected actions]] — approved at stated scope (D-473)
 
+**Authorisation action-architecture draft:** [[academy-l2-platform-administration-and-sensitive-access-v0.1|Platform administration and sensitive access]] — pending Founder review.
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -61,3 +63,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new source-derived component architecture drafts. |
+| v0.1 | 2026-11-23 | Linked new Level 2 action-architecture draft. |

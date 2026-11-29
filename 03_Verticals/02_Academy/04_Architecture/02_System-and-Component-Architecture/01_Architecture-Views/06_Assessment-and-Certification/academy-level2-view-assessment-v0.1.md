@@ -20,6 +20,8 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Next batch, draft for review:** [[academy-l2-governed-learner-journey-v0.1]].
 
+**Action-level architecture drafts:** [[academy-l2-teaching-assessment-and-entitlement-authorisation-v0.1]]. The source role cells remain authoritative.
+
 ## Foundational inputs and draft traces
 
 - [[academy-assessment-and-certification-architecture-v1.2|Assessment source]] → [[academy-foundation-l2-l4-trace-assessment-v0.1|Level 2/4 trace and open findings]]
@@ -58,3 +60,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Added direct links to relocated approved system architecture files. |
 | v0.1 | 2026-11-23 | Linked additional source-derived Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Linked next batch of source-derived Level 2 drafts. |
+| v0.1 | 2026-11-23 | Linked action-level authorisation architecture drafts. |

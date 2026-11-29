@@ -16,7 +16,15 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
 
-## Next authoring batch — five drafts for Founder review
+## Authorisation action-architecture batch — three drafts
+
+- [[academy-l2-platform-administration-and-sensitive-access-v0.1|Platform administration and sensitive access]] — source §§4.1–4.2; SYS-01 and related boundaries.
+- [[academy-l2-organisation-authority-and-reporting-v0.1|Organisation authority and reporting]] — §§4.3–4.4; SYS-03 and related boundaries.
+- [[academy-l2-teaching-assessment-and-entitlement-authorisation-v0.1|Teaching, assessment and entitlement authorisation]] — §§4.5–4.6; SYS-07 and related boundaries.
+
+These three actual architecture drafts add action-level logical enforcement, based on the 59 source actions. The approved source matrix remains the single authority for exact role cells, and the proposed ownership/handoffs need Founder review. The five preceding drafts remain pending approval. Mapping actions does not prove semantic equivalence for every role cell across downstream specifications, execution of tests or full reconciliation of all nine foundations.
+
+## Previous authoring batch — five drafts for Founder review
 
 - [[academy-l2-support-disclosure-and-human-review-v0.1|Support, disclosure and human review]] — SYS-08.
 - [[academy-l2-payment-status-and-learner-communications-v0.1|Payment status and learner communications]] — SYS-10.
@@ -42,7 +50,7 @@ Nine additional approved Level 2 documents cover identity/address lifecycle, sco
 | Named systems | **11 of 11** each have an approved logical system architecture in their matching system folder. |
 | Named components | **26 of 26** have a responsibility row in the corresponding system architecture and are also in the integrated map. The component routes link directly to those actual definitions. |
 | Missing files in this named 12-file cohort | **0.** This does not establish that the cohort fully covers every foundational requirement. |
-| Individual component-architecture files | **11 separate, grouped approved files and 5 further grouped drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
+| Individual component-architecture files | **11 separate, grouped approved files and 8 further grouped drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
 | Additional Level 2 files needed beyond the named cohort | **Not yet determinable** until remaining foundation-to-Level-2 reconciliation identifies a concrete uncovered responsibility or conflict. Do not create speculative files or treat the existing approval as exhaustive completeness. |
 | Grouped component specifications | **11 approved files** exist in the specifications folder. They are Level 3 supporting specifications, not eleven missing Level 2 architecture files; some cover components from multiple systems. |
 
@@ -104,3 +112,4 @@ Previously locked sources were not rewritten. Eleven newly approved Level 2 draf
 | v0.1 | 2026-11-23 | Added first two substantive Level 2 drafts and retained open nine-foundation completeness assessment. |
 | v0.1 | 2026-11-23 | Recorded nine further source-derived Level 2 architecture drafts; verification and approval remain open. |
 | v0.1 | 2026-11-23 | Recorded D-473 approval of eleven documents and next five Level 2 drafts. |
+| v0.1 | 2026-11-23 | Added three action-level Level 2 architecture drafts; retained exact source role cells and open semantic verification. |
