@@ -30,6 +30,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-ag-completion-and-fde-study-gates-v1.0|AG completion and FDE study gates]] — approved at stated scope (D-479).
 
+**New Level 2 draft(s) for Founder review:** [[academy-l2-complimentary-access-and-administrative-override-v0.1|Complimentary access and override]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -59,3 +61,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked shared cross-system architecture draft. |
 | v0.1 | 2026-11-23 | Linked new substantive Level 2 draft. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle draft. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 draft(s) for review. |

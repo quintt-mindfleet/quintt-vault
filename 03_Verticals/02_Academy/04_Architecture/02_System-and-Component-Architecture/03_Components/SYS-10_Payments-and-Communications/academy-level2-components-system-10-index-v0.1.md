@@ -25,7 +25,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-payment-status-and-learner-communications-v1.0|Payment status and learner communications]] — approved at stated scope (D-474).
 
-**New source-derived drafts for Founder review:** [[academy-l2-learning-reminder-eligibility-and-stop-v0.1|Optional learning reminders]].
+**Approved source-derived architecture (D-483):** [[academy-l2-learning-reminder-eligibility-and-stop-v1.0|Optional learning reminders]].
 
 ## Foundational source groupings
 

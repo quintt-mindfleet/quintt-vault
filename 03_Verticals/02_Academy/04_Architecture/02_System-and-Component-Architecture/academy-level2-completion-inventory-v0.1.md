@@ -16,28 +16,38 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
 
-## Current batch — five Level 2 boundary drafts and one controlled amendment
+## Current batch — five Level 2 boundary drafts for Founder review
 
-1. [[academy-l2-progress-disclosure-and-correction-v0.1|Progress disclosure, correction and credit handoff]] — SYS-05/03/04: connects verified buyer weighting information, evidence-backed correction and programme credit.
-2. [[academy-l2-pris-disclosure-and-lesson-audit-v0.1|Pris disclosure advice and lesson-scoped Ethics audit]] — SYS-08/01/05/06: distinguishes metadata, authorised lesson audit, advice and independent publication decision.
-3. [[academy-l2-learning-reminder-eligibility-and-stop-v0.1|Optional learning reminder eligibility and stop boundary]] — SYS-10/01/04/06: preparation, recheck, delivery and stop conditions without choosing a schedule.
-4. [[academy-l2-prepared-audio-segment-and-branch-boundary-v0.1|Prepared audio segment and branch boundary]] — SYS-05: relates approved script heading, applicable branch/cue rules, audio revision and authorised delivery without inferring behaviour from filenames.
-5. [[academy-l2-fde-scenario-choice-and-evidence-continuity-v0.1|FDE scenario choice and evidence continuity]] — SYS-05/06/07: approved choice, learner context and protected evidence across controlled changes.
-6. [[academy-level2-authorisation-view-review-scope-amendment-v0.1|Authorisation view review-scope amendment proposal]] — controlled correction of potentially overbroad wording about who may review evidence. The locked view remains in force; source role cells remain authoritative.
+1. [[academy-l2-organisation-owner-transfer-and-closure-v0.1|Organisation owner transfer and closure]] — distinct transfer, unavailable-owner and conditional closure handoffs.
+2. [[academy-l2-complimentary-access-and-administrative-override-v0.1|Complimentary entitlement and administrative override]] — separate source actions, controlled validity, rechecks and expiry.
+3. [[academy-l2-organisation-report-generation-and-export-v0.1|Organisation reporting and export handoff]] — distinct view/export, field and scope controls, and changed delegation.
+4. [[academy-l2-fde-project-evidence-intake-and-review-v0.1|FDE project evidence intake and human review]] — ZIP/walkthrough, run/test evidence, asynchronous review and independent human decision.
+5. [[academy-l2-orbi-support-allowance-and-human-route-v0.1|Orbi support allowance and human route]] — routine support, undecided free allowance, human handoff and affected-only failures.
 
-These six source-linked draft items include **five additional component boundary architectures and one proposed amendment to an existing locked view**; no new system or component is introduced. They are for Founder review, not approval or proof of implementation. Each explains the existing Level 2 coverage and the specific gap or ambiguity addressed. The two recently approved views remain locked (D-482). Full nine-foundation coverage and semantic role-cell reconciliation remain open.
+These are five **draft** source-linked logical boundaries for review, not five new systems or an implementation. Each identifies the existing approved Level 2 coverage and the specific handoff developed further. The previous five component documents and controlled Authorisation view wording amendment are approved at stated scope (D-483); the previous locked view and all original drafts are preserved. Full nine-foundation coverage, role-cell semantic equivalence, open policies and candidate tests remain outstanding.
+
+## Five Level 2 boundary documents and one controlled amendment approved (D-483)
+
+1. [[academy-l2-progress-disclosure-and-correction-v1.0|Progress disclosure, correction and credit handoff]] — SYS-05/03/04: connects verified buyer weighting information, evidence-backed correction and programme credit.
+2. [[academy-l2-pris-disclosure-and-lesson-audit-v1.0|Pris disclosure advice and lesson-scoped Ethics audit]] — SYS-08/01/05/06: distinguishes metadata, authorised lesson audit, advice and independent publication decision.
+3. [[academy-l2-learning-reminder-eligibility-and-stop-v1.0|Optional learning reminder eligibility and stop boundary]] — SYS-10/01/04/06: preparation, recheck, delivery and stop conditions without choosing a schedule.
+4. [[academy-l2-prepared-audio-segment-and-branch-boundary-v1.0|Prepared audio segment and branch boundary]] — SYS-05: relates approved script heading, applicable branch/cue rules, audio revision and authorised delivery without inferring behaviour from filenames.
+5. [[academy-l2-fde-scenario-choice-and-evidence-continuity-v1.0|FDE scenario choice and evidence continuity]] — SYS-05/06/07: approved choice, learner context and protected evidence across controlled changes.
+6. [[academy-level2-authorisation-view-review-scope-amendment-v1.0|Authorisation view review-scope amendment]] — controlled correction of potentially overbroad wording about who may review evidence. The original view is preserved; the approved v1.1 successor applies the correction and source role cells remain authoritative.
+
+Founder approved these six source-linked items at stated scope (D-483): **five additional component boundary architectures and one controlled amendment to an existing locked view**; no new system or component is introduced. Approval is not proof of implementation. Each explains the existing Level 2 coverage and the specific gap or ambiguity addressed. The two recently approved views remain locked (D-482). Full nine-foundation coverage and semantic role-cell reconciliation remain open.
 
 ## Five substantive Level 2 architecture views approved (D-481)
 
 Five existing Level 2 view files were expanded from navigation into substantive architecture and approved at stated scope (D-481), each setting out system/component responsibilities, governed handoffs, failure boundaries and unresolved decisions while linking the shared approved sources:
 
 1. [[academy-level2-view-operating-v1.0|Operating]] — governed learner and operating transitions.
-2. [[academy-level2-view-authorisation-v1.0|Authorisation]] — identity, source role/action decisions and enforcement.
+2. [[academy-level2-view-authorisation-v1.1|Authorisation]] — identity, source role/action decisions and enforcement.
 3. [[academy-level2-view-persona-v1.0|Persona Foundation]] — identity, charter, task, tool, model, denial and pause boundaries.
 4. [[academy-level2-view-learning-v1.0|Learning Experience]] — onboarding, lesson, practice, milestone, human assessment and continuity.
 5. [[academy-level2-view-programme-v1.0|Programme and Content]] — source, admission, delivery, media, correction and release.
 
-These are five **approved existing views**, not five new systems or copies of source files. The remaining [[academy-level2-view-assessment-v1.0|Assessment]] and [[academy-level2-view-tutor-v1.0|Tutor]] views were approved at stated scope (D-482). All seven views are now substantive and approved at stated scope; a six-item draft review batch is described above, and further genuine gaps remain to be established. The previously reviewed five component documents are approved at stated scope (D-480). Full clause-level nine-foundation coverage and authorisation role-cell semantic equivalence are still open; view authoring does not prove implementation or test execution.
+These are five **approved existing views**, not five new systems or copies of source files. The remaining [[academy-level2-view-assessment-v1.0|Assessment]] and [[academy-level2-view-tutor-v1.0|Tutor]] views were approved at stated scope (D-482). All seven views are now substantive and approved at stated scope; the six-item approved batch is described above, and further genuine gaps remain to be established. The previously reviewed five component documents are approved at stated scope (D-480). Full clause-level nine-foundation coverage and authorisation role-cell semantic equivalence are still open; view authoring does not prove implementation or test execution.
 
 ## Next-batch gap investigation — preliminary, not a batch
 
@@ -135,7 +145,7 @@ Nine additional approved Level 2 documents cover identity/address lifecycle, sco
 | Named systems | **11 of 11** each have an approved logical system architecture in their matching system folder. |
 | Named components | **26 of 26** have a responsibility row in the corresponding system architecture and are also in the integrated map. The component routes link directly to those actual definitions. |
 | Missing files in this named 12-file cohort | **0.** This does not establish that the cohort fully covers every foundational requirement. |
-| Individual component-architecture files | **37 separate, grouped approved files and five new component boundary drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
+| Individual component-architecture files | **42 separate, grouped approved component architecture files and five new drafts** supplement component responsibilities documented in the approved integrated and system architecture files. They are grouped documents, not one file for each component. A one-file-per-component requirement has not been approved. |
 | Additional Level 2 files needed beyond the named cohort | **Not yet determinable** until remaining foundation-to-Level-2 reconciliation identifies a concrete uncovered responsibility or conflict. Do not create speculative files or treat the existing approval as exhaustive completeness. |
 | Grouped component specifications | **11 approved files** exist in the specifications folder. They are Level 3 supporting specifications, not eleven missing Level 2 architecture files; some cover components from multiple systems. |
 
@@ -178,11 +188,11 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 | [[academy-assessment-and-certification-architecture-v1.2|Assessment and certification]] | [[academy-foundation-l2-l4-trace-assessment-v0.1|Grouped trace]]; [[academy-level2-semantic-review-assessment-v0.1|selected substantive review]] | Verify evidence, assigned human decisions, FQP, conflicts, feedback, challenges and certificate control. |
 | [[academy-tutor-architecture-v1.2|Tutor]] | [[academy-foundation-l2-l4-trace-tutor-v0.1|Grouped trace]]; [[academy-level2-semantic-review-tutor-v0.1|selected substantive review]] | Verify seven behaviour families/16 styles, permitted retrieval, learner control, evidence boundaries and evaluation ownership. |
 
-**Missing Level 2 source files:** number **not yet established**. Thirty-seven source-derived Level 2 documents are approved at their stated scope (D-473–D-480); five additional boundary drafts and one proposed view amendment await Founder review; any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
+**Missing Level 2 source files:** number **not yet established**. Forty-two source-derived component Level 2 documents are approved at their stated scope (D-473–D-480, D-483), and five new component drafts await Founder review; the Authorisation view correction is also approved under D-483; any further missing or amended file count remains unverified. Sharing a responsibility or omission of an action name alone does not establish a need for another file. A material conflict or amendment of a locked source requires a controlled decision. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
 
 **Level 4:** cross-cutting sources are referenced by the grouped traces, but detailed Level 4 organisation and coverage remain separate. Founder approval of the twelve communications files is recorded in D-471; controlled version promotion is still pending and does not count as a Level 2 architecture gap. AG amendment and #648 remain separately pending, not presumed prerequisites.
 
-Previously locked sources were not rewritten. Eleven newly approved Level 2 drafts were promoted under D-473. Eleven logical system architectures were later moved byte-for-byte as recorded in [[academy-level2-system-architecture-relocation-manifest-v0.1|the relocation manifest]]. No test, database or build was performed. The 59-row matrix is action-name mapping, not a completed role-cell semantic review; the eight other source reviews have selected substantive comparisons, but remain grouped rather than exhaustive clause-level reviews.
+Previously locked sources were preserved; the approved Authorisation view amendment was applied in a controlled successor (D-483). Eleven newly approved Level 2 drafts were promoted under D-473. Eleven logical system architectures were later moved byte-for-byte as recorded in [[academy-level2-system-architecture-relocation-manifest-v0.1|the relocation manifest]]. No test, database or build was performed. The 59-row matrix is action-name mapping, not a completed role-cell semantic review; the eight other source reviews have selected substantive comparisons, but remain grouped rather than exhaustive clause-level reviews.
 
 ## Changelog
 
@@ -209,3 +219,4 @@ Previously locked sources were not rewritten. Eleven newly approved Level 2 draf
 | v0.1 | 2026-11-23 | Recorded Founder approval of Assessment and Tutor views at stated scope (D-482); further Level 2 coverage remains open. |
 | v0.1 | 2026-11-23 | Recorded preliminary comparisons of five potential gap topics against existing Level 2 detail; further reconciliation remains open. |
 | v0.1 | 2026-11-23 | Added five source-derived boundary drafts and one proposed controlled view amendment for Founder review. |
+| v0.1 | 2026-11-23 | Recorded D-483 approval and five source-derived Level 2 boundary drafts for review. |

@@ -500,6 +500,7 @@ tags: [academy, pmo, decisions, living]
 | D-480 | Decision | Founder approved all five Level 2 boundary architecture drafts from PR #680 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; open decisions, source coverage and unexecuted checks remain separate from development or release authority. |
 | D-481 | Decision | Founder approved the five substantive Level 2 architecture views from PR #681 and directed continuation. | The five views are locked v1.0 at stated scope with prior drafts preserved; further Level 2 coverage, open decisions and unexecuted checks remain. The minimum-five authoring batch direction and separate development and release authority remain in force. |
 | D-482 | Decision | Founder approved the work presented in PR #682 and directed the next batch. | The substantive Assessment and Tutor Level 2 views are locked v1.0 at stated scope; original drafts are preserved. The next authoring batch must contain at least five genuine source-derived items, not invented files; coverage, open decisions and unexecuted checks remain separate from development or release authority. |
+| D-483 | Decision | Founder approved the five Level 2 boundary drafts and the controlled Authorisation view amendment from PR #684 and directed continuation. | The five component documents are locked at stated scope; the prior Authorisation view is preserved and the approved wording is applied in a v1.1 successor. Original drafts are preserved; further foundation coverage, role-cell reconciliation, open decisions and unexecuted checks remain. Separate development and release authority is required. |
 
 ## Changelog
 
@@ -564,3 +565,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 boundary documents at stated scope (D-480). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 architecture views at stated scope (D-481). |
 | v0.1 | 2026-11-23 | Recorded approval of Assessment and Tutor views at stated scope (D-482). |
+| v0.1 | 2026-11-23 | Recorded approval of five Level 2 documents and controlled view amendment (D-483). |

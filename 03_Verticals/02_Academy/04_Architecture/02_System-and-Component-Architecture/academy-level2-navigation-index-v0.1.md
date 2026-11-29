@@ -38,18 +38,20 @@ This is an index of source documents and approved views, not a new approved arch
 
 **Latest approval (D-479):** [[academy-level2-completion-inventory-v0.1|Five Level 2 lifecycle documents]] are approved at stated scope.
 
-**Views (D-482):** [[academy-level2-completion-inventory-v0.1|All seven substantive Level 2 views]] are approved at stated scope. A six-item architecture and amendment batch is now drafted for review; further gaps remain under investigation.
+**Views (D-482):** [[academy-level2-completion-inventory-v0.1|All seven substantive Level 2 views]] are approved at stated scope. The six-item architecture and amendment batch is approved at stated scope (D-483); further gaps remain under investigation.
 
 **Latest approval (D-480):** [[academy-level2-completion-inventory-v0.1|Five Level 2 boundary documents]] are approved at stated scope.
 
-**Current review batch:** [[academy-level2-completion-inventory-v0.1|Five boundary drafts and one proposed controlled view amendment]] address identified handoff gaps and an ambiguity; no source is amended by the drafts.
+**Latest approval (D-483):** [[academy-level2-completion-inventory-v0.1|Five boundary documents and one controlled view amendment]] are approved at stated scope; the prior view is preserved.
+
+**Current batch:** [[academy-level2-completion-inventory-v0.1|Five new Level 2 boundary drafts]] await Founder review.
 
 ## Seven architecture views
 
 | View | Existing foundational sources | Navigation |
 |---|---|---|
 | Operating | [[academy-operating-architecture-v1.1|Operating]] | [[academy-level2-view-operating-v1.0|view]] |
-| Authorisation | [[academy-authorization-architecture-v1.2|Authorization]] | [[academy-level2-view-authorisation-v1.0|view]] |
+| Authorisation | [[academy-authorization-architecture-v1.2|Authorization]] | [[academy-level2-view-authorisation-v1.1|view]] |
 | Persona Foundation | [[academy-persona-foundation-architecture-v1.0|Persona]] | [[academy-level2-view-persona-v1.0|view]] |
 | Learning Experience | [[academy-learning-experience-architecture-v1.2|Learning]], [[academy-lesson-experience-and-content-blueprint-v1.1|Blueprint]] | [[academy-level2-view-learning-v1.0|view]] |
 | Programme and Content | [[academy-programme-and-content-architecture-v1.3|Programme]], [[academy-lesson-experience-and-content-blueprint-v1.1|Blueprint]], [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus]] | [[academy-level2-view-programme-v1.0|view]] |
@@ -78,7 +80,7 @@ This is an index of source documents and approved views, not a new approved arch
 
 ## What is and is not complete
 
-The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing logical system architecture files have been moved byte-for-byte to the Level 2 system folders; grouped component specs remain in their existing Level 3 location. No locked source was redrafted; thirty-seven Level 2 details are approved at stated scope (D-473–D-480). The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
+The navigation covers all nine foundational documents, 11 recorded systems and 26 recorded components. The primary Level 2 source is [[academy-system-and-component-architecture-v1.1|the Founder-approved integrated map]], not these draft indexes. Existing logical system architecture files have been moved byte-for-byte to the Level 2 system folders; grouped component specs remain in their existing Level 3 location. Earlier locked sources are preserved; the approved Authorisation view correction was applied in a controlled successor (D-483). Forty-two component Level 2 details are approved at stated scope (D-473–D-480, D-483). The 46 source requirement groupings and cross-cutting references are from [[academy-foundation-l2-l4-trace-index-v0.1|the existing draft Level 1/2/4 trace]].
 
 **Not proven complete:** the earlier trace is not clause-by-clause and does not establish whether the existing 11/26 are sufficient. In particular, authorisation/tenant action-level mapping, privileged controls, consent and retention, persona lifecycle, publishing, notices and recovery need further validation. Source-derived gaps are being drafted within the existing system/component boundaries under the Founder’s direction. Material conflicts and changes to locked sources require controlled Founder decisions.
 
@@ -107,3 +109,4 @@ No Level 4 reorganisation, source-content edit, database, application, environme
 | v0.1 | 2026-11-23 | Recorded D-481 view approvals and progress on the two remaining views; the next minimum-five batch remains incomplete. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of Assessment and Tutor views at stated scope (D-482); further Level 2 coverage remains open. |
 | v0.1 | 2026-11-23 | Linked six source-derived architecture and amendment drafts for review. |
+| v0.1 | 2026-11-23 | Recorded D-483 and linked five new Level 2 boundary drafts. |

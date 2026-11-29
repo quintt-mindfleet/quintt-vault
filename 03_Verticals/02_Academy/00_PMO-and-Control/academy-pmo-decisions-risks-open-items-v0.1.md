@@ -18,7 +18,7 @@ tags: [academy, pmo, primary-view, living]
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-482; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-483; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
@@ -64,9 +64,11 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Level 2 approval (D-480):** [[academy-level2-completion-inventory-v0.1|Five Level 2 boundary documents]] are approved at stated scope. Full foundation coverage and role-cell semantic verification remain open.
 
-**Level 2 views (D-482):** All seven substantive views are approved at stated scope. A six-item draft review batch is now recorded; further genuine gaps and full foundation coverage remain open. [[academy-level2-completion-inventory-v0.1|See the batch and outstanding coverage]].
+**Level 2 views (D-482):** All seven substantive views are approved at stated scope. The six-item architecture and amendment batch is approved at stated scope (D-483); further genuine gaps and full foundation coverage remain open. [[academy-level2-completion-inventory-v0.1|See the batch and outstanding coverage]].
 
-**Current Level 2 review batch:** [[academy-level2-completion-inventory-v0.1|Five source-derived component boundaries and one controlled view amendment proposal]] are drafts for Founder review. Full nine-foundation coverage and role-cell semantic equivalence remain open; the locked Authorisation view has not been amended.
+**Level 2 approval (D-483):** [[academy-level2-completion-inventory-v0.1|Five source-derived component boundaries and the controlled view amendment]] are approved at stated scope; the prior view is preserved. Full nine-foundation coverage and role-cell semantic equivalence remain open.
+
+**Current Level 2 review batch:** [[academy-level2-completion-inventory-v0.1|Five source-derived boundary drafts]] await Founder review. The preceding batch and view correction are approved under D-483; full coverage and role-cell reconciliation remain open.
 
 ## Changelog
 
@@ -102,3 +104,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Recorded D-481 view approvals and progress on the two remaining views; the next minimum-five batch remains incomplete. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of Assessment and Tutor views at stated scope (D-482); further Level 2 coverage remains open. |
 | v0.1 | 2026-11-23 | Linked five boundary drafts and a controlled amendment proposal for review. |
+| v0.1 | 2026-11-23 | Recorded D-483 approval and linked five further Level 2 boundary drafts. |
