@@ -18,7 +18,7 @@ tags: [academy, pmo, primary-view, living]
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-479; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-480; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
@@ -62,7 +62,9 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Level 2 approval (D-479):** [[academy-level2-completion-inventory-v0.1|Five Level 2 lifecycle documents]] are approved at stated scope; full foundation coverage and role-cell semantic verification remain open.
 
-**Current Level 2 batch (D-479):** Five prior lifecycle documents are approved at stated scope; [[academy-level2-completion-inventory-v0.1|five new Level 2 boundary drafts]] await review. Full foundation coverage and role-cell semantic verification remain open.
+**Level 2 approval (D-480):** [[academy-level2-completion-inventory-v0.1|Five Level 2 boundary documents]] are approved at stated scope. Full foundation coverage and role-cell semantic verification remain open.
+
+**Current Level 2 batch (D-480):** Five existing Level 2 views now contain substantive draft architecture for Founder review; Assessment and Tutor views remain navigation-oriented. [[academy-level2-completion-inventory-v0.1|See the batch and outstanding coverage]].
 
 ## Changelog
 
@@ -94,3 +96,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Recorded D-477 approval and new tool/model boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-478 and five new Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Recorded D-479 approval and five new Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Recorded D-480 approval and substantive authoring in five Level 2 architecture views. |

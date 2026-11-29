@@ -27,7 +27,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Latest approval (D-469):** [[academy-infrastructure-design-batch-v1.0|Infrastructure design requirements]] approved at stated scope; implementation choices remain open. [[academy-design-supersession-metadata-correction-proposal-v1.0|Earlier design version-history corrections]] have been applied.
 
-**Level 2 architecture (D-479):** Founder approved five further documents at stated scope; [[academy-level2-completion-inventory-v0.1|thirty-two source-derived documents]] are approved in total. Full source reconciliation remains open.
+**Level 2 architecture (D-480):** Founder approved five further documents at stated scope; [[academy-level2-completion-inventory-v0.1|thirty-seven source-derived documents]] are approved in total. Full source reconciliation remains open.
 
 ## Founder: where do I go?
 

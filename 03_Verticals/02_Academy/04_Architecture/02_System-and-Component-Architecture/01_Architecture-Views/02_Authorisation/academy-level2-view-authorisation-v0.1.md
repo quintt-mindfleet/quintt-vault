@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # Authorisation — Level 2 view
 
-This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
+This **draft Level 2 architecture view** synthesises existing source-linked system and component responsibilities. It remains pending Founder review; its linked grouped trace is not exhaustive reconciliation or evidence of implementation.
 
 **Related Level 2 architecture documents:** [[academy-l2-identity-and-address-lifecycle-v1.0]], [[academy-l2-scoped-authorisation-boundaries-v1.0]], [[academy-l2-organisation-seats-and-entitlements-v1.0]].
 
@@ -26,7 +26,21 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 architecture (D-479):** [[academy-l2-secondary-email-verification-and-recovery-v1.0]], [[academy-l2-sponsored-seat-reservation-and-credit-v1.0]], [[academy-l2-ag-completion-and-fde-study-gates-v1.0]].
 
-**New Level 2 drafts:** [[academy-l2-trace-access-correction-and-disposal-v0.1]], [[academy-l2-current-context-and-revocation-v0.1]], [[academy-l2-sensitive-support-access-and-review-v0.1]].
+**Approved Level 2 architecture (D-480):** [[academy-l2-trace-access-correction-and-disposal-v1.0]], [[academy-l2-current-context-and-revocation-v1.0]], [[academy-l2-sensitive-support-access-and-review-v1.0]].
+
+## Level 2 authorisation architecture — draft for review
+
+The [[academy-authorization-architecture-v1.2|Authorisation Foundation]] is the authority for exact roles, actions and conditions. This view joins the approved logical enforcement documents; it does not replace the source's role cells with a new permission matrix or demonstrate implementation.
+
+1. **Identity and context:** CMP-01 distinguishes each B2C/B2B account, active verified email and organisation; CMP-02 distinguishes the acting persona, human requester and technical credential. Missing vertical or organisation context blocks dependent protected work. See [[academy-l2-identity-and-address-lifecycle-v1.0|identity lifecycle]] and [[academy-l2-current-context-and-revocation-v1.0|current context and revocation]].
+2. **Action and scope:** CMP-03 resolves the exact source action, separately held role, platform/organisation/cohort/assignment/own scope, relationship, entitlement and applicable conditions. Explicit restriction overrides a grant; default deny. One person may hold several roles, but faculty does not automatically become assessor or learner, and funding does not grant private content.
+3. **Enforce independently:** Apply the decision at every relevant database, content, file, tool and action boundary, not solely at a client or persona prompt. Read, advice, handoff and execution are separate acts. A recipient receives no authority from the sender. PostgreSQL enforcement is a direction for local data, with independent controls elsewhere; the mechanism remains open.
+4. **Protect special actions:** Platform role appointment, emergency access, policy approval versus execution and support exceptions follow the actual source cells; organisation reporting and export are separately scoped. Raw answers, private chats and faculty notes are not sponsor-visible by default. Assigned human assessors alone review their specific work, subject to the source; no self-assessment or automatic certificate issuance by role.
+5. **Recheck and account:** After delay, approval, changed assignment or recovery, check current identity, organisation, purpose, consent, entitlement and action again. Stop only the affected dependent access; maintain independently authorised functions when their own controls are available. SYS-09 records minimised decisions and outcomes. A required permission or trace outage blocks affected work absent an approved alternative.
+
+**Denied persona path:** A denial remains denied and is routed through Nex/Masterpod to Founder, preserving each actual event, including grouped retries. Unrelated requests stay distinct. Founder approval is specific to the request, not a standing grant or execution authority. Recheck all applicable privacy, consent, organisation and action permissions before separately authorised execution. Human support exceptions are governed separately and do not automatically grant a persona access.
+
+**Unresolved verification:** The approved action-level documents [[academy-l2-platform-administration-and-sensitive-access-v1.0|platform]], [[academy-l2-organisation-authority-and-reporting-v1.0|organisation/reporting]] and [[academy-l2-teaching-assessment-and-entitlement-authorisation-v1.0|teaching/entitlements]] map logical actions while retaining source cells as authority. Their relationship to all 272 source role/action cells and downstream specifications has not been verified for semantic equivalence. Tenant representation, exception legal basis and certificate authority remain open; no access-control tests are claimed.
 
 ## Foundational inputs and draft traces
 
@@ -71,3 +85,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Expanded this navigation into a substantive source-linked Level 2 architecture view for Founder review. |

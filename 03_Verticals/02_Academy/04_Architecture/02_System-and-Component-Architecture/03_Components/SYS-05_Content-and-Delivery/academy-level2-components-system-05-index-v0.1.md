@@ -38,7 +38,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-learning-continuity-and-media-recovery-v1.0|Learning continuity and media recovery]] — approved at stated scope (D-479).
 
-**New Level 2 draft:** [[academy-l2-content-release-dependency-and-withdrawal-v0.1|Content release dependencies and withdrawal]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Content release dependencies and withdrawal]] — approved at stated scope (D-480).
 
 ## Foundational source groupings
 
