@@ -27,7 +27,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Latest approval (D-469):** [[academy-infrastructure-design-batch-v1.0|Infrastructure design requirements]] approved at stated scope; implementation choices remain open. [[academy-design-supersession-metadata-correction-proposal-v1.0|Earlier design version-history corrections]] have been applied.
 
-**Level 2 architecture (D-478):** Founder approved two tool/model documents at stated scope; [[academy-level2-completion-inventory-v0.1|twenty-seven source-derived documents]] are approved in total. Full source reconciliation remains open.
+**Level 2 architecture (D-479):** Founder approved five further documents at stated scope; [[academy-level2-completion-inventory-v0.1|thirty-two source-derived documents]] are approved in total. Full source reconciliation remains open.
 
 ## Founder: where do I go?
 
@@ -108,7 +108,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 15 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 189 |
+| `04_Architecture` | 194 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 92 |
 | `07_Data-Model` | 10 |

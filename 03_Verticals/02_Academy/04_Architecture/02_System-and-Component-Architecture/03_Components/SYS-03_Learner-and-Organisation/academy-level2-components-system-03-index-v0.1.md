@@ -29,7 +29,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Authorisation action architecture:** [[academy-l2-organisation-authority-and-reporting-v1.0|Organisation authority and reporting]] — approved at stated scope (D-474).
 
-**New Level 2 draft:** [[academy-l2-sponsored-seat-reservation-and-credit-v0.1|Sponsored seat reservation and credit lifecycle]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-sponsored-seat-reservation-and-credit-v1.0|Sponsored seat reservation and credit lifecycle]] — approved at stated scope (D-479).
 
 ## Foundational source groupings
 

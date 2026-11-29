@@ -28,7 +28,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-governed-learner-journey-v1.0|Governed learner journey and progression]] — approved at stated scope (D-474).
 
-**New Level 2 draft:** [[academy-l2-ag-completion-and-fde-study-gates-v0.1|AG completion and FDE study gates]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-ag-completion-and-fde-study-gates-v1.0|AG completion and FDE study gates]] — approved at stated scope (D-479).
 
 ## Foundational source groupings
 
