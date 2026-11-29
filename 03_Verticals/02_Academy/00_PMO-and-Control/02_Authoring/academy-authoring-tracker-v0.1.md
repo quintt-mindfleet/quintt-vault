@@ -139,7 +139,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next FQP task source batch:** [[academy-fqp-task-source-trace-batch-v1.0|FQP task source trace batch]] contains five approved selected entry, fictional task and supervision traces (D-451); no candidate, learner or operational review occurred. The earlier AG learner-assessment amendment remains separately pending.
 
-**Next FDE project batch:** [[academy-fde-continuing-project-trace-batch-v0.1|FDE continuing project trace batch]] contains five selected draft F1–F5 formative project handoff traces; no actual learner, environment, build or release. The earlier AG learner-assessment amendment remains separately pending.
+**Next FDE project batch:** [[academy-fde-continuing-project-trace-batch-v1.0|FDE continuing project trace batch]] contains five approved selected F1–F5 formative project handoff traces (D-452); no actual learner, environment, build or release. The earlier AG learner-assessment amendment remains separately pending.
+
+**Next FDE scenario batch:** [[academy-fde-scenario-source-comparison-batch-v0.1|FDE scenario source comparison batch]] drafts four source comparisons spanning 12 fictional packs and a comparability review; no learner evidence, equivalence or release claimed. The earlier AG learner-assessment amendment remains separately pending.
 
 ## Changelog
 
