@@ -113,7 +113,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next A11 review:** [[academy-a11-fresh-baseline-journey-and-boundary-review-v1.0|Fresh-baseline journey review]] is approved at its selected scope (D-438); eight journeys use current contracts, with wider source/exception coverage still open.
 
-**Next selected source trace:** [[academy-ag-fde-formal-assessment-current-source-trace-v0.1|AG/FDE formal assessment trace]] is draft; AG and FDE programme-specific details and wider trace remain open.
+**Next selected source trace:** [[academy-ag-fde-formal-assessment-current-source-trace-v1.0|AG/FDE formal assessment trace]] is approved at its selected scope (D-439); AG and FDE programme-specific details and wider trace remain open.
+
+**Next controlled review:** [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment controlled proposal]] proposes three AG source-backed requirements/checks and one D-435 correction; Assessment v1.8 remains unchanged pending approval.
 
 ## Changelog
 

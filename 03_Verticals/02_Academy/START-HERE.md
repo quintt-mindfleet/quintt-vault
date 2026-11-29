@@ -27,7 +27,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
 | Move from A11 to A12 | [[academy-a11-to-a12-authoring-handoff-v1.0|Authoring handoff]] and [[academy-a12-decision-and-adr-registry-v1.1|current A12 registry]] | A12 authoring can proceed with visible carry-forwards; not a development gate. |
-| Review AG/FDE assessment source trace | [[academy-ag-fde-formal-assessment-current-source-trace-v0.1|AG/FDE formal assessment trace]] | Draft selected programme-to-specification trace; details and independent checks remain open. |
+| Review AG assessment updates | [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment controlled proposal]] | Three source-backed additions/checks and one legacy-reference correction; draft for approval. |
+| Review AG/FDE assessment source trace | [[academy-ag-fde-formal-assessment-current-source-trace-v1.0|AG/FDE formal assessment trace]] | Selected programme-to-specification trace approved (D-439); details and independent checks remain open. |
 | Review A11 fresh journeys | [[academy-a11-fresh-baseline-journey-and-boundary-review-v1.0|Journey and boundary review]] | Eight selected journeys approved (D-438); further source trace remains. |
 | Close A11 architecture authoring | [[academy-a11-closure-work-plan-v0.1|A11 closure plan]] and [[academy-a11-component-requirements-and-dependency-trace-v0.1|component trace]] | Concrete closure work and 26-component requirement inventory; architecture is not yet fully closed. |
 | Review recent contract authoring | [[academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0|FQP and persona contract amendment]] | Approved additions are applied to three logical designs; candidate checks remain unexecuted. |
@@ -76,7 +77,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `03_Governance-and-Compliance` | 1 |
 | `04_Architecture` | 44 |
 | `05_ADR` | 0 |
-| `06_Specifications` | 57 |
+| `06_Specifications` | 58 |
 | `07_Data-Model` | 0 |
 | `08_Contracts` | 0 |
 | `09_Engineering-and-Build` | 0 |
