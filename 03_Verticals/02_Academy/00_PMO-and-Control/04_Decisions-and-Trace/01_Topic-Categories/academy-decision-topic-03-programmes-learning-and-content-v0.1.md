@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 191; indexed master decisions D-001–442. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 192; indexed master decisions D-001–443. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -245,6 +245,10 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-409** — Founder approved the bounded FDE scenario, submission and delivery controlled amendment proposed in PR #589.
 - **D-416** — Founder approved the bounded milestone sessions and learning context amendment proposed in PR #596.
 - **D-418** — Founder approved the bounded progress, activity labels and FQP verification amendment proposed in PR #598.
+
+#### **No trace batch located** (not evidence of no other trace; check current records)
+
+- **D-443** — Founder approved the selected programme-source authoring batch presented in PR #632 and directed further authoring.
 
 
 <!-- DECISION-IDS:END -->

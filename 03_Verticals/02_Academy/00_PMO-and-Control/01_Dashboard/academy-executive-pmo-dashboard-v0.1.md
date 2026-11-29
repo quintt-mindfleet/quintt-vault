@@ -90,7 +90,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Next A12 batch:** [[academy-a12-fresh-data-enforcement-review-batch-v1.0|A12 fresh data and enforcement batch]] was approved at selected scope and 17 corrections applied to five controlled next versions (D-442); wider trace remains open.
 
-**Next programme batch:** [[academy-programme-source-authoring-batch-v0.1|Programme source authoring batch]] contains five draft source maps, a crosswalk, audio checklist and authoring backlog. The AG assessment amendment remains separately pending.
+**Next programme batch:** [[academy-programme-source-authoring-batch-v1.0|Programme source authoring batch]] contains five approved selected maps/crosswalks, an audio checklist and an authoring backlog (D-443). The AG assessment amendment remains separately pending.
+
+**Next logical lifecycle batch:** [[academy-a12-logical-lifecycle-authoring-batch-v0.1|A12 logical lifecycle authoring batch]] contains four draft flows and a D-424–443 principal-direction trace; no implementation or tests. AG assessment amendment remains separately pending.
 
 ## Decisions, risks and controls
 
