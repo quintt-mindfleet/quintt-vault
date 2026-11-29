@@ -494,6 +494,7 @@ tags: [academy, pmo, decisions, living]
 | D-474 | Decision | Founder reviewed and approved all eight pending Level 2 architecture drafts from PRs #673 and #674 and directed the next authoring batch. | Eight documents promoted to locked v1.0 at stated scope; draft versions preserved. Existing open decisions and unexecuted checks remain; approval does not establish exhaustive coverage, operational tests, development or release authority. |
 | D-475 | Decision | Founder approved the three Level 2 lifecycle architecture drafts from PR #675 and directed the next batch. | The three documents are locked v1.0 at their stated scope; draft versions are preserved. Open decisions, source coverage and unexecuted checks remain; no development, test or release authority is granted. |
 | D-476 | Decision | Founder approved the Level 2 Tutor style-selection and safeguards draft from PR #676 and directed continuation. | The document is locked v1.0 at stated scope; its original draft is preserved. Open decisions, source coverage and unexecuted checks remain; no operational tests, development or release authority is granted. |
+| D-477 | Decision | Founder reviewed and approved both Level 2 boundary drafts from PR #677 and directed continuation. | Ordered lesson content and assessment evidence/certificate review are locked v1.0 at stated scope; draft versions are preserved. Open decisions, source coverage and unexecuted checks remain; no development, test or release authority is granted. |
 
 ## Changelog
 
@@ -552,3 +553,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of eight Level 2 architecture documents at stated scope (D-474). |
 | v0.1 | 2026-11-23 | Recorded approval of three Level 2 lifecycle architecture documents at stated scope (D-475). |
 | v0.1 | 2026-11-23 | Recorded approval of the Level 2 Tutor style architecture at stated scope (D-476). |
+| v0.1 | 2026-11-23 | Recorded Founder approval of two Level 2 boundary documents at stated scope (D-477). |

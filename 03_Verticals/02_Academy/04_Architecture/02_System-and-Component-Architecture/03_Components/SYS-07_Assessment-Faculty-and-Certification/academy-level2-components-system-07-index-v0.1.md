@@ -33,7 +33,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-reviewed-learning-session-evidence-v1.0|Reviewed learning session evidence]] — approved at stated scope (D-475).
 
-**New Level 2 draft:** [[academy-l2-assessment-evidence-rights-and-certificate-review-v0.1|Assessment evidence rights and certificate review]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-assessment-evidence-rights-and-certificate-review-v1.0|Assessment evidence rights and certificate review]] — approved at stated scope (D-477).
 
 ## Foundational source groupings
 

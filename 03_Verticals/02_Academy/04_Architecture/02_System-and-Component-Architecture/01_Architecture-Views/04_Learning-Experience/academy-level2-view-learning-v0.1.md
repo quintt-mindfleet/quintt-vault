@@ -26,7 +26,7 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Tutor Level 2 architecture (D-476):** [[academy-l2-tutor-style-selection-and-safeguards-v1.0|Style selection and safeguards]].
 
-**New Level 2 drafts:** [[academy-l2-ordered-lesson-content-boundaries-v0.1]], [[academy-l2-assessment-evidence-rights-and-certificate-review-v0.1]].
+**Approved Level 2 architecture (D-477):** [[academy-l2-ordered-lesson-content-boundaries-v1.0]], [[academy-l2-assessment-evidence-rights-and-certificate-review-v1.0]].
 
 ## Foundational inputs and draft traces
 

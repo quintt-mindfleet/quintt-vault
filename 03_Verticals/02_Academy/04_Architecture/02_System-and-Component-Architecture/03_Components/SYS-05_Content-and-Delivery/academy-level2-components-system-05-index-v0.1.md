@@ -34,7 +34,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-programme-content-change-and-localisation-v1.0|Programme content change and localisation]] — approved at stated scope (D-474).
 
-**New Level 2 draft:** [[academy-l2-ordered-lesson-content-boundaries-v0.1|Ordered lesson content boundaries]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-ordered-lesson-content-boundaries-v1.0|Ordered lesson content boundaries]] — approved at stated scope (D-477).
 
 ## Foundational source groupings
 
