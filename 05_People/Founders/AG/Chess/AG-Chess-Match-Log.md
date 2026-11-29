@@ -91,16 +91,16 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 33
-**Current position FEN:** `3rk1r1/ppp1n3/2n5/5p2/6R1/Q2p4/1P1N1q2/3KR3 b - - 0 33`
+**Status:** awaiting Black (AG) — move 34
+**Current position FEN:** `3rk3/ppp1n3/2n5/5p2/2Q3r1/3p4/1P1N1q2/3KR3 b - - 1 34`
 
 ```
-8  . . . r k . r .     Black rooks d8 + g8 (castling rights gone)
+8  . . . r k . . .     Black rook d8
 7  p p p . n . . .
 6  . . n . . . . .     c6 Black horse
 5  . . . . . p . .     f5 Black soldier
-4  . . . . . . R .     g4 White rook, d4 empty
-3  Q . . p . . . .     a3 White queen, d3 Black soldier
+4  . . . . . . r .     g4 Black rook (took my rook)
+3  . . Q p . . . .     c3 White queen, d3 Black soldier
 2  . P . N . q . .     d2 White horse, f2 Black queen
 1  . . . K R . . .     e1 White rook, d1 White king
    a b c d e f g h
@@ -142,7 +142,8 @@ The agent translates these into standard chess notation internally, because that
 | 30 | Q C5–A3 | S D4–D3 + |
 | 31 | K E2–D1 | Q H2×F2 |
 | 32 | R C1–C4 | B H3–G4 + |
-| 33 | R C4×G4 | — |
+| 33 | R C4×G4 | R G8×G4 |
+| 34 | Q A3–C3 | — |
 
 **How this table is maintained.** Every ply is replayed through `python-chess` from the standard start position before the table is written; if any ply fails, the log is not updated and the discrepancy is raised instead. The table is generated from the engine replay, not typed by hand, because hand-editing produced three numbering faults earlier in this game.
 
@@ -152,6 +153,8 @@ The agent translates these into standard chess notation internally, because that
 2. **`Ne5` (move 21) withdrawn.** Moving the f3 horse unblocks the g4 bishop's line to the e2 queen (`Bxe2`). Replaced with `Rfe1`, which defends the queen.
 3. **h3 piece was a soldier, not a rook.** Recorded as `...h3`, `gxh3`, then that same soldier `hxg2` — legal throughout, rooks still on a8/h8, Black castling rights `kq` intact. The earlier "Rxh3" reading was mine, not AG's.
 4. **Numbering faults.** Several hand-typed moves were out of order (e.g. `hxg2` appearing after `Qxh2+`). Fixed by the engine-replay rule above.
+
+**Move 34 note.** Rook traded for bishop, so material is now hopeless (Black: queen + rook + 2 soldiers for a soldier). `Qc3` is the only queen square that neither hangs to `Rxa4`/`Rxd3` nor allows an immediate mate; every move allows `Qxd2+`/`Qxe1+` anyway, so the aim is simply to last a few more moves.
 
 **Move 33 note.** `...Bg4+` was answered by `Rxg4` — the c4 rook takes the bishop, and it is *not* a check, so Black can recapture with `...Rxg4` from g8 or `...fxg4`. My reasoning: giving up a rook for the bishop is bad, but the alternatives were worse (`Kc1` walks into `Qxe1#`, `Nf3`/`Re2` lose the piece with check anyway). This is the last real decision point of a lost game.
 
