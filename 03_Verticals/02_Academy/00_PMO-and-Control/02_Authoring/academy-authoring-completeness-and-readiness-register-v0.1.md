@@ -65,6 +65,8 @@ tags: [academy, pmo, authoring, completeness, readiness, draft]
 
 **Next controlled review:** [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG assessment controlled proposal]] proposes three AG source-backed requirements/checks and one D-435 correction; Assessment v1.8 remains unchanged pending approval.
 
+**A11 authoring batch:** [[academy-a11-fresh-source-exception-review-batch-v0.1|A11 fresh-source exception review batch]] contains five selected draft traces and a separate six-item controlled correction proposal; prior AG assessment proposal remains separately pending. D-440 calls for larger related authoring batches, not automatic approval.
+
 ## Operating rule
 
 For each work item, link the source, identify the accountable human and status, list actual outstanding decisions, and capture evidence and explicit approval. Review relevant programme/script material without silently modifying it. A Founder-approved document is a source of requirements, not an implementation result. Start development only after the applicable authoring/readiness gate is defined and accepted and the Founder separately authorises the action.
