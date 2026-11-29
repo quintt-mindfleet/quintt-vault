@@ -91,14 +91,14 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 38 (in check)
-**Current position FEN:** `4k3/ppp1n3/8/1Q3p2/1n4r1/8/1r1N1q2/3KR3 b - - 2 38`
+**Status:** awaiting Black (AG) — move 39 (in check)
+**Current position FEN:** `4k3/pp2n3/2Q5/5p2/1n4r1/8/1r1N1q2/3KR3 b - - 0 39`
 
 ```
 8  . . . . k . . .     Black king alone on rank 8
-7  p p p . n . . .
-6  . . . . . . . .     (c6 empty — horse went to b4)
-5  . Q . . . p . .     b5 White queen (checking), f5 Black soldier
+7  p p . . n . . .     c7 empty
+6  . . Q . . . . .     c6 White queen (checking)
+5  . . . . . p . .     f5 Black soldier
 4  . n . . . . r .     b4 Black horse, g4 Black rook
 3  . . . . . . . .     (d3 empty)
 2  . r . N . q . .     b2 Black rook, d2 White horse, f2 Black queen
@@ -147,7 +147,8 @@ The agent translates these into standard chess notation internally, because that
 | 35 | Q C3–C5 | R D4–B4 |
 | 36 | Q C5–D5 | R B4×B2 |
 | 37 | Q D5×D3 | H C6–B4 |
-| 38 | Q D3–B5 + | — |
+| 38 | Q D3–B5 + | S C7–C6 |
+| 39 | Q B5×C6 + | — |
 
 **How this table is maintained.** Every ply is replayed through `python-chess` from the standard start position before the table is written; if any ply fails, the log is not updated and the discrepancy is raised instead. The table is generated from the engine replay, not typed by hand, because hand-editing produced three numbering faults earlier in this game.
 
@@ -157,6 +158,8 @@ The agent translates these into standard chess notation internally, because that
 2. **`Ne5` (move 21) withdrawn.** Moving the f3 horse unblocks the g4 bishop's line to the e2 queen (`Bxe2`). Replaced with `Rfe1`, which defends the queen.
 3. **h3 piece was a soldier, not a rook.** Recorded as `...h3`, `gxh3`, then that same soldier `hxg2` — legal throughout, rooks still on a8/h8, Black castling rights `kq` intact. The earlier "Rxh3" reading was mine, not AG's.
 4. **Numbering faults.** Several hand-typed moves were out of order (e.g. `hxg2` appearing after `Qxh2+`). Fixed by the engine-replay rule above.
+
+**Move 39 note.** `...c6` blocked the check and attacked the queen. `Qe5` and `Qxf5` both allow `Qxd2#` immediately, so I took the blocking soldier with check: `Qxc6+`. c6 is covered by the b7 soldier and the e7 horse, so this repeats the mistake AG caught earlier — but there is no move that both keeps the queen and stops mate, so the check is spent as a tempo rather than as a win.
 
 **Move 38 note.** `...Nb4` attacks the d3 queen. I checked the whole board for safety: only `Qb5+` gives check *and* leaves no Black capture available at all (every other candidate either hangs the queen or allows `Qxd2#`). The check forces a block or king move.
 
