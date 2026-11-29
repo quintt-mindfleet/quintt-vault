@@ -33,7 +33,37 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
-**Current priority (D-459):** [[academy-component-specification-authoring-plan-v0.1|Component, data and contract authoring plan]] drafts the first five developer-facing component files and proposes the remaining component, data and contract work. Approved programme and tutor-script files are complete inputs, not a recurring review stream. Build design, readiness, local configuration and development follow separately; earlier programme-review stories do not create a new mandatory reconciliation.
+**Current priority (D-459):** [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] records the approved first five developer-facing component files and planned component, data and contract work (D-460). Approved programme and tutor-script files are complete inputs, not a recurring review stream. Build design, readiness, local configuration and development follow separately; earlier programme-review stories do not create a new mandatory reconciliation.
+
+## Developer-facing authoring cohort — current status (D-460)
+
+**20 of 20 planned substantive files now exist:** five component specifications are Founder-approved; the remaining **15 are newly drafted and await Founder review**. This is only the approved working cohort, not a claim that every Academy requirement is complete or development-ready. The working cohort may need a controlled amendment or further file if a material gap is discovered. No candidate checks are executed. Programme and tutor scripts remain complete locked inputs, not a recurring source-review stream.
+
+### Six component specifications — draft
+
+- [[academy-component-spec-content-experience-v0.1|Content Experience]]
+- [[academy-component-spec-persona-coordination-v0.1|Persona Coordination]]
+- [[academy-component-spec-tutor-retrieval-v0.1|Tutor Retrieval]]
+- [[academy-component-spec-assessment-qualification-v0.1|Assessment Qualification]]
+- [[academy-component-spec-support-safety-v0.1|Support Safety]]
+- [[academy-component-spec-payments-operations-v0.1|Payments Operations]]
+
+### Five detailed logical data dictionaries — draft
+
+- [[academy-data-dictionary-identity-organisation-v0.1|Identity Organisation]]
+- [[academy-data-dictionary-entitlement-payment-v0.1|Entitlement Payment]]
+- [[academy-data-dictionary-content-learning-v0.1|Content Learning]]
+- [[academy-data-dictionary-assessment-qualification-v0.1|Assessment Qualification]]
+- [[academy-data-dictionary-persona-safety-v0.1|Persona Safety]]
+
+### Four logical operation-contract files — draft
+
+- [[academy-operation-contracts-identity-policy-v0.1|Identity Policy]]
+- [[academy-operation-contracts-organisation-payment-v0.1|Organisation Payment]]
+- [[academy-operation-contracts-learning-assessment-v0.1|Learning Assessment]]
+- [[academy-operation-contracts-persona-safety-v0.1|Persona Safety]]
+
+The [[academy-component-specification-authoring-plan-v1.0|approved cohort plan]] retains its approval-time statuses; this living section is the current view. Remaining build/design decisions, qualified review and final completeness require separate consideration; local environment setup and development have not been authorised. The earlier AG assessment amendment and PR #648 review batch remain separately pending.
 
 ## Detailed authoring in progress
 

@@ -23,7 +23,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 | If you want to… | Open | What it tells you |
 |---|---|---|
-| See remaining developer-facing authoring | [[academy-component-specification-authoring-plan-v0.1|Component, data and contract authoring plan]] | Five component drafts plus a proposed finite next-work list; programme/scripts remain locked inputs. |
+| Review the 15 newly drafted requirements files | [[academy-authoring-tracker-v0.1|Developer-facing cohort status]] | Six components, five data dictionaries and four contract files; review pending. |
+| See remaining developer-facing authoring | [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] | Approved initial five components and working cohort (D-460); programme/scripts remain locked inputs. |
 | Get the overall picture | [[academy-executive-pmo-dashboard-v0.1|Executive dashboard]] | Manual snapshot of status, risks and gates; follow links for current evidence. |
 | See what authoring remains | [[academy-authoring-tracker-v0.1|Authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|Completeness register]] | What's drafted or approved and what still needs work. |
 | Review current-source corrections | [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline correction proposal]] | Twelve approved corrections applied to three controlled versions; D-435 remains in force. |
@@ -97,9 +98,9 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `03_Governance-and-Compliance` | 1 |
 | `04_Architecture` | 44 |
 | `05_ADR` | 0 |
-| `06_Specifications` | 74 |
-| `07_Data-Model` | 0 |
-| `08_Contracts` | 0 |
+| `06_Specifications` | 80 |
+| `07_Data-Model` | 5 |
+| `08_Contracts` | 4 |
 | `09_Engineering-and-Build` | 0 |
 | `10_Operations-and-Release` | 0 |
 | `11_Commercial` | 0 |

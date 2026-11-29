@@ -27,7 +27,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
-**Current priority (D-459):** [[academy-component-specification-authoring-plan-v0.1|Component, data and contract authoring plan]] drafts the first five developer-facing component files and proposes the remaining component, data and contract work. Approved programme and tutor-script files are complete inputs, not a recurring review stream. Build design, readiness, local configuration and development follow separately; earlier programme-review stories do not create a new mandatory reconciliation.
+**Current priority (D-459):** [[academy-component-specification-authoring-plan-v1.0|Component, data and contract authoring plan]] records the approved first five developer-facing component files and planned component, data and contract work (D-460). Approved programme and tutor-script files are complete inputs, not a recurring review stream. Build design, readiness, local configuration and development follow separately; earlier programme-review stories do not create a new mandatory reconciliation.
+
+**Working cohort status (D-460):** [[academy-authoring-tracker-v0.1|20 planned files now exist]]: five approved and 15 newly drafted for Founder review. This is a bounded working cohort, not an overall completeness or development-readiness claim.
 
 ## Executive position
 
