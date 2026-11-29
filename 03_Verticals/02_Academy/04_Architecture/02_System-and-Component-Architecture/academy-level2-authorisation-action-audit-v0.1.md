@@ -80,6 +80,72 @@ This is a **draft mapping of all 59 action/information rows** in sections 4.1–
 | 58 | §4.6: Restore suspended access | SYS-04 CMP-06/07/08; SYS-01 CMP-03; SYS-03 CMP-05; SYS-10 CMP-22 | [[academy-component-spec-enrolment-eligibility-v1.0|Grouped component spec]] |
 | 59 | §4.6: View own entitlement status | SYS-04 CMP-06/07/08; SYS-01 CMP-03; SYS-03 CMP-05; SYS-10 CMP-22 | [[academy-component-spec-enrolment-eligibility-v1.0|Grouped component spec]] |
 
+## Action-by-action supporting evidence review
+
+This cross-check adds individually selected approved requirement clauses to all 59 source-matrix actions. A related clause may cover only part of the action; the source architecture's full role-cell conditions remain authoritative. “Related evidence” is not a claim of complete equality, a missing document, or a passed policy test. Where the note identifies an unresolved actor, condition or operation, it remains an open Level 2 reconciliation point.
+
+| # / source action | Related approved requirement clauses | Specific finding or remaining check |
+|---|---|---|
+| 01 / §4.1: Appoint or revoke Super Admin | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]] | Role appointment granularity not shown by the cited general privilege rule. |
+| 02 / §4.1: Appoint or revoke Operations Admin | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]] | Super Admin delegation for appointing operations staff remains governed by the original matrix. |
+| 03 / §4.1: Appoint or revoke Auditor | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]] | Founder-only Auditor appointment remains governed by the original matrix. |
+| 04 / §4.1: Change platform authorization policy | [[academy-identity-account-access-detailed-specification-v1.8|IA-24]] | High-risk policy changes require Founder approval and separately authorised execution. |
+| 05 / §4.1: View platform operational reporting | [[academy-identity-account-access-detailed-specification-v1.8|IA-03]] | The original matrix retains exact operational report role distinctions. |
+| 06 / §4.1: View audit records | [[academy-support-governance-trace-safety-detailed-specification-v1.8|SG-09]] | Audit access is scoped; exact role distinctions remain in the source matrix. |
+| 07 / §4.1: Modify or delete audit history | [[academy-support-governance-trace-safety-detailed-specification-v1.8|SG-09]] | Personas cannot edit their events; the matrix also restricts ordinary human roles and lawful disposal. |
+| 08 / §4.1: Suspend a platform administrator | [[academy-identity-account-access-detailed-specification-v1.8|IA-23]] | Founder or specifically authorised decision, with recorded reason; Super Admin cannot suspend Founder. |
+| 09 / §4.1: Activate emergency access | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]] | Limited documented Founder emergency access; exact exceptional policy remains open. |
+| 10 / §4.1: Access learner-private content | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]] | Sensitive support defaults to learner approval; separately controlled exceptions need detail. |
+| 11 / §4.2: Search user or organisation and view account status | [[academy-identity-account-access-detailed-specification-v1.8|IA-03]] | Scope and minimum operational purpose apply; lookup action details remain in source matrix. |
+| 12 / §4.2: Assist with account access | [[academy-identity-account-access-detailed-specification-v1.8|IA-08]] | Recovery is limited to eligible verified routes; no invented support override. |
+| 13 / §4.2: View private tutor conversation | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]] | Specific learner approval or permitted exception; a ticket is not blanket access. |
+| 14 / §4.2: Correct learner progress | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-20]] | Authorised correction requires evidence, reason and audit. |
+| 15 / §4.2: Grant temporary support exception | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]], [[academy-support-governance-trace-safety-detailed-specification-v1.8|SG-18]] | Scoped sensitive-access exceptions need independently authorised process and lawful basis. |
+| 16 / §4.2: View support-access history | [[academy-support-governance-trace-safety-detailed-specification-v1.8|SG-09]] | Audit visibility remains purpose-restricted; audit records do not automatically disclose content. |
+| 17 / §4.2: Manage platform programme entitlements | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-09]], [[academy-identity-account-access-detailed-specification-v1.8|IA-03]] | Entitlement actions must remain within delegated limits; source matrix determines grants. |
+| 18 / §4.3: View organisation profile | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-03]] | Organisation views are scoped; exact per-role profile permissions remain in source matrix. |
+| 19 / §4.3: Update organisation profile | [[academy-identity-account-access-detailed-specification-v1.8|IA-14]] | Role delegation is bounded; sensitive profile-change permissions remain in source matrix. |
+| 20 / §4.3: Transfer organisation ownership | [[academy-identity-account-access-detailed-specification-v1.8|IA-14]] | Replacement when unavailable requires Quintuple verification and separate decision; transfer process still open. |
+| 21 / §4.3: Appoint or remove Organisation Admin | [[academy-identity-account-access-detailed-specification-v1.8|IA-14]] | Owner appoints/removes admins; no default peer appointment. |
+| 22 / §4.3: Appoint or remove Coordinator | [[academy-identity-account-access-detailed-specification-v1.8|IA-14]] | Owner delegates defined authority; admin-coordinator scope must follow the source matrix. |
+| 23 / §4.3: Invite sponsored learners | [[academy-identity-account-access-detailed-specification-v1.8|IA-13]], [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-04]] | Current organisation verification, payment approval, seat and entitlement checks apply. |
+| 24 / §4.3: Create/manage cohorts and assign learners | [[academy-identity-account-access-detailed-specification-v1.8|IA-03]] | Cohort authority is scoped; concrete management and assignment mapping remains to check. |
+| 25 / §4.3: Remove a learner from a programme | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-13]], [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-14]] | Formal removal and programme-specific credit are separate from temporary suspension. |
+| 26 / §4.3: View approved organisation reports | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-03]] | Sponsor reports are limited to authorised scope and approved fields. |
+| 27 / §4.3: Export approved reports | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-24]] | Only approved fields and authorised scope may be exported; record the export. |
+| 28 / §4.3: Approve organisation secondary-email policy | [[academy-identity-account-access-detailed-specification-v1.8|IA-09]] | Verified owner controls secondary-email policy and controlled delegation. |
+| 29 / §4.3: Close organisation account | [[academy-identity-account-access-detailed-specification-v1.8|IA-18]] | Account closure/retention review is related; exact organisation closure policy and authority remain to check. |
+| 30 / §4.3: Appoint, approve or assign Quintuple faculty/assessors for AI Governance or FDE | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-03]] | Quintuple controls faculty and assessors; organisation authority does not appoint them. |
+| 31 / §4.3: Access any B2C account or other organisation's learners | [[academy-identity-account-access-detailed-specification-v1.8|IA-01]] | Direct and sponsored accounts and cross-organisation histories are separate. |
+| 32 / §4.4: Invitation and enrolment status | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-03]] | Invitation/enrolment reporting remains scoped; individual matrix roles govern. |
+| 33 / §4.4: Progress percentage, completed and pending modules | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-03]], [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-20]] | Sponsor progress reporting and authorised correction remain distinct. |
+| 34 / §4.4: Assessment status and final outcome | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-04]] | Sponsor sees approved status/outcomes, not raw evidence by default. |
+| 35 / §4.4: Certificate and completion status | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-17]] | Independent certificate access and permitted sponsor reporting remain distinct. |
+| 36 / §4.4: Raw assessment answers | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-04]] | Raw assessment evidence is limited to appropriately authorised scope. |
+| 37 / §4.4: Private tutor conversations | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]] | Sensitive support access defaults to learner approval and controlled exceptions. |
+| 38 / §4.4: Private faculty assessment notes or detailed tutor inferences | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-04]] | Private assessor guidance/evidence is protected; learner correction and access need review. |
+| 39 / §4.4: Personal B2C or another organisation's learning | [[academy-identity-account-access-detailed-specification-v1.8|IA-01]] | Separate accounts are independently accessed; no organisational cross-account transfer. |
+| 40 / §4.5: Access learning as a learner | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-09]] | Faculty or assessor status does not by itself grant learner entitlement. |
+| 41 / §4.5: View teaching content and cohort roster | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-19]] | Work area access is limited to assignments; exact roster/content access remains source-governed. |
+| 42 / §4.5: Respond to learner escalation | [[academy-support-governance-trace-safety-detailed-specification-v1.8|SG-15]] | Explain and minimise shared escalation context; applicable learner approval remains necessary. |
+| 43 / §4.5: Submit a learner assessment | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-01]] | Learner activity is distinct; a faculty/assessor needs separate learner entitlement. |
+| 44 / §4.5: View a submission and assess Applied Project / Professional Review | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-03]], [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-19]] | Formal review requires an authorised individually assigned human assessor. |
+| 45 / §4.5: Record an assessment outcome | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-03]] | Assigned human makes independent formal assessment decision. |
+| 46 / §4.5: Assess own submission | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-23]] | Conflict disclosure and separate human review apply; source matrix prohibits self-assessment. |
+| 47 / §4.5: Correct an assessment outcome | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-08]] | Challenge/correction is human-controlled; original decision/evidence must be preserved. |
+| 48 / §4.5: Issue or revoke a certificate | [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-13]] | Specific issuing and revocation authorities and procedures remain open. |
+| 49 / §4.5: View/retain an earned completion certificate | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-17]], [[academy-assessment-faculty-certificate-detailed-specification-v1.8|AF-15]] | Earned B2B certificate remains independently retainable under applicable rules. |
+| 50 / §4.6: Access preview | [[academy-identity-account-access-detailed-specification-v1.8|IA-02]], [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-09]] | Verified-email free preview is separate from later paid access and Tutor entitlement. |
+| 51 / §4.6: Start B2C purchase | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-08]] | Purchase does not itself establish access, completion or qualification. |
+| 52 / §4.6: Activate paid access | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-09]], [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-10]] | Entitlement checks and per-programme validity apply; exact activation semantics remain open. |
+| 53 / §4.6: Allocate available learner seat and programme entitlements | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-14]] | One learner seat may carry more than one programme entitlement. |
+| 54 / §4.6: Accept sponsored invitation | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-07]] | Separate B2B account and email; no automatic history merge. |
+| 55 / §4.6: Grant complimentary access | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-18]] | Nomination-related complimentary route is supported; all platform-grant powers must still be checked against the matrix. |
+| 56 / §4.6: Grant administrative override | [[academy-identity-account-access-detailed-specification-v1.8|IA-17]], [[academy-support-governance-trace-safety-detailed-specification-v1.8|SG-18]] | Exceptional access is scoped and recorded; legal and approval grounds remain open. |
+| 57 / §4.6: Suspend or revoke programme access | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-16]] | Suspension differs from formal removal; scoped authority and rights remain in source. |
+| 58 / §4.6: Restore suspended access | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-16]] | Restoration needs authorised process and does not automatically extend validity. |
+| 59 / §4.6: View own entitlement status | [[academy-organisation-programme-entitlement-detailed-specification-v1.3|OE-09]] | Current programme entitlement is an input; exact display authority stays in the source matrix. |
+
 ## Section findings and outstanding checks
 
 | Source section | Identified boundary / existing evidence | Work still needed |
@@ -107,3 +173,4 @@ This is an action-name-to-boundary inventory, not a completed role-cell-by-role-
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Inventoried 59 permission-matrix actions against logical boundaries; no complete semantic reconciliation or operational control claimed. |
+| v0.1 | 2026-11-23 | Added action-specific approved-requirement evidence for 59 matrix entries; open role and condition comparisons remain explicit. |
