@@ -26,7 +26,21 @@ Five existing Level 2 view files were expanded from navigation into substantive 
 4. [[academy-level2-view-learning-v1.0|Learning Experience]] — onboarding, lesson, practice, milestone, human assessment and continuity.
 5. [[academy-level2-view-programme-v1.0|Programme and Content]] — source, admission, delivery, media, correction and release.
 
-These are five **approved existing views**, not five new systems or copies of source files. The remaining [[academy-level2-view-assessment-v0.1|Assessment]] and [[academy-level2-view-tutor-v0.1|Tutor]] views are now substantive drafts in progress; they are not yet a complete minimum-five review batch. Further genuine gaps still need investigation before assembling that batch. The previously reviewed five component documents are approved at stated scope (D-480). Full clause-level nine-foundation coverage and authorisation role-cell semantic equivalence are still open; view authoring does not prove implementation or test execution.
+These are five **approved existing views**, not five new systems or copies of source files. The remaining [[academy-level2-view-assessment-v1.0|Assessment]] and [[academy-level2-view-tutor-v1.0|Tutor]] views were approved at stated scope (D-482). All seven views are now substantive and approved at stated scope; further genuine gaps must be established before assembling the next minimum-five authoring batch. The previously reviewed five component documents are approved at stated scope (D-480). Full clause-level nine-foundation coverage and authorisation role-cell semantic equivalence are still open; view authoring does not prove implementation or test execution.
+
+## Next-batch gap investigation — preliminary, not a batch
+
+To avoid creating files simply to meet the minimum of five, the following candidate topics were compared with the cited existing Level 2 detail. Each already has relevant architecture; this limited comparison does **not** establish complete source coverage or rule out a specific missing handoff:
+
+| Candidate topic | Existing source-derived detail examined | Next question before proposing another file |
+|---|---|---|
+| Sponsored invitation, removal and credit | [[academy-l2-sponsored-seat-reservation-and-credit-v1.0|Seat and credit lifecycle]] distinguishes invitation/reservation, acceptance, expiry, suspension and programme-specific removal/credit. | Check remaining source clauses and exceptions for an uncovered responsibility rather than restating the lifecycle. |
+| Payment, notices and reminders | [[academy-l2-payment-status-and-learner-communications-v1.0|Payment and communications]] distinguishes trusted payment, pending activation, active email, optional re-engagement and protected notices. | Reconcile applicable communication decisions and source clauses; unresolved message policy is not itself a new Level 2 file. |
+| Corpus admission and withdrawal | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Corpus admission and retrieval]] covers classification, human admission, task-scoped retrieval, corrections and protection of assessment material. | Compare all corpus exclusions and persona-specific access before deciding if a distinct missing boundary exists. |
+| Assessment fairness | [[academy-l2-assessment-fairness-and-review-handoffs-v1.0|Fairness and review handoffs]] addresses assignment, insufficient evidence, challenge, accommodation, misconduct and timely submission. | Verify programme-specific requirements and source clauses without silently changing approved standards. |
+| Denied persona requests | [[academy-l2-persona-denial-decision-and-recheck-v1.0|Denial and recheck]] covers actual denial, retries, Founder decision, withdrawal and independent recheck. | Check source requirements and conflicting downstream descriptions; avoid a duplicate queue design. |
+
+No new mandatory file is inferred from these topic names alone. Continue clause-level reconciliation of all nine foundations and the 272 authorisation role cells; identify concrete uncovered responsibilities or controlled amendments, then author a minimum-five batch where genuinely warranted. No implementation, legal review or operational tests were performed.
 
 ## Five Level 2 boundary documents approved (D-480)
 
@@ -123,7 +137,7 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 | [[academy-system-and-component-architecture-v1.1|Integrated system/component architecture]] | 1 | Locked; Level 2 logical register, 11 systems and 26 components. |
 | Eleven individual logical system architecture documents, listed below | 11 | Locked; moved byte-for-byte to the corresponding Level 2 system folders; content and approval unchanged. |
 | Eleven system specifications and eleven grouped component specifications, linked from the [[academy-level2-navigation-index-v0.1|Level 2 navigation]] | 22 | Locked at stated scope; supporting Level 3 specifications, not 22 additional Level 2 architectures. |
-| Seven architecture views, eleven system indexes, eleven component indexes and one main index | 30 | Five views approved at stated scope (D-481); Assessment and Tutor views are substantive drafts in progress. Indexes remain draft navigation. |
+| Seven architecture views, eleven system indexes, eleven component indexes and one main index | 30 | Five views approved at stated scope (D-481); Assessment and Tutor views approved at stated scope (D-482). Indexes remain draft navigation. |
 
 | System | Approved logical system architecture | Level 2 component route |
 |---|---|---|
@@ -181,3 +195,5 @@ Previously locked sources were not rewritten. Eleven newly approved Level 2 draf
 | v0.1 | 2026-11-23 | Recorded D-479 approval and five new source-derived Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-480 approval and substantive authoring in five existing Level 2 architecture views. |
 | v0.1 | 2026-11-23 | Recorded D-481 view approvals and progress on the two remaining views; the next minimum-five batch remains incomplete. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of Assessment and Tutor views at stated scope (D-482); further Level 2 coverage remains open. |
+| v0.1 | 2026-11-23 | Recorded preliminary comparisons of five potential gap topics against existing Level 2 detail; further reconciliation remains open. |

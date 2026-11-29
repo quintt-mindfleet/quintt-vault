@@ -499,6 +499,7 @@ tags: [academy, pmo, decisions, living]
 | D-479 | Decision | Founder approved all five Level 2 lifecycle architecture drafts from PR #679 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; open decisions, source coverage and unexecuted checks remain separate from development or release authority. |
 | D-480 | Decision | Founder approved all five Level 2 boundary architecture drafts from PR #680 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; open decisions, source coverage and unexecuted checks remain separate from development or release authority. |
 | D-481 | Decision | Founder approved the five substantive Level 2 architecture views from PR #681 and directed continuation. | The five views are locked v1.0 at stated scope with prior drafts preserved; further Level 2 coverage, open decisions and unexecuted checks remain. The minimum-five authoring batch direction and separate development and release authority remain in force. |
+| D-482 | Decision | Founder approved the work presented in PR #682 and directed the next batch. | The substantive Assessment and Tutor Level 2 views are locked v1.0 at stated scope; original drafts are preserved. The next authoring batch must contain at least five genuine source-derived items, not invented files; coverage, open decisions and unexecuted checks remain separate from development or release authority. |
 
 ## Changelog
 
@@ -562,3 +563,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 lifecycle documents at stated scope (D-479). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 boundary documents at stated scope (D-480). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of five Level 2 architecture views at stated scope (D-481). |
+| v0.1 | 2026-11-23 | Recorded approval of Assessment and Tutor views at stated scope (D-482). |
