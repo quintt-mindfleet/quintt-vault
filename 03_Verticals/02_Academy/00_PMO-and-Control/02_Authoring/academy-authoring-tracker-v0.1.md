@@ -111,7 +111,9 @@ Status is updated on evidence and relevant human approval. No percentage is infe
 
 **Next controlled correction:** [[academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0|Fresh-baseline legacy-reference correction]] applied 12 approved corrections to A11 v1.1, Infrastructure v1.1 and AI Teaching v1.5 (D-437); D-435 remains in force.
 
-**Next A11 review:** [[academy-a11-fresh-baseline-journey-and-boundary-review-v0.1|Fresh-baseline journey review]] is draft; eight selected journeys use current contracts, with wider source/exception coverage still open.
+**Next A11 review:** [[academy-a11-fresh-baseline-journey-and-boundary-review-v1.0|Fresh-baseline journey review]] is approved at its selected scope (D-438); eight journeys use current contracts, with wider source/exception coverage still open.
+
+**Next selected source trace:** [[academy-ag-fde-formal-assessment-current-source-trace-v0.1|AG/FDE formal assessment trace]] is draft; AG and FDE programme-specific details and wider trace remain open.
 
 ## Changelog
 
