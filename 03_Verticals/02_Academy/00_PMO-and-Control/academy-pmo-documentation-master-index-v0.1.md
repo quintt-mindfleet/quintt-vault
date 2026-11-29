@@ -39,6 +39,7 @@ tags: [academy, pmo, primary-view, living]
 | DOC-19 | Architecture navigation and relocation | [Architecture Start Here](../04_Architecture/START-HERE.md); [[academy-architecture-reorganisation-relocation-manifest-v0.1|relocation manifest]] | Founder-directed six-folder arrangement; source content and authority unchanged. |
 | DOC-20 | Foundational architecture coverage | [[academy-foundation-l2-l4-trace-index-v0.1|Nine-source Level 2 and Level 4 trace]] | Draft 46 grouped source-to-responsibility/control-evidence checks; fine-grained completeness and test evidence remain open. |
 | DOC-21 | Level 2 navigation | [[academy-level2-navigation-index-v0.1|Seven views, systems and components]] | Draft navigation to existing approved sources; does not certify requirement completeness. |
+| DOC-22 | Level 2 completed/pending inventory | [[academy-level2-completion-inventory-v0.1|File inventory]]; [[academy-level2-authorisation-action-audit-v0.1|Authorisation action mapping]] | Draft progress evidence; source-by-source reconciliation and missing-file count remain open. |
 
 **Version lineage:** the [[academy-design-supersession-metadata-correction-proposal-v1.0|approved metadata correction]] maps 22 superseded v1.0 files and v0.1 predecessors to their current v1.1 successors. Historical locked documents may still link to preserved archived versions; use the current index for live routes.
 
@@ -64,3 +65,4 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | Recorded architecture organisation and communications approval (D-471). |
 | v0.1 | 2026-11-23 | Added nine-source Level 2 and Level 4 draft trace. |
 | v0.1 | 2026-11-23 | Added Level 2 architecture navigation. |
+| v0.1 | 2026-11-23 | Linked Level 2 file inventory and authorisation matrix mapping. |

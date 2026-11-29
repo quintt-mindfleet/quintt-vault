@@ -1,0 +1,66 @@
+---
+title: "Academy — Level 2 completed and pending file inventory"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-system-and-component-architecture-v1.1]]", "[[academy-level2-navigation-index-v0.1]]", "[[academy-level2-authorisation-action-audit-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/academy-level2-completion-inventory-v0.1.md"
+tags: [academy, architecture, level-2, inventory, pending, draft]
+---
+
+# Level 2 — completed versus pending files
+
+**Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
+
+## Existing approved sources
+
+| File / group | Number of files | Status and Level |
+|---|---:|---|
+| [[academy-system-and-component-architecture-v1.1|Integrated system/component architecture]] | 1 | Locked; Level 2 logical register, 11 systems and 26 components. |
+| Eleven individual system architecture/design documents, listed below | 11 | Locked; currently kept in Level 3 system designs and linked to the Level 2 register. |
+| Eleven system specifications and eleven grouped component specifications, linked from the [[academy-level2-navigation-index-v0.1|Level 2 navigation]] | 22 | Locked at stated scope; supporting Level 3 specifications, not 22 additional Level 2 architectures. |
+| Seven architecture views, eleven system indexes, eleven component indexes and one main index | 30 | Draft navigation files; no new approval of architecture or separate mandatory specification is implied. |
+
+| System | Approved Level 3 system architecture | Level 2 component route |
+|---|---|---|
+| SYS-01 Identity and Access | [[academy-sys-01-identity-access-architecture-v1.0|System architecture]] | [[academy-level2-components-system-01-index-v0.1|Components]] |
+| SYS-02 Persona Workforce | [[academy-sys-02-persona-workforce-architecture-v1.0|System architecture]] | [[academy-level2-components-system-02-index-v0.1|Components]] |
+| SYS-03 Learner and Organisation | [[academy-sys-03-learner-organisation-architecture-v1.0|System architecture]] | [[academy-level2-components-system-03-index-v0.1|Components]] |
+| SYS-04 Programme and Entitlements | [[academy-sys-04-programme-entitlements-architecture-v1.0|System architecture]] | [[academy-level2-components-system-04-index-v0.1|Components]] |
+| SYS-05 Content and Delivery | [[academy-sys-05-content-delivery-architecture-v1.0|System architecture]] | [[academy-level2-components-system-05-index-v0.1|Components]] |
+| SYS-06 AI Teaching and Knowledge | [[academy-sys-06-ai-teaching-knowledge-architecture-v1.0|System architecture]] | [[academy-level2-components-system-06-index-v0.1|Components]] |
+| SYS-07 Assessment, Faculty and Certification | [[academy-sys-07-assessment-faculty-architecture-v1.0|System architecture]] | [[academy-level2-components-system-07-index-v0.1|Components]] |
+| SYS-08 Support and Governance | [[academy-sys-08-support-governance-architecture-v1.0|System architecture]] | [[academy-level2-components-system-08-index-v0.1|Components]] |
+| SYS-09 Trace and Safety | [[academy-sys-09-trace-safety-architecture-v1.0|System architecture]] | [[academy-level2-components-system-09-index-v0.1|Components]] |
+| SYS-10 Payments and Communications | [[academy-sys-10-payments-communications-architecture-v1.0|System architecture]] | [[academy-level2-components-system-10-index-v0.1|Components]] |
+| SYS-11 Infrastructure and Operations | [[academy-sys-11-infrastructure-operations-architecture-v1.0|System architecture]] | [[academy-level2-components-system-11-index-v0.1|Components]] |
+
+## Pending verification by foundational source
+
+| Foundational source | Existing work | Remaining Level 2 action |
+|---|---|---|
+| [[academy-authorization-architecture-v1.2|Authorisation]] | [[academy-level2-authorisation-action-audit-v0.1|59 matrix actions mapped to candidate boundaries]] | Verify role cells, full action ownership, email/organisation lifecycle, tenant isolation and open exceptions against current approved detailed sources. |
+| [[academy-operating-architecture-v1.1|Operating]] | [[academy-foundation-l2-l4-trace-operating-v0.1|Grouped trace]] | Reconcile each domain, human authority and cross-system handoff; section-level review is not clause-level completion. |
+| [[academy-persona-foundation-architecture-v1.0|Persona foundation]] | [[academy-foundation-l2-l4-trace-persona-v0.1|Grouped trace]] | Verify identity, authorised actions, models/tools, reviews, handoffs, denial and pause ownership. |
+| [[academy-learning-experience-architecture-v1.2|Learning experience]] | [[academy-foundation-l2-l4-trace-learning-v0.1|Grouped trace]] | Verify each learner journey, milestone, exception and responsible component. |
+| [[academy-lesson-experience-and-content-blueprint-v1.1|Lesson blueprint]] | [[academy-foundation-l2-l4-trace-blueprint-v0.1|Grouped trace]] | Verify prescribed versus illustrative experience and approved content lineage; do not reopen locked teaching. |
+| [[academy-programme-and-content-architecture-v1.3|Programme and content]] | [[academy-foundation-l2-l4-trace-programme-v0.1|Grouped trace]] | Verify source categories, programme gates, publication, media lineage and human change authority. |
+| [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus boundary]] | [[academy-foundation-l2-l4-trace-corpus-v0.1|Grouped trace]] | Verify each approved/excluded knowledge category, persona scope, independent access and corrections. |
+| [[academy-assessment-and-certification-architecture-v1.2|Assessment and certification]] | [[academy-foundation-l2-l4-trace-assessment-v0.1|Grouped trace]] | Verify evidence, assigned human decisions, FQP, conflicts, feedback, challenges and certificate control. |
+| [[academy-tutor-architecture-v1.2|Tutor]] | [[academy-foundation-l2-l4-trace-tutor-v0.1|Grouped trace]] | Verify seven behaviour families/16 styles, permitted retrieval, learner control, evidence boundaries and evaluation ownership. |
+
+**Missing Level 2 source files:** number **not yet established**. No separate new architecture or component file is confirmed as required solely because a responsibility is shared or an action is not listed verbatim in the integrated map. A verified gap must be identified and discussed before any controlled source amendment or new file. The navigation drafts need no automatic approval to be used as indexes; their contents and links still need maintenance.
+
+**Level 4:** cross-cutting sources are referenced by the grouped traces, but detailed Level 4 organisation and coverage remain separate. Founder approval of the twelve communications files is recorded in D-471; controlled version promotion is still pending and does not count as a Level 2 architecture gap. AG amendment and #648 remain separately pending, not presumed prerequisites.
+
+No existing approved source was rewritten, moved, or promoted. No test, database or build was performed. The 59-row matrix is action-name mapping, not a completed role-cell semantic review; the eight other source reviews remain grouped rather than clause-level.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Inventoried existing Level 2 and related source files and documented remaining reconciliation without inventing missing-file counts. |

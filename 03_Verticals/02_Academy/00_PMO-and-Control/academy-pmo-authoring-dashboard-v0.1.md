@@ -46,6 +46,8 @@ The [[academy-top-down-authoring-coverage-audit-v0.1|draft top-down audit]] maps
 
 [[academy-level2-navigation-index-v0.1|Level 2 navigation]] provides seven architecture views and links to all nine foundation sources, 11 existing systems, 26 existing components and their existing Level 3 files. No source documents were redrafted or relocated; navigation is draft and is not a completeness finding.
 
+**Completion inventory:** [[academy-level2-completion-inventory-v0.1|Existing versus pending Level 2 files]]; [[academy-level2-authorisation-action-audit-v0.1|59 Authorisation actions mapped to candidate boundaries]]. Full action/role reconciliation across the nine sources remains open; no missing-file count is established.
+
 ## Current architecture review
 
 [[academy-foundation-l2-l4-trace-index-v0.1|Nine-foundation Level 2 and Level 4 trace]] is drafted for review: 46 grouped requirements mapped to responsibility and cross-cutting evidence. Fine-grained authorisation/tenant, policy and failure-path verification remains open; it does not establish system/component completeness.
@@ -70,3 +72,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Recorded architecture organisation and communications approval; controlled promotion pending (D-471). |
 | v0.1 | 2026-11-23 | Linked nine-source architecture and cross-cutting draft trace. |
 | v0.1 | 2026-11-23 | Added Level 2 organisation and links to existing sources; detailed coverage remains open. |
+| v0.1 | 2026-11-23 | Linked Level 2 inventory and Authorisation matrix action mapping; remaining reconciliation explicit. |
