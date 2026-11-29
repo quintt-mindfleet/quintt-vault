@@ -470,6 +470,7 @@ tags: [academy, pmo, decisions, living]
 | D-450 | Decision | Founder approved the selected open-decision briefs and exact A12 current-link correction presented in PR #639, and directed further authoring. | Four [[academy-a12-open-decisions-and-source-consistency-batch-v1.0|decision briefs and correction proposal]] are approved at stated scope. Three link-only replacements were applied to [[academy-a12-decision-and-adr-registry-v1.3|A12 registry v1.3]] with predecessor preserved; no substantive technical, privacy or operational choice was made. Earlier AG assessment amendment remains separately pending. |
 | D-451 | Decision | Founder approved the selected FQP task-source trace batch presented in PR #640 and directed further authoring. | Five [[academy-fqp-task-source-trace-batch-v1.0|selected FQP task and supervision traces and their index]] are approved at stated scope; broader source coverage, calibration and operational authority remain open. The earlier AG learner-assessment amendment remains separately pending; no candidate, learner, development or release activity is authorised. |
 | D-452 | Decision | Founder approved the selected FDE continuing-project trace batch presented in PR #641 and directed further authoring. | Five [[academy-fde-continuing-project-trace-batch-v1.0|selected F1–F5 formative handoff traces and their index]] are approved at stated scope; scenario comparability, workload, accessibility and operational authority remain open. The earlier AG learner-assessment amendment remains separately pending; no learner, development or release activity is authorised. |
+| D-453 | Decision | Founder approved the selected FDE scenario-source comparison batch presented in PR #642 and directed further authoring. | Four [[academy-fde-scenario-source-comparison-batch-v1.0|three-pack comparisons, comparability review and index]] are approved at stated source-review scope; equal difficulty, accessibility, assessment suitability and operational authority remain unverified. Earlier AG learner-assessment amendment remains separately pending; no learner, development or release activity is authorised. |
 
 ## Changelog
 
@@ -504,3 +505,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded D-450 brief approval and exact A12 link correction. |
 | v0.1 | 2026-11-23 | Recorded D-451 selected FQP source-trace approval. |
 | v0.1 | 2026-11-23 | Recorded D-452 selected FDE project handoff approval. |
+| v0.1 | 2026-11-23 | Recorded D-453 selected FDE scenario comparison approval. |
