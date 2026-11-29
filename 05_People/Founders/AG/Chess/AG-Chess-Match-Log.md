@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.0
-canon_version: v1.0
+version: v1.1
+canon_version: v1.1
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,18 +27,15 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.0)
+## 1. THE AGREED PROTOCOL (as of v1.1)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
 ### 1.1 Sides
 
-| | Side | Notes |
-|---|---|---|
-| AG | **White** | Plays on the physical board, states the move |
-| Agent | **Black** | Replies with its move only |
+AG has the physical board and pieces, so AG states moves and moves them by hand. The agent has no board — it reconstructs the position from the move log in this file.
 
-Sides stay fixed for a match. Swapping sides is only by explicit agreement, and it is recorded below as a new match.
+**Colour is not fixed.** Either side may take White or Black in any match; who has which colour is recorded per match in §2 and at the top of each live-state section. The only constant is the interface: AG announces a move, the agent announces a move.
 
 ### 1.2 Piece letters (AG's notation)
 
@@ -53,6 +50,8 @@ Sides stay fixed for a match. Swapping sides is only by explicit agreement, and 
 
 Files are **a–h** (left to right from White's view), ranks are **1–8** (1 nearest White). So `e2`–`e3` is a Soldier stepping forward one square on White's king-file.
 
+The agent translates these into standard chess notation internally, because that is what a chess engine reads. AG never has to use standard notation.
+
 ### 1.3 Move syntax
 
 - Normal: `S E2 - E3`
@@ -66,13 +65,14 @@ Files are **a–h** (left to right from White's view), ranks are **1–8** (1 ne
 
 1. **Legality gate.** Every move is checked against the position *before* it is accepted. An illegal move is refused, with the reason in one or two lines, and the position is **unchanged** until a legal move arrives.
 2. **Chat is moves only.** No coaching, no "here's what you should play", no analysis in chat. Tournament discipline. Analysis and reasoning live in this file, not in the conversation.
-3. **Vault is the record.** The position in §3 of this file is the agent's working state. If the physical board and this record disagree, play **stops** and both sides reconcile from the last agreed move.
+3. **The vault is the agent's board.** This file is the only place the position is tracked. AG has the real board and can see it; the agent cannot. If the physical board and this record disagree, play **stops** and both sides reconcile from the last agreed move.
 4. **No takebacks** unless AG grants one, and the grant is logged.
 5. **Pins count.** A piece may not move if doing so exposes its own king — this was the exact error that had to be corrected twice in Game 1.
+6. **Colour can swap between matches.** Before each match the colours are agreed and written into §3. AG's piece letters are used by both sides regardless of colour, so `S E7-E5` is a legal announcement from AG whether AG is White or Black.
 
-### 1.5 Standing arrangement for Game 2
+### 1.5 Standing arrangement
 
-- Sides: AG White, agent Black.
+- Colour: agreed per match (Game 1 and Game 2: AG White, agent Black).
 - Chat output: the agent prints its move and the running move list. Nothing else.
 - All verification of legality happens here, in the vault, before the agent answers.
 
@@ -89,7 +89,8 @@ Files are **a–h** (left to right from White's view), ranks are **1–8** (1 ne
 
 ## 3. GAME 2 — LIVE STATE
 
-**Status:** awaiting White's first move
+**Colours:** AG White · agent Black
+**Status:** awaiting White's first move (AG)
 **Start position FEN:** `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1`
 
 ```
@@ -187,3 +188,4 @@ EOF
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
+| v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
