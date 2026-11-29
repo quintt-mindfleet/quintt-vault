@@ -112,7 +112,9 @@ tags: [academy, pmo, executive-dashboard, living]
 
 **Next FDE scenario batch:** [[academy-fde-scenario-source-comparison-batch-v1.0|FDE scenario source comparison batch]] contains four approved selected source comparisons spanning 12 fictional packs and a comparability review (D-453); no learner evidence, equivalence or release claimed. The earlier AG learner-assessment amendment remains separately pending.
 
-**Next AG practice batch:** [[academy-ag-practice-source-trace-batch-v0.1|AG practice source trace batch]] drafts selected lesson-companion and application source traces, not learner completion or assessment. The earlier AG learner-assessment amendment remains separately pending.
+**Next AG practice batch:** [[academy-ag-practice-source-trace-batch-v1.0|AG practice source trace batch]] contains approved selected lesson-companion and application source traces (D-454), not learner completion or assessment. The earlier AG learner-assessment amendment remains separately pending.
+
+**Next Lumi evaluation batch:** [[academy-lumi-style-evaluation-authoring-batch-v0.1|Lumi style evaluation authoring batch]] drafts source-linked style and behaviour evaluation examples; none executed and no model or release approved. The earlier AG learner-assessment amendment remains separately pending.
 
 ## Decisions, risks and controls
 
