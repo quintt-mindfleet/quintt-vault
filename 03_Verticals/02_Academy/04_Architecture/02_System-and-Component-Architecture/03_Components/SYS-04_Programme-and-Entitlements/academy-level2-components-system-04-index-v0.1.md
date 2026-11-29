@@ -30,7 +30,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-ag-completion-and-fde-study-gates-v1.0|AG completion and FDE study gates]] — approved at stated scope (D-479).
 
-**New Level 2 draft(s) for Founder review:** [[academy-l2-complimentary-access-and-administrative-override-v0.1|Complimentary access and override]].
+**Approved Level 2 architecture (D-484):** [[academy-l2-complimentary-access-and-administrative-override-v1.0|Complimentary access and override]].
 
 ## Foundational source groupings
 
