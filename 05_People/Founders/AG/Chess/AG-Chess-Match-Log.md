@@ -91,8 +91,8 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Status:** awaiting Black (AG) — move 12
-**Current position FEN:** `r1b1k1nr/ppp3p1/2n1q3/b2P2Bp/3p4/3B1N2/PP3PPP/RN1Q1RK1 b kq - 0 12`
+**Status:** awaiting Black (AG) — move 13
+**Current position FEN:** `r1b1k1nr/ppp3p1/2n5/b2q2Bp/3p4/3B1N2/PP1N1PPP/R2Q1RK1 b kq - 1 13`
 
 ```
 8  r n b q k b n r     Black (AG) at top
@@ -121,7 +121,8 @@ The agent translates these into standard chess notation internally, because that
 | 9 | B C1–E3 | S E6–E5 |
 | 10 | S C3–C4 | S E5×D4 |
 | 11 | B E3–G5 | Q F6–E6 |
-| 12 | S C4×D5 | — |
+| 12 | S C4×D5 | Q E6×D5 |
+| 13 | H B1–D2 | — |
 
 **Engine note (move 12).** The depth-4 search aborted on timeout, so this move is my own: `cxd5` forks the c6 horse and the e6 queen. The queen is the higher-value target, so `...Qxd5` is forced-ish and the horse cannot recapture without hanging the queen.
 
