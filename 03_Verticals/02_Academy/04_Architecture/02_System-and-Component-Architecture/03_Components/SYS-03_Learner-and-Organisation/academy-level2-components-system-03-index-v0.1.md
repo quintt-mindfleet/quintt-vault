@@ -33,7 +33,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved Level 2 architecture (D-484):** [[academy-l2-organisation-owner-transfer-and-closure-v1.0|Organisation owner transfer and closure]], [[academy-l2-organisation-report-generation-and-export-v1.0|Organisation reporting and export]].
 
-**New Level 2 handoff drafts for Founder review:** [[academy-l2-organisation-verification-and-registrant-authority-v0.1|Organisation verification]].
+**Approved Level 2 handoffs (D-489):** [[academy-l2-organisation-verification-and-registrant-authority-v1.0|Organisation verification]].
 
 ## Foundational source groupings
 
