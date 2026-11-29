@@ -16,6 +16,20 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
 
+## Current file count and placement check
+
+| Measured item | Result |
+|---|---|
+| Named existing Level 2 architecture cohort | **12 of 12 files exist and are in their Level 2 locations:** one integrated map and eleven individual logical system architectures. All are locked at their stated scope. |
+| Named systems | **11 of 11** each have an approved logical system architecture in their matching system folder. |
+| Named components | **26 of 26** have a responsibility row in the corresponding system architecture and are also in the integrated map. The component routes link directly to those actual definitions. |
+| Missing files in this named 12-file cohort | **0.** This does not establish that the cohort fully covers every foundational requirement. |
+| Individual component-architecture files | **0 existing separate files.** The 26 components are documented within the approved integrated and system architecture files. A one-file-per-component requirement has not been approved; do not count 26 new files as missing merely because the folders contain links. |
+| Additional Level 2 files needed beyond the named cohort | **Not yet determinable** until remaining foundation-to-Level-2 reconciliation identifies a concrete uncovered responsibility or conflict. Do not create speculative files or treat the existing approval as exhaustive completeness. |
+| Grouped component specifications | **11 approved files** exist in the specifications folder. They are Level 3 supporting specifications, not eleven missing Level 2 architecture files; some cover components from multiple systems. |
+
+The placement check compared the 26 unique component IDs in the actual 11 system-architecture tables to their corresponding component indexes. It checks this named cohort, not every clause of all Level 1 documents. No additional existing Level 2 architecture file was identified outside the agreed Level 2 destination during this scoped check. [[academy-level2-system-architecture-relocation-manifest-v0.1|The relocation manifest]] records the 11 earlier moves; no further source move was required by this check.
+
 ## Existing approved sources
 
 | File / group | Number of files | Status and Level |
@@ -68,3 +82,4 @@ No existing approved source was rewritten or promoted. Eleven logical system arc
 | v0.1 | 2026-11-23 | Linked Authorisation source role-cell transcription and evidence; detailed semantic review remains open. |
 | v0.1 | 2026-11-23 | Linked batch of eight selected substantive source reviews; exhaustive Level 2 coverage remains open. |
 | v0.1 | 2026-11-23 | Recorded relocation of 11 actual system architecture files into Level 2 folders; no substantive change. |
+| v0.1 | 2026-11-23 | Counted and checked physical Level 2 source placement and 26 component responsibility rows; further gap count remains unverified. |

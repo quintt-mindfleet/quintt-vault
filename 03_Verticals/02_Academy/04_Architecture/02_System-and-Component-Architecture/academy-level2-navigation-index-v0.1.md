@@ -20,6 +20,8 @@ This is an index of existing source documents, not a new approved architecture o
 
 **New batch:** [[academy-level2-semantic-review-batch-v0.1|Eight-source Level 2 substantive review]] compares 43 grouped source concerns to logical responsibility and existing approved requirement evidence; it is not exhaustive or an approval.
 
+**Physical file check:** [[academy-level2-completion-inventory-v0.1|12/12 named Level 2 architecture sources are in place; 26/26 component responsibilities have a corresponding row]]. No missing file in this named cohort; the number of further files, if any, depends on the incomplete foundation coverage check.
+
 ## Seven architecture views
 
 | View | Existing foundational sources | Navigation |
@@ -69,3 +71,4 @@ No Level 4 reorganisation, source-content edit, database, application, environme
 | v0.1 | 2026-11-23 | Linked Authorisation role-cell review. |
 | v0.1 | 2026-11-23 | Linked eight-source Level 2 review batch. |
 | v0.1 | 2026-11-23 | Recorded placement of actual approved logical system architecture files into Level 2 folders. |
+| v0.1 | 2026-11-23 | Added source placement and component-responsibility count. |

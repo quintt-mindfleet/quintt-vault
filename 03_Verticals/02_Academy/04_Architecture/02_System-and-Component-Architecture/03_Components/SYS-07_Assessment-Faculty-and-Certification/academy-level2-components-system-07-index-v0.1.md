@@ -22,6 +22,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 | CMP-16 | Faculty and FQP qualification | [[academy-component-spec-assessment-qualification-v1.0|component specification]] |
 | CMP-17 | Certificates and learner challenge | [[academy-component-spec-assessment-qualification-v1.0|component specification]] |
 
+**Actual approved component responsibility definitions:** [[academy-sys-07-assessment-faculty-architecture-v1.0|SYS-07 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. No separate component-architecture document has been assumed or created.
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -63,3 +65,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 |---|---|---|
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
 | v0.1 | 2026-11-23 | Updated route after logical system architecture relocation. |
+| v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
