@@ -32,7 +32,7 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 architecture (D-479):** [[academy-l2-learning-continuity-and-media-recovery-v1.0]].
 
-**New Level 2 drafts:** [[academy-l2-content-release-dependency-and-withdrawal-v0.1]], [[academy-l2-sensitive-support-access-and-review-v0.1]].
+**Approved Level 2 architecture (D-480):** [[academy-l2-content-release-dependency-and-withdrawal-v1.0]], [[academy-l2-sensitive-support-access-and-review-v1.0]].
 
 ## Foundational inputs and draft traces
 

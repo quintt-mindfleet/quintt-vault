@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # Persona Foundation — Level 2 view
 
-This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
+This **draft Level 2 architecture view** synthesises existing source-linked system and component responsibilities. It remains pending Founder review; its linked grouped trace is not exhaustive reconciliation or evidence of implementation.
 
 **Related Level 2 architecture documents:** [[academy-l2-persona-authority-and-handoff-v1.0]], [[academy-l2-trace-pause-and-recovery-v1.0]].
 
@@ -24,7 +24,24 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 architecture (D-478):** [[academy-l2-persona-tool-admission-and-action-boundary-v1.0]], [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0]].
 
-**New Level 2 drafts:** [[academy-l2-persona-charter-change-and-review-v0.1]], [[academy-l2-trace-access-correction-and-disposal-v0.1]], [[academy-l2-sensitive-support-access-and-review-v0.1]].
+**Approved Level 2 architecture (D-480):** [[academy-l2-persona-charter-change-and-review-v1.0]], [[academy-l2-trace-access-correction-and-disposal-v1.0]], [[academy-l2-sensitive-support-access-and-review-v1.0]].
+
+## Level 2 persona architecture — draft for review
+
+The [[academy-persona-foundation-architecture-v1.0|Persona Foundation]] defines governed AI identities. This view connects existing component responsibilities rather than introducing a new persona, hierarchy, agent or production service.
+
+| Boundary | Logical responsibility | Authority and failure |
+|---|---|---|
+| Identity and charter | CMP-11 identifies Lumi, Orbi, Pris and Nex, their approved purpose, charter/version, prohibitions and human reviewer; CMP-02 separately identifies persona, model, human requester and credential. | Founder is current reviewer. A future unavailable reviewer routes through Masterpod to Founder. A nickname is the same persona, and a charter alone is not enforcement or a credential. |
+| Knowledge and memory | CMP-14 retrieves only independently authorised programme or support material for the actor/task; CMP-13 uses relevant revisable learner preferences. | Approved programme content is primary for Tutor; permitted general knowledge is not automatically Academy policy. No unrestricted vault, protected keys, unrelated organisation data, automatic full-chat memory or cross-persona memory sharing. |
+| Work and handoff | CMP-12 identifies request, user, task, purpose and context; CMP-03 and the target boundary separately authorise reads, advice and actions. | Handoff transfers minimum authorised information, not privilege. Tell users AI identity and relevant handoffs. Routine authorised work need not be individually preapproved. |
+| Denial and human decision | CMP-19 routes every actual denied persona request via Nex to Founder; CMP-20 links minimised decision and outcome evidence. | Keep the original request denied while pending; group related retries without erasing events, not unrelated requests. Request-specific approval does not waive privacy, consent, context or independently authorised execution. |
+| Tools, models and change | Human-controlled CMP-11 governance assesses charter, tools and models for specific task/persona; CMP-24 exposes controlled interfaces. | No self-grant or self-edit. Evaluate each fallback separately, minimise data, check location/privacy and do not train on learner data without explicit approval. No production model or tool is selected. |
+| Pause, recovery and release | CMP-21 supports Founder pause at capability/persona/all scope, identifies stopped versus completed/unstoppable work and rechecks controls. | Other operators need separate authorisation; none appointed. Founder approves restart after kill-switch pause. Failed required safety tests block affected capability pending correction, retest and approval. |
+
+**Scoped collaboration:** Lumi may request advice on a disclosure; Pris receives only independently authorised material for its designated task and gives advice, while independent controls and accountable humans decide. If access is actually denied, it remains denied and goes via Nex for Founder review. This does not authorise a live interaction or a blanket audit of learner conversations. The approved [[academy-l2-persona-charter-change-and-review-v1.0|charter lifecycle]], [[academy-l2-persona-tool-admission-and-action-boundary-v1.0|tool boundary]] and [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0|model boundary]] carry detail.
+
+**Open:** reviewer and support capacity, precise tool permissions and inventory, model/provider, legal/retention basis, review evidence, release thresholds and queue recovery. The broader 13-persona vision does not grant another vertical automatic access. Candidate tests are not executed.
 
 ## Foundational inputs and draft traces
 
@@ -66,3 +83,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked tool/model Level 2 drafts. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Expanded this navigation into a substantive source-linked Level 2 architecture view for Founder review. |

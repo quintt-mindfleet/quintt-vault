@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 317; indexed master decisions D-001–479. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 318; indexed master decisions D-001–480. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -377,6 +377,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-477** — Founder reviewed and approved both Level 2 boundary drafts from PR #677 and directed continuation.
 - **D-478** — Founder approved both Level 2 tool/model boundary drafts from PR #678 and directed future authoring in batches…
 - **D-479** — Founder approved all five Level 2 lifecycle architecture drafts from PR #679 and directed continuation.
+- **D-480** — Founder approved all five Level 2 boundary architecture drafts from PR #680 and directed continuation.
 
 
 <!-- DECISION-IDS:END -->

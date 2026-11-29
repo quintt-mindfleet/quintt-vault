@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # Learning Experience — Level 2 view
 
-This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
+This **draft Level 2 architecture view** synthesises existing source-linked system and component responsibilities. It remains pending Founder review; its linked grouped trace is not exhaustive reconciliation or evidence of implementation.
 
 **Level 2 architecture:** [[academy-l2-lesson-delivery-and-content-lineage-v1.0]] supplements the existing system architecture.
 
@@ -30,7 +30,24 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 architecture (D-479):** [[academy-l2-learning-continuity-and-media-recovery-v1.0]], [[academy-l2-assessment-fairness-and-review-handoffs-v1.0]].
 
-**New Level 2 drafts:** [[academy-l2-current-context-and-revocation-v0.1]], [[academy-l2-content-release-dependency-and-withdrawal-v0.1]].
+**Approved Level 2 architecture (D-480):** [[academy-l2-current-context-and-revocation-v1.0]], [[academy-l2-content-release-dependency-and-withdrawal-v1.0]].
+
+## Level 2 learning experience architecture — draft for review
+
+[[academy-learning-experience-architecture-v1.2|Learning Experience]] and the [[academy-lesson-experience-and-content-blueprint-v1.1|Lesson Blueprint]] define the experience and approved boundaries. This view synthesises the shared components and does not amend approved lessons or select an interface design.
+
+| Learner stage | Component handoff and result | Boundary |
+|---|---|---|
+| Onboard and choose | CMP-26 presents a guided introduction and relevant recommendations; CMP-03/06 check account and programme eligibility. FDE can suggest an approved scenario by industry while allowing free choice. | Onboarding fields, notice and optionality remain open. Diagnostics are revisable, not diagnoses or default barriers. Controlled scenario changes need consequences/evidence handling, still to be specified. |
+| Learn lesson | CMP-09 supplies approved lesson/script/audio lineage; CMP-10 delivers authorised written and prepared audio in the approved order. | Written English is authoritative; teaching precedes practice. Free preview is two lessons per AG/FDE with no teaching Tutor. No mandatory playback or fixed screen count is assumed. |
+| Ask and practise | CMP-13/14 provide independently authorised paid Tutor help and approved relevant content; learner can request another explanation or approach. | Tutor adapts support, not required programme order; private help is not automatically formal evidence or sent to faculty/sponsor. Content progress, practice and competence remain distinct. |
+| Milestone learning session | CMP-26 offers a programme-defined available window and advance disclosure; CMP-13 conducts the AI interaction and CMP-15/16 route relevant evidence to assigned faculty. | Brief separates learner response, AI observation and uncertainty; faculty may inspect underlying evidence and challenge it. Every designated session is reviewed; whether progression waits is programme-specific, not a universal gate. |
+| Formal assessment and outcome | CMP-15/17 apply programme-defined notice, standards and protected evidence and route to an approved assigned human assessor. | A session counts formally only with prior notice, defined evidence/standards, assigned approved assessor and applicable feedback/challenge route. AI cannot independently certify. |
+| Continuity and support | CMP-10 offers last saved position and revisit subject to entitlement; SYS-08 offers appropriate support. | Inform learner if progress was not saved; do not promise recovery. During Tutor/audio outage, authorised reading may continue where technically possible. Required permission/trace failure blocks the affected interaction. |
+
+**Programme distinctions:** AG and FDE are separate programmes; FDE learner purchase is an AG+FDE bundle, and beyond free FDE preview full AG completion is verified, certificate may be pending. FDE build/test work uses local desktop/laptop and approved programme evidence; written learning is intended for mobile/desktop. No legacy capstone/viva or mandatory live demo is introduced.
+
+**Open:** programme-specific progression, milestones, onboarding notice and optionality, accessibility, saving, support/review capacity and lawful data handling. See [[academy-l2-learner-onboarding-and-milestones-v1.0|onboarding and milestones]] and [[academy-l2-learning-continuity-and-media-recovery-v1.0|continuity]]. No learner journey or test has been run.
 
 ## Foundational inputs and draft traces
 
@@ -79,3 +96,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Expanded this navigation into a substantive source-linked Level 2 architecture view for Founder review. |

@@ -72,7 +72,9 @@ tags: [academy, pmo, primary-view, living]
 
 **Level 2 approval (D-479):** [[academy-level2-completion-inventory-v0.1|Five Level 2 lifecycle documents]] are approved at stated scope; full foundation coverage and role-cell semantic verification remain open.
 
-**Current Level 2 batch (D-479):** Five prior lifecycle documents are approved at stated scope; [[academy-level2-completion-inventory-v0.1|five new Level 2 boundary drafts]] await review. Full foundation coverage and role-cell semantic verification remain open.
+**Level 2 approval (D-480):** [[academy-level2-completion-inventory-v0.1|Five Level 2 boundary documents]] are approved at stated scope. Full foundation coverage and role-cell semantic verification remain open.
+
+**Current Level 2 batch (D-480):** Five existing Level 2 views now contain substantive draft architecture for Founder review; Assessment and Tutor views remain navigation-oriented. [[academy-level2-completion-inventory-v0.1|See the batch and outstanding coverage]].
 
 ## Changelog
 
@@ -103,3 +105,4 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | Recorded D-477 approval and new tool/model boundary drafts. |
 | v0.1 | 2026-11-23 | Recorded D-478 and five new Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Recorded D-479 approval and five new Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Recorded D-480 approval and substantive authoring in five Level 2 architecture views. |

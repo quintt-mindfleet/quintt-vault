@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # Programme and Content — Level 2 view
 
-This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
+This **draft Level 2 architecture view** synthesises existing source-linked system and component responsibilities. It remains pending Founder review; its linked grouped trace is not exhaustive reconciliation or evidence of implementation.
 
 **Related Level 2 architecture documents:** [[academy-l2-lesson-delivery-and-content-lineage-v1.0]], [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0]], [[academy-l2-organisation-seats-and-entitlements-v1.0]].
 
@@ -24,7 +24,20 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 architecture (D-479):** [[academy-l2-ag-completion-and-fde-study-gates-v1.0]], [[academy-l2-learning-continuity-and-media-recovery-v1.0]].
 
-**New Level 2 drafts:** [[academy-l2-content-release-dependency-and-withdrawal-v0.1]].
+**Approved Level 2 architecture (D-480):** [[academy-l2-content-release-dependency-and-withdrawal-v1.0]].
+
+## Level 2 programme and content architecture — draft for review
+
+[[academy-programme-and-content-architecture-v1.3|Programme and Content]], [[academy-lesson-experience-and-content-blueprint-v1.1|Lesson Blueprint]] and [[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus Boundary]] govern meaning and access. This view connects the approved sources once across SYS-04/05/06/07/11; it does not create a separate curriculum or replace approved AG/FDE lessons and scripts.
+
+1. **Programme authority and structure:** Quintuple governs AG/FDE curriculum, faculty and assessment. CMP-09 relates approved programme, capability, modules, lessons and ordering; FDE may have units, while assessment/project evidence may span lessons. No general prior AI/governance knowledge for AG or coding knowledge for FDE learner entry is imposed. CMP-08 verifies full AG completion before FDE study beyond preview; certificate can be pending.
+2. **Source and author:** Distinguish source evidence/rights, approved English written lesson, separately approved English Tutor script, practice and protected formal/faculty material. English written content is the master meaning; a conflicting script is reviewed rather than silently overriding it. Proposed ordered-step vocabulary and authoring categories remain proposals, not an approved schema or a new curriculum. CMP-09 tracks applicable source, version, review and release authority.
+3. **Deliver and retrieve:** CMP-10/26 deliver the approved version in the programme-defined sequence after identity and entitlement checks. CMP-14 retrieves only explicitly approved and independently authorised material for the relevant persona and task. Formal answer keys, private assessor instructions, unrelated organisation data and internal vault material are not ordinary Tutor knowledge; metadata or location alone does not enforce access.
+4. **Media and localisation:** The Founder's team generates, QCs and approves prepared audio from approved scripts; Founder uploads approved `Audio/` output under the stated process, without overwriting earlier files. Separate source-script version and audio revision. Written English and prepared English audio are required for first release. Regional scripts/audio are later work, with meaning, language and audio quality reviewed; Edge-TTS.com operator, terms, rights and geography remain unverified.
+5. **Change and correction:** A report or AI suggestion enters authorised human review, not automatic rewriting. Assess a substantive change's effects on lessons, scripts, practice, corpus, translations, audio, assessment and learners; obtain Founder or explicitly delegated content-authority approval. Appropriately withdraw materially wrong content from future use, retain lineage and handle learner version transition/notice through an approved process. Do not assume every asset must regenerate.
+6. **Review and release boundaries:** Capability, accuracy, teaching, language/audio, assessment/access and approval/lineage require appropriate evidence and human authority. An audio upload or existing file is not a completed release gate. SYS-07 protects formal standards and human assessment, SYS-09 traces relevant decisions, and SYS-11 offers independently controlled future data/file interfaces.
+
+See [[academy-l2-ordered-lesson-content-boundaries-v1.0|ordered lesson boundary]], [[academy-l2-content-release-dependency-and-withdrawal-v1.0|release dependencies]] and [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|corpus admission]] for source-derived detail. Exact identifiers, supported step types, transition rules, reviewer capacity, provider terms, publication mechanism and accessibility criteria remain open. No content generation, ingestion, upload, test or release is claimed.
 
 ## Foundational inputs and draft traces
 
@@ -76,3 +89,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 boundary drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Expanded this navigation into a substantive source-linked Level 2 architecture view for Founder review. |

@@ -33,7 +33,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-secondary-email-verification-and-recovery-v1.0|Secondary email verification and recovery]] — approved at stated scope (D-479).
 
-**New Level 2 draft:** [[academy-l2-current-context-and-revocation-v0.1|Current context and access revocation]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-current-context-and-revocation-v1.0|Current context and access revocation]] — approved at stated scope (D-480).
 
 ## Foundational source groupings
 

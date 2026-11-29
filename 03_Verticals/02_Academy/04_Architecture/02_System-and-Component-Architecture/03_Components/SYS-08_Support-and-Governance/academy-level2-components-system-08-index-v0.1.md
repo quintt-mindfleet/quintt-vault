@@ -29,7 +29,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-persona-denial-decision-and-recheck-v1.0|Persona denial, decision and recheck]] — approved at stated scope (D-475).
 
-**New Level 2 draft:** [[academy-l2-sensitive-support-access-and-review-v0.1|Sensitive support access and review]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-sensitive-support-access-and-review-v1.0|Sensitive support access and review]] — approved at stated scope (D-480).
 
 ## Foundational source groupings
 

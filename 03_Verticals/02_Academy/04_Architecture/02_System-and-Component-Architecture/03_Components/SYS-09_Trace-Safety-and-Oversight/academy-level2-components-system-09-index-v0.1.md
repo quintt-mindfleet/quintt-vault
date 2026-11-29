@@ -27,7 +27,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 - [[academy-l2-trace-pause-and-recovery-v1.0|Trace, pause and recovery]] — approved at stated scope (D-473)
 
-**New Level 2 draft:** [[academy-l2-trace-access-correction-and-disposal-v0.1|Trace access, correction and lawful disposal]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-trace-access-correction-and-disposal-v1.0|Trace access, correction and lawful disposal]] — approved at stated scope (D-480).
 
 ## Foundational source groupings
 

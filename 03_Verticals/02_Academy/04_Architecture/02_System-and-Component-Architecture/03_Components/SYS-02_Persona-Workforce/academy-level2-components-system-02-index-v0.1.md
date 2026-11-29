@@ -29,7 +29,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-persona-tool-admission-and-action-boundary-v1.0|Persona tool admission and action boundary]] — approved at stated scope (D-478).
 
-**New Level 2 draft:** [[academy-l2-persona-charter-change-and-review-v0.1|Persona charter change and human review]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-persona-charter-change-and-review-v1.0|Persona charter change and human review]] — approved at stated scope (D-480).
 
 ## Foundational source groupings
 

@@ -14,7 +14,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 # Operating — Level 2 view
 
-This navigation brings existing Level 1 and Level 2 sources together. Mappings below repeat the **draft grouped trace** as an index, not a new approved architecture, exhaustive reconciliation or proof of coverage.
+This **draft Level 2 architecture view** synthesises existing source-linked system and component responsibilities. It remains pending Founder review; its linked grouped trace is not exhaustive reconciliation or evidence of implementation.
 
 **Related Level 2 architecture documents:** [[academy-l2-organisation-seats-and-entitlements-v1.0]], [[academy-l2-persona-authority-and-handoff-v1.0]], [[academy-l2-trace-pause-and-recovery-v1.0]].
 
@@ -28,7 +28,24 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Approved Level 2 architecture (D-479):** [[academy-l2-sponsored-seat-reservation-and-credit-v1.0]], [[academy-l2-ag-completion-and-fde-study-gates-v1.0]].
 
-**New Level 2 drafts:** [[academy-l2-persona-charter-change-and-review-v0.1]], [[academy-l2-trace-access-correction-and-disposal-v0.1]].
+**Approved Level 2 architecture (D-480):** [[academy-l2-persona-charter-change-and-review-v1.0]], [[academy-l2-trace-access-correction-and-disposal-v1.0]].
+
+## Level 2 operating architecture — draft for review
+
+The [[academy-operating-architecture-v1.1|Operating Foundation]] defines Academy as a governed learning and qualification platform. This view synthesises existing system and component authorities into an end-to-end operating architecture; it is not a new system, service topology or approval of implementation.
+
+| Operating transition | Primary logical responsibilities and output | Control or unresolved boundary |
+|---|---|---|
+| Establish relationship | SYS-01 establishes identity and checks the particular grant; SYS-03 establishes any verified organisation, delegated roles and sponsored account. | B2C and each B2B account and email remain separate; a shared person or infrastructure does not merge records. |
+| Commit and allocate | SYS-10 establishes trusted payment or controlled reconciliation; SYS-04 determines programme entitlement/validity and SYS-03 reserves or assigns eligible seats. | Client payment claims do not activate access. Purchase, entitlement, AG completion, qualification and faculty assignment are distinct. Organisation invitation reserves a seat; cancellation or expiry releases it. |
+| Access and learn | SYS-05 delivers approved lessons; SYS-06 provides independently authorised paid Tutor support. First two lessons of AG/FDE are available in written and prepared audio to eligible verified free users without Tutor. | SYS-04 verifies complete AG requirements before FDE study beyond preview; an issued certificate may be pending. Fixed programme order governs; adaptation does not redesign it. |
+| Review and certify | SYS-07 receives disclosed programme-defined evidence and assigns an approved human to decide formal assessment. A separately authorised process issues an earned certificate. | AI can advise but cannot independently certify; assignment, conflicts, feedback and challenge are protected. A valid timely submission may be reviewed after expiry without extending general access. |
+| Support and governance | SYS-08 offers appropriate Orbi or human support and routes actually denied persona requests through Nex to Founder. SYS-09 records minimised decisions and coordinates pause/recovery. | Support access is separately authorised; Founder approval of a denied persona request is request-specific and followed by fresh privacy, context and execution checks. |
+| Runtime and continuity | SYS-11 supplies controlled data, file and model interfaces; each protected boundary checks current actor, purpose, context and permission. | India learner-data storage and AI processing are the direction; production providers remain open. A required permission/trace failure blocks affected work; authorised reading may remain available during a Tutor/audio outage where technically possible. |
+
+**Cross-boundary example:** A sponsored learner uses FDE preview, accepts a paid invitation and requests further FDE study. SYS-03 verifies the reservation/relationship; SYS-10 establishes trusted payment where required; SYS-04 independently checks FDE entitlement and verified full AG completion; SYS-05 serves only permitted content. A later human-assessed outcome and certificate are separate SYS-07 decisions. On loss of sponsorship, sponsored-record access stops but an earned certificate remains independently retainable through a separately defined process. This is a logical scenario, not a tested service.
+
+**Open:** proof and verification of existing AG completion, human capacity, privacy/retention, provider/location evidence, operational recovery, commercial terms and release decisions. Use [[academy-l2-governed-learner-journey-v1.0|governed learner journey]] and [[academy-l2-ag-completion-and-fde-study-gates-v1.0|programme gates]] for detailed boundaries. Candidate checks are unexecuted.
 
 ## Foundational inputs and draft traces
 
@@ -73,3 +90,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked tool/model Level 2 drafts. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary drafts. |
+| v0.1 | 2026-11-23 | Expanded this navigation into a substantive source-linked Level 2 architecture view for Founder review. |
