@@ -20,7 +20,7 @@ This is a navigation page, not a fourth dashboard. The three primary PMO views a
 2. [[academy-pmo-documentation-master-index-v0.1|Documentation master index]] — what exists, what is needed and where to find it.
 3. [[academy-pmo-decisions-risks-open-items-v0.1|Decisions, risks and open items]] — what requires a decision or attention.
 
-[[academy-experience-interaction-batch-v0.1|Academy product interaction drafts]] are the current batch for review; [[academy-observability-operations-batch-v1.0|observability and operations]] are approved at stated scope.
+[[academy-infrastructure-design-batch-v0.1|Infrastructure design drafts]] are the current batch for review; [[academy-experience-interaction-batch-v1.0|product interaction specifications]] are approved at stated scope.
 
 A development execution register will be prepared later from sufficiently complete requirements; development and release need separate authority. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records supporting file moves. The [[academy-pmo-master-index-v0.1|existing master index]] remains authoritative for decisions. Existing trackers remain transitional source records; their older summaries can be stale. Return to [Academy Start Here](../START-HERE.md).
 

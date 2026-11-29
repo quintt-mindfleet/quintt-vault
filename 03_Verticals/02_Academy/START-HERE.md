@@ -21,7 +21,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Current PMO direction (D-465):** Use the [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] to reach the three primary views. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records approved moves; development planning remains deferred.
 
-**Current authoring batch (D-467):** [[academy-experience-interaction-batch-v0.1|Academy product interaction drafts]]; [[academy-observability-operations-batch-v1.0|observability and operations]] approved at stated scope.
+**Current authoring batch (D-468):** [[academy-infrastructure-design-batch-v0.1|Infrastructure design requirements drafts]]; [[academy-experience-interaction-batch-v1.0|product interaction specifications]] approved at stated scope.
 
 ## Founder: where do I go?
 
@@ -101,7 +101,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `00_PMO-and-Control` | 11 |
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 15 |
-| `03_Governance-and-Compliance` | 41 |
+| `03_Governance-and-Compliance` | 42 |
 | `04_Architecture` | 103 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 80 |
@@ -112,7 +112,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `11_Commercial` | 0 |
 | `12_Programmes` | 406 |
 | `13_Tutor-Scripts` | 98 |
-| `14_Infrastructure` | 1 |
+| `14_Infrastructure` | 13 |
 | `Archive` | 50 |
 
 <!-- ACADEMY-DIRECTORY-INVENTORY:END -->
