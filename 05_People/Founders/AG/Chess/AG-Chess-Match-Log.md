@@ -92,7 +92,7 @@ The agent translates these into standard chess notation internally, because that
 
 **Colours:** agent White · AG Black
 **Status:** awaiting Black (AG) — move 17
-**Current position FEN:** `r1b1k2r/ppp1n3/2n2p2/3q4/3p3p/3B1N2/PP2QPPP/R4RK1 w kq - 2 17`
+**Current position FEN:** `r1b1k2r/ppp1n3/2n2p2/3q4/2Bp3p/5N2/PP2QPPP/R4RK1 b kq - 3 17`
 
 ```
 8  r n b q k b n r     Black (AG) at top
@@ -126,8 +126,11 @@ The agent translates these into standard chess notation internally, because that
 | 14 | Q D1×D2 | S H5–H4 |
 | 15 | B G5–F6 | S G7×F6 |
 | 16 | Q D2–E2 + | H G8–E7 |
+| 17 | B D3–C4 | — |
 
 **AG's `H G8–E2` query (move 16).** g8 held the horse (not a bishop), and e2 held my queen — the move was unreachable and would have been a capture of the queen by a piece that could not get there. AG confirmed it was a typo for `H G8–E7`, the honest block on the e-file.
+
+**Move 17 note.** `Bc4` hits the d5 queen and c4 is covered by the e2 queen, so `...Qxc4` costs Black a queen for a bishop. Plain development with tempo rather than a deep plan.
 
 **Engine note (move 12).** The depth-4 search aborted on timeout, so this move is my own: `cxd5` forks the c6 horse and the e6 queen. The queen is the higher-value target, so `...Qxd5` is forced-ish and the horse cannot recapture without hanging the queen.
 
