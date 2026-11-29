@@ -35,7 +35,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved Level 2 architecture (D-484):** [[academy-l2-orbi-support-allowance-and-human-route-v1.0|Orbi allowance and human route]].
 
-**New Level 2 handoff draft for Founder review:** [[academy-l2-personal-data-request-and-record-boundaries-v0.1|Personal-data requests]].
+**Approved Level 2 handoff (D-488):** [[academy-l2-personal-data-request-and-record-boundaries-v1.0|Personal-data requests]].
 
 ## Foundational source groupings
 

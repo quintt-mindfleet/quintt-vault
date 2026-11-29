@@ -27,6 +27,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved source-derived architecture (D-483):** [[academy-l2-learning-reminder-eligibility-and-stop-v1.0|Optional learning reminders]].
 
+**New Level 2 handoff drafts for Founder review:** [[academy-l2-organisation-seat-quote-and-payment-verification-v0.1|Organisation seat quote and payment]].
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -46,3 +48,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked new substantive Level 2 draft. |
 | v0.1 | 2026-11-23 | Linked new source-derived Level 2 boundary draft(s) for review. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 handoff draft(s) for review. |

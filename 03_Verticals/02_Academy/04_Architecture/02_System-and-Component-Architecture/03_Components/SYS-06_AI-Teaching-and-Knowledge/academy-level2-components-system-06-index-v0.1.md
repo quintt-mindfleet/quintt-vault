@@ -31,7 +31,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Level 2 architecture:** [[academy-l2-tutor-style-selection-and-safeguards-v1.0|Tutor style selection and safeguards]] — approved at stated scope (D-476).
 
-**New Level 2 handoff draft for Founder review:** [[academy-l2-tutor-usage-and-cost-attribution-v0.1|Tutor cost attribution]].
+**Approved Level 2 handoff (D-488):** [[academy-l2-tutor-usage-and-cost-attribution-v1.0|Tutor cost attribution]].
 
 ## Foundational source groupings
 
