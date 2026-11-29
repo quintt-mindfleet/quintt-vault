@@ -16,6 +16,8 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 This is an index of existing source documents, not a new approved architecture or a completed semantic reconciliation. It organises the approved integrated map under seven architectural views and provides routes to the **11 existing logical systems and 26 existing logical components**. The 11 system designs and 11 grouped component specifications remain in their current Level 3 locations, with their original approval and version history. Folder counts do not decide product architecture, build topology, repositories or number of components.
 
+**Current status:** [[academy-level2-completion-inventory-v0.1|Completed and pending file inventory]] and [[academy-level2-authorisation-action-audit-v0.1|59-action Authorisation matrix boundary mapping]] record work and remaining reconciliation; neither is a completed semantic review.
+
 ## Seven architecture views
 
 | View | Existing foundational sources | Navigation |
@@ -57,3 +59,4 @@ No Level 4 reorganisation, source-content edit, database, application, environme
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
+| v0.1 | 2026-11-23 | Linked Level 2 file inventory and Authorisation action mapping. |
