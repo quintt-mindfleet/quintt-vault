@@ -27,7 +27,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 - [[academy-l2-organisation-seats-and-entitlements-v1.0|Organisation, invitations and entitlement boundaries]] — approved at stated scope (D-473)
 
-**Authorisation action-architecture draft:** [[academy-l2-organisation-authority-and-reporting-v0.1|Organisation authority and reporting]] — pending Founder review.
+**Authorisation action architecture:** [[academy-l2-organisation-authority-and-reporting-v1.0|Organisation authority and reporting]] — approved at stated scope (D-474).
 
 ## Foundational source groupings
 

@@ -23,7 +23,7 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Actual approved component responsibility definitions:** [[academy-sys-11-infrastructure-operations-architecture-v1.0|SYS-11 system architecture — Purpose and components]]. The approved [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]] is the other Level 2 source. Separate source-derived architecture documents, where listed here, supplement those approved sources; see each document for status.
 
-**Next Level 2 draft:** [[academy-l2-data-service-and-operational-boundaries-v0.1|Data, service and operational boundaries]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-data-service-and-operational-boundaries-v1.0|Data, service and operational boundaries]] — approved at stated scope (D-474).
 
 ## Foundational source groupings
 

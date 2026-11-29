@@ -18,7 +18,7 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Related Level 2 architecture documents:** [[academy-l2-lesson-delivery-and-content-lineage-v1.0]], [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0]], [[academy-l2-organisation-seats-and-entitlements-v1.0]].
 
-**Next batch, draft for review:** [[academy-l2-programme-content-change-and-localisation-v0.1]].
+**Approved architecture (D-474):** [[academy-l2-programme-content-change-and-localisation-v1.0]].
 
 ## Foundational inputs and draft traces
 

@@ -18,9 +18,11 @@ This navigation brings existing Level 1 and Level 2 sources together. Mappings b
 
 **Related Level 2 architecture documents:** [[academy-l2-identity-and-address-lifecycle-v1.0]], [[academy-l2-scoped-authorisation-boundaries-v1.0]], [[academy-l2-organisation-seats-and-entitlements-v1.0]].
 
-**Next batch, draft for review:** [[academy-l2-payment-status-and-learner-communications-v0.1]], [[academy-l2-support-disclosure-and-human-review-v0.1]].
+**Approved architecture (D-474):** [[academy-l2-payment-status-and-learner-communications-v1.0]], [[academy-l2-support-disclosure-and-human-review-v1.0]].
 
-**Action-level architecture drafts:** [[academy-l2-platform-administration-and-sensitive-access-v0.1]], [[academy-l2-organisation-authority-and-reporting-v0.1]], [[academy-l2-teaching-assessment-and-entitlement-authorisation-v0.1]]. The source role cells remain authoritative.
+**Approved action-level architecture (D-474):** [[academy-l2-platform-administration-and-sensitive-access-v1.0]], [[academy-l2-organisation-authority-and-reporting-v1.0]], [[academy-l2-teaching-assessment-and-entitlement-authorisation-v1.0]]. The source role cells remain authoritative.
+
+**Next Level 2 lifecycle drafts:** [[academy-l2-persona-denial-decision-and-recheck-v0.1]], [[academy-l2-learner-memory-and-record-boundaries-v0.1]].
 
 ## Foundational inputs and draft traces
 
@@ -62,3 +64,4 @@ The actual approved files are stored once in their respective Level 2 system fol
 | v0.1 | 2026-11-23 | Linked additional source-derived Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Linked next batch of source-derived Level 2 drafts. |
 | v0.1 | 2026-11-23 | Linked action-level authorisation architecture drafts. |
+| v0.1 | 2026-11-23 | Linked source-derived Level 2 lifecycle drafts. |

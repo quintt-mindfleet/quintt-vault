@@ -25,7 +25,9 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Shared Level 2 architecture:** [[academy-l2-persona-authority-and-handoff-v1.0]] describes cross-system responsibilities; stored once in its primary component folder.
 
-**Next Level 2 draft:** [[academy-l2-support-disclosure-and-human-review-v0.1|Support, disclosure and human review]] — pending Founder review.
+**Level 2 architecture:** [[academy-l2-support-disclosure-and-human-review-v1.0|Support, disclosure and human review]] — approved at stated scope (D-474).
+
+**New Level 2 draft:** [[academy-l2-persona-denial-decision-and-recheck-v0.1|Persona denial, decision and recheck]] — pending Founder review.
 
 ## Foundational source groupings
 
@@ -54,3 +56,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Added direct link to the existing approved component definitions in the system architecture. |
 | v0.1 | 2026-11-23 | Linked shared cross-system architecture draft. |
 | v0.1 | 2026-11-23 | Linked new substantive Level 2 draft. |
+| v0.1 | 2026-11-23 | Linked next source-derived Level 2 lifecycle draft. |
