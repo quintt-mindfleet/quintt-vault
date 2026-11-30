@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 206; indexed master decisions D-001–514. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 207; indexed master decisions D-001–515. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -266,6 +266,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-504** — Founder approved eleven Tutor style, learning-context and assigned faculty review conditions and directed the…
 - **D-505** — Founder approved twelve optional learning reminder boundary conditions and directed the next batch.
 - **D-510** — Founder approved twelve programme capability map and learner destination conditions and directed the next batch.
+- **D-515** — Founder approved twelve learning continuity and recovery conditions and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
