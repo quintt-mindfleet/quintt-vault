@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 179 grouped matches, no partial group with a handoff draft pending, and 5 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 181 grouped matches and 3 not yet verified; two scoped AUT-21 handoff clarifications are drafted for approval; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -229,10 +229,12 @@ When an item changes, record the decision in the existing authoritative master a
 
 **D-522 approved:** [[academy-support-and-entitlement-action-handoffs-final-batch-v1.0|support and entitlement action handoffs]], allocated once across [[academy-support-governance-trace-safety-detailed-specification-v2.1|Support v2.1]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.7|Organisation v1.7]].
 
-**Historical D-523/D-524:** [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|D-523 review]] recorded six U groups at that time; [[academy-corpus-routine-persona-review-controlled-amendment-proposal-v1.0|D-524]] corrected routine-review wording in Corpus v1.2. The subsequent [[academy-level3-corpus-persona-closure-comparison-v0.1|item-by-item comparison]] closes COR-18 at grouped documentation scope only; five groups remain U. Actual decisions, conflict work and release gates remain open.
+**Historical D-523/D-524:** [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|D-523 review]] recorded six U groups at that time; [[academy-corpus-routine-persona-review-controlled-amendment-proposal-v1.0|D-524]] corrected routine-review wording in Corpus v1.2. The subsequent [[academy-level3-corpus-persona-closure-comparison-v0.1|item-by-item comparison]] closes COR-18 at grouped documentation scope only; three groups remain U after subsequent OP-02/PER-25 comparisons. Actual decisions, conflict work and release gates remain open.
 
 **Scope overview:** [[academy-level3-scope-status-report-v0.1|twelve-area Level 3 status report]] distinguishes approved and draft material, remaining source verification, decisions and unexecuted checks.
 
 **Further six-group work:** [[academy-level3-six-group-detailed-source-verification-v0.1|detailed source verification]] compares 25 AG companion prompts, five FDE project activities and 17 selected capability/formal-source leads and re-examines the other four groups. None of the six is yet fully verified; no tests or release are claimed.
 
-**D-525:** Founder approved the [[academy-programme-capability-formal-evidence-comparison-v1.0|programme capability-to-formal-evidence comparison]] as a review aid; its predecessor and stated limitations remain. The queue remains 179 C / 5 U; no new assessment standard or release is approved.
+**D-525:** Founder approved the [[academy-programme-capability-formal-evidence-comparison-v1.0|programme capability-to-formal-evidence comparison]] as a review aid; its predecessor and stated limitations remain. At D-525 the queue was 179 C / 5 U; it is now 181 C / 3 U after subsequent OP-02/PER-25 comparisons; no new assessment standard or release is approved.
+
+**Minimal closure:** [[academy-level3-minimal-closure-decisions-v0.1|closure comparison and decision pack]] closes OP-02 and PER-25 at grouped documentation scope; AUT-21, LEA-07 and ASS-01 remain U. Two role clarifications and the FDE final-standard proposal await explicit approval. Detailed interfaces, applicable source conflicts, privacy, tests and release remain separate gates.
