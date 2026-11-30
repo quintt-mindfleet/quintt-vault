@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 21 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 404 |
+| `04_Architecture` | 405 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 122 |
+| `09_Engineering-and-Build` | 131 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -203,3 +203,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-561:** [[academy-operation-record-policy-evidence-batch-approval-v1.0|Operation-to-record/policy traces]] approved at stated working scope; [[academy-cross-domain-contract-packs-batch-v0.1|subsequent contract packs]] remain draft. No candidate tests have run.
 
 **D-562:** [[academy-cross-domain-contract-packs-approval-v1.0|Cross-domain contract packs]] approved at stated working scope; [[academy-record-integrity-design-packs-batch-v0.1|eight subsequent record-integrity packs]] remain draft. Candidate checks are unexecuted.
+
+**D-563:** [[academy-record-integrity-design-packs-approval-v1.0|Record-integrity packs]] approved at stated working scope; [[academy-technology-delivery-decision-batch-v0.1|eight subsequent technology/delivery briefs]] remain draft. No package or infrastructure selection or test execution is implied.
