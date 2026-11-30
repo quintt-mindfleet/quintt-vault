@@ -92,18 +92,18 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 19
-**Current position FEN:** `r1b2rk1/pp3pp1/2pbp3/6B1/3Pn3/2P4Q/PP3P1P/R3K1R1 w Q - 0 19`
+**Status:** awaiting White (AG) — move 20
+**Current position FEN:** `r1b2rk1/pp3pp1/2p1p3/6B1/3Pn1Q1/2P5/PP3P1b/R3K1R1 w Q - 0 20`
 
 ```
 8  r . b . . r k .     Black king castled short
 7  p p . . . p p .     d7 + e7 + h7 empty
-6  . . p b p . . .     c6 + e6 Black soldiers, d6 Black bishop
+6  . . p . p . . .     c6 + e6 Black soldiers
 5  . . . . . . B .     g5 White bishop
-4  . . . P n . . .     d4 White soldier, e4 Black horse
-3  . . P . . . . Q     c3 White soldier, h3 White queen
-2  P P . . . P . P     a2 + b2 + f2 + h2 White soldiers
-1  R . . . K . R .     Rh1→g1 (White rook), Rh8→f8 earlier
+4  . . . P n . Q .     d4 White soldier, e4 Black horse, g4 White queen
+3  . . P . . . . .     c3 White soldier
+2  P P . . . P . b     h2 Black bishop; a2 + b2 + f2 White soldiers
+1  R . . . K . R .     g1 White rook, g8 Black king, f8 Black rook
    a b c d e f g h
 ```
 
@@ -131,7 +131,8 @@ The agent translates these into standard chess notation internally, because that
 | 16 | S G4–G5 | S H6×G5 |
 | 17 | B F4×G5 | B E7×D6 |
 | 18 | R H1–G1 | H F6×E4 |
-| 19 | — | — |
+| 19 | Q H3–G4 | B D6×H2 |
+| 20 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -143,6 +144,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **19…Bxh2** (move 19, after `19.Qg4`). Material: White 2885 → **2785**, Black 2585 — White's lead is down to 200 (about two soldiers). The d6 bishop takes the h2 soldier for nothing; h2 was defended by nothing, and the g4 queen does *not* cover h2. Nothing of mine is en prise afterwards: `attackers(BLACK,'h2')` = none, and White's only captures are `Qxe4` (met by `...Bxg1`, when the exchange balance is 2285–2270, i.e. dead level) and `Qxe6` (met by `...Bxe6`/`...fxe6`, queen for a soldier — a blunder). No White check, no mate-in-one. The scripted search on the resulting position also has White's best as quiet rook moves (`Rh1`/`Rg2`, +150–200), which is the machine saying White has nothing forcing.
 - **18…Nxe4** (move 18, after `18.Rg1`). **Wins a bishop for free.** White's e4 bishop had *no defenders* (`attackers(WHITE,'e4') == []`) and my f6 horse takes it; after the capture nothing attacks the horse, so there is no recapture at all. Material: White 3220 → **2885**, Black 2585 — White's lead is down to 300 (roughly a bishop minus a soldier), the smallest it has been since the queen fell. This is the scripted engine's top move too (`Nxe4` 420 vs next `Bxh2` 480 on its inverted scale). Audit after the move: White's *only* capture is `Qxe6`, and that loses the queen (`...Bxe6`, `...fxe6`, `...Nxg5`, `...Nxc3`, `...Nxf2` all available); no White mate-in-one. Note White also played `Rg1` connecting the rooks — the g-file is now genuinely contested, so I keep the h2 attack in reserve rather than grabbing a soldier.
 - **17…Bxd6** (move 17, after `17.Bxg5`). **Wins a whole horse.** The White horse that jumped to d6 on move 13 had *no defenders at all* — `attackers(WHITE,'d6')` was empty — and my e7 bishop takes it for free. Material by exact replay: before the capture White 3535 / Black 2585; after it White 3220 / Black 2585 — the horse (315) simply leaves the board and White gets nothing back, because the bishop on d6 is attacked by nothing and defended by nothing that matters. The engine's independent 3-ply search on this exact position also ranks `Bxd6` first by a wide margin (+1110 for White vs +640 for the next best), which is the machine agreeing that taking is best for me. Audit after: White's captures are `Bxf6` (met by `...gxf6`, and it abandons the g5 bishop's defence — White trades bishop for horse, i.e. loses nothing but gains nothing), `Bxc6` (`...bxc6`, bishop for soldier) and `Qxe6` (`...fxe6`, queen for a soldier — a blunder). No White mate-in-one, and White's only checks are `Bh7+`, `Qh7+`, `Qh8+`, all answered by the king or by `...Nxh7`.
 - **16…hxg5** (move 16, after `16.g5`). Takes the soldier on g5 with the h6 soldier. The engines's top pick and also audit-clean: afterwards White's captures (`Nxc8`, `Nxf7`, `Nxb7`, `Bxg5`, `Bxc6`, `Qxe6`) each cost White more than they win — `Bxg5` in particular allows `...f6` hitting the bishop and the d4 soldier. Material now White 3535 / Black 2685 (queen for two soldiers).
