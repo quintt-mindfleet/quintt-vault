@@ -92,15 +92,15 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 37
-**Current position FEN:** `r7/pp1b2k1/2p2pp1/4p3/2nP4/2P2Q2/P1K2P2/R7 w - - 0 37`
+**Status:** awaiting White (AG) — move 38
+**Current position FEN:** `r7/pp1b2k1/2p3p1/4p3/2n5/2P2Q2/P1K2P2/R7 w - - 0 38`
 
 ```
 8  r . . . . . . .     a8 Black rook only (h8 rook has gone to h1)
 7  p p . b . . k .     g7 Black king, d7 bishop; a7 + b7 soldiers
-6  . . p . . p p .     c6 + f6 + g6 Black soldiers (e6 now on e5)
+6  . . p . . . p .     c6 + g6 Black soldiers
 5  . . . . p . . .     e5 Black soldier
-4  . . n P . . . .     c4 Black horse, d4 White soldier
+4  . . n . . . . .     c4 Black horse
 3  . . P . . Q . .     c3 White soldier, f3 White queen
 2  P . K . . P . .     c2 White king; a2 + f2 White soldiers
 1  R . . . . . . .     a1 White rook
@@ -149,7 +149,8 @@ The agent translates these into standard chess notation internally, because that
 | 34 | K D2–D3 | H C4–B2 + |
 | 35 | K D3–C2 | H B2–C4 |
 | 36 | Q G2–F3 | S E6–E5 |
-| 37 | — | — |
+| 37 | S D4×E5 | S F6×E5 |
+| 38 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -161,6 +162,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **37…fxe5** (move 37, after `37.dxe5`). Clean recapture — the f6 soldier takes the e5 soldier, and after it **e5 is defended by the c4 horse** (`attackers(BLACK,'e5') == ['c4']`) while **nothing of White's attacks it** (`attackers(WHITE,'e5') == []`), so the soldier is genuinely safe. Material: White 1850 → **1750**, Black 1650 — White's edge is only 100, and my extra soldier is now a passed central pawn. `...Nxe5` was equally acceptable and would have traded the c4 horse for the last White soldier, but keeping the horse *and* the soldier is strictly more. Audit: White has **no mate-in-one**; its only capture is `Qxc6` (a soldier, and `...Bxc6`/`...bxc6` takes the queen), and every check it has (`Qf8+`, `Qf7+`, `Qf6+`) is answered by the king or by `...Rxf8`/`...Kxf8`. Engine ties `...fxe5` and `...Nxe5` at the top.
 - **36…e5** (move 36, after `36.Qf3`). This is the most important move of the ending so far. The board is a queen + rook + soldier-each ending with my king safe and White's king on c2, so I need **soldier play**, not piece shuffling. `...e5` does three things: it challenges d4 (the only White soldier that could march), it opens the a7–g1 diagonal for my d7 bishop, and it can be defended by `...f6` and the c4 horse. Audit: after it, White's captures are `dxe5` (met by `...fxe5`, material 1750 vs 1650, still +100 White), `Qxf6+` (met by `...Kxf6` — **queen for a soldier**, White drops to 900 vs 1650) and `Qxc6` (met by `...Bxc6`, same catastrophe). **No White mate-in-one.** The engine ranks `...e5` a clear first.
 - **35…Nc4** (move 35, after `35.Kc2`). No check this time — the king walked to c2, where the horse can't reach with a tempo, so it re-takes the strong c4 post instead. Verified: **c4 is attacked by nothing** (`attackers(WHITE,'c4') == []`), it hits d2/b2/a3/a5/b6/d6/e3/e5, and there is no White capture of it at all — the only White captures on the board are `Qxg6+` (met by `...Kxg6`/`...Kh8`/`...Kf8`; the g6 soldier is defended by the king) and `Qxc6` (a soldier, and the queen ends up loose). No White mate-in-one, White's only check is a queen sac. Material unchanged: White 1850 / Black 1750. Scripted engine ranks `...Nc4` first, `...Na4` second.
 - **34…Nb2+** (move 34, after `34.Kd3`). The king stepped onto d3, which *did* attack the c4 horse, so it had to move — and rather than retreating passively it goes straight back to b2 **with check**. b2 is attacked by **nothing** (`attackers(WHITE,'b2') == []`), so the horse is safe again, and White's king is dragged further into the open: five legal replies (`Ke4`, `Ke3`, `Ke2`, `Kd2`, `Kc2`), and the king on e4/e3 is far more exposed to the rook and bishop than it was on d1. Material: White 1850 / Black 1750 — unchanged, but Black now has the safer king and the only active piece. No White mate-in-one. Engine had `...Nb2+` and `...Nd6` level at the top; the check was preferred because it gains a tempo on a king that has to keep moving.
