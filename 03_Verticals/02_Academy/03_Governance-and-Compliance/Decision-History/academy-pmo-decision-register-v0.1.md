@@ -539,6 +539,7 @@ tags: [academy, pmo, decisions, living]
 | D-519 | Decision | Founder approved twelve organisation administration role handoff conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Organisation successor; preserve predecessor. Continue parallel grouped comparisons; access, testing, implementation and release remain separately governed. |
 | D-520 | Decision | Founder approved twelve platform governance role and action handoff conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Identity successor; preserve predecessor. Continue parallel grouped comparisons; access, testing, implementation and release remain separately governed. |
 | D-521 | Decision | Founder approved twelve programme purpose, ownership and change handoff conditions and requested completion of the last batch. | Integrate exact conditions and candidate checks into a controlled Content successor; preserve predecessor. Compare remaining open grouped requirements, distinguish pending decisions and incomplete evidence, and do not infer implementation or release. |
+| D-522 | Decision | Founder approved twelve support and entitlement action handoff conditions and requested completion of the remaining six unverified groups. | Integrate exact conditions and candidate checks into controlled Support and Organisation successors; preserve predecessors. Compare the six remaining groups to source evidence and report unresolved issues without inferring verification, policy decisions, implementation or release. |
 
 ## Changelog
 
@@ -642,3 +643,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of organisation administration role handoffs (D-519). |
 | v0.1 | 2026-11-23 | Recorded approval of platform governance role and action handoffs (D-520). |
 | v0.1 | 2026-11-23 | Recorded approval of programme ownership and change handoffs (D-521). |
+| v0.1 | 2026-11-23 | Recorded approval of support and entitlement action handoffs (D-522). |

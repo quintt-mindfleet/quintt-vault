@@ -172,3 +172,5 @@ This is a file inventory, **not** a statement that every listed item is Level 3,
 **D-520:** [[academy-identity-account-access-detailed-specification-v2.7|Identity v2.7]] is the controlled successor to v2.6; the original 111-file baseline remains historical.
 
 **D-521:** [[academy-content-learning-delivery-detailed-specification-v2.1|Content v2.1]] is the controlled successor to v2.0; the original 111-file baseline remains historical.
+
+**D-522:** [[academy-support-governance-trace-safety-detailed-specification-v2.1|Support v2.1]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.7|Organisation v1.7]] are controlled successors; the original 111-file baseline remains historical.
