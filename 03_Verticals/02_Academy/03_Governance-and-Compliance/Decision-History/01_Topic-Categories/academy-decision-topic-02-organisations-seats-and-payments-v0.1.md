@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 87; indexed master decisions D-001–540. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 88; indexed master decisions D-001–541. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -147,6 +147,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-522** — Founder approved twelve support and entitlement action handoff conditions and requested completion of the…
 - **D-527** — Founder approved the presented Level 4 identity/organisation and entitlement/payment/learning/content working…
 - **D-540** — Founder directed that paid programme validity starts from the date and time of purchase and that the invitation…
+- **D-541** — Founder clarified D-540: direct learner AG starts at AG purchase; sponsored prepaid AG starts when that learner…
 
 
 <!-- DECISION-IDS:END -->
