@@ -98,7 +98,7 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **Level 2 approval (D-489):** [[academy-level2-completion-inventory-v0.1|Five organisation, faculty and assessment handoffs]] are approved at stated scope. Complete foundation coverage and role-cell reconciliation remain open.
 
-**Operating coverage review in progress:** [[academy-level2-operating-requirement-coverage-review-v0.1|Working Operating requirement-to-Level-2 review]] groups 37 source concerns; 31 have preliminary approved-coverage matches and six need verification. These are reviewer-defined groupings, not a final atomic requirement count; missing and change counts are not established. [[academy-level2-persona-requirement-coverage-review-v0.1|Persona]] and [[academy-level2-corpus-requirement-coverage-review-v0.1|Corpus]] reviews have also begun; all three require further verification and the other six foundations have not yet received this requirement-group review.
+**Nine-foundation coverage review:** [[academy-level2-nine-foundation-coverage-baseline-v0.1|Working baseline]] links initial grouped comparisons for all nine. They are not an atomic requirement inventory or proof of full coverage. Unverified groupings, role cells, missing/change counts and cross-foundation deduplication remain open.
 
 ## Changelog
 
@@ -144,3 +144,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Recorded D-489 approval and linked five locked Level 2 handoffs; coverage remains open. |
 | v0.1 | 2026-11-23 | Linked the in-progress Operating foundation requirement coverage review; complete nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked in-progress Persona and Corpus requirement coverage reviews; all nine-foundation verification remains open. |
+| v0.1 | 2026-11-23 | Linked the nine-foundation working coverage baseline; all remaining semantic reconciliation and counts remain open. |

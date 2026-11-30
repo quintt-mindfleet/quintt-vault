@@ -1,0 +1,62 @@
+---
+title: "Academy — Authorisation Level 2 requirement coverage review"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+persona_routing: [masterpod, ctopod, ethicspod, pmopod]
+related: ["[[academy-authorization-architecture-v1.2]]", "[[academy-level2-completion-inventory-v0.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/06_Reviews-and-Supporting-Evidence/Level-2-Semantic-Review/academy-level2-authorization-requirement-coverage-review-v0.1.md"
+tags: [academy, architecture, level-2, review, requirement-coverage, draft]
+---
+
+# Authorisation — Level 2 coverage review
+
+Working grouped comparison against [[academy-authorization-architecture-v1.2]]. Rows are **reviewer-defined groupings**, not atomic source requirements; they can contain multiple conditions and overlap other foundations. Source-to-Level-2 comparison is preliminary; finer-grained completeness and cross-foundation reconciliation are still required. A denotes a preliminary match to the named locked, Founder-approved Level 2 evidence at its stated scope; U denotes further verification, not a proven gap. An approved document does not establish that each subclause, role cell or later design is complete or implemented. Source text and later approved amendments remain authoritative; no permission, operational activity, test result or release is granted here.
+
+| ID | Source | Requirement grouping | Level 2 evidence | Status |
+|---|---|---|---|---|
+| AUT-01 | §2 | Default-deny requires identity, action, scope, role, relationship, entitlement and conditions; explicit restrictions override grants. | [[academy-l2-scoped-authorisation-boundaries-v1.0|Level 2 boundary]] | A |
+| AUT-02 | §2 | Persona, user and credential are distinct; read, advise, request and execute and each handoff require independent authorisation. | [[academy-l2-scoped-authorisation-boundaries-v1.0|Level 2 boundary]] | A |
+| AUT-03 | §2.1–2.2 | Platform, organisation, cohort, assignment and own scopes are distinct; B2C and each sponsored organisation use separate accounts and records. | [[academy-l2-current-context-and-revocation-v1.0|Level 2 boundary]] | A |
+| AUT-04 | §2.2 | Pooled infrastructure and shared content do not establish isolation; no dedicated infrastructure or hierarchy is mandated. | [[academy-l2-data-service-and-operational-boundaries-v1.0|Level 2 boundary]] | U |
+| AUT-05 | §2.3–2.5 | Unique associated addresses, two-address limit, independently verified A/B, active email and B2B organisational approval apply. | [[academy-l2-secondary-email-verification-and-recovery-v1.0|Level 2 boundary]] | A |
+| AUT-06 | §2.4 | Secondary expires after 30 days inactivity; five-day reminder and active-address expiry notice; renewal grace is 15 days, not continued verification. | [[academy-l2-secondary-email-verification-and-recovery-v1.0|Level 2 boundary]] | A |
+| AUT-07 | §2.5 | Recover via verified unexpired secondary only; additional checks govern replacing lost active email and reuse never transfers account records. | [[academy-l2-secondary-email-verification-and-recovery-v1.0|Level 2 boundary]] | A |
+| AUT-08 | §3–4.1 | Platform governance matrix: verify each source role/action cell and its condition, including appointments, policies and audit access. | [[academy-l2-platform-administration-and-sensitive-access-v1.0|Level 2 boundary]] | U |
+| AUT-09 | §4.2 | Platform operations/support matrix: verify each source role/action cell, scoped exceptions and limitations. | [[academy-l2-sensitive-support-access-and-review-v1.0|Level 2 boundary]] | U |
+| AUT-10 | §4.3 | Organisation administration matrix: check each owner, admin, coordinator and other role cell, delegation and conditions. | [[academy-l2-organisation-authority-and-reporting-v1.0|Level 2 boundary]] | U |
+| AUT-11 | §4.4 | Learner information/reporting matrix: check each role cell and distinctions between own, assigned, sponsor-visible and private information. | [[academy-l2-organisation-report-generation-and-export-v1.0|Level 2 boundary]] | U |
+| AUT-12 | §4.5 | Teaching and assessment matrix: check each role cell, formal assessor assignment versus learner-own and faculty access, certificate authority and self-assessment restriction. | [[academy-l2-teaching-assessment-and-entitlement-authorisation-v1.0|Level 2 boundary]] | U |
+| AUT-13 | §4.6 | Entitlement/payment/seat matrix: check each role/action cell including complimentary access, overrides and suspension/restoration. | [[academy-l2-complimentary-access-and-administrative-override-v1.0|Level 2 boundary]] | U |
+| AUT-14 | §5.1–2 | One learner seat may carry AG or AG+FDE; verification/payment precede invitations, which reserve one seat for seven days with fresh checks on resend. | [[academy-l2-organisation-seats-and-entitlements-v1.0|Level 2 boundary]] | A |
+| AUT-15 | §5.1 | Per-request 25/26 learner-seat threshold and organisation quote/payment verification are separate from access or invitation. | [[academy-l2-organisation-seat-quote-and-payment-verification-v1.0|Level 2 boundary]] | U |
+| AUT-16 | §5.3–4 | Programme removal and credit use paid-content-weighted thresholds, programme-specific credits and seat/entitlement distinctions. | [[academy-l2-organisation-seats-and-entitlements-v1.0|Level 2 boundary]] | A |
+| AUT-17 | §5.5 | Suspension and restoration do not themselves constitute removal, credits or automatically pause the programme period. | [[academy-l2-paid-programme-start-validity-and-expiry-v1.0|Level 2 boundary]] | A |
+| AUT-18 | §5.6–7 | Progress corrections are authorised and traceable; users can see prescribed programme information; disputes receive human review, not automatic refund. | [[academy-l2-progress-disclosure-and-correction-v1.0|Level 2 boundary]] | U |
+| AUT-19 | §6 | AI cannot self-grant access or certify; every actual persona denial remains blocked and routes to Founder with independent rechecks. | [[academy-l2-persona-denial-decision-and-recheck-v1.0|Level 2 boundary]] | A |
+| AUT-20 | §7–8 | Protect sensitive support, privileged and emergency access; trace appropriate reasons and actions; no self-grant or self-assessment. | [[academy-l2-scoped-authorisation-boundaries-v1.0|Level 2 boundary]] | A |
+| AUT-21 | §7–9 | Negative and cross-boundary verification, role cells, timing, exception and policy/legal decisions remain open; no implemented enforcement is asserted. | [[academy-l2-scoped-authorisation-boundaries-v1.0|Level 2 boundary]] | A |
+
+## Working counts
+
+| Measure | Count |
+|---|---:|
+| Reviewer-defined grouped concerns | 21 |
+| Preliminary approved coverage matches | 12 |
+| Further verification needed | 9 |
+| Missing | Not established |
+| Needs change | Not established |
+
+These are a preliminary grouping and match count, not an authoritative inventory of atomic requirements. U rows, embedded subclauses, later decisions, and cross-foundation duplication require follow-up. The cited evidence is not necessarily the only applicable Level 2 document. An open later-layer policy or decision is not automatically a missing Level 2 architecture. No draft is promoted and no implementation, testing or legal review is implied.
+
+**Matrix limitation:** the six matrix groupings are not 272 separately verified cells. [[academy-level2-authorisation-role-cell-reconciliation-v0.1|The existing 272-cell transcription]] is not semantic comparison or proof of downstream equivalence. The approved Authorisation view amendment is separately controlled; source role cells remain authoritative.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
