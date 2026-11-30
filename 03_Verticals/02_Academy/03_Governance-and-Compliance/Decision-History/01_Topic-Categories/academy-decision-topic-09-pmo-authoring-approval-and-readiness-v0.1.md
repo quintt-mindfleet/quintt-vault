@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 375; indexed master decisions D-001–537. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 376; indexed master decisions D-001–538. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -435,6 +435,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-535** — Founder approved the presented Level 4 field-disclosure and communications working extraction and requested…
 - **D-536** — Founder approved the Level 4 record policy/lifecycle working map and requested substantially larger batches.
 - **D-537** — Founder approved the presented Level 4 operation/record trace, draft-message consolidation and privacy/recovery…
+- **D-538** — Founder approved the Level 4 relationship/integrity, additional logical operation and end-to-end scenario…
 
 
 <!-- DECISION-IDS:END -->
