@@ -6,7 +6,7 @@ status: draft
 
 # Logical transaction and recovery boundaries — eight drafts
 
-Following [[academy-cross-domain-walkthrough-batch-approval-v1.0|D-571]], these drafts turn selected walkthroughs into logical invariants, candidate local commit boundaries, concurrency and recovery considerations. They do not select schema, SQL, isolation level, queue, provider or infrastructure and are not permission to implement. Existing decisions remain authoritative.
+Following [[academy-cross-domain-walkthrough-batch-approval-v1.0|D-571]], these designs, approved at working scope under [[academy-transaction-boundaries-batch-approval-v1.0|D-572]], turn selected walkthroughs into logical invariants, candidate local commit boundaries, concurrency and recovery considerations. They do not select schema, SQL, isolation level, queue, provider or infrastructure and are not permission to implement. Existing decisions remain authoritative.
 
 | Design | Provisional tasks |
 |---|---|

@@ -302,4 +302,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-570:** [[academy-persona-knowledge-source-batch-approval-v1.0|Persona source designs]] approved at working scope; [[academy-cross-domain-walkthrough-batch-v0.1|eight synthetic walkthroughs]] were later approved at working scope under D-571 and remain unexecuted. No data ingestion or execution authorised.
 
-**D-571:** [[academy-cross-domain-walkthrough-batch-approval-v1.0|Eight walkthroughs]] approved at working scope, unexecuted; [[academy-transaction-boundaries-batch-v0.1|eight logical transaction designs]] remain drafts. No implementation authorised.
+**D-571:** [[academy-cross-domain-walkthrough-batch-approval-v1.0|Eight walkthroughs]] approved at working scope, unexecuted; [[academy-transaction-boundaries-batch-v0.1|eight logical transaction designs]] were later approved at working scope under D-572. No implementation authorised.
+
+**D-572:** [[academy-transaction-boundaries-batch-approval-v1.0|Logical transaction designs]] approved at working scope; [[academy-technical-options-batch-v0.1|eight technical comparisons]] remain drafts. No technology selection or implementation authorised.
