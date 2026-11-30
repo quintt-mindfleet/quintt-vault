@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] begins with 19 grouped matches and 165 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 57 grouped matches, 5 groups with draft amendments and 122 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## The three PMO views
 
@@ -157,3 +157,11 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Recorded Founder approval of nine Level 2 clarifications (D-490); remaining semantic checks are open. |
 | v0.1 | 2026-11-23 | Linked agreed Level 3 scope, existing-document inventory and initial coverage review (D-491). |
 | v0.1 | 2026-11-23 | Updated Level 3 review with thirteen further Operating group comparisons; coverage and cross-foundation reconciliation continue. |
+| v0.1 | 2026-11-23 | Linked further learning, assessment and Tutor coverage checks; partial comparisons and remaining groups stay open. |
+| v0.1 | 2026-11-23 | Recorded 12 proposed requirement items across four reviewed groups; the draft awaits exact-text review and remaining comparisons continue. |
+| v0.1 | 2026-11-23 | Compared blueprint/corpus groups and drafted ten lesson-review conditions; both amendment batches remain awaiting exact-text review. |
+| v0.1 | 2026-11-23 | D-492 approved the two Level 3 batches and identified four controlled current specification successors; verification and drafting continue in parallel. |
+
+**D-492 current Level 3 successors:** [[academy-assessment-faculty-certificate-detailed-specification-v1.9]], [[academy-ai-teaching-knowledge-detailed-specification-v1.6]], [[academy-support-governance-trace-safety-detailed-specification-v1.9]], [[academy-content-learning-delivery-detailed-specification-v1.4]]. See [[academy-level3-review-window-prompts-trace-session-amendment-batch-v1.0|four-topic batch]] and [[academy-lesson-design-and-release-review-amendment-batch-v1.0|lesson-review batch]]. Prior versions remain unchanged for historical references.
+
+**Next draft:** [[academy-ordered-learning-and-protected-corpus-amendment-batch-v0.1|12 ordered-learning and corpus items]] across five groups await Founder review; continued comparison is required.
