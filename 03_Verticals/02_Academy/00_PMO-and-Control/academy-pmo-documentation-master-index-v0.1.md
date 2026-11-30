@@ -298,4 +298,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-568:** [[academy-lifecycle-flows-batch-approval-v1.0|Eight lifecycle flows]] approved at working scope; [[academy-experience-requirements-batch-v0.1|eight experience discussion briefs]] were later approved as discussion inputs under D-569. No execution authorised.
 
-**D-569:** [[academy-experience-requirements-batch-approval-v1.0|Experience briefs]] approved as discussion inputs; [[academy-persona-knowledge-source-batch-v0.1|eight persona source-family designs]] are drafts. No data admission or execution authorised.
+**D-569:** [[academy-experience-requirements-batch-approval-v1.0|Experience briefs]] approved as discussion inputs; [[academy-persona-knowledge-source-batch-v0.1|eight persona source-family designs]] were later approved at working scope under D-570. No data admission or execution authorised.
+
+**D-570:** [[academy-persona-knowledge-source-batch-approval-v1.0|Persona source designs]] approved at working scope; [[academy-cross-domain-walkthrough-batch-v0.1|eight synthetic walkthroughs]] are drafts and unexecuted. No data ingestion or execution authorised.
