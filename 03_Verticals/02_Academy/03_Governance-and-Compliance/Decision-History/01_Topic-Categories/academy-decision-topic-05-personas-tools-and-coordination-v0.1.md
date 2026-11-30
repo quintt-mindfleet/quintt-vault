@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 239; indexed master decisions D-001–519. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 240; indexed master decisions D-001–520. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -299,6 +299,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-517** — Founder approved twelve learner reporting field and role handoff conditions and directed the next batch.
 - **D-518** — Founder approved twelve teaching, assessment and certificate role handoff conditions and directed the next batch.
 - **D-519** — Founder approved twelve organisation administration role handoff conditions and directed the next batch.
+- **D-520** — Founder approved twelve platform governance role and action handoff conditions and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
