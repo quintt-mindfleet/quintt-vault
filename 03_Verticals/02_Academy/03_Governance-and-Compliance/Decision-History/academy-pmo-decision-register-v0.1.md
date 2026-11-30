@@ -515,6 +515,7 @@ tags: [academy, pmo, decisions, living]
 | D-495 | Decision | Founder approved the corpus, model-weight and fallback draft batch and directed continued verification and drafting. | Integrate its ten exact conditions and candidate checks into a controlled AI teaching specification successor; preserve prior versions. The separate P005 historical-format proposal remains pending. Approval is documentation only, not authority for training, model use, testing, development, operations or release. |
 | D-496 | Decision | Founder approved the ten-action platform-governance matrix draft and directed the next batch. | Integrate the exact source-derived role cells, conditions and candidate checks into the controlled Identity specification successor. Prior versions remain unchanged. Wider role context and remaining action cells require separate comparison; P005 remains pending. No appointment, access, operational testing, development or release is authorised. |
 | D-497 | Decision | Founder approved the ten-action platform support and organisation matrix draft and directed the next batch. | Integrate its exact source-derived cells, conditions and candidate checks into the controlled Identity specification successor. Prior versions remain unchanged; remaining organisation and downstream role/action comparisons remain open. No access, transfer, operational testing, development or release is authorised. |
+| D-498 | Decision | Founder approved the eleven-action organisation administration matrix draft and directed the next batch. | Integrate exact source-derived rows and candidate checks into a controlled Identity successor; preserve earlier versions. Full downstream comparison, unresolved policy, testing, development and release remain separate. |
 
 ## Changelog
 
@@ -594,3 +595,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of corpus, model-weight and fallback batch (D-495). |
 | v0.1 | 2026-11-23 | Recorded approval of platform-governance role-action batch (D-496). |
 | v0.1 | 2026-11-23 | Recorded approval of platform support and organisation role batch (D-497). |
+| v0.1 | 2026-11-23 | Recorded approval of organisation administration role batch (D-498). |
