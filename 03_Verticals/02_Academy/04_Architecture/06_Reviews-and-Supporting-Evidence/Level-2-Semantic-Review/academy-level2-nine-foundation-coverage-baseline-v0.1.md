@@ -33,6 +33,8 @@ A = a preliminary match to approved Level 2 architecture at stated scope, not pr
 
 [[academy-level2-targeted-coverage-checks-v0.1|Targeted checks]] document the follow-up evidence for 32 previously unverified groups; the counts remain preliminary and do not establish subclause completeness.
 
+**Authorisation detail:** [[academy-level2-authorisation-platform-role-cell-check-v0.1|Platform matrix check]] compares 17 actions / 68 cells; [[academy-level2-authorisation-organisation-role-cell-check-v0.1|organisation administration check]] compares 14 actions / 56 cells. They distinguish explicit role restatements from source-dependent references; they do not prove downstream enforcement. The remaining 28 actions / 148 cells and other downstream semantic comparisons are not complete. The Authorisation groups remain unverified pending those checks.
+
 ## Work required before a dependable baseline
 
 1. Split grouped rows wherever a condition, actor, exception, timing or safeguard has an independent outcome; inventory every applicable Level 1 clause, not only representative statements. Confirm the unit-of-count and exclusions consistently across all nine foundations.
@@ -48,3 +50,4 @@ A = a preliminary match to approved Level 2 architecture at stated scope, not pr
 | v0.1 | 2026-11-23 | Updated grouped Operating and Corpus working counts after six targeted comparisons; full verification remains open. |
 | v0.1 | 2026-11-23 | Updated grouped counts after evidence-linked targeted checks; fine-grained and cross-foundation verification remain open. |
 | v0.1 | 2026-11-23 | Linked seven additional grouped coverage checks; role-cell and atomic verification remain open. |
+| v0.1 | 2026-11-23 | Linked platform and organisation action-by-action role-cell comparisons; full equivalence and implementation remain open. |
