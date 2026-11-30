@@ -65,3 +65,5 @@ The two former draft groups AUT-09 and AUT-13 have the exact approved L3AH hando
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared six outstanding groups, selected all eleven systems/26 component identifiers and recorded a concrete controlled-reconciliation lead; no unverified group declared complete. |
+
+**Subsequent approval:** D-523 approved these review findings and preserved them in [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|the controlled review successor]]. The six U dispositions remain unchanged; the [[academy-corpus-routine-persona-review-controlled-amendment-proposal-v0.1|narrow Corpus correction]] is a separate unapproved proposal.

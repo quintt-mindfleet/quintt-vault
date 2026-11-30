@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 82; indexed master decisions D-001–522. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 83; indexed master decisions D-001–523. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -142,6 +142,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-496** — Founder approved the ten-action platform-governance matrix draft and directed the next batch.
 - **D-497** — Founder approved the ten-action platform support and organisation matrix draft and directed the next batch.
 - **D-520** — Founder approved twelve platform governance role and action handoff conditions and directed the next batch.
+- **D-523** — Founder approved the six-group and system-handoff review findings, including the identified…
 
 
 <!-- DECISION-IDS:END -->
