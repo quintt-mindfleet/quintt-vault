@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 93 grouped matches, 2 partial groups with a draft and 89 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 93 grouped matches, 1 partial group with a draft and 90 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## The three PMO views
 
@@ -175,7 +175,10 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 **D-495 approved:** [[academy-corpus-model-weight-and-fallback-boundary-amendment-batch-v1.0|corpus, model weights and fallback]]; current successor is [[academy-ai-teaching-knowledge-detailed-specification-v1.8|AI teaching v1.8]]. The role/action matrix still requires individual Level 3 cell comparison.
 | v0.1 | 2026-11-23 | D-495 approved the corpus/model-weight batch; exact role-cell comparison continues separately. |
 
-**D-496 approved:** [[academy-platform-governance-role-action-matrix-amendment-batch-v1.0|platform governance role/action matrix]]; integrated in [[academy-identity-account-access-detailed-specification-v1.9|Identity v1.9]]. AUT-08 wider role context and remaining matrix comparisons remain open.
+**D-496 approved:** [[academy-platform-governance-role-action-matrix-amendment-batch-v1.0|platform governance role/action matrix]]; integrated at that decision in [[academy-identity-account-access-detailed-specification-v1.9|Identity v1.9]]; later superseded by Identity v2.0. AUT-08 wider role context and remaining matrix comparisons remain open.
 | v0.1 | 2026-11-23 | D-496 approved ten governance actions; full grouped and downstream verification remains open. |
 
-**Next draft:** [[academy-platform-support-and-organisation-role-matrix-amendment-batch-v0.1|platform support and organisation role actions]] covers ten actions and forty source cells; both groups remain partial pending wider checks.
+**D-497 approved:** [[academy-platform-support-and-organisation-role-matrix-amendment-batch-v1.0|platform support and organisation role actions]]; integrated into [[academy-identity-account-access-detailed-specification-v2.0|Identity v2.0]]. AUT-09 and AUT-10 remain partial pending wider checks.
+| v0.1 | 2026-11-23 | D-497 approved ten support/organisation actions; full grouped verification remains open. |
+
+**Next draft:** [[academy-organisation-administration-role-matrix-amendment-batch-v0.1|organisation administration role actions]] contains eleven actions and 44 source cells; downstream conditions and the full group remain open.
