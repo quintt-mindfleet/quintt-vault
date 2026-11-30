@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 228; indexed master decisions D-001–513. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 229; indexed master decisions D-001–514. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -288,6 +288,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-495** — Founder approved the corpus, model-weight and fallback draft batch and directed continued verification and…
 - **D-502** — Founder approved the ten-condition persona identity and legacy vision draft and directed the next batch.
 - **D-508** — Founder approved twelve scoped access and shared isolation conditions and directed the next batch.
+- **D-514** — Founder approved twelve sensitive support and emergency access conditions and directed larger parallel…
 
 
 <!-- DECISION-IDS:END -->

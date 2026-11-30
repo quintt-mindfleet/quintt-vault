@@ -531,6 +531,7 @@ tags: [academy, pmo, decisions, living]
 | D-511 | Decision | Founder approved the selected AG capability-to-practice trace and three safeguards as a review aid and directed the next batch. | Preserve exact rows and checks in a controlled approved record without amending the locked AG map or assessment. Clause-level mapping, testing, implementation and release remain separately governed. |
 | D-512 | Decision | Founder approved the selected FDE capability-to-practice trace and four safeguards as a review aid and directed the next batch. | Preserve exact rows and checks in a controlled approved record without amending the locked FDE map or assessment. Clause-level mapping, testing, implementation and release remain separately governed. |
 | D-513 | Decision | Founder approved twelve progress correction and removal credit conditions and directed the next batch. | Integrate exact conditions and candidate checks into controlled Organisation and Content successors; preserve earlier versions. Actual corrections, financial effects, operational testing, implementation and release remain separately governed. |
+| D-514 | Decision | Founder approved twelve sensitive support and emergency access conditions and directed larger parallel verification batches. | Integrate exact conditions and candidate checks into controlled Identity and Support successors; preserve earlier versions. Perform 5–8 group comparisons per round while drafting warranted batches; access, testing, implementation and release remain separately governed. |
 
 ## Changelog
 
@@ -626,3 +627,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of the AG capability source trace review aid (D-511). |
 | v0.1 | 2026-11-23 | Recorded approval of the FDE capability source trace review aid (D-512). |
 | v0.1 | 2026-11-23 | Recorded approval of progress correction and removal credit batch (D-513). |
+| v0.1 | 2026-11-23 | Recorded approval of sensitive support boundaries and larger parallel verification direction (D-514). |

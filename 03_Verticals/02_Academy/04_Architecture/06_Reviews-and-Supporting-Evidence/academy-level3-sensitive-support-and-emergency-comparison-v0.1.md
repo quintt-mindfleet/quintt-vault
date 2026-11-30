@@ -25,3 +25,5 @@ Compared [[academy-authorization-architecture-v1.2|Authorization §§4.1–4.2, 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared sensitive support and emergency grouped wording and drafted cross-system action boundaries. |
+
+**Subsequent decision:** D-514 approved the sensitive support and emergency handoffs in Identity v2.6 and Support v2.0. The D row above records its prior review state; see the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]]. Policy, independently scoped enforcement and tests remain open.
