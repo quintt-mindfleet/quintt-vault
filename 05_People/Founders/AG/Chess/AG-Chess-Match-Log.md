@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.15
-canon_version: v1.15
+version: v1.16
+canon_version: v1.16
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.15)
+## 1. THE AGREED PROTOCOL (as of v1.16)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -92,22 +92,22 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 50
-**Current position FEN:** `8/pp3k2/2p3p1/Kn6/r7/8/b3Q3/8 w - - 6 50`
+**Status:** awaiting White (AG) — move 51
+**Current position FEN:** `8/pp3k2/2p3p1/8/K7/2n5/b3Q3/8 w - - 1 51`
 
 ```
 8  . . . . . . . .     (empty)
 7  p p . . . k . .     f7 Black king; a7 + b7 soldiers
 6  . . p . . . p .     c6 + g6 Black soldiers
-5  K n . . . . . .     a5 White king, b5 Black horse
-4  r . . . . . . .     a4 Black rook (check)
-3  . . . . . . . .     (empty)
-2  b . . . Q . . .     a2 Black bishop, e2 White queen
+5  . . . . . . . .     (empty)
+4  K . . . . . . .     a4 White king
+3  . . n . . . . .     c3 Black horse (check)
+2  b . . . Q . . .     a2 Black bishop, e2 White queen (attacked)
 1  . . . . . . . .     (empty)
    a b c d e f g h
 ```
 
-**White's king is in check on a5 (rook on a4). `Kxa4` is White's ONLY legal move — then `...Nc3+` forks the king and takes the queen on e2. Material now: White 950 / Black 1550.**
+**White's king is in check from the c3 horse, and that same horse attacks the e2 queen. Three king moves only (`Ka3`, `Ka5`, `Kb4`) — all lose the queen to `...Nxe2`. Material now: White 950 / Black 1050.**
 
 **Black's opening reasoning (kept here, not in chat):** against `1.e3` the centre is free, so `...d5` claims it for nothing and stops White from building `d4+e4` unopposed. Every Black piece stays on a natural square.
 
@@ -164,11 +164,13 @@ The agent translates these into standard chess notation internally, because that
 | 47 | Q F4–E5 + | K G7–F7 |
 | 48 | Q E5–E2 | R D1–D4 + |
 | 49 | K B4–A5 | R D4–A4 + |
+| 50 | K A5×A4 | H B5–C3 + |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
 **Move-by-move reasoning (agent):**
 
+- **50…Nc3+** (move 50, after `50.Kxa4`). The king took the offered rook — it had no choice — so the trade is a rook for nothing, and the follow-up is the point of the whole sequence: **`...Nc3+`** is a **double-purpose check**. It checks the a4 king, and it **attacks e2**, the White queen. The horse is safe: c3 is **attacked by nothing of White's** (`attackers(WHITE,'c3') == []`), and White's queen cannot capture it because it is busy answering the check. White has only three king moves (`Ka3`, `Ka5`, `Kb4`) and **all three lose the queen to `...Nxe2`** — verified move by move: after each king move the knight takes on e2 and White is left with a **bare king, 0 / 1050**. No stalemate and no insufficient-material draw in any of the three lines (checked explicitly), so the win is real. Audit: no White mate-in-one, no White capture available at all after the check. Material after the move: **White 950 / Black 1050**. Searches: **`...Nc3+` is first by a mile** at depth 4 (+715 black view) against +100 for every quiet alternative (`...Kf8`, `...Be6`, `...Bd5`, `...Bb3+`, `...Bb1`).
 - **49…Ra4+** (move 49, after `49.Ka5`). The king had three squares and picked the corner a5 — which is what the `...Ra4+` sacrifice was for. The rook swings to a4 **with check**; it is undefended and simply offered, because **a5 has no flight square**: b4 is covered by the rook itself along the fourth rank, a4 is occupied by the checking rook, b5 is both occupied by my horse and defended by the c6 soldier, and a6 is covered too, so **`Kxa4` is literally White's only legal move** (verified: `legal_moves` on the check returns exactly one SAN). Then **`...Nc3+`** is a fresh check from the horse, and it attacks e2 — **the queen**. White has three king moves (`Ka3`, `Ka5`, `Kb4`) and all three lose the queen to **`...Nxe2`**: White is left with a bare king against king + bishop + horse and four soldiers — **White 0 / Black 1050**, and no stalemate in any line (checked explicitly). Audit at the moment of the move: no White mate-in-one, White has no capture other than the forced `Kxa4` (which trades the king's safety for a rook and loses the queen one move later — it is still the best White has). Material at the point of the move: **White 950 / Black 1550**. Searches: `...Ra4+` is **first** at depth 3–5 (+715 black view), ahead of `...b6+` (+600) and every quiet move (+500 and below). It is the only move that forces the queen off the board by force rather than hoping.
 - **48…Rd4+** (move 48, after `48.Qe2`). The queen came back to e2 — note it **now attacks the a2 bishop** (`attackers(WHITE,'a2') == ['e2']`), so the bishop needed a defender or a new square. `...Rd4+` is the answer: a **check** to the b4 king, which forces White to deal with the king before it can touch the bishop (the a2 bishop is still attacked by the e2 queen — `attackers(WHITE,'a2') == ['e2']` — but White has no tempo to take it, and the check sequence below ends with the a2 bishop defended by the rook anyway). It is also the strongest move on the board by force: d4 is **attacked by nothing** (`attackers(WHITE,'d4') == []`), and White is down to **three legal replies** — `Ka5`, `Kc5`, and the desperate `Qc4+`, which simply drops the queen to `...Bxc4` (White 0 / Black 1550). The two king moves were computed to the end of the forcing sequence: `49.Ka5 Ra4+!` (the rook offers itself; `Kxa4` is **forced**, it is the only legal reply) `50…Nc3+` and the horse takes the **queen** on e2 — White is left with a bare king, **0 / 1050**. `49.Kc5` meets `...Rc4+` — the rook is defended by the a2 bishop (`attackers(BLACK,'c4') == ['a2']`) and White has one legal move, `Qxc4+`, after which `...Bxc4` removes the queen — **0 / 1050** as well. Audit: after the move White has **no mate-in-one**, no capture at all, and cannot take the d4 rook. Material unchanged at the moment of the move: **White 950 / Black 1550**. Searches: both evaluators rank **`...Rd4+` first** at depths 3–5 (+600 black view), level with `...Rb1+` and `...Ra1` but chosen because it is the one that combines the check, the bishop's defence and the winning fork. No stalemate risk in any of the forcing lines (verified for each).
 - **47…Kf7** (move 47, after `47.Qe5+`). The queen checks from e5, but e5 is attacked by nothing and defended by nothing, so it is a lone check with no support. Five legal king moves (`Kf7`, `Kf8`, `Kg8`, `Kh7`, `Kh6`), all safe — this is a pure king-placement decision. Chose **`...Kf7`**: it steps toward the centre and out of the queen's lines, and it covers e6, so `Qe6+` loses the queen to `...Kxe6`. Every other White check is refuted: `Qd5+` by `...Bxd5`/`...Rxd5`/`...cxd5`, `Qf5+` by `...gxf5`, `Qg7+` by `...Kxg7`, `Qe7+` by `...Kxe7`, `Qf6+` by `...Kxf6`. Audit: after the move White has **no mate-in-one** and exactly one capture, `Qxb5`, which is answered by **`...cxb5`** (the b5 horse is held by the c6 soldier), so taking costs White the queen and leaves it with zero material. No perpetual is available to White: there is no third piece supporting any check, and every check is either capturable or escapable. Material unchanged: **White 950 / Black 1550**. Both evaluators rank **`...Kf7` first**, ahead of `...Kf8` (+500) and `...Kg8` (+400 to +500), with `...Kh7` and `...Kh6` clearly worse (+265).
@@ -388,6 +390,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.16 | 2026-11-29 | Game 3 moves 50 recorded (`50.Kxa4`, `50…Nc3+`). The horse forks king and queen; every White reply loses the queen on e2. Live FEN, diagram and status moved to move 51. |
 | v1.15 | 2026-11-29 | Game 3 moves 49 recorded (`49.Ka5`, `49…Ra4+`). The rook offers itself — `Kxa4` is forced, then `...Nc3+` forks and wins the queen. Live FEN, diagram and status moved to move 50. |
 | v1.14 | 2026-11-29 | Game 3 moves 48 recorded (`48.Qe2`, `48…Rd4+`). The rook checks the b4 king and sets up the forced `...Ra4+`/`...Nc3+` sequence that wins the queen; live FEN, diagram and status moved to move 49. |
 | v1.13 | 2026-11-29 | Game 3 moves 47 recorded (`47.Qe5+`, `47…Kf7`). Live FEN, diagram and status moved to move 48. |
