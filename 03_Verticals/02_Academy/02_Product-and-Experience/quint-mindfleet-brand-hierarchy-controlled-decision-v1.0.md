@@ -7,13 +7,15 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: internal
 related: ["[[brand-architecture-and-service-positioning-v0.2]]", "[[corporate-brand-strategy-v0.1]]", "[[academy-persona-naming-rationale-and-guidelines-v1.1]]"]
-vault_path: "Quintuple-KB/02_Functions/09_Customer-and-Product-Experience/Brand-Design/quint-mindfleet-brand-hierarchy-controlled-decision-v1.0.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/02_Product-and-Experience/quint-mindfleet-brand-hierarchy-controlled-decision-v1.0.md"
 tags: [brand, quint, mindfleet, iaags, persona, founder-decision]
 ---
 
 # QUINT and MindFleet: brand hierarchy and naming decision
 
 > **Founder-approved name and relationship.** This internal decision records the selected brand direction; it is not evidence of a built technology, authorised marketing release, a governance certification or a changed commercial offer. Detailed visual identity, voice, architecture and public claims still require their appropriate design and approval.
+
+**Location (D-555):** This cross-vertical working decision is held within Academy during the current Academy-first vault redesign. Its eventual functional home can be determined during the separately planned whole-vault redesign; this location does not restrict its brand relationship to Academy. The relocation changes no naming or governance decision.
 
 ## 1. Selected name
 

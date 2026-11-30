@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 2; indexed master decisions D-001–554. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 3; indexed master decisions D-001–555. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-241-280-v1.0|D-241-280 trace]]
 
@@ -29,6 +29,10 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 #### [[academy-decision-trace-batch-424-443-v1.0|D-424-443 trace]]
 
 - **D-435** — Founder clarified that this is a fresh Academy build and old Academy legacy files are void by default for that…
+
+#### **No trace batch located** (not evidence of no other trace; check current records)
+
+- **D-555** — Founder directed that current Academy-first redesign work, including cross-functional material, remain within…
 
 
 <!-- DECISION-IDS:END -->
