@@ -296,4 +296,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-567:** [[academy-decision-readiness-batch-approval-v1.0|Decision-readiness briefs]] approved at preparation scope, not as decisions; [[academy-lifecycle-flows-batch-v0.1|eight lifecycle flows]] were later approved at working scope under D-568. No execution authorised.
 
-**D-568:** [[academy-lifecycle-flows-batch-approval-v1.0|Eight lifecycle flows]] approved at working scope; [[academy-experience-requirements-batch-v0.1|eight experience discussion briefs]] are drafts for Founder-led design. No execution authorised.
+**D-568:** [[academy-lifecycle-flows-batch-approval-v1.0|Eight lifecycle flows]] approved at working scope; [[academy-experience-requirements-batch-v0.1|eight experience discussion briefs]] were later approved as discussion inputs under D-569. No execution authorised.
+
+**D-569:** [[academy-experience-requirements-batch-approval-v1.0|Experience briefs]] approved as discussion inputs; [[academy-persona-knowledge-source-batch-v0.1|eight persona source-family designs]] are drafts. No data admission or execution authorised.

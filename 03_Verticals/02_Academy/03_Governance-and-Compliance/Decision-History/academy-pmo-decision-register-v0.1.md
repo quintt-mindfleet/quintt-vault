@@ -586,6 +586,7 @@ tags: [academy, pmo, decisions, living]
 | D-566 | Decision | Founder approved the eight connected Tech PMO task packs at their stated working scope and directed the next batch. | [[academy-tech-pmo-task-packs-approval-v1.0|Approval record]] does not approve a final execution sequence, select technology or authorise development, tests or release. |
 | D-567 | Decision | Founder approved the eight decision-readiness briefs at their stated preparation scope and directed the next batch. | [[academy-decision-readiness-batch-approval-v1.0|Approval record]] does not settle the open decisions or authorise implementation, testing, infrastructure or release. |
 | D-568 | Decision | Founder approved the eight lifecycle flows at their stated working scope and directed the next batch. | [[academy-lifecycle-flows-batch-approval-v1.0|Approval record]] does not establish exhaustive coverage, final frontend or execution authority. |
+| D-569 | Decision | Founder approved eight experience requirements briefs at their stated discussion-input scope and directed the next batch. | [[academy-experience-requirements-batch-approval-v1.0|Approval record]] does not select frontend screens, onboarding, technology or execution authority. |
 
 ## Changelog
 

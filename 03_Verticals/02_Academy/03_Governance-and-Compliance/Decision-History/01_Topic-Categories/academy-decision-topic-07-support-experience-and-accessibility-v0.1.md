@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 117; indexed master decisions D-001–568. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 118; indexed master decisions D-001–569. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -174,6 +174,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-537** — Founder approved the presented Level 4 operation/record trace, draft-message consolidation and privacy/recovery…
 - **D-551** — Founder approved the presented four-programme credit-weight tables, including AG project/review stages, and the…
 - **D-556** — Founder approved the AI-native pre-product experience mental model and QUINT as a governed, Founder-controlled…
+- **D-569** — Founder approved eight experience requirements briefs at their stated discussion-input scope and directed the…
 
 
 <!-- DECISION-IDS:END -->
