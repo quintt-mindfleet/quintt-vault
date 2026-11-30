@@ -110,7 +110,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 4 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 347 |
+| `04_Architecture` | 350 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 203 |
 | `07_Data-Model` | 11 |
@@ -162,4 +162,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-542 approved Level 4 working designs:** [[academy-level4-clock-reconciliation-and-evidence-bulk-v1.0|Clock reconciliation and evidence bulk batch]] and [[academy-level4-data-rights-and-evidence-controls-bulk-v1.0|Data rights and evidence controls bulk batch]] are approved at stated working-design scope, not implemented systems.
 
-**Next working draft:** [[academy-level4-assessment-evidence-handoffs-bulk-v0.1|Assessment evidence and human handoffs]] remains a proposal for Founder review.
+**D-543 approved working design:** [[academy-level4-assessment-evidence-handoffs-bulk-v1.0|Assessment evidence and human handoffs]] is approved at working-design scope; implementation and independent review remain.
+
+**Next Level 4 drafts:** [[academy-level4-cross-boundary-execution-and-recovery-bulk-v0.1|Execution and recovery]] and [[academy-level4-design-dependencies-and-handoff-bulk-v0.1|Design dependencies and handoff]].
