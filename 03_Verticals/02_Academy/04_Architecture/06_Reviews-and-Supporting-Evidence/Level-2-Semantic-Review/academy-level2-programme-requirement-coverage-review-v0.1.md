@@ -29,9 +29,9 @@ Working grouped comparison against [[academy-programme-and-content-architecture-
 | PRO-08 | §5 | Retain programme/capability/source/version/review and dependencies; assess affected content after corrections without automatic regeneration. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | A |
 | PRO-09 | §6 | Prepared voiceover is not live voice; written and prepared English audio are first-release requirements, with authorised reading fallback when audio fails. | [[academy-l2-learning-continuity-and-media-recovery-v1.0|Level 2 boundary]] | A |
 | PRO-10 | §6 | Team generates and quality-checks audio, Founder uploads approved output; use source-script lineage and non-overwriting revision. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | A |
-| PRO-11 | §6 | Verify audio provider identity, rights, terms and processing location; no learner data in pre-generation and no unverified provider claim. | [[academy-l2-programme-content-change-and-localisation-v1.0|Level 2 boundary]] | U |
+| PRO-11 | §6 | Verify audio provider identity, rights, terms and processing location; no learner data in pre-generation and no unverified provider claim. | [[academy-l2-programme-content-change-and-localisation-v1.0|approved Level 2 evidence]] | A |
 | PRO-12 | §6 | For regional output review meaning, language and audio and preserve locale, voice/tool and source lineage; regional release details remain open. | [[academy-l2-programme-content-change-and-localisation-v1.0|Level 2 boundary]] | A |
-| PRO-13 | §7 | Review capability, accuracy, teaching, language/audio, assessment/access and approval/traceability before use. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | U |
+| PRO-13 | §7 | Review capability, accuracy, teaching, language/audio, assessment/access and approval/traceability before use. | [[academy-l2-programme-content-change-and-localisation-v1.0|approved Level 2 evidence]] | A |
 | PRO-14 | §7–8 | Substantive content changes require authorised review, impact assessment, version and learner notice; no automatic content regeneration or migration. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | A |
 | PRO-15 | §9 | Keep production provider, bucket, legal rights, reviewer capacity and release gates open and separately authorised. | [[academy-l2-data-service-and-operational-boundaries-v1.0|Level 2 boundary]] | U |
 
@@ -40,8 +40,8 @@ Working grouped comparison against [[academy-programme-and-content-architecture-
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 15 |
-| Preliminary approved coverage matches | 10 |
-| Further verification needed | 5 |
+| Preliminary approved coverage matches | 12 |
+| Further verification needed | 3 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -52,3 +52,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
+| v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |

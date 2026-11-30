@@ -19,7 +19,7 @@ Working grouped comparison against [[academy-learning-experience-architecture-v1
 
 | ID | Source | Requirement grouping | Level 2 evidence | Status |
 |---|---|---|---|---|
-| LEA-01 | §3–4 | AG and FDE are first programmes, Quintuple owns their curricula and formal assessment, and content exposure does not establish competence. | [[academy-l2-governed-learner-journey-v1.0|Level 2 boundary]] | U |
+| LEA-01 | §3–4 | AG and FDE are first programmes, Quintuple owns their curricula and formal assessment, and content exposure does not establish competence. | [[academy-l2-governed-learner-journey-v1.0|approved Level 2 evidence]]; [[academy-sys-07-assessment-faculty-architecture-v1.0|approved Level 2 evidence]] | A |
 | LEA-02 | §4 | Learners follow approved order and may revisit; personalised explanations/practice do not silently change requirements. | [[academy-l2-governed-learner-journey-v1.0|Level 2 boundary]] | A |
 | LEA-03 | §4 | Tutor is visibly AI, learner controls appropriate engagement, and supported reasoning remains revisable rather than diagnosis. | [[academy-l2-tutor-teaching-and-context-v1.0|Level 2 boundary]] | U |
 | LEA-04 | §4, §7 | Designated AI-led sessions receive assigned faculty review; ordinary private tutoring is not automatically reviewed. | [[academy-l2-learner-onboarding-and-milestones-v1.0|Level 2 boundary]] | A |
@@ -32,10 +32,10 @@ Working grouped comparison against [[academy-learning-experience-architecture-v1
 | LEA-11 | §7 | Disclose review purpose and AI, distinguish actual responses from AI observations and uncertainty, and permit assigned faculty to inspect and challenge evidence. | [[academy-l2-learner-onboarding-and-milestones-v1.0|Level 2 boundary]] | A |
 | LEA-12 | §7 | Interruption, review status, delay notice and progression follow programme-specific rules; do not invent universal waits or human capacity. | [[academy-l2-learner-onboarding-and-milestones-v1.0|Level 2 boundary]] | A |
 | LEA-13 | §8 | A reviewed session is formal evidence only with advance disclosure, defined standards and evidence, assigned assessor, feedback/challenge and independent human decision. | [[academy-l2-formal-assessment-and-certification-v1.0|Level 2 boundary]] | A |
-| LEA-14 | §9 | Content progress, practice and competence/formal results remain distinct; programme-weighted paid-content credits follow source rules. | [[academy-l2-progress-disclosure-and-correction-v1.0|Level 2 boundary]] | U |
+| LEA-14 | §9 | Content progress, practice and competence/formal results remain distinct; programme-weighted paid-content credits follow source rules. | [[academy-l2-progress-disclosure-and-correction-v1.0|approved Level 2 evidence]]; [[academy-l2-governed-learner-journey-v1.0|approved Level 2 evidence]] | A |
 | LEA-15 | §10 | Sponsor reporting excludes raw answers, private chats and notes by default; B2C and B2B records remain separate. | [[academy-l2-organisation-authority-and-reporting-v1.0|Level 2 boundary]] | A |
 | LEA-16 | §10 | Optional learning memory is revisable and distinct from conversations, formal evidence and trace; learner requests and legal/retention policies remain governed. | [[academy-l2-learner-memory-and-record-boundaries-v1.0|Level 2 boundary]] | A |
-| LEA-17 | §11 | Tutor is curriculum-grounded, acknowledges uncertainty, supports escalation and cannot disclose protected answers or independently certify. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | U |
+| LEA-17 | §11 | Tutor is curriculum-grounded, acknowledges uncertainty, supports escalation and cannot disclose protected answers or independently certify. | [[academy-l2-tutor-teaching-and-context-v1.0|approved Level 2 evidence]] | A |
 | LEA-18 | §12 | Verified users receive two preview lessons per programme in text/audio without teaching Tutor; preserve same-account/version free progress. | [[academy-l2-governed-learner-journey-v1.0|Level 2 boundary]] | A |
 | LEA-19 | §12 | Approved FDE scenario packs have suggested default and free choice; explain controlled change consequences and preserve evidence. | [[academy-l2-learner-onboarding-and-milestones-v1.0|Level 2 boundary]] | A |
 | LEA-20 | §11–12 | Define human capacity, accessibility, provider evidence, privacy and release validation separately; no implementation or approved release is implied. | [[academy-l2-learner-onboarding-and-milestones-v1.0|Level 2 boundary]] | A |
@@ -45,8 +45,8 @@ Working grouped comparison against [[academy-learning-experience-architecture-v1
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 20 |
-| Preliminary approved coverage matches | 16 |
-| Further verification needed | 4 |
+| Preliminary approved coverage matches | 19 |
+| Further verification needed | 1 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -57,3 +57,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
+| v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
