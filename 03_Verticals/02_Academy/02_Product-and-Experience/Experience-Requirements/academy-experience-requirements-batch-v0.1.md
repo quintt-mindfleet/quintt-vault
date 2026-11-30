@@ -6,7 +6,7 @@ status: draft
 
 # Experience requirements — eight discussion briefs
 
-Following [[academy-lifecycle-flows-batch-approval-v1.0|D-568]], this batch connects selected approved directions and lifecycle flows to what users need to understand, decide or do. It prepares a Founder-led frontend/product conversation; it does **not** select screen layouts, visual design, onboarding fields, templates or a technology stack.
+Following [[academy-lifecycle-flows-batch-approval-v1.0|D-568]], this batch, approved as discussion input under [[academy-experience-requirements-batch-approval-v1.0|D-569]], connects selected approved directions and lifecycle flows to what users need to understand, decide or do. It prepares a Founder-led frontend/product conversation; it does **not** select screen layouts, visual design, onboarding fields, templates or a technology stack.
 
 | Brief | Discussion focus |
 |---|---|
