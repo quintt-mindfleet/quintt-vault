@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 379; indexed master decisions D-001–543. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 380; indexed master decisions D-001–544. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -439,6 +439,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-539** — Founder approved the presented Level 4 relationship constraints, additional operation input/output and…
 - **D-542** — Founder approved the presented Level 4 clock reconciliation/evidence and data-rights/protected-evidence working…
 - **D-543** — Founder approved the presented Level 4 assessment evidence and human handoffs working design and requested…
+- **D-544** — Founder approved the presented Level 4 cross-boundary execution/recovery and design-dependencies/future-handoff…
 
 
 <!-- DECISION-IDS:END -->
