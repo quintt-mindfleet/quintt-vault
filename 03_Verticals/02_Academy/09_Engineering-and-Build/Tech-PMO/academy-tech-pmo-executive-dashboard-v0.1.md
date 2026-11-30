@@ -72,10 +72,11 @@ The twelve module rows below reflect the same register items, not extra inventor
 - **Brand direction:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]] records the Founder-selected name; persona names remain distinct. This is not detailed design or evidence of implementation.
 - **Connected drafting:** [[academy-connected-platform-pillar-approval-decision-v1.0|D-557]] approves the eight pillar drafts at working scope across twelve module groupings; detailed design and open choices remain.
 - **Pre-product experience:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|D-556]] approves the AI-native mental model and Founder-controlled QUINT direction, not completed design or new authority.
+- **Operation-level design:** [[academy-operation-level-platform-design-batch-v0.1|Eight detailed drafts]] now expand the modules; they are in progress, not approved implementation or passed tests. [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|D-558]] governs role template and reporting direction.
 - **Next connected batch:** [[academy-platform-contracts-data-verification-batch-v0.1|API, workers, contracts, data, tests and scope trace]] is drafted, not approved. A provisional sequence is in the register.
 - **Open:** full-scope mapping; app/module interfaces; package and version choices; pgvector, indexing, provider and data permissions; detailed infrastructure and local setup; ADR authority; canonical sequence and readiness criteria. See decision register §3 for details.
 - **Order:** complete build requirements and design before selecting detailed infrastructure; Tech PMO authoring runs in parallel. Preserve any mandatory safeguards and independent human assessment.
-- **Next:** review connected API/worker contracts, data, verification and scope trace; continue operation-level detail, Founder-participatory frontend, dependency and infrastructure planning.
+- **Next:** reconcile operation-level records, policies, interfaces and verification; continue full-scope trace and Founder-participatory frontend before infrastructure selection.
 
 ## 4. Control and reconciliation
 

@@ -275,3 +275,5 @@ tags: [academy, pmo, primary-view, living]
 **D-556:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|AI-native pre-product experience and QUINT oversight]] is approved at conceptual scope; [[academy-user-experience-and-journeys-v0.5|experience v0.5]] is its controlled successor. Detailed design, implementation and release remain open.
 
 **D-557:** [[academy-connected-platform-pillar-approval-decision-v1.0|Eight connected platform pillar drafts]] approved at stated working scope; [[academy-platform-contracts-data-verification-batch-v0.1|subsequent API/data/verification batch]] remains draft. No implementation or release approval.
+
+**D-558:** [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|Role templates, reporting and persona recommendations]] approved; [[academy-authorization-architecture-v1.6|Authorization v1.6]] is the controlled successor. [[academy-operation-level-platform-design-batch-v0.1|Eight operation-level build designs]] remain working drafts.
