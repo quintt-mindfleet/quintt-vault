@@ -35,3 +35,5 @@ C matches named grouped wording, not every underlying source clause or a tested 
 ## Reconciliation
 
 The email lifecycle groups overlap identity, notices and sponsored account rules; AG/FDE seat and entitlement groups overlap Operating and Programme groups. Separate grouping counts do not represent independent atomic requirements. Review exact matrix cells AUT-08–13 separately; no cell is reclassified by this grouped comparison. Corpus weight authority is a source-derived targeted addition, not selection of a training policy or a provider.
+
+**Subsequent decision:** D-495 approved the corpus model-weight batch; the prior D row documents its earlier review state. See the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]].
