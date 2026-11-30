@@ -71,7 +71,7 @@ A = matched to the cited locked, Founder-approved Level 2 document at its stated
 
 **Follow-up:** OP-02: verify source conflict/authority handling beyond journey coverage; OP-10: check programme-governance and first-scope wording; OP-13: compare each written/audio/activity/revisit and non-live-voice condition; OP-18: compare each disclosure, protection and fairness requirement; OP-21: compare local tooling, ZIP, real run/test and no-hosted-agent/no-mandatory-live-demo conditions; OP-35: distinguish documented open decisions from unresolved Level 2 responsibilities across support, recovery, legal, provider and cost. Also conduct a finer-grained pass for material subclauses hidden within grouped A rows and preserve the later D-435 correction to §7's historical-ADR direction. A change in later-layer operational policy is not automatically a missing Level 2 architecture file.
 
-The other eight Level 1 foundations are **not reviewed by this document**. Authorisation's 272 role/action cells require semantic comparison, not merely transcribing them. This review creates no product, database, infrastructure or release authority and does not alter a locked source. Findings are draft pending review.
+The other eight Level 1 foundations are **not reviewed by this document**; the [[academy-level2-persona-requirement-coverage-review-v0.1|Persona]] and [[academy-level2-corpus-requirement-coverage-review-v0.1|Corpus]] reviews are separately in progress. Authorisation's 272 role/action cells require semantic comparison, not merely transcribing them. This review creates no product, database, infrastructure or release authority and does not alter a locked source. Findings are draft pending review.
 
 ## Changelog
 
