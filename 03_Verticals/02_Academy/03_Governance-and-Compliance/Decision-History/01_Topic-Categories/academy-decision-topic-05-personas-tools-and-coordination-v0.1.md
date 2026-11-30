@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 259; indexed master decisions D-001–561. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 260; indexed master decisions D-001–562. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -319,6 +319,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-559** — Founder approved the eight connected operation-level Platform design drafts at their stated working scope and…
 - **D-560** — Founder approved the eight connected contract, integrity and verification drafts at their stated working-design…
 - **D-561** — Founder approved the eight connected operation, record, policy and evidence traces at their stated…
+- **D-562** — Founder approved the eight cross-domain contract packs at their stated working-design scope and directed the…
 
 
 <!-- DECISION-IDS:END -->
