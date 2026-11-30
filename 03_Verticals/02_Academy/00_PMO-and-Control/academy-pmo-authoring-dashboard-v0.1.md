@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 151 grouped matches, 1 partial group with a draft and 32 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 155 grouped matches, 2 partial groups with drafts and 27 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## The three PMO views
 
@@ -203,4 +203,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-508 approved:** [[academy-scoped-access-and-shared-isolation-boundary-batch-v1.0|scoped access and shared isolation]], integrated into [[academy-identity-account-access-detailed-specification-v2.5|Identity v2.5]]. Two authorisation groups match at named scope.
 
-**Next draft:** [[academy-persona-change-evaluation-and-review-boundary-batch-v0.1|persona change evaluation and review]] proposes twelve conditions; one group remains partial pending review. Five additional persona/learning groups match at named scope only.
+**D-509 approved:** [[academy-persona-change-evaluation-and-review-boundary-batch-v1.0|persona change evaluation and review]], integrated into [[academy-persona-workforce-coordination-detailed-specification-v1.3|Persona Workforce v1.3]]. One persona group matches at named scope.
+
+**Next draft:** [[academy-programme-capability-map-and-learner-destination-batch-v0.1|programme capability map and learner destination]] proposes twelve conditions; two groups remain partial pending review. Three additional learning/support groups match at named scope only. Actual AG/FDE maps remain to be independently verified or authored.

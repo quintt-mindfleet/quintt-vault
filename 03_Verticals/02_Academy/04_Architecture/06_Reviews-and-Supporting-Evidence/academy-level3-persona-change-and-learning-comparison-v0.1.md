@@ -30,3 +30,5 @@ Compared the named grouped source wording and linked approved Level 2 boundaries
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared six persona and learning groups: five grouped matches and one partial draft. |
+
+**Subsequent decision:** D-509 approved persona change clarifications in [[academy-persona-workforce-coordination-detailed-specification-v1.3|Persona Workforce v1.3]]. The D row above records its prior review state; see the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]]. Downstream enforcement and tests remain unverified.
