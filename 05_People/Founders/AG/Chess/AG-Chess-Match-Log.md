@@ -96,10 +96,10 @@ The agent translates these into standard chess notation internally, because that
 **Current position FEN:** `rnbq1rk1/pp2bppp/2p1pn2/8/3PpN2/2N2Q2/PPP2PPP/R1B1KB1R w KQ - 0 8`
 
 ```
-8  r n b q . r k .     White (AG) has castled short
+8  r n b q . r k .     White (AG) castled short
 7  p p . . b p p p     e7 Black bishop, c7 empty
 6  . . p . p n . .     c6 + e6 Black soldiers, f6 Black horse
-5  . . . p . . . .     d5 Black soldier
+5  . . . . . . . .     (d5 empty — soldier took on e4)
 4  . . . P p N . .     d4 White soldier, e4 Black soldier, f4 White horse
 3  . . N . . Q . .     c3 White horse, f3 White queen
 2  P P P . . P P P     (e2 empty)
