@@ -110,9 +110,9 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 15 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 278 |
+| `04_Architecture` | 279 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 176 |
+| `06_Specifications` | 179 |
 | `07_Data-Model` | 10 |
 | `08_Contracts` | 9 |
 | `09_Engineering-and-Build` | 21 |

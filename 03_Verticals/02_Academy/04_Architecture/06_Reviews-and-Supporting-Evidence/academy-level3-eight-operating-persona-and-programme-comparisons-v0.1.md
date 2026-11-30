@@ -32,3 +32,5 @@ Compared eight previously unverified or partially checked groups against their a
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared eight operating/persona/programme groups: three named-scope matches, one partial draft and four still partial/unverified. |
+
+**Subsequent decision:** D-516 approved the persona classification handoffs in [[academy-persona-workforce-coordination-detailed-specification-v1.4|Persona Workforce v1.4]]. The PER-14 D row above records its prior review state; see the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]]. Actual data classifications and enforcement remain unverified.
