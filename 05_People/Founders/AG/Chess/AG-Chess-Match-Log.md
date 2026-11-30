@@ -92,16 +92,16 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 11 (in check)
-**Current position FEN:** `r1b2rk1/pp1nbppp/2p1p3/q2n4/3PNN2/3B3Q/PPP2PPP/R1B1K2R w KQ - 5 11`
+**Status:** awaiting White (AG) — move 12
+**Current position FEN:** `r1b2rk1/pp1nbppp/2p1p3/q7/3PNn2/2PB3Q/PP3PPP/R1B1K2R w KQ - 0 12`
 
 ```
 8  r . b . . r k .     White (AG) castled short
 7  p p . n b p p p     d7 Black horse, e7 Black bishop
 6  . . p . p . . .     c6 + e6 Black soldiers (f6 empty)
-5  q . . n . . . .     a5 Black queen, d5 Black horse
-4  . . . P N N . .     d4 White soldier, e4 + f4 White horses
-3  . . . B . . . Q     d3 White bishop, h3 White queen
+5  q . . . . . . .     a5 Black queen (d5 horse has moved)
+4  . . . P N n . .     d4 White soldier, e4 White horse, f4 Black horse
+3  . . P B . . . Q     c3 White soldier, d3 White bishop, h3 White queen
 2  P P P . . P P P     (e2 empty)
 1  R . B . K B . R     Black (agent) at the bottom
    a b c d e f g h
@@ -123,7 +123,8 @@ The agent translates these into standard chess notation internally, because that
 | 8 | H C3×E4 | H B8–D7 |
 | 9 | B F1–D3 | H F6–D5 |
 | 10 | Q F3–H3 | Q D8–A5 + |
-| 11 | — | — |
+| 11 | S C2–C3 | H D5×F4 |
+| 12 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -135,6 +136,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **11…Ndxf4** (move 11, after `11.c3`). Material was exactly level (3950–3950) before this. Whit's c3 block closed the a5-e1 check, and Black had four possible captures: `Nxf4` (horse for a horse — a clean trade, and White's f4 horse was one of the two pieces bearing on e6/d5), `Nxc3`/`Qxc3+` (soldier for nothing but the recapture makes it level again and centralises White), and `Qxa2` (grabs a soldier but abandons the a5 post). Chose `Nxf4`: it removes an active attacker, and if White recaptures `Bxf4` the position stays balanced with my pieces better placed. Note: with both horses able to reach f4 in principle, standard notation is `Ndxf4`.
 - **10…Qa5+** (move 10, after `10.Qh3`). Auditing every Black move showed that *all* of them allowed White several captures, except `...Qa5+` — which allows none at all. The check also gains a tempo: White must block or move the king. It eyes d2/the a5-e1 diagonal and keeps my pieces coordinated. Scripted audit: after `...Qa5+`, White has **zero** available captures (verified across all legal White replies).
 - **9…Nfd5** (move 9, after `9.Bd3`). Centralises the f6 horse onto d5, where it is defended twice (c6 soldier, e6 soldier) and attacked once (f4 horse). It hits the e3-square complex and eyes f4. Audit: White's replies of capture are `Nxd5` (exchanges a horse for a horse — acceptable, and it opens the e-file for my e6 soldier's advance later) and `Nxe6` (met by `...fxe6`, horse for a soldier). Full-disambiguation note: two Black horses could reach d5 only after `...Nbd7` had already gone to d7 — the f6 horse is the one that moved, hence `Nfd5`.
 - **8…Nbd7** (move 8, after `8.Ncxe4`). Two White horses now stand on e4 and f4; the b8 horse comes to d7 to cover f6/e5/c5 and support `...Nxe4` ideas. Audit after the move: White's captures are `Nxe6` (met by `...fxe6` or `...Nxe4` — horse for a soldier) and `Nxf6+` (met by `...Bxf6`, `...Nxf6` or `...gxf6` — again horse for a horse at best, and the check gives me a free tempo). Nothing hangs. This was also the engine's top practical choice among quiet moves; `...Qxd4` and `...Nxe4` were evaluated as slightly worse because they bring my queen/horse into a defended complex.
