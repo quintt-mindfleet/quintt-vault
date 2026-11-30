@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 213; indexed master decisions D-001–538. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 214; indexed master decisions D-001–540. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -273,6 +273,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-525** — Founder approved the presented programme capability-to-formal-evidence comparison and asked whether Level 3 is…
 - **D-527** — Founder approved the presented Level 4 identity/organisation and entitlement/payment/learning/content working…
 - **D-538** — Founder approved the Level 4 relationship/integrity, additional logical operation and end-to-end scenario…
+- **D-540** — Founder directed that paid programme validity starts from the date and time of purchase and that the invitation…
 
 
 <!-- DECISION-IDS:END -->
