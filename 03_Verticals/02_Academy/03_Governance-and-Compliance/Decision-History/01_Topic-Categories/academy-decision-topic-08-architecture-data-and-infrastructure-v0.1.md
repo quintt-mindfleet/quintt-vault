@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 84; indexed master decisions D-001–531. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 85; indexed master decisions D-001–532. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -144,6 +144,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-520** — Founder approved twelve platform governance role and action handoff conditions and directed the next batch.
 - **D-523** — Founder approved the six-group and system-handoff review findings, including the identified…
 - **D-531** — Founder approved the presented Level 4 contract, lifecycle and decision-preparation extraction and requested…
+- **D-532** — Founder approved the presented Level 4 data-field and lifecycle working extraction and requested further work.
 
 
 <!-- DECISION-IDS:END -->
