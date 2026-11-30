@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 142; indexed master decisions D-001–523. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 143; indexed master decisions D-001–524. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -202,6 +202,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-504** — Founder approved eleven Tutor style, learning-context and assigned faculty review conditions and directed the…
 - **D-507** — Founder approved twelve corpus admission evidence and withdrawal conditions and directed the next batch.
 - **D-518** — Founder approved twelve teaching, assessment and certificate role handoff conditions and directed the next batch.
+- **D-524** — Founder approved the exact proposed Corpus routine persona review wording and requested a status assessment…
 
 
 <!-- DECISION-IDS:END -->
