@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 386; indexed master decisions D-001–556. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 387; indexed master decisions D-001–557. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -446,6 +446,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-550** — Founder directed that optional independent external reviews be deferred until successful traction during the…
 - **D-551** — Founder approved the presented four-programme credit-weight tables, including AG project/review stages, and the…
 - **D-556** — Founder approved the AI-native pre-product experience mental model and QUINT as a governed, Founder-controlled…
+- **D-557** — Founder approved the eight connected platform pillar drafts at their stated working-design scope and directed…
 
 
 <!-- DECISION-IDS:END -->

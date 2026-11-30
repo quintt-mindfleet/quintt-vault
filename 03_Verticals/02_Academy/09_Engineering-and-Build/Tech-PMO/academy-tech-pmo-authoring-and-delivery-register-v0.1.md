@@ -29,39 +29,39 @@ One row is one planning item, not a requirement, repository, implementation task
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
 | BD-APP01 | Frontend | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-APP02 | API | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-APP03 | Workers and background execution | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-APP02 | API | In progress | [[academy-build-api-boundaries-operations-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
+| BD-APP03 | Workers and background execution | In progress | [[academy-build-workers-dispatch-recovery-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
 
 ### Platform · Modules
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
-| BD-M01 | Auth | In progress | [[academy-build-auth-context-policy-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M02 | Persona | In progress | [[academy-build-persona-work-orchestration-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M03 | Curriculum | In progress | [[academy-build-curriculum-publishing-retrieval-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M04 | Learning | In progress | [[academy-build-learning-progress-experience-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M05 | Organisations | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M06 | Entitlements | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M07 | Payments | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M08 | Assessment | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M09 | Qualifications | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M10 | Communications | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M11 | Governance | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
-| BD-M12 | Support | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M01 | Auth | In progress | [[academy-build-auth-context-policy-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M02 | Persona | In progress | [[academy-build-persona-work-orchestration-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M03 | Curriculum | In progress | [[academy-build-curriculum-publishing-retrieval-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M04 | Learning | In progress | [[academy-build-learning-progress-experience-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M05 | Organisations | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M06 | Entitlements | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M07 | Payments | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M08 | Assessment | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M09 | Qualifications | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M10 | Communications | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M11 | Governance | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
+| BD-M12 | Support | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. |
 
 ### Platform · Packages
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
-| BD-P01 | Contracts and inter-module interfaces | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-P01 | Contracts and inter-module interfaces | In progress | [[academy-build-cross-module-contracts-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
 | BD-P02 | Shared technical utilities | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
 
 ### Platform · Data and delivery foundations
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
-| BD-F01 | Database, ownership, migrations and development data | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-F02 | Automated test design and evidence | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-F01 | Database, ownership, migrations and development data | In progress | [[academy-build-postgres-ownership-enforcement-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
+| BD-F02 | Automated test design and evidence | In progress | [[academy-build-verification-strategy-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
 | BD-F03 | Local tooling and developer workflow | Not started | Founder reports Intel Mac, OrbStack, PostgreSQL, pgAdmin, 1Password, Git, VS Code and OpenCode; validate without changing installed services. |
 | BD-F04 | Dependency and package manifest with versions | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
 | BD-F05 | Protected files, curriculum publishing and retrieval | Not started | S3 direction for suitable cloud files; pgvector and embedding model not selected; protect source and learner data. |
@@ -81,7 +81,7 @@ One row is one planning item, not a requirement, repository, implementation task
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
 | TP-01 | Authoring inventory and category status baseline | In progress | Draft inventory only; validate full-scope mapping and dashboard reconciliation. |
-| TP-02 | Canonical implementation and test sequence | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| TP-02 | Canonical implementation and test sequence | In progress | [[academy-platform-contracts-data-verification-batch-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
 | TP-03 | Decision, ADR, change and future handoff process | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
 | TP-04 | Development readiness and Founder approval package | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
 
@@ -92,27 +92,27 @@ These rows provide a second view of the three existing Apps authoring items abov
 | Sub-cluster | Authoring | Detailed design approval | Development | Test execution |
 |---|---|---|---|---|
 | Frontend (BD-APP01) | Not started | Not submitted | Not started | Not started |
-| API (BD-APP02) | Not started | Not submitted | Not started | Not started |
-| Workers (BD-APP03) | Not started | Not submitted | Not started | Not started |
+| API (BD-APP02) | In progress | Not submitted | Not started | Not started |
+| Workers (BD-APP03) | In progress | Not submitted | Not started | Not started |
 
 ### Module lifecycle sub-clusters
 
-These rows restate the existing module items; they are **not additional counted inventory**. An early draft means authoring is in progress, not that the design is complete or submitted. All implementation and test statuses are not started.
+These rows restate the existing module items; they are **not additional counted inventory**. The initial working batch was approved under D-557; detailed designs remain in progress and have not been submitted as complete. All implementation and test statuses are not started.
 
 | Sub-cluster | Authoring | Design approval | Development | Test execution |
 |---|---|---|---|---|
-| Auth (BD-M01) | In progress | Not submitted | Not started | Not started |
-| Persona (BD-M02) | In progress | Not submitted | Not started | Not started |
-| Curriculum (BD-M03) | In progress | Not submitted | Not started | Not started |
-| Learning (BD-M04) | In progress | Not submitted | Not started | Not started |
-| Organisations (BD-M05) | In progress | Not submitted | Not started | Not started |
-| Entitlements (BD-M06) | In progress | Not submitted | Not started | Not started |
-| Payments (BD-M07) | In progress | Not submitted | Not started | Not started |
-| Assessment (BD-M08) | In progress | Not submitted | Not started | Not started |
-| Qualifications (BD-M09) | In progress | Not submitted | Not started | Not started |
-| Communications (BD-M10) | In progress | Not submitted | Not started | Not started |
-| Governance (BD-M11) | In progress | Not submitted | Not started | Not started |
-| Support (BD-M12) | In progress | Not submitted | Not started | Not started |
+| Auth (BD-M01) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Persona (BD-M02) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Curriculum (BD-M03) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Learning (BD-M04) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Organisations (BD-M05) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Entitlements (BD-M06) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Payments (BD-M07) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Assessment (BD-M08) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Qualifications (BD-M09) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Communications (BD-M10) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Governance (BD-M11) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Support (BD-M12) | In progress | Working batch approved; detailed pending | Not started | Not started |
 
 ## 3. Decision and dependency register
 
@@ -126,7 +126,7 @@ These rows restate the existing module items; they are **not additional counted 
 | TD-06 | pgvector, embedding model, indexing lifecycle, provider and permitted source scope | Open | Discuss full-scope needs, privacy, approved access, version consistency, local and AWS support, cost and fallback before selection. |
 | TD-07 | Stack, frameworks, package versions and dependency plan | Open | Compare against full scope, Intel local machine, maintainability and security; plan packages before build, with controlled changes. |
 | TD-08 | Exact sequence, ADR authority, approvals, emergency and test-failure handling | Open | Author canonical plan and change control; Founder approval of completed Tech PMO is development green flag. |
-| TD-13 | Eight connected platform pillar drafts | In progress, not approved detailed design | Review [[academy-connected-platform-pillar-draft-batch-v0.1|batch index]], resolve scoped technical and business decisions, then complete contracts, tests and full-scope trace. |
+| TD-13 | Eight connected platform pillar drafts | Founder approved working scope (D-557); detailed design in progress | Apply [[academy-connected-platform-pillar-approval-decision-v1.0|approval]], resolve scoped technical and business decisions, then complete contracts, tests and full-scope trace. |
 | TD-12 | AI-native pre-product experience and QUINT oversight | Founder direction approved (D-556) | Apply [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|controlled direction]]; detailed persona UI, permission enforcement, orchestration and agent scope remain open. |
 | TD-11 | Working document location | Founder direction approved (D-555) | Hold current Academy-first redesign work within Academy; consider controlled functional relocation during later whole-vault redesign. |
 | TD-10 | QUINT brand and MindFleet relationship | Founder name and relationship approved (D-554) | Apply [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|internal brand hierarchy]]; technical layer design, visual voice, extra-T vertical terms and public adoption checks remain open. |
@@ -136,12 +136,26 @@ These rows restate the existing module items; they are **not additional counted 
 
 | Register | Current state | Required next |
 |---|---|---|
-| Canonical implementation sequence | Not authored | Build dependency-aware whole-scope sequence, identify parallel work, integration points, repo and role for each step. Do not substitute the planning inventory for execution tasks. |
+| Canonical implementation sequence | Provisional draft below; not approved | Complete task-level dependencies, owners, evidence and cross-repo integration. Do not substitute planning phases for execution tasks. |
 | Test and evidence | Not executed | Link applicable [[academy-test-and-readiness-gate-plan-v1.1|existing candidate gate plan]] and verification planning; define test environments, evidence, failures and acceptance without claiming passed tests. |
 | ADR and change | Process not yet agreed | Define proposed change, impact, alternatives, decision authority, status, approved sequence updates and trace. A routine fix does not automatically require an architectural change; changes to approved design or sequence follow agreed control. |
 | Blockers | No formal blocker yet recorded | Register actual blocking facts, impact, owner, due/review condition and linked decisions as identified. Open design is not automatically a blocker. |
 | Handoff | Not authored | Preserve Founder/assistant/OpenCode relay, approved vault baseline, task boundaries, evidence and validation steps for the separate development chat. |
 
-## 5. Gates and controls
+## 5. Provisional dependency sequence — not approved to execute
+
+This is an authoring and future delivery planning skeleton, not an instruction to start development. It must be expanded to task-level steps, prerequisites, ownership, evidence, cross-repository revisions and parallel branches, then approved as one canonical Tech PMO sequence. Do not silently treat the order below as an approved build order.
+
+| Order | Workstream / dependencies | Accountable planning role and verification |
+|---|---|---|
+| 1 | Trace the whole approved scope, unresolved business decisions and cross-cutting experience/security invariants; draft connected module boundaries. | Assistant prepares; Founder confirms decisions and scope. Preserve existing approved sources and genuine open items. |
+| 2 | In parallel, develop API/worker/contract, database/policy, persona/learning/assessment and candidate verification designs. Complete developer-visible inputs, outputs, state changes and negative cases. | Assistant authors and reconciles; Founder reviews material decisions. No service or test is created. |
+| 3 | Founder-participatory frontend experience and accessibility design proceeds against the same contracts and requirements; feed decisions back to the other streams. | Founder owns product choices; assistant prepares alternatives and traces changes. |
+| 4 | Select stack, model/provider policies, packages and versions; derive local/AWS environments, security, data location, secrets, costs, delivery, backup and recovery from approved needs. Resolve genuine business and legal dependencies. | Founder decides; assistant prepares comparison and integration implications. No provider use implied. |
+| 5 | Complete the Tech PMO: single task-level implementation and test order, explicit parallel work, repo ownership, prerequisites, ADR authority, evidence, rollback, gates and Founder/assistant/OpenCode handoff. | Assistant authors; Founder approves completed plan as the development green flag. |
+| 6 | Only after the green flag, execute the approved dependency-aware sequence in the separate development chat; validate each task and record evidence; route changes to approved decisions or sequence through the agreed ADR process. | Founder relays; OpenCode implements; assistant independently validates. A test failure may require refinement and approved change. |
+| 7 | Evaluate release independently against applicable security, privacy, human assessment, operational, data and product evidence; do not equate development progress with release approval. | Authorised humans review; Founder makes applicable release decisions. Optional external assurance remains deferred under D-550. |
+
+## 6. Gates and controls
 
 Complete full-scope design and package planning, resolve material dependencies, prepare a coherent Tech PMO and obtain Founder approval **before development begins**. Development-time discoveries or test failures that require a change to an approved item or sequence must follow the agreed ADR/change process. No plan can guarantee every unknown in advance. Production access, real data, operations and release have separate controls; optional external assurance is deferred until successful traction under D-550 without waiving legal duties or independent human assessment. Preserve approved programme, persona, content, privacy and access safeguards. Local folder, repository and cloud resources have not been created by this document.
