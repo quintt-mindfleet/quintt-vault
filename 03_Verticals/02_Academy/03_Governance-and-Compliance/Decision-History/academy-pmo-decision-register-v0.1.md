@@ -513,6 +513,7 @@ tags: [academy, pmo, decisions, living]
 | D-493 | Decision | Founder reviewed and approved the 12-item ordered-learning and protected-corpus batch and directed continuation to the next batch. | Integrate the exact approved conditions and proposed checks into controlled content and AI teaching specification successors; historical versions remain unchanged. Continue verification and authoring in parallel. No development, operational policy, test execution or release is authorised. |
 | D-494 | Decision | Founder approved the pending FDE intake, existing AG assessment and real-case/localisation amendment drafts and directed the next batch. | Integrate their exact condition items and checks into controlled assessment and content successors, including the targeted D-435 legacy-reference correction; preserve prior versions. The P005 historical-format proposal remains separately pending. This authorises documentation only, not programme changes, development, operations, actual testing or release. |
 | D-495 | Decision | Founder approved the corpus, model-weight and fallback draft batch and directed continued verification and drafting. | Integrate its ten exact conditions and candidate checks into a controlled AI teaching specification successor; preserve prior versions. The separate P005 historical-format proposal remains pending. Approval is documentation only, not authority for training, model use, testing, development, operations or release. |
+| D-496 | Decision | Founder approved the ten-action platform-governance matrix draft and directed the next batch. | Integrate the exact source-derived role cells, conditions and candidate checks into the controlled Identity specification successor. Prior versions remain unchanged. Wider role context and remaining action cells require separate comparison; P005 remains pending. No appointment, access, operational testing, development or release is authorised. |
 
 ## Changelog
 
@@ -590,3 +591,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded Founder approval of ordered-learning and protected-corpus batch (D-493). |
 | v0.1 | 2026-11-23 | Recorded approval of FDE intake, AG assessment and real-case/localisation batches (D-494). |
 | v0.1 | 2026-11-23 | Recorded approval of corpus, model-weight and fallback batch (D-495). |
+| v0.1 | 2026-11-23 | Recorded approval of platform-governance role-action batch (D-496). |

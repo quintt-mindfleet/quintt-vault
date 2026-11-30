@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 79; indexed master decisions D-001–495. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 80; indexed master decisions D-001–496. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -139,6 +139,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-484** — Founder approved the five Level 2 boundary architecture drafts from PR #685 and directed continuation.
 - **D-485** — Founder approved the five programme-specific Level 2 architecture drafts from PR #686 and directed continuation.
 - **D-486** — Founder approved the five programme-specific Level 2 architecture drafts from PR #687 and directed continuation.
+- **D-496** — Founder approved the ten-action platform-governance matrix draft and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
