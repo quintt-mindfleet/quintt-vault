@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.24
-canon_version: v1.24
+version: v1.25
+canon_version: v1.25
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.24)
+## 1. THE AGREED PROTOCOL (as of v1.25)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -85,14 +85,14 @@ The agent translates these into standard chess notation internally, because that
 | 1 | 2026-11-29 | White | Black | 1–0, mate on move 31 | **AG** |
 | 2 | 2026-11-29 | **agent** (White) | **AG** (Black) | restarted | — |
 | 2R | 2026-11-29 | **agent** (White) | **AG** (Black) | 1–0 to AG, mate on move 41 | **AG** |
-| 3 | 2026-11-29 | **AG** (White) | agent (Black) | in progress | — |
+| 3 | 2026-11-29 | **AG** (White) | agent (Black) | AG retired at move 58 (Black a queen up, White a bare king) — **0–1** | **agent** |
 
 ---
 
-## 3. GAME 3 — LIVE STATE
+## 3. GAME 3 — FINAL STATE (agent wins — AG retired at move 58)
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 59
+**Status:** **GAME OVER — AG resigned/retired at move 58.** Result 0–1 to the agent. No further moves are played in this match.
 **Current position FEN:** `8/pp6/2p1k3/8/4K3/8/5q2/8 w - - 4 59`
 
 ```
@@ -110,6 +110,12 @@ The agent translates these into standard chess notation internally, because that
 **Material: White 0 (lone king) / Black 1250. White has exactly ONE legal move — `Kd3`. Not stalemate, not mate; the queen is attacked by nothing.**
 
 **Black's opening reasoning (kept here, not in chat):** against `1.e3` the centre is free, so `...d5` claims it for nothing and stops White from building `d4+e4` unopposed. Every Black piece stays on a natural square.
+
+**Result and closing note.** AG retired at move 58 with Black a queen and three soldiers up against a bare king (final material: **White 0 / Black 1250**). The game turned in the endgame, not the opening:
+- **Opening/middlegame:** Black kept the centre and castled early; the queen went to e4 with check on move 13 (`...Qe4+`) to defuse the forced mate `Qxh7#`, and White simply took it with `14.Bxe4` — mate avoided, queen gone. That was the price of survival and it cost the initiative for the next twenty-five moves.
+- **The turn (moves 38–46):** `38…Rd8` saved a bishop from `Rxd7+`, then `41…Be6+`, `42…Bxc4+`, `43…exf4` and `46…Bxa2` stripped every White soldier while keeping the bishop safe — material went from White +100 to **Black +600**.
+- **The kill (moves 48–56):** `48…Rd4+` drove the king to the corner, `49…Ra4+` was a rook sacrifice with **only one legal reply**, `50…Nc3+` forked king and queen, and `...Nxe2` collected the queen. Black's last kingside soldier then promoted to a queen on g1 at move 56.
+- **Lesson kept for next time:** in a queen ending the box-and-king technique (`57…Qf2`, `58…Ke6`) is what converts — do not chase checks.
 
 ### 3.1 Move log — Game 3 (AG White, agent Black)
 
@@ -406,6 +412,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.25 | 2026-11-29 | **Game 3 closed: AG retired at move 58, agent wins 0–1** — the agent's first win of the series (series now AG 2 – agent 1). §3 retitled FINAL STATE, register updated, closing summary and endgame lessons added. Move log frozen at 58 plies. |
 | v1.24 | 2026-11-29 | Game 3 moves 58 recorded (`58.Ke4`, `58…Ke6`). Queen-box plus king approach; White reduced to a single legal move. Live FEN, diagram and status moved to move 59. |
 | v1.23 | 2026-11-29 | Game 3 moves 57 recorded (`57.Kd3`, `57…Qf2`). Queen-box technique; no stalemate, three legal White moves. Live FEN, diagram and status moved to move 58. |
 | v1.22 | 2026-11-29 | Game 3 moves 56 recorded (`56.Kxe2`, `56…g1=Q`). Black promotes; material 1250 v 0. Live FEN, diagram and status moved to move 57. |
