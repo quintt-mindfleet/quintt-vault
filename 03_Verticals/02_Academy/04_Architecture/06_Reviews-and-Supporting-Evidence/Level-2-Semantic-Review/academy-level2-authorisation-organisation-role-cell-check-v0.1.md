@@ -40,7 +40,7 @@ This compares **14 action rows / 56 source role cells** from [[academy-authoriza
 
 - Five rows are classified **restated**; nine remain **source-dependent** for at least one role distinction. The approved action boundary explicitly requires current source cells and never grants additional organisation authority. No direct contradiction was identified in the reviewed 14 action rows.
 - Transfer/replacement and closure are further developed in [[academy-l2-organisation-owner-transfer-and-closure-v1.0|ownership and closure]]. Precise recovery, delegation, contractual retention and closure operations remain open; neither a source reference nor this audit executes a transfer.
-- This comparison does not complete learner reporting §4.4, teaching §4.5, entitlements §4.6, technical policy/code equivalence or security testing. It is not a substitute for 56 separately verified downstream enforcement results.
+- This comparison does not itself cover learner reporting §4.4, teaching §4.5 or entitlements §4.6; subsequent comparisons are linked from the [[academy-level2-nine-foundation-coverage-baseline-v0.1|coverage baseline]]. Technical policy/code equivalence and security testing remain open. It is not a substitute for 56 separately verified downstream enforcement results.
 
 ## Changelog
 

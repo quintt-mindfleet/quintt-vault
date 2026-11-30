@@ -44,7 +44,7 @@ This checks **17 action rows / 68 source role cells** in [[academy-authorization
 - Six source actions are classified **restated** and eleven **source-dependent**. The latter remain open for role-by-role downstream semantic verification; an approved source reference must not be misrepresented as independently reproduced role logic.
 - No direct conflict was identified in the 17 reviewed Level 2 action rows. This does not establish that other downstream documents, policy expressions, designs or code implement the same decisions. Where a role is not explicitly repeated, use the original source cell and its full condition; do not infer a new grant or interpret absence in Level 2 as an automatic source prohibition beyond the source matrix.
 - Correction of progress is a particularly important negative case: source §4.2 denies the Founder role by default, with SA and OP conditional, AU denied. [[academy-l2-progress-disclosure-and-correction-v1.0|Progress correction]] explicitly says Founder role alone is not a grant. Audit access is separate from access to underlying private content.
-- §4.3–§4.6 (42 actions / 204 role cells) remain outside this review. The complete 272-cell count is a transcription count, not proof of downstream semantic equivalence. Candidate checks in the approved sources remain **unexecuted**.
+- §4.3–§4.6 (42 actions / 204 role cells) remain outside this review; subsequent comparisons are linked from the [[academy-level2-nine-foundation-coverage-baseline-v0.1|coverage baseline]]. The complete 272-cell count is a transcription count, not proof of downstream semantic equivalence. Candidate checks in the approved sources remain **unexecuted**.
 
 ## Changelog
 
