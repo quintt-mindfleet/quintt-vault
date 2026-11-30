@@ -100,10 +100,10 @@ The agent translates these into standard chess notation internally, because that
 7  p p . . b p p p     e7 Black bishop, c7 empty
 6  . . p . p n . .     c6 + e6 Black soldiers, f6 Black horse
 5  . . . p . . . .     d5 Black soldier
-4  . . . P . . . .     d4 = White soldier
+4  . . . P . . . .     d4 White soldier
 3  . . N . P Q . .     c3 White horse, e3 White soldier, f3 White queen
-2  P P P P . P P P
-1  R N B Q K B N R     Black (agent) at the bottom
+2  P P P . N P P P     e2 White horse
+1  R . B . K B . R     Black (agent) at the bottom — b1, g1 empty
    a b c d e f g h
 ```
 
