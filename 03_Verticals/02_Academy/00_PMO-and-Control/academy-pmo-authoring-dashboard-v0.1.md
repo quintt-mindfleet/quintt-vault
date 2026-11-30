@@ -325,4 +325,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-566:** [[academy-tech-pmo-task-packs-approval-v1.0|Eight task packs]] approved at working scope; [[academy-decision-readiness-batch-v0.1|eight decision-readiness briefs]] were later approved at preparation scope under D-567. No execution or release authorised.
 
-**D-567:** [[academy-decision-readiness-batch-approval-v1.0|Decision-readiness briefs]] approved at preparation scope, not as decisions; [[academy-lifecycle-flows-batch-v0.1|eight lifecycle flow drafts]] follow. No execution authorised.
+**D-567:** [[academy-decision-readiness-batch-approval-v1.0|Decision-readiness briefs]] approved at preparation scope, not as decisions; [[academy-lifecycle-flows-batch-v0.1|eight lifecycle flows]] were later approved at working scope under D-568. No execution authorised.
+
+**D-568:** [[academy-lifecycle-flows-batch-approval-v1.0|Eight lifecycle flows]] approved at working scope; [[academy-experience-requirements-batch-v0.1|eight experience discussion briefs]] are drafts for Founder-led design. No execution authorised.

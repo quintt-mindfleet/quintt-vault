@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 397; indexed master decisions D-001–567. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 398; indexed master decisions D-001–568. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -457,6 +457,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-565** — Founder approved the task and verification planning batch at its stated working scope and directed the next batch.
 - **D-566** — Founder approved the eight connected Tech PMO task packs at their stated working scope and directed the next batch.
 - **D-567** — Founder approved the eight decision-readiness briefs at their stated preparation scope and directed the next batch.
+- **D-568** — Founder approved the eight lifecycle flows at their stated working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
