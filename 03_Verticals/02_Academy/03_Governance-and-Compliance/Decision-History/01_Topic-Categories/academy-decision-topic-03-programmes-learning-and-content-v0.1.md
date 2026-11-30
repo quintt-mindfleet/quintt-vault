@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 211; indexed master decisions D-001–526. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 212; indexed master decisions D-001–527. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -271,6 +271,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-518** — Founder approved twelve teaching, assessment and certificate role handoff conditions and directed the next batch.
 - **D-521** — Founder approved twelve programme purpose, ownership and change handoff conditions and requested completion of…
 - **D-525** — Founder approved the presented programme capability-to-formal-evidence comparison and asked whether Level 3 is…
+- **D-527** — Founder approved the presented Level 4 identity/organisation and entitlement/payment/learning/content working…
 
 
 <!-- DECISION-IDS:END -->

@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 85; indexed master decisions D-001–526. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 86; indexed master decisions D-001–527. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -145,6 +145,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-513** — Founder approved twelve progress correction and removal credit conditions and directed the next batch.
 - **D-519** — Founder approved twelve organisation administration role handoff conditions and directed the next batch.
 - **D-522** — Founder approved twelve support and entitlement action handoff conditions and requested completion of the…
+- **D-527** — Founder approved the presented Level 4 identity/organisation and entitlement/payment/learning/content working…
 
 
 <!-- DECISION-IDS:END -->
