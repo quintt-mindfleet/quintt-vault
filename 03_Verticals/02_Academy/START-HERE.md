@@ -112,9 +112,9 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 |---|---:|
 | `00_PMO-and-Control` | 13 |
 | `01_Vision-and-Scope` | 7 |
-| `02_Product-and-Experience` | 21 |
+| `02_Product-and-Experience` | 30 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 409 |
+| `04_Architecture` | 410 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
@@ -212,4 +212,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-566:** [[academy-tech-pmo-task-packs-approval-v1.0|Eight task packs]] approved at working scope; [[academy-decision-readiness-batch-v0.1|eight decision-readiness briefs]] were later approved at preparation scope under D-567. No execution or release authorised.
 
-**D-567:** [[academy-decision-readiness-batch-approval-v1.0|Decision-readiness briefs]] approved at preparation scope, not as decisions; [[academy-lifecycle-flows-batch-v0.1|eight lifecycle flow drafts]] follow. No execution authorised.
+**D-567:** [[academy-decision-readiness-batch-approval-v1.0|Decision-readiness briefs]] approved at preparation scope, not as decisions; [[academy-lifecycle-flows-batch-v0.1|eight lifecycle flows]] were later approved at working scope under D-568. No execution authorised.
+
+**D-568:** [[academy-lifecycle-flows-batch-approval-v1.0|Eight lifecycle flows]] approved at working scope; [[academy-experience-requirements-batch-v0.1|eight experience discussion briefs]] are drafts for Founder-led design. No execution authorised.

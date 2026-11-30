@@ -6,7 +6,7 @@ status: draft
 
 # Cross-domain lifecycle flows — eight working drafts
 
-After [[academy-decision-readiness-batch-approval-v1.0|D-567]], this batch translates selected existing requirements into connected lifecycle transitions, holds and experience implications. It is a design aid, not an exhaustive clause trace, a decision on open issues, or approval to build. The Founder remains actively involved in the later detailed frontend design.
+After [[academy-decision-readiness-batch-approval-v1.0|D-567]], this batch, approved at working scope under [[academy-lifecycle-flows-batch-approval-v1.0|D-568]], translates selected existing requirements into connected lifecycle transitions, holds and experience implications. It is a design aid, not an exhaustive clause trace, a decision on open issues, or approval to build. The Founder remains actively involved in the later detailed frontend design.
 
 | Flow | What it connects |
 |---|---|
