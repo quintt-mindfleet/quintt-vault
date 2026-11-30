@@ -52,14 +52,28 @@ These checks address only the named grouped wording; they are not an atomic audi
 | BLU-07 | Candidate authoring-information row labels categories proposed and not approved field names, database or API design. [[academy-l2-ordered-lesson-content-boundaries-v1.0]]. |
 | BLU-13 | Admission and retrieval protect keys, private chats, internal vault and unrelated organisations; reviewed-session evidence independently checks assignment and formal use. [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0]]; [[academy-l2-reviewed-learning-session-evidence-v1.0]]. |
 
+## Further grouped comparisons
+
+| Group | Source-to-Level-2 finding |
+|---|---|
+| OP-02 | Integrated map §§1–2 joins responsibilities; §6 states current foundations take precedence, with controlled corrections for conflicts. [[academy-system-and-component-architecture-v1.1]]; [[academy-level2-view-operating-v1.0]]. |
+| AUT-18 | Progress boundary covers pre-purchase information and evidence-backed correction; support boundary routes disputes to authorised humans with no automatic refund. [[academy-l2-progress-disclosure-and-correction-v1.0]]; [[academy-l2-support-disclosure-and-human-review-v1.0]]. |
+| PER-02 | Model boundary identifies persona/user/vertical/organisation/purpose and separate authority; current-context boundary keeps accounts and records distinct. [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0]]; [[academy-l2-current-context-and-revocation-v1.0]]. |
+| PER-25 | Incident path routes concerns to human triage; charter dependency and version stages require human review of source conflicts and changes. [[academy-l2-incident-triage-containment-and-recovery-v1.0]]; [[academy-l2-persona-charter-change-and-review-v1.0]]. |
+| COR-08 | Corpus admission preserves agent-scope and classification, denies unknown status and independently checks sources; scoped authority rejects prompts/labels as controls; integrated map warns separation by diagram alone does not guarantee isolation. [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0]]; [[academy-l2-scoped-authorisation-boundaries-v1.0]]; [[academy-system-and-component-architecture-v1.1]]. |
+| PRO-15 | These boundaries keep bucket, provider terms/rights, human capacity, production choice and applicable release decisions separately open; no provider or operation is authorised. [[academy-l2-programme-content-change-and-localisation-v1.0]]; [[academy-l2-data-service-and-operational-boundaries-v1.0]]; [[academy-l2-orbi-support-allowance-and-human-route-v1.0]]. |
+| TUT-16 | Session review, privacy/retention, accessibility, audio provider/rights and cost documents explicitly leave relevant decisions open and do not grant release. [[academy-l2-reviewed-learning-session-evidence-v1.0]]; [[academy-l2-learner-memory-and-record-boundaries-v1.0]]; [[academy-l2-programme-content-change-and-localisation-v1.0]]; [[academy-l2-tutor-usage-and-cost-attribution-v1.0]]. |
+
 ## Unresolved items that must not be mistaken for gaps already proved
 
 **TUT-02 candidate gap:** Tutor Foundation §3 permits learners to reduce or turn off optional in-lesson prompts while retaining required milestone sessions and essential notices. [[academy-l2-learning-reminder-eligibility-and-stop-v1.0|Optional email reminders]] and [[academy-level2-view-tutor-v1.0|Tutor view]] address related controls, but neither explicitly states the full in-lesson prompt control and exceptions. Confirm against remaining approved Level 2 documents; distinguish in-lesson prompts from optional re-engagement emails before deciding whether a new or amended Level 2 boundary is needed. This is a finding to verify, not approval or a claim that no other evidence exists.
 
 
-- OP-02: establish whether the cross-system map preserves all locked-source authority relationships without introducing an unsupported hierarchy.
+- OP-02 now has a grouped match to the integrated architecture’s explicit precedence rule. The specific clauses within it still require detailed source comparison.
+- ASS-12: [[academy-assessment-and-certification-architecture-v1.2|Assessment Foundation §8]] directs an expected human-assessment review window and delay notice. [[academy-l2-payment-status-and-learner-communications-v1.0|Payment/communications]] provides authorised status and delay notices, and [[academy-l2-assessment-evidence-rights-and-certificate-review-v1.0|Assessment evidence rights]] handles a learner copy; the explicitly displayed expected review window was not located in the checked Level 2 paths. This is a candidate logical gap to verify against remaining architecture, not permission to invent a duration or service guarantee.
+- PRO-05: approved programme foundation §3 states that FDE uses units, while the reviewed Level 2 ordered-lesson and programme-view wording says FDE may have units. This potential precision mismatch requires checking against the actual approved programme sources and other Level 2 evidence before proposing a controlled change; it does not authorise restructuring.
 - COR-05: the source does not itself authorise changes to model weights; approved Level 2 evidence explicitly prohibits unauthorised learner-data provider training and automatic corpus import, but the model-weight aspect needs closer source-to-Level-2 assessment before classifying it as a missing architecture rule.
-- COR-08: independent source-boundary checks and classification/agent-scope are stated; compare the full source warning that physical or logical separation, prompts and citations are not by themselves guarantees.
+- COR-08 now has a grouped match in the independently enforced source checks and the integrated map’s warning on diagram-level separation. Implementation proof remains open.
 - COR-18: several deliberately open decisions are separately identified in Level 2, but verify each individually and distinguish an open later policy from a missing logical responsibility.
 
 Further work must split all grouped rows where independent conditions matter, review actual approved wording and action ownership, compare all 272 authorisation cells semantically and reconcile shared requirements across foundations. The current group counts do not establish a complete requirement inventory or an exact missing-document count.
@@ -70,3 +84,4 @@ Further work must split all grouped rows where independent conditions matter, re
 |---|---|---|
 | v0.1 | 2026-11-23 | Checked five operating groups and one corpus group against named approved Level 2 sources; recorded unresolved conditions without claiming full verification. |
 | v0.1 | 2026-11-23 | Compared 19 additional grouped concerns against approved Level 2 evidence and flagged possible in-lesson prompt-control gap for further review. |
+| v0.1 | 2026-11-23 | Documented seven further grouped matches and remaining assessment, prompt and authorisation issues. |

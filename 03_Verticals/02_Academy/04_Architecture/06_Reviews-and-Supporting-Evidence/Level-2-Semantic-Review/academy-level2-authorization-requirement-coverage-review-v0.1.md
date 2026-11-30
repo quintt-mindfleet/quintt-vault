@@ -36,7 +36,7 @@ Working grouped comparison against [[academy-authorization-architecture-v1.2]]. 
 | AUT-15 | §5.1 | Per-request 25/26 learner-seat threshold and organisation quote/payment verification are separate from access or invitation. | [[academy-l2-organisation-seat-quote-and-payment-verification-v1.0|approved Level 2 evidence]] | A |
 | AUT-16 | §5.3–4 | Programme removal and credit use paid-content-weighted thresholds, programme-specific credits and seat/entitlement distinctions. | [[academy-l2-organisation-seats-and-entitlements-v1.0|Level 2 boundary]] | A |
 | AUT-17 | §5.5 | Suspension and restoration do not themselves constitute removal, credits or automatically pause the programme period. | [[academy-l2-paid-programme-start-validity-and-expiry-v1.0|Level 2 boundary]] | A |
-| AUT-18 | §5.6–7 | Progress corrections are authorised and traceable; users can see prescribed programme information; disputes receive human review, not automatic refund. | [[academy-l2-progress-disclosure-and-correction-v1.0|Level 2 boundary]] | U |
+| AUT-18 | §5.6–7 | Progress corrections are authorised and traceable; users can see prescribed programme information; disputes receive human review, not automatic refund. | [[academy-l2-progress-disclosure-and-correction-v1.0|approved Level 2 evidence]]; [[academy-l2-support-disclosure-and-human-review-v1.0|approved Level 2 evidence]] | A |
 | AUT-19 | §6 | AI cannot self-grant access or certify; every actual persona denial remains blocked and routes to Founder with independent rechecks. | [[academy-l2-persona-denial-decision-and-recheck-v1.0|Level 2 boundary]] | A |
 | AUT-20 | §7–8 | Protect sensitive support, privileged and emergency access; trace appropriate reasons and actions; no self-grant or self-assessment. | [[academy-l2-scoped-authorisation-boundaries-v1.0|Level 2 boundary]] | A |
 | AUT-21 | §7–9 | Negative and cross-boundary verification, role cells, timing, exception and policy/legal decisions remain open; no implemented enforcement is asserted. | [[academy-l2-scoped-authorisation-boundaries-v1.0|Level 2 boundary]] | A |
@@ -46,8 +46,8 @@ Working grouped comparison against [[academy-authorization-architecture-v1.2]]. 
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 21 |
-| Preliminary approved coverage matches | 13 |
-| Further verification needed | 8 |
+| Preliminary approved coverage matches | 14 |
+| Further verification needed | 7 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -61,3 +61,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
+| v0.1 | 2026-11-23 | Mapped AUT-18 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
