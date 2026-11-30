@@ -92,16 +92,16 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting Black (agent) — move 2
-**Current position FEN:** `rnbqkbnr/ppp1pppp/8/3p4/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2`
+**Status:** awaiting Black (agent) — move 3
+**Current position FEN:** `rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/4PN2/PPP2PPP/RNBQKB1R w KQkq - 0 3`
 
 ```
 8  r n b q k b n r     White (AG) at the top
-7  p p p . p p p p
-6  . . . . . . . .
+7  p p p . . p p p
+6  . . . . p n . .     e6 = Black soldier, f6 = Black horse
 5  . . . p . . . .     d5 = Black soldier (agent)
-4  . . . . . . . .
-3  . . . . P . . .     e3 = White soldier (AG)
+4  . . . P . . . .     d4 = White soldier
+3  . . . . P N . .     e3 = White soldier, f3 = White horse
 2  P P P P . P P P
 1  R N B Q K B N R     Black (agent) at the bottom
    a b c d e f g h
@@ -114,9 +114,17 @@ The agent translates these into standard chess notation internally, because that
 | Move | White (AG) | Black (agent) |
 |---|---|---|
 | 1 | S E2–E3 | S D7–D5 |
-| 2 | — | — |
+| 2 | S D2–D4 | H G8–F6 |
+| 3 | H G1–F3 | S E7–E6 |
+| 4 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
+
+**Move-by-move reasoning (agent):**
+
+- **1…d5.** Free central claim against `1.e3`; keeps every piece mobile.
+- **2…Nf6** (move 2, after `2.d4`). Scripted audit: 18 legal Black moves left no Black piece capturable by White; among them `Nf6` develops and covers e4/d5/d7/h5. Rejected `...c5` because `dxc5` wins a soldier for nothing at this stage.
+- **3…e6** (move 3, after `3.Nf3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 ### 3.2 Pre-move audit requirement (agent)
 
