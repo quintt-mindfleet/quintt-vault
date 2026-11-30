@@ -51,7 +51,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 62 grouped matches, 4 groups with draft amendments and 118 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 75 grouped matches, 7 groups with relevant drafts and 102 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Supporting records, not additional primary dashboards
 
@@ -159,3 +159,5 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | D-493 approved the ordered-learning and protected-corpus batch; continued source comparison. |
 
 **Next draft:** [[academy-real-cases-localisation-assessment-impact-amendment-batch-v0.1|real cases, localisation and assessment impact]]: twelve condition items across four groups await Founder review.
+
+**Assessment drafting:** [[academy-fde-project-evidence-intake-review-amendment-batch-v0.1|FDE intake draft]] has ten condition items. The previously existing [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG draft]] remains separately pending and needs current-version reconciliation; [[academy-real-cases-localisation-assessment-impact-amendment-batch-v0.1|real-case/localisation draft]] remains pending.
