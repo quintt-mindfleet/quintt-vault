@@ -53,6 +53,8 @@ Working grouped comparison against [[academy-authorization-architecture-v1.2]]. 
 
 These are a preliminary grouping and match count, not an authoritative inventory of atomic requirements. U rows, embedded subclauses, later decisions, and cross-foundation duplication require follow-up. The cited evidence is not necessarily the only applicable Level 2 document. An open later-layer policy or decision is not automatically a missing Level 2 architecture. No draft is promoted and no implementation, testing or legal review is implied.
 
+**Detailed checks in progress:** [[academy-level2-authorisation-platform-role-cell-check-v0.1|Platform]] and [[academy-level2-authorisation-organisation-role-cell-check-v0.1|organisation administration]] compare 31 actions and 124 source cells. Some Level 2 wording defers exact role distinctions to the source, so the affected groups remain U; downstream design/code equivalence is not demonstrated.
+
 **Matrix limitation:** the six matrix groupings are not 272 separately verified cells. [[academy-level2-authorisation-role-cell-reconciliation-v0.1|The existing 272-cell transcription]] is not semantic comparison or proof of downstream equivalence. The approved Authorisation view amendment is separately controlled; source role cells remain authoritative.
 
 ## Changelog
@@ -62,3 +64,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
 | v0.1 | 2026-11-23 | Mapped AUT-18 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
+| v0.1 | 2026-11-23 | Linked action-by-action platform and organisation matrix checks; full downstream role-cell equivalence remains open. |
