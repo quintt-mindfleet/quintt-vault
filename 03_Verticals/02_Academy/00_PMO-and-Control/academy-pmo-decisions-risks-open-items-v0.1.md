@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 75 grouped matches, 7 groups with relevant drafts and 102 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 92 grouped matches, 1 group with a draft amendment and 91 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -146,9 +146,12 @@ When an item changes, record the decision in the existing authoritative master a
 
 **D-492 successors at that decision (some superseded by D-493):** [[academy-assessment-faculty-certificate-detailed-specification-v1.9]], [[academy-ai-teaching-knowledge-detailed-specification-v1.6]], [[academy-support-governance-trace-safety-detailed-specification-v1.9]], [[academy-content-learning-delivery-detailed-specification-v1.4]]. See [[academy-level3-review-window-prompts-trace-session-amendment-batch-v1.0|four-topic batch]] and [[academy-lesson-design-and-release-review-amendment-batch-v1.0|lesson-review batch]]. Prior versions remain unchanged for historical references.
 
-**D-493:** Founder approved the [[academy-ordered-learning-and-protected-corpus-amendment-batch-v1.0|ordered-learning and corpus batch]]. Current content and Tutor successors are [[academy-content-learning-delivery-detailed-specification-v1.5]] and [[academy-ai-teaching-knowledge-detailed-specification-v1.7]]; continued comparison is required.
+**D-493:** Founder approved the [[academy-ordered-learning-and-protected-corpus-amendment-batch-v1.0|ordered-learning and corpus batch]]. At D-493 the content and Tutor successors were [[academy-content-learning-delivery-detailed-specification-v1.5]] and [[academy-ai-teaching-knowledge-detailed-specification-v1.7]]; continued comparison is required.
 | v0.1 | 2026-11-23 | D-493 approved the ordered-learning and protected-corpus batch; continued source comparison. |
 
-**Next draft:** [[academy-real-cases-localisation-assessment-impact-amendment-batch-v0.1|real cases, localisation and assessment impact]]: twelve condition items across four groups await Founder review.
+**D-494:** the real-case/localisation conditions are approved as stated above.
 
-**Assessment drafting:** [[academy-fde-project-evidence-intake-review-amendment-batch-v0.1|FDE intake draft]] has ten condition items. The previously existing [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|AG draft]] remains separately pending and needs current-version reconciliation; [[academy-real-cases-localisation-assessment-impact-amendment-batch-v0.1|real-case/localisation draft]] remains pending.
+**D-494 approved:** [[academy-fde-project-evidence-intake-review-amendment-batch-v1.0|FDE intake]], [[academy-ag-formal-assessment-controlled-amendment-proposal-v1.0|AG assessment]] and [[academy-real-cases-localisation-assessment-impact-amendment-batch-v1.0|real-case/localisation]]. Current controlled successors are [[academy-assessment-faculty-certificate-detailed-specification-v2.0|Assessment v2.0]] and [[academy-content-learning-delivery-detailed-specification-v1.6|Content v1.6]]; ASS-01 still requires full mapping. The P005 historical-format proposal is separately pending.
+| v0.1 | 2026-11-23 | D-494 approved three pending batches and established two controlled specification successors. |
+
+**Next draft:** [[academy-corpus-model-weight-and-fallback-boundary-amendment-batch-v0.1|corpus, model weights and fallback]] contains ten conditions pending Founder review. The role/action matrix still requires individual Level 3 cell comparison.
