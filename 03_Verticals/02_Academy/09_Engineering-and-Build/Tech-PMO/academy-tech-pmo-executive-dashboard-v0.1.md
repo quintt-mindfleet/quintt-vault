@@ -1,0 +1,48 @@
+---
+title: "Academy Tech PMO — Executive Dashboard"
+version: "0.1"
+status: draft
+---
+
+# Academy Tech PMO — executive dashboard
+
+> **Purpose:** executive status for the complete Academy build-design and Tech PMO authoring programme. This is a draft control baseline, not development authority. Category totals below are derived from the categorised [[academy-tech-pmo-authoring-and-delivery-register-v0.1|detailed register §2]] and must be reconciled with it after every meaningful action.
+
+## 1. Executive KPIs and progress
+
+| KPI | Current value | Meaning |
+|---|---:|---|
+| Authoring inventory | 34 items | Provisional planning items across 7 categories; not verified complete scope or atomic requirements. |
+| 🔵 In progress | 2 | Work initiated, not approved. |
+| ⚪ Not started | 32 | Detailed authoring not yet started. |
+| 🟡 In review | 0 | No item submitted for design review yet. |
+| 🟢 Approved | 0 | Detailed item approvals only; approved structural directions are not counted as approved detailed designs. |
+| 🔴 Blocked | 0 | No formal blocker registered; open dependencies remain. |
+| Percentage complete | Not yet baselined | Confirm inventory completeness and counting rules before showing a percentage. |
+| Development and tests | Not started | No implementation or test execution claimed. |
+| Development green flag | Not granted | Completed Tech PMO requires Founder approval; release has separate gates. |
+
+## 2. Category clusters
+
+Status counts are mutually exclusive and refer to §2 of the detailed register. 🔵 in progress; ⚪ not started; 🟡 in review; 🟢 approved; 🔴 blocked.
+
+| Cluster | Total | ⚪ | 🔵 | 🟡 | 🟢 | 🔴 | Next focus |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Academy | 3 | 2 | 1 | 0 | 0 | 0 | Map whole scope and controlled inputs. |
+| Platform · Apps | 3 | 3 | 0 | 0 | 0 | 0 | Agree boundaries and detailed design. |
+| Platform · Modules | 12 | 12 | 0 | 0 | 0 | 0 | Agree boundaries and detailed design. |
+| Platform · Packages | 2 | 2 | 0 | 0 | 0 | 0 | Agree boundaries and detailed design. |
+| Platform · Data and delivery foundations | 5 | 5 | 0 | 0 | 0 | 0 | Agree boundaries and detailed design. |
+| Infra | 5 | 5 | 0 | 0 | 0 | 0 | Derive choices from completed build requirements. |
+| Tech PMO | 4 | 3 | 1 | 0 | 0 | 0 | Validate inventory and create canonical delivery sequence. |
+
+## 3. Decisions and dependencies requiring attention
+
+- **Confirmed direction:** Platform and Infra repositories; vault separately; approved folder hierarchy and module groupings; modular application and initial PostgreSQL; curriculum in database with reviewed publishing; S3 direction for appropriate cloud files. These are directions, not detailed design approval.
+- **Open:** full-scope mapping; app/module interfaces; package and version choices; pgvector, indexing, provider and data permissions; detailed infrastructure and local setup; ADR authority; canonical sequence and readiness criteria. See decision register §3 for details.
+- **Order:** complete build requirements and design before selecting detailed infrastructure; Tech PMO authoring runs in parallel. Preserve any mandatory safeguards and independent human assessment.
+- **Next:** confirm and refine the categorised inventory, then start top-down Academy build overview and define the cross-cutting dependencies before working through Apps, Modules, Packages and Infra.
+
+## 4. Control and reconciliation
+
+The detailed register is the row-level source for category counts; the dashboard is the executive summary. Update **both** for every meaningful action and reconcile counts and links. These files are independently maintained, not automatically live-synchronised. Displaying zero blockers means none is formally recorded, not that no risk exists. Existing plans and verification documents remain inputs, not proof of implementation or passed tests. No local/cloud resources or application repositories are created here.

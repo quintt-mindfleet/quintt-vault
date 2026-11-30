@@ -1,0 +1,114 @@
+---
+title: "Academy Tech PMO — Authoring and Delivery Register"
+version: "0.1"
+status: draft
+---
+
+# Academy Tech PMO: authoring and delivery register
+
+> Working planning baseline. Founder approved the documentation hierarchy, two-repository direction and selected logical boundaries, not the completed detailed designs, development sequence, infrastructure, packages or release. No development or test has been performed by creating this register.
+
+The [[academy-tech-pmo-executive-dashboard-v0.1|executive dashboard]] summarises the category counts in §2. This register is the detailed record. **Update both on every meaningful authoring or decision action:** record evidence and status here; reconcile dashboard category counts, decisions, blockers and next actions. A change to scope or classification changes the denominator visibly; do not manufacture progress.
+
+## 1. Classification and measurement
+
+One row is one planning item, not a requirement, repository, implementation task or test. Inventory is provisional and must be mapped to the full approved Academy scope before its completeness can be asserted. Authoring statuses are mutually exclusive: **Not started**, **In progress**, **In review**, **Approved**, **Blocked**. A row is Approved only when its defined design and evidence are explicitly approved; approving its folder or a high-level direction alone is not enough. Revisions and approval evidence belong in the row or a linked record. Category counts include all rows. Percentages are intentionally withheld until the inventory and counting method are reviewed. Blockers can also be recorded as dependencies without making an item Blocked unless work cannot proceed.
+
+## 2. Categorised authoring register
+
+### Academy
+
+| ID | Design / authoring item | Status | Evidence / dependency / next action |
+|---|---|---|---|
+| BD-A01 | Academy build overview and full-scope trace | In progress | Founder approved the documentation hierarchy and initial platform/repository directions; draft and scope the overview, then map approved requirements. |
+| BD-A02 | Shared platform boundaries, reuse and integration | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-A03 | Whole-scope design dependencies and decisions | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+
+### Platform · Apps
+
+| ID | Design / authoring item | Status | Evidence / dependency / next action |
+|---|---|---|---|
+| BD-APP01 | Frontend | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-APP02 | API | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-APP03 | Workers and background execution | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+
+### Platform · Modules
+
+| ID | Design / authoring item | Status | Evidence / dependency / next action |
+|---|---|---|---|
+| BD-M01 | Auth | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M02 | Persona | Not started | Reusable Quintuple AI identities; separate from humans, services and models; authorised access and safeguards. |
+| BD-M03 | Curriculum | Not started | Curriculum content in database; published versions. Detail protected access, retrieval, content and evidence. |
+| BD-M04 | Learning | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M05 | Organisations | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M06 | Entitlements | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M07 | Payments | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M08 | Assessment | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M09 | Qualifications | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M10 | Communications | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M11 | Governance | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M12 | Support | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+
+### Platform · Packages
+
+| ID | Design / authoring item | Status | Evidence / dependency / next action |
+|---|---|---|---|
+| BD-P01 | Contracts and inter-module interfaces | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-P02 | Shared technical utilities | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+
+### Platform · Data and delivery foundations
+
+| ID | Design / authoring item | Status | Evidence / dependency / next action |
+|---|---|---|---|
+| BD-F01 | Database, ownership, migrations and development data | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-F02 | Automated test design and evidence | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-F03 | Local tooling and developer workflow | Not started | Founder reports Intel Mac, OrbStack, PostgreSQL, pgAdmin, 1Password, Git, VS Code and OpenCode; validate without changing installed services. |
+| BD-F04 | Dependency and package manifest with versions | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-F05 | Protected files, curriculum publishing and retrieval | Not started | S3 direction for suitable cloud files; pgvector and embedding model not selected; protect source and learner data. |
+
+### Infra
+
+| ID | Design / authoring item | Status | Evidence / dependency / next action |
+|---|---|---|---|
+| BD-I01 | Cloud environments and boundary requirements | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-I02 | Identity and access infrastructure | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-I03 | Networking, data and application infrastructure | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-I04 | Observability, recovery and operating controls | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-I05 | Infrastructure policies, tests and deployment | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+
+### Tech PMO
+
+| ID | Design / authoring item | Status | Evidence / dependency / next action |
+|---|---|---|---|
+| TP-01 | Authoring inventory and category status baseline | In progress | Draft inventory only; validate full-scope mapping and dashboard reconciliation. |
+| TP-02 | Canonical implementation and test sequence | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| TP-03 | Decision, ADR, change and future handoff process | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| TP-04 | Development readiness and Founder approval package | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+
+## 3. Decision and dependency register
+
+| ID | Topic | State | Owner / next action |
+|---|---|---|---|
+| TD-01 | Platform and Infra repositories; local Quint-Academy umbrella; vault separate | Founder direction approved | Document exact repo ownership, names, access and release coordination before creation. |
+| TD-02 | Approved app/module/package folder shape and additional business module responsibilities | Founder direction approved | Map full scope and define interfaces, ownership and permitted access. Folder isolation alone is not a security boundary. |
+| TD-03 | Modular platform, initial single PostgreSQL database with logical ownership | Founder direction approved | Design safeguards, schema, migrations and transaction boundaries; no unrestricted cross-module access. |
+| TD-04 | Curriculum content in database, reviewed and published versions | Founder direction approved | Define authoring, approval, publication, version, withdrawal and protected access workflows. |
+| TD-05 | S3 direction for suitable cloud files; local OrbStack and pgAdmin | Founder direction / reported local tools | Decide architecture, security, local settings, permissions, exact services and versions after requirements. No local resources have been created. |
+| TD-06 | pgvector, embedding model, indexing lifecycle, provider and permitted source scope | Open | Discuss full-scope needs, privacy, approved access, version consistency, local and AWS support, cost and fallback before selection. |
+| TD-07 | Stack, frameworks, package versions and dependency plan | Open | Compare against full scope, Intel local machine, maintainability and security; plan packages before build, with controlled changes. |
+| TD-08 | Exact sequence, ADR authority, approvals, emergency and test-failure handling | Open | Author canonical plan and change control; Founder approval of completed Tech PMO is development green flag. |
+| TD-09 | Real outstanding business requirements, content/corpus permissions, continuity and release duties | Open | Resolve as design dependencies; do not treat grouped extraction closeout as exhaustive requirements or external optional review as mandatory pre-development gate. |
+
+## 4. Delivery, verification and change registers
+
+| Register | Current state | Required next |
+|---|---|---|
+| Canonical implementation sequence | Not authored | Build dependency-aware whole-scope sequence, identify parallel work, integration points, repo and role for each step. Do not substitute the planning inventory for execution tasks. |
+| Test and evidence | Not executed | Link applicable [[academy-test-and-readiness-gate-plan-v1.1|existing candidate gate plan]] and verification planning; define test environments, evidence, failures and acceptance without claiming passed tests. |
+| ADR and change | Process not yet agreed | Define proposed change, impact, alternatives, decision authority, status, approved sequence updates and trace. A routine fix does not automatically require an architectural change; changes to approved design or sequence follow agreed control. |
+| Blockers | No formal blocker yet recorded | Register actual blocking facts, impact, owner, due/review condition and linked decisions as identified. Open design is not automatically a blocker. |
+| Handoff | Not authored | Preserve Founder/assistant/OpenCode relay, approved vault baseline, task boundaries, evidence and validation steps for the separate development chat. |
+
+## 5. Gates and controls
+
+Complete full-scope design and package planning, resolve material dependencies, prepare a coherent Tech PMO and obtain Founder approval **before development begins**. Development-time discoveries or test failures that require a change to an approved item or sequence must follow the agreed ADR/change process. No plan can guarantee every unknown in advance. Production access, real data, operations and release have separate controls; optional external assurance is deferred until successful traction under D-550 without waiving legal duties or independent human assessment. Preserve approved programme, persona, content, privacy and access safeguards. Local folder, repository and cloud resources have not been created by this document.
