@@ -527,6 +527,7 @@ tags: [academy, pmo, decisions, living]
 | D-507 | Decision | Founder approved twelve corpus admission evidence and withdrawal conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled AI Teaching successor; preserve earlier versions. Admission, data access, retention, operational testing, implementation and release remain separately governed. |
 | D-508 | Decision | Founder approved twelve scoped access and shared isolation conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Identity successor; preserve earlier versions. Access grants, infrastructure, operational testing, implementation and release remain separately governed. |
 | D-509 | Decision | Founder approved twelve persona change evaluation and review conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Persona Workforce successor; preserve earlier versions. Persona changes, permissions, operational testing, implementation and release remain separately governed. |
+| D-510 | Decision | Founder approved twelve programme capability map and learner destination conditions and directed the next batch. | Integrate the exact conditions and candidate checks into controlled Content and Assessment successors; preserve earlier versions. Actual programme maps, operational testing, implementation and release remain separately governed. |
 
 ## Changelog
 
@@ -618,3 +619,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of corpus admission evidence and withdrawal batch (D-507). |
 | v0.1 | 2026-11-23 | Recorded approval of scoped access and shared isolation batch (D-508). |
 | v0.1 | 2026-11-23 | Recorded approval of persona change evaluation and review batch (D-509). |
+| v0.1 | 2026-11-23 | Recorded approval of capability mapping and learner destination batch (D-510). |
