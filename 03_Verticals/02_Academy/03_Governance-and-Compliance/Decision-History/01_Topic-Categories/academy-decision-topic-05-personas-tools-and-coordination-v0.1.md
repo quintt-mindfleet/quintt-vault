@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 250; indexed master decisions D-001–542. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 251; indexed master decisions D-001–543. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -310,6 +310,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-529** — Founder approved the presented Level 4 cross-domain reconciliation and requested the next batch.
 - **D-530** — Founder approved the presented Level 4 priority relationship, selected access and transaction working…
 - **D-531** — Founder approved the presented Level 4 contract, lifecycle and decision-preparation extraction and requested…
+- **D-543** — Founder approved the presented Level 4 assessment evidence and human handoffs working design and requested…
 
 
 <!-- DECISION-IDS:END -->
