@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.6
-canon_version: v1.6
+version: v1.5
+canon_version: v1.5
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.6)
+## 1. THE AGREED PROTOCOL (as of v1.4)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -72,7 +72,7 @@ The agent translates these into standard chess notation internally, because that
 
 ### 1.5 Standing arrangement
 
-- Colour: agreed per match. Game 1: AG White. Game 2 (and its restart): agent White, AG Black. Game 3: **AG White, agent Black**.
+- Colour: agreed per match. Game 1: AG White. Game 2 (and its restart): **agent White, AG Black**.
 - Chat output: the agent prints its move and the running move list. Nothing else.
 - All verification of legality happens here, in the vault, before the agent answers.
 
@@ -85,54 +85,13 @@ The agent translates these into standard chess notation internally, because that
 | 1 | 2026-11-29 | White | Black | 1–0, mate on move 31 | **AG** |
 | 2 | 2026-11-29 | **agent** (White) | **AG** (Black) | restarted | — |
 | 2R | 2026-11-29 | **agent** (White) | **AG** (Black) | 1–0 to AG, mate on move 41 | **AG** |
-| 3 | 2026-11-29 | **AG** (White) | agent (Black) | in progress | — |
 
 ---
 
-## 3. GAME 3 — LIVE STATE
-
-**Colours:** **AG White** · agent Black
-**Status:** awaiting Black (agent) — move 2
-**Current position FEN:** `rnbqkbnr/ppp1pppp/8/3p4/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2`
-
-```
-8  r n b q k b n r     White (AG) at the top
-7  p p p . p p p p
-6  . . . . . . . .
-5  . . . p . . . .     d5 = Black soldier (agent)
-4  . . . . . . . .
-3  . . . . P . . .     e3 = White soldier (AG)
-2  P P P P . P P P
-1  R N B Q K B N R     Black (agent) at the bottom
-   a b c d e f g h
-```
-
-**Black's opening reasoning (kept here, not in chat):** against `1.e3` the centre is free, so `...d5` claims it for nothing and stops White from building `d4+e4` unopposed. Every Black piece stays on a natural square.
-
-### 3.1 Move log — Game 3 (AG White, agent Black)
-
-| Move | White (AG) | Black (agent) |
-|---|---|---|
-| 1 | S E2–E3 | S D7–D5 |
-| 2 | — | — |
-
-**Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
-
-### 3.2 Pre-move audit requirement (agent)
-
-For every candidate Black move, before announcing it:
-
-1. **Legality, check, mate** verified with `python-chess`.
-2. **Hanging audit:** enumerate every White capture available after the move; reject any move that hands over a piece for less than its value.
-3. **Opponent's best reply:** name the most forcing White continuation and confirm it does not win material outright.
-4. **Square safety:** no piece parked on a square attacked more times than it is defended, unless the trade is deliberately computed.
-
----
-
-## 4. GAME 2 — ARCHIVE (AG wins by checkmate, move 41)
+## 3. GAME 2 — LIVE STATE
 
 **Colours:** agent White · AG Black
-**Result:** **0–1 — AG wins by checkmate** (41 moves / 82 ply). Game finished 2026-11-29.
+**Result:** **0–1 — AG wins by checkmate** (41 moves / 82 ply). Game 2 complete 2026-11-29.
 **Final position FEN:** `8/p3k3/2p5/5p2/1n4r1/8/1r1q4/2K5 w - - 0 42`
 
 ```
@@ -213,7 +172,7 @@ For every candidate Black move, before announcing it:
 
 **Standing commitment from AG (2026-11-29):** *"next time you must play better."* Judge it objectively at the end of Game 3 against these markers: (a) no unforced loss of a piece or exchange, (b) an explicit pre-move capture audit on every turn, (c) the move table never diverges from AG's board, (d) a game that lasts longer than Game 2's 41 moves unless there is a concrete win in hand.
 
-## 5. GAME 1 — ARCHIVE (AG wins, checkmate)
+## 4. GAME 1 — ARCHIVE (AG wins, checkmate)
 
 **Result:** 1–0. White mated by `R E1 x E8 #`. Side note for the record: two illegal attempts were made by the agent during the game (`S F7-F5` blocked by its own horse and pinned by the bishop on b3; `R F8-E8` into an occupied square). Both were caught and withdrawn before AG moved it on the board — the legality gate worked.
 
@@ -255,7 +214,7 @@ For every candidate Black move, before announcing it:
 
 ---
 
-## 6. VALIDATION PROCEDURE (agent-side, before answering any move)
+## 5. VALIDATION PROCEDURE (agent-side, before answering any move)
 
 Every proposed move is checked against the live position with a real chess engine, never from memory:
 
@@ -272,14 +231,13 @@ EOF
 
 ---
 
-## 7. CHANGELOG
+## 6. CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
-| v1.6 | 2026-11-29 | Game 3 opened: AG plays White, agent Black. Game 2 moved into its own archive section; new §3.2 adds a mandatory pre-move audit (hanging-piece check, not just legality). |
 | v1.5 | 2026-11-29 | Game 2 completed: AG wins by checkmate on move 41 (`Qxd2#`). Full 82-ply log validated against `python-chess`; post-mortem and Game 3 lessons added. |
 | v1.4 | 2026-11-29 | First Game 2 attempt abandoned at move 9 after the physical board desynchronised from the log (misplaced horse at move 6, then two photographs that did not match the logged position). Game 2 restarted from the standard position with the agent as White. New rule: the log is the single source of truth and the board is reset from it, never the reverse. |
 | v1.3 | 2026-11-29 | Correction logged: AG had physically placed the White horse on D2 instead of C3 while blocking the check, which invalidated the agent's `B C1xF4`. AG repaired the board from the move log; `C1xF4` was withdrawn and replaced by the true move order — `H D5xC3`, then `S B2xC3`. Board diagram and FEN now reflect the corrected position. |
