@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.8
-canon_version: v1.8
+version: v1.9
+canon_version: v1.9
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.8)
+## 1. THE AGREED PROTOCOL (as of v1.9)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -92,22 +92,22 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 43
-**Current position FEN:** `3r4/pp4k1/2pn2p1/4p3/2b2P2/1K6/P7/3R3Q w - - 0 43`
+**Status:** awaiting White (AG) — move 44
+**Current position FEN:** `3r4/pp4k1/2pn2p1/8/2b2p2/K7/P7/3R3Q w - - 0 44`
 
 ```
 8  . . . r . . . .     d8 Black rook
 7  p p . . . . k .     g7 Black king; a7 + b7 soldiers
 6  . . p n . . p .     c6 + g6 Black soldiers, d6 Black horse
-5  . . . . p . . .     e5 Black soldier
-4  . . b . . P . .     c4 Black bishop (check), f4 White soldier
-3  . K . . . . . .     b3 White king
+5  . . . . . . . .     (empty — the e5 soldier went to f4)
+4  . . b . . p . .     c4 Black bishop, f4 Black soldier
+3  K . . . . . . .     a3 White king
 2  P . . . . . . .     a2 White soldier
 1  . . . R . . . Q     d1 White rook, h1 White queen
    a b c d e f g h
 ```
 
-**White's king is in check on b3 (bishop on c4 — the b3–c4 diagonal). Material: White 1650 / Black 1650, level.**
+**Material: White 1550 / Black 1650 — Black ahead by 100 for the first time this game.**
 
 **Black's opening reasoning (kept here, not in chat):** against `1.e3` the centre is free, so `...d5` claims it for nothing and stops White from building `d4+e4` unopposed. Every Black piece stays on a natural square.
 
@@ -157,11 +157,13 @@ The agent translates these into standard chess notation internally, because that
 | 40 | K C2–B3 | H C4–D6 |
 | 41 | S F2–F4 | B F5–E6 + |
 | 42 | S C3–C4 | B E6×C4 + |
+| 43 | K B3–A3 | S E5×F4 |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
 **Move-by-move reasoning (agent):**
 
+- **43…exf4** (move 43, after `43.Ka3`). The king walked out of the c4 check to a3 — which attacks nothing of mine, and a3 leaves it further from the centre. Both of Black's pawns now march: the **e5 soldier takes f4** (`...exf4`). Checked: the f4 soldier is **defended by nothing of White's** (`attackers(WHITE,'f4') == []`), so the capture is free material — **White 1550 / Black 1650, Black ahead for the first time in the game**. Square safety: the new f4 soldier is `attackers(BLACK,'f4') == []` and `attackers(WHITE,'f4') == []` too, so it sits on a square nobody can contest right now and runs for f3/f2 next. Audit: **no White mate-in-one**; White's captures are `Qxc6` (met by `...bxc6`) and `Rxd6` (met by `...Rxd6`, which is a fair rook trade — and the d6 horse is now defended only by that rook, so the trade is the point). White's only checks are the queen sacs `Qh8+`/`Qh7+`/`Qh6+`, all met by the king. I checked the obvious objection that `Qh4` might fork the rook again: after `...exf4 Qh4` Black plays **`...Rd7`**, not a shuffle — the rook leaves the h4–d8 diagonal, and if White then takes on d6 the rook recaptures — **White 1050 / Black 1335, Black +285** — because White has traded a rook for a horse. Engines: 3-ply, 4-ply and 5-ply searches all put **`...exf4` first** (+195 black view at 4- and 5-ply, ahead of `...Bd5` +120, `...Be6`/`...Bd3` +110, `...Nb5+`/`...Rh8` +105); a separate 4-ply verification with an independent evaluator (mate scores signed correctly from Black's side) also ranks `...exf4` first (**+100** black view, ahead of `...Nb5+` at 0 and `...Rh8` at −215).
 - **42…Bxc4+** (move 42, after `42.c4`). AG blocked the b3–g8 check by stepping the c3 soldier to c4 — legal, and that is all it does. Its only defender is the **b3 king itself**, so the blocking soldier is a free capture: **`...Bxc4+`** takes it **with check** (b3 is right beside c4), and the bishop on c4 is **defended by the d6 horse** (`attackers(BLACK,'c4') == ['d6']`), so White cannot take back: `Kxc4` is illegal while the horse holds the square, and after `Kb4`, `Ka4`, `Kc3`, `Ka3`, `Kc2`, `Kb2` White has **zero captures available** (verified on all six). Material goes from White 1750 / Black 1650 to **White 1650 / Black 1650 — level for the first time since move 12**, and Black keeps the only active minor piece against two bare soldiers. Audit: **no White mate-in-one**; White's legal replies are the six king moves and nothing else. The alternative `...exf4` was rejected on computation: it leaves White the tempo move `Qh4` again and the `Rxd6` resource (White +315 after the trade), whereas taking the c4 soldier is pure gain with tempo. Scripted searches agree — 3-ply has `...Bxc4+` and `...Rh8` at the top, and the 4-ply search puts **`...Bxc4+` first (+120 black view) ahead of `...exf4` (+75)**, `...Bg4` (0) and `...Rh8` (−25).
 - **41…Be6+** (move 41, after `41.f4`). AG pushed the f2 soldier to f4 — it is undefended (`attackers(WHITE,'f4') == []`) but also unattacked, so the only capture available was `...exf4`. I rejected it after computing it out: `...exf4` gives White the **only** move it wants, `Qh4` (engine +15 for White, the sole top-scoring reply), when the h4 queen hits the **undefended d8 rook** straight down the h4–d8 diagonal (g5/f6/e7 empty) and Black has to spend the next move saving it. Instead I took the **check with the bishop: `...Be6+`** on the b3–g8 diagonal (d5, c4 empty). Verified: it is a genuine check, `e6` is **attacked by nothing** (`attackers(WHITE,'e6') == []`) and the bishop has only eight White replies to survive, all of which keep it safe — after the five king moves the bishop is still unattacked, and all three blocking moves put a piece on the check line where the bishop takes it: `Qd5` loses the queen to `...Bxd5+` (**White 800 / Black 1650**), `Rd5` loses the rook to `...Bxd5+` (White 1250 / 1650), and `c4` loses the soldier to `...Bxc4+` (White 1650 / Black 1650 — level). Every king move instead allows `...Bxa2` next, taking the a2 soldier for free (a2 is attacked by nothing and the bishop stays unattacked on a2 — White 1650 / Black 1650, the game level for the first time since move 12). **No White mate-in-one** (checked on all eight replies). Scripted 3- and 4-ply searches both rank `...Be6+` first (`exf4` second, `Bg4` level, `...Rh8` and `...Nf7` clearly worse), and the forcing check also keeps the initiative instead of letting the queen loose on h4.
 - **1…d5.** Free central claim against `1.e3`; keeps every piece mobile.
@@ -374,6 +376,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.9 | 2026-11-29 | Game 3 moves 43 recorded (`43.Ka3`, `43…exf4`). Black takes the lead on material (1650 v 1550) for the first time; live FEN, diagram and status moved to move 44. |
 | v1.8 | 2026-11-29 | Game 3 moves 42 recorded (`42.c4`, `42…Bxc4+`). Material now level at 1650 each; live FEN, diagram and status moved to move 43. |
 | v1.7 | 2026-11-29 | Game 3 moves 38–41 recorded (`38…Rd8`, `39…Bf5+`, `40…Nd6`, `41…Be6+`) with reasoning; live FEN, diagram and status moved to move 42. Stray empty `| 41 |` table stub removed. |
 | v1.6 | 2026-11-29 | Game 3 opened: AG plays White, agent Black. Game 2 moved into its own archive section; new §3.2 adds the mandatory pre-move audit (hanging-piece check, not just legality). |
