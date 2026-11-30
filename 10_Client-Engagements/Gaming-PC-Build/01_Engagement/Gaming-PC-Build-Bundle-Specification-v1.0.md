@@ -2,7 +2,7 @@
 title: Gaming PC Build — Client Quotation Specification
 type: vertical-kb
 status: draft
-version: v1.5
+version: v2.0
 last_updated: 2026-11-28
 owner: Anand Ganesan (Founder & MD)
 classification: Internal
@@ -228,7 +228,8 @@ ground; every placement in both artifacts is on white or the `#F6F3FC` tint.
 Both files live in a public, view-only Drive folder so links can be forwarded to the client:
 
 - Folder: https://drive.google.com/drive/folders/1riKU36kJYxpCWPA2fCXmwo9_BCO80TwR
-- PDF: https://drive.google.com/file/d/1SXziIN9nXlv9sYre1bzVAKPXeG9065Nz/view
+- PDF (six builds): https://drive.google.com/file/d/1SXziIN9nXlv9sYre1bzVAKPXeG9065Nz/view
+- PDF (Anu's spec): https://drive.google.com/file/d/15vSD3UbzwJLkvuYpBX2yDT4Ls6rebuUm/view
 - Configurator: https://drive.google.com/file/d/1bK5IHlSd6Fc4QuPfe9Rk8iS44qO7wRSS/view
 
 Drive file names are deliberately version-free (`Quintuple-Gaming-PC-Quotation-QTN-GPC-2026-11.pdf`,
@@ -274,6 +275,66 @@ code must stay in the deep link — without it the link resolves to nothing.
   headline totals: 01·A ₹1,98,800 · 01·B ₹2,03,290 · 02·A ₹3,46,800 · 02·B ₹3,95,439 ·
   03·A ₹4,37,800 · 03·B ₹4,96,889.
 
+## §10 — Client specification revision (v2.0)
+
+On 28 November, after reading the six-build quotation, Anu sent his own specification. It is now the
+operative document; the six builds remain available for comparison.
+
+**His list:** Ryzen 7 9700X · B850 WiFi · RX 9070 XT 16GB · 32GB 6000 CL30 · 360mm AIO with digital
+display · 750W Gold · 2TB Gen4 · Deepcool CG530 4F.
+
+**Priced as written, no substitutions** — `03_Client-Facing/Gaming-PC-Build-Quotation-Anu-Spec-v2.0.pdf`,
+six A4 pages, ref `QTN-GPC-2026-12`:
+
+| Part | Street | Observed range |
+|---|---|---|
+| Ryzen 7 9700X | ₹28,000 | ₹27,000–29,200 |
+| B850 WiFi, ATX | ₹21,000 | ₹19,700–24,200 |
+| RX 9070 XT 16GB | ₹1,02,000 | ₹94,000–1,10,500 |
+| 32GB DDR5-6000 CL30 | ₹53,000 | ₹40,000–67,500 |
+| 360mm AIO, digital display | ₹13,200 | ₹12,400–13,600 |
+| 750W Gold ATX 3.1 | ₹11,000 | ₹10,000–12,500 |
+| 2TB Gen4 NVMe | ₹27,000 | ₹25,000–29,000 |
+| CG530 4F ARGB | ₹6,500 | ₹5,800–7,000 |
+| Windows 11 Home | ₹8,500 | — |
+| Services | ₹7,000 | — |
+| **System unit (Option A)** | **₹2,77,200** | |
+| Desk, 8 items (§3 set) | ₹57,439 | |
+| **Complete setup (Option B)** | **₹3,34,639** | |
+
+His spec is ₹69,600 below Model 02·Option A and ₹60,800 below Model 02·Option B, for roughly
+10–18% less gaming performance. It is a well-judged build, not a downgrade.
+
+### 10.1 — The five changes we put to him (none applied to his price)
+
+| # | Change | Delta | Our position |
+|---|---|---|---|
+| 01 | 750W → 850W | + ₹3,500 | **Recommended.** 750W is AMD's stated minimum, not a comfortable margin; the card's burst draw leaves no headroom and forecloses a larger GPU |
+| 02 | 9700X → 9800X3D | + ₹17,000 | Worth it — biggest gaming gain available on AM5; the GPU is not the limit at 1440p |
+| 03 | CL30 → CL36 memory | − ₹13,000 | His call; 1–3% in real games |
+| 04 | 360mm AIO → tower air | − ₹10,000 | His call; a 65W CPU does not need it — the display is being bought as aesthetics |
+| 05 | 9070 XT → RTX 5070 Ti | + ₹46,000 | Only if streaming quality leads; NVENC is still ahead at real bitrates |
+
+**The net of it** — the two upgrades worth having cost ₹7,500 if the display stays (₹2,84,700), and
+nothing at all if it goes (₹2,74,700, which is ₹2,500 *below* his own spec).
+
+### 10.2 — Structure of the revision
+
+1. Cover — two prices, A and B, prepared for Anu.
+2. What you specified, priced — his BOM with observed market ranges, Option B additions, comparison
+   against the earlier quote, and what is not included.
+3. Where we would do it differently — the five cards above with reasoning and the net-of-it panel.
+4. Options, priced — 8 hardware upgrades and 8 streaming add-ons, three ways to order (as specified
+   ₹2,77,200 / balanced ₹2,97,700 / everything ₹3,41,999, and their Option B equivalents), plus how
+   add-ons are handled and a note on the relationship to `QTN-GPC-2026-11`.
+5. Option B — the desk, item by item with why-this-one, plus a two-stage path (play now ₹40,000,
+   stream later ₹17,439) and what is deliberately not on the page.
+6. Terms, questions, next steps — 100% on order with the reason, warranty matrix, six FAQs (AMD vs
+   NVIDIA, the 750W question, upgrades, streaming, GTA VI, memory pricing).
+
+**Open:** none technical. Awaiting his choice on 01 and 02 — both are his to make, and the document
+is written so it works either way.
+
 ## Changelog
 
 | Version | Date | Change |
@@ -281,6 +342,7 @@ code must stay in the deep link — without it the link resolves to nothing.
 | v1.0 | 2026-11-28 | Initial record: six bundles, aesthetic specification, streaming bundle, add-ons, draft commercial terms, risks and open decisions. |
 | v1.1 | 2026-11-28 | Official logo adopted; PDF quotation (7 pp, branded) replaces the HTML; interactive configurator added; Drive hosting and share links recorded in §9. |
 | v1.2 | 2026-11-28 | Margin decision recorded: zero, cost-plus, services line visible; per-config cost split added to §6; decision 2 in §8 closed. |
+| v2.0 | 2026-11-28 | Client sent his own specification; priced as written (₹2,77,200 / ₹3,34,639) and issued as `QTN-GPC-2026-12` with five recommended changes. New §10. |
 | v1.5 | 2026-11-28 | WhatsApp button routed to the business number (+91 99520 87547) instead of a blank share sheet; contact details added to the PDF cover, page 7 and the configurator footer; PDF v1.3 issued. |
 | v1.4 | 2026-11-28 | Payment terms corrected to 100% on order with the reasoning recorded; 50/50 withdrawn as unofferable; PDF v1.2 issued; configurator summary text matched. |
 | v1.3 | 2026-11-28 | Issued to Anu; PDF re-rendered as v1.1 with the client name on the cover; configurator name field pre-filled; Drive links refreshed and stale uploads trashed; decisions 3, 4 and 6 in §8 closed. |
