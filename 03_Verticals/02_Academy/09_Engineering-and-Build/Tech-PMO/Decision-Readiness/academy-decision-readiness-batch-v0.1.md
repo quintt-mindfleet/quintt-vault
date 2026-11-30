@@ -6,7 +6,7 @@ status: draft
 
 # Decision readiness batch — eight connected briefs
 
-Following [[academy-tech-pmo-task-packs-approval-v1.0|D-566]], these briefs make unresolved decisions and the evidence needed for them actionable. They are recommendations for evaluation, not decisions or permission to develop. They expand the [[academy-tech-pmo-task-packs-index-v0.1|working task packs]] and preserve the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|single provisional sequence]].
+Following [[academy-tech-pmo-task-packs-approval-v1.0|D-566]], these briefs, approved at preparation scope under [[academy-decision-readiness-batch-approval-v1.0|D-567]], make unresolved decisions and the evidence needed for them actionable. They are recommendations for evaluation, not decisions or permission to develop. They expand the [[academy-tech-pmo-task-packs-index-v0.1|working task packs]] and preserve the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|single provisional sequence]].
 
 | Brief | Related tasks | Key question |
 |---|---|---|

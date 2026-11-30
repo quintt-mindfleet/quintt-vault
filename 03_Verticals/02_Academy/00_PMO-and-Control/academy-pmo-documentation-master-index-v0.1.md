@@ -292,4 +292,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-565:** [[academy-task-verification-planning-batch-approval-v1.0|Task and verification planning]] approved at working scope; [[academy-tech-pmo-task-packs-index-v0.1|eight subsequent task packs]] were later approved at working scope under D-566. No candidate tests have run and final Tech PMO approval remains required.
 
-**D-566:** [[academy-tech-pmo-task-packs-approval-v1.0|Eight task packs]] approved at working scope; [[academy-decision-readiness-batch-v0.1|eight decision-readiness briefs]] are drafts. No execution or release authorised.
+**D-566:** [[academy-tech-pmo-task-packs-approval-v1.0|Eight task packs]] approved at working scope; [[academy-decision-readiness-batch-v0.1|eight decision-readiness briefs]] were later approved at preparation scope under D-567. No execution or release authorised.
+
+**D-567:** [[academy-decision-readiness-batch-approval-v1.0|Decision-readiness briefs]] approved at preparation scope, not as decisions; [[academy-lifecycle-flows-batch-v0.1|eight lifecycle flow drafts]] follow. No execution authorised.

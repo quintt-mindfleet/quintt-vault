@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 21 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 408 |
+| `04_Architecture` | 409 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 158 |
+| `09_Engineering-and-Build` | 167 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -210,4 +210,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-565:** [[academy-task-verification-planning-batch-approval-v1.0|Task and verification planning]] approved at working scope; [[academy-tech-pmo-task-packs-index-v0.1|eight subsequent task packs]] were later approved at working scope under D-566. No candidate tests have run and final Tech PMO approval remains required.
 
-**D-566:** [[academy-tech-pmo-task-packs-approval-v1.0|Eight task packs]] approved at working scope; [[academy-decision-readiness-batch-v0.1|eight decision-readiness briefs]] are drafts. No execution or release authorised.
+**D-566:** [[academy-tech-pmo-task-packs-approval-v1.0|Eight task packs]] approved at working scope; [[academy-decision-readiness-batch-v0.1|eight decision-readiness briefs]] were later approved at preparation scope under D-567. No execution or release authorised.
+
+**D-567:** [[academy-decision-readiness-batch-approval-v1.0|Decision-readiness briefs]] approved at preparation scope, not as decisions; [[academy-lifecycle-flows-batch-v0.1|eight lifecycle flow drafts]] follow. No execution authorised.
