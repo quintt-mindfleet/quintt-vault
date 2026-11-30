@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 227; indexed master decisions D-001–506. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 228; indexed master decisions D-001–507. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -287,6 +287,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-504** — Founder approved eleven Tutor style, learning-context and assigned faculty review conditions and directed the…
 - **D-505** — Founder approved twelve optional learning reminder boundary conditions and directed the next batch.
 - **D-506** — Founder approved twelve Blueprint illustration and authoring boundary conditions and directed the next batch.
+- **D-507** — Founder approved twelve corpus admission evidence and withdrawal conditions and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

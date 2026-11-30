@@ -35,3 +35,5 @@ Compared eleven named groups with [[academy-corpus-and-persona-knowledge-boundar
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared eleven corpus and content groups: eight grouped matches and three partial drafts. |
+
+**Subsequent decision:** D-507 approved the corpus admission and withdrawal clarifications in [[academy-ai-teaching-knowledge-detailed-specification-v2.1|AI Teaching v2.1]]. The D rows above record their prior review state; see the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]]. Actual controls, reviews and tests remain outstanding.
