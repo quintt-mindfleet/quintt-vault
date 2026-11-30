@@ -6,6 +6,8 @@ status: draft
 
 # Controlled change impact: purchase and invitation clocks
 
+> **Historical impact analysis:** the three application questions below were answered by the Founder and recorded in [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 approved clock amendment]]. For company-sponsored AG + FDE, AG starts at invitation acceptance and FDE when the learner starts FDE. Academy issue/queue is the invitation clock trigger; this does not prove email delivery. Earlier alternatives and unresolved statements below reflect the state before those answers.
+
 ## Founder direction and conflict
 
 The Founder explicitly directed (D-540): **“paid programme starts from the date and time of purchase”** and **“from the time the invitation sent”** for the invitation period. This is a change of direction, not an approval of the earlier proposed learner-initiated-start option. The previously approved D-022 states one year per programme starts when that learner starts enrolment, and the sponsored learner first accepts an invitation. The Founder’s new purchase-time direction conflicts with the earlier start trigger. Preserve D-022 as history; prepare controlled successors and update affected current navigation after the necessary application questions below are answered. Do not silently keep the old trigger or prematurely treat prior locked text as amended.
@@ -26,7 +28,7 @@ Additional technical/operational design remains: what evidence identifies the pu
 
 | Source | Previously locked/current wording or dependency | Required controlled reconciliation after scope clarification |
 |---|---|---|
-| [[academy-authorization-architecture-v1.2|Authorization v1.2]] §5.3 | One-year term follows learner starting enrolment; invitation seven days after issue. | Inspect exact approved section; prepare controlled successor with new purchase and send anchors without disturbing role/seat/prerequisite rules. |
+| [[academy-authorization-architecture-v1.2|Authorization v1.2]] §5.3 | Invitation expires seven days after issue; suspension does not automatically pause the one-year period. This architecture does not itself specify the old one-year start trigger in §5. | Apply D-541 without disturbing role/seat/prerequisite rules; an Authorization §5 start-trigger amendment is not required solely to remove wording that is not present there. |
 | [[academy-organisation-programme-entitlement-detailed-specification-v1.8|Organisation v1.8]] OE-05, OE-10, lifecycle and OE-T05/T10 | Issue/expiry and learner-start, including purchase/preview/acceptance not start and separate programme start cases. | Controlled successor for new agreed rule, preserving seat, acceptance, payment, preview, FDE eligibility, suspension and certificate requirements; update candidate checks. |
 | [[academy-data-design-entitlement-payment-v1.1|Entitlement data v1.1]] | `invitation.issued_at/expires_at` and `programme_entitlement.start_at/expires_at`; purchase not start. | Controlled successor proposes how verified purchase/sent instants and account/seat/programme scope link, including unknown/delayed events, without assuming a selected physical schema. |
 | [[academy-contract-design-organisation-payment-v1.1|Organisation/payment contracts v1.1]] | `invitation.issue` calculates expiry; `programme.start` sets one-year term at learner action. | Controlled successor separates purchase-linked validity from activation/access and defines proposed send-confirmation contract and uncertain outcomes. Do not change transport or client trust by assumption. |

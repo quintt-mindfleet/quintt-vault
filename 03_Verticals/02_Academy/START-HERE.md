@@ -82,8 +82,8 @@ The existing numbered folders are a **location map, not a claim that all content
 | Folder | Intended use / where to start |
 |---|---|
 | `00_PMO-and-Control` | Working status, decisions, reviews, risks and gates; open the [PMO Start Here](00_PMO-and-Control/START-HERE.md) for its folder map and review queue. |
-| `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.4|Product scope and first-release boundary]]. |
-| `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.3|User experience and journeys]]. |
+| `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.5|Product scope and first-release boundary]]. |
+| `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.4|User experience and journeys]]. |
 | `03_Governance-and-Compliance` | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance, ethics, privacy and security requirements]]. |
 | `04_Architecture` | [[academy-system-and-component-architecture-v1.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
 | `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
@@ -107,14 +107,14 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
 | `00_PMO-and-Control` | 13 |
-| `01_Vision-and-Scope` | 3 |
-| `02_Product-and-Experience` | 15 |
+| `01_Vision-and-Scope` | 4 |
+| `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 341 |
+| `04_Architecture` | 343 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 200 |
-| `07_Data-Model` | 10 |
-| `08_Contracts` | 9 |
+| `06_Specifications` | 203 |
+| `07_Data-Model` | 11 |
+| `08_Contracts` | 10 |
 | `09_Engineering-and-Build` | 21 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
@@ -157,3 +157,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
 | v0.1 | 2026-11-23 | Linked the focused fresh-baseline correction proposal. |
 | v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |
+
+**Current clock authority:** [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 programme and invitation clocks]] supersedes conflicting start-trigger wording in older locked documents at its stated scope; earlier workpacks preserve historical assumptions. Consult the controlled successors and independent access/review gates.
