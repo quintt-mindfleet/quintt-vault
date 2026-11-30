@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 138; indexed master decisions D-001–499. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 139; indexed master decisions D-001–500. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -198,6 +198,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-464** — Founder approved the proposed three primary Academy PMO views now and a fourth development execution register…
 - **D-489** — Founder approved the five organisation, faculty and assessment Level 2 handoff drafts from PR #691 and directed…
 - **D-494** — Founder approved the pending FDE intake, existing AG assessment and real-case/localisation amendment drafts and…
+- **D-500** — Founder approved the twelve-action assessment and entitlement role matrix draft and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
