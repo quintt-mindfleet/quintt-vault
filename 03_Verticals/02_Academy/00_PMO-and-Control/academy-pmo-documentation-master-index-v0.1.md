@@ -51,7 +51,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 155 grouped matches, 2 partial groups with drafts and 27 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 157 grouped matches, 2 partial groups with drafts and 25 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Supporting records, not additional primary dashboards
 
@@ -198,4 +198,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-510 approved:** [[academy-programme-capability-map-and-learner-destination-batch-v1.0|general capability mapping conditions]], integrated into [[academy-content-learning-delivery-detailed-specification-v1.8|Content v1.8]] and [[academy-assessment-faculty-certificate-detailed-specification-v2.1|Assessment v2.1]]. Approval does not establish the completeness of actual maps.
 
-**Next draft:** [[academy-ag-capability-to-practice-source-trace-batch-v0.1|AG capability-to-practice source trace]] presents nine candidate traces and three safeguards. Both [[academy-ag-fde-capability-map-selected-source-comparison-v0.1|AG and FDE capability maps already exist]]; full activity and formal-evidence mapping remains unverified. Two groups remain partial.
+**D-511 approved:** [[academy-ag-capability-to-practice-source-trace-batch-v1.0|AG capability-to-practice source trace]] is an approved selected review aid, not a replacement map or assessment standard. Actual activity-level mapping remains unverified.
+
+**Next draft:** [[academy-fde-capability-to-practice-source-trace-batch-v0.1|FDE capability-to-practice source trace]] presents eight candidate traces and four safeguards. Both [[academy-ag-fde-capability-map-selected-source-comparison-v0.1|AG and FDE capability maps already exist]]; comprehensive activity and formal-evidence mapping remains unverified. Two groups remain partial; two further persona/protected-review groups match at named scope.
