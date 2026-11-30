@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 394; indexed master decisions D-001–564. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 395; indexed master decisions D-001–565. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -454,6 +454,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-562** — Founder approved the eight cross-domain contract packs at their stated working-design scope and directed the…
 - **D-563** — Founder approved the eight logical record and integrity design packs at their stated working-design scope and…
 - **D-564** — Founder approved the eight technology and delivery briefs at their stated decision-preparation scope and…
+- **D-565** — Founder approved the task and verification planning batch at its stated working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

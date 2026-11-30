@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 21 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 406 |
+| `04_Architecture` | 407 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 140 |
+| `09_Engineering-and-Build` | 149 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -207,3 +207,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-563:** [[academy-record-integrity-design-packs-approval-v1.0|Record-integrity packs]] approved at stated working scope; [[academy-technology-delivery-decision-batch-v0.1|eight subsequent technology/delivery briefs]] remain draft. No package or infrastructure selection or test execution is implied.
 
 **D-564:** [[academy-technology-delivery-decision-batch-approval-v1.0|Technology and delivery briefs]] approved only at decision-preparation scope, without selecting technologies; [[academy-task-and-verification-batch-v0.1|task and verification batch]] remains draft and unexecuted.
+
+**D-565:** [[academy-task-verification-planning-batch-approval-v1.0|Task and verification planning]] approved at working scope; [[academy-tech-pmo-task-packs-index-v0.1|eight subsequent task packs]] remain draft. No candidate tests have run and final Tech PMO approval remains required.

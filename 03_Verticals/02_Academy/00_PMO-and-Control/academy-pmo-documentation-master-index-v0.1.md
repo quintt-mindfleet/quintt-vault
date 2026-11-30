@@ -289,3 +289,5 @@ tags: [academy, pmo, primary-view, living]
 **D-563:** [[academy-record-integrity-design-packs-approval-v1.0|Record-integrity packs]] approved at stated working scope; [[academy-technology-delivery-decision-batch-v0.1|eight subsequent technology/delivery briefs]] remain draft. No package or infrastructure selection or test execution is implied.
 
 **D-564:** [[academy-technology-delivery-decision-batch-approval-v1.0|Technology and delivery briefs]] approved only at decision-preparation scope, without selecting technologies; [[academy-task-and-verification-batch-v0.1|task and verification batch]] remains draft and unexecuted.
+
+**D-565:** [[academy-task-verification-planning-batch-approval-v1.0|Task and verification planning]] approved at working scope; [[academy-tech-pmo-task-packs-index-v0.1|eight subsequent task packs]] remain draft. No candidate tests have run and final Tech PMO approval remains required.
