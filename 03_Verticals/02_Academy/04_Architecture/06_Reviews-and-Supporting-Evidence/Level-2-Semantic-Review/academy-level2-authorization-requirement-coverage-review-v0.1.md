@@ -22,7 +22,7 @@ Working grouped comparison against [[academy-authorization-architecture-v1.2]]. 
 | AUT-01 | §2 | Default-deny requires identity, action, scope, role, relationship, entitlement and conditions; explicit restrictions override grants. | [[academy-l2-scoped-authorisation-boundaries-v1.0|Level 2 boundary]] | A |
 | AUT-02 | §2 | Persona, user and credential are distinct; read, advise, request and execute and each handoff require independent authorisation. | [[academy-l2-scoped-authorisation-boundaries-v1.0|Level 2 boundary]] | A |
 | AUT-03 | §2.1–2.2 | Platform, organisation, cohort, assignment and own scopes are distinct; B2C and each sponsored organisation use separate accounts and records. | [[academy-l2-current-context-and-revocation-v1.0|Level 2 boundary]] | A |
-| AUT-04 | §2.2 | Pooled infrastructure and shared content do not establish isolation; no dedicated infrastructure or hierarchy is mandated. | [[academy-l2-data-service-and-operational-boundaries-v1.0|Level 2 boundary]] | U |
+| AUT-04 | §2.2 | Pooled infrastructure and shared content do not establish isolation; no dedicated infrastructure or hierarchy is mandated. | [[academy-l2-data-service-and-operational-boundaries-v1.0]]; [[academy-system-and-component-architecture-v1.1]] | A |
 | AUT-05 | §2.3–2.5 | Unique associated addresses, two-address limit, independently verified A/B, active email and B2B organisational approval apply. | [[academy-l2-secondary-email-verification-and-recovery-v1.0|Level 2 boundary]] | A |
 | AUT-06 | §2.4 | Secondary expires after 30 days inactivity; five-day reminder and active-address expiry notice; renewal grace is 15 days, not continued verification. | [[academy-l2-secondary-email-verification-and-recovery-v1.0|Level 2 boundary]] | A |
 | AUT-07 | §2.5 | Recover via verified unexpired secondary only; additional checks govern replacing lost active email and reuse never transfers account records. | [[academy-l2-secondary-email-verification-and-recovery-v1.0|Level 2 boundary]] | A |
@@ -46,8 +46,8 @@ Working grouped comparison against [[academy-authorization-architecture-v1.2]]. 
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 21 |
-| Preliminary approved coverage matches | 14 |
-| Further verification needed | 7 |
+| Preliminary approved coverage matches | 15 |
+| Further verification needed | 6 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -66,3 +66,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 | v0.1 | 2026-11-23 | Mapped AUT-18 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
 | v0.1 | 2026-11-23 | Linked action-by-action platform and organisation matrix checks; full downstream role-cell equivalence remains open. |
 | v0.1 | 2026-11-23 | Linked comparisons of remaining learner-information, teaching/assessment and entitlement source role cells. |
+| v0.1 | 2026-11-23 | Updated grouped comparison; detailed limits and other dispositions are recorded in [[academy-level2-remaining-nineteen-group-disposition-v0.1]]. |

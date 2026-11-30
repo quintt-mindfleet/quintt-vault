@@ -22,18 +22,20 @@ A = a preliminary match to approved Level 2 architecture at stated scope, not pr
 | Foundation | Working grouped concerns | Preliminary approved coverage matches (A) | Further verification (U) | Draft-only, missing and change counts |
 |---|---:|---:|---:|---|
 | [[academy-level2-operating-requirement-coverage-review-v0.1|Operating]] | 37 | 37 | 0 | Not established |
-| [[academy-level2-authorization-requirement-coverage-review-v0.1|Authorisation]] | 21 | 14 | 7 | Not established |
+| [[academy-level2-authorization-requirement-coverage-review-v0.1|Authorisation]] | 21 | 15 | 6 | Not established |
 | [[academy-level2-persona-requirement-coverage-review-v0.1|Persona Foundation]] | 25 | 24 | 1 | Not established |
-| [[academy-level2-learning-requirement-coverage-review-v0.1|Learning Experience]] | 20 | 19 | 1 | Not established |
+| [[academy-level2-learning-requirement-coverage-review-v0.1|Learning Experience]] | 20 | 20 | 0 | Not established |
 | [[academy-level2-programme-requirement-coverage-review-v0.1|Programme and Content]] | 15 | 13 | 2 | Not established |
 | [[academy-level2-assessment-requirement-coverage-review-v0.1|Assessment and Certification]] | 17 | 16 | 1 | Not established |
 | [[academy-level2-tutor-requirement-coverage-review-v0.1|Tutor]] | 16 | 15 | 1 | Not established |
 | [[academy-level2-corpus-requirement-coverage-review-v0.1|Corpus and Persona Knowledge Boundary]] | 18 | 16 | 2 | Not established |
-| [[academy-level2-blueprint-requirement-coverage-review-v0.1|Lesson Experience and Content Blueprint]] | 15 | 11 | 4 | Not established |
+| [[academy-level2-blueprint-requirement-coverage-review-v0.1|Lesson Experience and Content Blueprint]] | 15 | 12 | 3 | Not established |
 
 [[academy-level2-targeted-coverage-checks-v0.1|Targeted checks]] document the follow-up evidence for 32 previously unverified groups; the counts remain preliminary and do not establish subclause completeness.
 
 **Authorisation detail:** [[academy-level2-authorisation-platform-role-cell-check-v0.1|Platform matrix check]] compares 17 actions / 68 cells; [[academy-level2-authorisation-organisation-role-cell-check-v0.1|organisation administration check]] compares 14 actions / 56 cells. They distinguish explicit role restatements from source-dependent references; they do not prove downstream enforcement. The remaining source matrices are compared in [[academy-level2-authorisation-learner-information-cell-check-v0.1|learner-information]], [[academy-level2-authorisation-teaching-assessment-cell-check-v0.1|teaching and assessment]] and [[academy-level2-authorisation-entitlement-cell-check-v0.1|entitlement]] checks: 28 actions / 148 cells. All 59 actions / 272 source cells have now been compared to the named Level 2 action documents; source-dependent role distinctions and downstream semantic comparisons remain incomplete. The Authorisation groups remain unverified pending those checks.
+
+**Latest disposition:** [[academy-level2-remaining-nineteen-group-disposition-v0.1|All 19 previously unverified groups]] now have recorded comparisons: three grouped matches, six grouped concerns addressed by five drafts awaiting approval, and ten partial/source-dependent outcomes. The latter 16 remain U in this historical two-status baseline; none is represented as approved complete.
 
 ## Work required before a dependable baseline
 
@@ -52,3 +54,4 @@ A = a preliminary match to approved Level 2 architecture at stated scope, not pr
 | v0.1 | 2026-11-23 | Linked seven additional grouped coverage checks; role-cell and atomic verification remain open. |
 | v0.1 | 2026-11-23 | Linked platform and organisation action-by-action role-cell comparisons; full equivalence and implementation remain open. |
 | v0.1 | 2026-11-23 | Compared remaining authorisation source matrices to Level 2 action wording; downstream semantic equivalence remains open. |
+| v0.1 | 2026-11-23 | Linked nineteen-group comparison and five drafts; retained draft and partial concerns in U. |

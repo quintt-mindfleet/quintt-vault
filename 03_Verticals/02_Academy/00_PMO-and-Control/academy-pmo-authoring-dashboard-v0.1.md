@@ -16,6 +16,10 @@ tags: [academy, pmo, primary-view, living]
 
 **Current position · 2026-11-23 · Manual snapshot.** Academy is in requirements authoring. The Founder approved the three-view PMO model, relocation and reorganised views; the development execution register is for later (D-466). Updating this dashboard does not change the authority of the linked records.
 
+
+**Current Level 2 clarification drafts (awaiting Founder review):** [[academy-l2-learner-in-lesson-prompt-preference-v0.1|In-lesson prompt preferences]]; [[academy-l2-assessment-review-window-and-delay-v0.1|Assessment review window and delay]]; [[academy-l2-real-case-verification-and-approval-v0.1|Real-case verification]]; [[academy-l2-fde-unit-and-programme-structure-clarification-v0.1|FDE unit structure]]; [[academy-l2-lesson-learning-and-release-gate-clarification-v0.1|Lesson design and release gates]]. The [[academy-level2-remaining-nineteen-group-disposition-v0.1|nineteen-group disposition]] records three preliminary approved matches, six group concerns with draft clarifications, and ten partial/source-dependent concerns. None is an implementation or release approval.
+
+
 ## The three PMO views
 
 | Your question | Open |
@@ -145,3 +149,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Linked the in-progress Operating foundation requirement coverage review; complete nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked in-progress Persona and Corpus requirement coverage reviews; all nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked the nine-foundation working coverage baseline; all remaining semantic reconciliation and counts remain open. |
+| v0.1 | 2026-11-23 | Linked five unapproved Level 2 clarification drafts and disposition of remaining grouped concerns. |

@@ -16,6 +16,10 @@ tags: [academy, architecture, level-2, inventory, pending, draft]
 
 **Result:** existing Level 2 logical architecture is present and approved at its stated scope. We cannot yet certify that it completely covers every requirement of all nine foundational documents. The present inventory distinguishes existing files from pending review; it does not manufacture missing files or treat navigation as architecture.
 
+
+**Current Level 2 clarification drafts (awaiting Founder review):** [[academy-l2-learner-in-lesson-prompt-preference-v0.1|In-lesson prompt preferences]]; [[academy-l2-assessment-review-window-and-delay-v0.1|Assessment review window and delay]]; [[academy-l2-real-case-verification-and-approval-v0.1|Real-case verification]]; [[academy-l2-fde-unit-and-programme-structure-clarification-v0.1|FDE unit structure]]; [[academy-l2-lesson-learning-and-release-gate-clarification-v0.1|Lesson design and release gates]]. The [[academy-level2-remaining-nineteen-group-disposition-v0.1|nineteen-group disposition]] records three preliminary approved matches, six group concerns with draft clarifications, and ten partial/source-dependent concerns. None is an implementation or release approval.
+
+
 ## Five Level 2 handoffs approved (D-489)
 
 1. [[academy-l2-organisation-verification-and-registrant-authority-v1.0|Organisation verification and registrant authority]] — verified email, evidence, human review and permitted organisational actions.
@@ -300,3 +304,4 @@ Previously locked sources were preserved; the approved Authorisation view amendm
 | v0.1 | 2026-11-23 | Linked the in-progress Operating foundation requirement coverage review; complete nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked in-progress Persona and Corpus requirement coverage reviews; all nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked the nine-foundation working coverage baseline; all remaining semantic reconciliation and counts remain open. |
+| v0.1 | 2026-11-23 | Linked five unapproved Level 2 clarification drafts and disposition of remaining grouped concerns. |

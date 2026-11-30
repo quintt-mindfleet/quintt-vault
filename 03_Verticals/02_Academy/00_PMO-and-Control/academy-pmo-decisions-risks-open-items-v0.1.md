@@ -16,6 +16,10 @@ tags: [academy, pmo, primary-view, living]
 
 **Purpose:** concise current issues and decisions that affect Academy authoring. This is a manually maintained summary, not a second decision ledger or a legal/security review. Founder makes decisions; authorised vault operator updates the view and links evidence. No technical or operational owner is appointed here.
 
+
+**Current Level 2 clarification drafts (awaiting Founder review):** [[academy-l2-learner-in-lesson-prompt-preference-v0.1|In-lesson prompt preferences]]; [[academy-l2-assessment-review-window-and-delay-v0.1|Assessment review window and delay]]; [[academy-l2-real-case-verification-and-approval-v0.1|Real-case verification]]; [[academy-l2-fde-unit-and-programme-structure-clarification-v0.1|FDE unit structure]]; [[academy-l2-lesson-learning-and-release-gate-clarification-v0.1|Lesson design and release gates]]. The [[academy-level2-remaining-nineteen-group-disposition-v0.1|nineteen-group disposition]] records three preliminary approved matches, six group concerns with draft clarifications, and ten partial/source-dependent concerns. None is an implementation or release approval.
+
+
 ## Where decisions live
 
 [[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-489; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
@@ -127,3 +131,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Linked the in-progress Operating foundation requirement coverage review; complete nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked in-progress Persona and Corpus requirement coverage reviews; all nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked the nine-foundation working coverage baseline; all remaining semantic reconciliation and counts remain open. |
+| v0.1 | 2026-11-23 | Linked five unapproved Level 2 clarification drafts and disposition of remaining grouped concerns. |
