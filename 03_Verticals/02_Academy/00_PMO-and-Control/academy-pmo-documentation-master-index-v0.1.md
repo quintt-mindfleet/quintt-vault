@@ -51,7 +51,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 93 grouped matches, 2 partial groups with drafts and 89 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 93 grouped matches, 1 partial group with a draft and 90 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Supporting records, not additional primary dashboards
 
@@ -176,4 +176,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-499 approved:** [[academy-learner-information-and-teaching-role-matrix-amendment-batch-v1.0|learner information and teaching actions]], integrated into [[academy-identity-account-access-detailed-specification-v2.2|Identity v2.2]]. AUT-11 and AUT-12 remain partial pending wider checks.
 
-**Next draft:** [[academy-assessment-and-entitlement-role-matrix-amendment-batch-v0.1|assessment and entitlement actions]] proposes twelve actions and 60 source cells; AUT-12/13 remain partial pending wider checks.
+**D-500 approved:** [[academy-assessment-and-entitlement-role-matrix-amendment-batch-v1.0|assessment and entitlement actions]], integrated into [[academy-identity-account-access-detailed-specification-v2.3|Identity v2.3]]. AUT-12 and AUT-13 remain partial pending wider checks.
+
+**Next draft:** [[academy-entitlement-override-suspension-role-matrix-amendment-batch-v0.1|final entitlement role actions]] proposes the four remaining actions and 28 source cells; AUT-13 remains partial pending wider checks.

@@ -517,6 +517,7 @@ tags: [academy, pmo, decisions, living]
 | D-497 | Decision | Founder approved the ten-action platform support and organisation matrix draft and directed the next batch. | Integrate its exact source-derived cells, conditions and candidate checks into the controlled Identity specification successor. Prior versions remain unchanged; remaining organisation and downstream role/action comparisons remain open. No access, transfer, operational testing, development or release is authorised. |
 | D-498 | Decision | Founder approved the eleven-action organisation administration matrix draft and directed the next batch. | Integrate exact source-derived rows and candidate checks into a controlled Identity successor; preserve earlier versions. Full downstream comparison, unresolved policy, testing, development and release remain separate. |
 | D-499 | Decision | Founder approved the twelve-action learner information and teaching role matrix draft and directed the next batch. | Integrate its exact source-derived rows and candidate checks into a controlled Identity successor; preserve earlier versions. Full downstream comparison, unresolved policy, testing, development and release remain separate. |
+| D-500 | Decision | Founder approved the twelve-action assessment and entitlement role matrix draft and directed the next batch. | Integrate exact source-derived rows and candidate checks into a controlled Identity successor; preserve earlier versions. Full downstream comparison, unresolved policy, testing, development and release remain separate. |
 
 ## Changelog
 
@@ -598,3 +599,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of platform support and organisation role batch (D-497). |
 | v0.1 | 2026-11-23 | Recorded approval of organisation administration role batch (D-498). |
 | v0.1 | 2026-11-23 | Recorded approval of learner information and teaching role batch (D-499). |
+| v0.1 | 2026-11-23 | Recorded approval of assessment and entitlement role batch (D-500). |
