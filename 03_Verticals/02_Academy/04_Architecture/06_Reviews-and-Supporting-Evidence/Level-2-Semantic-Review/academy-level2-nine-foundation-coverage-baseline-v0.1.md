@@ -33,7 +33,7 @@ A = a preliminary match to approved Level 2 architecture at stated scope, not pr
 
 [[academy-level2-targeted-coverage-checks-v0.1|Targeted checks]] document the follow-up evidence for 32 previously unverified groups; the counts remain preliminary and do not establish subclause completeness.
 
-**Authorisation detail:** [[academy-level2-authorisation-platform-role-cell-check-v0.1|Platform matrix check]] compares 17 actions / 68 cells; [[academy-level2-authorisation-organisation-role-cell-check-v0.1|organisation administration check]] compares 14 actions / 56 cells. They distinguish explicit role restatements from source-dependent references; they do not prove downstream enforcement. The remaining 28 actions / 148 cells and other downstream semantic comparisons are not complete. The Authorisation groups remain unverified pending those checks.
+**Authorisation detail:** [[academy-level2-authorisation-platform-role-cell-check-v0.1|Platform matrix check]] compares 17 actions / 68 cells; [[academy-level2-authorisation-organisation-role-cell-check-v0.1|organisation administration check]] compares 14 actions / 56 cells. They distinguish explicit role restatements from source-dependent references; they do not prove downstream enforcement. The remaining source matrices are compared in [[academy-level2-authorisation-learner-information-cell-check-v0.1|learner-information]], [[academy-level2-authorisation-teaching-assessment-cell-check-v0.1|teaching and assessment]] and [[academy-level2-authorisation-entitlement-cell-check-v0.1|entitlement]] checks: 28 actions / 148 cells. All 59 actions / 272 source cells have now been compared to the named Level 2 action documents; source-dependent role distinctions and downstream semantic comparisons remain incomplete. The Authorisation groups remain unverified pending those checks.
 
 ## Work required before a dependable baseline
 
@@ -51,3 +51,4 @@ A = a preliminary match to approved Level 2 architecture at stated scope, not pr
 | v0.1 | 2026-11-23 | Updated grouped counts after evidence-linked targeted checks; fine-grained and cross-foundation verification remain open. |
 | v0.1 | 2026-11-23 | Linked seven additional grouped coverage checks; role-cell and atomic verification remain open. |
 | v0.1 | 2026-11-23 | Linked platform and organisation action-by-action role-cell comparisons; full equivalence and implementation remain open. |
+| v0.1 | 2026-11-23 | Compared remaining authorisation source matrices to Level 2 action wording; downstream semantic equivalence remains open. |
