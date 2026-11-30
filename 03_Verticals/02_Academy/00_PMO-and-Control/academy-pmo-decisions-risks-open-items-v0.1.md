@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 173 grouped matches, 1 partial group with a draft and 10 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 174 grouped matches, 2 partial groups with a draft and 8 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -219,4 +219,8 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Eight-group comparison:** [[academy-level3-eight-governance-and-operating-handoff-comparisons-v0.1|governance and operating handoffs]] extends selected comparisons of eight open groups; one partial draft and seven remain incomplete.
 
-**Next draft:** [[academy-platform-governance-role-action-handoffs-batch-v0.1|platform governance role and action handoffs]] proposes twelve conditions.
+**D-520 approved:** [[academy-platform-governance-role-action-handoffs-batch-v1.0|platform governance role and action handoffs]], integrated into [[academy-identity-account-access-detailed-specification-v2.7|Identity v2.7]].
+
+**Eight-group comparison:** [[academy-level3-eight-programme-and-authority-source-comparisons-v0.1|programme and authority sources]] compares eight open groups; two share a partial draft and six remain incomplete.
+
+**Next draft:** [[academy-programme-purpose-ownership-and-change-handoffs-batch-v0.1|programme purpose, ownership and change handoffs]] proposes twelve conditions.

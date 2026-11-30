@@ -32,3 +32,5 @@ Selected further source-to-downstream comparisons of eight open groups against [
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Extended comparisons of eight open governance and operating groups; one partial draft and seven still incomplete. |
+
+**Subsequent decision:** D-520 approved L3AF and integrated it into [[academy-identity-account-access-detailed-specification-v2.7|Identity v2.7]]. AUT-08 above records its earlier D state; consult the [[academy-level3-grouped-coverage-inventory-v0.1|current queue]]. Delegation, policy, enforcement and tests remain open.

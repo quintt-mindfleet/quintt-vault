@@ -168,3 +168,5 @@ This is a file inventory, **not** a statement that every listed item is Level 3,
 **D-518:** [[academy-assessment-faculty-certificate-detailed-specification-v2.3|Assessment v2.3]] is the controlled successor to v2.2; the original 111-file baseline remains historical.
 
 **D-519:** [[academy-organisation-programme-entitlement-detailed-specification-v1.6|Organisation v1.6]] is the controlled successor to v1.5; the original 111-file baseline remains historical.
+
+**D-520:** [[academy-identity-account-access-detailed-specification-v2.7|Identity v2.7]] is the controlled successor to v2.6; the original 111-file baseline remains historical.
