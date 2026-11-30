@@ -30,3 +30,7 @@ No actual programme mapping is declared absent merely because this review is par
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Located both maps and selected practice/assessment sources; recorded limits and later FDE assessment precedence. |
+
+## D-511 follow-up — FDE review leads
+
+D-511 approved the exact [[academy-ag-capability-to-practice-source-trace-batch-v1.0|AG selected trace]] as a review aid, not as a replacement standard or a full semantic audit. The five locked FDE practice review indexes and [[fde-independent-human-decision-standards-v0.1|FDE decision source §3]] were compared with the existing FC1–FC8 map and the [[fde-assessment-and-certification-combined-review-v0.1|later combined assessment review]]. The [[academy-fde-capability-to-practice-source-trace-batch-v0.1|FDE draft]] records eight source-derived review leads and four safeguards; the actual activity clauses and comprehensive capability-to-standard mapping remain unverified. The FDE decision document is approved as authored but retains explicitly open proposed details and operational gates; do not represent its example indicators as automatically finalised or tested. No learner data, execution or assessment was performed.
