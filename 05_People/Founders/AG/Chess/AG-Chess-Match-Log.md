@@ -92,16 +92,16 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting Black (agent) — move 7
-**Current position FEN:** `rnbq1rk1/pp2bppp/2p1pn2/3p4/3P1N2/2N1PQ2/PPP2PPP/R1B1KB1R w KQ - 4 7`
+**Status:** awaiting Black (agent) — move 8
+**Current position FEN:** `rnbq1rk1/pp2bppp/2p1pn2/8/3PNN2/5Q2/PPP2PPP/R1B1KB1R b KQ - 0 8`
 
 ```
 8  r n b q . r k .     White (AG) has castled short
 7  p p . . b p p p     e7 Black bishop, c7 empty
 6  . . p . p n . .     c6 + e6 Black soldiers, f6 Black horse
 5  . . . p . . . .     d5 Black soldier
-4  . . . P . N . .     d4 White soldier, f4 White horse
-3  . . N . P Q . .     c3 White horse, e3 White soldier, f3 White queen
+4  . . . P N N . .     d4 White soldier, e4 + f4 White horses
+3  . . . . . Q . .     f3 White queen (c3 horse went to e4)
 2  P P P . . P P P     (e2 empty)
 1  R . B . K B . R     Black (agent) at the bottom
    a b c d e f g h
@@ -119,7 +119,8 @@ The agent translates these into standard chess notation internally, because that
 | 4 | Q D1–F3 | S C7–C6 |
 | 5 | H G1–E2 | B F8–E7 |
 | 6 | H E2–F4 | O–O (K G8, R F8) |
-| 7 | — | — |
+| 7 | S E3–E4 | S D5×E4 |
+| 8 | H C3×E4 | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -131,6 +132,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **7…dxe4** (move 7, after `7.e4`). Trades the d5 soldier for the e4 one, opening the d-file for my queen and the long diagonal for the c8 bishop. Audited: White's captures afterwards are `Nxe4` and `Qxe4`, both of which walk into `Qxd4` (my queen takes the undefended d4 soldier) or get recaptured by `...Nxe4`. Note this is the *first* material I have given up in this game — it is a genuine pawn trade, not a blunder, but it needs watching.
 - **6…O–O** (move 6, after `6.Nf4`). White's horse on f4 eyes e6 and d5. Castling gets the king off the e-file (my queen on f3 makes e-file tactics plausible) and tucks the rook on f8 behind the f-file. Scripted audit of every White capture available after castling:
   - `Nxe6` → recaptured by `...Bxe6` or `...fxe6` (horse for a soldier, bad for White),
   - `Nfxd5`, `Ncxd5`, `Qxd5` → all met by `...cxd5`/`...exd5`/`...Nxd5`/`...Qxd5` (d5 has four defenders: c6, e6, f6, d8).
