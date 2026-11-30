@@ -148,3 +148,5 @@ This is a file inventory, **not** a statement that every listed item is Level 3,
 **D-506:** [[academy-content-learning-delivery-detailed-specification-v1.7|Content and Learning v1.7]] is the controlled successor to v1.6; the original 111-file baseline remains a historical snapshot.
 
 **D-507:** [[academy-ai-teaching-knowledge-detailed-specification-v2.1|AI Teaching v2.1]] is the controlled successor to v2.0; the original 111-file baseline remains a historical snapshot.
+
+**D-508:** [[academy-identity-account-access-detailed-specification-v2.5|Identity v2.5]] is the controlled successor to v2.4; the original 111-file baseline remains a historical snapshot.
