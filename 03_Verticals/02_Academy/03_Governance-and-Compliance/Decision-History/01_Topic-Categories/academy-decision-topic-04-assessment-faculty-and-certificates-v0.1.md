@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 150; indexed master decisions D-001–560. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 151; indexed master decisions D-001–561. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -210,6 +210,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-549** — Founder approved the invitation expiry boundary, annual anniversary/leap-day rule, evidence-based actual…
 - **D-552** — Founder confirmed each same-programme half credit retains its own original expiry; two halves can supply a full…
 - **D-553** — Founder selected deliberate FQP start after confirmed eligibility as the one-year validity anchor for directly…
+- **D-561** — Founder approved the eight connected operation, record, policy and evidence traces at their stated…
 
 
 <!-- DECISION-IDS:END -->

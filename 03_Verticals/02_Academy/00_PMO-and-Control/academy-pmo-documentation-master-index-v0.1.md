@@ -281,3 +281,5 @@ tags: [academy, pmo, primary-view, living]
 **D-559:** [[academy-operation-level-platform-design-batch-approval-v1.0|Operation-level design batch]] approved at stated working scope; the [[academy-contract-integrity-verification-batch-v0.1|next contract/integrity/verification batch]] remains draft. No development or tests authorised.
 
 **D-560:** [[academy-contract-integrity-verification-batch-approval-v1.0|Contract, integrity and verification batch]] approved at stated working scope; [[academy-operation-record-policy-evidence-batch-v0.1|eight subsequent operation traces]] remain draft. Candidate tests have not run.
+
+**D-561:** [[academy-operation-record-policy-evidence-batch-approval-v1.0|Operation-to-record/policy traces]] approved at stated working scope; [[academy-cross-domain-contract-packs-batch-v0.1|subsequent contract packs]] remain draft. No candidate tests have run.
