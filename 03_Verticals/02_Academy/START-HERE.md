@@ -110,11 +110,11 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 4 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 350 |
+| `04_Architecture` | 357 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 203 |
-| `07_Data-Model` | 11 |
-| `08_Contracts` | 10 |
+| `07_Data-Model` | 12 |
+| `08_Contracts` | 11 |
 | `09_Engineering-and-Build` | 21 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
@@ -164,4 +164,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-543 approved working design:** [[academy-level4-assessment-evidence-handoffs-bulk-v1.0|Assessment evidence and human handoffs]] is approved at working-design scope; implementation and independent review remain.
 
-**Next Level 4 drafts:** [[academy-level4-cross-boundary-execution-and-recovery-bulk-v0.1|Execution and recovery]] and [[academy-level4-design-dependencies-and-handoff-bulk-v0.1|Design dependencies and handoff]].
+**D-544 approved working designs:** [[academy-level4-cross-boundary-execution-and-recovery-bulk-v1.0|Execution and recovery]] and [[academy-level4-design-dependencies-and-handoff-bulk-v1.0|Design dependencies and handoff]].
+
+**Proposed Level 4 reading and closure handoff:** [[academy-level4-current-baseline-and-closure-handoff-v0.1|Current baseline and closure handoff]]; draft for Founder review.
