@@ -174,4 +174,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-498 approved:** [[academy-organisation-administration-role-matrix-amendment-batch-v1.0|organisation administration role actions]], integrated into [[academy-identity-account-access-detailed-specification-v2.1|Identity v2.1]]. AUT-10 remains unverified at full group scope.
 
-**Next draft:** [[academy-learner-information-and-teaching-role-matrix-amendment-batch-v0.1|learner information and teaching actions]] proposes twelve actions and 60 source cells; AUT-11/12 remain partial pending wider checks.
+**D-499 approved:** [[academy-learner-information-and-teaching-role-matrix-amendment-batch-v1.0|learner information and teaching actions]], integrated into [[academy-identity-account-access-detailed-specification-v2.2|Identity v2.2]]. AUT-11 and AUT-12 remain partial pending wider checks.
+
+**Next draft:** [[academy-assessment-and-entitlement-role-matrix-amendment-batch-v0.1|assessment and entitlement actions]] proposes twelve actions and 60 source cells; AUT-12/13 remain partial pending wider checks.
