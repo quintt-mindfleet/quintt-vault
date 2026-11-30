@@ -18,10 +18,10 @@ This is a management assessment against the twelve agreed Level 3 scope areas, n
 
 ## Summary
 
-- **184 grouped Level 2 requirements:** 179 match their named grouped wording in approved Level 3 material (**C**); 5 remain unverified (**U**); 0 are presently classified D, N or M. These are grouped coverage statuses, **not** the number or percentage of atomic requirements, files, build readiness or passed tests. U is incomplete evidence, not necessarily a missing document. No unapproved Level 3 handoff batch is currently associated with a queue group; the separately pending P005 proposal is not silently closed.
+- **184 grouped Level 2 requirements:** 181 match their named grouped wording in approved Level 3 material (**C**); 3 remain unverified (**U**); 0 are presently classified D, N or M. These are grouped coverage statuses, **not** the number or percentage of atomic requirements, files, build readiness or passed tests. U is incomplete evidence, not necessarily a missing document. Two targeted AUT-21 handoff clarifications await approval; the separately pending P005 proposal is not silently closed.
 - **Architecture and specifications exist:** nine Level 1 foundations; an approved Level 2 map of 11 systems and 26 components; 11 locked initial system requirement sets plus component/specification families and subsequent controlled detailed specifications. Their selected relationships have been traced, not every component clause or directional interface reconciled.
 - **Coverage is substantial but not final:** all twelve areas have relevant material; none is asserted fully verified end-to-end. Six groups still need specific evidence or decisions, and independently governed privacy/legal, security, operational and release gates remain open.
-- **D-524:** the approved, narrow routine-persona-review wording is integrated in [[academy-corpus-and-persona-knowledge-boundary-v1.2|Corpus v1.2]]. Its predecessor is preserved; this correction alone did not close COR-18 or PER-25. A later [[academy-level3-corpus-persona-closure-comparison-v0.1|item-by-item comparison]] closes COR-18 at grouped documentation scope only; PER-25 remains U. No candidate acceptance check has been executed merely because it is documented.
+- **D-524:** the approved, narrow routine-persona-review wording is integrated in [[academy-corpus-and-persona-knowledge-boundary-v1.2|Corpus v1.2]]. Its predecessor is preserved; this correction alone did not close COR-18 or PER-25. A later [[academy-level3-corpus-persona-closure-comparison-v0.1|item-by-item comparison]] closes COR-18 at grouped documentation scope only; PER-25 was subsequently closed at grouped scope by [[academy-level3-minimal-closure-decisions-v0.1|the minimal closure comparison]], while actual conflict work remains open. No candidate acceptance check has been executed merely because it is documented.
 
 ## Area-by-area status
 
@@ -38,21 +38,19 @@ This is a management assessment against the twelve agreed Level 3 scope areas, n
 | System and component handoffs | [[academy-cross-system-service-contracts-v1.2|cross-system service contract]] and four operation-contract families plus four separately approved-at-stated-scope contract-design proposals in `08_Contracts` describe selected authorities, outcomes and failures. | **Partial.** OP-02: verify every required producer/consumer, trusted context, response, ownership, exception and race condition against current specifications; selected proposed operations do not prove a complete or implementation-ready API. |
 | Safety, privacy and governance | Identity, Persona, [[academy-support-governance-trace-safety-detailed-specification-v2.1|Support and Safety]], approved L3Z/L3AF/L3AH and [[academy-postgresql-enforcement-policy-design-v1.2|policy design]] cover independent checks, separation, scoped exceptions, minimised trace and reserved humans. | **Partial.** AUT-21, COR-18 and PER-25: reconcile actual protected-data classifications, permissions and legal grounds, retention, source conflicts, qualified review and independent control design. A written safeguard is not a tested control or legal clearance. |
 | Failures and recovery | [[academy-learning-continuity-and-recovery-handoffs-batch-v1.0|approved continuity handoffs]], Support, payment/entitlement lifecycle and infrastructure requirements distinguish missing context, denial, unavailability, interruption and uncertain outcomes. | **Partial.** Define actual incident ownership, human routes, accessibility, durable state, retries, safe alternatives, service capacity, backup/recovery and operational evidence. No bypass or availability guarantee is inferred. |
-| Acceptance and traceability | Each controlled detailed specification and batch includes source links and candidate checks; the [[academy-level3-grouped-coverage-inventory-v0.1|group queue]] and selected [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|system/source review]] trace coverage and gaps. | **Partial.** Finish the five U groups, verify atomic conditions and cross-area duplication, complete trace links to current sources and applicable contract/data boundaries, then obtain required human/legal/security review. Candidate checks are unexecuted; no release gate has been passed by this status report. |
+| Acceptance and traceability | Each controlled detailed specification and batch includes source links and candidate checks; the [[academy-level3-grouped-coverage-inventory-v0.1|group queue]] and selected [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|system/source review]] trace coverage and gaps. | **Partial.** Finish the three U groups, verify remaining relevant conditions and cross-area duplication, complete trace links to current sources and applicable contract/data boundaries, then obtain required human/legal/security review. Candidate checks are unexecuted; no release gate has been passed by this status report. |
 
-## Five unverified groups — work remaining
+## Three unverified groups — work remaining
 
 | Group | Remaining work |
 |---|---|
 | AUT-21 | Complete source-action, negative-case, timing and downstream consumer comparison; keep policy/legal and future test evidence distinct from documentation coverage. |
 | LEA-07 | Independently trace the actual AG/FDE lesson, practice and learner-facing expectations against existing capability maps. |
 | ASS-01 | Reconcile each programme's actual capability-to-formal-evidence and standard mapping, without imposing AG criteria on FDE. |
-| OP-02 | Reconcile all 11 systems/26 components and their directional dependencies against applicable current detailed requirements and contract/data handoffs. |
-| PER-25 | Inventory and resolve outstanding persona-source, charter and scope conflicts through controlled change; D-524 addresses one identified discrepancy only. |
 
 ## Recommended next sequence
 
-1. Finish source-level mapping of the five remaining groups; document evidence, genuine authoring gaps, unresolved decisions and duplication separately. Do not mark a group complete because a file or candidate check exists.
+1. Finish source-level mapping of the three remaining groups; document evidence, genuine authoring gaps, unresolved decisions and duplication separately. Do not mark a group complete because a file or candidate check exists.
 2. Resolve the separately pending P005 proposal and any other identified controlled amendments with the Founder, preserving locked history; complete communications and data/contract reconciliation at their agreed destinations.
 3. Recheck all twelve areas and status counts against approved sources, then present the Level 3 baseline and remaining policy/review gates for Founder acceptance. Subsequent engineering planning belongs in `09_Engineering-and-Build`; no development occurs in this work.
 
@@ -62,3 +60,4 @@ This is a management assessment against the twelve agreed Level 3 scope areas, n
 |---|---|---|
 | v0.1 | 2026-11-23 | Created a source-linked twelve-area status assessment following D-524; distinguishes grouped matches, drafts, unverified work, policy gates and unexecuted checks. |
 | v0.1 | 2026-11-23 | COR-18 grouped coverage verified by item-by-item comparison; five groups remain U. Actual admission, legal, provider and source decisions remain open. |
+| v0.1 | 2026-11-23 | Scoped OP-02 and PER-25 comparison closes their grouped wording; three groups remain U. Detailed interface and actual conflict resolution gates remain open. |
