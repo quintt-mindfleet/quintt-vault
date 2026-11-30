@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 231; indexed master decisions D-001–529. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 232; indexed master decisions D-001–530. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -291,6 +291,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-514** — Founder approved twelve sensitive support and emergency access conditions and directed larger parallel…
 - **D-526** — Founder approved the proposed FDE initial written formal standard and both exact authorisation handoff…
 - **D-527** — Founder approved the presented Level 4 identity/organisation and entitlement/payment/learning/content working…
+- **D-530** — Founder approved the presented Level 4 priority relationship, selected access and transaction working…
 
 
 <!-- DECISION-IDS:END -->
