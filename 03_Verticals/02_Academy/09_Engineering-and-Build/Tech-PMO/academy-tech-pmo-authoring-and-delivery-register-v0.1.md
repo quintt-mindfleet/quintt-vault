@@ -36,18 +36,18 @@ One row is one planning item, not a requirement, repository, implementation task
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
-| BD-M01 | Auth | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M02 | Persona | Not started | Reusable Quintuple AI identities; separate from humans, services and models; authorised access and safeguards. D-554 names QUINT as the technology intended to power MindFleet; persona technical design remains open. |
-| BD-M03 | Curriculum | Not started | Curriculum content in database; published versions. Detail protected access, retrieval, content and evidence. |
-| BD-M04 | Learning | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M05 | Organisations | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M06 | Entitlements | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M07 | Payments | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M08 | Assessment | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M09 | Qualifications | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M10 | Communications | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M11 | Governance | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M12 | Support | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-M01 | Auth | In progress | [[academy-build-auth-context-policy-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M02 | Persona | In progress | [[academy-build-persona-work-orchestration-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M03 | Curriculum | In progress | [[academy-build-curriculum-publishing-retrieval-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M04 | Learning | In progress | [[academy-build-learning-progress-experience-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M05 | Organisations | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M06 | Entitlements | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M07 | Payments | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M08 | Assessment | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M09 | Qualifications | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M10 | Communications | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M11 | Governance | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
+| BD-M12 | Support | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] authored; technical decisions, detailed interfaces, verification and approval remain open. |
 
 ### Platform · Packages
 
@@ -95,6 +95,25 @@ These rows provide a second view of the three existing Apps authoring items abov
 | API (BD-APP02) | Not started | Not submitted | Not started | Not started |
 | Workers (BD-APP03) | Not started | Not submitted | Not started | Not started |
 
+### Module lifecycle sub-clusters
+
+These rows restate the existing module items; they are **not additional counted inventory**. An early draft means authoring is in progress, not that the design is complete or submitted. All implementation and test statuses are not started.
+
+| Sub-cluster | Authoring | Design approval | Development | Test execution |
+|---|---|---|---|---|
+| Auth (BD-M01) | In progress | Not submitted | Not started | Not started |
+| Persona (BD-M02) | In progress | Not submitted | Not started | Not started |
+| Curriculum (BD-M03) | In progress | Not submitted | Not started | Not started |
+| Learning (BD-M04) | In progress | Not submitted | Not started | Not started |
+| Organisations (BD-M05) | In progress | Not submitted | Not started | Not started |
+| Entitlements (BD-M06) | In progress | Not submitted | Not started | Not started |
+| Payments (BD-M07) | In progress | Not submitted | Not started | Not started |
+| Assessment (BD-M08) | In progress | Not submitted | Not started | Not started |
+| Qualifications (BD-M09) | In progress | Not submitted | Not started | Not started |
+| Communications (BD-M10) | In progress | Not submitted | Not started | Not started |
+| Governance (BD-M11) | In progress | Not submitted | Not started | Not started |
+| Support (BD-M12) | In progress | Not submitted | Not started | Not started |
+
 ## 3. Decision and dependency register
 
 | ID | Topic | State | Owner / next action |
@@ -107,6 +126,7 @@ These rows provide a second view of the three existing Apps authoring items abov
 | TD-06 | pgvector, embedding model, indexing lifecycle, provider and permitted source scope | Open | Discuss full-scope needs, privacy, approved access, version consistency, local and AWS support, cost and fallback before selection. |
 | TD-07 | Stack, frameworks, package versions and dependency plan | Open | Compare against full scope, Intel local machine, maintainability and security; plan packages before build, with controlled changes. |
 | TD-08 | Exact sequence, ADR authority, approvals, emergency and test-failure handling | Open | Author canonical plan and change control; Founder approval of completed Tech PMO is development green flag. |
+| TD-13 | Eight connected platform pillar drafts | In progress, not approved detailed design | Review [[academy-connected-platform-pillar-draft-batch-v0.1|batch index]], resolve scoped technical and business decisions, then complete contracts, tests and full-scope trace. |
 | TD-12 | AI-native pre-product experience and QUINT oversight | Founder direction approved (D-556) | Apply [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|controlled direction]]; detailed persona UI, permission enforcement, orchestration and agent scope remain open. |
 | TD-11 | Working document location | Founder direction approved (D-555) | Hold current Academy-first redesign work within Academy; consider controlled functional relocation during later whole-vault redesign. |
 | TD-10 | QUINT brand and MindFleet relationship | Founder name and relationship approved (D-554) | Apply [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|internal brand hierarchy]]; technical layer design, visual voice, extra-T vertical terms and public adoption checks remain open. |
