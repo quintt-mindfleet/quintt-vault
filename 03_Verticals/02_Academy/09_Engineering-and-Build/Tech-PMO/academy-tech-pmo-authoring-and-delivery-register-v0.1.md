@@ -53,18 +53,18 @@ One row is one planning item, not a requirement, repository, implementation task
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
-| BD-P01 | Contracts and inter-module interfaces | In progress | [[academy-cross-domain-contract-packs-batch-v0.1|Eight contract packs]] drafted; protocol, per-operation completeness and final design approval remain open. |
+| BD-P01 | Contracts and inter-module interfaces | In progress | [[academy-cross-domain-contract-packs-approval-v1.0|Eight contract packs]] approved at working scope (D-562); protocol, completeness and final design approval remain open. |
 | BD-P02 | Shared technical utilities | In progress | [[academy-build-shared-utilities-dependency-boundaries-v0.1|Shared utilities and dependency boundaries draft]]; package/library choices and detailed approval remain open. |
 
 ### Platform · Data and delivery foundations
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
-| BD-F01 | Database, ownership, migrations and development data | In progress | [[academy-build-logical-record-integrity-map-v0.1|Logical record integrity map]] drafted; physical data design and approval remain open. |
+| BD-F01 | Database, ownership, migrations and development data | In progress | [[academy-record-integrity-design-packs-batch-v0.1|Eight record-integrity packs]] drafted; physical schema, enforcement and final approval remain open. |
 | BD-F02 | Automated test design and evidence | In progress | [[academy-build-cross-domain-verification-cases-v0.1|26 candidate checks]] approved as working candidates (D-560), unexecuted; complete verification design remains open. |
 | BD-F03 | Local tooling and developer workflow | Not started | Founder reports Intel Mac, OrbStack, PostgreSQL, pgAdmin, 1Password, Git, VS Code and OpenCode; validate without changing installed services. |
 | BD-F04 | Dependency and package manifest with versions | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-F05 | Protected files, curriculum publishing and retrieval | Not started | S3 direction for suitable cloud files; pgvector and embedding model not selected; protect source and learner data. |
+| BD-F05 | Protected files, curriculum publishing and retrieval | In progress | [[academy-build-data-content-learning-integrity-v0.1|Content, asset and retrieval record draft]]; S3 direction for suitable cloud files; pgvector, provider, independent enforcement and retention remain open. |
 
 ### Infra
 
@@ -126,8 +126,9 @@ These rows restate the existing module items; they are **not additional counted 
 | TD-06 | pgvector, embedding model, indexing lifecycle, provider and permitted source scope | Open | Discuss full-scope needs, privacy, approved access, version consistency, local and AWS support, cost and fallback before selection. |
 | TD-07 | Stack, frameworks, package versions and dependency plan | Open | Compare against full scope, Intel local machine, maintainability and security; plan packages before build, with controlled changes. |
 | TD-08 | Exact sequence, ADR authority, approvals, emergency and test-failure handling | Open | Author canonical plan and change control; Founder approval of completed Tech PMO is development green flag. |
-| TD-17 | Operation, record, policy and evidence traces | Founder approved working scope (D-561) | Apply [[academy-operation-record-policy-evidence-batch-approval-v1.0|approval]]; [[academy-cross-domain-contract-packs-batch-v0.1|eight subsequent contract packs]] are drafts with open decisions and unexecuted checks. |
-| TD-16 | Contracts, integrity and verification batch | Founder approved working scope (D-560) | Preserve [[academy-contract-integrity-verification-batch-approval-v1.0|approval]], open decisions and unexecuted cases; [[academy-operation-record-policy-evidence-batch-approval-v1.0|next eight traces]] are approved at stated working scope under D-561; subsequent contract packs remain drafts. |
+| TD-18 | Cross-domain contract packs | Founder approved working scope (D-562) | Preserve [[academy-cross-domain-contract-packs-approval-v1.0|approval]]; [[academy-record-integrity-design-packs-batch-v0.1|eight subsequent record-integrity packs]] are working drafts with unexecuted checks. |
+| TD-17 | Operation, record, policy and evidence traces | Founder approved working scope (D-561) | Apply [[academy-operation-record-policy-evidence-batch-approval-v1.0|approval]]; [[academy-cross-domain-contract-packs-approval-v1.0|eight subsequent contract packs]] are approved at stated working scope (D-562), with open decisions and unexecuted checks. |
+| TD-16 | Contracts, integrity and verification batch | Founder approved working scope (D-560) | Preserve [[academy-contract-integrity-verification-batch-approval-v1.0|approval]], open decisions and unexecuted cases; [[academy-operation-record-policy-evidence-batch-approval-v1.0|next eight traces]] are approved at stated working scope under D-561; subsequent contract packs are approved at working scope under D-562; record packs remain drafts. |
 | TD-15 | Operation-level Platform design batch | Founder approved working scope (D-559) | Apply [[academy-operation-level-platform-design-batch-approval-v1.0|approval]]; [[academy-contract-integrity-verification-batch-v0.1|next eight-item batch]] is approved at working scope under D-560 with open requirements and unexecuted tests. |
 | TD-14 | Role templates, reporting and persona recommendations | Founder approved direction (D-558) | Apply [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|controlled decision]]; exact delegation matrix, rollout and implementation remain open. |
 | TD-13 | Eight connected platform pillar drafts | Founder approved working scope (D-557); detailed design in progress | Apply [[academy-connected-platform-pillar-approval-decision-v1.0|approval]], resolve scoped technical and business decisions, then complete contracts, tests and full-scope trace. |
@@ -146,7 +147,7 @@ These rows restate the existing module items; they are **not additional counted 
 | Blockers | No formal blocker yet recorded | Register actual blocking facts, impact, owner, due/review condition and linked decisions as identified. Open design is not automatically a blocker. |
 | Handoff | Not authored | Preserve Founder/assistant/OpenCode relay, approved vault baseline, task boundaries, evidence and validation steps for the separate development chat. |
 
-**Operation-level drafting:** [[academy-operation-level-platform-design-batch-approval-v1.0|D-559]] approves the prior eight connected drafts at stated working scope; their tests are unexecuted and open choices remain. [[academy-contract-integrity-verification-batch-approval-v1.0|D-560]] approves the next eight-item batch at stated working scope; [[academy-operation-record-policy-evidence-batch-approval-v1.0|D-561]] approves eight further operation traces at working scope; [[academy-cross-domain-contract-packs-batch-v0.1|eight subsequent contract packs]] are drafts. Neither establishes full-scope completeness.
+**Operation-level drafting:** [[academy-operation-level-platform-design-batch-approval-v1.0|D-559]] approves the prior eight connected drafts at stated working scope; their tests are unexecuted and open choices remain. [[academy-contract-integrity-verification-batch-approval-v1.0|D-560]] approves the next eight-item batch at stated working scope; [[academy-operation-record-policy-evidence-batch-approval-v1.0|D-561]] approves eight further operation traces at working scope; [[academy-cross-domain-contract-packs-approval-v1.0|eight subsequent contract packs]] are approved at stated working scope (D-562); the next record packs remain drafts. These batches do not establish full-scope completeness.
 
 ## 5. Provisional dependency sequence — not approved to execute
 

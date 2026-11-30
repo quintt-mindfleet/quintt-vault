@@ -13,8 +13,8 @@ status: draft
 | KPI | Current value | Meaning |
 |---|---:|---|
 | Authoring inventory | 34 items | Provisional planning items across 7 categories; not verified complete scope or atomic requirements. |
-| 🔵 In progress | 23 | Work initiated, not approved. |
-| ⚪ Not started | 11 | Detailed authoring not yet started. |
+| 🔵 In progress | 24 | Work initiated, not approved. |
+| ⚪ Not started | 10 | Detailed authoring not yet started. |
 | 🟡 In review | 0 | No item submitted for design review yet. |
 | 🟢 Approved | 0 | Detailed item approvals only; approved structural directions are not counted as approved detailed designs. |
 | 🔴 Blocked | 0 | No formal blocker registered; open dependencies remain. |
@@ -32,7 +32,7 @@ Status counts are mutually exclusive and refer to §2 of the detailed register. 
 | Platform · Apps | 3 | 1 | 2 | 0 | 0 | 0 | Agree boundaries and detailed design. |
 | Platform · Modules | 12 | 0 | 12 | 0 | 0 | 0 | Develop and reconcile eight early connected pillar drafts. |
 | Platform · Packages | 2 | 0 | 2 | 0 | 0 | 0 | Agree boundaries and detailed design. |
-| Platform · Data and delivery foundations | 5 | 3 | 2 | 0 | 0 | 0 | Agree boundaries and detailed design. |
+| Platform · Data and delivery foundations | 5 | 2 | 3 | 0 | 0 | 0 | Agree boundaries and detailed design. |
 | Infra | 5 | 5 | 0 | 0 | 0 | 0 | Derive choices from completed build requirements. |
 | Tech PMO | 4 | 2 | 2 | 0 | 0 | 0 | Validate inventory and create canonical delivery sequence. |
 
@@ -72,11 +72,11 @@ The twelve module rows below reflect the same register items, not extra inventor
 - **Brand direction:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]] records the Founder-selected name; persona names remain distinct. This is not detailed design or evidence of implementation.
 - **Connected drafting:** [[academy-connected-platform-pillar-approval-decision-v1.0|D-557]] approves the eight pillar drafts at working scope across twelve module groupings; detailed design and open choices remain.
 - **Pre-product experience:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|D-556]] approves the AI-native mental model and Founder-controlled QUINT direction, not completed design or new authority.
-- **Operation-level design:** [[academy-operation-level-platform-design-batch-approval-v1.0|D-559]] approves the previous eight designs at working scope, not implementation or passed tests. [[academy-contract-integrity-verification-batch-approval-v1.0|D-560]] approves the further eight design items at working scope; [[academy-operation-record-policy-evidence-batch-approval-v1.0|D-561]] approves eight operation traces at stated working scope; [[academy-cross-domain-contract-packs-batch-v0.1|eight contract packs]] are subsequent drafts. [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|D-558]] governs role template and reporting direction.
+- **Operation-level design:** [[academy-operation-level-platform-design-batch-approval-v1.0|D-559]] approves the previous eight designs at working scope, not implementation or passed tests. [[academy-contract-integrity-verification-batch-approval-v1.0|D-560]] approves the further eight design items at working scope; [[academy-operation-record-policy-evidence-batch-approval-v1.0|D-561]] approves eight operation traces at stated working scope; [[academy-cross-domain-contract-packs-approval-v1.0|D-562]] approves eight subsequent contract packs at working scope; [[academy-record-integrity-design-packs-batch-v0.1|eight record-integrity packs]] remain draft. [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|D-558]] governs role template and reporting direction.
 - **Next connected batch:** [[academy-platform-contracts-data-verification-batch-v0.1|API, workers, contracts, data, tests and scope trace]] is drafted, not approved. A provisional sequence is in the register.
 - **Open:** full-scope mapping; app/module interfaces; package and version choices; pgvector, indexing, provider and data permissions; detailed infrastructure and local setup; ADR authority; canonical sequence and readiness criteria. See decision register §3 for details.
 - **Order:** complete build requirements and design before selecting detailed infrastructure; Tech PMO authoring runs in parallel. Preserve any mandatory safeguards and independent human assessment.
-- **Next:** reconcile the new cross-domain contract packs and remaining full-scope/dependency decisions; continue Founder-participatory frontend before infrastructure selection.
+- **Next:** reconcile the new record-integrity packs, open decisions and full-scope trace; continue Founder-participatory frontend before infrastructure selection.
 
 ## 4. Control and reconciliation
 
