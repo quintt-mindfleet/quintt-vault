@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 147; indexed master decisions D-001–548. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 148; indexed master decisions D-001–550. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -207,6 +207,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-528** — Founder approved the presented Level 4 assessment, qualification, persona and safety working extraction and…
 - **D-542** — Founder approved the presented Level 4 clock reconciliation/evidence and data-rights/protected-evidence working…
 - **D-543** — Founder approved the presented Level 4 assessment evidence and human handoffs working design and requested…
+- **D-549** — Founder approved the invitation expiry boundary, annual anniversary/leap-day rule, evidence-based actual…
 
 
 <!-- DECISION-IDS:END -->

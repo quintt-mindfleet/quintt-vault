@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 382; indexed master decisions D-001–548. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 384; indexed master decisions D-001–550. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -442,6 +442,8 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-544** — Founder approved the presented Level 4 cross-boundary execution/recovery and design-dependencies/future-handoff…
 - **D-545** — Founder approved the presented Level 4 current baseline and closure handoff at its stated scope and requested…
 - **D-548** — Founder approved completion of the first-pass Level 4 consolidation and working-design extraction of the six…
+- **D-549** — Founder approved the invitation expiry boundary, annual anniversary/leap-day rule, evidence-based actual…
+- **D-550** — Founder directed that optional independent external reviews be deferred until successful traction during the…
 
 
 <!-- DECISION-IDS:END -->
