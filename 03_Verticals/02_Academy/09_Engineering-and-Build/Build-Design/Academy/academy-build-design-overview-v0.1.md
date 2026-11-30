@@ -14,6 +14,8 @@ Build one shared Academy platform supporting the approved AG and FDE programmes,
 
 The Founder selected two repositories, Platform and Infra, and an ordinary local `Quint-Academy` umbrella. Platform is a modular application initially, with one PostgreSQL database and controlled logical ownership. Persona capabilities are inside Platform, logically isolated for reuse; personas, models, humans and service identities remain distinct. Curriculum content is database-stored and published in reviewed versions. S3 is the cloud direction for suitable files. The separately located vault remains the authoritative controlled requirements and decisions source. D-554 names [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT]] (Quintuple Unified Intelligence Neural Technology) as the intended technology layer powering the MindFleet IaaGS platform; the detailed allocation and interfaces are not decided.
 
+D-556 locks the [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|pre-product experience direction]]: visible Quintuple AI identities, conversational work with structured views, bounded coordination and Founder-controlled QUINT oversight. It is not an approved detailed UI or new access grant. The [[academy-platform-expansion-first-discussion-batch-v0.1|first platform expansion discussion]] examines five connected work groups.
+
 ## 2. Design decomposition and cross-boundary controls
 
 | Layer | Build design responsibility | Essential handoffs / open design |

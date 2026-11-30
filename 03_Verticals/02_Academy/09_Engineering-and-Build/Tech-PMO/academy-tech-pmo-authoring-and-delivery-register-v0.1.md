@@ -21,8 +21,8 @@ One row is one planning item, not a requirement, repository, implementation task
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
 | BD-A01 | Academy build overview and full-scope trace | In progress | Founder approved the documentation hierarchy and initial platform/repository directions; draft and scope the overview, then map approved requirements. |
-| BD-A02 | Shared platform boundaries, reuse and integration | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-A03 | Whole-scope design dependencies and decisions | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-A02 | Shared platform boundaries, reuse and integration | In progress | [[academy-platform-expansion-first-discussion-batch-v0.1|Five-group platform discussion draft]] maps cross-boundary design questions; detailed interfaces and approvals remain. |
+| BD-A03 | Whole-scope design dependencies and decisions | In progress | [[academy-platform-expansion-first-discussion-batch-v0.1|Five-group platform discussion draft]] identifies cross-domain and infrastructure dependencies; whole-scope completeness not verified. |
 
 ### Platform · Apps
 
@@ -85,6 +85,16 @@ One row is one planning item, not a requirement, repository, implementation task
 | TP-03 | Decision, ADR, change and future handoff process | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
 | TP-04 | Development readiness and Founder approval package | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
 
+### App lifecycle sub-clusters
+
+These rows provide a second view of the three existing Apps authoring items above; **do not add them to category totals**. Approval, development and test status are separate dimensions, not authoring status counts. A detailed implementation/test inventory will be added once designed, and the dashboard must reflect the same facts.
+
+| Sub-cluster | Authoring | Detailed design approval | Development | Test execution |
+|---|---|---|---|---|
+| Frontend (BD-APP01) | Not started | Not submitted | Not started | Not started |
+| API (BD-APP02) | Not started | Not submitted | Not started | Not started |
+| Workers (BD-APP03) | Not started | Not submitted | Not started | Not started |
+
 ## 3. Decision and dependency register
 
 | ID | Topic | State | Owner / next action |
@@ -97,6 +107,7 @@ One row is one planning item, not a requirement, repository, implementation task
 | TD-06 | pgvector, embedding model, indexing lifecycle, provider and permitted source scope | Open | Discuss full-scope needs, privacy, approved access, version consistency, local and AWS support, cost and fallback before selection. |
 | TD-07 | Stack, frameworks, package versions and dependency plan | Open | Compare against full scope, Intel local machine, maintainability and security; plan packages before build, with controlled changes. |
 | TD-08 | Exact sequence, ADR authority, approvals, emergency and test-failure handling | Open | Author canonical plan and change control; Founder approval of completed Tech PMO is development green flag. |
+| TD-12 | AI-native pre-product experience and QUINT oversight | Founder direction approved (D-556) | Apply [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|controlled direction]]; detailed persona UI, permission enforcement, orchestration and agent scope remain open. |
 | TD-11 | Working document location | Founder direction approved (D-555) | Hold current Academy-first redesign work within Academy; consider controlled functional relocation during later whole-vault redesign. |
 | TD-10 | QUINT brand and MindFleet relationship | Founder name and relationship approved (D-554) | Apply [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|internal brand hierarchy]]; technical layer design, visual voice, extra-T vertical terms and public adoption checks remain open. |
 | TD-09 | Real outstanding business requirements, content/corpus permissions, continuity and release duties | Open | Resolve as design dependencies; do not treat grouped extraction closeout as exhaustive requirements or external optional review as mandatory pre-development gate. |
