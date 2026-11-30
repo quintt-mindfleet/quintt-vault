@@ -509,6 +509,7 @@ tags: [academy, pmo, decisions, living]
 | D-489 | Decision | Founder approved the five organisation, faculty and assessment Level 2 handoff drafts from PR #691 and directed continuation. | The five documents are locked v1.0 at stated scope; original drafts are preserved. The minimum-five authoring batch direction remains; source coverage, role-cell semantic verification, open decisions and unexecuted checks remain separate from development or release authority. |
 | D-490 | Decision | Founder approved the nine Level 2 clarification drafts presented in PRs #701 and #702 and directed completion of remaining verification. | Nine source-derived Level 2 documents are locked v1.0 at stated scope, with original drafts preserved. The matrix accurately restates source cells but does not prove independent downstream equivalence, implementation or testing. Open decisions and development, operations and release authority remain separate. |
 | D-491 | Decision | Founder approved/agreed the six-part Level 3 discussion plan covering scope, inventory, coverage status, proposed destinations, sequencing and review. | Use the 184 Level 2 groups as a working trace baseline, compare existing specifications first, reconcile overlap and control amendments. The permanent coverage-review destination and meaning of “folder 9” remain to be clarified. This is documentation direction, not approval of individual Level 3 findings, development, infrastructure, testing, operations or release. |
+| D-492 | Decision | Founder approved both Level 3 amendment batches as presented and directed continued verification and drafting in parallel. | Approves the 12 four-topic and 10 lesson-review condition items and candidate checks at documentation scope; four controlled specification successors integrate them. Historical locked versions remain unchanged. This is not authority to implement, operate, test or release; unresolved policy, legal and accessibility choices remain open. |
 
 ## Changelog
 
@@ -582,3 +583,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded Founder approval of five organisation, faculty and assessment Level 2 handoffs at stated scope (D-489). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of nine Level 2 clarifications at stated scope (D-490). |
 | v0.1 | 2026-11-23 | Recorded Founder agreement to the Level 3 scope and inventory approach (D-491). |
+| v0.1 | 2026-11-23 | Recorded Founder approval of both Level 3 amendment batches (D-492) and parallel verification/drafting direction. |

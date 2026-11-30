@@ -17,6 +17,8 @@ tags: [academy, level-3, inventory, review, draft]
 
 This is a file inventory, **not** a statement that every listed item is Level 3, current, approved, relevant or sufficient. Status is read from frontmatter; approval, authority, history and exact coverage must be checked individually. Includes existing documents under the three named source folders only; it does not inventory every applicable policy, programme, architecture, engineering or operational source. Counts include plans, proposals and communications. Data design and contracts remain separately governed and do not authorise implementation.
 
+**Snapshot note:** The 111-file inventory below records the original review starting point, not a live count. D-492 subsequently identified four current specification successors; historical versions remain unchanged at their original paths for stable references: [[academy-assessment-faculty-certificate-detailed-specification-v1.9]], [[academy-ai-teaching-knowledge-detailed-specification-v1.6]], [[academy-support-governance-trace-safety-detailed-specification-v1.9]], and [[academy-content-learning-delivery-detailed-specification-v1.4]]. The approved batch records and subsequent draft are additional files; do not add historical versions or proposals as independent coverage.
+
 | Folder and document | Frontmatter status | Initial disposition |
 |---|---|---|
 | `06_Specifications/Communications` / [[academy-communications-account-verification-v0.1]] | draft | Not individually reviewed by this inventory. |

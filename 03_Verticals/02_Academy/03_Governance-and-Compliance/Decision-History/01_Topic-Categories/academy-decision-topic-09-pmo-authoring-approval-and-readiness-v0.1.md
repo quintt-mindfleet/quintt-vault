@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 329; indexed master decisions D-001–491. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 330; indexed master decisions D-001–492. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -389,6 +389,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-489** — Founder approved the five organisation, faculty and assessment Level 2 handoff drafts from PR #691 and directed…
 - **D-490** — Founder approved the nine Level 2 clarification drafts presented in PRs #701 and #702 and directed completion…
 - **D-491** — Founder approved/agreed the six-part Level 3 discussion plan covering scope, inventory, coverage status,…
+- **D-492** — Founder approved both Level 3 amendment batches as presented and directed continued verification and drafting…
 
 
 <!-- DECISION-IDS:END -->
