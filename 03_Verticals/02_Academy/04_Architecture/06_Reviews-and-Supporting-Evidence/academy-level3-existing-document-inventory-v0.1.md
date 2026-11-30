@@ -140,3 +140,5 @@ This is a file inventory, **not** a statement that every listed item is Level 3,
 | v0.1 | 2026-11-23 | Inventoried existing specification, data and contract files without asserting coverage or authority. |
 
 **D-502:** [[academy-persona-workforce-coordination-detailed-specification-v1.2|Persona Workforce v1.2]] is the controlled successor to v1.1; the original 111-file baseline remains a historical snapshot.
+
+**D-503:** [[academy-ai-teaching-knowledge-detailed-specification-v1.9|AI Teaching v1.9]] is the controlled successor to v1.8; the original 111-file baseline remains a historical snapshot.
