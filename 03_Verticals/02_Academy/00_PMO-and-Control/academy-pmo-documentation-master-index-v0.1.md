@@ -273,3 +273,5 @@ tags: [academy, pmo, primary-view, living]
 **D-554 brand direction:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]]; [[academy-persona-naming-rationale-and-guidelines-v1.1|current Academy persona naming guidance]].
 
 **D-556:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|AI-native pre-product experience and QUINT oversight]] is approved at conceptual scope; [[academy-user-experience-and-journeys-v0.5|experience v0.5]] is its controlled successor. Detailed design, implementation and release remain open.
+
+**D-557:** [[academy-connected-platform-pillar-approval-decision-v1.0|Eight connected platform pillar drafts]] approved at stated working scope; [[academy-platform-contracts-data-verification-batch-v0.1|subsequent API/data/verification batch]] remains draft. No implementation or release approval.

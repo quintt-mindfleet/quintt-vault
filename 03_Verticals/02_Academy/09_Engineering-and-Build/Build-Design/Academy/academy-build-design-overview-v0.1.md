@@ -16,7 +16,7 @@ The Founder selected two repositories, Platform and Infra, and an ordinary local
 
 D-556 locks the [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|pre-product experience direction]]: visible Quintuple AI identities, conversational work with structured views, bounded coordination and Founder-controlled QUINT oversight. It is not an approved detailed UI or new access grant. The [[academy-platform-expansion-first-discussion-batch-v0.1|first platform expansion discussion]] examines five connected work groups.
 
-The [[academy-connected-platform-pillar-draft-batch-v0.1|connected platform pillar draft batch]] expands twelve module groupings in eight working groups, with cross-module walkthroughs and open design decisions. It is not an approved detailed design or complete requirements mapping.
+The [[academy-connected-platform-pillar-draft-batch-v0.1|connected platform pillar draft batch]] expands twelve module groupings in eight working groups, with cross-module walkthroughs and open design decisions. D-557 approves the cohort at its stated working scope; it is not a completed detailed design or complete requirements mapping. The [[academy-platform-contracts-data-verification-batch-v0.1|next connected batch]] drafts API, workers, contracts, database, tests and scope trace.
 
 ## 2. Design decomposition and cross-boundary controls
 

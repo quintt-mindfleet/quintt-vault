@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 21 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 397 |
+| `04_Architecture` | 398 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 70 |
+| `09_Engineering-and-Build` | 77 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -191,3 +191,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-553:** [[academy-fqp-start-and-credit-pathway-controlled-amendment-v1.0|Paid FQP start and credit pathway]] sets one year from deliberate eligible FQP start and restricts credits to the original FQP role pathway. Actual offers, trusted event evidence, complimentary validity and technical details remain open.
 
 **D-556:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|AI-native pre-product experience and QUINT oversight]] is approved at conceptual scope; [[academy-user-experience-and-journeys-v0.5|experience v0.5]] is its controlled successor. Detailed design, implementation and release remain open.
+
+**D-557:** [[academy-connected-platform-pillar-approval-decision-v1.0|Eight connected platform pillar drafts]] approved at stated working scope; [[academy-platform-contracts-data-verification-batch-v0.1|subsequent API/data/verification batch]] remains draft. No implementation or release approval.
