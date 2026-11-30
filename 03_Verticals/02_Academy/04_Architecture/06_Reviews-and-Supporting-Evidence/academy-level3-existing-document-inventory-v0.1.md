@@ -154,3 +154,5 @@ This is a file inventory, **not** a statement that every listed item is Level 3,
 **D-509:** [[academy-persona-workforce-coordination-detailed-specification-v1.3|Persona Workforce v1.3]] is the controlled successor to v1.2; the original 111-file baseline remains a historical snapshot.
 
 **D-510:** [[academy-content-learning-delivery-detailed-specification-v1.8|Content v1.8]] and [[academy-assessment-faculty-certificate-detailed-specification-v2.1|Assessment v2.1]] are controlled successors; the original 111-file baseline remains a historical snapshot.
+
+**D-513:** [[academy-organisation-programme-entitlement-detailed-specification-v1.4|Organisation v1.4]] and [[academy-content-learning-delivery-detailed-specification-v1.9|Content v1.9]] are controlled successors; the original 111-file baseline remains a historical snapshot.

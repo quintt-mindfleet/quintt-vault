@@ -530,6 +530,7 @@ tags: [academy, pmo, decisions, living]
 | D-510 | Decision | Founder approved twelve programme capability map and learner destination conditions and directed the next batch. | Integrate the exact conditions and candidate checks into controlled Content and Assessment successors; preserve earlier versions. Actual programme maps, operational testing, implementation and release remain separately governed. |
 | D-511 | Decision | Founder approved the selected AG capability-to-practice trace and three safeguards as a review aid and directed the next batch. | Preserve exact rows and checks in a controlled approved record without amending the locked AG map or assessment. Clause-level mapping, testing, implementation and release remain separately governed. |
 | D-512 | Decision | Founder approved the selected FDE capability-to-practice trace and four safeguards as a review aid and directed the next batch. | Preserve exact rows and checks in a controlled approved record without amending the locked FDE map or assessment. Clause-level mapping, testing, implementation and release remain separately governed. |
+| D-513 | Decision | Founder approved twelve progress correction and removal credit conditions and directed the next batch. | Integrate exact conditions and candidate checks into controlled Organisation and Content successors; preserve earlier versions. Actual corrections, financial effects, operational testing, implementation and release remain separately governed. |
 
 ## Changelog
 
@@ -624,3 +625,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of capability mapping and learner destination batch (D-510). |
 | v0.1 | 2026-11-23 | Recorded approval of the AG capability source trace review aid (D-511). |
 | v0.1 | 2026-11-23 | Recorded approval of the FDE capability source trace review aid (D-512). |
+| v0.1 | 2026-11-23 | Recorded approval of progress correction and removal credit batch (D-513). |

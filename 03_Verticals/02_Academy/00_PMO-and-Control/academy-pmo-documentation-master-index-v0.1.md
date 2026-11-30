@@ -51,7 +51,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 158 grouped matches, 1 partial group with a draft and 25 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 159 grouped matches, 1 partial group with a draft and 24 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Supporting records, not additional primary dashboards
 
@@ -202,4 +202,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-512 approved:** [[academy-fde-capability-to-practice-source-trace-batch-v1.0|FDE capability-to-practice source trace]] is a selected review aid, not a replacement map or standard. The two programme mapping groups return to unverified, not covered: actual activity-level and formal-evidence mapping for both programmes remains unchecked.
 
-**Next draft:** [[academy-progress-correction-and-removal-credit-boundary-batch-v0.1|progress correction and removal credit]] proposes twelve conditions. One authorisation group remains partial pending review; one assessment group matches at named scope.
+**D-513 approved:** [[academy-progress-correction-and-removal-credit-boundary-batch-v1.0|progress correction and removal credit]], integrated into [[academy-organisation-programme-entitlement-detailed-specification-v1.4|Organisation v1.4]] and [[academy-content-learning-delivery-detailed-specification-v1.9|Content v1.9]]. One authorisation group matches at named scope.
+
+**Next draft:** [[academy-sensitive-support-and-emergency-access-boundary-batch-v0.1|sensitive support and emergency access]] proposes twelve conditions; one authorisation group remains partial pending review. Source matrix conditions and independent downstream verification remain applicable.
