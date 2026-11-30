@@ -27,3 +27,5 @@ Compared [[academy-tutor-architecture-v1.2|Tutor Foundation §§6–9]], [[acade
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared three session and record groups; two match at named grouped scope and one has a pending clarification. |
+
+**Subsequent decision:** D-504 approved the reviewer clarification in [[academy-ai-teaching-knowledge-detailed-specification-v2.0|AI Teaching v2.0]]. The D row above records its prior review state; the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]] records the updated grouped disposition. Actual controls, privacy review and tests remain outstanding.
