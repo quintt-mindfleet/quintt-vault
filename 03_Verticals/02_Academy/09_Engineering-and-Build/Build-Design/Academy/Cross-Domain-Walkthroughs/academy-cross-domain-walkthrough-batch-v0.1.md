@@ -6,7 +6,7 @@ status: draft
 
 # Cross-domain walkthroughs — eight synthetic examples
 
-After [[academy-persona-knowledge-source-batch-approval-v1.0|D-570]], these draft walkthroughs connect previously approved rules, current proposed source boundaries, user context and delivery tasks. All names/events are fictional. They are **unexecuted illustrations**, not results, exhaustive coverage, new decisions or an implementation green flag.
+After [[academy-persona-knowledge-source-batch-approval-v1.0|D-570]], these walkthroughs, approved at working scope under [[academy-cross-domain-walkthrough-batch-approval-v1.0|D-571]], connect previously approved rules, current proposed source boundaries, user context and delivery tasks. All names/events are fictional. They are **unexecuted illustrations**, not results, exhaustive coverage, new decisions or an implementation green flag.
 
 | Walkthrough | Connection |
 |---|---|

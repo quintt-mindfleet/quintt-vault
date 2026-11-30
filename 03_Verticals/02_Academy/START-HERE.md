@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 30 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 412 |
+| `04_Architecture` | 413 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 185 |
+| `09_Engineering-and-Build` | 194 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -218,4 +218,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-569:** [[academy-experience-requirements-batch-approval-v1.0|Experience briefs]] approved as discussion inputs; [[academy-persona-knowledge-source-batch-v0.1|eight persona source-family designs]] were later approved at working scope under D-570. No data admission or execution authorised.
 
-**D-570:** [[academy-persona-knowledge-source-batch-approval-v1.0|Persona source designs]] approved at working scope; [[academy-cross-domain-walkthrough-batch-v0.1|eight synthetic walkthroughs]] are drafts and unexecuted. No data ingestion or execution authorised.
+**D-570:** [[academy-persona-knowledge-source-batch-approval-v1.0|Persona source designs]] approved at working scope; [[academy-cross-domain-walkthrough-batch-v0.1|eight synthetic walkthroughs]] were later approved at working scope under D-571 and remain unexecuted. No data ingestion or execution authorised.
+
+**D-571:** [[academy-cross-domain-walkthrough-batch-approval-v1.0|Eight walkthroughs]] approved at working scope, unexecuted; [[academy-transaction-boundaries-batch-v0.1|eight logical transaction designs]] remain drafts. No implementation authorised.
