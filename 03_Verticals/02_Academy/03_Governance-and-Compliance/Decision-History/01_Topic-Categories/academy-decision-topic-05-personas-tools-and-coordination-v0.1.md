@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 246; indexed master decisions D-001–527. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 247; indexed master decisions D-001–528. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -306,6 +306,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-524** — Founder approved the exact proposed Corpus routine persona review wording and requested a status assessment…
 - **D-526** — Founder approved the proposed FDE initial written formal standard and both exact authorisation handoff…
 - **D-527** — Founder approved the presented Level 4 identity/organisation and entitlement/payment/learning/content working…
+- **D-528** — Founder approved the presented Level 4 assessment, qualification, persona and safety working extraction and…
 
 
 <!-- DECISION-IDS:END -->
