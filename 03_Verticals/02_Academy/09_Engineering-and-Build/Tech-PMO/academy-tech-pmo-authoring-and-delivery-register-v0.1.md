@@ -29,39 +29,39 @@ One row is one planning item, not a requirement, repository, implementation task
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
 | BD-APP01 | Frontend | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-APP02 | API | In progress | [[academy-build-api-boundaries-operations-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
+| BD-APP02 | API | In progress | [[academy-build-api-operation-envelope-matrix-v0.1|Operation envelope and outcome matrix]] drafted; completion, detailed design and approval remain open. |
 | BD-APP03 | Workers and background execution | In progress | [[academy-build-workers-dispatch-recovery-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
 
 ### Platform · Modules
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
-| BD-M01 | Auth | In progress | [[academy-build-auth-context-policy-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-identity-role-assignment-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M02 | Persona | In progress | [[academy-build-persona-work-orchestration-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-persona-task-policy-review-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M03 | Curriculum | In progress | [[academy-build-curriculum-publishing-retrieval-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-content-version-retrieval-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M04 | Learning | In progress | [[academy-build-learning-progress-experience-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-content-version-retrieval-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M05 | Organisations | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-organisation-invitation-transitions-v0.1|Operation-level draft]] added; not approved. |
-| BD-M06 | Entitlements | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-entitlement-clocks-credit-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M07 | Payments | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-order-payment-external-events-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M08 | Assessment | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-human-assessment-qualification-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M09 | Qualifications | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-human-assessment-qualification-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M10 | Communications | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-order-payment-external-events-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M11 | Governance | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-support-oversight-recovery-detail-v0.1|Operation-level draft]] added; not approved. |
-| BD-M12 | Support | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-support-oversight-recovery-detail-v0.1|Operation-level draft]] added; not approved. |
+| BD-M01 | Auth | In progress | [[academy-build-auth-context-policy-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-identity-role-assignment-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M02 | Persona | In progress | [[academy-build-persona-work-orchestration-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-persona-task-policy-review-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M03 | Curriculum | In progress | [[academy-build-curriculum-publishing-retrieval-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-content-version-retrieval-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M04 | Learning | In progress | [[academy-build-learning-progress-experience-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-content-version-retrieval-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M05 | Organisations | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-organisation-invitation-transitions-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M06 | Entitlements | In progress | [[academy-build-organisation-entitlement-lifecycle-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-entitlement-clocks-credit-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M07 | Payments | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-order-payment-external-events-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M08 | Assessment | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-human-assessment-qualification-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M09 | Qualifications | In progress | [[academy-build-assessment-qualification-handoffs-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-human-assessment-qualification-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M10 | Communications | In progress | [[academy-build-payment-communications-recovery-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-order-payment-external-events-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M11 | Governance | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-support-oversight-recovery-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
+| BD-M12 | Support | In progress | [[academy-build-governance-support-safety-v0.1|Connected pillar draft]] approved at working scope (D-557); complete detailed interfaces, verification and design approval remain open. [[academy-build-support-oversight-recovery-detail-v0.1|Operation-level draft]] approved at stated working scope (D-559); complete detailed design remains open. |
 
 ### Platform · Packages
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
 | BD-P01 | Contracts and inter-module interfaces | In progress | [[academy-build-cross-module-contracts-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
-| BD-P02 | Shared technical utilities | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
+| BD-P02 | Shared technical utilities | In progress | [[academy-build-shared-utilities-dependency-boundaries-v0.1|Shared utilities and dependency boundaries draft]]; package/library choices and detailed approval remain open. |
 
 ### Platform · Data and delivery foundations
 
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
-| BD-F01 | Database, ownership, migrations and development data | In progress | [[academy-build-postgres-ownership-enforcement-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
-| BD-F02 | Automated test design and evidence | In progress | [[academy-build-verification-strategy-v0.1|Working draft]] prepared; completion, detailed design and approval remain open. |
+| BD-F01 | Database, ownership, migrations and development data | In progress | [[academy-build-logical-record-integrity-map-v0.1|Logical record integrity map]] drafted; physical data design and approval remain open. |
+| BD-F02 | Automated test design and evidence | In progress | [[academy-build-cross-domain-verification-cases-v0.1|26 candidate checks]] drafted, unexecuted; verification design and approval remain open. |
 | BD-F03 | Local tooling and developer workflow | Not started | Founder reports Intel Mac, OrbStack, PostgreSQL, pgAdmin, 1Password, Git, VS Code and OpenCode; validate without changing installed services. |
 | BD-F04 | Dependency and package manifest with versions | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
 | BD-F05 | Protected files, curriculum publishing and retrieval | Not started | S3 direction for suitable cloud files; pgvector and embedding model not selected; protect source and learner data. |
@@ -97,22 +97,22 @@ These rows provide a second view of the three existing Apps authoring items abov
 
 ### Module lifecycle sub-clusters
 
-These rows restate the existing module items; they are **not additional counted inventory**. The initial working batch was approved under D-557; detailed designs remain in progress and have not been submitted as complete. All implementation and test statuses are not started.
+These rows restate the existing module items; they are **not additional counted inventory**. The working pillar and operation batches were approved under D-557 and D-559; detailed designs remain in progress and have not been submitted as complete. All implementation and test statuses are not started.
 
 | Sub-cluster | Authoring | Design approval | Development | Test execution |
 |---|---|---|---|---|
-| Auth (BD-M01) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Persona (BD-M02) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Curriculum (BD-M03) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Learning (BD-M04) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Organisations (BD-M05) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Entitlements (BD-M06) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Payments (BD-M07) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Assessment (BD-M08) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Qualifications (BD-M09) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Communications (BD-M10) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Governance (BD-M11) | In progress | Working batch approved; detailed pending | Not started | Not started |
-| Support (BD-M12) | In progress | Working batch approved; detailed pending | Not started | Not started |
+| Auth (BD-M01) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Persona (BD-M02) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Curriculum (BD-M03) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Learning (BD-M04) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Organisations (BD-M05) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Entitlements (BD-M06) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Payments (BD-M07) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Assessment (BD-M08) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Qualifications (BD-M09) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Communications (BD-M10) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Governance (BD-M11) | In progress | Working batches approved; detailed pending | Not started | Not started |
+| Support (BD-M12) | In progress | Working batches approved; detailed pending | Not started | Not started |
 
 ## 3. Decision and dependency register
 
@@ -126,6 +126,7 @@ These rows restate the existing module items; they are **not additional counted 
 | TD-06 | pgvector, embedding model, indexing lifecycle, provider and permitted source scope | Open | Discuss full-scope needs, privacy, approved access, version consistency, local and AWS support, cost and fallback before selection. |
 | TD-07 | Stack, frameworks, package versions and dependency plan | Open | Compare against full scope, Intel local machine, maintainability and security; plan packages before build, with controlled changes. |
 | TD-08 | Exact sequence, ADR authority, approvals, emergency and test-failure handling | Open | Author canonical plan and change control; Founder approval of completed Tech PMO is development green flag. |
+| TD-15 | Operation-level Platform design batch | Founder approved working scope (D-559) | Apply [[academy-operation-level-platform-design-batch-approval-v1.0|approval]]; [[academy-contract-integrity-verification-batch-v0.1|next eight-item batch]] is a draft with open requirements and unexecuted tests. |
 | TD-14 | Role templates, reporting and persona recommendations | Founder approved direction (D-558) | Apply [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|controlled decision]]; exact delegation matrix, rollout and implementation remain open. |
 | TD-13 | Eight connected platform pillar drafts | Founder approved working scope (D-557); detailed design in progress | Apply [[academy-connected-platform-pillar-approval-decision-v1.0|approval]], resolve scoped technical and business decisions, then complete contracts, tests and full-scope trace. |
 | TD-12 | AI-native pre-product experience and QUINT oversight | Founder direction approved (D-556) | Apply [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|controlled direction]]; detailed persona UI, permission enforcement, orchestration and agent scope remain open. |
@@ -143,7 +144,7 @@ These rows restate the existing module items; they are **not additional counted 
 | Blockers | No formal blocker yet recorded | Register actual blocking facts, impact, owner, due/review condition and linked decisions as identified. Open design is not automatically a blocker. |
 | Handoff | Not authored | Preserve Founder/assistant/OpenCode relay, approved vault baseline, task boundaries, evidence and validation steps for the separate development chat. |
 
-**Operation-level drafting:** [[academy-operation-level-platform-design-batch-v0.1|Eight connected detailed-design drafts]] have been authored against the approved requirements; their tests are unexecuted and their open choices remain. They do not establish full-scope completeness.
+**Operation-level drafting:** [[academy-operation-level-platform-design-batch-approval-v1.0|D-559]] approves the prior eight connected drafts at stated working scope; their tests are unexecuted and open choices remain. [[academy-contract-integrity-verification-batch-v0.1|The next eight-item batch]] is drafted, not approved. Neither establishes full-scope completeness.
 
 ## 5. Provisional dependency sequence — not approved to execute
 
