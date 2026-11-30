@@ -300,3 +300,5 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 **D-553:** [[academy-fqp-start-and-credit-pathway-controlled-amendment-v1.0|Paid FQP start and credit pathway]] sets one year from deliberate eligible FQP start and restricts credits to the original FQP role pathway. Actual offers, trusted event evidence, complimentary validity and technical details remain open.
 
 **D-554:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]] records the selected technology name and platform relationship; [[academy-persona-naming-rationale-and-guidelines-v1.1|persona naming v1.1]] preserves the approved persona identities. Vertical T wording, visual identity, public checks and implementation remain open.
+
+**D-555:** Current Academy-first redesign working material stays in Academy, including the cross-vertical [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT brand decision]]. Its functional destination can be determined during the later whole-vault redesign.

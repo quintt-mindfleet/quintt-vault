@@ -97,6 +97,7 @@ One row is one planning item, not a requirement, repository, implementation task
 | TD-06 | pgvector, embedding model, indexing lifecycle, provider and permitted source scope | Open | Discuss full-scope needs, privacy, approved access, version consistency, local and AWS support, cost and fallback before selection. |
 | TD-07 | Stack, frameworks, package versions and dependency plan | Open | Compare against full scope, Intel local machine, maintainability and security; plan packages before build, with controlled changes. |
 | TD-08 | Exact sequence, ADR authority, approvals, emergency and test-failure handling | Open | Author canonical plan and change control; Founder approval of completed Tech PMO is development green flag. |
+| TD-11 | Working document location | Founder direction approved (D-555) | Hold current Academy-first redesign work within Academy; consider controlled functional relocation during later whole-vault redesign. |
 | TD-10 | QUINT brand and MindFleet relationship | Founder name and relationship approved (D-554) | Apply [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|internal brand hierarchy]]; technical layer design, visual voice, extra-T vertical terms and public adoption checks remain open. |
 | TD-09 | Real outstanding business requirements, content/corpus permissions, continuity and release duties | Open | Resolve as design dependencies; do not treat grouped extraction closeout as exhaustive requirements or external optional review as mandatory pre-development gate. |
 
