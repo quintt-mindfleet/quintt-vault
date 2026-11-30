@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 217; indexed master decisions D-001–496. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 218; indexed master decisions D-001–497. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -277,6 +277,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-494** — Founder approved the pending FDE intake, existing AG assessment and real-case/localisation amendment drafts and…
 - **D-495** — Founder approved the corpus, model-weight and fallback draft batch and directed continued verification and…
 - **D-496** — Founder approved the ten-action platform-governance matrix draft and directed the next batch.
+- **D-497** — Founder approved the ten-action platform support and organisation matrix draft and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
