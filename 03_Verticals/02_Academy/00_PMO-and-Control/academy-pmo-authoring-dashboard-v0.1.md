@@ -316,3 +316,5 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 **D-561:** [[academy-operation-record-policy-evidence-batch-approval-v1.0|Operation-to-record/policy traces]] approved at stated working scope; [[academy-cross-domain-contract-packs-batch-v0.1|subsequent contract packs]] remain draft. No candidate tests have run.
 
 **D-562:** [[academy-cross-domain-contract-packs-approval-v1.0|Cross-domain contract packs]] approved at stated working scope; [[academy-record-integrity-design-packs-batch-v0.1|eight subsequent record-integrity packs]] remain draft. Candidate checks are unexecuted.
+
+**D-563:** [[academy-record-integrity-design-packs-approval-v1.0|Record-integrity packs]] approved at stated working scope; [[academy-technology-delivery-decision-batch-v0.1|eight subsequent technology/delivery briefs]] remain draft. No package or infrastructure selection or test execution is implied.
