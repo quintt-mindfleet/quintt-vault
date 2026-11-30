@@ -51,7 +51,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 172 grouped matches, 1 partial group with a draft and 11 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 173 grouped matches, 1 partial group with a draft and 10 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Supporting records, not additional primary dashboards
 
@@ -224,4 +224,8 @@ tags: [academy, pmo, primary-view, living]
 
 **Eight-group comparison:** [[academy-level3-eight-organisation-authority-rechecks-v0.1|organisation authority]] compares one unverified group and rechecks seven prior grouped matches; it does not establish implemented controls.
 
-**Next draft:** [[academy-organisation-administration-role-handoffs-batch-v0.1|organisation administration role handoffs]] proposes twelve conditions.
+**D-519 approved:** [[academy-organisation-administration-role-handoffs-batch-v1.0|organisation administration role handoffs]], integrated into [[academy-organisation-programme-entitlement-detailed-specification-v1.6|Organisation v1.6]].
+
+**Eight-group comparison:** [[academy-level3-eight-governance-and-operating-handoff-comparisons-v0.1|governance and operating handoffs]] extends selected comparisons of eight open groups; one partial draft and seven remain incomplete.
+
+**Next draft:** [[academy-platform-governance-role-action-handoffs-batch-v0.1|platform governance role and action handoffs]] proposes twelve conditions.

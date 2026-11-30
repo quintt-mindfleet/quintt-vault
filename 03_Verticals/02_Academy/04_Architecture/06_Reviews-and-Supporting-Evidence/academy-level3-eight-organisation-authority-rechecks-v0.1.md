@@ -32,3 +32,5 @@ Compared one unverified action-matrix group and rechecked seven previously cover
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared organisation action boundaries and rechecked seven related grouped requirements; one new partial draft, seven prior grouped matches retained. |
+
+**Subsequent decision:** D-519 approved L3AE and integrated it into [[academy-organisation-programme-entitlement-detailed-specification-v1.6|Organisation v1.6]]. AUT-10 above records its earlier D state; consult the [[academy-level3-grouped-coverage-inventory-v0.1|current queue]]. Recovery, closure, enforcement and tests remain open.

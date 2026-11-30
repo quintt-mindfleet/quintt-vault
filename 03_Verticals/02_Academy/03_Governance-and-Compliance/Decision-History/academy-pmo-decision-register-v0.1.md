@@ -536,6 +536,7 @@ tags: [academy, pmo, decisions, living]
 | D-516 | Decision | Founder approved twelve persona classification and task authority conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Persona Workforce successor; preserve earlier versions. Continue parallel 5–8 group comparisons; data access, testing, implementation and release remain separately governed. |
 | D-517 | Decision | Founder approved twelve learner reporting field and role handoff conditions and directed the next batch. | Integrate exact conditions and candidate checks into controlled Organisation and Assessment successors; preserve predecessors. Continue parallel comparisons; reporting access, legal decisions, testing, implementation and release remain separately governed. |
 | D-518 | Decision | Founder approved twelve teaching, assessment and certificate role handoff conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Assessment successor; preserve predecessor. Continue parallel grouped comparisons; role access, testing, implementation and release remain separately governed. |
+| D-519 | Decision | Founder approved twelve organisation administration role handoff conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Organisation successor; preserve predecessor. Continue parallel grouped comparisons; access, testing, implementation and release remain separately governed. |
 
 ## Changelog
 
@@ -636,3 +637,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of persona classification and task authority batch (D-516). |
 | v0.1 | 2026-11-23 | Recorded approval of learner reporting field and role handoffs (D-517). |
 | v0.1 | 2026-11-23 | Recorded approval of teaching, assessment and certificate role handoffs (D-518). |
+| v0.1 | 2026-11-23 | Recorded approval of organisation administration role handoffs (D-519). |
