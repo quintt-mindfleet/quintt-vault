@@ -543,6 +543,7 @@ tags: [academy, pmo, decisions, living]
 | D-523 | Decision | Founder approved the six-group and system-handoff review findings, including the identified routine-persona-review source discrepancy. | Preserve the review as approved evidence and its six unverified dispositions; do not infer approval of a locked-source amendment, policy change, test, implementation or release. Prepare a narrowly scoped Corpus wording proposal for separate review. |
 | D-524 | Decision | Founder approved the exact proposed Corpus routine persona review wording and requested a status assessment against the agreed Level 3 scope. | Create a controlled Corpus v1.2 with the single sentence replacement; preserve v1.1 and other protections. Report scope-area evidence and outstanding verification without asserting policy decisions, executed tests, implementation or release. |
 | D-525 | Decision | Founder approved the presented programme capability-to-formal-evidence comparison and asked whether Level 3 is complete. | Preserve the comparison as an approved review aid; retain its stated limits, remaining unverified groups and separate decisions. Approval does not change programme standards, approve source amendments, establish completed tests or authorise implementation or release. |
+| D-526 | Decision | Founder approved the proposed FDE initial written formal standard and both exact authorisation handoff clarifications in the minimal Level 3 closure pack. | Adopt FDE §1 decision principle and §3 FC1–FC8 indicators through controlled successors and learner-facing reference; integrate L3I-17 and L3J-26 clarifications exactly into Organisation. Preserve previous versions and all separate operational, calibration, privacy, assistance, testing and release gates. |
 
 ## Changelog
 
@@ -650,3 +651,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded Founder approval of six-group review findings (D-523); no source amendment or release follows. |
 | v0.1 | 2026-11-23 | Recorded approval of the scoped Corpus routine review correction and requested Level 3 scope status (D-524). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the programme capability-to-formal-evidence comparison (D-525); remaining Level 3 and release work stays open. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the initial FDE formal standard and two authorisation handoffs (D-526). |
