@@ -519,6 +519,7 @@ tags: [academy, pmo, decisions, living]
 | D-499 | Decision | Founder approved the twelve-action learner information and teaching role matrix draft and directed the next batch. | Integrate its exact source-derived rows and candidate checks into a controlled Identity successor; preserve earlier versions. Full downstream comparison, unresolved policy, testing, development and release remain separate. |
 | D-500 | Decision | Founder approved the twelve-action assessment and entitlement role matrix draft and directed the next batch. | Integrate exact source-derived rows and candidate checks into a controlled Identity successor; preserve earlier versions. Full downstream comparison, unresolved policy, testing, development and release remain separate. |
 | D-501 | Decision | Founder approved the four-action entitlement override and suspension role matrix draft and directed the next batch. | Integrate the exact source-derived rows and candidate checks into a controlled Identity successor; preserve earlier versions. Source transcription is not downstream enforcement verification; policy, testing, development and release remain separate. |
+| D-502 | Decision | Founder approved the ten-condition persona identity and legacy vision draft and directed the next batch. | Integrate its exact conditions and candidate checks into a controlled Persona Workforce successor; preserve predecessors and legacy source statuses. No staff, access, implementation, testing or release is authorised. |
 
 ## Changelog
 
@@ -602,3 +603,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of learner information and teaching role batch (D-499). |
 | v0.1 | 2026-11-23 | Recorded approval of assessment and entitlement role batch (D-500). |
 | v0.1 | 2026-11-23 | Recorded approval of final entitlement role actions (D-501). |
+| v0.1 | 2026-11-23 | Recorded approval of persona identity and legacy vision batch (D-502). |

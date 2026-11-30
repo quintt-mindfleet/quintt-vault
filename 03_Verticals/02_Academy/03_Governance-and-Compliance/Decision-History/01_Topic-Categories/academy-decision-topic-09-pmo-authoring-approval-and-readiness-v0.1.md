@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 339; indexed master decisions D-001–501. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 340; indexed master decisions D-001–502. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -399,6 +399,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-499** — Founder approved the twelve-action learner information and teaching role matrix draft and directed the next batch.
 - **D-500** — Founder approved the twelve-action assessment and entitlement role matrix draft and directed the next batch.
 - **D-501** — Founder approved the four-action entitlement override and suspension role matrix draft and directed the next batch.
+- **D-502** — Founder approved the ten-condition persona identity and legacy vision draft and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

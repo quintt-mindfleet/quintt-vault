@@ -51,7 +51,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 103 grouped matches, 2 partial groups with drafts and 79 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 114 grouped matches, 1 partial group with a draft and 69 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Supporting records, not additional primary dashboards
 
@@ -180,4 +180,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-501 approved:** [[academy-entitlement-override-suspension-role-matrix-amendment-batch-v1.0|final entitlement role actions]], integrated into [[academy-identity-account-access-detailed-specification-v2.4|Identity v2.4]]. All 59 source actions have been transcribed; downstream conditions and enforcement remain unverified.
 
-**Next draft:** [[academy-persona-identity-and-legacy-vision-boundary-amendment-batch-v0.1|persona identity and legacy vision]] contains ten conditions; PER-01/07 remain partial pending review. Ten other persona groups match at named scope only.
+**D-502 approved:** [[academy-persona-identity-and-legacy-vision-boundary-amendment-batch-v1.0|persona identity and legacy vision]], integrated into [[academy-persona-workforce-coordination-detailed-specification-v1.2|Persona Workforce v1.2]]. Nine additional persona groups match at named scope; three remain partial.
+
+**Next draft:** [[academy-tutor-teaching-style-boundaries-batch-1-v0.1|Tutor teaching style boundaries, batch 1]] covers ten of 16 styles; the remainder and full grouped comparison remain open.
