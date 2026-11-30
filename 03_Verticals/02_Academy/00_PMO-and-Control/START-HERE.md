@@ -28,6 +28,9 @@ A development execution register will be prepared later from sufficiently comple
 
 **Level 2 architecture (D-490):** Founder approved nine further clarifications at stated scope; [[academy-level2-completion-inventory-v0.1|eighty-one source-derived component documents]] are approved in total. All 184 working groups have preliminary Level 2 matches; full atomic and downstream reconciliation remains open.
 
+
+**Level 3 direction (D-491):** See the [[academy-level3-scope-and-inventory-plan-v0.1|agreed scope]], [[academy-level3-grouped-coverage-inventory-v0.1|coverage queue]] and [[academy-level3-existing-document-inventory-v0.1|existing document inventory]]. Group-by-group verification remains in progress; review destination and development authority remain separate.
+
 ## Changelog
 
 | Version | Date | Change |

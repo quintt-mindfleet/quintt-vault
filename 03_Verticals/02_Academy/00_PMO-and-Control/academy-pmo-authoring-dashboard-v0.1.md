@@ -20,6 +20,9 @@ tags: [academy, pmo, primary-view, living]
 **Level 2 clarification approval (D-490):** Founder approved nine source-derived architecture clarifications at stated scope. See [[academy-level2-remaining-nineteen-group-disposition-v0.1|grouped disposition]] and the [[academy-l2-authorisation-exact-source-matrix-boundary-v1.0|explicit Authorisation boundary]]. All six Authorisation groups have source-to-approved-Level-2 matches in the explicit action matrix; complete downstream semantic reconciliation, implementation, testing and release remain separate.
 
 
+
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] begins with six grouped matches and 178 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+
 ## The three PMO views
 
 | Your question | Open |
@@ -152,3 +155,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Linked five unapproved Level 2 clarification drafts and disposition of remaining grouped concerns. |
 | v0.1 | 2026-11-23 | Linked four further unapproved clarification drafts and the updated nineteen-group disposition. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of nine Level 2 clarifications (D-490); remaining semantic checks are open. |
+| v0.1 | 2026-11-23 | Linked agreed Level 3 scope, existing-document inventory and initial coverage review (D-491). |
