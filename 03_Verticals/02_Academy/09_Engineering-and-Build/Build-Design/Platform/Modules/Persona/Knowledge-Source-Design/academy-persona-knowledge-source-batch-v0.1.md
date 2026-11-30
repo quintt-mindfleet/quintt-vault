@@ -6,7 +6,7 @@ status: draft
 
 # Persona knowledge source design — eight source families
 
-Following [[academy-experience-requirements-batch-approval-v1.0|D-569]], these eight drafts extend full-scope retrieval design beyond curriculum. They identify possible sources, permitted-purpose questions, provenance, independent permission checks and unexecuted negative examples. They do **not** approve admission or assert every source will be embedded, used by every persona, or exposed to any model.
+Following [[academy-experience-requirements-batch-approval-v1.0|D-569]], these eight designs, approved at working scope under [[academy-persona-knowledge-source-batch-approval-v1.0|D-570]], extend full-scope retrieval design beyond curriculum. They identify possible sources, permitted-purpose questions, provenance, independent permission checks and unexecuted negative examples. They do **not** approve admission or assert every source will be embedded, used by every persona, or exposed to any model.
 
 | Source family | Design draft |
 |---|---|
