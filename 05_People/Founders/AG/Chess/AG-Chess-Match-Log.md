@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.11
-canon_version: v1.11
+version: v1.12
+canon_version: v1.12
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.11)
+## 1. THE AGREED PROTOCOL (as of v1.12)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -92,22 +92,22 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 46
-**Current position FEN:** `8/pp4k1/2p3p1/1n6/1Kb2p1Q/8/P7/3r4 w - - 0 46`
+**Status:** awaiting White (AG) — move 47
+**Current position FEN:** `8/pp4k1/2p3p1/1n6/1K3Q2/8/b7/3r4 w - - 0 47`
 
 ```
-8  . . . . . . . .     (empty — the d8 rook has taken on d1)
+8  . . . . . . . .     (empty)
 7  p p . . . . k .     g7 Black king; a7 + b7 soldiers
 6  . . p . . . p .     c6 + g6 Black soldiers
 5  . n . . . . . .     b5 Black horse
-4  . K b . . p . Q     b4 White king, c4 Black bishop, f4 Black soldier, h4 White queen
+4  . K . . . Q . .     b4 White king, f4 White queen
 3  . . . . . . . .     (empty)
-2  P . . . . . . .     a2 White soldier
+2  b . . . . . . .     a2 Black bishop (just took White's last soldier)
 1  . . . r . . . .     d1 Black rook (won)
    a b c d e f g h
 ```
 
-**Material: White 1050 / Black 1650 — Black ahead by 600 (a whole rook). White's only captures are `Kxc4` and `Qxf4`.**
+**Material: White 950 / Black 1550 — Black ahead by 600, and White has *no soldiers left at all*. White has no capture available and no mate-in-one; the a2 bishop is attacked by nothing and cannot be approached (it covers b3, so the king cannot come near).**
 
 **Black's opening reasoning (kept here, not in chat):** against `1.e3` the centre is free, so `...d5` claims it for nothing and stops White from building `d4+e4` unopposed. Every Black piece stays on a natural square.
 
@@ -160,11 +160,13 @@ The agent translates these into standard chess notation internally, because that
 | 43 | K B3–A3 | S E5×F4 |
 | 44 | Q H1–H4 | H D6–B5 + |
 | 45 | K A3–B4 | R D8×D1 |
+| 46 | Q H4×F4 | B C4×A2 |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
 **Move-by-move reasoning (agent):**
 
+- **46…Bxa2** (move 46, after `46.Qxf4`). The queen recaptured the f4 soldier, which also put the **c4 bishop under a second attacker** — it was already attacked by the b4 king and **defended by nothing** (`attackers(BLACK,'c4') == []`), so it was lost whatever I did. The question was purely where to sell it, and `...Bxa2` is the best square: it takes White's **last soldier** (a2), and it lands somewhere White can never touch it — after the move `attackers(WHITE,'a2') == []`, White has **zero captures on the board**, and the a2 bishop **covers b3**, so the king cannot step in to attack it either. Material: White **950** (bare queen) / Black **1550** (rook + bishop + horse + four soldiers) — **+600**, with the entire queenside pawn mass intact. Audit: White has **no mate-in-one** and no capture; every White check is refuted — `Qf8+ Kxf8`, `Qf7+ Kxf7`/`...Bxf7`, `Qc7+ Nxc7`, `Qh6+ Kxh6`, `Qf6+ Kxf6`, `Qd4+ Nxd4`/`...Rxd4+`, and `Qe5+` wins nothing. Searches: the two independent evaluators agree — the corrected-sign search gives `...Bxa2` **+600** at depths 3, 4 and 5, with every bishop-retreat alternative (`...Be6`, `...Bd5`, `...Bd3`, `...Bf7`, `...Bg8`, `...Bf1`) and every rook/horse move at **+500**; same ordering from the positional-evaluator search. Grabbing the soldier costs nothing and is strictly better than saving the bishop.
 - **45…Rxd1** (move 45, after `45.Kb4`). The king stepped to b4, which *does* now attack the b5 horse — but the horse is **defended twice** (`attackers(BLACK,'b5') == ['c4','c6']`) against one attacker, so it is not losable, and taking it costs White the king's safety for nothing. The check has done its job: the **d-file is completely clear** (d2–d7 empty, my horse having vacated d6), and the d1 rook is **undefended** (`attackers(WHITE,'d1') == []`), so **`...Rxd1` wins a whole rook** — White 1550 → **1050**, Black 1650: **Black ahead by 600**. Audit: the move gives no check, White has **no mate-in-one**, and White's complete capture list is just two moves: `Kxc4` — the b4 king now attacks the c4 bishop, which is **undefended** (`attackers(BLACK,'c4') == []`), so White can claw that bishop back — and `Qxf4`, taking the soldier. Both were computed: after `Kxc4` Black is still **+265** (1050 / 1315) and after `Qxf4` Black is **+500** (1050 / 1550). No White check wins anything (`Qh8+`/`Qh7+`/`Qh6+` are met by the king, `Qf6+` by `...Kxf6`, `Qe7+` by `...Kh8`). Scripted 3- and 4-ply searches both rank **`...Rxd1` first**, by more than 400 centipawns over every quiet alternative (`...c5+`, `...a5+`, `...Rd6`, `...Rd5`, `...Rd3`).
 - **44…Nb5+** (move 44, after `44.Qh4`). The queen comes to h4 and hits two things at once: the **undefended d8 rook** down h4–d8, and the f4 soldier. Note what it does *not* hit: the c4 bishop (`attackers(WHITE,'c4') == []`). The answer is a **check with the horse: `...Nb5+`**. Verified: it is a real check on the a3 king, `b5` is **attacked by nothing of White's** (`attackers(WHITE,'b5') == []`), it is **doubly defended** (c4 bishop and c6 soldier), so `Kxb5` is not legal and there is no capture at all — White has exactly three king moves (`Kb4`, `Ka4`, `Kb2`) and **no mate-in-one**. The point is not the check itself but the tempo: after the king moves, the **d-file is clear** (d2–d5 and d7 empty; only my own d6 horse sat on it and it has just left), so **`...Rxd1` wins a whole rook** — White 1050 / Black 1650, **+600**. Every White follow-up is accounted for: `Kxc4` recovers a bishop (White 1050 / Black 1315, still +265 for Black), and any queen check is a sac (`Qh8+`/`Qh7+`/`Qh6+` met by the king, `Qf6+` met by `...Kxf6`, `Qe7+` met by `...Kh8` — best White case −600). Scripted searches: 3-, 4- and 5-ply with a corrected mate-sign evaluator all put **`...Nb5+` first by a wide margin** (+100 black view at 4- and 5-ply; next best `...Re8` −115, `...Rd7` −185, all rook shuffles −215, `...Bd5` −300). The quieter `...Rd7`, which would also save the rook, only equalises after `Qxf4` (0) and gives up the initiative.
 - **43…exf4** (move 43, after `43.Ka3`). The king walked out of the c4 check to a3 — which attacks nothing of mine, and a3 leaves it further from the centre. Both of Black's pawns now march: the **e5 soldier takes f4** (`...exf4`). Checked: the f4 soldier is **defended by nothing of White's** (`attackers(WHITE,'f4') == []`), so the capture is free material — **White 1550 / Black 1650, Black ahead for the first time in the game**. Square safety: the new f4 soldier is `attackers(BLACK,'f4') == []` and `attackers(WHITE,'f4') == []` too, so it sits on a square nobody can contest right now and runs for f3/f2 next. Audit: **no White mate-in-one**; White's captures are `Qxc6` (met by `...bxc6`) and `Rxd6` (met by `...Rxd6`, which is a fair rook trade — and the d6 horse is now defended only by that rook, so the trade is the point). White's only checks are the queen sacs `Qh8+`/`Qh7+`/`Qh6+`, all met by the king. I checked the obvious objection that `Qh4` might fork the rook again: after `...exf4 Qh4` Black plays **`...Rd7`**, not a shuffle — the rook leaves the h4–d8 diagonal, and if White then takes on d6 the rook recaptures — **White 1050 / Black 1335, Black +285** — because White has traded a rook for a horse. Engines: 3-ply, 4-ply and 5-ply searches all put **`...exf4` first** (+195 black view at 4- and 5-ply, ahead of `...Bd5` +120, `...Be6`/`...Bd3` +110, `...Nb5+`/`...Rh8` +105); a separate 4-ply verification with an independent evaluator (mate scores signed correctly from Black's side) also ranks `...exf4` first (**+100** black view, ahead of `...Nb5+` at 0 and `...Rh8` at −215).
@@ -380,6 +382,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.12 | 2026-11-29 | Game 3 moves 46 recorded (`46.Qxf4`, `46…Bxa2`). The bishop takes White's last soldier on its way out and lands where it cannot be attacked; material 1550 v 950. Live FEN, diagram and status moved to move 47. |
 | v1.11 | 2026-11-29 | Game 3 moves 45 recorded (`45.Kb4`, `45…Rxd1`). Black wins a whole rook; material 1650 v 1050. Live FEN, diagram and status moved to move 46. |
 | v1.10 | 2026-11-29 | Game 3 moves 44 recorded (`44.Qh4`, `44…Nb5+`). Horse forks the tempo: the d-file opens and `...Rxd1` wins a rook next; live FEN, diagram and status moved to move 45. |
 | v1.9 | 2026-11-29 | Game 3 moves 43 recorded (`43.Ka3`, `43…exf4`). Black takes the lead on material (1650 v 1550) for the first time; live FEN, diagram and status moved to move 44. |
