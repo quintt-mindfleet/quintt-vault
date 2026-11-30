@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 169 grouped matches, 1 partial group with a draft and 14 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 170 grouped matches, 1 partial group with a draft and 13 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -203,4 +203,8 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Eight-group comparison:** [[academy-level3-eight-operating-persona-and-programme-comparisons-v0.1|three grouped matches, one draft and four still partial/unverified]]. Remaining programme ownership and system-wide reconciliation are not inferred as complete.
 
-**Next draft:** [[academy-persona-classification-and-task-authority-batch-v0.1|persona classification and task authority]] proposes twelve conditions. One persona group remains partial pending review.
+**D-516 approved:** [[academy-persona-classification-and-task-authority-batch-v1.0|persona classification and task authority]], integrated into [[academy-persona-workforce-coordination-detailed-specification-v1.4|Persona Workforce v1.4]].
+
+**Eight-group comparison:** [[academy-level3-eight-authorisation-and-corpus-downstream-comparisons-v0.1|selected source-action versus downstream comparison]] reviewed six authorisation matrix groups and two cross-boundary groups; one has a draft, seven remain incomplete. This is not complete verification of every role cell or consumer.
+
+**Next draft:** [[academy-learner-reporting-field-and-role-handoffs-batch-v0.1|learner reporting field and role handoffs]] proposes twelve conditions.
