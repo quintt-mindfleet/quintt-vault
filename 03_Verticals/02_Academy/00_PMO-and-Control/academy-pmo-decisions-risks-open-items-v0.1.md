@@ -17,12 +17,12 @@ tags: [academy, pmo, primary-view, living]
 **Purpose:** concise current issues and decisions that affect Academy authoring. This is a manually maintained summary, not a second decision ledger or a legal/security review. Founder makes decisions; authorised vault operator updates the view and links evidence. No technical or operational owner is appointed here.
 
 
-**Initial Level 2 clarification drafts (awaiting Founder review):** [[academy-l2-learner-in-lesson-prompt-preference-v0.1|In-lesson prompt preferences]]; [[academy-l2-assessment-review-window-and-delay-v0.1|Assessment review window and delay]]; [[academy-l2-real-case-verification-and-approval-v0.1|Real-case verification]]; [[academy-l2-fde-unit-and-programme-structure-clarification-v0.1|FDE unit structure]]; [[academy-l2-lesson-learning-and-release-gate-clarification-v0.1|Lesson design and release gates]]. The [[academy-level2-remaining-nineteen-group-disposition-v0.1|nineteen-group disposition]] records four preliminary approved matches, nine group concerns with targeted draft clarifications, and six partial/source-dependent Authorisation concerns. None is an implementation or release approval. Additional drafts: [[academy-l2-authorisation-exact-source-matrix-boundary-v0.1|explicit Authorisation action matrix]], [[academy-l2-corpus-model-weight-authority-boundary-v0.1|model-weight authority]], [[academy-l2-persona-vision-and-legacy-source-boundary-v0.1|persona vision and legacy]], and [[academy-l2-illustrative-ag-and-fde-example-boundary-v0.1|illustrative examples]]. All nine await review; the matrix draft does not prove downstream equivalence.
+**Level 2 clarification approval (D-490):** Founder approved nine source-derived architecture clarifications at stated scope. See [[academy-level2-remaining-nineteen-group-disposition-v0.1|grouped disposition]] and the [[academy-l2-authorisation-exact-source-matrix-boundary-v1.0|explicit Authorisation boundary]]. All six Authorisation groups have source-to-approved-Level-2 matches in the explicit action matrix; complete downstream semantic reconciliation, implementation, testing and release remain separate.
 
 
 ## Where decisions live
 
-[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-489; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
+[[academy-pmo-master-index-v0.1|Existing PMO master index]] remains the authoritative D-series ledger through D-490; [[academy-pmo-decision-register-v0.1|decision register]] is its mirror. [[academy-decision-topic-map-v0.1|Topic map]] is keyword-assisted navigation, not an independent authority. Do not move ledger authority or duplicate rows without a separately controlled transition.
 
 ## Current open items
 
@@ -133,3 +133,4 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Linked the nine-foundation working coverage baseline; all remaining semantic reconciliation and counts remain open. |
 | v0.1 | 2026-11-23 | Linked five unapproved Level 2 clarification drafts and disposition of remaining grouped concerns. |
 | v0.1 | 2026-11-23 | Linked four further unapproved clarification drafts and the updated nineteen-group disposition. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of nine Level 2 clarifications (D-490); remaining semantic checks are open. |

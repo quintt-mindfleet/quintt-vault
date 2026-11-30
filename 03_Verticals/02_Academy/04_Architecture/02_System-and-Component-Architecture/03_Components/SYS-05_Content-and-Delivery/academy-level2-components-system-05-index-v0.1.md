@@ -48,6 +48,13 @@ tags: [academy, architecture, navigation, level-2, draft]
 
 **Approved Level 2 handoff (D-488):** [[academy-l2-onboarding-context-and-recommendation-correction-v1.0|Onboarding correction and recommendations]].
 
+**Level 2 clarifications approved (D-490):**
+
+- [[academy-l2-real-case-verification-and-approval-v1.0|Real-case verification and approval]] — approved at stated scope; candidate checks remain unexecuted.
+- [[academy-l2-fde-unit-and-programme-structure-clarification-v1.0|FDE units and programme structure clarification]] — approved at stated scope; candidate checks remain unexecuted.
+- [[academy-l2-lesson-learning-and-release-gate-clarification-v1.0|Lesson learning design and release gate clarification]] — approved at stated scope; candidate checks remain unexecuted.
+- [[academy-l2-illustrative-ag-and-fde-example-boundary-v1.0|Illustrative AG and FDE example boundary]] — approved at stated scope; candidate checks remain unexecuted.
+
 ## Foundational source groupings
 
 | Component | Foundation and section | Draft source trace |
@@ -108,3 +115,4 @@ Absence of a row does not establish that the component is unnecessary or has no 
 | v0.1 | 2026-11-23 | Linked programme-specific Level 2 drafts for review. |
 | v0.1 | 2026-11-23 | Linked programme-specific Level 2 handoff drafts for review. |
 | v0.1 | 2026-11-23 | Linked source-derived Level 2 handoff draft for review. |
+| v0.1 | 2026-11-23 | Linked approved source-derived Level 2 clarifications (D-490). |

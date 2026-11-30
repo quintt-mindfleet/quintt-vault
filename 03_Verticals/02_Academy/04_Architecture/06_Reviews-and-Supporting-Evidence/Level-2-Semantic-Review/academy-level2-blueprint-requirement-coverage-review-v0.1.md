@@ -19,12 +19,12 @@ Working grouped comparison against [[academy-lesson-experience-and-content-bluep
 
 | ID | Source | Requirement grouping | Level 2 evidence | Status |
 |---|---|---|---|---|
-| BLU-01 | §2 | Purposeful learning cycles, suitable examples/practice and inclusive alternatives serve capability, not animation or arbitrary screens. | [[academy-l2-ordered-lesson-content-boundaries-v1.0|Level 2 boundary]] | U |
+| BLU-01 | §2 | Purposeful learning cycles, suitable examples/practice and inclusive alternatives serve capability, not animation or arbitrary screens. | [[academy-l2-lesson-learning-and-release-gate-clarification-v1.0|approved Level 2 clarification]] | A |
 | BLU-02 | §2–3 | Programme determines required order, capability relationships and progression; content progress is not mastery and no time locks or automatic failure are implied. | [[academy-l2-lesson-delivery-and-content-lineage-v1.0|Level 2 boundary]] | A |
 | BLU-03 | §3 | FDE units and programme-specific structures remain authoritative; capabilities, project work and assessments may span lessons or modules. | [[academy-l2-lesson-delivery-and-content-lineage-v1.0|Level 2 boundary]] | A |
 | BLU-04 | §4–5 | Common learning phases and candidate step vocabulary are design aids, not a mandatory screen sequence or commitment to build every candidate type. | [[academy-l2-ordered-lesson-content-boundaries-v1.0|approved Level 2 evidence]] | A |
 | BLU-05 | §6 | Tutor personalises within an approved step; optional practice is not an undisclosed prerequisite, and tutor cannot change sequence or assessment. | [[academy-l2-ordered-lesson-content-boundaries-v1.0|approved Level 2 evidence]] | A |
-| BLU-06 | §7–8 | AG worked example is illustrative and fictional; FDE labs remain governed by approved programme and safe project boundaries. | [[academy-l2-fde-local-project-practice-safety-boundary-v1.0|Level 2 boundary]] | U |
+| BLU-06 | §7–8 | AG worked example is illustrative and fictional; FDE labs remain governed by approved programme and safe project boundaries. | [[academy-l2-illustrative-ag-and-fde-example-boundary-v1.0|approved Level 2 clarification]] | A |
 | BLU-07 | §9 | Candidate authoring contract, identifiers and fields remain proposals and do not establish a database schema or fixed format. | [[academy-l2-ordered-lesson-content-boundaries-v1.0|approved Level 2 evidence]] | A |
 | BLU-08 | §10 | English source, script, translation and prepared audio lineage is controlled; prepared audio is not live voice. | [[academy-l2-programme-content-change-and-localisation-v1.0|Level 2 boundary]] | A |
 | BLU-09 | §10 | Team QC and Founder upload approved audio with source lineage and non-overwriting revisions; provider and rights are not proven. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | A |
@@ -32,7 +32,7 @@ Working grouped comparison against [[academy-lesson-experience-and-content-bluep
 | BLU-11 | §10 | Required versus optional activity and Continue are distinguishable; page, playback and Continue alone do not prove competence. | [[academy-l2-lesson-delivery-and-content-lineage-v1.0|Level 2 boundary]] | A |
 | BLU-12 | §10 | Deliver written lesson and prepared audio together; playback is not mandatory and controls/accessibility need testing. | [[academy-l2-lesson-delivery-and-content-lineage-v1.0|Level 2 boundary]] | A |
 | BLU-13 | §11 | Protect internal vault, keys, private conversations and tenant records; separately authorise review and formal evidence. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|approved Level 2 evidence]]; [[academy-l2-reviewed-learning-session-evidence-v1.0|approved Level 2 evidence]] | A |
-| BLU-14 | §12 | Verify learning, structure, authority, boundaries, lineage and delivery before release; validation alone cannot prove factual accuracy, pedagogy or legal validity. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | U |
+| BLU-14 | §12 | Verify learning, structure, authority, boundaries, lineage and delivery before release; validation alone cannot prove factual accuracy, pedagogy or legal validity. | [[academy-l2-lesson-learning-and-release-gate-clarification-v1.0|approved Level 2 clarification]] | A |
 | BLU-15 | §13–14 | Version transitions, learner continuity, media recovery, non-AI alternatives and later technical contracts remain open; no schema or implementation follows. | [[academy-l2-learning-continuity-and-media-recovery-v1.0]]; [[academy-l2-ordered-lesson-content-boundaries-v1.0]]; [[academy-l2-programme-content-change-and-localisation-v1.0]] | A |
 
 ## Working counts
@@ -40,8 +40,8 @@ Working grouped comparison against [[academy-lesson-experience-and-content-bluep
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 15 |
-| Preliminary approved coverage matches | 12 |
-| Further verification needed | 3 |
+| Preliminary approved coverage matches | 15 |
+| Further verification needed | 0 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -54,3 +54,6 @@ These are a preliminary grouping and match count, not an authoritative inventory
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
 | v0.1 | 2026-11-23 | Updated grouped comparison; detailed limits and other dispositions are recorded in [[academy-level2-remaining-nineteen-group-disposition-v0.1]]. |
+| v0.1 | 2026-11-23 | Linked BLU-01 to its approved Level 2 clarification (D-490); full atomic verification remains open. |
+| v0.1 | 2026-11-23 | Linked BLU-06 to its approved Level 2 clarification (D-490); full atomic verification remains open. |
+| v0.1 | 2026-11-23 | Linked BLU-14 to its approved Level 2 clarification (D-490); full atomic verification remains open. |
