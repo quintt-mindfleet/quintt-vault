@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 178 grouped matches, no partial group with a handoff draft pending, and 6 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 179 grouped matches, no partial group with a handoff draft pending, and 5 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## The three PMO views
 
@@ -247,10 +247,12 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-522 approved:** [[academy-support-and-entitlement-action-handoffs-final-batch-v1.0|support and entitlement action handoffs]], allocated once across [[academy-support-governance-trace-safety-detailed-specification-v2.1|Support v2.1]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.7|Organisation v1.7]].
 
-**Six remaining groups:** [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|D-523 approved six-group and 11-system/26-component selected trace]] documents outstanding programme evidence, cross-system and source reconciliation, including the routine-review source discrepancy. None of those six is declared verified; checks, policy and release remain separately governed. **D-524:** [[academy-corpus-routine-persona-review-controlled-amendment-proposal-v1.0|approved Corpus wording correction]] integrated into [[academy-corpus-and-persona-knowledge-boundary-v1.2|Corpus v1.2]], preserving v1.1; the six U groups remain open.
+**Historical D-523/D-524:** [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|D-523 review]] recorded six U groups at that time; [[academy-corpus-routine-persona-review-controlled-amendment-proposal-v1.0|D-524]] corrected routine-review wording in Corpus v1.2. The subsequent [[academy-level3-corpus-persona-closure-comparison-v0.1|item-by-item comparison]] closes COR-18 at grouped documentation scope only; five groups remain U. Actual decisions, conflict work and release gates remain open.
 
 **Scope overview:** [[academy-level3-scope-status-report-v0.1|twelve-area Level 3 status report]] distinguishes approved and draft material, remaining source verification, decisions and unexecuted checks.
 
 **Further six-group work:** [[academy-level3-six-group-detailed-source-verification-v0.1|detailed source verification]] compares 25 AG companion prompts, five FDE project activities and 17 selected capability/formal-source leads and re-examines the other four groups. None of the six is yet fully verified; no tests or release are claimed.
 
-**Closure in progress:** [[academy-six-group-closure-and-level4-access-workpack-v0.1|six-group closure and Level 4 access workpack]] starts the three workstreams, selected access/isolation cases and decision dependencies. All six groups remain U; no controls or tests are claimed operational.
+**Closure in progress:** [[academy-six-group-closure-and-level4-access-workpack-v0.1|six-group closure and Level 4 access workpack]] starts the three workstreams, selected access/isolation cases and decision dependencies. At the time all six remained U; subsequent COR-18 grouped coverage is closed by the item-by-item comparison. No controls or tests are claimed operational.
+
+**Programme comparison:** [[academy-programme-capability-formal-evidence-comparison-v0.1|17-capability formal-evidence comparison]] and [[academy-programme-actual-lesson-practice-inventory-v0.1|61 actual lesson-practice source inventory]] are now available. LEA-07 and ASS-01 remain U pending semantic review and resolution of any final-standard gaps.
