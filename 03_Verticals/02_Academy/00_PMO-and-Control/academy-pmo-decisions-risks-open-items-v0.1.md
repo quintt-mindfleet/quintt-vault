@@ -234,3 +234,5 @@ When an item changes, record the decision in the existing authoritative master a
 **Scope overview:** [[academy-level3-scope-status-report-v0.1|twelve-area Level 3 status report]] distinguishes approved and draft material, remaining source verification, decisions and unexecuted checks.
 
 **Further six-group work:** [[academy-level3-six-group-detailed-source-verification-v0.1|detailed source verification]] compares 25 AG companion prompts, five FDE project activities and 17 selected capability/formal-source leads and re-examines the other four groups. None of the six is yet fully verified; no tests or release are claimed.
+
+**D-525:** Founder approved the [[academy-programme-capability-formal-evidence-comparison-v1.0|programme capability-to-formal-evidence comparison]] as a review aid; its predecessor and stated limitations remain. The queue remains 179 C / 5 U; no new assessment standard or release is approved.
