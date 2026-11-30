@@ -34,3 +34,5 @@ Detailed sources: [[academy-identity-account-access-detailed-specification-v2.7|
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared eight open programme/authority groups; two have a partial shared draft and six remain incomplete. |
+
+**Subsequent decision:** D-521 approved L3AG and integrated it into [[academy-content-learning-delivery-detailed-specification-v2.1|Content v2.1]]. LEA-01 and OP-10 above record their earlier D state; consult the [[academy-level3-grouped-coverage-inventory-v0.1|current queue]]. Actual rights and programme mapping remain open.

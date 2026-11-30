@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 174 grouped matches, 2 partial groups with a draft and 8 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 176 grouped matches, 2 partial groups with a draft and 6 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -223,4 +223,8 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Eight-group comparison:** [[academy-level3-eight-programme-and-authority-source-comparisons-v0.1|programme and authority sources]] compares eight open groups; two share a partial draft and six remain incomplete.
 
-**Next draft:** [[academy-programme-purpose-ownership-and-change-handoffs-batch-v0.1|programme purpose, ownership and change handoffs]] proposes twelve conditions.
+**D-521 approved:** [[academy-programme-purpose-ownership-and-change-handoffs-batch-v1.0|programme purpose, ownership and change handoffs]], integrated into [[academy-content-learning-delivery-detailed-specification-v2.1|Content v2.1]].
+
+**Remaining eight-group review:** [[academy-level3-remaining-eight-group-completion-review-v0.1|completion-status comparison]] records two partial draft groups and six still unverified. Further programme-level mapping, cross-system and source-conflict reconciliation and separately governed policy/release work remain open.
+
+**Final proposed batch:** [[academy-support-and-entitlement-action-handoffs-final-batch-v0.1|support and entitlement action handoffs]] proposes twelve conditions. It is not approved and does not close the six remaining groups.
