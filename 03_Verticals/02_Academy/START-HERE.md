@@ -110,9 +110,9 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 389 |
+| `04_Architecture` | 391 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 218 |
+| `06_Specifications` | 219 |
 | `07_Data-Model` | 13 |
 | `08_Contracts` | 15 |
 | `09_Engineering-and-Build` | 24 |
@@ -178,4 +178,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-548 status:** [[academy-level4-extraction-closeout-proposal-v1.0|First-pass Level 4 consolidation and extraction is complete at stated scope]]. Detailed design, genuine open decisions, communications drafts, expert review, PMO planning and separately authorised development, tests and release remain. Do not call the entire Level 4 design implementation-ready.
 
-**D-549/D-550:** [[academy-founder-clock-credit-and-exception-decisions-v1.0|Founder clock, credit and exception decisions]] and [[academy-founder-solo-stage-review-timing-decision-v1.0|solo-stage review timing]] are current controlled authority over conflicting historical text. [[academy-four-programme-credit-weight-proposals-v0.1|Four programme weight proposals]] and [[academy-communications-business-event-review-bulk-v0.1|business-event communication batch]] are drafts for review, not approved weights or templates.
+**D-549/D-550:** [[academy-founder-clock-credit-and-exception-decisions-v1.0|Founder clock, credit and exception decisions]] and [[academy-founder-solo-stage-review-timing-decision-v1.0|solo-stage review timing]] are current controlled authority over conflicting historical text. [[academy-four-programme-credit-weight-proposals-v1.0|Four programme weight proposals]] and [[academy-communications-business-event-review-bulk-v1.0|business-event communication batch]] are approved at D-551 stated scope, not approval of templates or FQP credit eligibility.
+
+**D-551:** [[academy-four-programme-credit-weight-proposals-v1.0|Four programme weight tables]] (including AG M08) and [[academy-communications-business-event-review-bulk-v1.0|49 business-event requirements]] are approved at stated scope. Actual programme-version mapping, FQP credit eligibility, message templates, providers and release gates remain separate.
