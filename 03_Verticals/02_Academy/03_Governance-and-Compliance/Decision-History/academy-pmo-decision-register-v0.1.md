@@ -529,6 +529,7 @@ tags: [academy, pmo, decisions, living]
 | D-509 | Decision | Founder approved twelve persona change evaluation and review conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Persona Workforce successor; preserve earlier versions. Persona changes, permissions, operational testing, implementation and release remain separately governed. |
 | D-510 | Decision | Founder approved twelve programme capability map and learner destination conditions and directed the next batch. | Integrate the exact conditions and candidate checks into controlled Content and Assessment successors; preserve earlier versions. Actual programme maps, operational testing, implementation and release remain separately governed. |
 | D-511 | Decision | Founder approved the selected AG capability-to-practice trace and three safeguards as a review aid and directed the next batch. | Preserve exact rows and checks in a controlled approved record without amending the locked AG map or assessment. Clause-level mapping, testing, implementation and release remain separately governed. |
+| D-512 | Decision | Founder approved the selected FDE capability-to-practice trace and four safeguards as a review aid and directed the next batch. | Preserve exact rows and checks in a controlled approved record without amending the locked FDE map or assessment. Clause-level mapping, testing, implementation and release remain separately governed. |
 
 ## Changelog
 
@@ -622,3 +623,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of persona change evaluation and review batch (D-509). |
 | v0.1 | 2026-11-23 | Recorded approval of capability mapping and learner destination batch (D-510). |
 | v0.1 | 2026-11-23 | Recorded approval of the AG capability source trace review aid (D-511). |
+| v0.1 | 2026-11-23 | Recorded approval of the FDE capability source trace review aid (D-512). |

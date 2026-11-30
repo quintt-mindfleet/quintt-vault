@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 157 grouped matches, 2 partial groups with drafts and 25 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 158 grouped matches, 1 partial group with a draft and 25 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -191,4 +191,6 @@ When an item changes, record the decision in the existing authoritative master a
 
 **D-511 approved:** [[academy-ag-capability-to-practice-source-trace-batch-v1.0|AG capability-to-practice source trace]] is an approved selected review aid, not a replacement map or assessment standard. Actual activity-level mapping remains unverified.
 
-**Next draft:** [[academy-fde-capability-to-practice-source-trace-batch-v0.1|FDE capability-to-practice source trace]] presents eight candidate traces and four safeguards. Both [[academy-ag-fde-capability-map-selected-source-comparison-v0.1|AG and FDE capability maps already exist]]; comprehensive activity and formal-evidence mapping remains unverified. Two groups remain partial; two further persona/protected-review groups match at named scope.
+**D-512 approved:** [[academy-fde-capability-to-practice-source-trace-batch-v1.0|FDE capability-to-practice source trace]] is a selected review aid, not a replacement map or standard. The two programme mapping groups return to unverified, not covered: actual activity-level and formal-evidence mapping for both programmes remains unchecked.
+
+**Next draft:** [[academy-progress-correction-and-removal-credit-boundary-batch-v0.1|progress correction and removal credit]] proposes twelve conditions. One authorisation group remains partial pending review; one assessment group matches at named scope.
