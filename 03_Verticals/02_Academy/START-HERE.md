@@ -110,11 +110,11 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 394 |
+| `04_Architecture` | 397 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 221 |
-| `07_Data-Model` | 14 |
-| `08_Contracts` | 16 |
+| `06_Specifications` | 223 |
+| `07_Data-Model` | 15 |
+| `08_Contracts` | 17 |
 | `09_Engineering-and-Build` | 24 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
@@ -178,8 +178,10 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-548 status:** [[academy-level4-extraction-closeout-proposal-v1.0|First-pass Level 4 consolidation and extraction is complete at stated scope]]. Detailed design, genuine open decisions, communications drafts, expert review, PMO planning and separately authorised development, tests and release remain. Do not call the entire Level 4 design implementation-ready.
 
-**D-549/D-550:** [[academy-founder-clock-credit-and-exception-decisions-v1.0|Founder clock, credit and exception decisions]] and [[academy-founder-solo-stage-review-timing-decision-v1.0|solo-stage review timing]] are current controlled authority over conflicting historical text. [[academy-four-programme-credit-weight-proposals-v1.1|Four programme weight proposals]] and [[academy-communications-business-event-review-bulk-v1.0|business-event communication batch]] are approved at D-551 stated scope, not approval of templates or a particular FQP commercial offer.
+**D-549/D-550:** [[academy-founder-clock-credit-and-exception-decisions-v1.0|Founder clock, credit and exception decisions]] and [[academy-founder-solo-stage-review-timing-decision-v1.0|solo-stage review timing]] are current controlled authority over conflicting historical text. [[academy-four-programme-credit-weight-proposals-v1.2|Four programme weight proposals]] and [[academy-communications-business-event-review-bulk-v1.0|business-event communication batch]] are approved at D-551 stated scope, not approval of templates or a particular FQP commercial offer.
 
-**D-551:** [[academy-four-programme-credit-weight-proposals-v1.1|Four programme weight tables]] (including AG M08) and [[academy-communications-business-event-review-bulk-v1.0|49 business-event requirements]] are approved at stated scope. Actual programme-version mapping, particular FQP offer and validity/start, message templates, providers and release gates remain separate.
+**D-551:** [[academy-four-programme-credit-weight-proposals-v1.2|Four programme weight tables]] (including AG M08) and [[academy-communications-business-event-review-bulk-v1.0|49 business-event requirements]] are approved at stated scope. Actual programme-version mapping, particular FQP offer and start evidence, message templates, providers and release gates remain separate.
 
-**D-552:** [[academy-fqp-and-half-credit-expiry-controlled-amendment-v1.0|FQP and individual half-credit rules]] apply the removal bands to eligible paid sponsored AG FQP/FDE FQP. Same-programme halves keep individual original expiries and combine only while both are valid. FQP validity/start, actual offer and pathway interchangeability remain open.
+**D-552:** [[academy-fqp-and-half-credit-expiry-controlled-amendment-v1.0|FQP and individual half-credit rules]] apply the removal bands to eligible paid sponsored AG FQP/FDE FQP. Same-programme halves keep individual original expiries and combine only while both are valid. Paid FQP validity begins at deliberate eligible start and credits remain within their original role pathway (D-553); actual offers and technical details remain open.
+
+**D-553:** [[academy-fqp-start-and-credit-pathway-controlled-amendment-v1.0|Paid FQP start and credit pathway]] sets one year from deliberate eligible FQP start and restricts credits to the original FQP role pathway. Actual offers, trusted event evidence, complimentary validity and technical details remain open.
