@@ -92,14 +92,14 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 16
-**Current position FEN:** `r1b2rk1/pp2bpp1/2pNpn1p/8/3PBBP1/2P4Q/PP3P1P/R3K2R w KQ - 1 16`
+**Status:** awaiting White (AG) — move 17
+**Current position FEN:** `r1b2rk1/pp2bpp1/2pNpn2/6p1/3PBB2/2P4Q/PP3P1P/R3K2R w KQ - 0 17`
 
 ```
 8  r . b . . r k .     White (AG) castled short
 7  p p . . b p p .     e7 bishop, d7 + h7 empty
 6  . . p . p . . .     c6 + e6 Black soldiers (f6 empty)
-5  . . . . . . . .     (d5 empty)
+5  . . . . . . p .     g5 Black soldier (took the g5 White soldier)
 4  . . . P B B . .     d4 White soldier, e4 + f4 White bishops
 3  . . P B . . . Q     c3 White soldier, d3 White bishop, h3 White queen
 2  P P P . . P P P     (e2 empty)
@@ -128,7 +128,8 @@ The agent translates these into standard chess notation internally, because that
 | 13 | H E4–D6 | Q D5–E4 + |
 | 14 | B D3×E4 | S H7–H6 |
 | 15 | S G2–G4 | H D7–F6 |
-| 16 | — | — |
+| 16 | S G4–G5 | S H6×G5 |
+| 17 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -140,6 +141,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **16…hxg5** (move 16, after `16.g5`). Takes the soldier on g5 with the h6 soldier. The engines's top pick and also audit-clean: afterwards White's captures (`Nxc8`, `Nxf7`, `Nxb7`, `Bxg5`, `Bxc6`, `Qxe6`) each cost White more than they win — `Bxg5` in particular allows `...f6` hitting the bishop and the d4 soldier. Material now White 3535 / Black 2685 (queen for two soldiers).
 - **15…Ndf6** (move 15, after `15.g4`). The queen is gone (White 3635, Black 2685) so this is now a damage-limitation exercise, played strictly to the audit: the audit lists White captures `Nxc8`, `Nxf7`, `Nxb7`, `Bxh6`, `Bxc6`, `Qxh6`, and each one is bad for White: the d6 horse has no retreat after `Nxc8`/`Nxb7`/`Nxc6`-type lunges, `Bxh6` and `Qxh6` are met by `...gxh6` (the g7 soldier recaptures), and `Nxf7` is met by `...Rxf7`. `Ndf6` re-routes the horse to the kingside to cover h5/h7/g4 and keeps the d6 outpost horse from being the only defender of e8-ish squares. Scripted search had `Nf6` as its top pick among playable moves.
 - **14…h6** (move 14, after `14.Bxe4`). **Material: Black 2685 vs White 3635 — White is a clean queen up.** This move is purely defensive and I am recording it as such: `Qxh7#` was still the threat after the queen was captured, and `...h6` is the only move that removes it completely — verified, because the h7 square ends up defended by the king on g8 (`attackers(BLACK,'h7') == ['g8']`) and `Qxh7+` becomes illegal outright. Every other "good" candidate (`...f5`, `...g6`, `...h5`, `...Re8`, `...Nf6`) left `Qxh7+` available and only survived because the follow-up was not mate *yet* — against a queen-up opponent that is not a defence, it is a delay. The position is lost; the aim now is to make White convert properly.
 - **Critical: 13…Qe4+** (move 13, after `13.Nd6`). **White has a mate-in-one threat** — `Qxh7#` — verified: with Black to move and passing, `h3h7` is mate. I enumerated every legal Black move and checked whether `Qxh7#` still existed afterwards: 29 of 41 moves lose on the spot (including `...Bxd6`, `...Qxd6`, `...Qxd4` and `...Qxa2`, all of which look natural). The escapes are `Re8, Rd8, Bh4, Nf6, Qh5, Qf5, Qe5+, Qe4+, h6, g6, h5, f5`. `Qe4+` was chosen because it is a real check (queen on e4 down the open e-file to the king on e1) *and* it keeps an eye on h7, so the mate threat is defused by force rather than by guesswork. White's legitimate replies are `Kd2, Kf1, Kd1, Nxe4, Be3, Qe3, Bxe4, Be2` — note `Bxe4` and `Nxe4` are available to White, so this is not a free move; the point is that after any of them I am no longer mated in one.
