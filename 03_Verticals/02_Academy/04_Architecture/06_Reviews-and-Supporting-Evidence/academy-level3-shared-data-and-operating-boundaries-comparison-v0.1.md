@@ -34,3 +34,5 @@ Compared ten named groups against [[academy-authorization-architecture-v1.2|Auth
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared ten data and operating groups: eight grouped matches and two partial drafts. |
+
+**Subsequent decision:** D-508 approved the scoped access and isolation clarifications in [[academy-identity-account-access-detailed-specification-v2.5|Identity v2.5]]. D rows above record their prior review state; see the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]]. Actual enforcement and independent assurance remain unverified.

@@ -525,6 +525,7 @@ tags: [academy, pmo, decisions, living]
 | D-505 | Decision | Founder approved twelve optional learning reminder boundary conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Payments and Communications successor; preserve predecessors. Reminder schedule, provider, legal review, processing, operational testing, implementation and release remain separate. |
 | D-506 | Decision | Founder approved twelve Blueprint illustration and authoring boundary conditions and directed the next batch. | Integrate the exact source-derived conditions and candidate checks into a controlled Content and Learning successor; preserve earlier versions. Actual learning content, code execution, data design, testing, implementation and release remain separately governed. |
 | D-507 | Decision | Founder approved twelve corpus admission evidence and withdrawal conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled AI Teaching successor; preserve earlier versions. Admission, data access, retention, operational testing, implementation and release remain separately governed. |
+| D-508 | Decision | Founder approved twelve scoped access and shared isolation conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Identity successor; preserve earlier versions. Access grants, infrastructure, operational testing, implementation and release remain separately governed. |
 
 ## Changelog
 
@@ -614,3 +615,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of optional learning reminder batch (D-505). |
 | v0.1 | 2026-11-23 | Recorded approval of Blueprint illustration and authoring batch (D-506). |
 | v0.1 | 2026-11-23 | Recorded approval of corpus admission evidence and withdrawal batch (D-507). |
+| v0.1 | 2026-11-23 | Recorded approval of scoped access and shared isolation batch (D-508). |
