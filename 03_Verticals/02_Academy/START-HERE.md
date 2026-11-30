@@ -110,12 +110,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 5 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 369 |
+| `04_Architecture` | 374 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 207 |
+| `06_Specifications` | 210 |
 | `07_Data-Model` | 12 |
 | `08_Contracts` | 13 |
-| `09_Engineering-and-Build` | 22 |
+| `09_Engineering-and-Build` | 23 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -160,13 +160,13 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **Current clock authority:** [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 programme and invitation clocks]] supersedes conflicting start-trigger wording in older locked documents at its stated scope; earlier workpacks preserve historical assumptions. Consult the controlled successors and independent access/review gates.
 
-**D-542 approved Level 4 working designs:** [[academy-level4-clock-reconciliation-and-evidence-bulk-v1.0|Clock reconciliation and evidence bulk batch]] and [[academy-level4-data-rights-and-evidence-controls-bulk-v1.0|Data rights and evidence controls bulk batch]] are approved at stated working-design scope, not implemented systems.
+**D-542 approved Level 4 working designs:** [[academy-level4-clock-reconciliation-and-evidence-bulk-v1.1|Clock reconciliation and evidence bulk batch]] and [[academy-level4-data-rights-and-evidence-controls-bulk-v1.0|Data rights and evidence controls bulk batch]] are approved at stated working-design scope, not implemented systems.
 
 **D-543 approved working design:** [[academy-level4-assessment-evidence-handoffs-bulk-v1.0|Assessment evidence and human handoffs]] is approved at working-design scope; implementation and independent review remain.
 
-**D-544 approved working designs:** [[academy-level4-cross-boundary-execution-and-recovery-bulk-v1.0|Execution and recovery]] and [[academy-level4-design-dependencies-and-handoff-bulk-v1.0|Design dependencies and handoff]].
+**D-544 approved working designs:** [[academy-level4-cross-boundary-execution-and-recovery-bulk-v1.1|Execution and recovery]] and [[academy-level4-design-dependencies-and-handoff-bulk-v1.1|Design dependencies and handoff]].
 
-**D-545 approved Level 4 reading and closure handoff:** [[academy-level4-current-baseline-and-closure-handoff-v1.0|Current baseline and closure handoff]]; approved at working-handoff scope.
+**D-545 approved Level 4 reading and closure handoff:** [[academy-level4-current-baseline-and-closure-handoff-v1.1|Current baseline and closure handoff]]; approved at working-handoff scope.
 
 **Current clock-aware Level 4 decision aid:** [[academy-level4-founder-decision-and-status-bulk-v1.2|Decision and status v1.1]]; exact time arithmetic remains unselected; D-546 selects deliberate FDE start after confirmed eligibility. D-541 prevails over older conflicting text.
 
