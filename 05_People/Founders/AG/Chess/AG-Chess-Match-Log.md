@@ -102,7 +102,7 @@ The agent translates these into standard chess notation internally, because that
 5  . . . n . . . .     d5 Black horse
 4  . . . P . . . .     d4 White soldier
 3  . . P . . . . .     c3 White soldier
-2  P P . . . P . Q     h2 White queen; a2 + b2 + f2 White soldiers
+2  P P . . . P . .     a2 + b2 + f2 White soldiers (h2 empty)
 1  R . . . K . . R     h1 + a1 White rooks, e1 White king
    a b c d e f g h
 ```
