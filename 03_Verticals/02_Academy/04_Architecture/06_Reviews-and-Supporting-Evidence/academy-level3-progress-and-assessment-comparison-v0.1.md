@@ -26,3 +26,5 @@ Compared the named source groups and approved Level 2 boundaries in the [[academ
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared two progress and assessment groups: one grouped match and one partial draft. |
+
+**Subsequent decision:** D-513 approved the progress correction and credit handoffs in Organisation v1.4 and Content v1.9. The D row above records its prior review state; see the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]]. Financial policy, enforcement and tests remain open.
