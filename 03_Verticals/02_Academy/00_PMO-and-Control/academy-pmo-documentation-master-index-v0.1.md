@@ -51,7 +51,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 133 grouped matches, 3 partial groups with drafts and 48 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 144 grouped matches, 2 partial groups with drafts and 38 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Supporting records, not additional primary dashboards
 
@@ -190,4 +190,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-506 approved:** [[academy-blueprint-illustrations-and-authoring-boundary-batch-v1.0|Blueprint illustrations and authoring boundaries]], integrated into [[academy-content-learning-delivery-detailed-specification-v1.7|Content and Learning v1.7]]. Three Blueprint groups match at named scope.
 
-**Next draft:** [[academy-corpus-admission-evidence-and-withdrawal-boundary-batch-v0.1|corpus admission evidence and withdrawal]] proposes twelve conditions; three groups remain partial pending review. Eight additional corpus/content groups match at named scope only.
+**D-507 approved:** [[academy-corpus-admission-evidence-and-withdrawal-boundary-batch-v1.0|corpus admission evidence and withdrawal]], integrated into [[academy-ai-teaching-knowledge-detailed-specification-v2.1|AI Teaching v2.1]]. Three corpus groups match at named scope.
+
+**Next draft:** [[academy-scoped-access-and-shared-isolation-boundary-batch-v0.1|scoped access and shared isolation]] proposes twelve conditions; two groups remain partial pending review. Eight additional data/operating groups match at named scope only.

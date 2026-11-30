@@ -146,3 +146,5 @@ This is a file inventory, **not** a statement that every listed item is Level 3,
 **D-505:** [[academy-payments-communications-detailed-specification-v1.2|Payments and Communications v1.2]] is the controlled successor to v1.1; the original 111-file baseline remains a historical snapshot.
 
 **D-506:** [[academy-content-learning-delivery-detailed-specification-v1.7|Content and Learning v1.7]] is the controlled successor to v1.6; the original 111-file baseline remains a historical snapshot.
+
+**D-507:** [[academy-ai-teaching-knowledge-detailed-specification-v2.1|AI Teaching v2.1]] is the controlled successor to v2.0; the original 111-file baseline remains a historical snapshot.
