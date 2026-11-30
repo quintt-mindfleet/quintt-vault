@@ -259,3 +259,5 @@ tags: [academy, pmo, primary-view, living]
 **D-546:** [[academy-fde-bundle-deliberate-start-controlled-amendment-v1.0|FDE deliberate-start amendment]] selects a clear learner-initiated FDE start after eligibility is confirmed for direct and sponsored bundles. Earlier FDE-action options are historical; interaction, trustworthy event evidence, expiry precision, exceptions and independent gates remain open.
 
 **D-547:** [[academy-invitation-seven-elapsed-days-controlled-amendment-v1.0|Invitation elapsed-duration amendment]] selects 168 elapsed hours from Academy issue/queue. Earlier calendar-versus-elapsed options are historical. Exact edge inclusivity, event evidence, recovery, exception policy and independent reviews remain open.
+
+**D-548:** [[academy-level4-extraction-closeout-proposal-v1.0|First-pass Level 4 extraction accepted]] at stated scope; outstanding decisions, detailed design, communications drafts, independent reviews and development/test/release gates remain.

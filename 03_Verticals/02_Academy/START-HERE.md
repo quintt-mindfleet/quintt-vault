@@ -110,7 +110,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 6 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 382 |
+| `04_Architecture` | 383 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 215 |
 | `07_Data-Model` | 13 |
@@ -174,4 +174,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-547:** [[academy-invitation-seven-elapsed-days-controlled-amendment-v1.0|Invitation elapsed-duration amendment]] selects 168 elapsed hours from Academy issue/queue. Earlier calendar-versus-elapsed options are historical. Exact edge inclusivity, event evidence, recovery, exception policy and independent reviews remain open.
 
-**Next Founder decision:** [[academy-level4-extraction-closeout-proposal-v0.1|First-pass Level 4 extraction closeout proposal]] is draft; actual open decisions and delivery/review gates are retained.
+**D-548 first-pass Level 4 extraction closeout:** [[academy-level4-extraction-closeout-proposal-v1.0|First-pass Level 4 extraction closeout proposal]] is approved at stated scope; actual open decisions and delivery/review gates are retained.
+
+**D-548 status:** [[academy-level4-extraction-closeout-proposal-v1.0|First-pass Level 4 consolidation and extraction is complete at stated scope]]. Detailed design, genuine open decisions, communications drafts, expert review, PMO planning and separately authorised development, tests and release remain. Do not call the entire Level 4 design implementation-ready.
