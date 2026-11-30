@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] begins with six grouped matches and 178 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] begins with 19 grouped matches and 165 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## The three PMO views
 
@@ -156,3 +156,4 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 | v0.1 | 2026-11-23 | Linked four further unapproved clarification drafts and the updated nineteen-group disposition. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of nine Level 2 clarifications (D-490); remaining semantic checks are open. |
 | v0.1 | 2026-11-23 | Linked agreed Level 3 scope, existing-document inventory and initial coverage review (D-491). |
+| v0.1 | 2026-11-23 | Updated Level 3 review with thirteen further Operating group comparisons; coverage and cross-foundation reconciliation continue. |
