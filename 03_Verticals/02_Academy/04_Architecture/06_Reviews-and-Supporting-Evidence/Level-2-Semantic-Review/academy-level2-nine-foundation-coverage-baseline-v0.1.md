@@ -21,17 +21,17 @@ A = a preliminary match to approved Level 2 architecture at stated scope, not pr
 
 | Foundation | Working grouped concerns | Preliminary approved coverage matches (A) | Further verification (U) | Draft-only, missing and change counts |
 |---|---:|---:|---:|---|
-| [[academy-level2-operating-requirement-coverage-review-v0.1|Operating]] | 37 | 36 | 1 | Not established |
-| [[academy-level2-authorization-requirement-coverage-review-v0.1|Authorisation]] | 21 | 13 | 8 | Not established |
-| [[academy-level2-persona-requirement-coverage-review-v0.1|Persona Foundation]] | 25 | 22 | 3 | Not established |
+| [[academy-level2-operating-requirement-coverage-review-v0.1|Operating]] | 37 | 37 | 0 | Not established |
+| [[academy-level2-authorization-requirement-coverage-review-v0.1|Authorisation]] | 21 | 14 | 7 | Not established |
+| [[academy-level2-persona-requirement-coverage-review-v0.1|Persona Foundation]] | 25 | 24 | 1 | Not established |
 | [[academy-level2-learning-requirement-coverage-review-v0.1|Learning Experience]] | 20 | 19 | 1 | Not established |
-| [[academy-level2-programme-requirement-coverage-review-v0.1|Programme and Content]] | 15 | 12 | 3 | Not established |
+| [[academy-level2-programme-requirement-coverage-review-v0.1|Programme and Content]] | 15 | 13 | 2 | Not established |
 | [[academy-level2-assessment-requirement-coverage-review-v0.1|Assessment and Certification]] | 17 | 16 | 1 | Not established |
-| [[academy-level2-tutor-requirement-coverage-review-v0.1|Tutor]] | 16 | 14 | 2 | Not established |
-| [[academy-level2-corpus-requirement-coverage-review-v0.1|Corpus and Persona Knowledge Boundary]] | 18 | 15 | 3 | Not established |
+| [[academy-level2-tutor-requirement-coverage-review-v0.1|Tutor]] | 16 | 15 | 1 | Not established |
+| [[academy-level2-corpus-requirement-coverage-review-v0.1|Corpus and Persona Knowledge Boundary]] | 18 | 16 | 2 | Not established |
 | [[academy-level2-blueprint-requirement-coverage-review-v0.1|Lesson Experience and Content Blueprint]] | 15 | 11 | 4 | Not established |
 
-[[academy-level2-targeted-coverage-checks-v0.1|Targeted checks]] document the follow-up evidence for 25 previously unverified groups; the counts remain preliminary and do not establish subclause completeness.
+[[academy-level2-targeted-coverage-checks-v0.1|Targeted checks]] document the follow-up evidence for 32 previously unverified groups; the counts remain preliminary and do not establish subclause completeness.
 
 ## Work required before a dependable baseline
 
@@ -47,3 +47,4 @@ A = a preliminary match to approved Level 2 architecture at stated scope, not pr
 | v0.1 | 2026-11-23 | Linked nine preliminary grouped reviews; documented outstanding semantic, clause-level and cross-architecture reconciliation. |
 | v0.1 | 2026-11-23 | Updated grouped Operating and Corpus working counts after six targeted comparisons; full verification remains open. |
 | v0.1 | 2026-11-23 | Updated grouped counts after evidence-linked targeted checks; fine-grained and cross-foundation verification remain open. |
+| v0.1 | 2026-11-23 | Linked seven additional grouped coverage checks; role-cell and atomic verification remain open. |

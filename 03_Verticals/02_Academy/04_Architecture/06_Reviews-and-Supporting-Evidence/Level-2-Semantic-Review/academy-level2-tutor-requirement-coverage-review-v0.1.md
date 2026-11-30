@@ -34,15 +34,15 @@ Working grouped comparison against [[academy-tutor-architecture-v1.2]]. Rows are
 | TUT-13 | §11 | AWS-first, India learner-data storage and AI-processing direction and narrowly fictional-only US/EU exception apply; no production model is selected. | [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0|Level 2 boundary]] | A |
 | TUT-14 | §12 | Minimal deliberate test set samples teaching and critical boundaries; safety/privacy and other release gates remain separately applicable. | [[academy-l2-tutor-style-selection-and-safeguards-v1.0|approved Level 2 evidence]]; [[academy-l2-persona-charter-change-and-review-v1.0|approved Level 2 evidence]] | A |
 | TUT-15 | §12 | Free preview has first two AG and FDE lessons in text/audio without teaching Tutor; paid access depends on entitlement. | [[academy-l2-governed-learner-journey-v1.0|Level 2 boundary]] | A |
-| TUT-16 | §12 | Milestone schedules, memory retention, accessibility, provider and audio rights, costs and production readiness require separate decisions. | [[academy-l2-tutor-usage-and-cost-attribution-v1.0|Level 2 boundary]] | U |
+| TUT-16 | §12 | Milestone schedules, memory retention, accessibility, provider and audio rights, costs and production readiness require separate decisions. | [[academy-l2-reviewed-learning-session-evidence-v1.0|approved Level 2 evidence]]; [[academy-l2-learner-memory-and-record-boundaries-v1.0|approved Level 2 evidence]]; [[academy-l2-programme-content-change-and-localisation-v1.0|approved Level 2 evidence]]; [[academy-l2-tutor-usage-and-cost-attribution-v1.0|approved Level 2 evidence]] | A |
 
 ## Working counts
 
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 16 |
-| Preliminary approved coverage matches | 14 |
-| Further verification needed | 2 |
+| Preliminary approved coverage matches | 15 |
+| Further verification needed | 1 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -54,3 +54,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
+| v0.1 | 2026-11-23 | Mapped TUT-16 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |

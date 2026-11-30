@@ -22,7 +22,7 @@ A = matched to the cited locked, Founder-approved Level 2 document at its stated
 | ID | Source | Requirement grouping | Level 2 evidence | Finding |
 |---|---|---|---|---|
 | OP-01 | §1, §6 | Academy is one education vertical; shared principles or infrastructure do not confer cross-vertical access. | [[academy-l2-data-service-and-operational-boundaries-v1.0|Approved Level 2 boundary]] | A |
-| OP-02 | §1, §3 | The architecture connects programmes, learners, organisations, teaching, assessment, personas and human governance without imposing a new hierarchy over approved sources. | [[academy-l2-governed-learner-journey-v1.0|Approved Level 2 boundary]] | U |
+| OP-02 | §1, §3 | The architecture connects programmes, learners, organisations, teaching, assessment, personas and human governance without imposing a new hierarchy over approved sources. | [[academy-system-and-component-architecture-v1.1|approved Level 2 evidence]]; [[academy-level2-view-operating-v1.0|approved Level 2 evidence]] | A |
 | OP-03 | §2.1, §3–4 | Learning joins teaching, practice and evidence; content viewing or practice alone is not competence or formal assessment. | [[academy-l2-governed-learner-journey-v1.0|Approved Level 2 boundary]] | A |
 | OP-04 | §2.2, §3–4 | The approved programme sequence governs; adapt explanation and practice, not curriculum order. | [[academy-l2-governed-learner-journey-v1.0|Approved Level 2 boundary]] | A |
 | OP-05 | §2.3, §3 | Quintuple controls current curriculum, faculty and assessment; an assigned approved human decides formal outcomes, not AI. | [[academy-l2-faculty-qualification-and-assignment-v1.0|Approved Level 2 boundary]] | A |
@@ -64,12 +64,12 @@ A = matched to the cited locked, Founder-approved Level 2 document at its stated
 | Measure | Count | Interpretation |
 |---|---:|---|
 | Reviewer-defined requirement groupings | 37 | A pragmatic working decomposition, not an authoritative count of atomic requirements. |
-| Matched to approved Level 2 (A) | 36 | Approved logical coverage at stated scope. This is also the minimum known drafted count, since approved material was drafted. |
-| Needs further verification (U) | 1 | Coverage or exact wording still requires comparison; not yet classed missing or needing change. |
+| Matched to approved Level 2 (A) | 37 | Approved logical coverage at stated scope. This is also the minimum known drafted count, since approved material was drafted. |
+| Needs further verification (U) | 0 | Coverage or exact wording still requires comparison; not yet classed missing or needing change. |
 | Confirmed missing | Not established | U units must be resolved first; no inference of zero. |
 | Confirmed changes required | Not established | No amendment is approved by this review. |
 
-**Follow-up:** OP-02 still needs confirmation that authority relationships do not impose a conflicting hierarchy over other locked sources. A finer-grained pass remains necessary even for matched grouped rows. The detailed [[academy-level2-targeted-coverage-checks-v0.1|targeted coverage checks]] records the evidence used for OP-10, OP-13, OP-18, OP-21 and OP-35, and outstanding conditions.
+**Follow-up:** OP-02 has a grouped match in the integrated architecture’s current-foundation precedence and controlled-conflict rule. A finer-grained pass remains necessary even for matched grouped rows. The detailed [[academy-level2-targeted-coverage-checks-v0.1|targeted coverage checks]] records the evidence used for OP-10, OP-13, OP-18, OP-21 and OP-35, and outstanding conditions.
 
 The other eight Level 1 foundations are **not reviewed by this document**; the [[academy-level2-persona-requirement-coverage-review-v0.1|Persona]] and [[academy-level2-corpus-requirement-coverage-review-v0.1|Corpus]] reviews are separately in progress. Authorisation's 272 role/action cells require semantic comparison, not merely transcribing them. This review creates no product, database, infrastructure or release authority and does not alter a locked source. Findings are draft pending review.
 
@@ -79,3 +79,4 @@ The other eight Level 1 foundations are **not reviewed by this document**; the [
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 operating coverage review with explicit matched and unresolved units; no approval or implementation claimed. |
 | v0.1 | 2026-11-23 | Rechecked five operating groupings against complementary approved Level 2 sources; finer-grained and cross-foundation verification remain open. |
+| v0.1 | 2026-11-23 | Mapped OP-02 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |

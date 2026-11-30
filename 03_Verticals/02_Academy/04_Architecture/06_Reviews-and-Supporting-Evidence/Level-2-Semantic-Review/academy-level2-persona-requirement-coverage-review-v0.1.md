@@ -20,7 +20,7 @@ Working source-to-Level-2 review of [[academy-persona-foundation-architecture-v1
 | ID | Source | Requirement grouping | Level 2 evidence | Status |
 |---|---|---|---|---|
 | PER-01 | §1 | Persona is a distinct AI identity, not a human, model, service credential or independent legal authority. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
-| PER-02 | §1 | Identify actor, user, purpose, task, vertical and organisation; shared infrastructure and models do not share authority or records. | [[academy-l2-current-context-and-revocation-v1.0|Level 2 boundary]] | U |
+| PER-02 | §1 | Identify actor, user, purpose, task, vertical and organisation; shared infrastructure and models do not share authority or records. | [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0|approved Level 2 evidence]]; [[academy-l2-current-context-and-revocation-v1.0|approved Level 2 evidence]] | A |
 | PER-03 | §1, §3 | Human-approved charter defines purpose and bounds; read, advise, request and act are separate independently checked operations. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
 | PER-04 | §1, §3 | Resources and recipients are individually authorised; no inherited handoff privileges or unrestricted credentials. | [[academy-l2-persona-tool-admission-and-action-boundary-v1.0|Level 2 boundary]] | A |
 | PER-05 | §1–2 | Accountable human oversight applies; routine authorised responses need not individually be preapproved, while formal decisions remain human. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
@@ -43,15 +43,15 @@ Working source-to-Level-2 review of [[academy-persona-foundation-architecture-v1
 | PER-22 | §6 | Founder can pause a capability, persona or all personas; separately authorised people may pause and Founder approves restart after review. | [[academy-l2-trace-pause-and-recovery-v1.0|Level 2 boundary]] | A |
 | PER-23 | §7 | Charters, permissions, models and tools require human-controlled changes, impact assessment, tests and version history. | [[academy-l2-persona-charter-change-and-review-v1.0|Level 2 boundary]] | A |
 | PER-24 | §7 | Prefer synthetic tests; assess allowed/denied, cross-org, assessment, trace and pause cases; failure of required safety tests blocks affected release pending correction and approval. | [[academy-l2-persona-charter-change-and-review-v1.0|approved Level 2 evidence]] | A |
-| PER-25 | §7–8 | Route incidents and governance conflicts to authorised humans; reconcile sources and open scope or charter decisions without silently amending locked material. | [[academy-l2-incident-triage-containment-and-recovery-v1.0|Level 2 boundary]] | U |
+| PER-25 | §7–8 | Route incidents and governance conflicts to authorised humans; reconcile sources and open scope or charter decisions without silently amending locked material. | [[academy-l2-incident-triage-containment-and-recovery-v1.0|approved Level 2 evidence]]; [[academy-l2-persona-charter-change-and-review-v1.0|approved Level 2 evidence]] | A |
 
 ## Working counts
 
 | Measure | Count |
 |---|---:|
 | Reviewer-defined groupings | 25 |
-| Preliminary approved coverage matches | 22 |
-| Further verification needed | 3 |
+| Preliminary approved coverage matches | 24 |
+| Further verification needed | 1 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -63,3 +63,5 @@ Only the listed groupings have been compared; U items and a finer-grained source
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 requirement grouping review; outstanding comparisons and completeness remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
+| v0.1 | 2026-11-23 | Mapped PER-02 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
+| v0.1 | 2026-11-23 | Mapped PER-25 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |

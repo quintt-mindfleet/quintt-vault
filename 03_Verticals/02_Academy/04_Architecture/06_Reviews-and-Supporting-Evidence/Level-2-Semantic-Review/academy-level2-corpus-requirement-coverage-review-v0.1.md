@@ -26,7 +26,7 @@ Working source-to-Level-2 review of [[academy-corpus-and-persona-knowledge-bound
 | COR-05 | §1–2 | Do not authorise learner-data model training, automatic ingestion or model-weight changes merely by this foundation. | [[academy-l2-data-service-and-operational-boundaries-v1.0|Level 2 boundary]] | U |
 | COR-06 | §2 admission | Admit only appropriate explicitly approved material; deny unknown approval, classification or access. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
 | COR-07 | §2 admission | Separate learner content from protected keys, private assessor guidance, governance, chats and unrelated organisation/learner data. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
-| COR-08 | §2 admission, §3 | Enforce access independently; labels, physical separation, prompts and citations alone do not guarantee security; retain existing classification and agent-scope obligations. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | U |
+| COR-08 | §2 admission, §3 | Enforce access independently; labels, physical separation, prompts and citations alone do not guarantee security; retain existing classification and agent-scope obligations. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|approved Level 2 evidence]]; [[academy-l2-scoped-authorisation-boundaries-v1.0|approved Level 2 evidence]]; [[academy-system-and-component-architecture-v1.1|approved Level 2 evidence]] | A |
 | COR-09 | §2 storage | Use governed production content records and file assets; intended S3 and local PostgreSQL directions do not select production products or implement a deployment. | [[academy-l2-data-service-and-operational-boundaries-v1.0|Level 2 boundary]] | A |
 | COR-10 | §2 roles | Distinguish persona, human, model and service identity; each persona has an accountable human reviewer and current Founder review. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
 | COR-11 | §2 roles | Support and Ethics use task-authorised information; independently check collaboration and receiving authority. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
@@ -43,8 +43,8 @@ Working source-to-Level-2 review of [[academy-corpus-and-persona-knowledge-bound
 | Measure | Count |
 |---|---:|
 | Reviewer-defined groupings | 18 |
-| Preliminary approved coverage matches | 15 |
-| Further verification needed | 3 |
+| Preliminary approved coverage matches | 16 |
+| Further verification needed | 2 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -56,3 +56,4 @@ Only the listed groupings have been compared; U items and a finer-grained source
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 requirement grouping review; outstanding comparisons and completeness remain open. |
 | v0.1 | 2026-11-23 | Rechecked COR-17 against D-435 and approved current safeguards; remaining groupings and fine-grained review remain open. |
+| v0.1 | 2026-11-23 | Mapped COR-08 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
