@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 170 grouped matches, 1 partial group with a draft and 13 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 171 grouped matches, 1 partial group with a draft and 12 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -207,4 +207,8 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Eight-group comparison:** [[academy-level3-eight-authorisation-and-corpus-downstream-comparisons-v0.1|selected source-action versus downstream comparison]] reviewed six authorisation matrix groups and two cross-boundary groups; one has a draft, seven remain incomplete. This is not complete verification of every role cell or consumer.
 
-**Next draft:** [[academy-learner-reporting-field-and-role-handoffs-batch-v0.1|learner reporting field and role handoffs]] proposes twelve conditions.
+**D-517 approved:** [[academy-learner-reporting-field-and-role-handoffs-batch-v1.0|learner reporting field and role handoffs]], allocated once across [[academy-organisation-programme-entitlement-detailed-specification-v1.5|Organisation v1.5]] and [[academy-assessment-faculty-certificate-detailed-specification-v2.2|Assessment v2.2]].
+
+**Further eight-group comparison:** [[academy-level3-eight-teaching-and-programme-handoff-comparisons-v0.1|teaching and programme handoffs]] documents one partial draft and seven still incomplete.
+
+**Next draft:** [[academy-teaching-assessment-and-certificate-role-handoffs-batch-v0.1|teaching, assessment and certificate role handoffs]] proposes twelve conditions.

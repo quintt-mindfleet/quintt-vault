@@ -32,3 +32,5 @@ Compared eight previously unverified or partially checked groups against [[acade
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared eight authorisation/corpus groups across selected source actions and downstream requirements: one partial draft and seven still unverified. |
+
+**Subsequent decision:** D-517 approved L3AC and integrated it into [[academy-organisation-programme-entitlement-detailed-specification-v1.5|Organisation v1.5]] and [[academy-assessment-faculty-certificate-detailed-specification-v2.2|Assessment v2.2]]. AUT-11 above records its earlier D state; consult the [[academy-level3-grouped-coverage-inventory-v0.1|current queue]]. Fields, legal review, implementation and testing remain open.
