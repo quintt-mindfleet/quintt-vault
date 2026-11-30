@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 57 grouped matches, 5 groups with draft amendments and 122 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 62 grouped matches, 4 groups with draft amendments and 118 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -144,6 +144,9 @@ When an item changes, record the decision in the existing authoritative master a
 | v0.1 | 2026-11-23 | Compared blueprint/corpus groups and drafted ten lesson-review conditions; both amendment batches remain awaiting exact-text review. |
 | v0.1 | 2026-11-23 | D-492 approved the two Level 3 batches and identified four controlled current specification successors; verification and drafting continue in parallel. |
 
-**D-492 current Level 3 successors:** [[academy-assessment-faculty-certificate-detailed-specification-v1.9]], [[academy-ai-teaching-knowledge-detailed-specification-v1.6]], [[academy-support-governance-trace-safety-detailed-specification-v1.9]], [[academy-content-learning-delivery-detailed-specification-v1.4]]. See [[academy-level3-review-window-prompts-trace-session-amendment-batch-v1.0|four-topic batch]] and [[academy-lesson-design-and-release-review-amendment-batch-v1.0|lesson-review batch]]. Prior versions remain unchanged for historical references.
+**D-492 successors at that decision (some superseded by D-493):** [[academy-assessment-faculty-certificate-detailed-specification-v1.9]], [[academy-ai-teaching-knowledge-detailed-specification-v1.6]], [[academy-support-governance-trace-safety-detailed-specification-v1.9]], [[academy-content-learning-delivery-detailed-specification-v1.4]]. See [[academy-level3-review-window-prompts-trace-session-amendment-batch-v1.0|four-topic batch]] and [[academy-lesson-design-and-release-review-amendment-batch-v1.0|lesson-review batch]]. Prior versions remain unchanged for historical references.
 
-**Next draft:** [[academy-ordered-learning-and-protected-corpus-amendment-batch-v0.1|12 ordered-learning and corpus items]] across five groups await Founder review; continued comparison is required.
+**D-493:** Founder approved the [[academy-ordered-learning-and-protected-corpus-amendment-batch-v1.0|ordered-learning and corpus batch]]. Current content and Tutor successors are [[academy-content-learning-delivery-detailed-specification-v1.5]] and [[academy-ai-teaching-knowledge-detailed-specification-v1.7]]; continued comparison is required.
+| v0.1 | 2026-11-23 | D-493 approved the ordered-learning and protected-corpus batch; continued source comparison. |
+
+**Next draft:** [[academy-real-cases-localisation-assessment-impact-amendment-batch-v0.1|real cases, localisation and assessment impact]]: twelve condition items across four groups await Founder review.
