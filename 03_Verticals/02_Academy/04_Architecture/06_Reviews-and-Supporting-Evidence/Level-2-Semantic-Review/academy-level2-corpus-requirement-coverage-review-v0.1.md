@@ -35,7 +35,7 @@ Working source-to-Level-2 review of [[academy-corpus-and-persona-knowledge-bound
 | COR-14 | §2 denials | Founder approval cannot waive privacy, learner approval, organisation scope or execution controls; recheck before acting. | [[academy-l2-persona-denial-decision-and-recheck-v1.0|Level 2 boundary]] | A |
 | COR-15 | §2 corrections | Authorised humans review material corrections, assess dependent assets/learners, and approve correction or withdrawal; do not silently rewrite. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | A |
 | COR-16 | §2 evidence | Keep appropriate evidence for approved, excluded and rejected content and plan allowed/denied, cross-organisation and protected-assessment checks. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
-| COR-17 | §3 | Reconcile historical corpus contract and legacy retrieval ADRs under later D-435 without discarding current applicable protective controls and non-legacy canon. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | U |
+| COR-17 | §3 | Reconcile historical corpus contract and legacy retrieval ADRs under later D-435 without discarding current applicable protective controls and non-legacy canon. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Corpus controls and D-435]]; [[academy-system-and-component-architecture-v1.1|Fresh-baseline authority §5]] | A |
 | COR-18 | §4 | Resolve open admissions, identities, retention, provider/regional controls, human review, test evidence and possible scope amendments through separately authorised decisions. | [[academy-l2-data-service-and-operational-boundaries-v1.0|Level 2 boundary]] | U |
 
 ## Working counts
@@ -43,8 +43,8 @@ Working source-to-Level-2 review of [[academy-corpus-and-persona-knowledge-bound
 | Measure | Count |
 |---|---:|
 | Reviewer-defined groupings | 18 |
-| Preliminary approved coverage matches | 14 |
-| Further verification needed | 4 |
+| Preliminary approved coverage matches | 15 |
+| Further verification needed | 3 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -55,3 +55,4 @@ Only the listed groupings have been compared; U items and a finer-grained source
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 requirement grouping review; outstanding comparisons and completeness remain open. |
+| v0.1 | 2026-11-23 | Rechecked COR-17 against D-435 and approved current safeguards; remaining groupings and fine-grained review remain open. |
