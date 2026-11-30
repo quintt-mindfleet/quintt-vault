@@ -82,7 +82,7 @@ The existing numbered folders are a **location map, not a claim that all content
 | Folder | Intended use / where to start |
 |---|---|
 | `00_PMO-and-Control` | Working status, decisions, reviews, risks and gates; open the [PMO Start Here](00_PMO-and-Control/START-HERE.md) for its folder map and review queue. |
-| `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.5|Product scope and first-release boundary]]. |
+| `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.6|Product scope and first-release boundary]]. |
 | `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.4|User experience and journeys]]. |
 | `03_Governance-and-Compliance` | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance, ethics, privacy and security requirements]]. |
 | `04_Architecture` | [[academy-system-and-component-architecture-v1.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
@@ -107,14 +107,14 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
 | `00_PMO-and-Control` | 13 |
-| `01_Vision-and-Scope` | 4 |
+| `01_Vision-and-Scope` | 5 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 366 |
+| `04_Architecture` | 369 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 206 |
+| `06_Specifications` | 207 |
 | `07_Data-Model` | 12 |
-| `08_Contracts` | 12 |
+| `08_Contracts` | 13 |
 | `09_Engineering-and-Build` | 22 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
@@ -168,4 +168,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-545 approved Level 4 reading and closure handoff:** [[academy-level4-current-baseline-and-closure-handoff-v1.0|Current baseline and closure handoff]]; approved at working-handoff scope.
 
-**Current clock-aware Level 4 decision aid:** [[academy-level4-founder-decision-and-status-bulk-v1.1|Decision and status v1.1]]; options about FDE action and exact time arithmetic remain unselected. D-541 prevails over older conflicting text.
+**Current clock-aware Level 4 decision aid:** [[academy-level4-founder-decision-and-status-bulk-v1.2|Decision and status v1.1]]; exact time arithmetic remains unselected; D-546 selects deliberate FDE start after confirmed eligibility. D-541 prevails over older conflicting text.
+
+**D-546:** [[academy-fde-bundle-deliberate-start-controlled-amendment-v1.0|FDE deliberate-start amendment]] selects a clear learner-initiated FDE start after eligibility is confirmed for direct and sponsored bundles. Earlier FDE-action options are historical; interaction, trustworthy event evidence, expiry precision, exceptions and independent gates remain open.
