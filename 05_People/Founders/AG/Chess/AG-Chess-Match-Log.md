@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.21
-canon_version: v1.21
+version: v1.22
+canon_version: v1.22
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.21)
+## 1. THE AGREED PROTOCOL (as of v1.22)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -92,8 +92,8 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 56
-**Current position FEN:** `8/pp3k2/2p5/8/8/8/3Kn1p1/8 w - - 0 56`
+**Status:** awaiting White (AG) — move 57
+**Current position FEN:** `8/pp3k2/2p5/8/8/8/4K3/6q1 w - - 0 57`
 
 ```
 8  . . . . . . . .     (empty)
@@ -102,12 +102,12 @@ The agent translates these into standard chess notation internally, because that
 5  . . . . . . . .     (empty)
 4  . . . . . . . .     (empty)
 3  . . . . . . . .     (empty)
-2  . . . K n . p .     d2 White king (bare king), e2 Black horse, g2 Black soldier (promotes next move)
-1  . . . . . . . .     (empty)
+2  . . . . . . . .     (empty)
+1  . . . . . . q .     g1 Black queen (freshly promoted)
    a b c d e f g h
 ```
 
-**Material: White 0 (lone king) / Black 715. The g2 soldier promotes to a queen on Black's next move unless White takes the e2 horse (`Kxe2`) — which still loses, White 0 / Black 400 with the queen coming anyway.**
+**White's king is on e2 with only three legal moves (`Kd2`, `Kd3`, `Kf3`). Material: White 0 / Black 1250 (queen + king + three soldiers). Checkmate is a matter of technique from here.**
 
 **Black's opening reasoning (kept here, not in chat):** against `1.e3` the centre is free, so `...d5` claims it for nothing and stops White from building `d4+e4` unopposed. Every Black piece stays on a natural square.
 
@@ -170,11 +170,13 @@ The agent translates these into standard chess notation internally, because that
 | 53 | K A2–B2 | S G5–G4 |
 | 54 | K B2–C2 | S G4–G3 |
 | 55 | K C2–D2 | S G3–G2 |
+| 56 | K D2×E2 | S G2–G1 = Q |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
 **Move-by-move reasoning (agent):**
 
+- **56…g1=Q** (move 56, after `56.Kxe2`). White's last useful act was taking the horse (the only piece it could reach), so the soldier simply promotes: **`...g1=Q`**. Audit: **not check**, **not stalemate** (White keeps three legal moves: `Kd2`, `Kd3`, `Kf3`), **not mate**. Material: **White 0 / Black 1250** — a queen plus three soldiers against a bare king. Promotion choice: queen, obviously — `...g1=R` scores +800, `...g1=B` +635, `...g1=N+` +615 in the search, against **+1250 for the queen**, and only the queen makes the mate simple. No further tactical traps: White cannot attack the queen on g1 (the king on e2 is two files away and g1 is defended by nothing but is unreachable), and no stalemate arises because Black still has soldiers to move and White keeps free squares.
 - **55…g2** (move 55, after `55.Kd2`). The king came to d2 — which **attacks the e2 horse** (`attackers(WHITE,'e2') == ['d2']`) — so the position needed handling, but the simplest answer is the strongest one: **push the soldier to g2**, one square from promotion. Audit: **no check**, **no stalemate** (White has six legal moves: `Kc2`, `Kd1`, `Kd3`, `Ke1`, `Ke3`, `Kxe2`), and the g2 soldier is **attacked by nothing** (`attackers(WHITE,'g2') == []`) — the king on d2 cannot reach it. The horse being attacked does not matter: it is not the winning asset any more. Every White reply was computed through the promotion — after `Kc2`, `Kd3` or `Kxe2` Black plays `g1=Q` (material **1565 / 1250** in Black's favour), and after `Kd1`, `Ke1` or `Ke3` the promotion comes **with check** anyway. Nothing White can do prevents it. Searches: **`...g2` scores +1250, far ahead of every horse move (+715)** — the engine agrees that promoting is the whole point.
 - **54…g3** (move 54, after `54.Kc2`). The king stepped toward the g-file, so the soldier takes the next step: **`...g3`**. Audit: **no check**, **no stalemate** (six legal king moves: `Kb1`, `Kb2`, `Kb3`, `Kd1`, `Kd2`, `Kd3`), the g3 soldier is **attacked by nothing** (`attackers(WHITE,'g3') == []`), and White has **no capture available at all**. The king is still far too distant: from c2 it is four moves from g3, and the soldier needs two (**g3 → g2 → g1=Q**). The e2 horse keeps covering the approach squares (d4, f4, g1, g3, c1, c3). Searches: all sane moves score +715 — the ending is won — so technique decided it: advance the runner, do not allow stalemate, keep the horse safe.
 - **53…g4** (move 53, after `53.Kb2`). The bare king shuffled to b2, so the soldier keeps walking: **`...g4`**. Audit: **no check**, White has **no capture anywhere on the board** (`legal_moves` filtered for captures is empty), **no stalemate** (six legal king moves: `Ka1`, `Ka2`, `Ka3`, `Kb1`, `Kb3`, `Kc2`), and the g4 soldier is **attacked by nothing** (`attackers(WHITE,'g4') == []`). The race is trivially won: g4 → g3 → g2 → g1 promotes in four pushes, while White's king on b2 is five squares from g3 and cannot reach the file in time; the horse on e2 also covers the g1/g3 approach squares if the king tries to run. Searches: everything scores +715 (the position is won), so the criterion was technique — keep marching the most advanced soldier and never allow stalemate. Note for the record: AG queried White's legal move at move 53 and proposed `K A2–A3`; the point was that `A2 → A3` is legal but simply loses a tempo, and `K A2–B2` is the stronger try, which is the move AG then played.
@@ -400,6 +402,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.22 | 2026-11-29 | Game 3 moves 56 recorded (`56.Kxe2`, `56…g1=Q`). Black promotes; material 1250 v 0. Live FEN, diagram and status moved to move 57. |
 | v1.21 | 2026-11-29 | Game 3 moves 55 recorded (`55.Kd2`, `55…g2`). The soldier reaches the seventh; promotion follows next move. Live FEN, diagram and status moved to move 56. |
 | v1.20 | 2026-11-29 | Game 3 moves 54 recorded (`54.Kc2`, `54…g3`). Live FEN, diagram and status moved to move 55. |
 | v1.19 | 2026-11-29 | Game 3 moves 53 recorded (`53.Kb2`, `53…g4`). Soldier march continues; same draw-claim audit. Live FEN, diagram and status moved to move 54. |
