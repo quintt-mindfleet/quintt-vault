@@ -158,3 +158,5 @@ This is a file inventory, **not** a statement that every listed item is Level 3,
 **D-513:** [[academy-organisation-programme-entitlement-detailed-specification-v1.4|Organisation v1.4]] and [[academy-content-learning-delivery-detailed-specification-v1.9|Content v1.9]] are controlled successors; the original 111-file baseline remains a historical snapshot.
 
 **D-514:** [[academy-identity-account-access-detailed-specification-v2.6|Identity v2.6]] and [[academy-support-governance-trace-safety-detailed-specification-v2.0|Support v2.0]] are controlled successors; the original 111-file baseline remains a historical snapshot.
+
+**D-515:** [[academy-content-learning-delivery-detailed-specification-v2.0|Content v2.0]] is the controlled successor to v1.9; the original 111-file baseline remains a historical snapshot.

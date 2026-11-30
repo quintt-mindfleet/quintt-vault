@@ -32,3 +32,5 @@ Compared eight **previously unverified** named grouped requirements to their lin
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared eight previously unverified groups: five named-scope matches, one partial draft and two still partial/unverified. |
+
+**Subsequent decision:** D-515 approved the continuity handoffs in [[academy-content-learning-delivery-detailed-specification-v2.0|Content v2.0]]. The BLU-15 D row above records its prior review state; see the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]]. Non-AI alternatives, actual tests and release remain open.

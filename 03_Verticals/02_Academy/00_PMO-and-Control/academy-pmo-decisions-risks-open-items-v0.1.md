@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 165 grouped matches, 1 partial group with a draft and 18 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 169 grouped matches, 1 partial group with a draft and 14 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -199,4 +199,8 @@ When an item changes, record the decision in the existing authoritative master a
 
 **Eight-group comparison:** [[academy-level3-eight-readiness-and-continuity-comparison-v0.1|five grouped matches, one draft and two still partial/unverified]]. Open policies and readiness are not decisions or passed tests.
 
-**Next draft:** [[academy-learning-continuity-and-recovery-handoffs-batch-v0.1|learning continuity and recovery handoffs]] proposes twelve conditions. One Blueprint group remains partial pending review.
+**D-515 approved:** [[academy-learning-continuity-and-recovery-handoffs-batch-v1.0|learning continuity and recovery handoffs]], integrated into [[academy-content-learning-delivery-detailed-specification-v2.0|Content v2.0]].
+
+**Eight-group comparison:** [[academy-level3-eight-operating-persona-and-programme-comparisons-v0.1|three grouped matches, one draft and four still partial/unverified]]. Remaining programme ownership and system-wide reconciliation are not inferred as complete.
+
+**Next draft:** [[academy-persona-classification-and-task-authority-batch-v0.1|persona classification and task authority]] proposes twelve conditions. One persona group remains partial pending review.
