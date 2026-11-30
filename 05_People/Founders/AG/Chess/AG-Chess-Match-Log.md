@@ -92,18 +92,18 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting Black (agent) — move 6
-**Current position FEN:** `rnbqk2r/pp2bppp/2p1pn2/3p4/3P4/2N1PQ2/PPP1NPPP/R1B1KB1R w KQkq - 2 6`
+**Status:** awaiting Black (agent) — move 7
+**Current position FEN:** `rnbq1rk1/pp2bppp/2p1pn2/3p4/3P1N2/2N1PQ2/PPP2PPP/R1B1KB1R w KQ - 4 7`
 
 ```
-8  r n b q k . . r     White (AG) at the top — f8 bishop left, g8 horse gone
+8  r n b q . r k .     White (AG) has castled short
 7  p p . . b p p p     e7 Black bishop, c7 empty
 6  . . p . p n . .     c6 + e6 Black soldiers, f6 Black horse
 5  . . . p . . . .     d5 Black soldier
-4  . . . P . . . .     d4 White soldier
+4  . . . P . N . .     d4 White soldier, f4 White horse
 3  . . N . P Q . .     c3 White horse, e3 White soldier, f3 White queen
-2  P P P . N P P P     e2 White horse
-1  R . B . K B . R     Black (agent) at the bottom — b1, g1 empty
+2  P P P . . P P P     (e2 empty)
+1  R . B . K B . R     Black (agent) at the bottom
    a b c d e f g h
 ```
 
@@ -118,7 +118,8 @@ The agent translates these into standard chess notation internally, because that
 | 3 | H B1–C3 | S E7–E6 |
 | 4 | Q D1–F3 | S C7–C6 |
 | 5 | H G1–E2 | B F8–E7 |
-| 6 | — | — |
+| 6 | H E2–F4 | O–O (K G8, R F8) |
+| 7 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -130,6 +131,10 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **6…O–O** (move 6, after `6.Nf4`). White's horse on f4 eyes e6 and d5. Castling gets the king off the e-file (my queen on f3 makes e-file tactics plausible) and tucks the rook on f8 behind the f-file. Scripted audit of every White capture available after castling:
+  - `Nxe6` → recaptured by `...Bxe6` or `...fxe6` (horse for a soldier, bad for White),
+  - `Nfxd5`, `Ncxd5`, `Qxd5` → all met by `...cxd5`/`...exd5`/`...Nxd5`/`...Qxd5` (d5 has four defenders: c6, e6, f6, d8).
+  Nothing is hanging, and d5 is defended four times over.
 - **5…Be7** (move 5, after `5.Nge2`). Develops the f8 bishop, connects the rooks, prepares castling. Scripted audit after the move lists White captures `Qxf6`, `Qxd5`, `Nxd5`; each loses material for White — `Qxf6` is met by `...Bxf6` (now possible *because* the bishop is on e7) or `...gxf6`, `Qxd5` by four recaptures, and `Nxd5` by four recaptures.
 - **5…Nbd7 (void).** AG called it a check; it is not — the b5–e8 diagonal is blocked by the c6 soldier (verified: `between(b5,e8) == [c6,d7]`, c6 occupied). Accepted as the plain bishop move. My reply develops the b8 horse to d7, which covers c5/e5/c6-ish squares and supports the centre. Audit: White's captures afterwards are `Bxc6`, `Qxf6`, `Qxd5`, `Nxd5` — `Bxc6` just wins a soldier for a bishop after `...bxc6` (bad for White), and the rest lose the queen or a horse as already established. Nothing hangs.
 - **4…c6** (move 4, after `4.Qf3`). The queen on f3 eyes d5 and f6, so the first job is to make d5 solid. `...c6` adds a third defender to d5 and stops `Nc3` hopping into b4/d5 lines. Scripted audit after the move still lists White captures `Qxf6`, `Qxd5`, `Nxd5` — all cost White more than they win: `Qxd5` loses the queen to `...cxd5`/`...Qxd5`/`...exd5`/`...Nxd5`, `Qxf6` loses the queen to `...Qxf6` (or gains only a horse for a queen after `...gxf6`), and `Nxd5` loses a horse to any of four recaptures. Nothing hangs.
