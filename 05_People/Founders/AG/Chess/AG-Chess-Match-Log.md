@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.19
-canon_version: v1.19
+version: v1.20
+canon_version: v1.20
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.19)
+## 1. THE AGREED PROTOCOL (as of v1.20)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -92,22 +92,22 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 54
-**Current position FEN:** `8/pp3k2/2p5/8/6p1/8/1K2n3/8 w - - 0 54`
+**Status:** awaiting White (AG) — move 55
+**Current position FEN:** `8/pp3k2/2p5/8/8/6p1/2K1n3/8 w - - 0 55`
 
 ```
 8  . . . . . . . .     (empty)
 7  p p . . . k . .     f7 Black king; a7 + b7 soldiers
 6  . . p . . . . .     c6 Black soldier
 5  . . . . . . . .     (empty)
-4  . . . . . . p .     g4 Black soldier
-3  . . . . . . . .     (empty)
-2  . K . . n . . .     b2 White king (bare king), e2 Black horse
+4  . . . . . . . .     (empty)
+3  . . . . . . p .     g3 Black soldier (one step from g2)
+2  . . K . n . . .     c2 White king (bare king), e2 Black horse
 1  . . . . . . . .     (empty)
    a b c d e f g h
 ```
 
-**Material: White 0 (lone king) / Black 715 (king + horse + four soldiers). No draw available to White: no stalemate (six legal king moves), no repetition, 50-move clock at 0 because the soldiers keep advancing.**
+**Material: White 0 (lone king) / Black 715 (king + horse + four soldiers). No draw: no stalemate (six legal king moves), no repetition, 50-move clock at 0.**
 
 **Black's opening reasoning (kept here, not in chat):** against `1.e3` the centre is free, so `...d5` claims it for nothing and stops White from building `d4+e4` unopposed. Every Black piece stays on a natural square.
 
@@ -168,11 +168,13 @@ The agent translates these into standard chess notation internally, because that
 | 51 | K A4–A3 | H C3×E2 |
 | 52 | K A3×A2 | S G6–G5 |
 | 53 | K A2–B2 | S G5–G4 |
+| 54 | K B2–C2 | S G4–G3 |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
 **Move-by-move reasoning (agent):**
 
+- **54…g3** (move 54, after `54.Kc2`). The king stepped toward the g-file, so the soldier takes the next step: **`...g3`**. Audit: **no check**, **no stalemate** (six legal king moves: `Kb1`, `Kb2`, `Kb3`, `Kd1`, `Kd2`, `Kd3`), the g3 soldier is **attacked by nothing** (`attackers(WHITE,'g3') == []`), and White has **no capture available at all**. The king is still far too distant: from c2 it is four moves from g3, and the soldier needs two (**g3 → g2 → g1=Q**). The e2 horse keeps covering the d4/f4/e3/f0-ish approaches. Searches: all sane moves score +715 — the ending is won — so technique decided it: advance the runner, do not allow stalemate, keep the horse safe.
 - **53…g4** (move 53, after `53.Kb2`). The bare king shuffled to b2, so the soldier keeps walking: **`...g4`**. Audit: **no check**, White has **no capture anywhere on the board** (`legal_moves` filtered for captures is empty), **no stalemate** (six legal king moves: `Ka1`, `Ka2`, `Ka3`, `Kb1`, `Kb3`, `Kc2`), and the g4 soldier is **attacked by nothing** (`attackers(WHITE,'g4') == []`). The race is trivially won: g4 → g3 → g2 → g1 promotes in four pushes, while White's king on b2 is five squares from g3 and cannot reach the file in time; the horse on e2 also covers the g1/g3 approach squares if the king tries to run. Searches: everything scores +715 (the position is won), so the criterion was technique — keep marching the most advanced soldier and never allow stalemate. Note for the record: AG queried White's legal move at move 53 and proposed `K A2–A3`; the point was that `A2 → A3` is legal but simply loses a tempo, and `K A2–B2` is the stronger try, which is the move AG then played.
 - **52…g5** (move 52, after `52.Kxa2`). White's king took the bishop — the last material it could reach — leaving a **lone king**. The correct technique in a bare-king ending is to advance the soldiers, not to chase with pieces, so the g6 soldier steps to g5 and starts the march. Why not something flashier: nothing else is needed. White's king is on a2 and the g-soldier is six files away; the g-pawn promotes in five pushes with the horse covering the promotion square's approach. Audit: **no check**, White has **no capture at all** (`legal_moves` filtered for captures is empty), **no stalemate** (White has five legal king moves: `Ka1`, `Ka3`, `Kb1`, `Kb2`, `Kb3`), and there is **no draw by the 50-move rule** to worry about — the halfmove clock is 0 and every pawn push resets it. Draw-claim check (AG raised this in chat): a bare king cannot draw this by stalemate, repetition or the 50-move rule. Black owns four mobile soldiers and a horse; the win is a matter of technique. Searches: at depths 4 and 6 every sensible soldier push and every horse move rates the same (+715 black view) — the position is simply won — so the criterion was technique (advance the farthest soldier) rather than score.
 - **51…Nxe2** (move 51, after `51.Ka3`). The fork has to be cashed: the c3 horse takes the **queen on e2**, and the square is safe — e2 is **attacked by nothing of White's** (`attackers(WHITE,'e2') == []`), and the White king on a3 is three files away. Material: **White 0 / Black 1050** — a bare king against a king, bishop, horse and four soldiers. Audit: the move gives no check, White has **no mate-in-one**, no capture except `Kxa2` (grabbing the bishop, which is worth less than the horse — after it White is a lone king against horse + four soldiers), and **no stalemate** in any of White's four replies (checked explicitly for `Ka4`, `Kb2`, `Kb4`, `Kxa2`; in three of them White still has a legal move after my next move too, so there is no accidental draw). Searches: **`...Nxe2` is first by a huge margin** (+715 black view at depth 4) against +100 for `...Nb5+` and 0 for `...Bd5`. Taking the queen is simply the whole point of the preceding four moves.
@@ -396,6 +398,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.20 | 2026-11-29 | Game 3 moves 54 recorded (`54.Kc2`, `54…g3`). Live FEN, diagram and status moved to move 55. |
 | v1.19 | 2026-11-29 | Game 3 moves 53 recorded (`53.Kb2`, `53…g4`). Soldier march continues; same draw-claim audit. Live FEN, diagram and status moved to move 54. |
 | v1.18 | 2026-11-29 | Game 3 moves 52 recorded (`52.Kxa2`, `52…g5`). White is a bare king; Black begins the soldier march. Draw-claim check recorded (no stalemate, no repetition, 50-move clock at 0). Live FEN, diagram and status moved to move 53. |
 | v1.17 | 2026-11-29 | Game 3 moves 51 recorded (`51.Ka3`, `51…Nxe2`). The horse collects the White queen — White is left with a bare king, 0 v 1050. Live FEN, diagram and status moved to move 52. |
