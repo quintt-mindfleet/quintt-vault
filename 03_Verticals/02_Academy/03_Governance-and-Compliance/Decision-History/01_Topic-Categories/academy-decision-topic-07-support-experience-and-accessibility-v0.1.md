@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 109; indexed master decisions D-001–504. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 110; indexed master decisions D-001–505. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -166,6 +166,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-445** — Founder approved the selected A12 learning, memory, assessment, safety and support lifecycle batch presented in…
 - **D-471** — Founder approved the 12 communications drafts at their stated scope and directed the six-folder architecture…
 - **D-497** — Founder approved the ten-action platform support and organisation matrix draft and directed the next batch.
+- **D-505** — Founder approved twelve optional learning reminder boundary conditions and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
