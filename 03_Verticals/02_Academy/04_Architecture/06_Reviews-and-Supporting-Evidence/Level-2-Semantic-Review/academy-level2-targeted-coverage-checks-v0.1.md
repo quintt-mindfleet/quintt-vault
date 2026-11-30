@@ -64,6 +64,24 @@ These checks address only the named grouped wording; they are not an atomic audi
 | PRO-15 | These boundaries keep bucket, provider terms/rights, human capacity, production choice and applicable release decisions separately open; no provider or operation is authorised. [[academy-l2-programme-content-change-and-localisation-v1.0]]; [[academy-l2-data-service-and-operational-boundaries-v1.0]]; [[academy-l2-orbi-support-allowance-and-human-route-v1.0]]. |
 | TUT-16 | Session review, privacy/retention, accessibility, audio provider/rights and cost documents explicitly leave relevant decisions open and do not grant release. [[academy-l2-reviewed-learning-session-evidence-v1.0]]; [[academy-l2-learner-memory-and-record-boundaries-v1.0]]; [[academy-l2-programme-content-change-and-localisation-v1.0]]; [[academy-l2-tutor-usage-and-cost-attribution-v1.0]]. |
 
+## COR-18 — item-by-item disposition of open work
+
+[[academy-corpus-and-persona-knowledge-boundary-v1.1|Corpus Foundation §4]] lists required further work, not a direction to settle every later operational, legal or technical choice now. The following compares each item with the approved Level 2 logical boundary; an open detail is not counted as a missing architecture file merely because no value has been selected.
+
+| Source item | Approved Level 2 handling and remaining decision |
+|---|---|
+| Content admission and publication; source/version lineage | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Corpus admission]] and [[academy-l2-content-release-dependency-and-withdrawal-v1.0|release dependencies]] map human review, approval, conversion/lineage and access; exact publication mechanism, criteria and identifiers remain open. |
+| Representations, scoped retrieval and operational data | Corpus admission maps task-scoped independent checks; [[academy-l2-data-service-and-operational-boundaries-v1.0|data services]] separates controlled interfaces. Index, representation, production service and topology remain open. |
+| Persona identities, human reviewers and collaboration | [[academy-l2-persona-authority-and-handoff-v1.0|Persona authority]] distinguishes identities, assigns current Founder reviewer and checks handoffs independently; [[academy-l2-persona-charter-change-and-review-v1.0|charter lifecycle]] routes an unavailable later reviewer via Masterpod. Actual identity mechanism and future reviewer assignment remain open. |
+| Denied requests | Persona authority keeps actual denials blocked, routes each to Founder with minimised evidence, preserves retries and requires fresh checks. Queue capacity, notification, legal basis and operations remain open. |
+| Incidents | [[academy-l2-incident-triage-containment-and-recovery-v1.0|Incident triage]] assigns human review, containment, evidence and controlled recovery; human capacity, procedures and escalation criteria remain open. |
+| Minimisation, retention and lawful processing | [[academy-l2-learner-memory-and-record-boundaries-v1.0|Learner record boundary]] and data services distinguish purposes and authorised minimal data. Retention, lawful basis and legal/privacy decisions remain open. |
+| Tests and evidence | Corpus admission identifies representative permission/correction cases and scoped approved, excluded and rejected evidence; persona authority requires review of relevant safety tests. Exact criteria, evidence, responsibility and results remain open; tests are unexecuted. |
+| Provider and regional controls | [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0|Model boundary]] requires assessment of the actual provider, location, task and data. Provider terms, geography evidence, production selection and controls remain open. |
+| Support/Ethics and release-scope amendments; applicable legacy/canon | Persona authority describes current approved scopes, not automatic expansion; charter lifecycle requires separate source-conflict and change review. The later approved [[academy-fresh-build-legacy-applicability-decision-v1.0|D-435/D-436 fresh-build applicability decision]] makes old Academy legacy historical by default but retains approved current baselines and applicable non-legacy canon; it does not erase safeguards or authorise implementation. Any required future scope/canon change needs its own authority. |
+
+This disposition maps logical responsibilities and preserves every named later choice; it does not establish that those choices, release gates, legal reviews or tests are completed.
+
 ## Unresolved items that must not be mistaken for gaps already proved
 
 **TUT-02 candidate gap:** Tutor Foundation §3 permits learners to reduce or turn off optional in-lesson prompts while retaining required milestone sessions and essential notices. [[academy-l2-learning-reminder-eligibility-and-stop-v1.0|Optional email reminders]] and [[academy-level2-view-tutor-v1.0|Tutor view]] address related controls, but neither explicitly states the full in-lesson prompt control and exceptions. Confirm against remaining approved Level 2 documents; distinguish in-lesson prompts from optional re-engagement emails before deciding whether a new or amended Level 2 boundary is needed. This is a finding to verify, not approval or a claim that no other evidence exists.
@@ -74,7 +92,7 @@ These checks address only the named grouped wording; they are not an atomic audi
 - PRO-05: approved programme foundation §3 states that FDE uses units, while the reviewed Level 2 ordered-lesson and programme-view wording says FDE may have units. This potential precision mismatch requires checking against the actual approved programme sources and other Level 2 evidence before proposing a controlled change; it does not authorise restructuring.
 - COR-05: the source does not itself authorise changes to model weights; approved Level 2 evidence explicitly prohibits unauthorised learner-data provider training and automatic corpus import, but the model-weight aspect needs closer source-to-Level-2 assessment before classifying it as a missing architecture rule.
 - COR-08 now has a grouped match in the independently enforced source checks and the integrated map’s warning on diagram-level separation. Implementation proof remains open.
-- COR-18: several deliberately open decisions are separately identified in Level 2, but verify each individually and distinguish an open later policy from a missing logical responsibility.
+- COR-18: the item-by-item mapping above records approved logical responsibilities and leaves later choices, legal reviews and release tests open.
 
 Further work must split all grouped rows where independent conditions matter, review actual approved wording and action ownership, compare all 272 authorisation cells semantically and reconcile shared requirements across foundations. The current group counts do not establish a complete requirement inventory or an exact missing-document count.
 
@@ -85,3 +103,4 @@ Further work must split all grouped rows where independent conditions matter, re
 | v0.1 | 2026-11-23 | Checked five operating groups and one corpus group against named approved Level 2 sources; recorded unresolved conditions without claiming full verification. |
 | v0.1 | 2026-11-23 | Compared 19 additional grouped concerns against approved Level 2 evidence and flagged possible in-lesson prompt-control gap for further review. |
 | v0.1 | 2026-11-23 | Documented seven further grouped matches and remaining assessment, prompt and authorisation issues. |
+| v0.1 | 2026-11-23 | Mapped the COR-18 open-work items to approved boundaries and distinguished later decisions from completed controls. |
