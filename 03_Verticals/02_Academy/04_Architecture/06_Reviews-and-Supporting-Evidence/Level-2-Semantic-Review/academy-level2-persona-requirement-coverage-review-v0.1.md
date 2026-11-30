@@ -25,7 +25,7 @@ Working source-to-Level-2 review of [[academy-persona-foundation-architecture-v1
 | PER-04 | §1, §3 | Resources and recipients are individually authorised; no inherited handoff privileges or unrestricted credentials. | [[academy-l2-persona-tool-admission-and-action-boundary-v1.0|Level 2 boundary]] | A |
 | PER-05 | §1–2 | Accountable human oversight applies; routine authorised responses need not individually be preapproved, while formal decisions remain human. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
 | PER-06 | §1, §6 | Record minimised linked evidence of actor, context, decision and outcome; tracing does not grant full conversation access. | [[academy-l2-trace-access-correction-and-disposal-v1.0|Level 2 boundary]] | A |
-| PER-07 | §1 | Wider workforce numbers and historical persona directories describe vision or legacy, not automatic Academy grants or a build commitment. | [[academy-l2-persona-charter-change-and-review-v1.0|Level 2 boundary]] | U |
+| PER-07 | §1 | Wider workforce numbers and historical persona directories describe vision or legacy, not automatic Academy grants or a build commitment. | [[academy-l2-persona-vision-and-legacy-source-boundary-v1.0|approved Level 2 clarification]] | A |
 | PER-08 | §2 | Lumi teaches entitled learners without access to protected keys or independent formal decisions; free preview has no teaching Tutor. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
 | PER-09 | §2 | Orbi offers routine support and human handoff without automatic refunds, account changes or Tutor-entitlement bypass. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
 | PER-10 | §2 | Pris advises on scoped disclosure or audits; it neither enforces access nor monitors all private conversations. | [[academy-l2-support-disclosure-and-human-review-v1.0|Level 2 boundary]] | A |
@@ -50,8 +50,8 @@ Working source-to-Level-2 review of [[academy-persona-foundation-architecture-v1
 | Measure | Count |
 |---|---:|
 | Reviewer-defined groupings | 25 |
-| Preliminary approved coverage matches | 24 |
-| Further verification needed | 1 |
+| Preliminary approved coverage matches | 25 |
+| Further verification needed | 0 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -65,3 +65,4 @@ Only the listed groupings have been compared; U items and a finer-grained source
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
 | v0.1 | 2026-11-23 | Mapped PER-02 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
 | v0.1 | 2026-11-23 | Mapped PER-25 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
+| v0.1 | 2026-11-23 | Linked PER-07 to its approved Level 2 clarification (D-490); full atomic verification remains open. |

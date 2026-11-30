@@ -20,7 +20,7 @@ Working grouped comparison against [[academy-tutor-architecture-v1.2]]. Rows are
 | ID | Source | Requirement grouping | Level 2 evidence | Status |
 |---|---|---|---|---|
 | TUT-01 | §3 | Tutor is identified as AI, follows approved sequence, adapts explanation/practice and does not silently change requirements. | [[academy-l2-governed-learner-journey-v1.0|Level 2 boundary]] | A |
-| TUT-02 | §3 | Learners control optional prompts; required sessions and essential notices are not suppressed. | [[academy-l2-tutor-teaching-and-context-v1.0|Level 2 boundary]] | U |
+| TUT-02 | §3 | Learners control optional prompts; required sessions and essential notices are not suppressed. | [[academy-l2-learner-in-lesson-prompt-preference-v1.0|approved Level 2 clarification]] | A |
 | TUT-03 | §3, §7 | Distinguish approved curriculum, learner facts, inference and uncertainty; escalate appropriately without inventing certainty. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
 | TUT-04 | §4–5 | Support seven behaviour families and sixteen named teaching styles as target repertoire; selection and safeguards follow learner objective and programme rules. | [[academy-l2-tutor-style-selection-and-safeguards-v1.0|approved Level 2 evidence]]; [[academy-l2-tutor-teaching-and-context-v1.0|approved Level 2 evidence]] | A |
 | TUT-05 | §6 | Adapt support by learner context without assuming a universal mode or changing formal assessment hint rules. | [[academy-l2-tutor-style-selection-and-safeguards-v1.0|approved Level 2 evidence]] | A |
@@ -41,8 +41,8 @@ Working grouped comparison against [[academy-tutor-architecture-v1.2]]. Rows are
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 16 |
-| Preliminary approved coverage matches | 15 |
-| Further verification needed | 1 |
+| Preliminary approved coverage matches | 16 |
+| Further verification needed | 0 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -55,3 +55,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
 | v0.1 | 2026-11-23 | Mapped TUT-16 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
+| v0.1 | 2026-11-23 | Linked TUT-02 to its approved Level 2 clarification (D-490); full atomic verification remains open. |

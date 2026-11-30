@@ -23,7 +23,7 @@ Working source-to-Level-2 review of [[academy-corpus-and-persona-knowledge-bound
 | COR-02 | §1–2 | Use relevant material for learner/task, including earlier material only when entitlement and programme rules allow. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
 | COR-03 | §1 | Distinguish curriculum, learner facts, illustrative reasoning and uncertainty; never silently change the required path. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
 | COR-04 | §1–2 | The vault is an authoring source, not an assumed runtime; govern conversion, source versions, releases and file lineage. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
-| COR-05 | §1–2 | Do not authorise learner-data model training, automatic ingestion or model-weight changes merely by this foundation. | [[academy-l2-data-service-and-operational-boundaries-v1.0|Level 2 boundary]] | U |
+| COR-05 | §1–2 | Do not authorise learner-data model training, automatic ingestion or model-weight changes merely by this foundation. | [[academy-l2-corpus-model-weight-authority-boundary-v1.0|approved Level 2 clarification]] | A |
 | COR-06 | §2 admission | Admit only appropriate explicitly approved material; deny unknown approval, classification or access. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
 | COR-07 | §2 admission | Separate learner content from protected keys, private assessor guidance, governance, chats and unrelated organisation/learner data. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
 | COR-08 | §2 admission, §3 | Enforce access independently; labels, physical separation, prompts and citations alone do not guarantee security; retain existing classification and agent-scope obligations. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|approved Level 2 evidence]]; [[academy-l2-scoped-authorisation-boundaries-v1.0|approved Level 2 evidence]]; [[academy-system-and-component-architecture-v1.1|approved Level 2 evidence]] | A |
@@ -43,8 +43,8 @@ Working source-to-Level-2 review of [[academy-corpus-and-persona-knowledge-bound
 | Measure | Count |
 |---|---:|
 | Reviewer-defined groupings | 18 |
-| Preliminary approved coverage matches | 17 |
-| Further verification needed | 1 |
+| Preliminary approved coverage matches | 18 |
+| Further verification needed | 0 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -58,3 +58,4 @@ Only the listed groupings have been compared; U items and a finer-grained source
 | v0.1 | 2026-11-23 | Rechecked COR-17 against D-435 and approved current safeguards; remaining groupings and fine-grained review remain open. |
 | v0.1 | 2026-11-23 | Mapped COR-08 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
 | v0.1 | 2026-11-23 | Mapped COR-18 open-work items to approved logical boundaries, retaining later decisions and tests as open. |
+| v0.1 | 2026-11-23 | Linked COR-05 to its approved Level 2 clarification (D-490); full atomic verification remains open. |

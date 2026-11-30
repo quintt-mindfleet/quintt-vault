@@ -22,8 +22,8 @@ Working grouped comparison against [[academy-programme-and-content-architecture-
 | PRO-01 | §1–2 | AG and FDE are distinct Quintuple programmes; neither general AI/governance background for AG nor prior coding for FDE is a general learner entry barrier. | [[academy-l2-governed-learner-journey-v1.0|Level 2 boundary]] | A |
 | PRO-02 | §2 | FDE learner purchase is AG+FDE; first two FDE lessons are free preview, and full verified AG completion gates later FDE study, not certificate issuance. | [[academy-l2-ag-completion-and-fde-study-gates-v1.0|Level 2 boundary]] | A |
 | PRO-03 | §2 | The AG FQP gate and experienced-entry FDE FQP practical pre-check are distinct from ordinary FDE learner admission. | [[academy-l2-faculty-qualification-and-assignment-v1.0|Level 2 boundary]] | A |
-| PRO-04 | §2 | Verify factual claims, rights and confidentiality before real cases are used; fictional or sanitised materials do not imply real operating facts. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | U |
-| PRO-05 | §3 | Preserve programme-specific capability, module, lesson, FDE unit and assessment relationships rather than imposing a common legacy hierarchy. | [[academy-l2-ordered-lesson-content-boundaries-v1.0|Level 2 boundary]] | U |
+| PRO-04 | §2 | Verify factual claims, rights and confidentiality before real cases are used; fictional or sanitised materials do not imply real operating facts. | [[academy-l2-real-case-verification-and-approval-v1.0|approved Level 2 clarification]] | A |
+| PRO-05 | §3 | Preserve programme-specific capability, module, lesson, FDE unit and assessment relationships rather than imposing a common legacy hierarchy. | [[academy-l2-fde-unit-and-programme-structure-clarification-v1.0|approved Level 2 clarification]] | A |
 | PRO-06 | §4 | Separate sources, approved curriculum, delivery scripts/assets, practice, formal assessment and internal material with purpose-scoped access. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
 | PRO-07 | §4–5 | English approved programme content is authoritative; scripts derive from it, regional scripts from English script, and reviewed audio from the relevant approved script. | [[academy-l2-programme-content-change-and-localisation-v1.0|Level 2 boundary]] | A |
 | PRO-08 | §5 | Retain programme/capability/source/version/review and dependencies; assess affected content after corrections without automatic regeneration. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | A |
@@ -40,8 +40,8 @@ Working grouped comparison against [[academy-programme-and-content-architecture-
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 15 |
-| Preliminary approved coverage matches | 13 |
-| Further verification needed | 2 |
+| Preliminary approved coverage matches | 15 |
+| Further verification needed | 0 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -54,3 +54,5 @@ These are a preliminary grouping and match count, not an authoritative inventory
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
 | v0.1 | 2026-11-23 | Mapped PRO-15 to approved evidence after direct grouped comparison; individual conditions remain subject to finer-grained review. |
+| v0.1 | 2026-11-23 | Linked PRO-04 to its approved Level 2 clarification (D-490); full atomic verification remains open. |
+| v0.1 | 2026-11-23 | Linked PRO-05 to its approved Level 2 clarification (D-490); full atomic verification remains open. |

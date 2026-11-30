@@ -8,14 +8,14 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, pmopod]
-related: ["[[academy-authorization-architecture-v1.2]]", "[[academy-level2-authorisation-role-cell-reconciliation-v0.1]]", "[[academy-l2-authorisation-exact-source-matrix-boundary-v0.1]]"]
+related: ["[[academy-authorization-architecture-v1.2]]", "[[academy-level2-authorisation-role-cell-reconciliation-v0.1]]", "[[academy-l2-authorisation-exact-source-matrix-boundary-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/06_Reviews-and-Supporting-Evidence/Level-2-Semantic-Review/academy-level2-authorisation-downstream-action-check-v0.1.md"
 tags: [academy, architecture, level-2, authorisation, verification, draft]
 ---
 
 # Authorisation — cited downstream action comparison
 
-For each of the 59 source actions, this check retrieves the *actual text* of the specific approved detailed-specification requirement previously identified in [[academy-level2-authorisation-role-cell-reconciliation-v0.1|role-cell reconciliation]], and preserves its pre-existing comparison finding. The proposed [[academy-l2-authorisation-exact-source-matrix-boundary-v0.1|exact action boundary]] brings all source cells and conditions together for review. Original Level 1 remains authoritative; specifications are later-layer evidence, not substitutes for approved Level 2. Source rows/cells were separately checked in the five named action comparisons linked from the [[academy-level2-nine-foundation-coverage-baseline-v0.1|baseline]].
+For each of the 59 source actions, this check retrieves the *actual text* of the specific approved detailed-specification requirement previously identified in [[academy-level2-authorisation-role-cell-reconciliation-v0.1|role-cell reconciliation]], and preserves its pre-existing comparison finding. The proposed [[academy-l2-authorisation-exact-source-matrix-boundary-v1.0|exact action boundary]] brings all source cells and conditions together for review. Original Level 1 remains authoritative; specifications are later-layer evidence, not substitutes for approved Level 2. Source rows/cells were separately checked in the five named action comparisons linked from the [[academy-level2-nine-foundation-coverage-baseline-v0.1|baseline]].
 
 **Interpretation:** a cited requirement may support only a related part of an action. Its omission of a role or condition is not a grant, direct contradiction or complete independent equivalence; use the source matrix and approved action boundary. The comparisons below are limited to these cited requirements and the explicitly named Level 2 action boundaries, not every statement in every downstream document. Cells are not implementation tests. Check a conflict in its whole source context before amending a locked specification.
 

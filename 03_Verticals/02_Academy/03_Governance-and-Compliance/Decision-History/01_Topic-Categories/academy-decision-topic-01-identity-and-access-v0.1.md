@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 223; indexed master decisions D-001–489. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 224; indexed master decisions D-001–490. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -283,6 +283,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 - **D-448** — Founder approved the selected candidate verification authoring batch presented in PR #637 and directed further…
 - **D-483** — Founder approved the five Level 2 boundary drafts and the controlled Authorisation view amendment from PR #684…
+- **D-490** — Founder approved the nine Level 2 clarification drafts presented in PRs #701 and #702 and directed completion…
 
 
 <!-- DECISION-IDS:END -->

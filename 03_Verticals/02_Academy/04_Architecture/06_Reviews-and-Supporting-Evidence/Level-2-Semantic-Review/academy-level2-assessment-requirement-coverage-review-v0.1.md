@@ -30,7 +30,7 @@ Working grouped comparison against [[academy-assessment-and-certification-archit
 | ASS-09 | §7 | Quintuple appoints approved assessors; faculty, assessor and certificate roles are distinct, scoped and conflict-controlled. | [[academy-l2-faculty-qualification-and-assignment-v1.0|Level 2 boundary]] | A |
 | ASS-10 | §8 | Protect questions, keys and guidance; disclose programme-specific assistance rules and prevent automatically penalising misconduct flags. | [[academy-l2-assessment-fairness-and-review-handoffs-v1.0|Fairness]]; [[academy-l2-formal-assessment-and-certification-v1.0|Formal assessment and protected material]] | A |
 | ASS-11 | §8 | Provide meaningful feedback, challenge, conflict-managed review, accommodations and fair interruption handling without invented attempts or deadlines. | [[academy-l2-assessment-fairness-and-review-handoffs-v1.0|Level 2 boundary]] | A |
-| ASS-12 | §8 | Expected review windows, delay notice and learner copy of their submitted assessment require authorised, privacy-safe handling. | [[academy-l2-assessment-evidence-rights-and-certificate-review-v1.0|Level 2 boundary]] | U |
+| ASS-12 | §8 | Expected review windows, delay notice and learner copy of their submitted assessment require authorised, privacy-safe handling. | [[academy-l2-assessment-review-window-and-delay-v1.0|approved Level 2 clarification]] | A |
 | ASS-13 | §8–10 | Curriculum or translation change triggers assessment impact review and language fairness; preserve source standards and learner version. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | A |
 | ASS-14 | §9 | Certificate requires approved independent human decision and programme completion; authorised correction/revocation and challenge are separate. | [[academy-l2-formal-assessment-and-certification-v1.0|Level 2 boundary]] | A |
 | ASS-15 | §9 | A B2B learner can retain an earned certificate after sponsorship ends without access to organisation records; verification reveals only necessary detail. | [[academy-l2-assessment-evidence-rights-and-certificate-review-v1.0|approved Level 2 evidence]] | A |
@@ -42,8 +42,8 @@ Working grouped comparison against [[academy-assessment-and-certification-archit
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 17 |
-| Preliminary approved coverage matches | 16 |
-| Further verification needed | 1 |
+| Preliminary approved coverage matches | 17 |
+| Further verification needed | 0 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -55,3 +55,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
+| v0.1 | 2026-11-23 | Linked ASS-12 to its approved Level 2 clarification (D-490); full atomic verification remains open. |
