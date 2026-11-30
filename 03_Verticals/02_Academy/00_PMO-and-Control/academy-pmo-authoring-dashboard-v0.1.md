@@ -308,3 +308,5 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 **D-557:** [[academy-connected-platform-pillar-approval-decision-v1.0|Eight connected platform pillar drafts]] approved at stated working scope; [[academy-platform-contracts-data-verification-batch-v0.1|subsequent API/data/verification batch]] remains draft. No implementation or release approval.
 
 **D-558:** [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|Role templates, reporting and persona recommendations]] approved; [[academy-authorization-architecture-v1.6|Authorization v1.6]] is the controlled successor. [[academy-operation-level-platform-design-batch-v0.1|Eight operation-level build designs]] remain working drafts.
+
+**D-559:** [[academy-operation-level-platform-design-batch-approval-v1.0|Operation-level design batch]] approved at stated working scope; the [[academy-contract-integrity-verification-batch-v0.1|next contract/integrity/verification batch]] remains draft. No development or tests authorised.

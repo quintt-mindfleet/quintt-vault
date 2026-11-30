@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 21 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 400 |
+| `04_Architecture` | 401 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 86 |
+| `09_Engineering-and-Build` | 95 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -195,3 +195,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-557:** [[academy-connected-platform-pillar-approval-decision-v1.0|Eight connected platform pillar drafts]] approved at stated working scope; [[academy-platform-contracts-data-verification-batch-v0.1|subsequent API/data/verification batch]] remains draft. No implementation or release approval.
 
 **D-558:** [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|Role templates, reporting and persona recommendations]] approved; [[academy-authorization-architecture-v1.6|Authorization v1.6]] is the controlled successor. [[academy-operation-level-platform-design-batch-v0.1|Eight operation-level build designs]] remain working drafts.
+
+**D-559:** [[academy-operation-level-platform-design-batch-approval-v1.0|Operation-level design batch]] approved at stated working scope; the [[academy-contract-integrity-verification-batch-v0.1|next contract/integrity/verification batch]] remains draft. No development or tests authorised.
