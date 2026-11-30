@@ -542,6 +542,7 @@ tags: [academy, pmo, decisions, living]
 | D-522 | Decision | Founder approved twelve support and entitlement action handoff conditions and requested completion of the remaining six unverified groups. | Integrate exact conditions and candidate checks into controlled Support and Organisation successors; preserve predecessors. Compare the six remaining groups to source evidence and report unresolved issues without inferring verification, policy decisions, implementation or release. |
 | D-523 | Decision | Founder approved the six-group and system-handoff review findings, including the identified routine-persona-review source discrepancy. | Preserve the review as approved evidence and its six unverified dispositions; do not infer approval of a locked-source amendment, policy change, test, implementation or release. Prepare a narrowly scoped Corpus wording proposal for separate review. |
 | D-524 | Decision | Founder approved the exact proposed Corpus routine persona review wording and requested a status assessment against the agreed Level 3 scope. | Create a controlled Corpus v1.2 with the single sentence replacement; preserve v1.1 and other protections. Report scope-area evidence and outstanding verification without asserting policy decisions, executed tests, implementation or release. |
+| D-525 | Decision | Founder approved the presented programme capability-to-formal-evidence comparison and asked whether Level 3 is complete. | Preserve the comparison as an approved review aid; retain its stated limits, remaining unverified groups and separate decisions. Approval does not change programme standards, approve source amendments, establish completed tests or authorise implementation or release. |
 
 ## Changelog
 
@@ -648,3 +649,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of support and entitlement action handoffs (D-522). |
 | v0.1 | 2026-11-23 | Recorded Founder approval of six-group review findings (D-523); no source amendment or release follows. |
 | v0.1 | 2026-11-23 | Recorded approval of the scoped Corpus routine review correction and requested Level 3 scope status (D-524). |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the programme capability-to-formal-evidence comparison (D-525); remaining Level 3 and release work stays open. |

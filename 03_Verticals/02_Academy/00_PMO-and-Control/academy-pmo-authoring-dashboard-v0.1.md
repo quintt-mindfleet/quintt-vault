@@ -256,3 +256,5 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 **Closure in progress:** [[academy-six-group-closure-and-level4-access-workpack-v0.1|six-group closure and Level 4 access workpack]] starts the three workstreams, selected access/isolation cases and decision dependencies. At the time all six remained U; subsequent COR-18 grouped coverage is closed by the item-by-item comparison. No controls or tests are claimed operational.
 
 **Programme comparison:** [[academy-programme-capability-formal-evidence-comparison-v0.1|17-capability formal-evidence comparison]] and [[academy-programme-actual-lesson-practice-inventory-v0.1|61 actual lesson-practice source inventory]] are now available. LEA-07 and ASS-01 remain U pending semantic review and resolution of any final-standard gaps.
+
+**D-525:** Founder approved the [[academy-programme-capability-formal-evidence-comparison-v1.0|programme capability-to-formal-evidence comparison]] as a review aid; its predecessor and stated limitations remain. The queue remains 179 C / 5 U; no new assessment standard or release is approved.
