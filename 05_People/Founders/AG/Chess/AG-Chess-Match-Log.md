@@ -97,7 +97,7 @@ The agent translates these into standard chess notation internally, because that
 
 ```
 8  r . b . . r k .     Black king castled short
-7  p p . . . p . .     a7 + b7 + c6 + e6 + f7 Black soldiers
+7  p p . . . p . .     a7 + b7 + f7 Black soldiers (c6, e6 empty)
 6  . . p . p . p .     c6 + e6 + g6 Black soldiers
 5  . . . n . . . .     d5 Black horse
 4  . . . P . . . .     d4 White soldier
