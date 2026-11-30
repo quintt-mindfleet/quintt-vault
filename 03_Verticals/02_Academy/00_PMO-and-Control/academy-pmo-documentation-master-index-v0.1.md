@@ -243,3 +243,5 @@ tags: [academy, pmo, primary-view, living]
 **Scope overview:** [[academy-level3-scope-status-report-v0.1|twelve-area Level 3 status report]] distinguishes approved and draft material, remaining source verification, decisions and unexecuted checks.
 
 **Further six-group work:** [[academy-level3-six-group-detailed-source-verification-v0.1|detailed source verification]] compares 25 AG companion prompts, five FDE project activities and 17 selected capability/formal-source leads and re-examines the other four groups. None of the six is yet fully verified; no tests or release are claimed.
+
+**Closure in progress:** [[academy-six-group-closure-and-level4-access-workpack-v0.1|six-group closure and Level 4 access workpack]] starts the three workstreams, selected access/isolation cases and decision dependencies. All six groups remain U; no controls or tests are claimed operational.
