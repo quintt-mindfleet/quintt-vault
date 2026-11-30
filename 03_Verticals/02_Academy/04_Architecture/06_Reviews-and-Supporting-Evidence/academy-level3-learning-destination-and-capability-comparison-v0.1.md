@@ -29,3 +29,5 @@ Compared the named grouped source wording and linked approved Level 2 boundaries
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared five learning, assessment and support groups: three grouped matches and two partial drafts. |
+
+**Subsequent decision:** D-510 approved the general conditions in Content v1.8 and Assessment v2.1. The D rows above record their prior review state; actual programme-specific mappings remain partial in the [[academy-level3-grouped-coverage-inventory-v0.1|current inventory]]. [[academy-ag-fde-capability-map-selected-source-comparison-v0.1|Both maps were located]]; their completeness is not asserted.

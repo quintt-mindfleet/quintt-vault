@@ -205,4 +205,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-509 approved:** [[academy-persona-change-evaluation-and-review-boundary-batch-v1.0|persona change evaluation and review]], integrated into [[academy-persona-workforce-coordination-detailed-specification-v1.3|Persona Workforce v1.3]]. One persona group matches at named scope.
 
-**Next draft:** [[academy-programme-capability-map-and-learner-destination-batch-v0.1|programme capability map and learner destination]] proposes twelve conditions; two groups remain partial pending review. Three additional learning/support groups match at named scope only. Actual AG/FDE maps remain to be independently verified or authored.
+**D-510 approved:** [[academy-programme-capability-map-and-learner-destination-batch-v1.0|general capability mapping conditions]], integrated into [[academy-content-learning-delivery-detailed-specification-v1.8|Content v1.8]] and [[academy-assessment-faculty-certificate-detailed-specification-v2.1|Assessment v2.1]]. Approval does not establish the completeness of actual maps.
+
+**Next draft:** [[academy-ag-capability-to-practice-source-trace-batch-v0.1|AG capability-to-practice source trace]] presents nine candidate traces and three safeguards. Both [[academy-ag-fde-capability-map-selected-source-comparison-v0.1|AG and FDE capability maps already exist]]; full activity and formal-evidence mapping remains unverified. Two groups remain partial.
