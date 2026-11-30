@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 93 grouped matches, 1 partial group with a draft and 90 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 93 grouped matches, 2 partial groups with drafts and 89 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -163,4 +163,6 @@ When an item changes, record the decision in the existing authoritative master a
 **D-497 approved:** [[academy-platform-support-and-organisation-role-matrix-amendment-batch-v1.0|platform support and organisation role actions]]; integrated into [[academy-identity-account-access-detailed-specification-v2.0|Identity v2.0]]. AUT-09 and AUT-10 remain partial pending wider checks.
 | v0.1 | 2026-11-23 | D-497 approved ten support/organisation actions; full grouped verification remains open. |
 
-**Next draft:** [[academy-organisation-administration-role-matrix-amendment-batch-v0.1|organisation administration role actions]] contains eleven actions and 44 source cells; downstream conditions and the full group remain open.
+**D-498 approved:** [[academy-organisation-administration-role-matrix-amendment-batch-v1.0|organisation administration role actions]], integrated into [[academy-identity-account-access-detailed-specification-v2.1|Identity v2.1]]. AUT-10 remains unverified at full group scope.
+
+**Next draft:** [[academy-learner-information-and-teaching-role-matrix-amendment-batch-v0.1|learner information and teaching actions]] proposes twelve actions and 60 source cells; AUT-11/12 remain partial pending wider checks.
