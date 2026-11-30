@@ -277,3 +277,4 @@ Work from each exact approved Level 2 document to actual current specification t
 | v0.1 | 2026-11-23 | D-521 approved programme scope handoffs; compared the eight remaining U groups and drafted a final support/entitlement handoff batch. Six groups remain unverified. |
 | v0.1 | 2026-11-23 | D-522 approved support/entitlement handoffs; compared remaining six groups and selected all eleven systems/26 components. Six remain unverified. |
 | v0.1 | 2026-11-23 | D-523 approved review findings, not source amendments; six groups remain unverified. Proposed a narrow Corpus wording correction separately. |
+| v0.1 | 2026-11-23 | D-524 approved one Corpus wording correction; COR-18 and PER-25 still require broader source and scope reconciliation. Group totals unchanged. |

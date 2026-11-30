@@ -51,3 +51,5 @@ If approved exactly, create a versioned successor to [[academy-corpus-and-person
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Proposed one source-faithful sentence replacement and five unexecuted checks following the approved six-group review; no locked source changed. |
+
+**Subsequent approval:** D-524 approved the exact correction in [[academy-corpus-routine-persona-review-controlled-amendment-proposal-v1.0|the approved proposal]] and integrated it into [[academy-corpus-and-persona-knowledge-boundary-v1.2|Corpus v1.2]]. This draft preserves the prior review state; tests remain unexecuted.

@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 361; indexed master decisions D-001–523. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 362; indexed master decisions D-001–524. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -421,6 +421,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-521** — Founder approved twelve programme purpose, ownership and change handoff conditions and requested completion of…
 - **D-522** — Founder approved twelve support and entitlement action handoff conditions and requested completion of the…
 - **D-523** — Founder approved the six-group and system-handoff review findings, including the identified…
+- **D-524** — Founder approved the exact proposed Corpus routine persona review wording and requested a status assessment…
 
 
 <!-- DECISION-IDS:END -->
