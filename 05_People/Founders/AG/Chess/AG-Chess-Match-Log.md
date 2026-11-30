@@ -92,8 +92,8 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 32 (in check)
-**Current position FEN:** `r7/pp1b2k1/2p1ppp1/8/3P4/2Pn4/PP3P2/R3K2Q w Q - 1 32`
+**Status:** awaiting White (AG) — move 33
+**Current position FEN:** `r7/pp1b2k1/2p1ppp1/8/3P4/2P5/Pn1K1P2/R6Q w - - 0 33`
 
 ```
 8  r . . . . . . .     a8 Black rook only (h8 rook has gone to h1)
@@ -101,9 +101,9 @@ The agent translates these into standard chess notation internally, because that
 6  . . p . p p p .     c6 + e6 + f6 + g6 Black soldiers
 5  . . . . . . . .     d5 empty (horse went to f4)
 4  . . . P . . . .     d4 White soldier
-3  . . P n . . . .     c3 White soldier, d3 Black horse
-2  P P . . . P . .     a2 + b2 + f2 White soldiers
-1  R . . . K . . Q     a1 White rook, e1 White king, h1 White queen
+3  . . P . . . . .     c3 White soldier
+2  P n . K . P . .     b2 Black horse, d2 White king; a2 + f2 White soldiers
+1  R . . . . . . Q     a1 White rook, h1 White queen
    a b c d e f g h
 ```
 
@@ -144,7 +144,8 @@ The agent translates these into standard chess notation internally, because that
 | 29 | Q H2–G2 | H D5–F4 |
 | 30 | Q G2–F3 | R H8×H1 + |
 | 31 | Q F3×H1 | H F4–D3 + |
-| 32 | — | — |
+| 32 | K E1–D2 | H D3×B2 |
+| 33 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -156,6 +157,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **32…Nxb2** (move 32, after `32.Kd2`). The horse takes the b2 soldier for free — `attackers(WHITE,'b2')` is empty, and White's only replies that even touch it (`Rb1`, `Qb1`, `c4`, `a4`) all leave it four escape squares (`Nc4+`, `Na4`, `Nd3`, `Nd1`), so it is not losable. Material: **White 1850 / Black 1750** — Black is now within 100 of parity and, with the queen and rook still on, this is a genuinely live game. Audit: White has **no mate-in-one**; its only checks are `Qh8+` (met by `...Rxh8` or `...Kxh8`), `Qh7+`/`Qh6+` (met by `...Kxh7`/`...Kxh6`) and its only capture is `Qxc6` (a soldier; `...bxc6`/`...Bxc6` recaptures). The scripted search gives `...Nxb2` and `...Rh8` equal top marks; `...Nxb2` was chosen because it converts into a permanent material gain rather than shuffling.
 - **31…Nd3+** (move 31, after `31.Qxh1`). Material after the exchange: **White 1950 / Black 1750**. The horse hops back into the middle with check — the king is on e1 and d3 is adjacent on the diagonal, so it is a genuine check with four forced replies (`Ke2`, `Kd2`, `Kf1`, `Kd1`). Why it's the right move: **d3 is attacked by nothing** (`attackers(WHITE,'d3') == []`) and, once the king moves, the horse has **eight** squares (Ne5, Nc5, Nf4, Nb4, Nxf2, Nxb2, Ne1, Nc1) — it cannot be trapped or won, it will collect a soldier on b2 or f2 next (`Nxb2` is free: `attackers(WHITE,'b2')` is empty and White's only capture in reply is `Qxc6`, taking a soldier elsewhere), and it forces the king to declare where it lives before I choose. The scripted search ranks `...Nd3+` far above every rook-shuffle alternative. No White mate-in-one in reply.
 - **30…Rxh1+** (move 30, after `30.Qf3`). White's `Qf3` both answered the attack on the queen *and* attacked my f4 horse (the f4 horse had no defenders), so something had to be done about it. Options checked: `...e5` defends f4 but drops a soldier for nothing after `dxe5 fxe5`, and `...Nd5` retreats the horse but then `Qxd5`/`Qxf6+` costs me material. Chose **`...Rxh1+`**: rook takes the h1 rook *with check*. Verified: White has exactly **two** legal replies, `Kd2` (then `...Rxa1` wins the a1 rook too — material after: White 1450 / Black 2250, i.e. **Black now +800**) and `Qxh1` (the queen must abandon f3 to recapture, after which the f4 horse is attacked by nothing and White is 1950 vs my 1750). Either way the f4 horse survives and Black emerges materially ahead — the first time in this game the scoreboard has actually flipped. No mate threat against me (`Qxf6+` on some lines is only a queen trade).
 - **29…Nf4** (move 29, after `29.Qg2`). With the queen off the h-file the mate threats are gone, so this is a normal move with a real point: the d5 horse jumps to f4, where it **attacks the g2 queen** and, crucially, is attacked by **nothing** — `attackers(WHITE,'f4') == []` — while the g2 queen is defended by **nothing** (`attackers(WHITE,'g2') == []`). It is not a fork that wins material outright, but it forces the queen to move again and the horse is a permanent thorn next to the king. Audit: no White mate-in-one; the capture list after the move is `Qxg6+` (queen takes a soldier — needs the h-file/f-file to be safe, and it just gives up the queen to `...Kxg6`), `Qxc6` (soldier, queen exposed) and `Rxh8` (rook takes a rook — but `...Kxh8` is a fair trade, and this is the one line White might like, so it was checked: after `Rxh8 Kxh8` material is White 1950 / Black 1750, still only +200 for White). `...Rxh1+` also won a rook for a rook (`...Qxh1` recapture) and was rejected as needlessly simplifying into a queen+rook ending when my horse is doing more work. The scripted search ranks `...Nf4` first by a wide margin; every alternative scores ~130 points worse.
