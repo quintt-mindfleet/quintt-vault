@@ -30,8 +30,8 @@ Working source-to-Level-2 review of [[academy-persona-foundation-architecture-v1
 | PER-09 | §2 | Orbi offers routine support and human handoff without automatic refunds, account changes or Tutor-entitlement bypass. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
 | PER-10 | §2 | Pris advises on scoped disclosure or audits; it neither enforces access nor monitors all private conversations. | [[academy-l2-support-disclosure-and-human-review-v1.0|Level 2 boundary]] | A |
 | PER-11 | §2 | Nex prepares denied requests for Founder review without inherited permissions or self-approval. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | A |
-| PER-12 | §2 | Founder is current human reviewer; future dedicated reviewer unavailability routes through Masterpod to Founder; human access is independently checked. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | U |
-| PER-13 | §2 | Identify personas as AI and clarify their roles; a short name is not a separate authority or permission. | [[academy-l2-persona-authority-and-handoff-v1.0|Level 2 boundary]] | U |
+| PER-12 | §2 | Founder is current human reviewer; future dedicated reviewer unavailability routes through Masterpod to Founder; human access is independently checked. | [[academy-l2-persona-charter-change-and-review-v1.0|approved Level 2 evidence]] | A |
+| PER-13 | §2 | Identify personas as AI and clarify their roles; a short name is not a separate authority or permission. | [[academy-l2-persona-charter-change-and-review-v1.0|approved Level 2 evidence]]; [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0|approved Level 2 evidence]]; [[academy-l2-persona-authority-and-handoff-v1.0|approved Level 2 evidence]] | A |
 | PER-14 | §3 | Apply default-deny with current task, role, relationship, account, organisation, entitlement and classification; block when required context or checks fail. | [[academy-l2-current-context-and-revocation-v1.0|Level 2 boundary]] | A |
 | PER-15 | §3 | Sensitive human-support exceptions are independently controlled and do not automatically give personas access; B2C/B2B and sponsor limits persist. | [[academy-l2-sensitive-support-access-and-review-v1.0|Level 2 boundary]] | A |
 | PER-16 | §4 | Use appropriate approved persona knowledge and permitted general explanation without treating model knowledge as approved policy. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|Level 2 boundary]] | A |
@@ -42,7 +42,7 @@ Working source-to-Level-2 review of [[academy-persona-foundation-architecture-v1
 | PER-21 | §6 | Assess model/fallback by task, privacy, geography and approval; no learner-data training approved; India target and fictional-project exception apply. | [[academy-l2-persona-model-selection-and-fallback-boundary-v1.0|Level 2 boundary]] | A |
 | PER-22 | §6 | Founder can pause a capability, persona or all personas; separately authorised people may pause and Founder approves restart after review. | [[academy-l2-trace-pause-and-recovery-v1.0|Level 2 boundary]] | A |
 | PER-23 | §7 | Charters, permissions, models and tools require human-controlled changes, impact assessment, tests and version history. | [[academy-l2-persona-charter-change-and-review-v1.0|Level 2 boundary]] | A |
-| PER-24 | §7 | Prefer synthetic tests; assess allowed/denied, cross-org, assessment, trace and pause cases; failure of required safety tests blocks affected release pending correction and approval. | [[academy-l2-persona-charter-change-and-review-v1.0|Level 2 boundary]] | U |
+| PER-24 | §7 | Prefer synthetic tests; assess allowed/denied, cross-org, assessment, trace and pause cases; failure of required safety tests blocks affected release pending correction and approval. | [[academy-l2-persona-charter-change-and-review-v1.0|approved Level 2 evidence]] | A |
 | PER-25 | §7–8 | Route incidents and governance conflicts to authorised humans; reconcile sources and open scope or charter decisions without silently amending locked material. | [[academy-l2-incident-triage-containment-and-recovery-v1.0|Level 2 boundary]] | U |
 
 ## Working counts
@@ -50,8 +50,8 @@ Working source-to-Level-2 review of [[academy-persona-foundation-architecture-v1
 | Measure | Count |
 |---|---:|
 | Reviewer-defined groupings | 25 |
-| Preliminary approved coverage matches | 19 |
-| Further verification needed | 6 |
+| Preliminary approved coverage matches | 22 |
+| Further verification needed | 3 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -62,3 +62,4 @@ Only the listed groupings have been compared; U items and a finer-grained source
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 requirement grouping review; outstanding comparisons and completeness remain open. |
+| v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |

@@ -33,7 +33,7 @@ Working grouped comparison against [[academy-authorization-architecture-v1.2]]. 
 | AUT-12 | §4.5 | Teaching and assessment matrix: check each role cell, formal assessor assignment versus learner-own and faculty access, certificate authority and self-assessment restriction. | [[academy-l2-teaching-assessment-and-entitlement-authorisation-v1.0|Level 2 boundary]] | U |
 | AUT-13 | §4.6 | Entitlement/payment/seat matrix: check each role/action cell including complimentary access, overrides and suspension/restoration. | [[academy-l2-complimentary-access-and-administrative-override-v1.0|Level 2 boundary]] | U |
 | AUT-14 | §5.1–2 | One learner seat may carry AG or AG+FDE; verification/payment precede invitations, which reserve one seat for seven days with fresh checks on resend. | [[academy-l2-organisation-seats-and-entitlements-v1.0|Level 2 boundary]] | A |
-| AUT-15 | §5.1 | Per-request 25/26 learner-seat threshold and organisation quote/payment verification are separate from access or invitation. | [[academy-l2-organisation-seat-quote-and-payment-verification-v1.0|Level 2 boundary]] | U |
+| AUT-15 | §5.1 | Per-request 25/26 learner-seat threshold and organisation quote/payment verification are separate from access or invitation. | [[academy-l2-organisation-seat-quote-and-payment-verification-v1.0|approved Level 2 evidence]] | A |
 | AUT-16 | §5.3–4 | Programme removal and credit use paid-content-weighted thresholds, programme-specific credits and seat/entitlement distinctions. | [[academy-l2-organisation-seats-and-entitlements-v1.0|Level 2 boundary]] | A |
 | AUT-17 | §5.5 | Suspension and restoration do not themselves constitute removal, credits or automatically pause the programme period. | [[academy-l2-paid-programme-start-validity-and-expiry-v1.0|Level 2 boundary]] | A |
 | AUT-18 | §5.6–7 | Progress corrections are authorised and traceable; users can see prescribed programme information; disputes receive human review, not automatic refund. | [[academy-l2-progress-disclosure-and-correction-v1.0|Level 2 boundary]] | U |
@@ -46,8 +46,8 @@ Working grouped comparison against [[academy-authorization-architecture-v1.2]]. 
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 21 |
-| Preliminary approved coverage matches | 12 |
-| Further verification needed | 9 |
+| Preliminary approved coverage matches | 13 |
+| Further verification needed | 8 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -60,3 +60,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
+| v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
