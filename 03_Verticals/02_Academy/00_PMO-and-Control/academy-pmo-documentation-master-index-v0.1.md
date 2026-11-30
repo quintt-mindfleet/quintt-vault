@@ -46,6 +46,10 @@ tags: [academy, pmo, primary-view, living]
 
 **Version lineage:** the [[academy-design-supersession-metadata-correction-proposal-v1.0|approved metadata correction]] maps 22 superseded v1.0 files and v0.1 predecessors to their current v1.1 successors. Historical locked documents may still link to preserved archived versions; use the current index for live routes.
 
+
+**Current Level 2 clarification drafts (awaiting Founder review):** [[academy-l2-learner-in-lesson-prompt-preference-v0.1|In-lesson prompt preferences]]; [[academy-l2-assessment-review-window-and-delay-v0.1|Assessment review window and delay]]; [[academy-l2-real-case-verification-and-approval-v0.1|Real-case verification]]; [[academy-l2-fde-unit-and-programme-structure-clarification-v0.1|FDE unit structure]]; [[academy-l2-lesson-learning-and-release-gate-clarification-v0.1|Lesson design and release gates]]. The [[academy-level2-remaining-nineteen-group-disposition-v0.1|nineteen-group disposition]] records three preliminary approved matches, six group concerns with draft clarifications, and ten partial/source-dependent concerns. None is an implementation or release approval.
+
+
 ## Supporting records, not additional primary dashboards
 
 - [[academy-authoring-tracker-v0.1|Existing authoring tracker]] and [[academy-authoring-completeness-and-readiness-register-v0.1|completeness register]] remain transitional sources; historic summaries may be stale. This index is a navigational synthesis and does not change approval.
@@ -136,3 +140,4 @@ tags: [academy, pmo, primary-view, living]
 | v0.1 | 2026-11-23 | Linked the in-progress Operating foundation requirement coverage review; complete nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked in-progress Persona and Corpus requirement coverage reviews; all nine-foundation verification remains open. |
 | v0.1 | 2026-11-23 | Linked the nine-foundation working coverage baseline; all remaining semantic reconciliation and counts remain open. |
+| v0.1 | 2026-11-23 | Linked five unapproved Level 2 clarification drafts and disposition of remaining grouped concerns. |

@@ -21,7 +21,7 @@ Working grouped comparison against [[academy-learning-experience-architecture-v1
 |---|---|---|---|---|
 | LEA-01 | §3–4 | AG and FDE are first programmes, Quintuple owns their curricula and formal assessment, and content exposure does not establish competence. | [[academy-l2-governed-learner-journey-v1.0|approved Level 2 evidence]]; [[academy-sys-07-assessment-faculty-architecture-v1.0|approved Level 2 evidence]] | A |
 | LEA-02 | §4 | Learners follow approved order and may revisit; personalised explanations/practice do not silently change requirements. | [[academy-l2-governed-learner-journey-v1.0|Level 2 boundary]] | A |
-| LEA-03 | §4 | Tutor is visibly AI, learner controls appropriate engagement, and supported reasoning remains revisable rather than diagnosis. | [[academy-l2-tutor-teaching-and-context-v1.0|Level 2 boundary]] | U |
+| LEA-03 | §4 | Tutor is visibly AI, learner controls appropriate engagement, and supported reasoning remains revisable rather than diagnosis. | [[academy-l2-tutor-teaching-and-context-v1.0]]; [[academy-l2-reviewed-learning-session-evidence-v1.0]] | A |
 | LEA-04 | §4, §7 | Designated AI-led sessions receive assigned faculty review; ordinary private tutoring is not automatically reviewed. | [[academy-l2-learner-onboarding-and-milestones-v1.0|Level 2 boundary]] | A |
 | LEA-05 | §4, §8 | Formal decisions belong to explicitly assigned approved human assessors; AI is advisory and does not issue certificates. | [[academy-l2-formal-assessment-and-certification-v1.0|Level 2 boundary]] | A |
 | LEA-06 | §5 | Onboarding after signup supplies a guided introduction and revisable context with meaningful recommendations and eligible alternatives. | [[academy-l2-learner-onboarding-and-milestones-v1.0|Level 2 boundary]] | A |
@@ -45,8 +45,8 @@ Working grouped comparison against [[academy-learning-experience-architecture-v1
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 20 |
-| Preliminary approved coverage matches | 19 |
-| Further verification needed | 1 |
+| Preliminary approved coverage matches | 20 |
+| Further verification needed | 0 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -58,3 +58,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
+| v0.1 | 2026-11-23 | Updated grouped comparison; detailed limits and other dispositions are recorded in [[academy-level2-remaining-nineteen-group-disposition-v0.1]]. |

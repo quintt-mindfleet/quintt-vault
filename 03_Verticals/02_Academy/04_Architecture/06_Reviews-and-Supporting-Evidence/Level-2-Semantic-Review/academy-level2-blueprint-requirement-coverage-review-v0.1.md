@@ -33,15 +33,15 @@ Working grouped comparison against [[academy-lesson-experience-and-content-bluep
 | BLU-12 | §10 | Deliver written lesson and prepared audio together; playback is not mandatory and controls/accessibility need testing. | [[academy-l2-lesson-delivery-and-content-lineage-v1.0|Level 2 boundary]] | A |
 | BLU-13 | §11 | Protect internal vault, keys, private conversations and tenant records; separately authorise review and formal evidence. | [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|approved Level 2 evidence]]; [[academy-l2-reviewed-learning-session-evidence-v1.0|approved Level 2 evidence]] | A |
 | BLU-14 | §12 | Verify learning, structure, authority, boundaries, lineage and delivery before release; validation alone cannot prove factual accuracy, pedagogy or legal validity. | [[academy-l2-content-release-dependency-and-withdrawal-v1.0|Level 2 boundary]] | U |
-| BLU-15 | §13–14 | Version transitions, learner continuity, media recovery, non-AI alternatives and later technical contracts remain open; no schema or implementation follows. | [[academy-l2-learning-continuity-and-media-recovery-v1.0|Level 2 boundary]] | U |
+| BLU-15 | §13–14 | Version transitions, learner continuity, media recovery, non-AI alternatives and later technical contracts remain open; no schema or implementation follows. | [[academy-l2-learning-continuity-and-media-recovery-v1.0]]; [[academy-l2-ordered-lesson-content-boundaries-v1.0]]; [[academy-l2-programme-content-change-and-localisation-v1.0]] | A |
 
 ## Working counts
 
 | Measure | Count |
 |---|---:|
 | Reviewer-defined grouped concerns | 15 |
-| Preliminary approved coverage matches | 11 |
-| Further verification needed | 4 |
+| Preliminary approved coverage matches | 12 |
+| Further verification needed | 3 |
 | Missing | Not established |
 | Needs change | Not established |
 
@@ -53,3 +53,4 @@ These are a preliminary grouping and match count, not an authoritative inventory
 |---|---|---|
 | v0.1 | 2026-11-23 | Began source-to-Level-2 grouped coverage review; finer-grained and unresolved comparisons remain open. |
 | v0.1 | 2026-11-23 | Compared selected outstanding groupings to named approved Level 2 text; atomic and cross-source verification remains open. |
+| v0.1 | 2026-11-23 | Updated grouped comparison; detailed limits and other dispositions are recorded in [[academy-level2-remaining-nineteen-group-disposition-v0.1]]. |
