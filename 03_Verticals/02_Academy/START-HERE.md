@@ -23,7 +23,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Architecture navigation (D-471):** [Architecture Start Here](04_Architecture/START-HERE.md) organises foundations, system/component architecture, designs, charters, decisions and reviews.
 
-**Current batch (D-470):** [[academy-communications-specification-batch-v0.1|Communications functional specifications]] Founder approved at stated scope; controlled version promotion remains pending.
+**Communications batch (D-470):** [[academy-communications-specification-batch-v0.1|Communications functional specifications]] are drafted for review; D-470 records continuation and drafting, not approval of this batch.
 
 **Latest approval (D-469):** [[academy-infrastructure-design-batch-v1.0|Infrastructure design requirements]] approved at stated scope; implementation choices remain open. [[academy-design-supersession-metadata-correction-proposal-v1.0|Earlier design version-history corrections]] have been applied.
 
@@ -110,15 +110,15 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 3 |
 | `02_Product-and-Experience` | 15 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 297 |
+| `04_Architecture` | 299 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 198 |
+| `06_Specifications` | 200 |
 | `07_Data-Model` | 10 |
 | `08_Contracts` | 9 |
 | `09_Engineering-and-Build` | 21 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
-| `12_Programmes` | 407 |
+| `12_Programmes` | 411 |
 | `13_Tutor-Scripts` | 98 |
 | `14_Infrastructure` | 13 |
 | `Archive` | 50 |
