@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 92; indexed master decisions D-001–551. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 93; indexed master decisions D-001–552. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -152,6 +152,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-547** — Founder selected exactly seven elapsed 24-hour periods from Academy issuing/queuing an invitation, rather than…
 - **D-549** — Founder approved the invitation expiry boundary, annual anniversary/leap-day rule, evidence-based actual…
 - **D-551** — Founder approved the presented four-programme credit-weight tables, including AG project/review stages, and the…
+- **D-552** — Founder confirmed each same-programme half credit retains its own original expiry; two halves can supply a full…
 
 
 <!-- DECISION-IDS:END -->
