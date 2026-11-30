@@ -31,6 +31,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Level 3 authoring direction (D-491):** [[academy-level3-scope-and-inventory-plan-v0.1|Agreed scope and inventory approach]] and [[academy-level3-grouped-coverage-inventory-v0.1|coverage review]] start from those 184 groups. The review is in progress; this is not development or release authority.
 
+**Brand direction (D-554):** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]] records the selected technology name and preserves the distinct approved persona names; build design and public brand checks remain open.
+
 ## Founder: where do I go?
 
 | If you want to… | Open | What it tells you |
@@ -108,7 +110,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 |---|---:|
 | `00_PMO-and-Control` | 13 |
 | `01_Vision-and-Scope` | 7 |
-| `02_Product-and-Experience` | 17 |
+| `02_Product-and-Experience` | 18 |
 | `03_Governance-and-Compliance` | 44 |
 | `04_Architecture` | 397 |
 | `05_ADR` | 5 |

@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 87; indexed master decisions D-001–553. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 88; indexed master decisions D-001–554. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -147,6 +147,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-532** — Founder approved the presented Level 4 data-field and lifecycle working extraction and requested further work.
 - **D-541** — Founder clarified D-540: direct learner AG starts at AG purchase; sponsored prepaid AG starts when that learner…
 - **D-542** — Founder approved the presented Level 4 clock reconciliation/evidence and data-rights/protected-evidence working…
+- **D-554** — Founder selected QUINT as **Quintuple Unified Intelligence Neural Technology** and confirmed MindFleet as the…
 
 
 <!-- DECISION-IDS:END -->

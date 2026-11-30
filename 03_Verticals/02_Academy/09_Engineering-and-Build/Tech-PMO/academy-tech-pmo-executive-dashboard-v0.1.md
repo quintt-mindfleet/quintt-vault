@@ -39,6 +39,7 @@ Status counts are mutually exclusive and refer to §2 of the detailed register. 
 ## 3. Decisions and dependencies requiring attention
 
 - **Confirmed direction:** Platform and Infra repositories; vault separately; approved folder hierarchy and module groupings; modular application and initial PostgreSQL; curriculum in database with reviewed publishing; S3 direction for appropriate cloud files. These are directions, not detailed design approval.
+- **Brand direction:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]] records the Founder-selected name; persona names remain distinct. This is not detailed design or evidence of implementation.
 - **Open:** full-scope mapping; app/module interfaces; package and version choices; pgvector, indexing, provider and data permissions; detailed infrastructure and local setup; ADR authority; canonical sequence and readiness criteria. See decision register §3 for details.
 - **Order:** complete build requirements and design before selecting detailed infrastructure; Tech PMO authoring runs in parallel. Preserve any mandatory safeguards and independent human assessment.
 - **Next:** confirm and refine the categorised inventory, then start top-down Academy build overview and define the cross-cutting dependencies before working through Apps, Modules, Packages and Infra.

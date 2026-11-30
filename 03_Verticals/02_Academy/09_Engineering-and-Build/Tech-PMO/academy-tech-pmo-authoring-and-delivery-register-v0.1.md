@@ -37,7 +37,7 @@ One row is one planning item, not a requirement, repository, implementation task
 | ID | Design / authoring item | Status | Evidence / dependency / next action |
 |---|---|---|---|
 | BD-M01 | Auth | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
-| BD-M02 | Persona | Not started | Reusable Quintuple AI identities; separate from humans, services and models; authorised access and safeguards. |
+| BD-M02 | Persona | Not started | Reusable Quintuple AI identities; separate from humans, services and models; authorised access and safeguards. D-554 names QUINT as the technology intended to power MindFleet; persona technical design remains open. |
 | BD-M03 | Curriculum | Not started | Curriculum content in database; published versions. Detail protected access, retrieval, content and evidence. |
 | BD-M04 | Learning | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
 | BD-M05 | Organisations | Not started | Define scope, approved inputs, dependencies, design, verification and approval evidence. |
@@ -97,6 +97,7 @@ One row is one planning item, not a requirement, repository, implementation task
 | TD-06 | pgvector, embedding model, indexing lifecycle, provider and permitted source scope | Open | Discuss full-scope needs, privacy, approved access, version consistency, local and AWS support, cost and fallback before selection. |
 | TD-07 | Stack, frameworks, package versions and dependency plan | Open | Compare against full scope, Intel local machine, maintainability and security; plan packages before build, with controlled changes. |
 | TD-08 | Exact sequence, ADR authority, approvals, emergency and test-failure handling | Open | Author canonical plan and change control; Founder approval of completed Tech PMO is development green flag. |
+| TD-10 | QUINT brand and MindFleet relationship | Founder name and relationship approved (D-554) | Apply [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|internal brand hierarchy]]; technical layer design, visual voice, extra-T vertical terms and public adoption checks remain open. |
 | TD-09 | Real outstanding business requirements, content/corpus permissions, continuity and release duties | Open | Resolve as design dependencies; do not treat grouped extraction closeout as exhaustive requirements or external optional review as mandatory pre-development gate. |
 
 ## 4. Delivery, verification and change registers
