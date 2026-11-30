@@ -112,14 +112,14 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 |---|---:|
 | `00_PMO-and-Control` | 13 |
 | `01_Vision-and-Scope` | 7 |
-| `02_Product-and-Experience` | 19 |
+| `02_Product-and-Experience` | 21 |
 | `03_Governance-and-Compliance` | 44 |
 | `04_Architecture` | 397 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 60 |
+| `09_Engineering-and-Build` | 61 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -189,3 +189,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-552:** [[academy-fqp-and-half-credit-expiry-controlled-amendment-v1.0|FQP and individual half-credit rules]] apply the removal bands to eligible paid sponsored AG FQP/FDE FQP. Same-programme halves keep individual original expiries and combine only while both are valid. Paid FQP validity begins at deliberate eligible start and credits remain within their original role pathway (D-553); actual offers and technical details remain open.
 
 **D-553:** [[academy-fqp-start-and-credit-pathway-controlled-amendment-v1.0|Paid FQP start and credit pathway]] sets one year from deliberate eligible FQP start and restricts credits to the original FQP role pathway. Actual offers, trusted event evidence, complimentary validity and technical details remain open.
+
+**D-556:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|AI-native pre-product experience and QUINT oversight]] is approved at conceptual scope; [[academy-user-experience-and-journeys-v0.5|experience v0.5]] is its controlled successor. Detailed design, implementation and release remain open.

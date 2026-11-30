@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 253; indexed master decisions D-001–555. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 254; indexed master decisions D-001–556. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -313,6 +313,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-543** — Founder approved the presented Level 4 assessment evidence and human handoffs working design and requested…
 - **D-544** — Founder approved the presented Level 4 cross-boundary execution/recovery and design-dependencies/future-handoff…
 - **D-545** — Founder approved the presented Level 4 current baseline and closure handoff at its stated scope and requested…
+- **D-556** — Founder approved the AI-native pre-product experience mental model and QUINT as a governed, Founder-controlled…
 
 
 <!-- DECISION-IDS:END -->

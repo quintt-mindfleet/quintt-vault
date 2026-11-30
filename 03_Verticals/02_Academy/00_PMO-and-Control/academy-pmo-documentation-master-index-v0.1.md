@@ -271,3 +271,5 @@ tags: [academy, pmo, primary-view, living]
 **D-553:** [[academy-fqp-start-and-credit-pathway-controlled-amendment-v1.0|Paid FQP start and credit pathway]] sets one year from deliberate eligible FQP start and restricts credits to the original FQP role pathway. Actual offers, trusted event evidence, complimentary validity and technical details remain open.
 
 **D-554 brand direction:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]]; [[academy-persona-naming-rationale-and-guidelines-v1.1|current Academy persona naming guidance]].
+
+**D-556:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|AI-native pre-product experience and QUINT oversight]] is approved at conceptual scope; [[academy-user-experience-and-journeys-v0.5|experience v0.5]] is its controlled successor. Detailed design, implementation and release remain open.

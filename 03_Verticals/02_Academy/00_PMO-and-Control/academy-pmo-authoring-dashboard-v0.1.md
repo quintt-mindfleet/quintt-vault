@@ -302,3 +302,5 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 **D-554:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]] records the selected technology name and platform relationship; [[academy-persona-naming-rationale-and-guidelines-v1.1|persona naming v1.1]] preserves the approved persona identities. Vertical T wording, visual identity, public checks and implementation remain open.
 
 **D-555:** Current Academy-first redesign working material stays in Academy, including the cross-vertical [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT brand decision]]. Its functional destination can be determined during the later whole-vault redesign.
+
+**D-556:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|AI-native pre-product experience and QUINT oversight]] is approved at conceptual scope; [[academy-user-experience-and-journeys-v0.5|experience v0.5]] is its controlled successor. Detailed design, implementation and release remain open.
