@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 171 grouped matches, 1 partial group with a draft and 12 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 172 grouped matches, 1 partial group with a draft and 11 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## The three PMO views
 
@@ -229,4 +229,8 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **Further eight-group comparison:** [[academy-level3-eight-teaching-and-programme-handoff-comparisons-v0.1|teaching and programme handoffs]] documents one partial draft and seven still incomplete.
 
-**Next draft:** [[academy-teaching-assessment-and-certificate-role-handoffs-batch-v0.1|teaching, assessment and certificate role handoffs]] proposes twelve conditions.
+**D-518 approved:** [[academy-teaching-assessment-and-certificate-role-handoffs-batch-v1.0|teaching, assessment and certificate role handoffs]], integrated into [[academy-assessment-faculty-certificate-detailed-specification-v2.3|Assessment v2.3]].
+
+**Eight-group comparison:** [[academy-level3-eight-organisation-authority-rechecks-v0.1|organisation authority]] compares one unverified group and rechecks seven prior grouped matches; it does not establish implemented controls.
+
+**Next draft:** [[academy-organisation-administration-role-handoffs-batch-v0.1|organisation administration role handoffs]] proposes twelve conditions.

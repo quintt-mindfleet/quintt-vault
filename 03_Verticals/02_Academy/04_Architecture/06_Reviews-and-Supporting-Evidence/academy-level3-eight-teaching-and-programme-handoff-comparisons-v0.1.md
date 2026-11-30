@@ -34,3 +34,5 @@ The detailed sources are [[academy-identity-account-access-detailed-specificatio
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared eight open groups; one has a proposed role-handoff draft and seven remain incomplete. |
+
+**Subsequent decision:** D-518 approved L3AD and integrated it into [[academy-assessment-faculty-certificate-detailed-specification-v2.3|Assessment v2.3]]. AUT-12 above records its earlier D state; consult the [[academy-level3-grouped-coverage-inventory-v0.1|current queue]]. Correction/issuance procedures, enforcement and tests remain open.
