@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 114; indexed master decisions D-001–536. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 115; indexed master decisions D-001–537. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -171,6 +171,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-515** — Founder approved twelve learning continuity and recovery conditions and directed the next batch.
 - **D-522** — Founder approved twelve support and entitlement action handoff conditions and requested completion of the…
 - **D-535** — Founder approved the presented Level 4 field-disclosure and communications working extraction and requested…
+- **D-537** — Founder approved the presented Level 4 operation/record trace, draft-message consolidation and privacy/recovery…
 
 
 <!-- DECISION-IDS:END -->
