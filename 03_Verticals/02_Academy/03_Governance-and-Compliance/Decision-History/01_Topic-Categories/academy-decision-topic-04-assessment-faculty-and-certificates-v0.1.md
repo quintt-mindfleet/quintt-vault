@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 139; indexed master decisions D-001–503. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 140; indexed master decisions D-001–504. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -199,6 +199,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-489** — Founder approved the five organisation, faculty and assessment Level 2 handoff drafts from PR #691 and directed…
 - **D-494** — Founder approved the pending FDE intake, existing AG assessment and real-case/localisation amendment drafts and…
 - **D-500** — Founder approved the twelve-action assessment and entitlement role matrix draft and directed the next batch.
+- **D-504** — Founder approved eleven Tutor style, learning-context and assigned faculty review conditions and directed the…
 
 
 <!-- DECISION-IDS:END -->

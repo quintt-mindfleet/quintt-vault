@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 203; indexed master decisions D-001–503. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 204; indexed master decisions D-001–504. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -263,6 +263,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-493** — Founder reviewed and approved the 12-item ordered-learning and protected-corpus batch and directed continuation…
 - **D-499** — Founder approved the twelve-action learner information and teaching role matrix draft and directed the next batch.
 - **D-503** — Founder approved the first ten Tutor teaching style boundaries and directed the next batch.
+- **D-504** — Founder approved eleven Tutor style, learning-context and assigned faculty review conditions and directed the…
 
 
 <!-- DECISION-IDS:END -->

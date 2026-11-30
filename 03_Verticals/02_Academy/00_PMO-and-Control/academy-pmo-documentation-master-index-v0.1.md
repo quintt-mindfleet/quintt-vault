@@ -51,7 +51,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 116 grouped matches, 3 partial groups with drafts and 65 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 119 grouped matches, 2 partial groups with drafts and 63 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Supporting records, not additional primary dashboards
 
@@ -184,4 +184,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-503 approved:** [[academy-tutor-teaching-style-boundaries-batch-1-v1.0|Tutor style boundaries, batch 1]], integrated into [[academy-ai-teaching-knowledge-detailed-specification-v1.9|AI Teaching v1.9]].
 
-**Next draft:** [[academy-tutor-style-and-learning-context-boundaries-batch-2-v0.1|Tutor styles, contexts and faculty review]] proposes eleven conditions; three groups remain partial pending review. Two session/record groups match at named scope.
+**D-504 approved:** [[academy-tutor-style-and-learning-context-boundaries-batch-2-v1.0|Tutor styles, contexts and faculty review]], integrated into [[academy-ai-teaching-knowledge-detailed-specification-v2.0|AI Teaching v2.0]]. Three groups match at named scope; actual controls remain untested.
+
+**Next draft:** [[academy-optional-learning-reminder-boundary-amendment-batch-v0.1|optional learning reminders]] proposes twelve conditions; two groups remain partial pending review. No messaging schedule or service is approved.
