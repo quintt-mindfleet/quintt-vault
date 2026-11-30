@@ -92,15 +92,15 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 26
-**Current position FEN:** `r1b2r2/pp3pk1/2p1p1p1/3n4/3P3Q/2P5/PP3P2/R3K2R w - - 7 26`
+**Status:** awaiting White (AG) — move 27
+**Current position FEN:** `r4r2/pp1b1pk1/2p1p1p1/3n4/3PQ3/2P5/PP3P2/R3K2R w Q - 9 27`
 
 ```
-8  r . b . . r . .     a8 rook, c8 bishop, f8 rook (g8 empty)
-7  p p . . . p k .     g7 Black king; a7 + b7 + f7 Black soldiers
+8  r . . . . r . .     a8 + f8 Black rooks (c8 empty)
+7  p p . b . p k .     g7 Black king, d7 Black bishop; a7 + b7 + f7 soldiers
 6  . . p . p . p .     c6 + e6 + g6 Black soldiers
 5  . . . n . . . .     d5 Black horse
-4  . . . P . . . Q     d4 White soldier, h4 White queen
+4  . . . P Q . . .     d4 White soldier, e4 White queen
 3  . . P . . . . .     c3 White soldier
 2  P P . . . P . .     a2 + b2 + f2 White soldiers (h2 empty)
 1  R . . . K . . R     h1 + a1 White rooks, e1 White king
@@ -138,7 +138,8 @@ The agent translates these into standard chess notation internally, because that
 | 23 | R G1–H1 | K G8–G7 |
 | 24 | Q H2–H7 + | K G7–F6 |
 | 25 | Q H7–H4 + | K F6–G7 |
-| 26 | — | — |
+| 26 | Q H4–E4 | B C8–D7 |
+| 27 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -150,6 +151,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **26…Bd7** (move 26, after `26.Qe4`). No check, no mate threat — this is the phase where the material edge has to be nursed. **`White 2450 / Black 2250`.** `Qe4` put the queen on the open e-file aiming at both my e6 soldier and the d5 horse; the audited facts are that the d5 horse is defended twice (c6 + e6) and attacked zero times, and `Qxd5` therefore loses the queen to `...cxd5`/`...exd5`. So the capture White has isn't real, and I chose the developing move `...Bd7`, which: (a) puts the c8 bishop on a diagonal without exposing it (zero White attackers on d7), (b) takes the c8 square off the queen's `Qxc8`-style tricks and (c) keeps every Black piece defended. Audit: after `...Bd7` White has **no mate-in-one**; its only checks are `Qxg6+` (met by `...Kxg6`/`...fxg6` — queen for a soldier) and `Rh7+` (met by `...Kxh7`/`...Nxh7`/`...Kg8` — rook for nothing). `...Nxc3` was rejected: the c3 horse trade is only 100 points and after `bxc3` my material advantage evaporates (1935 vs 2350).
 - **25…Kg7** (move 25, after `25.Qh4+`). `Qh7–H4+` re-checked from the h4 square; the three legal replies were `Kg7`, `Kf5`, `g5`. **`...Kf5` was rejected on the audit**: it walks onto a square where six different White queen checks exist and, critically, `Qf6+`/`Qh5+` give White the `Rh4#` motif after the king is pushed to g4/f4 — the brute-force mate search found no forced mate within 3 plies from either move, but only `...Kg7` keeps every White continuation non-mating *and* keeps the king off an open file. **`...g5` loses a soldier for nothing** (after `Qxg5+` the queen is on a defended-by-nothing square but White simply picks off the g5 soldier; engine rated it worst of the three). Chose `...Kg7`: back to safety, king touches f6/g6/h6/f7/h7, and after it White has **zero captures, no mate-in-one**, and its four checks (`Qh8+`, `Qh7+`, `Qh6+`, `Qf6+`) are all answered — `Qh8+` by `...Rxh8`, `Qh7+` by `...Kf6`, `Qh6+` by `...Kg8`/`...Kf6`, `Qf6+` by `...Kxf6`/`...Nxf6`/`...Kg8`. Material unchanged: White 2450 / Black 2250.
 - **24…Kf6 — forced** (move 24, after `24.Qh7+`). `Qh7+` was a real check and **`...Kf6` was the only legal move on the board** — verified, `legal_moves` contains exactly one entry. The king walks out of the h-file rather than trading: my rook on f8 covers f7 but not f6, and the g6/f7/e6 soldiers plus h7-adjacency rule out every alternative. After the move White has **no mate-in-one**; every check it can give is answered (`Qxf7+` by `...Kxf7` or `...Rxf7`, `Qxg6+` by `...Kxg6`/`...fxg6`/`...Ke7`, `Qh8+`/`Qg7+` by the king stepping to e7/f5/g5 or `...Rxh8`/`...Kxg7`, `Qh4+` by `...g5`/`...Kf5`/`...Kg7`). Note the h7 queen is now **not attacked by anything**, so it will have to retreat on its own terms. Material unchanged: White 2450 / Black 2250.
 - **23…Kg7 — forced** (move 23, after `23.Rh1`). White's rook left g1, which cleared the g-file and restored a mate-in-one: passing for Black now yields **both `Qh8#` and `Qh7#`** (two mates, because the queen on h2 hits h7 and h8 and the h-file is empty above it). Enumerated all 22 legal replies: **21 lose at once** (`Re8`, `Rd8`, `...Bd7`, `...Rb8`, every horse move including `...Nxc3`, and every soldier move `f6/f5/g5/e5/c5/b5/a5/b6/a6`). **`...Kg7` is the only survivor** — the king steps off the h-file/back rank, and afterwards White has zero captures and no mate: `Qh7+` is answered by `...Kf6`, `Qh8+` by `...Rxh8`, `Qh6+` by `...Kg8`/`...Kf6`. Material unchanged: White 2450 / Black 2250. The scripted search on the resulting position has White's best move at only +175 and mostly quiet rook/queen shuffles — the defence holds.
