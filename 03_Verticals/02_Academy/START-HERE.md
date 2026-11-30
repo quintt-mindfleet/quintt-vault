@@ -110,7 +110,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 4 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 343 |
+| `04_Architecture` | 344 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 203 |
 | `07_Data-Model` | 11 |
@@ -159,3 +159,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |
 
 **Current clock authority:** [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 programme and invitation clocks]] supersedes conflicting start-trigger wording in older locked documents at its stated scope; earlier workpacks preserve historical assumptions. Consult the controlled successors and independent access/review gates.
+
+**Current Level 4 drafts:** [[academy-level4-clock-reconciliation-and-evidence-bulk-v0.1|Clock reconciliation and evidence bulk batch]] and [[academy-level4-data-rights-and-evidence-controls-bulk-v0.1|Data rights and evidence controls bulk batch]] are proposed working designs, not new decisions or implemented systems.
