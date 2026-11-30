@@ -144,3 +144,5 @@ This is a file inventory, **not** a statement that every listed item is Level 3,
 **D-503:** [[academy-ai-teaching-knowledge-detailed-specification-v1.9|AI Teaching v1.9]] succeeded v1.8 at that decision. **D-504:** [[academy-ai-teaching-knowledge-detailed-specification-v2.0|AI Teaching v2.0]] is the later successor; the original 111-file baseline remains a historical snapshot.
 
 **D-505:** [[academy-payments-communications-detailed-specification-v1.2|Payments and Communications v1.2]] is the controlled successor to v1.1; the original 111-file baseline remains a historical snapshot.
+
+**D-506:** [[academy-content-learning-delivery-detailed-specification-v1.7|Content and Learning v1.7]] is the controlled successor to v1.6; the original 111-file baseline remains a historical snapshot.

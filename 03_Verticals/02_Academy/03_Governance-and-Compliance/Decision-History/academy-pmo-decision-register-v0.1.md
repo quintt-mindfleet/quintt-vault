@@ -523,6 +523,7 @@ tags: [academy, pmo, decisions, living]
 | D-503 | Decision | Founder approved the first ten Tutor teaching style boundaries and directed the next batch. | Integrate the exact source-derived conditions and candidate checks into a controlled AI Teaching successor; preserve prior versions. All sixteen remain targets where relevant; tests, implementation and release remain separate. |
 | D-504 | Decision | Founder approved eleven Tutor style, learning-context and assigned faculty review conditions and directed the next batch. | Integrate exact source-derived conditions and candidate checks into a controlled AI Teaching successor; preserve earlier versions. Programme rules, human capacity, privacy, testing, implementation and release remain separate. |
 | D-505 | Decision | Founder approved twelve optional learning reminder boundary conditions and directed the next batch. | Integrate exact conditions and candidate checks into a controlled Payments and Communications successor; preserve predecessors. Reminder schedule, provider, legal review, processing, operational testing, implementation and release remain separate. |
+| D-506 | Decision | Founder approved twelve Blueprint illustration and authoring boundary conditions and directed the next batch. | Integrate the exact source-derived conditions and candidate checks into a controlled Content and Learning successor; preserve earlier versions. Actual learning content, code execution, data design, testing, implementation and release remain separately governed. |
 
 ## Changelog
 
@@ -610,3 +611,4 @@ tags: [academy, pmo, decisions, living]
 | v0.1 | 2026-11-23 | Recorded approval of the first Tutor style boundary batch (D-503). |
 | v0.1 | 2026-11-23 | Recorded approval of Tutor style, context and faculty review batch (D-504). |
 | v0.1 | 2026-11-23 | Recorded approval of optional learning reminder batch (D-505). |
+| v0.1 | 2026-11-23 | Recorded approval of Blueprint illustration and authoring batch (D-506). |

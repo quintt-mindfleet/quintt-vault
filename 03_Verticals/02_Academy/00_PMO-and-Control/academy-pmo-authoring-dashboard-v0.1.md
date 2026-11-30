@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 122 grouped matches, 3 partial groups with drafts and 59 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 133 grouped matches, 3 partial groups with drafts and 48 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## The three PMO views
 
@@ -197,4 +197,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-505 approved:** [[academy-optional-learning-reminder-boundary-amendment-batch-v1.0|optional learning reminders]], integrated into [[academy-payments-communications-detailed-specification-v1.2|Payments and Communications v1.2]]. No messaging schedule or service is approved.
 
-**Next draft:** [[academy-blueprint-illustrations-and-authoring-boundary-batch-v0.1|Blueprint illustrations and authoring boundaries]] proposes twelve conditions; three Blueprint groups remain partial pending review. Programme structure matches at named scope only.
+**D-506 approved:** [[academy-blueprint-illustrations-and-authoring-boundary-batch-v1.0|Blueprint illustrations and authoring boundaries]], integrated into [[academy-content-learning-delivery-detailed-specification-v1.7|Content and Learning v1.7]]. Three Blueprint groups match at named scope.
+
+**Next draft:** [[academy-corpus-admission-evidence-and-withdrawal-boundary-batch-v0.1|corpus admission evidence and withdrawal]] proposes twelve conditions; three groups remain partial pending review. Eight additional corpus/content groups match at named scope only.
