@@ -92,16 +92,16 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting Black (agent) — move 3
-**Current position FEN:** `rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/2N1P3/PPP2PPP/R1BQKBNR w KQkq - 0 4`
+**Status:** awaiting Black (agent) — move 5
+**Current position FEN:** `rnbqkb1r/pp3ppp/2p1pn2/3p4/3P4/2N1PQ2/PPP2PPP/R1B1KBNR w KQkq - 0 5`
 
 ```
 8  r n b q k b n r     White (AG) at the top
-7  p p p . . p p p
-6  . . . . p n . .     e6 = Black soldier, f6 = Black horse
+7  p p . . . p p p     c7 empty
+6  . . p . p n . .     c6 + e6 Black soldiers, f6 Black horse
 5  . . . p . . . .     d5 = Black soldier (agent)
 4  . . . P . . . .     d4 = White soldier
-3  . . N . P . . .     c3 = White horse, e3 = White soldier
+3  . . N . P Q . .     c3 White horse, e3 White soldier, f3 White queen
 2  P P P P . P P P
 1  R N B Q K B N R     Black (agent) at the bottom
    a b c d e f g h
@@ -116,7 +116,8 @@ The agent translates these into standard chess notation internally, because that
 | 1 | S E2–E3 | S D7–D5 |
 | 2 | S D2–D4 | H G8–F6 |
 | 3 | H B1–C3 | S E7–E6 |
-| 4 | — | — |
+| 4 | Q D1–F3 | S C7–C6 |
+| 5 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -126,6 +127,8 @@ The agent translates these into standard chess notation internally, because that
 - **2…Nf6** (move 2, after `2.d4`). Scripted audit: 18 legal Black moves left no Black piece capturable by White; among them `Nf6` develops and covers e4/d5/d7/h5. Rejected `...c5` because `dxc5` wins a soldier for nothing at this stage.
 - **Rollback r3 (2026-11-29).** I wrote `H G1–F3` as White's third move and answered it with `3…e6`. AG had not played that: White's third move was `H B1–C3`. The log is corrected to `3.Nc3`, and `...e6` is kept because it was legal and sound against it — full replay from the start position validates both.
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
+
+- **4…c6** (move 4, after `4.Qf3`). The queen on f3 eyes d5 and f6, so the first job is to make d5 solid. `...c6` adds a third defender to d5 and stops `Nc3` hopping into b4/d5 lines. Scripted audit after the move still lists White captures `Qxf6`, `Qxd5`, `Nxd5` — all cost White more than they win: `Qxd5` loses the queen to `...cxd5`/`...Qxd5`/`...exd5`/`...Nxd5`, `Qxf6` loses the queen to `...Qxf6` (or gains only a horse for a queen after `...gxf6`), and `Nxd5` loses a horse to any of four recaptures. Nothing hangs.
 
 **Audit note on White's `Nxd5`.** After `...e6`, White *can* play `Nxd5` (it is legal), but it loses a horse for a soldier: Black recaptures with `...exd5`, `...Qxd5` or `...Nxd5`. That is the kind of move the new audit rule exists to catch on my own side — here it simply means the capture is not a threat.
 
