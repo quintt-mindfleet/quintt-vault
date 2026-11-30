@@ -82,7 +82,7 @@ The existing numbered folders are a **location map, not a claim that all content
 | Folder | Intended use / where to start |
 |---|---|
 | `00_PMO-and-Control` | Working status, decisions, reviews, risks and gates; open the [PMO Start Here](00_PMO-and-Control/START-HERE.md) for its folder map and review queue. |
-| `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.7|Product scope and first-release boundary]]. |
+| `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.8|Product scope and first-release boundary]]. |
 | `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.4|User experience and journeys]]. |
 | `03_Governance-and-Compliance` | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance, ethics, privacy and security requirements]]. |
 | `04_Architecture` | [[academy-system-and-component-architecture-v1.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
@@ -107,12 +107,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
 | `00_PMO-and-Control` | 13 |
-| `01_Vision-and-Scope` | 6 |
+| `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 383 |
+| `04_Architecture` | 389 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 215 |
+| `06_Specifications` | 218 |
 | `07_Data-Model` | 13 |
 | `08_Contracts` | 15 |
 | `09_Engineering-and-Build` | 24 |
@@ -177,3 +177,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-548 first-pass Level 4 extraction closeout:** [[academy-level4-extraction-closeout-proposal-v1.0|First-pass Level 4 extraction closeout proposal]] is approved at stated scope; actual open decisions and delivery/review gates are retained.
 
 **D-548 status:** [[academy-level4-extraction-closeout-proposal-v1.0|First-pass Level 4 consolidation and extraction is complete at stated scope]]. Detailed design, genuine open decisions, communications drafts, expert review, PMO planning and separately authorised development, tests and release remain. Do not call the entire Level 4 design implementation-ready.
+
+**D-549/D-550:** [[academy-founder-clock-credit-and-exception-decisions-v1.0|Founder clock, credit and exception decisions]] and [[academy-founder-solo-stage-review-timing-decision-v1.0|solo-stage review timing]] are current controlled authority over conflicting historical text. [[academy-four-programme-credit-weight-proposals-v0.1|Four programme weight proposals]] and [[academy-communications-business-event-review-bulk-v0.1|business-event communication batch]] are drafts for review, not approved weights or templates.

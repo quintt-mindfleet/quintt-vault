@@ -18,7 +18,7 @@ tags: [academy, pmo, primary-view, living]
 
 | ID | Required documentation / purpose | Source or route | Current position and remaining work |
 |---|---|---|---|
-| DOC-01 | Vision and first-release scope | [[academy-product-definition-and-vision-v0.2|Vision]]; [[academy-product-scope-and-first-release-boundary-v0.7|scope]] | Approved baseline. Trace current later decisions; no overall closure claim. |
+| DOC-01 | Vision and first-release scope | [[academy-product-definition-and-vision-v0.2|Vision]]; [[academy-product-scope-and-first-release-boundary-v0.8|scope]] | Approved baseline. Trace current later decisions; no overall closure claim. |
 | DOC-02 | User experience and journeys | [[academy-user-experience-and-journeys-v0.4|Journeys]]; [[academy-experience-interaction-batch-v1.0|12 approved interaction specifications]] | Approved at stated scope (D-468). Exact onboarding fields, accessibility criteria and visual design remain open. |
 | DOC-03 | Governance and safeguards | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance requirements]]; [[academy-postgresql-enforcement-policy-design-v1.2|enforcement design]] | Approved at stated scope; privacy, retention and operational technical detail remain open. |
 | DOC-04 | Architecture and system map | [[academy-system-and-component-architecture-v1.1|System/component map]]; [[academy-system-specification-batch-index-v0.1|11 system design/specification index]] | Initial architecture and system cohort approved with conditions; review actual gaps. |
@@ -261,3 +261,5 @@ tags: [academy, pmo, primary-view, living]
 **D-547:** [[academy-invitation-seven-elapsed-days-controlled-amendment-v1.0|Invitation elapsed-duration amendment]] selects 168 elapsed hours from Academy issue/queue. Earlier calendar-versus-elapsed options are historical. Exact edge inclusivity, event evidence, recovery, exception policy and independent reviews remain open.
 
 **D-548:** [[academy-level4-extraction-closeout-proposal-v1.0|First-pass Level 4 extraction accepted]] at stated scope; outstanding decisions, detailed design, communications drafts, independent reviews and development/test/release gates remain.
+
+**D-549/D-550:** [[academy-founder-clock-credit-and-exception-decisions-v1.0|Founder clock, credit and exception decisions]] and [[academy-founder-solo-stage-review-timing-decision-v1.0|solo-stage review timing]] are current controlled authority over conflicting historical text. [[academy-four-programme-credit-weight-proposals-v0.1|Four programme weight proposals]] and [[academy-communications-business-event-review-bulk-v0.1|business-event communication batch]] are drafts for review, not approved weights or templates.
