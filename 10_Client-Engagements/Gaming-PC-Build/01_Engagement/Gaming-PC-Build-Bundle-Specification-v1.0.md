@@ -2,7 +2,7 @@
 title: Gaming PC Build — Client Quotation Specification
 type: vertical-kb
 status: draft
-version: v2.0
+version: v2.1
 last_updated: 2026-11-28
 owner: Anand Ganesan (Founder & MD)
 classification: Internal
@@ -229,7 +229,7 @@ Both files live in a public, view-only Drive folder so links can be forwarded to
 
 - Folder: https://drive.google.com/drive/folders/1riKU36kJYxpCWPA2fCXmwo9_BCO80TwR
 - PDF (six builds): https://drive.google.com/file/d/1SXziIN9nXlv9sYre1bzVAKPXeG9065Nz/view
-- PDF (Anu's spec): https://drive.google.com/file/d/15vSD3UbzwJLkvuYpBX2yDT4Ls6rebuUm/view
+- PDF (Anu's spec): https://drive.google.com/file/d/1SrSSOEUp4o3pY99YqAgc7AkKyeowUNED/view
 - Configurator: https://drive.google.com/file/d/1bK5IHlSd6Fc4QuPfe9Rk8iS44qO7wRSS/view
 
 Drive file names are deliberately version-free (`Quintuple-Gaming-PC-Quotation-QTN-GPC-2026-11.pdf`,
@@ -279,6 +279,10 @@ code must stay in the deep link — without it the link resolves to nothing.
 
 On 28 November, after reading the six-build quotation, Anu sent his own specification. It is now the
 operative document; the six builds remain available for comparison.
+
+**Issued 30 November 2026, valid to 7 December 2026.** The first build of this document was dated
+28 November (the date the six-build pack was assembled) and was corrected before issue — a quotation
+that is two days old on the day it arrives reads as a template.
 
 **His list:** Ryzen 7 9700X · B850 WiFi · RX 9070 XT 16GB · 32GB 6000 CL30 · 360mm AIO with digital
 display · 750W Gold · 2TB Gen4 · Deepcool CG530 4F.
@@ -342,6 +346,7 @@ is written so it works either way.
 | v1.0 | 2026-11-28 | Initial record: six bundles, aesthetic specification, streaming bundle, add-ons, draft commercial terms, risks and open decisions. |
 | v1.1 | 2026-11-28 | Official logo adopted; PDF quotation (7 pp, branded) replaces the HTML; interactive configurator added; Drive hosting and share links recorded in §9. |
 | v1.2 | 2026-11-28 | Margin decision recorded: zero, cost-plus, services line visible; per-config cost split added to §6; decision 2 in §8 closed. |
+| v2.1 | 2026-11-30 | Client-specification quotation reissued with the correct issue date (30 Nov) and validity (7 Dec); cover footnote date aligned; Drive link refreshed. |
 | v2.0 | 2026-11-28 | Client sent his own specification; priced as written (₹2,77,200 / ₹3,34,639) and issued as `QTN-GPC-2026-12` with five recommended changes. New §10. |
 | v1.5 | 2026-11-28 | WhatsApp button routed to the business number (+91 99520 87547) instead of a blank share sheet; contact details added to the PDF cover, page 7 and the configurator footer; PDF v1.3 issued. |
 | v1.4 | 2026-11-28 | Payment terms corrected to 100% on order with the reasoning recorded; 50/50 withdrawn as unofferable; PDF v1.2 issued; configurator summary text matched. |
