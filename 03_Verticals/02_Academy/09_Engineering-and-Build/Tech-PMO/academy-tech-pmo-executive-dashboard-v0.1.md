@@ -13,8 +13,8 @@ status: draft
 | KPI | Current value | Meaning |
 |---|---:|---|
 | Authoring inventory | 34 items | Provisional planning items across 7 categories; not verified complete scope or atomic requirements. |
-| 🔵 In progress | 4 | Work initiated, not approved. |
-| ⚪ Not started | 30 | Detailed authoring not yet started. |
+| 🔵 In progress | 16 | Work initiated, not approved. |
+| ⚪ Not started | 18 | Detailed authoring not yet started. |
 | 🟡 In review | 0 | No item submitted for design review yet. |
 | 🟢 Approved | 0 | Detailed item approvals only; approved structural directions are not counted as approved detailed designs. |
 | 🔴 Blocked | 0 | No formal blocker registered; open dependencies remain. |
@@ -30,7 +30,7 @@ Status counts are mutually exclusive and refer to §2 of the detailed register. 
 |---|---:|---:|---:|---:|---:|---:|---|
 | Academy | 3 | 0 | 3 | 0 | 0 | 0 | Map whole scope and controlled inputs. |
 | Platform · Apps | 3 | 3 | 0 | 0 | 0 | 0 | Agree boundaries and detailed design. |
-| Platform · Modules | 12 | 12 | 0 | 0 | 0 | 0 | Agree boundaries and detailed design. |
+| Platform · Modules | 12 | 0 | 12 | 0 | 0 | 0 | Develop and reconcile eight early connected pillar drafts. |
 | Platform · Packages | 2 | 2 | 0 | 0 | 0 | 0 | Agree boundaries and detailed design. |
 | Platform · Data and delivery foundations | 5 | 5 | 0 | 0 | 0 | 0 | Agree boundaries and detailed design. |
 | Infra | 5 | 5 | 0 | 0 | 0 | 0 | Derive choices from completed build requirements. |
@@ -46,15 +46,35 @@ These are a lifecycle view of the three Apps rows in the register, **not additio
 | API | ⚪ Not started | Not submitted | Not started | Not started |
 | Workers | ⚪ Not started | Not submitted | Not started | Not started |
 
+### Module lifecycle sub-clusters
+
+The twelve module rows below reflect the same register items, not extra inventory. Each has an early connected draft, not an approved detailed design. Development and tests remain unstarted.
+
+| Module | Authoring | Design approval | Development | Tests |
+|---|---|---|---|---|
+| Auth | 🔵 In progress | Not submitted | Not started | Not started |
+| Persona | 🔵 In progress | Not submitted | Not started | Not started |
+| Curriculum | 🔵 In progress | Not submitted | Not started | Not started |
+| Learning | 🔵 In progress | Not submitted | Not started | Not started |
+| Organisations | 🔵 In progress | Not submitted | Not started | Not started |
+| Entitlements | 🔵 In progress | Not submitted | Not started | Not started |
+| Payments | 🔵 In progress | Not submitted | Not started | Not started |
+| Assessment | 🔵 In progress | Not submitted | Not started | Not started |
+| Qualifications | 🔵 In progress | Not submitted | Not started | Not started |
+| Communications | 🔵 In progress | Not submitted | Not started | Not started |
+| Governance | 🔵 In progress | Not submitted | Not started | Not started |
+| Support | 🔵 In progress | Not submitted | Not started | Not started |
+
 ## 3. Decisions and dependencies requiring attention
 
 - **Confirmed direction:** Platform and Infra repositories; vault separately; approved folder hierarchy and module groupings; modular application and initial PostgreSQL; curriculum in database with reviewed publishing; S3 direction for appropriate cloud files. These are directions, not detailed design approval.
 - **Working location:** Academy-first redesign work stays under Academy for now; future functional relocation is part of the whole-vault redesign (D-555).
 - **Brand direction:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]] records the Founder-selected name; persona names remain distinct. This is not detailed design or evidence of implementation.
+- **Connected drafting:** [[academy-connected-platform-pillar-draft-batch-v0.1|Eight pillar drafts]] cover the twelve module groupings at early working scope; open decisions and detailed design remain.
 - **Pre-product experience:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|D-556]] approves the AI-native mental model and Founder-controlled QUINT direction, not completed design or new authority.
 - **Open:** full-scope mapping; app/module interfaces; package and version choices; pgvector, indexing, provider and data permissions; detailed infrastructure and local setup; ADR authority; canonical sequence and readiness criteria. See decision register §3 for details.
 - **Order:** complete build requirements and design before selecting detailed infrastructure; Tech PMO authoring runs in parallel. Preserve any mandatory safeguards and independent human assessment.
-- **Next:** discuss the [[academy-platform-expansion-first-discussion-batch-v0.1|five-group platform expansion draft]], refine the inventory and develop cross-cutting boundaries before deciding infrastructure.
+- **Next:** develop API/worker contracts, data enforcement, verification and full-scope trace alongside the [[academy-connected-platform-pillar-draft-batch-v0.1|eight pillar drafts]], then derive infrastructure requirements.
 
 ## 4. Control and reconciliation
 
