@@ -331,4 +331,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-569:** [[academy-experience-requirements-batch-approval-v1.0|Experience briefs]] approved as discussion inputs; [[academy-persona-knowledge-source-batch-v0.1|eight persona source-family designs]] were later approved at working scope under D-570. No data admission or execution authorised.
 
-**D-570:** [[academy-persona-knowledge-source-batch-approval-v1.0|Persona source designs]] approved at working scope; [[academy-cross-domain-walkthrough-batch-v0.1|eight synthetic walkthroughs]] are drafts and unexecuted. No data ingestion or execution authorised.
+**D-570:** [[academy-persona-knowledge-source-batch-approval-v1.0|Persona source designs]] approved at working scope; [[academy-cross-domain-walkthrough-batch-v0.1|eight synthetic walkthroughs]] were later approved at working scope under D-571 and remain unexecuted. No data ingestion or execution authorised.
+
+**D-571:** [[academy-cross-domain-walkthrough-batch-approval-v1.0|Eight walkthroughs]] approved at working scope, unexecuted; [[academy-transaction-boundaries-batch-v0.1|eight logical transaction designs]] remain drafts. No implementation authorised.

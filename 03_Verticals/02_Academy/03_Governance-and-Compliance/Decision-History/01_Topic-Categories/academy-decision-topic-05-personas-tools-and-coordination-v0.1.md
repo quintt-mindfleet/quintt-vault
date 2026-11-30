@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 268; indexed master decisions D-001–570. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 269; indexed master decisions D-001–571. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -328,6 +328,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-568** — Founder approved the eight lifecycle flows at their stated working scope and directed the next batch.
 - **D-569** — Founder approved eight experience requirements briefs at their stated discussion-input scope and directed the…
 - **D-570** — Founder approved eight persona knowledge source designs at their stated working scope and directed the next batch.
+- **D-571** — Founder approved eight fictional cross-domain walkthroughs at their stated working scope and directed the next…
 
 
 <!-- DECISION-IDS:END -->

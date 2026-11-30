@@ -588,6 +588,7 @@ tags: [academy, pmo, decisions, living]
 | D-568 | Decision | Founder approved the eight lifecycle flows at their stated working scope and directed the next batch. | [[academy-lifecycle-flows-batch-approval-v1.0|Approval record]] does not establish exhaustive coverage, final frontend or execution authority. |
 | D-569 | Decision | Founder approved eight experience requirements briefs at their stated discussion-input scope and directed the next batch. | [[academy-experience-requirements-batch-approval-v1.0|Approval record]] does not select frontend screens, onboarding, technology or execution authority. |
 | D-570 | Decision | Founder approved eight persona knowledge source designs at their stated working scope and directed the next batch. | [[academy-persona-knowledge-source-batch-approval-v1.0|Approval record]] does not admit data, select technology or authorise execution. |
+| D-571 | Decision | Founder approved eight fictional cross-domain walkthroughs at their stated working scope and directed the next batch. | [[academy-cross-domain-walkthrough-batch-approval-v1.0|Approval record]] does not imply test execution, complete coverage or development authority. |
 
 ## Changelog
 
