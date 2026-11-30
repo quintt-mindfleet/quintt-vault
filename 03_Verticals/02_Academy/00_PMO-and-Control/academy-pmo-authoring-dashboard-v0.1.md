@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 176 grouped matches, 2 partial groups with a draft and 6 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 178 grouped matches, no partial group with a handoff draft pending, and 6 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## The three PMO views
 
@@ -245,4 +245,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **Remaining eight-group review:** [[academy-level3-remaining-eight-group-completion-review-v0.1|completion-status comparison]] records two partial draft groups and six still unverified. Further programme-level mapping, cross-system and source-conflict reconciliation and separately governed policy/release work remain open.
 
-**Final proposed batch:** [[academy-support-and-entitlement-action-handoffs-final-batch-v0.1|support and entitlement action handoffs]] proposes twelve conditions. It is not approved and does not close the six remaining groups.
+**D-522 approved:** [[academy-support-and-entitlement-action-handoffs-final-batch-v1.0|support and entitlement action handoffs]], allocated once across [[academy-support-governance-trace-safety-detailed-specification-v2.1|Support v2.1]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.7|Organisation v1.7]].
+
+**Six remaining groups:** [[academy-level3-six-remaining-groups-and-system-handoff-review-v0.1|six-group and 11-system/26-component selected trace]] documents outstanding programme evidence, cross-system and source reconciliation, including the routine-review source discrepancy. None of those six is declared verified; checks, policy and release remain separately governed.

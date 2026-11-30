@@ -34,3 +34,5 @@ Sources: [[academy-identity-account-access-detailed-specification-v2.7|Identity]
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Compared the eight remaining unverified groups; two partial draft handoffs and six remain incomplete. |
+
+**Subsequent decision:** D-522 approved L3AH and integrated it into [[academy-support-governance-trace-safety-detailed-specification-v2.1|Support v2.1]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.7|Organisation v1.7]]. AUT-09 and AUT-13 above record their prior D state. The six remaining groups were further compared in the [[academy-level3-six-remaining-groups-and-system-handoff-review-v0.1|D-522 review]] and remain U.
