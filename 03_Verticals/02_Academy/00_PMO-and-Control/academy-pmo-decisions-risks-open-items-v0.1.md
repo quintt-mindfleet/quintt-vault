@@ -21,7 +21,7 @@ tags: [academy, pmo, primary-view, living]
 
 
 
-**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 178 grouped matches, no partial group with a handoff draft pending, and 6 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
+**Level 3 scope and inventory (D-491):** Founder agreed the [[academy-level3-scope-and-inventory-plan-v0.1|scope and review approach]]. The [[academy-level3-grouped-coverage-inventory-v0.1|184-group queue]] currently records 179 grouped matches, no partial group with a handoff draft pending, and 5 not yet verified; [[academy-level3-existing-document-inventory-v0.1|existing document inventory]] records candidates, not evidence of completeness. The permanent review-evidence destination remains open. No development or release is authorised.
 
 ## Where decisions live
 
@@ -229,7 +229,7 @@ When an item changes, record the decision in the existing authoritative master a
 
 **D-522 approved:** [[academy-support-and-entitlement-action-handoffs-final-batch-v1.0|support and entitlement action handoffs]], allocated once across [[academy-support-governance-trace-safety-detailed-specification-v2.1|Support v2.1]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.7|Organisation v1.7]].
 
-**Six remaining groups:** [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|D-523 approved six-group and 11-system/26-component selected trace]] documents outstanding programme evidence, cross-system and source reconciliation, including the routine-review source discrepancy. None of those six is declared verified; checks, policy and release remain separately governed. **D-524:** [[academy-corpus-routine-persona-review-controlled-amendment-proposal-v1.0|approved Corpus wording correction]] integrated into [[academy-corpus-and-persona-knowledge-boundary-v1.2|Corpus v1.2]], preserving v1.1; the six U groups remain open.
+**Historical D-523/D-524:** [[academy-level3-six-remaining-groups-and-system-handoff-review-v1.0|D-523 review]] recorded six U groups at that time; [[academy-corpus-routine-persona-review-controlled-amendment-proposal-v1.0|D-524]] corrected routine-review wording in Corpus v1.2. The subsequent [[academy-level3-corpus-persona-closure-comparison-v0.1|item-by-item comparison]] closes COR-18 at grouped documentation scope only; five groups remain U. Actual decisions, conflict work and release gates remain open.
 
 **Scope overview:** [[academy-level3-scope-status-report-v0.1|twelve-area Level 3 status report]] distinguishes approved and draft material, remaining source verification, decisions and unexecuted checks.
 
