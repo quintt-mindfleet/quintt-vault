@@ -18,7 +18,7 @@ tags: [academy, pmo, primary-view, living]
 
 | ID | Required documentation / purpose | Source or route | Current position and remaining work |
 |---|---|---|---|
-| DOC-01 | Vision and first-release scope | [[academy-product-definition-and-vision-v0.2|Vision]]; [[academy-product-scope-and-first-release-boundary-v0.5|scope]] | Approved baseline. Trace current later decisions; no overall closure claim. |
+| DOC-01 | Vision and first-release scope | [[academy-product-definition-and-vision-v0.2|Vision]]; [[academy-product-scope-and-first-release-boundary-v0.6|scope]] | Approved baseline. Trace current later decisions; no overall closure claim. |
 | DOC-02 | User experience and journeys | [[academy-user-experience-and-journeys-v0.4|Journeys]]; [[academy-experience-interaction-batch-v1.0|12 approved interaction specifications]] | Approved at stated scope (D-468). Exact onboarding fields, accessibility criteria and visual design remain open. |
 | DOC-03 | Governance and safeguards | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance requirements]]; [[academy-postgresql-enforcement-policy-design-v1.2|enforcement design]] | Approved at stated scope; privacy, retention and operational technical detail remain open. |
 | DOC-04 | Architecture and system map | [[academy-system-and-component-architecture-v1.1|System/component map]]; [[academy-system-specification-batch-index-v0.1|11 system design/specification index]] | Initial architecture and system cohort approved with conditions; review actual gaps. |
@@ -255,3 +255,5 @@ tags: [academy, pmo, primary-view, living]
 **D-526 / grouped queue complete:** [[academy-level3-remaining-group-closure-v0.1|Remaining-group closure comparison]] records 184 C / 0 U. The approved [[fde-independent-human-decision-standards-v1.0|FDE initial written standard]], [[fde-professional-review-learner-brief-v1.0|learner brief]], [[academy-assessment-faculty-certificate-detailed-specification-v2.4|Assessment v2.4]] and [[academy-organisation-programme-entitlement-detailed-specification-v1.8|Organisation v1.8]] preserve their predecessors. Communications drafts and data/contract scope remain broader Level 3 work; legal, operational, test and release gates are separate.
 
 **D-541 clock update:** [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|current clock authority]] and controlled successors supersede conflicting timing text in older locked documents at stated scope; source history is preserved.
+
+**D-546:** [[academy-fde-bundle-deliberate-start-controlled-amendment-v1.0|FDE deliberate-start amendment]] selects a clear learner-initiated FDE start after eligibility is confirmed for direct and sponsored bundles. Earlier FDE-action options are historical; interaction, trustworthy event evidence, expiry precision, exceptions and independent gates remain open.
