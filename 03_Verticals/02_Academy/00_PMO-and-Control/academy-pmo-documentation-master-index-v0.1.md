@@ -269,3 +269,5 @@ tags: [academy, pmo, primary-view, living]
 **D-552:** [[academy-fqp-and-half-credit-expiry-controlled-amendment-v1.0|FQP and individual half-credit rules]] apply the removal bands to eligible paid sponsored AG FQP/FDE FQP. Same-programme halves keep individual original expiries and combine only while both are valid. Paid FQP validity begins at deliberate eligible start and credits remain within their original role pathway (D-553); actual offers and technical details remain open.
 
 **D-553:** [[academy-fqp-start-and-credit-pathway-controlled-amendment-v1.0|Paid FQP start and credit pathway]] sets one year from deliberate eligible FQP start and restricts credits to the original FQP role pathway. Actual offers, trusted event evidence, complimentary validity and technical details remain open.
+
+**D-554 brand direction:** [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy]]; [[academy-persona-naming-rationale-and-guidelines-v1.1|current Academy persona naming guidance]].
