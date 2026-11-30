@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.6
-canon_version: v1.6
+version: v1.7
+canon_version: v1.7
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.6)
+## 1. THE AGREED PROTOCOL (as of v1.7)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -92,20 +92,22 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 41
-**Current position FEN:** `3r4/pp4k1/2pn2p1/4pb2/8/1KP5/P4P2/3R3Q w - - 6 41`
+**Status:** awaiting White (AG) — move 42
+**Current position FEN:** `3r4/pp4k1/2pnb1p1/4p3/5P2/1KP5/P7/3R3Q w - - 1 42`
 
 ```
 8  . . . r . . . .     d8 Black rook
 7  p p . . . . k .     g7 Black king; a7 + b7 soldiers
-6  . . p n . . p .     c6 + g6 Black soldiers, d6 Black horse
-5  . . . . p b . .     e5 Black soldier, f5 Black bishop
-4  . . . . . . . .     c4 empty (horse went to d6)
+6  . . p n b . p .     c6 + g6 Black soldiers, d6 Black horse, e6 Black bishop (check)
+5  . . . . p . . .     e5 Black soldier
+4  . . . . . P . .     f4 White soldier
 3  . K P . . . . .     b3 White king, c3 White soldier
-2  P . . . . P . .     a2 + f2 White soldiers
+2  P . . . . . . .     a2 White soldier
 1  . . . R . . . Q     d1 White rook, h1 White queen
    a b c d e f g h
 ```
+
+**White's king is in check on b3 (bishop on e6 along the b3–g8 diagonal, d5 and c4 empty). Material: White 1750 / Black 1650.**
 
 **Black's opening reasoning (kept here, not in chat):** against `1.e3` the centre is free, so `...d5` claims it for nothing and stops White from building `d4+e4` unopposed. Every Black piece stays on a natural square.
 
@@ -153,12 +155,13 @@ The agent translates these into standard chess notation internally, because that
 | 38 | R A1–D1 | R A8–D8 |
 | 39 | Q F3–H1 | B D7–F5 + |
 | 40 | K C2–B3 | H C4–D6 |
-| 41 | — | — |
+| 41 | S F2–F4 | B F5–E6 + |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
 **Move-by-move reasoning (agent):**
 
+- **41…Be6+** (move 41, after `41.f4`). AG pushed the f2 soldier to f4 — it is undefended (`attackers(WHITE,'f4') == []`) but also unattacked, so the only capture available was `...exf4`. I rejected it after computing it out: `...exf4` gives White the **only** move it wants, `Qh4` (engine +15 for White, the sole top-scoring reply), when the h4 queen hits the **undefended d8 rook** straight down the h4–d8 diagonal (g5/f6/e7 empty) and Black has to spend the next move saving it. Instead I took the **check with the bishop: `...Be6+`** on the b3–g8 diagonal (d5, c4 empty). Verified: it is a genuine check, `e6` is **attacked by nothing** (`attackers(WHITE,'e6') == []`) and the bishop has only eight White replies to survive, all of which keep it safe — after the five king moves the bishop is still unattacked, and all three blocking moves put a piece on the check line where the bishop takes it: `Qd5` loses the queen to `...Bxd5+` (**White 800 / Black 1650**), `Rd5` loses the rook to `...Bxd5+` (White 1250 / 1650), and `c4` loses the soldier to `...Bxc4+` (White 1650 / Black 1650 — level). Every king move instead allows `...Bxa2` next, taking the a2 soldier for free (a2 is attacked by nothing and the bishop stays unattacked on a2 — White 1650 / Black 1650, the game level for the first time since move 12). **No White mate-in-one** (checked on all eight replies). Scripted 3- and 4-ply searches both rank `...Be6+` first (`exf4` second, `Bg4` level, `...Rh8` and `...Nf7` clearly worse), and the forcing check also keeps the initiative instead of letting the queen loose on h4.
 - **1…d5.** Free central claim against `1.e3`; keeps every piece mobile.
 - **2…Nf6** (move 2, after `2.d4`). Scripted audit: 18 legal Black moves left no Black piece capturable by White; among them `Nf6` develops and covers e4/d5/d7/h5. Rejected `...c5` because `dxc5` wins a soldier for nothing at this stage.
 - **Rollback r3 (2026-11-29).** I wrote `H G1–F3` as White's third move and answered it with `3…e6`. AG had not played that: White's third move was `H B1–C3`. The log is corrected to `3.Nc3`, and `...e6` is kept because it was legal and sound against it — full replay from the start position validates both.
@@ -369,6 +372,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.7 | 2026-11-29 | Game 3 moves 38–41 recorded (`38…Rd8`, `39…Bf5+`, `40…Nd6`, `41…Be6+`) with reasoning; live FEN, diagram and status moved to move 42. Stray empty `| 41 |` table stub removed. |
 | v1.6 | 2026-11-29 | Game 3 opened: AG plays White, agent Black. Game 2 moved into its own archive section; new §3.2 adds the mandatory pre-move audit (hanging-piece check, not just legality). |
 | v1.5 | 2026-11-29 | Game 2 completed: AG wins by checkmate on move 41 (`Qxd2#`). Full 82-ply log validated against `python-chess`; post-mortem and Game 3 lessons added. |
 | v1.4 | 2026-11-29 | First Game 2 attempt abandoned at move 9 after the physical board desynchronised from the log (misplaced horse at move 6, then two photographs that did not match the logged position). Game 2 restarted from the standard position with the agent as White. New rule: the log is the single source of truth and the board is reset from it, never the reverse. |
