@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 234; indexed master decisions D-001–559. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 235; indexed master decisions D-001–560. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -294,6 +294,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-530** — Founder approved the presented Level 4 priority relationship, selected access and transaction working…
 - **D-549** — Founder approved the invitation expiry boundary, annual anniversary/leap-day rule, evidence-based actual…
 - **D-558** — Founder approved standard policies and dependencies applied by approved role templates, with contextual…
+- **D-560** — Founder approved the eight connected contract, integrity and verification drafts at their stated working-design…
 
 
 <!-- DECISION-IDS:END -->
