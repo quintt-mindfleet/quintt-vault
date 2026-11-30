@@ -92,17 +92,17 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 29
-**Current position FEN:** `r6r/pp1b2k1/2p1ppp1/3n4/3P4/2P5/PP3P1Q/R3K2R w Q - 2 29`
+**Status:** awaiting White (AG) — move 30
+**Current position FEN:** `r6r/pp1b2k1/2p1ppp1/8/3P1n2/2P5/PP3PQ1/R3K2R w Q - 4 30`
 
 ```
 8  r . . . . . . r     a8 + h8 Black rooks (f8 empty)
 7  p p . b . . k .     g7 Black king, d7 bishop; a7 + b7 soldiers
 6  . . p . p p p .     c6 + e6 + f6 + g6 Black soldiers
-5  . . . n . . . .     d5 Black horse
-4  . . . P . . . .     d4 White soldier
+5  . . . . . . . .     d5 empty (horse went to f4)
+4  . . . P . n . .     d4 White soldier, f4 Black horse
 3  . . P . . . . .     c3 White soldier
-2  P P . . . P . Q     h2 White queen; a2 + b2 + f2 soldiers
+2  P P . . . P Q .     g2 White queen; a2 + b2 + f2 soldiers
 1  R . . . K . . R     h1 + a1 White rooks, e1 White king
    a b c d e f g h
 ```
@@ -141,7 +141,8 @@ The agent translates these into standard chess notation internally, because that
 | 26 | Q H4–E4 | B C8–D7 |
 | 27 | Q E4–E5 + | S F7–F6 |
 | 28 | Q E5–H2 | R F8–H8 |
-| 29 | — | — |
+| 29 | Q H2–G2 | H D5–F4 |
+| 30 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -153,6 +154,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **29…Nf4** (move 29, after `29.Qg2`). With the queen off the h-file the mate threats are gone, so this is a normal move with a real point: the d5 horse jumps to f4, where it **attacks the g2 queen** and, crucially, is attacked by **nothing** — `attackers(WHITE,'f4') == []` — while the g2 queen is defended by **nothing** (`attackers(WHITE,'g2') == []`). It is not a fork that wins material outright, but it forces the queen to move again and the horse is a permanent thorn next to the king. Audit: no White mate-in-one; the capture list after the move is `Qxg6+` (queen takes a soldier — needs the h-file/f-file to be safe, and it just gives up the queen to `...Kxg6`), `Qxc6` (soldier, queen exposed) and `Rxh8` (rook takes a rook — but `...Kxh8` is a fair trade, and this is the one line White might like, so it was checked: after `Rxh8 Kxh8` material is White 1950 / Black 1750, still only +200 for White). `...Rxh1+` also won a rook for a rook (`...Qxh1` recapture) and was rejected as needlessly simplifying into a queen+rook ending when my horse is doing more work. The scripted search ranks `...Nf4` first by a wide margin; every alternative scores ~130 points worse.
 - **28…Rh8** (move 28, after `28.Qh2`). `Qe5–H2` re-created `Qh7#` on the h-file, so this was another must-defend moment. Of 30 legal moves, **21 lose immediately** (`Kg8`, `Rae8/Rad8/Rac8/Rab8`, `Be8/Bc8`, every horse move including `...Nxc3`, and every soldier move `b6/a6/g5/e5/c5/b5/a5`). The nine survivors were the f8-rook moves plus `...Kf7` and `...f5`. Chose **`...Rh8`**: it is the only one that also *attacks* the White queen on h2 down the newly opened h-file and is provably safe — the h2 queen is defended only by the h1 rook, but trading queens here is fine for me since I am the one behind. Verified after: White's captures are **none** (the queen is attacked, not lost), its checks are `Qxh8+`, `Qh7+`, `Qh6+`, and every one of them is answered — `Qxh8+` by `...Rxh8` **or** `...Kf7`, `Qh7+` by `...Rxh7`/`...Kf8`, `Qh6+` by `...Rxh6`/`...Kf7`/`...Kg8`. **No White mate-in-one.** The scripted search also ranks `...Rh8` first, far ahead of the alternatives.
 - **27…f6** (move 27, after `27.Qe5+`). The check had three legal answers: `Kg8`, `Nf6`, `f6`. **`...Kg8` is an immediate loss** — verified: after it White has `Qh8#` *and* `Rh8#`, both mate. **`...Nf6` costs a horse**: `Qxf6+` is available and after it Black is 1935 vs White 2450 (the horse just goes). `...f6` blocks the e-file check with a soldier and is the move the audit supports: White can take it (`Qxf6+`) but then `...Rxf6` or `...Nxf6` recaptures the queen for a soldier — 2150 vs 2450 after the recapture, so the "gift" is a queen. White's other captures (`Qxe6`, `Qxd5`) are both met by recaptures (`...fxe6`/`...Bxe6` and `...cxd5`/`...exd5`), and after `...f6` White has **no mate-in-one**. The scripted search ranks `...Nf6` and `...f6` nearly equal and scores `...Kg8` as a forced loss, matching my own audit.
 - **26…Bd7** (move 26, after `26.Qe4`). No check, no mate threat — this is the phase where the material edge has to be nursed. **`White 2450 / Black 2250`.** `Qe4` put the queen on the open e-file aiming at both my e6 soldier and the d5 horse; the audited facts are that the d5 horse is defended twice (c6 + e6) and attacked zero times, and `Qxd5` therefore loses the queen to `...cxd5`/`...exd5`. So the capture White has isn't real, and I chose the developing move `...Bd7`, which: (a) puts the c8 bishop on a diagonal without exposing it (zero White attackers on d7), (b) takes the c8 square off the queen's `Qxc8`-style tricks and (c) keeps every Black piece defended. Audit: after `...Bd7` White has **no mate-in-one**; its only checks are `Qxg6+` (met by `...Kxg6`/`...fxg6` — queen for a soldier) and `Rh7+` (met by `...Kxh7`/`...Nxh7`/`...Kg8` — rook for nothing). `...Nxc3` was rejected: the c3 horse trade is only 100 points and after `bxc3` my material advantage evaporates (1935 vs 2350).
