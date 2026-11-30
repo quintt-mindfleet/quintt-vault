@@ -6,7 +6,7 @@ status: draft
 
 # Connected Tech PMO task packs
 
-Following [[academy-task-verification-planning-batch-approval-v1.0|D-565]], these eight draft packs expand the **21 proposed DT tasks** in the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|single Tech PMO task sequence]]. They are planning material, not a competing status register, final sequence, approved design, development instruction or test result. No task has started.
+Following [[academy-task-verification-planning-batch-approval-v1.0|D-565]], these eight packs, approved at working scope under [[academy-tech-pmo-task-packs-approval-v1.0|D-566]], expand the **21 proposed DT tasks** in the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|single Tech PMO task sequence]]. They are planning material, not a competing status register, final sequence, approved design, development instruction or test result. No task has started.
 
 | Pack | Proposed task coverage | Scope |
 |---|---|---|
