@@ -262,7 +262,7 @@ The placement check compared the 26 unique component IDs in the actual 11 system
 
 Previously locked sources were preserved; the approved Authorisation view amendment was applied in a controlled successor (D-483). Eleven newly approved Level 2 drafts were promoted under D-473. Eleven logical system architectures were later moved byte-for-byte as recorded in [[academy-level2-system-architecture-relocation-manifest-v0.1|the relocation manifest]]. No test, database or build was performed. The 59-row matrix is action-name mapping, not a completed role-cell semantic review; the eight other source reviews have selected substantive comparisons, but remain grouped rather than exhaustive clause-level reviews.
 
-**Operating coverage review in progress:** [[academy-level2-operating-requirement-coverage-review-v0.1|Working Operating requirement-to-Level-2 review]] groups 37 source concerns; 31 have preliminary approved-coverage matches and six need verification. These are reviewer-defined groupings, not a final atomic requirement count; missing and change counts are not established. The other eight foundations still need this review.
+**Operating coverage review in progress:** [[academy-level2-operating-requirement-coverage-review-v0.1|Working Operating requirement-to-Level-2 review]] groups 37 source concerns; 31 have preliminary approved-coverage matches and six need verification. These are reviewer-defined groupings, not a final atomic requirement count; missing and change counts are not established. [[academy-level2-persona-requirement-coverage-review-v0.1|Persona]] and [[academy-level2-corpus-requirement-coverage-review-v0.1|Corpus]] reviews have also begun; all three require further verification and the other six foundations have not yet received this requirement-group review.
 
 ## Changelog
 
@@ -298,3 +298,4 @@ Previously locked sources were preserved; the approved Authorisation view amendm
 | v0.1 | 2026-11-23 | Recorded D-488 approval and added five Level 2 handoff drafts for review. |
 | v0.1 | 2026-11-23 | Recorded D-489 approval and linked five locked Level 2 handoffs; coverage remains open. |
 | v0.1 | 2026-11-23 | Linked the in-progress Operating foundation requirement coverage review; complete nine-foundation verification remains open. |
+| v0.1 | 2026-11-23 | Linked in-progress Persona and Corpus requirement coverage reviews; all nine-foundation verification remains open. |
