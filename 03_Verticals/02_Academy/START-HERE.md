@@ -112,7 +112,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `03_Governance-and-Compliance` | 44 |
 | `04_Architecture` | 266 |
 | `05_ADR` | 5 |
-| `06_Specifications` | 124 |
+| `06_Specifications` | 127 |
 | `07_Data-Model` | 10 |
 | `08_Contracts` | 9 |
 | `09_Engineering-and-Build` | 21 |
