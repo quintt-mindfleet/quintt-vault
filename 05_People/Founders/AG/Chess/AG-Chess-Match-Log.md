@@ -92,18 +92,18 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 3 — LIVE STATE
 
 **Colours:** **AG White** · agent Black
-**Status:** awaiting White (AG) — move 31 (in check)
-**Current position FEN:** `r7/pp1b2k1/2p1ppp1/8/3P1n2/2P2Q2/PP3P2/R3K2r w Q - 0 31`
+**Status:** awaiting White (AG) — move 32 (in check)
+**Current position FEN:** `r7/pp1b2k1/2p1ppp1/8/3P4/2Pn4/PP3P2/R3K2Q w Q - 1 32`
 
 ```
 8  r . . . . . . .     a8 Black rook only (h8 rook has gone to h1)
 7  p p . b . . k .     g7 Black king, d7 bishop; a7 + b7 soldiers
 6  . . p . p p p .     c6 + e6 + f6 + g6 Black soldiers
 5  . . . . . . . .     d5 empty (horse went to f4)
-4  . . . P . n . .     d4 White soldier, f4 Black horse
-3  . . P . . Q . .     c3 White soldier, f3 White queen
+4  . . . P . . . .     d4 White soldier
+3  . . P n . . . .     c3 White soldier, d3 Black horse
 2  P P . . . P . .     a2 + b2 + f2 White soldiers
-1  R . . . K . . r     a1 White rook, e1 White king, h1 Black rook
+1  R . . . K . . Q     a1 White rook, e1 White king, h1 White queen
    a b c d e f g h
 ```
 
@@ -143,7 +143,8 @@ The agent translates these into standard chess notation internally, because that
 | 28 | Q E5–H2 | R F8–H8 |
 | 29 | Q H2–G2 | H D5–F4 |
 | 30 | Q G2–F3 | R H8×H1 + |
-| 31 | — | — |
+| 31 | Q F3×H1 | H F4–D3 + |
+| 32 | — | — |
 
 **Maintenance rule.** The table is written only from an engine replay of the full move list, never typed by hand: before any reply is posted, the entire game is re-pushed through `python-chess`, and if a ply fails, no move is announced.
 
@@ -155,6 +156,7 @@ The agent translates these into standard chess notation internally, because that
 - **3…e6** (move 3, after `3.Nc3`). Solid, opens the f8 bishop, and nothing hangs: audit returned zero Black-capturable pieces.
 
 - **Rollback r4 (2026-11-29).** AG found the board had drifted: `5.B B1–B5` (with my `...H B8–D7`) never actually happened on the physical board. AG reset the pieces to after move 4 (`Q D1–F3`, `S C7–C6`) and played the real fifth move, `H G1–E2` (the g1 horse to e2 — the b1 horse is on c3, so standard notation is `Nge2`). Both of my moves from the phantom `Bb5` line are struck and the log replayed.
+- **31…Nd3+** (move 31, after `31.Qxh1`). Material after the exchange: **White 1950 / Black 1750**. The horse hops back into the middle with check — the king is on e1 and d3 is adjacent on the diagonal, so it is a genuine check with four forced replies (`Ke2`, `Kd2`, `Kf1`, `Kd1`). Why it's the right move: **d3 is attacked by nothing** (`attackers(WHITE,'d3') == []`) and, once the king moves, the horse has **eight** squares (Ne5, Nc5, Nf4, Nb4, Nxf2, Nxb2, Ne1, Nc1) — it cannot be trapped or won, it will collect a soldier on b2 or f2 next (`Nxb2` is free: `attackers(WHITE,'b2')` is empty and White's only capture in reply is `Qxc6`, taking a soldier elsewhere), and it forces the king to declare where it lives before I choose. The scripted search ranks `...Nd3+` far above every rook-shuffle alternative. No White mate-in-one in reply.
 - **30…Rxh1+** (move 30, after `30.Qf3`). White's `Qf3` both answered the attack on the queen *and* attacked my f4 horse (the f4 horse had no defenders), so something had to be done about it. Options checked: `...e5` defends f4 but drops a soldier for nothing after `dxe5 fxe5`, and `...Nd5` retreats the horse but then `Qxd5`/`Qxf6+` costs me material. Chose **`...Rxh1+`**: rook takes the h1 rook *with check*. Verified: White has exactly **two** legal replies, `Kd2` (then `...Rxa1` wins the a1 rook too — material after: White 1450 / Black 2250, i.e. **Black now +800**) and `Qxh1` (the queen must abandon f3 to recapture, after which the f4 horse is attacked by nothing and White is 1950 vs my 1750). Either way the f4 horse survives and Black emerges materially ahead — the first time in this game the scoreboard has actually flipped. No mate threat against me (`Qxf6+` on some lines is only a queen trade).
 - **29…Nf4** (move 29, after `29.Qg2`). With the queen off the h-file the mate threats are gone, so this is a normal move with a real point: the d5 horse jumps to f4, where it **attacks the g2 queen** and, crucially, is attacked by **nothing** — `attackers(WHITE,'f4') == []` — while the g2 queen is defended by **nothing** (`attackers(WHITE,'g2') == []`). It is not a fork that wins material outright, but it forces the queen to move again and the horse is a permanent thorn next to the king. Audit: no White mate-in-one; the capture list after the move is `Qxg6+` (queen takes a soldier — needs the h-file/f-file to be safe, and it just gives up the queen to `...Kxg6`), `Qxc6` (soldier, queen exposed) and `Rxh8` (rook takes a rook — but `...Kxh8` is a fair trade, and this is the one line White might like, so it was checked: after `Rxh8 Kxh8` material is White 1950 / Black 1750, still only +200 for White). `...Rxh1+` also won a rook for a rook (`...Qxh1` recapture) and was rejected as needlessly simplifying into a queen+rook ending when my horse is doing more work. The scripted search ranks `...Nf4` first by a wide margin; every alternative scores ~130 points worse.
 - **28…Rh8** (move 28, after `28.Qh2`). `Qe5–H2` re-created `Qh7#` on the h-file, so this was another must-defend moment. Of 30 legal moves, **21 lose immediately** (`Kg8`, `Rae8/Rad8/Rac8/Rab8`, `Be8/Bc8`, every horse move including `...Nxc3`, and every soldier move `b6/a6/g5/e5/c5/b5/a5`). The nine survivors were the f8-rook moves plus `...Kf7` and `...f5`. Chose **`...Rh8`**: it is the only one that also *attacks* the White queen on h2 down the newly opened h-file and is provably safe — the h2 queen is defended only by the h1 rook, but trading queens here is fine for me since I am the one behind. Verified after: White's captures are **none** (the queen is attacked, not lost), its checks are `Qxh8+`, `Qh7+`, `Qh6+`, and every one of them is answered — `Qxh8+` by `...Rxh8` **or** `...Kf7`, `Qh7+` by `...Rxh7`/`...Kf8`, `Qh6+` by `...Rxh6`/`...Kf7`/`...Kg8`. **No White mate-in-one.** The scripted search also ranks `...Rh8` first, far ahead of the alternatives.
