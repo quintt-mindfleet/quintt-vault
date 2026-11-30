@@ -110,7 +110,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 4 |
 | `02_Product-and-Experience` | 17 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 358 |
+| `04_Architecture` | 366 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 206 |
 | `07_Data-Model` | 12 |
@@ -167,3 +167,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-544 approved working designs:** [[academy-level4-cross-boundary-execution-and-recovery-bulk-v1.0|Execution and recovery]] and [[academy-level4-design-dependencies-and-handoff-bulk-v1.0|Design dependencies and handoff]].
 
 **D-545 approved Level 4 reading and closure handoff:** [[academy-level4-current-baseline-and-closure-handoff-v1.0|Current baseline and closure handoff]]; approved at working-handoff scope.
+
+**Current clock-aware Level 4 decision aid:** [[academy-level4-founder-decision-and-status-bulk-v1.1|Decision and status v1.1]]; options about FDE action and exact time arithmetic remain unselected. D-541 prevails over older conflicting text.
