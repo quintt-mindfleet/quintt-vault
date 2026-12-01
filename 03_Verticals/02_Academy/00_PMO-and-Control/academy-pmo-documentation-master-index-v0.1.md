@@ -441,3 +441,5 @@ tags: [academy, pmo, primary-view, living]
 **D-642:** [[academy-human-assessment-decision-evidence-approval-v1.0|Human assessment decision evidence approved at working scope]]; [[academy-notice-content-contracts-batch-v0.1|25 notice content contracts]] approved at working scope (D-643); illustrative copy and sending remain unapproved. Wording, providers and sending are not approved; no development is authorised.
 
 **D-643:** [[academy-notice-content-contracts-approval-v1.0|Notice content contracts approved at working scope]]; [[academy-retrieval-projection-contracts-batch-v0.1|25 retrieval projection contracts]] drafted. No source admission, provider, product tests or development are authorised.
+
+**D-644:** [[academy-consolidation-handoff-direction-v1.0|Focused consolidation direction]]; [[academy-non-frontend-consolidation-handoff-baseline-v0.1|34-item handoff crosswalk and 25 gap groups]] drafted. Frontend/infrastructure discussions can begin when useful; detailed approval and the Founder development green flag remain separate.

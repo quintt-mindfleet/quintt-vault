@@ -104,3 +104,5 @@ No new decision, vendor selection, legal opinion, development or test execution 
 **Notice content:** [[academy-notice-content-contracts-batch-v0.1|25 proposed contracts]], approved at working scope (D-643), connect existing event handoffs to illustrative copy, source facts, recipient guards and unexecuted checks; final wording and delivery remain open.
 
 **Retrieval projections:** [[academy-retrieval-projection-contracts-batch-v0.1|25 proposed family-specific projections]] specify source paths, maximum candidate data, current authority and exclusion; admission and actual safeguards remain open.
+
+**Consolidation:** [[academy-non-frontend-consolidation-handoff-baseline-v0.1|34-item evidence crosswalk and 25 focused gaps]] provides a bounded handoff path without claiming exhaustive requirements, approved projections or completed detailed design (D-644).

@@ -40,7 +40,7 @@ status: draft
 1. Complete non-frontend design against controlled source clauses and completion criteria, resolving gaps across module interfaces, ownership, permissions, records, failure paths and verification. The 34-item mapping is not exhaustive clause-level coverage.
 2. Prepare technical recommendations and package/version evidence and resolve necessary Founder business choices, qualified legal/privacy input and actual human operating capacity. Existing decisions remain binding; unapproved candidates do not become defaults.
 3. Develop detailed infrastructure choices from sufficiently defined build requirements and reconcile them with operations, cost, recovery and security. Product tests are executed later during authorised development, not counted as completed now.
-4. Conduct the separately deferred Founder-led frontend/onboarding discussion when the non-frontend work is sufficiently ready. Finish the Tech PMO and obtain explicit Founder approval before development in a separate chat. Release is a separate decision with its own mandatory safeguards and independent human assessment. Optional external assurance remains deferred under D-550.
+4. The separate Founder-led frontend/onboarding and infrastructure discussions may begin when useful; the consolidation handoff documents the backend boundaries and unresolved dependencies. Finish the Tech PMO and obtain explicit Founder approval before development in a separate chat. Release is a separate decision with its own mandatory safeguards and independent human assessment. Optional external assurance remains deferred under D-550.
 
 No reliable completion-date estimate is established. The status should be refreshed from the register as work and approvals change; historical status snapshots do not replace current row-level evidence.
 
@@ -113,3 +113,5 @@ No reliable completion-date estimate is established. The status should be refres
 **Later update — D-642:** [[academy-notice-content-contracts-batch-v0.1|25 notice content contracts]] approved at working scope (D-643), with illustrative copy unapproved. These are not approved live templates, sent messages, executed checks or a completion percentage; expiry-at-commit proof remains open. Statuses and development gates remain unchanged.
 
 **Later update — D-643:** [[academy-retrieval-projection-contracts-batch-v0.1|25 retrieval projection contracts]] drafted. These are not admitted data, implemented policy, executed checks or a completion percentage; expiry-at-commit proof remains open. Statuses and development gates remain unchanged.
+
+**Later update — D-644:** [[academy-non-frontend-consolidation-handoff-baseline-v0.1|Consolidation baseline]] maps 34 provisional items and groups 25 focused gaps. Three to five rounds including this one are a planning target, not a forecast; retrieval projections remain separately pending review. Statuses and development gates remain unchanged.

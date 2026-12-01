@@ -17,10 +17,8 @@ status: draft
 
 ## Current limits / remaining decisions
 
-TP-04 is not started. A completed Tech PMO has not been submitted for approval; no development or test execution has begun.
+TP-04 is in progress: readiness inputs were drafted and approved at working scope under D-587, but a completed Tech PMO has not been submitted for approval. No development or product test execution has begun.
 
 ## Counting rule
 
 These criteria are not separate counted PMO items. The [[academy-tech-pmo-authoring-and-delivery-register-v0.1|34-item register]] remains the status source. A working-batch approval does not close a detailed-design item; development and test execution have separate statuses. This draft does not establish a percentage or authorise development.
-
-**Current update:** TP-04 is in progress (readiness inputs drafted and approved at working scope under D-587), not completed or submitted. The above not-started statement is a historical snapshot.
