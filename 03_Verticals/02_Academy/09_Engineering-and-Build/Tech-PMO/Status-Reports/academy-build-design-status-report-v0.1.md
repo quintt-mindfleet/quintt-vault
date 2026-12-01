@@ -74,4 +74,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-623:** [[academy-data-change-migration-contracts-batch-v0.1|25 data change and migration contracts]] approved at working scope (D-624). These do not imply existing production, an executed migration, product tests or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-624:** [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] drafted. These are not implemented metrics, live alerts, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-624:** [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] approved at working scope (D-625). These are not implemented metrics, live alerts, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-625:** [[academy-api-interaction-contracts-batch-v0.1|25 API interaction contracts]] drafted. These are not implemented endpoints, selected wire schemas, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

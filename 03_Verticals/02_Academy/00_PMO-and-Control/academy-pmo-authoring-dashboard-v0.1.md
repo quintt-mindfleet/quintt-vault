@@ -433,4 +433,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-623:** [[academy-protected-artifact-lifecycle-approval-v1.0|Protected artifact contracts approved at working scope]]; [[academy-data-change-migration-contracts-batch-v0.1|25 data change and migration contracts]] approved at working scope (D-624). No migration, product tests or development are authorised.
 
-**D-624:** [[academy-data-change-migration-approval-v1.0|Data change and migration contracts approved at working scope]]; [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] drafted. No live alert, product tests or development are approved.
+**D-624:** [[academy-data-change-migration-approval-v1.0|Data change and migration contracts approved at working scope]]; [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] approved at working scope (D-625). No live alert, product tests or development are approved.
+
+**D-625:** [[academy-operational-evidence-signals-approval-v1.0|Operational evidence and signals approved at working scope]]; [[academy-api-interaction-contracts-batch-v0.1|25 API interaction contracts]] drafted. No endpoints, product tests or development are approved.

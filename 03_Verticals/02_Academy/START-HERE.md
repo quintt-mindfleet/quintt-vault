@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 466 |
+| `04_Architecture` | 467 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 532 |
+| `09_Engineering-and-Build` | 533 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -320,4 +320,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-623:** [[academy-protected-artifact-lifecycle-approval-v1.0|Protected artifact contracts approved at working scope]]; [[academy-data-change-migration-contracts-batch-v0.1|25 data change and migration contracts]] approved at working scope (D-624). No migration, product tests or development are authorised.
 
-**D-624:** [[academy-data-change-migration-approval-v1.0|Data change and migration contracts approved at working scope]]; [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] drafted. No live alert, product tests or development are approved.
+**D-624:** [[academy-data-change-migration-approval-v1.0|Data change and migration contracts approved at working scope]]; [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] approved at working scope (D-625). No live alert, product tests or development are approved.
+
+**D-625:** [[academy-operational-evidence-signals-approval-v1.0|Operational evidence and signals approved at working scope]]; [[academy-api-interaction-contracts-batch-v0.1|25 API interaction contracts]] drafted. No endpoints, product tests or development are approved.

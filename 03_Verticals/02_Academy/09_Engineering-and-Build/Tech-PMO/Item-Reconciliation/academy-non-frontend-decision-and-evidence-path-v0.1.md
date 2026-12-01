@@ -65,4 +65,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Data change:** [[academy-data-change-migration-contracts-batch-v0.1|25 data change and migration contracts]], approved at working scope (D-624), detail versioned schema, domain mapping, cutover and recovery; no existing production, actual import or executed test is implied.
 
-**Operational evidence:** [[academy-operational-evidence-signals-batch-v0.1|25 candidate signal contracts]] specify boundaries, counting, unknowns, response and unexecuted checks; monitoring technology and operational commitments remain open.
+**Operational evidence:** [[academy-operational-evidence-signals-batch-v0.1|25 candidate signal contracts]], approved at working scope (D-625), specify boundaries, counting, unknowns, response and unexecuted checks; monitoring technology and operational commitments remain open.
+
+**API interactions:** [[academy-api-interaction-contracts-batch-v0.1|25 logical request/response contracts]] detail consumer-visible facts, current authority, conflicts and unexecuted checks; protocol and implementation remain open.
