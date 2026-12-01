@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 475 |
+| `04_Architecture` | 476 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 541 |
+| `09_Engineering-and-Build` | 542 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -338,4 +338,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-632:** [[academy-record-access-enforcement-approval-v1.0|Record access contracts approved at working scope]]; [[academy-commit-boundary-specifications-batch-v0.1|25 commit boundary specifications]] approved at working scope (D-633). No SQL, product tests or development are approved.
 
-**D-633:** [[academy-commit-boundary-specifications-approval-v1.0|Commit boundary specifications approved at working scope]]; [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] drafted. No provider due diligence, product tests or development are claimed.
+**D-633:** [[academy-commit-boundary-specifications-approval-v1.0|Commit boundary specifications approved at working scope]]; [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] approved at working scope (D-634). No provider due diligence, product tests or development are claimed.
+
+**D-634:** [[academy-external-service-boundary-approval-v1.0|External-service boundaries approved at working scope]]; [[academy-adversarial-assurance-scenarios-batch-v0.1|25 adversarial assurance scenarios]] drafted and unexecuted. No security certification, product tests or development are approved.

@@ -6,6 +6,8 @@ status: draft
 
 # External-service boundaries — 25 contracts
 
+**Working approval:** [[academy-external-service-boundary-approval-v1.0|D-634]] approves this batch at its stated working scope; provider due diligence, legal review and verification remain open.
+
 Following [[academy-commit-boundary-specifications-approval-v1.0|D-633]], these working contracts refine [[academy-commit-boundary-specifications-batch-v0.1|local commit boundaries]], [[academy-privacy-lifecycle-contract-batch-v0.1|privacy lifecycle]], [[academy-persona-function-interaction-matrix-v0.1|persona/model direction]] and existing provider-specific source decisions. They state what an eventual candidate provider must prove for a particular operation; they do not select a provider, contract, model, service, endpoint, live transfer or legal basis. An existing provider direction such as Razorpay is not evidence of a completed compatibility, terms or safety review. Providers and operators are logical responsibilities, not appointed staff. Controlled sources and later decisions prevail.
 
 ## Cross-cutting external-boundary requirements

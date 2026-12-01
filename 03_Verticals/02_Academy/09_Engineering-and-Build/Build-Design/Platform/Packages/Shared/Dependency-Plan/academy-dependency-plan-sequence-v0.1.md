@@ -21,4 +21,4 @@ Inventory runtime, build, API, authentication, policy, data access, migration, q
 
 **Not done:** no stack decision, approved manifest/lockfile, local installation, benchmark or security assessment. Exact task sequencing in the provisional Tech PMO needs reconciliation once decisions are made; routine fixes do not automatically require an ADR, but changes to approved architecture/decisions follow the agreed control process.
 
-**Further working detail:** [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] specify operation-specific data, evidence, failure handling and candidate gates; they do not select or verify a provider.
+**Further working detail:** [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] are approved at working scope (D-634) and specify operation-specific data, evidence, failure handling and candidate gates; they do not select or verify a provider.

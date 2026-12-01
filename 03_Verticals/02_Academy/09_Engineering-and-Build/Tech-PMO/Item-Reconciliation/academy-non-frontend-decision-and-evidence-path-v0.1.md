@@ -83,4 +83,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Commit boundaries:** [[academy-commit-boundary-specifications-batch-v0.1|25 proposed transaction cuts]], approved at working scope (D-633), detail coherent local facts, independent effects and competing interleavings. The [[academy-transaction-removal-credit-v0.1|prior removal/credit draft]] is reconciled with D-604 and D-605; no physical protocol or executed checks are implied.
 
-**External-service boundaries:** [[academy-external-service-boundary-contracts-batch-v0.1|25 candidate contracts]] specify minimum data, provider-specific evidence and uncertain-effect handling. Provider evaluation, legal/terms review and product verification remain open.
+**External-service boundaries:** [[academy-external-service-boundary-contracts-batch-v0.1|25 candidate contracts]], approved at working scope (D-634), specify minimum data, provider-specific evidence and uncertain-effect handling. Provider evaluation, legal/terms review and product verification remain open.
+
+**Adversarial assurance:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 unexecuted threat-and-control scenarios]] specify misuse paths, independent safeguards and synthetic verification. Actual risk assessment, controls and evidence remain open.
