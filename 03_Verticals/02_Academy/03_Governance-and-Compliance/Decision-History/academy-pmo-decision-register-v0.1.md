@@ -608,6 +608,7 @@ tags: [academy, pmo, decisions, living]
 | D-588 | Decision | Founder approved eight Platform responsibility maps at their stated working scope and directed the next batch. | [[academy-platform-ownership-batch-approval-v1.0|Approval record]] does not create repositories, services or implementation authority. |
 | D-589 | Direction | Founder confirmed the goal to author required non-frontend work toward detailed completion before the dedicated frontend discussion. | [[academy-non-frontend-authoring-workflow-decision-v1.0|Workflow direction]] also approves the preceding Infra batch at preliminary input scope only, not open options or development. |
 | D-590 | Direction | Founder approved the focused Auth design at its stated working scope and directed continued non-frontend design. | [[academy-auth-focused-design-batch-approval-v1.0|Approval]] leaves detailed Auth decisions and development authority open. |
+| D-591 | Direction | Founder approved the commercial lifecycle connected design at working scope and directed further non-frontend design. | [[academy-commercial-lifecycle-design-approval-v1.0|Approval]] leaves detailed decisions and development authority open. |
 
 ## Changelog
 
