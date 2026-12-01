@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 449 |
+| `04_Architecture` | 450 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 463 |
+| `09_Engineering-and-Build` | 464 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -287,3 +287,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-603–D-606:** Founder decided [[academy-programme-calendar-boundary-decision-v1.0|programme calendar]], [[academy-prestart-sponsored-credit-decision-v1.0|specified pre-start credit]], [[academy-credit-redemption-boundary-decision-v1.0|redemption cutoff]] and [[academy-api-platform-repository-decision-v1.0|initial API repository]]. Other cases, precise credit-calendar calculation and detailed design remain open.
 
 **D-607:** [[academy-clock-credit-design-reconciliation-approval-v1.0|Founder-decision reconciliation approved at working scope]]; [[academy-human-assessment-batch-v0.1|human assessment and qualification workflow]] drafted. No product tests, development or release are authorised.
+
+**D-608:** [[academy-human-assessment-design-approval-v1.0|Human assessment workflow approved at working scope]]; [[academy-build-design-status-report-v0.1|build-design status report]] records current progress and remaining work.
