@@ -68,4 +68,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-620:** [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operation contracts]] approved at working scope (D-621). These are not new grants, a selected identity provider, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-621:** [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] drafted. These are not selected jobs, a queue, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-621:** [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] approved at working scope (D-622). These are not selected jobs, a queue, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-622:** [[academy-protected-artifact-lifecycle-contracts-batch-v0.1|25 protected artifact lifecycle contracts]] drafted. These are not selected storage, approved policy, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

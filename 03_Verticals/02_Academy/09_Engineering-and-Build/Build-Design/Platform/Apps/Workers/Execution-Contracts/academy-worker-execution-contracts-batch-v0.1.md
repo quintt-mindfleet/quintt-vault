@@ -6,6 +6,8 @@ status: draft
 
 # Background work — 25 execution contracts
 
+**Working approval:** [[academy-worker-execution-contract-approval-v1.0|D-622]] approves this batch at its stated working scope; queue, schedule, staffing and verification gates remain open.
+
 Following [[academy-identity-operation-contract-approval-v1.0|D-621]], these 25 scoped work contracts refine the [[academy-worker-candidates-batch-v0.1|eight D-583 working candidates]] and [[academy-build-workers-dispatch-recovery-v0.1|worker boundary design]]. Workers are a logical Platform `apps/workers` grouping, not a mandate for a separate service per job. Existing controlled authority and later decisions prevail. These are design proposals, not scheduled jobs, selected queues, operational staff, executed tests or development authorisation.
 
 ## Shared work envelope and invariants

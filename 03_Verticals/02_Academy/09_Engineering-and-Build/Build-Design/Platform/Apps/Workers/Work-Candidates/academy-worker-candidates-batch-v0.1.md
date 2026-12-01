@@ -21,4 +21,4 @@ Following [[academy-application-operations-batch-approval-v1.0|D-582]], these ca
 
 A queued work item is not proof of an external effect, human decision or message delivery. No job schedule, queue, provider, physical schema or technology is selected; all examples remain unexecuted. [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO]] remains provisional and requires Founder approval before development.
 
-**Further execution detail:** [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] propose trigger, current guard, effect, recovery and unexecuted probes. No actual queue, schedule, provider or human operator is selected.
+**Further execution detail:** [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] are approved at working scope (D-622) and specify trigger, current guard, effect, recovery and unexecuted probes. No actual queue, schedule, provider or human operator is selected.

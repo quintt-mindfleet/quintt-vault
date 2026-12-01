@@ -427,4 +427,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-620:** [[academy-persona-support-operation-contract-approval-v1.0|Persona and support operations approved at working scope]]; [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operations]] approved at working scope (D-621). No identity provider, product tests or development are approved.
 
-**D-621:** [[academy-identity-operation-contract-approval-v1.0|Identity and recovery operations approved at working scope]]; [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] drafted. No job schedule, queue, product tests or development are approved.
+**D-621:** [[academy-identity-operation-contract-approval-v1.0|Identity and recovery operations approved at working scope]]; [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] approved at working scope (D-622). No job schedule, queue, product tests or development are approved.
+
+**D-622:** [[academy-worker-execution-contract-approval-v1.0|Background work contracts approved at working scope]]; [[academy-protected-artifact-lifecycle-contracts-batch-v0.1|25 protected artifact lifecycle contracts]] drafted. No storage provider, product tests or development are approved.
