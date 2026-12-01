@@ -596,6 +596,7 @@ tags: [academy, pmo, decisions, living]
 | D-576 | Decision | Founder approved ten communications event detail packs at their stated working scope and directed the next batch. | [[academy-communications-event-detail-batch-approval-v1.0|Approval record]] does not select templates, providers, recipients beyond existing authority or authorise execution. |
 | D-577 | Decision | Founder approved eight data lifecycle designs at their stated working scope and directed the next batch. | [[academy-data-lifecycle-batch-approval-v1.0|Approval record]] does not select retention, schema, legal basis or authorise data processing. |
 | D-578 | Decision | Founder approved eight access boundary example packs at their stated working scope and directed the next batch. | [[academy-access-examples-batch-approval-v1.0|Approval record]] does not add role grants, select policy mechanisms or imply test execution. |
+| D-579 | Decision | Founder approved eight persona interaction briefs at their stated conceptual discussion scope and directed the next batch. | [[academy-persona-interaction-batch-approval-v1.0|Approval record]] selects no screens, charters, models or expanded authority. |
 
 ## Changelog
 
