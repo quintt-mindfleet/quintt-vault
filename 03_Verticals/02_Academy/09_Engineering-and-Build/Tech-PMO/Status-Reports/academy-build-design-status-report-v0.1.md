@@ -1,0 +1,45 @@
+---
+title: "Academy — Build Design Status Report"
+version: "0.1"
+status: draft
+---
+
+# Academy build design status
+
+**Snapshot:** 23 November 2026, following [[academy-human-assessment-design-approval-v1.0|D-608]]. Based on the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO authoring register]], [[academy-tech-pmo-executive-dashboard-v0.1|executive dashboard]] and [[academy-item-reconciliation-index-v0.1|34-item evidence reconciliation]]. The register is provisional; the report is not an exhaustive audit or a development approval.
+
+## Executive view
+
+**Substantial design work exists, but the build design is not complete or ready for development.** Working-scope approvals cover many connected drafts and business directions. No one of the 34 provisional items has been submitted as a complete detailed-design item or finally approved under its completion criteria. The approved batches are real progress, not proof that every requirement, decision or technical control is finished.
+
+| Status | Count | Interpretation |
+|---|---:|---|
+| In progress | 34 of 34 | 100% of provisional items have been started, not completed. |
+| Not started / in review / finally approved / formally blocked | 0 each | Mutually exclusive item states; zero formally blocked does not mean dependencies are resolved. |
+| Final detailed-design approval | 0 of 34 | 0% of provisional items have final detailed approval; this does not mean no design work exists. |
+| Frontend item | 1 of 34 | Planning inputs exist; Founder-led frontend/onboarding design is deliberately deferred. |
+| Non-frontend or cross-cutting items | 33 of 34 | All are in progress; includes five preliminary Infra items and four Tech PMO items, some with frontend dependencies. |
+| Overall completion | **Not baselined** | No defensible single percentage: inventory completeness, unequal effort, partial completion and weighting are not established. Neither 100% started nor 0% approved is overall completion. |
+| Development / product test execution | Not started | Scenarios in the vault are candidate checks, not executed product tests. |
+
+## What has been worked on
+
+| Area | Current evidence | Remaining before detailed approval |
+|---|---|---|
+| Platform boundaries and interfaces | Modular Platform; Auth and Persona reusable modules; API remains in Platform initially, separate Infra and vault. Operation, contract and ownership drafts exist. | Complete source-to-operation, data and permission trace, decide concrete mechanisms, reconcile dependencies and review each design. |
+| Business lifecycle | [[academy-commercial-lifecycle-detailed-design-v0.1|Commercial lifecycle]], clock/credit calculations and Founder decisions D-603–D-606 cover major purchase, invitation, programme and credit rules. | Evidence, corrections, valuation/terms, other pre-start cases and the precise calendar for the D-604 exception need resolution. |
+| Access, data and retrieval | [[academy-enforcement-design-batch-v0.1|Access enforcement]], record contracts, physical **proposals** and [[academy-retrieval-design-batch-v0.1|full-scope retrieval]] exist. | Select and prove independent database/file/tool controls, source admission, privacy/retention and resolve applicable inherited ADRs; proposals are not implementations. |
+| Learning and assessment | Curriculum/learning designs and [[academy-human-assessment-batch-v0.1|human assessment/qualification workflows]] are working-scope approved. | Programme-specific completeness, assessor capacity, evidence, safe execution, accessibility and challenge/retention policies remain. |
+| Communications and operations | Delivery design covers 49 previously approved business-event requirements with candidate recipients and unexecuted probes. | Approve applicable recipient policies, legal bases, templates, channels/providers, operating capacity and reconciliation. Forty-nine events are not a complete communications inventory. |
+| Technical stack and local setup | [[academy-dependency-plan-batch-v0.1|Dependency plan]] provides evaluation candidates and dated registry metadata; local Intel Mac and tools were reported by Founder. | Select and verify compatible packages/versions, security/licences, identity/model/retrieval providers, deployment and local tooling; no package manifest, local setup or product-test execution is approved. |
+| Infrastructure | Five Infra items have preliminary requirement handoffs, not detailed service selections or completed infrastructure designs. | Derive environment, access, networking, data, observability, recovery, policies and cost after build requirements are sufficiently defined. |
+| Tech PMO | Register, completion criteria, provisional dependency-linked sequence and 21 delivery tasks exist. | Validate scope and completion criteria, finish approvals and handoff, finalise sequence, owners and readiness evidence. |
+
+## What remains and order of work
+
+1. Complete non-frontend design against controlled source clauses and completion criteria, resolving gaps across module interfaces, ownership, permissions, records, failure paths and verification. The 34-item mapping is not exhaustive clause-level coverage.
+2. Prepare technical recommendations and package/version evidence and resolve necessary Founder business choices, qualified legal/privacy input and actual human operating capacity. Existing decisions remain binding; unapproved candidates do not become defaults.
+3. Develop detailed infrastructure choices from sufficiently defined build requirements and reconcile them with operations, cost, recovery and security. Product tests are executed later during authorised development, not counted as completed now.
+4. Conduct the separately deferred Founder-led frontend/onboarding discussion when the non-frontend work is sufficiently ready. Finish the Tech PMO and obtain explicit Founder approval before development in a separate chat. Release is a separate decision with its own mandatory safeguards and independent human assessment. Optional external assurance remains deferred under D-550.
+
+No reliable completion-date estimate is established. The status should be refreshed from the register as work and approvals change; historical status snapshots do not replace current row-level evidence.
