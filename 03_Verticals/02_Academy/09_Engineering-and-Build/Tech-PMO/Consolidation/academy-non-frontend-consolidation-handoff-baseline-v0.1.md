@@ -258,3 +258,5 @@ These are **not 25 new requirements or 25 further rounds**. They group existing 
 - **Handoff checkpoint:** produce the single review package, known holds, design-to-item links and next decisions; ask for Founder review. The suggested **3–5 total rounds including this one** is a working target, not an evidence-based duration or guarantee. If scope/decisions prevent the checkpoint, report the specific blocker and revise the plan instead of generating indefinite batches.
 
 The [[academy-tech-pmo-authoring-and-delivery-register-v0.1|canonical register]] and [[academy-tech-pmo-executive-dashboard-v0.1|dashboard]] retain 34 in progress, zero finally approved and no completed-development or test claim. Preserve the separate frontend/onboarding process and Founder green flag for development.
+
+**D-650:** [[academy-founder-discussion-handoff-approval-v1.0|Founder approved]] the [[academy-founder-discussion-handoff-v0.1|working discussion handoff]]. Frontend and infrastructure discussions may begin; further authoring, detailed item review, P35 and the separate development green flag remain open.
