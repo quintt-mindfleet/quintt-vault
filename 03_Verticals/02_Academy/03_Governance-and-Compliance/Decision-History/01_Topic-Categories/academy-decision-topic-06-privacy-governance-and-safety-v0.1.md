@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 168; indexed master decisions D-001–609. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 169; indexed master decisions D-001–610. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -228,6 +228,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-561** — Founder approved the eight connected operation, record, policy and evidence traces at their stated…
 - **D-600** — Founder approved full-scope retrieval and protected-source specifications at working scope and directed further…
 - **D-609** — Founder directed completion of remaining non-frontend design in batches of 20–25 trace/design items, without…
+- **D-610** — Founder approved first 25 source-to-design trace units at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

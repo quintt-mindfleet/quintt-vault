@@ -372,4 +372,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-608:** [[academy-human-assessment-design-approval-v1.0|Human assessment workflow approved at working scope]]; [[academy-build-design-status-report-v0.1|build-design status report]] records current progress and remaining work.
 
-**D-609:** [[academy-bulk-nonfrontend-completion-direction-v1.0|Bulk non-frontend completion direction]]; [[academy-source-design-trace-batch-01-v0.1|25 scoped source-to-design traces]] drafted. This is not exhaustive coverage, a passed product test or development approval.
+**D-609:** [[academy-bulk-nonfrontend-completion-direction-v1.0|Bulk non-frontend completion direction]]; [[academy-source-design-trace-batch-01-v0.1|25 scoped source-to-design traces]] approved at working scope (D-610). This is not exhaustive coverage, a passed product test or development approval.
+
+**D-610:** [[academy-source-design-trace-batch-01-approval-v1.0|First trace batch approved at working scope]]; [[academy-source-design-trace-batch-02-v0.1|25 additional scoped source-to-design traces]] drafted. No exhaustive audit, product tests or development are claimed.
