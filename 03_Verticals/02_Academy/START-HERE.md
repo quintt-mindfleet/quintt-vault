@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 429 |
+| `04_Architecture` | 430 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 331 |
+| `09_Engineering-and-Build` | 340 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -252,4 +252,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-586:** [[academy-local-design-batch-approval-v1.0|Local design]] approved at working scope; [[academy-development-readiness-batch-v0.1|eight readiness components]] were later approved at working scope under D-587. No setup or execution authorised.
 
-**D-587:** [[academy-development-readiness-batch-approval-v1.0|Readiness components]] approved at working scope; [[academy-platform-ownership-batch-v0.1|eight Platform responsibility maps]] remain drafts. No green flag or execution authorised.
+**D-587:** [[academy-development-readiness-batch-approval-v1.0|Readiness components]] approved at working scope; [[academy-platform-ownership-batch-v0.1|eight Platform responsibility maps]] were later approved at working scope under D-588. No green flag or execution authorised.
+
+**D-588:** [[academy-platform-ownership-batch-approval-v1.0|Platform maps]] approved at working scope; [[academy-infra-requirements-batch-v0.1|eight preliminary infrastructure requirements packs]] remain drafts. No infrastructure selection, deployment or execution authorised.

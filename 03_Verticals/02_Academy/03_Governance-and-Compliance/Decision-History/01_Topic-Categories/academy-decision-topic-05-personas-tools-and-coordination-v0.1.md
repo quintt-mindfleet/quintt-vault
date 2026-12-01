@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 285; indexed master decisions D-001–587. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 286; indexed master decisions D-001–588. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -345,6 +345,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-585** — Founder approved eight detailed-design completion criteria packs at their stated planning scope and directed…
 - **D-586** — Founder approved eight local development designs at their stated working scope and directed the next batch.
 - **D-587** — Founder approved eight development-readiness components at their stated working scope and directed the next batch.
+- **D-588** — Founder approved eight Platform responsibility maps at their stated working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

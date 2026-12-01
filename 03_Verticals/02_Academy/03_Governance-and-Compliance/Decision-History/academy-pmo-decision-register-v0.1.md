@@ -605,6 +605,7 @@ tags: [academy, pmo, decisions, living]
 | D-585 | Decision | Founder approved eight detailed-design completion criteria packs at their stated planning scope and directed the next batch. | [[academy-completion-criteria-batch-approval-v1.0|Approval record]] does not establish full inventory, weights, overall percentage or final detailed design approvals. |
 | D-586 | Decision | Founder approved eight local development designs at their stated working scope and directed the next batch. | [[academy-local-design-batch-approval-v1.0|Approval record]] does not verify machine state, select tools or authorise setup or execution. |
 | D-587 | Decision | Founder approved eight development-readiness components at their stated working scope and directed the next batch. | [[academy-development-readiness-batch-approval-v1.0|Approval record]] is not the completed Tech PMO or a development green flag. |
+| D-588 | Decision | Founder approved eight Platform responsibility maps at their stated working scope and directed the next batch. | [[academy-platform-ownership-batch-approval-v1.0|Approval record]] does not create repositories, services or implementation authority. |
 
 ## Changelog
 

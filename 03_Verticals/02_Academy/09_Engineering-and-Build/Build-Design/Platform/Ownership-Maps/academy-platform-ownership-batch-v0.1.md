@@ -6,7 +6,7 @@ status: draft
 
 # Platform repository responsibility maps — eight draft packs
 
-Following [[academy-development-readiness-batch-approval-v1.0|D-587]], these eight maps place selected previously designed responsibilities into the Founder-approved **logical Platform repository structure**. They are not an exhaustive file plan, a security guarantee, a separate-services decision or permission to create repositories. Infra remains a separate approved repository; the vault remains separate.
+Following [[academy-development-readiness-batch-approval-v1.0|D-587]], these eight maps, approved at working scope under [[academy-platform-ownership-batch-approval-v1.0|D-588]], place selected previously designed responsibilities into the Founder-approved **logical Platform repository structure**. They are not an exhaustive file plan, a security guarantee, a separate-services decision or permission to create repositories. Infra remains a separate approved repository; the vault remains separate.
 
 | Map | Focus |
 |---|---|
