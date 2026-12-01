@@ -87,4 +87,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Adversarial assurance:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 unexecuted threat-and-control scenarios]], approved at working scope (D-635), specify misuse paths, independent safeguards and synthetic verification. Actual risk assessment, controls and evidence remain open.
 
-**Reconciliation:** [[academy-reconciliation-playbooks-batch-v0.1|25 proposed playbooks]] specify owning evidence, conditional interventions and closure boundaries. Operating authorisation, staffing and drills remain open.
+**Reconciliation:** [[academy-reconciliation-playbooks-batch-v0.1|25 proposed playbooks]], approved at working scope (D-636), specify owning evidence, conditional interventions and closure boundaries. Operating authorisation, staffing and drills remain open.
+
+**Logical messages:** [[academy-logical-api-message-contracts-batch-v0.1|25 proposed API field contracts]] specify request/result shapes, authority and disclosure. Wire protocol, detailed review and unexecuted checks remain open.
