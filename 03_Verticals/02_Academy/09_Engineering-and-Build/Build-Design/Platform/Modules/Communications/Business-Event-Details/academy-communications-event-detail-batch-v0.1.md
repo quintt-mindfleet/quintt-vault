@@ -6,7 +6,7 @@ status: draft
 
 # Communications business-event details — ten connected packs
 
-Following [[academy-exception-handling-batch-approval-v1.0|D-575]], these ten drafts expand all **49 business-event requirements** approved at stated scope under [[academy-communications-business-event-review-bulk-v1.0|D-551]]: 48 original source rows plus CM-L06. They reproduce source rows, identify factual owners/disclosure boundaries and add synthetic, unexecuted reviews. This is not an exhaustive communications inventory, approved message copy, a recipient grant, provider selection or proof of delivery.
+Following [[academy-exception-handling-batch-approval-v1.0|D-575]], these ten packs, approved at working scope under [[academy-communications-event-detail-batch-approval-v1.0|D-576]], expand all **49 business-event requirements** approved at stated scope under [[academy-communications-business-event-review-bulk-v1.0|D-551]]: 48 original source rows plus CM-L06. They reproduce source rows, identify factual owners/disclosure boundaries and add synthetic, unexecuted reviews. This is not an exhaustive communications inventory, approved message copy, a recipient grant, provider selection or proof of delivery.
 
 | Pack | Functional owner(s) | Source event IDs |
 |---|---|---|

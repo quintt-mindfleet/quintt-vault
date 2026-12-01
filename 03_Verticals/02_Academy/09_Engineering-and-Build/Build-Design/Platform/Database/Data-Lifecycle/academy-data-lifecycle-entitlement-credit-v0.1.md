@@ -1,0 +1,20 @@
+---
+title: "Academy Data Lifecycle — Entitlement, clocks and credit"
+version: "0.1"
+status: draft
+---
+
+# Entitlement, clocks and credit
+
+**Logical owners:** Entitlements / Learning / Organisations. Sources: [[academy-build-data-programme-clocks-integrity-v0.1]]; [[academy-build-data-credit-fractions-integrity-v0.1]]; [[academy-communications-event-detail-batch-approval-v1.0|D-576]] approves communications details at working scope. Existing controlled data/privacy decisions prevail.
+
+| Lifecycle concern | Candidate design facts | Guardrail / unresolved boundary |
+|---|---|---|
+| Authoritative facts | Programme route, eligibility, evidenced start/expiry, progress/weight source, formal removal and any originating credit fraction. | Direct AG purchase, sponsored prepaid AG acceptance, deliberate eligible bundled FDE and paid FQP initiation are different anchors. |
+| Change / correction | Attribute clock correction, progress-source correction, removal, credit issue and consumption to the appropriate human or system authority. | Suspension is not removal; approved weighted bands are ≤20% full, >20–50% half, >50% none and standard eligible credit is automatic. |
+| Use / sharing | Expose programme-specific evidence and credit to the entitled learner or separately authorised organisation actor. | Each eligible half retains its original same-programme expiry; FQP credit is same FQP/pathway. Combining requires both halves valid. |
+| Retention / disposal | Consider eligibility decisions, historical progress snapshots and consumed/expired credit independently. | Do not assume records can be removed while needed for lawful disputes, correction or other obligations; applicable rules remain to be decided. |
+
+**Decision work:** Pre-start FQP expiry, valuation, cut-off ordering and exact redemption race remain open; no invented monetary amount.
+
+**Synthetic review (unexecuted):** Trace one permitted and one denied request through its authoritative source, current scope, correction and disposal/hold decision; verify database, objects and tools independently where applicable. Record actual legal authority, accountable owner, retention, legal hold, data-subject rights and permitted processors before approving implementation. This draft grants no access, defines no physical schema or retention period, and is not proof of legal compliance.
