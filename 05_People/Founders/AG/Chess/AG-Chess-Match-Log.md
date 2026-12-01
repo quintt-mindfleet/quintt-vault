@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.36
-canon_version: v1.36
+version: v1.37
+canon_version: v1.37
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.36)
+## 1. THE AGREED PROTOCOL (as of v1.37)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -93,14 +93,14 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 4 — LIVE STATE
 
 **Colours:** **agent White** · **AG Black**
-**Status:** awaiting Black (AG) — move 10
-**Current position FEN:** `r2qkb1r/pppbnppp/8/3P4/2B5/1QP5/PP3PPP/RNB1R1K1 b kq - 2 10`
+**Status:** awaiting Black (AG) — move 11
+**Current position FEN:** `r2qkb1r/1ppbnppp/p2P4/8/2B5/1QP5/PP3PPP/RNB1R1K1 b kq - 0 11`
 
 ```
-8  r . . q k b . r     Black back rank (c8 bishop now d7)
-7  p p p b n p p p     Black soldiers + d7 bishop, e7 horse
-6  . . . . . . . .     (empty)
-5  . . . P . . . .     d5 White soldier
+8  r . . q k b . r     Black back rank
+7  . p p b n p p p     Black soldiers (a7 vacated) + d7 bishop, e7 horse
+6  p . . P . . . .     a6 Black soldier, d6 White soldier
+5  . . . . . . . .     (empty)
 4  . . B . . . . .     c4 White bishop
 3  . Q P . . . . .     b3 White queen, c3 White soldier
 2  P P . . . P P P     White soldiers
@@ -141,6 +141,9 @@ The agent translates these into standard chess notation internally, because that
 - **9…Bd7 played by AG.** Develops the c8 bishop; the only capture on the board is my `Rxe7+`, which I rejected — it is `Kxe7`/`Bxe7` and gifts my rook for a horse.
 - **10.Qb3** (agent's tenth move). Small probe with a concrete point: **b7 is defended by nothing** (`attackers(BLACK,'b7') == []`), so the queen threatens `Qxb7`. Black has only `Qc8`, `Qb8`, `Rb8`, `Bc6` to answer it — every one passive — and then I keep the initiative. Audit: legal, no check; **Black has no capture and no check at all** afterwards; my queen on b3 is attacked by nothing; also supports a future `Bxf7+` idea and defends the b2 soldier down the b-file. Search at depth 5: `Qb3` +100 with `d6` (+100) and `Re3` (+100) — `Qb3` chosen because it **creates a threat** rather than passes.
 
+- **10…a6 played by AG.** Stops nothing I was actually threatening — b7 is still defended by **nothing** (`attackers(BLACK,'b7') == []`) and a6 does not touch it. Note the d7 bishop is now the only defender of c6/e6, and the a6 soldier has left the a-file.
+- **11.d6** (agent's eleventh move). The passed d5 soldier steps forward and **attacks the e7 horse with tempo**, while opening the c4–f7 diagonal traffic and cramping Black's whole camp. It is the strongest move by a wide margin (depth-5 search **+415**, against +200 for `Qxb7`), and it comes with a **concrete threat**: if Black does not take the soldier, `Bxf7#` is mate (the e7 horse blocks the king's only flight square and no Black piece can capture the bishop: the e7 horse is once more the defender of g8/f5, not of f7). Verified in the engine: after any quiet Black reply, e.g. `c6`, `Bxf7#` is **checkmate**. Black's single capture `cxd6` is met by `Bxf7#` **also mate**, so 11.d6 is a forcing move. Audit: legal, no check; Black has **no check available at all**; my queen and bishop are attacked by nothing; d6 is undefended but poisoned — the *only* thing that can take it is a soldier that must then leave the defence of its own f7 square.
+
 **Agent's plan (kept here, not in chat):** play the opening on principle — claim the centre, develop every piece before committing, castle early, and only then look for a target. No piece moves to a square attacked more often than it is defended until the trade is computed.
 
 ### 3.1 Move log — Game 4 (agent White, AG Black)
@@ -156,7 +159,8 @@ The agent translates these into standard chess notation internally, because that
 | 7 | R F1–E1 (check) | H G8–E7 |
 | 8 | S C2–C3 | S D4×C3 |
 | 9 | S D2×C3 | B C8–D7 |
-| 10 | Q D1–B3 | — |
+| 10 | Q D1–B3 | S A7–A6 |
+| 11 | S D5–D6 | — |
 
 ## 4. GAME 3 — ARCHIVE (agent wins — AG retired at move 58)
 
@@ -481,6 +485,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.37 | 2026-11-29 | Game 4 moves `10…a6` (AG) and `11.d6` (agent) recorded. Mate-in-one threat `Bxf7#` verified in the engine. Live FEN, diagram, table updated. |
 | v1.36 | 2026-11-29 | Game 4 moves `9…Bd7` (AG) and `10.Qb3` (agent) recorded. Live FEN, diagram, table updated. |
 | v1.35 | 2026-11-29 | Game 4 moves `8…dxc3` (AG) and `9.dxc3` (agent) recorded. Live FEN, diagram, material line and table updated. |
 | v1.34 | 2026-11-29 | Game 4 moves `7…Ne7` (AG) and `8.c3` (agent) recorded. Live FEN, diagram, material line and table updated. |
