@@ -87,4 +87,6 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-613:** [[academy-privacy-lifecycle-contract-approval-v1.0|Privacy and lifecycle contracts approved at working scope]]; [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] approved at working scope (D-614). No operational staffing, product tests or development are claimed.
 
-**D-614:** [[academy-operational-recovery-case-approval-v1.0|Recovery cases approved at working scope]]; [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] drafted. No physical schema, product tests or development are approved.
+**D-614:** [[academy-operational-recovery-case-approval-v1.0|Recovery cases approved at working scope]]; [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] approved at working scope (D-615). No physical schema, product tests or development are approved.
+
+**D-615:** [[academy-transaction-invariant-contract-approval-v1.0|Transaction invariants approved at working scope]]; [[academy-capability-decision-contracts-batch-v0.1|25 capability decision contracts]] drafted. No new grants, product tests or development are claimed.

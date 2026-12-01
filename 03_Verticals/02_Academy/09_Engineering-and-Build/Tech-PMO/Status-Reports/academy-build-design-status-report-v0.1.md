@@ -54,4 +54,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-613:** [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] approved at working scope (D-614); these are not executed drills, new business requirements or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-614:** [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] drafted. These are not a selected schema, executed checks, new requirements or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-614:** [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] approved at working scope (D-615). These are not a selected schema, executed checks, new requirements or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-615:** [[academy-capability-decision-contracts-batch-v0.1|25 capability decision contracts]] drafted. These are not new permissions, selected enforcement, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

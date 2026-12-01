@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 456 |
+| `04_Architecture` | 457 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 522 |
+| `09_Engineering-and-Build` | 523 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -300,4 +300,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-613:** [[academy-privacy-lifecycle-contract-approval-v1.0|Privacy and lifecycle contracts approved at working scope]]; [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] approved at working scope (D-614). No operational staffing, product tests or development are claimed.
 
-**D-614:** [[academy-operational-recovery-case-approval-v1.0|Recovery cases approved at working scope]]; [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] drafted. No physical schema, product tests or development are approved.
+**D-614:** [[academy-operational-recovery-case-approval-v1.0|Recovery cases approved at working scope]]; [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] approved at working scope (D-615). No physical schema, product tests or development are approved.
+
+**D-615:** [[academy-transaction-invariant-contract-approval-v1.0|Transaction invariants approved at working scope]]; [[academy-capability-decision-contracts-batch-v0.1|25 capability decision contracts]] drafted. No new grants, product tests or development are claimed.
