@@ -95,4 +95,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **PostgreSQL integrity:** [[academy-postgresql-integrity-design-batch-v0.1|25 proposed physical strategies]], approved at working scope (D-639), specify candidate keys, constraints and concurrency. Proving expiry at actual commit, physical choices and verification remain open.
 
-**Concurrency verification:** [[academy-database-concurrency-schedules-batch-v0.1|25 synthetic schedules]] specify barriers, expected invariants and evidence; none executed. Expiry-at-commit evidence and physical design remain open.
+**Concurrency verification:** [[academy-database-concurrency-schedules-batch-v0.1|25 synthetic schedules]], approved at working scope (D-640), specify barriers, expected invariants and evidence; none executed. Expiry-at-commit evidence and physical design remain open.
+
+**Temporal decisions:** [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 proposed contracts]] distinguish event anchors, strict boundaries and candidate commit-proof intervals; viable implementation and recovery remain open.

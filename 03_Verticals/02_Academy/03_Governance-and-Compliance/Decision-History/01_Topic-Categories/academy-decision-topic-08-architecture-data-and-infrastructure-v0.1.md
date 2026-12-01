@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 125; indexed master decisions D-001–639. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 126; indexed master decisions D-001–640. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -185,6 +185,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-634** — Founder approved the 25 external-service boundary contracts at working scope and directed the next batch.
 - **D-637** — Founder approved the 25 logical API message contracts at working scope and directed the next batch.
 - **D-639** — Founder approved the 25 PostgreSQL integrity strategies at working scope and directed the next batch.
+- **D-640** — Founder approved the 25 database concurrency schedules at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

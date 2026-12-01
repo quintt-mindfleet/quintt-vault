@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 481 |
+| `04_Architecture` | 482 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 547 |
+| `09_Engineering-and-Build` | 548 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -350,4 +350,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-638:** [[academy-service-handler-algorithms-approval-v1.0|Service-handler algorithms approved at working scope]]; [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] approved at working scope (D-639). Expiry-at-commit proof, physical choices and verification remain open; no development is authorised.
 
-**D-639:** [[academy-postgresql-integrity-design-approval-v1.0|PostgreSQL integrity strategies approved at working scope]]; [[academy-database-concurrency-schedules-batch-v0.1|25 database concurrency schedules]] drafted and unexecuted. Expiry-at-commit proof remains open; no development is authorised.
+**D-639:** [[academy-postgresql-integrity-design-approval-v1.0|PostgreSQL integrity strategies approved at working scope]]; [[academy-database-concurrency-schedules-batch-v0.1|25 database concurrency schedules]] approved at working scope (D-640) and unexecuted. Expiry-at-commit proof remains open; no development is authorised.
+
+**D-640:** [[academy-database-concurrency-schedules-approval-v1.0|Database concurrency schedules approved at working scope]]; [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 temporal decision and evidence contracts]] drafted. Commit-time proof and D-604 calendar calculation remain open; no development is authorised.
