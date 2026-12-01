@@ -368,3 +368,5 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 **D-587:** [[academy-development-readiness-batch-approval-v1.0|Readiness components]] approved at working scope; [[academy-platform-ownership-batch-v0.1|eight Platform responsibility maps]] were later approved at working scope under D-588. No green flag or execution authorised.
 
 **D-588:** [[academy-platform-ownership-batch-approval-v1.0|Platform maps]] approved at working scope; [[academy-infra-requirements-batch-v0.1|eight preliminary infrastructure requirements packs]] remain drafts. No infrastructure selection, deployment or execution authorised.
+
+**D-589:** [[academy-non-frontend-authoring-workflow-decision-v1.0|Non-frontend authoring direction]] confirmed; [[academy-auth-detail-batch-v0.1|focused Auth design]] drafted. Previous infrastructure requirements are approved at preliminary input scope only; no development authorised.
