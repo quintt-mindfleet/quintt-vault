@@ -32,3 +32,7 @@ No new decision, vendor selection, legal opinion, development or test execution 
 ## Concrete case packets
 
 [[academy-decision-case-batch-v0.1|Nine decision cases]] now compare genuine open questions, trade-offs, recommended review directions and dependencies. They are proposals, not individual Founder decisions or proof of legal/operational capacity.
+
+## Bulk resolution work
+
+[[academy-source-design-resolution-plan-01-v0.1|Working resolution plan]] and [[academy-source-design-trace-batch-01-v0.1|25 source-to-design trace entries]] apply existing decisions to concrete interfaces and failure handling. Residual qualified legal, operational and controlled decision gates are explicitly identified; no individual approval is inferred.

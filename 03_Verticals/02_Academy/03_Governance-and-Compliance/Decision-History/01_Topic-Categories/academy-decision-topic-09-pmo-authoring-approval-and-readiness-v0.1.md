@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 433; indexed master decisions D-001–608. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 434; indexed master decisions D-001–609. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -493,6 +493,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-602** — Founder approved non-frontend decision cases at preparation scope and directed further work.
 - **D-607** — Founder approved working reconciliation of clock, credit and API repository decisions and directed further…
 - **D-608** — Founder approved the human assessment workflow at working scope and requested build-design status.
+- **D-609** — Founder directed completion of remaining non-frontend design in batches of 20–25 trace/design items, without…
 
 
 <!-- DECISION-IDS:END -->

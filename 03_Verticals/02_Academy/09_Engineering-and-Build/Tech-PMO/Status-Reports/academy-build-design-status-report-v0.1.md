@@ -43,3 +43,5 @@ status: draft
 4. Conduct the separately deferred Founder-led frontend/onboarding discussion when the non-frontend work is sufficiently ready. Finish the Tech PMO and obtain explicit Founder approval before development in a separate chat. Release is a separate decision with its own mandatory safeguards and independent human assessment. Optional external assurance remains deferred under D-550.
 
 No reliable completion-date estimate is established. The status should be refreshed from the register as work and approvals change; historical status snapshots do not replace current row-level evidence.
+
+**Subsequent work:** [[academy-source-design-trace-batch-01-v0.1|25 scoped trace entries]] and [[academy-source-design-resolution-plan-01-v0.1|working operational resolutions]] have since been drafted under D-609. They are not an exhaustive audit or final item approval; the register remains authoritative for status.
