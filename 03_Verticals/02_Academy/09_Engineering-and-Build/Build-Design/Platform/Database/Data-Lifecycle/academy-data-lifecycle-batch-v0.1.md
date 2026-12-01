@@ -6,7 +6,7 @@ status: draft
 
 # Data lifecycle design — eight connected drafts
 
-Following [[academy-communications-event-detail-batch-approval-v1.0|D-576]], these eight working drafts connect logical data ownership to authoritative facts, corrections, permitted sharing and unresolved retention/disposal decisions. They are not legal advice, an approved retention schedule, physical schema or a complete data inventory.
+Following [[academy-communications-event-detail-batch-approval-v1.0|D-576]], these eight designs, approved at working scope under [[academy-data-lifecycle-batch-approval-v1.0|D-577]], connect logical data ownership to authoritative facts, corrections, permitted sharing and unresolved retention/disposal decisions. They are not legal advice, an approved retention schedule, physical schema or a complete data inventory.
 
 | Draft | Logical owners |
 |---|---|

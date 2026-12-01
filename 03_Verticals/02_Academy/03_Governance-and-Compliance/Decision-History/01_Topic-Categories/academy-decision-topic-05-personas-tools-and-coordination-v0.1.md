@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 274; indexed master decisions D-001–576. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 275; indexed master decisions D-001–577. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -334,6 +334,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-574** — Founder approved eight cross-domain handoff details at their stated working scope and directed the next batch.
 - **D-575** — Founder approved eight operational exception packs at their stated working scope and directed the next batch.
 - **D-576** — Founder approved ten communications event detail packs at their stated working scope and directed the next batch.
+- **D-577** — Founder approved eight data lifecycle designs at their stated working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

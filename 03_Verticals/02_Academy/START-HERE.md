@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 30 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 418 |
+| `04_Architecture` | 419 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 241 |
+| `09_Engineering-and-Build` | 250 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -230,4 +230,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-575:** [[academy-exception-handling-batch-approval-v1.0|Exception handling packs]] approved at working scope; [[academy-communications-event-detail-batch-v0.1|ten communications event detail packs]] were later approved at working scope under D-576. No messages sent or execution authorised.
 
-**D-576:** [[academy-communications-event-detail-batch-approval-v1.0|Communications details]] approved at working scope; [[academy-data-lifecycle-batch-v0.1|eight data lifecycle designs]] remain drafts. No execution authorised.
+**D-576:** [[academy-communications-event-detail-batch-approval-v1.0|Communications details]] approved at working scope; [[academy-data-lifecycle-batch-v0.1|eight data lifecycle designs]] were later approved at working scope under D-577. No execution authorised.
+
+**D-577:** [[academy-data-lifecycle-batch-approval-v1.0|Data lifecycle designs]] approved at working scope; [[academy-access-examples-batch-v0.1|eight access example packs]] remain drafts. No data processing or execution authorised.

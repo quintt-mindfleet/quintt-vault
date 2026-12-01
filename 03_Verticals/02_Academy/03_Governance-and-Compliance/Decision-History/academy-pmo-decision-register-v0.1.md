@@ -594,6 +594,7 @@ tags: [academy, pmo, decisions, living]
 | D-574 | Decision | Founder approved eight cross-domain handoff details at their stated working scope and directed the next batch. | [[academy-cross-domain-handoff-details-approval-v1.0|Approval record]] does not select protocol, schema, tools or authorise execution. |
 | D-575 | Decision | Founder approved eight operational exception packs at their stated working scope and directed the next batch. | [[academy-exception-handling-batch-approval-v1.0|Approval record]] does not establish live procedures, service commitments or executed tests. |
 | D-576 | Decision | Founder approved ten communications event detail packs at their stated working scope and directed the next batch. | [[academy-communications-event-detail-batch-approval-v1.0|Approval record]] does not select templates, providers, recipients beyond existing authority or authorise execution. |
+| D-577 | Decision | Founder approved eight data lifecycle designs at their stated working scope and directed the next batch. | [[academy-data-lifecycle-batch-approval-v1.0|Approval record]] does not select retention, schema, legal basis or authorise data processing. |
 
 ## Changelog
 
