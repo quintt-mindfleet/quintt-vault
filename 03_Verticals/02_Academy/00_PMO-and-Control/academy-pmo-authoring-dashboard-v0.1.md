@@ -447,4 +447,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-630:** [[academy-state-transition-contracts-approval-v1.0|State transition contracts approved at working scope]]; [[academy-record-integrity-specifications-batch-v0.1|25 record integrity specifications]] approved at working scope (D-631). No database technology, DDL, product tests or development are approved by this batch.
 
-**D-631:** [[academy-record-integrity-specifications-approval-v1.0|Record integrity specifications approved at working scope]]; [[academy-record-access-enforcement-contracts-batch-v0.1|25 record access enforcement contracts]] drafted. No new grants, product tests or development are approved.
+**D-631:** [[academy-record-integrity-specifications-approval-v1.0|Record integrity specifications approved at working scope]]; [[academy-record-access-enforcement-contracts-batch-v0.1|25 record access enforcement contracts]] approved at working scope (D-632). No new grants, product tests or development are approved.
+
+**D-632:** [[academy-record-access-enforcement-approval-v1.0|Record access contracts approved at working scope]]; [[academy-commit-boundary-specifications-batch-v0.1|25 commit boundary specifications]] drafted. No SQL, product tests or development are approved.

@@ -6,6 +6,8 @@ status: draft
 
 # Record access enforcement — 25 scoped contracts
 
+**Working approval:** [[academy-record-access-enforcement-approval-v1.0|D-632]] approves this batch at its stated working scope; physical policies, implementation and verification remain open.
+
 Following [[academy-record-integrity-specifications-approval-v1.0|D-631]], these contracts connect each [[academy-record-integrity-specifications-batch-v0.1|D22 record specification]] to [[academy-authorization-architecture-v1.6|locked authorisation v1.6]], [[academy-capability-decision-contracts-batch-v0.1|capability decisions]] and independent enforcement paths. Each row identifies a **conditional access design**, not a new grant, complete permission matrix, SQL policy, selected authorisation product or implementation. Existing controlled authority and later amendments prevail; one person can hold multiple independently evaluated grants. A matrix dash means a named role does not grant that action, not a prohibition on another legitimate grant.
 
 ## Shared decision and data-path contract

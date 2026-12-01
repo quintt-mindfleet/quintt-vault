@@ -649,6 +649,7 @@ tags: [academy, pmo, decisions, living]
 | D-629 | Direction | Founder approved the 25 cross-domain event contracts at working scope and directed the next batch. | [[academy-domain-event-contracts-approval-v1.0|Approval]] selects no broker, wire schema, provider, new grant or tests. |
 | D-630 | Direction | Founder approved the 25 state transition contracts at working scope and directed the next batch. | [[academy-state-transition-contracts-approval-v1.0|Approval]] selects no database, state schema, new policy or tests. |
 | D-631 | Direction | Founder approved the 25 record integrity specifications at working scope and directed the next batch. | [[academy-record-integrity-specifications-approval-v1.0|Approval]] selects no DDL, physical schema, database version or tests. |
+| D-632 | Direction | Founder approved the 25 record access enforcement contracts at working scope and directed the next batch. | [[academy-record-access-enforcement-approval-v1.0|Approval]] grants no new permission, physical policy, provider or tests. |
 
 ## Changelog
 
