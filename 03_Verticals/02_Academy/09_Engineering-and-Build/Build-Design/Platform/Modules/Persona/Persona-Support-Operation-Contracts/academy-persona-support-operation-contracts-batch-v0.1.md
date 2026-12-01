@@ -6,6 +6,8 @@ status: draft
 
 # Persona coordination, oversight and support — 25 operation contracts
 
+**Working approval:** [[academy-persona-support-operation-contract-approval-v1.0|D-620]] approves this batch at its stated working scope; actor inventory, providers, staffing and verification remain open.
+
 Following [[academy-learning-assessment-operation-contract-approval-v1.0|D-619]], these 25 logical operations extend [[academy-application-operations-persona-v0.1|the persona/support candidates]] and [[academy-integration-denial-oversight-v0.1|denial, pause and restart design]]. Controlled [[academy-persona-denial-review-lifecycle-v1.0|denial lifecycle]], [[academy-persona-pause-restart-safety-lifecycle-v1.0|pause/restart]], [[academy-lumi-learning-memory-lifecycle-v1.0|optional memory]], [[academy-authorization-architecture-v1.6|authorisation]] and [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|D-556]] prevail. No agents, services, provider, policy mechanism, staffing or implementation are approved by these proposals.
 
 ## Shared trusted operation envelope
