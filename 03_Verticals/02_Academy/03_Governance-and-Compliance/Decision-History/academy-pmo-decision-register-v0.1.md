@@ -610,6 +610,7 @@ tags: [academy, pmo, decisions, living]
 | D-590 | Direction | Founder approved the focused Auth design at its stated working scope and directed continued non-frontend design. | [[academy-auth-focused-design-batch-approval-v1.0|Approval]] leaves detailed Auth decisions and development authority open. |
 | D-591 | Direction | Founder approved the commercial lifecycle connected design at working scope and directed further non-frontend design. | [[academy-commercial-lifecycle-design-approval-v1.0|Approval]] leaves detailed decisions and development authority open. |
 | D-592 | Direction | Founder approved the learning and assessment design at working scope and requested larger batches across existing provisional items. | [[academy-learning-assessment-design-approval-v1.0|Approval]] leaves detailed decisions and development authority open. |
+| D-593 | Direction | Founder approved the expanded integration batch at working scope and directed further non-frontend progress. | [[academy-integration-design-approval-v1.0|Approval]] leaves final detailed approval and development authority open. |
 
 ## Changelog
 

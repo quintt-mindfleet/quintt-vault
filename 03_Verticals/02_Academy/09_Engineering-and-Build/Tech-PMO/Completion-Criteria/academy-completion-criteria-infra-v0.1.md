@@ -22,3 +22,5 @@ All five Infra items have preliminary [[academy-infra-requirements-batch-v0.1|re
 ## Counting rule
 
 These criteria are not separate counted PMO items. The [[academy-tech-pmo-authoring-and-delivery-register-v0.1|34-item register]] remains the status source. A working-batch approval does not close a detailed-design item; development and test execution have separate statuses. This draft does not establish a percentage or authorise development.
+
+**Current update:** The preliminary infrastructure requirements inputs were approved at preliminary input scope under D-589; detailed design and service selection remain open.

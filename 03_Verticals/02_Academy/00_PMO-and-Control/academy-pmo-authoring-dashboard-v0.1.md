@@ -376,3 +376,5 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 **D-591:** [[academy-commercial-lifecycle-design-approval-v1.0|Commercial lifecycle design approved at working scope]]; [[academy-learning-assessment-connected-design-v0.1|learning and assessment connected design]] drafted. Detailed approvals and decisions remain open.
 
 **D-592:** [[academy-learning-assessment-design-approval-v1.0|Learning/assessment design approved at working scope]]; [[academy-non-frontend-integration-batch-v0.1|12-file expanded integration batch]] drafted across existing provisional items. Detailed decisions and approvals remain open.
+
+**D-593:** [[academy-integration-design-approval-v1.0|Expanded integration approved at working scope]]; [[academy-item-reconciliation-index-v0.1|all 34 provisional items reconciled to current design evidence and specific remaining work]]. This is not an exhaustive clause audit or final design approval.
