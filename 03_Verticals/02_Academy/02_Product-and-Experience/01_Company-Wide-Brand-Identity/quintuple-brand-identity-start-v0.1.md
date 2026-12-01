@@ -66,11 +66,22 @@ These samples are **2D still images**, not rigged 3D models, animated characters
 
 The samples can be discussed as an overall family and individually; the Founder can approve, reject or request revisions. None grants persona authority or changes existing scope, privacy, access, assessment or release rules.
 
+### Approved persona-charter baseline
+
+The Founder correctly identified that the individual Academy persona charters already define purpose, users, behaviour and governance boundaries. These are the starting point, not blank-slate personality exercises:
+
+- [[academy-nex-persona-charter-v1.0|Nex §1]] — coordinate governed handoffs and prepare actual denied requests for Founder review with minimum relevant context.
+- [[academy-lumi-persona-charter-v1.0|Lumi §1]] — explain approved teaching, adapt explanations, identify as AI and communicate uncertainty.
+- [[academy-orbi-persona-charter-v1.0|Orbi §1]] — explain approved information and known status, disclose AI and handoffs, and provide the appropriate human-support route.
+- [[academy-pris-persona-charter-v1.0|Pris §1]] — advise on authorised governance questions, flag uncertainty and prepare concerns for an authorised human; independent controls enforce access.
+
+These are approved initial Academy charters at their stated scope, not evidence of deployed personas or a fully specified company-wide copy and visual style guide. Do not infer that a persona is available to every user or that another persona's rights transfer to it.
+
 ### Remaining brand personality and experience discussions
 
-1. **Personality and tone:** agree the qualities, writing style, level of warmth and how AI explains uncertainty and boundaries; distinguish shared company voice from role-specific personality.
-2. **Human direction and initiative:** agree when a persona may suggest an action, ask clarification or continue within an authorised task, and how the user sees or controls it. These choices do not relax existing permissions or required approvals.
-3. **Persona roles and coordination:** how users identify and engage Nex, Lumi, Orbi and Pris; when and how handoffs are made visible, with privacy, access and existing denial-routing boundaries intact.
+1. **Personality and tone:** begin with the Founder-approved Academy persona charters, not a fresh generic choice. The charters define roles, audiences, permitted behaviour and important communication boundaries; compare their wording with the desired company-wide voice and discuss only gaps such as shared writing style, warmth and application in specific interactions. Do not represent this comparison as a new approval or alter the charters without a controlled decision.
+2. **Human direction and initiative:** build on the existing charters' approved boundaries; discuss only unresolved interaction details such as how a suggestion or authorised action is presented to the user. Do not reopen or relax existing permissions or required approvals.
+3. **Persona roles and coordination:** use the approved roles and handoff safeguards as the baseline; discuss their visible presentation, not automatic changes to privacy, access or denial-routing rules.
 4. **QUINT’s experience:** when and how the approved abstract concept appears alongside the personas and how users inspect actual states or evidence; no visual by itself proves a control.
 5. **Responsive and inclusive presentation:** 3D placement, animation states, optional or static/nonvisual alternatives, accessible text, keyboard and assistive-tech operation, performance and small-screen behaviour.
 6. **Illustrative scenarios:** discuss representative interactions and their success, pending, failure, unclear and boundary states before screen-by-screen layouts. Voice and more realistic expression are later exploration; prepared lesson audio remains separately scoped.
@@ -87,3 +98,4 @@ Specific persona appearance, colour palette, typography, final logo, tool select
 | Concept approval | Founder approved the selected QUINT image as a design concept and requested brand-voice-led colour rather than a single plain colour, to be explored in the colour-palette discussion. | Concept approved; final logo, specific colours, 3D model, motion, implementation and release remain open. |
 | Persona visual exploration | Generated one still-image sample each for Nex, Lumi, Orbi and Pris at the Founder’s request, linked in this document. | Draft concepts for review; no persona appearance, palette, 3D model, animation or product implementation approved. |
 | Indian-based persona direction | Founder clarified the four images are references only; eventual persona designs should be Indian-based and can be developed during implementation. | Direction recorded; specific representation, design and implementation remain for review. Reinstated the prior QUINT concept-approval and colour-direction detail in the discussion section to match the existing approval record. |
+| Persona charter baseline | Linked the four Founder-approved Academy persona charters and adjusted the discussion plan to build on their approved roles and behavioural boundaries. | Documentation clarification only; does not approve new personality traits, visual treatment, permissions or implementation. |
