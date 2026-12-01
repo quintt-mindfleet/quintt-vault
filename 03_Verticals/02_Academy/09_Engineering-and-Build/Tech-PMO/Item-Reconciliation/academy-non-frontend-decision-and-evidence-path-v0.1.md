@@ -61,4 +61,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Background execution:** [[academy-worker-execution-contracts-batch-v0.1|25 scoped work contracts]], approved at working scope (D-622), specify trigger, current authority, factual outcome, retries and recovery; no selected queue, schedule or executed tests.
 
-**Protected artifacts:** [[academy-protected-artifact-lifecycle-contracts-batch-v0.1|25 lifecycle contracts]] draft evidence ownership, current access, retrieval, disposition and recovery boundaries; policy, storage and unexecuted verification remain open.
+**Protected artifacts:** [[academy-protected-artifact-lifecycle-contracts-batch-v0.1|25 lifecycle contracts]], approved at working scope (D-623), detail evidence ownership, current access, retrieval, disposition and recovery boundaries; policy, storage and unexecuted verification remain open.
+
+**Data change:** [[academy-data-change-migration-contracts-batch-v0.1|25 data change and migration contracts]] draft versioned schema, domain mapping, cutover and recovery; no existing production, actual import or executed test is implied.

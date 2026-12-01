@@ -6,6 +6,8 @@ status: draft
 
 # Protected artifacts — 25 lifecycle contracts
 
+**Working approval:** [[academy-protected-artifact-lifecycle-approval-v1.0|D-623]] approves this batch at its stated working scope; storage, retention and verification choices remain open.
+
 Following [[academy-worker-execution-contract-approval-v1.0|D-622]], these working contracts refine [[academy-integration-files-lifecycle-v0.1|protected files and lifecycle integration]], [[academy-privacy-lifecycle-contract-batch-v0.1|privacy lifecycle]] and [[academy-worker-execution-contracts-batch-v0.1|background work]]. Existing controlled authority and later decisions prevail. A file, export, record, link or retrieval derivative is not a grant; logical owners need not be deployed as separate services. These are proposed designs, not selected storage technology, new policy, completed tests or development authority.
 
 ## Common boundary
