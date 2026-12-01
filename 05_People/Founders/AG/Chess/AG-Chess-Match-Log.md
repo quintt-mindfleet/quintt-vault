@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.25
-canon_version: v1.25
+version: v1.27
+canon_version: v1.27
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.25)
+## 1. THE AGREED PROTOCOL (as of v1.27)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -72,7 +72,7 @@ The agent translates these into standard chess notation internally, because that
 
 ### 1.5 Standing arrangement
 
-- Colour: agreed per match. Game 1: AG White. Game 2 (and its restart): agent White, AG Black. Game 3: **AG White, agent Black**.
+- Colour: agreed per match. Game 1: AG White. Game 2 (and its restart): agent White, AG Black. Game 3: AG White, agent Black. Game 4: **agent White, AG Black**.
 - Chat output: the agent prints its move and the running move list. Nothing else.
 - All verification of legality happens here, in the vault, before the agent answers.
 
@@ -86,10 +86,41 @@ The agent translates these into standard chess notation internally, because that
 | 2 | 2026-11-29 | **agent** (White) | **AG** (Black) | restarted | — |
 | 2R | 2026-11-29 | **agent** (White) | **AG** (Black) | 1–0 to AG, mate on move 41 | **AG** |
 | 3 | 2026-11-29 | **AG** (White) | agent (Black) | AG retired at move 58 (Black a queen up, White a bare king) — **0–1** | **agent** |
+| 4 | 2026-11-29 | **agent** (White) | **AG** (Black) | in progress | — |
 
 ---
 
-## 3. GAME 3 — FINAL STATE (agent wins — AG retired at move 58)
+## 3. GAME 4 — LIVE STATE
+
+**Colours:** **agent White** · **AG Black**
+**Status:** awaiting Black (AG) — move 1
+**Current position FEN:** `rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1`
+
+```
+8  r n b q k b n r     Black back rank
+7  p p p p p p p p     Black soldiers
+6  . . . . . . . .     (empty)
+5  . . . . . . . .     (empty)
+4  . . . . P . . .     e4 White soldier
+3  . . . . . . . .     (empty)
+2  P P P P . P P P     White soldiers (e2 vacated)
+1  R N B Q K B N R     White back rank
+   a b c d e f g h
+```
+
+**Material: level at start (each side 3950 by the vault's values).** Game 4 opened at AG's request ("lets play another game / you take white and i will play black"). Third time the agent has White (Game 2 and its restart were the others) — the two lessons carried in from Game 2's post-mortem (§5.2) and Game 3's close (§4) are: **do not walk the queen into a capture square**, and **trade into a winning endgame rather than chasing checks**.
+
+- **1.e4** (agent's first move). The classical centre claim: it takes two central squares with one soldier, opens the d1–h5 diagonal for the queen and the f1 bishop's file for later `Bc4`, and prepares `d4` to build a full centre. It also keeps every option open — no commitment of a horse or bishop before I see AG's first reply. Audit: legal, no check, no risk — nothing of White's is capturable by Black on the first move, and the e4 soldier is not attacked by anything yet. Scripted search at depth 3 rates all opening moves equal (0.0) — material-only evaluators always do in the opening — so the choice is principle: **central soldier, fastest development, castle early**.
+
+**Agent's plan (kept here, not in chat):** play the opening on principle — claim the centre, develop every piece before committing, castle early, and only then look for a target. No piece moves to a square attacked more often than it is defended until the trade is computed.
+
+### 3.1 Move log — Game 4 (agent White, AG Black)
+
+| Move | White (agent) | Black (AG) |
+|---|---|---|
+| 1 | S E2–E4 | — |
+
+## 4. GAME 3 — ARCHIVE (agent wins — AG retired at move 58)
 
 **Colours:** **AG White** · agent Black
 **Status:** **GAME OVER — AG resigned/retired at move 58.** Result 0–1 to the agent. No further moves are played in this match.
@@ -117,7 +148,7 @@ The agent translates these into standard chess notation internally, because that
 - **The kill (moves 48–56):** `48…Rd4+` drove the king to the corner, `49…Ra4+` was a rook sacrifice with **only one legal reply**, `50…Nc3+` forked king and queen, and `...Nxe2` collected the queen. Black's last kingside soldier then promoted to a queen on g1 at move 56.
 - **Lesson kept for next time:** in a queen ending the box-and-king technique (`57…Qf2`, `58…Ke6`) is what converts — do not chase checks.
 
-### 3.1 Move log — Game 3 (AG White, agent Black)
+### 4.1 Move log — Game 3 (AG White, agent Black)
 
 | Move | White (AG) | Black (agent) |
 |---|---|---|
@@ -253,7 +284,7 @@ The agent translates these into standard chess notation internally, because that
 
 **Audit note on White's `Nxd5`.** After `...e6`, White *can* play `Nxd5` (it is legal), but it loses a horse for a soldier: Black recaptures with `...exd5`, `...Qxd5` or `...Nxd5`. That is the kind of move the new audit rule exists to catch on my own side — here it simply means the capture is not a threat.
 
-### 3.2 Pre-move audit requirement (agent)
+### 4.2 Pre-move audit requirement (agent)
 
 1. **Legality, check, mate** verified with `python-chess`.
 2. **Hanging audit:** enumerate every White capture available after the move; reject any move that hands over a piece for less than its value.
@@ -262,7 +293,7 @@ The agent translates these into standard chess notation internally, because that
 
 ---
 
-## 4. GAME 2 — ARCHIVE (AG wins by checkmate, move 41)
+## 5. GAME 2 — ARCHIVE (AG wins by checkmate, move 41)
 
 **Colours:** agent White · AG Black
 **Result:** **0–1 — AG wins by checkmate** (41 moves / 82 ply). Game 2 complete 2026-11-29.
@@ -282,7 +313,7 @@ The agent translates these into standard chess notation internally, because that
 
 **Final move:** 41...**Q F2×D2 #** — queen takes the horse on d2 with mate. White king on c1: d1 covered by the d2 queen, b1/c2 covered by the b2 rook, b2 covered by the rook, d2 occupied by the checking queen. No block, no capture, no flight square.
 
-### 3.1 Move log — Game 2 (agent White, AG Black)
+### 5.1 Move log — Game 2 (agent White, AG Black)
 
 | Move | White (agent) | Black (AG) |
 |---|---|---|
@@ -330,7 +361,7 @@ The agent translates these into standard chess notation internally, because that
 
 **Validation.** The full 82-ply sequence replays without error through `python-chess` from the standard start, and the final position reports `is_checkmate() == True`. (Note: the record for move 34 is `R D8–D4`, disambiguated as `R8d4` since the g4 rook could also reach d4.)
 
-### 3.2 What went wrong (agent's post-mortem)
+### 5.2 What went wrong (agent's post-mortem)
 
 1. **Move 15 `B G5–F6` was a blunder** — it attacked nothing useful, traded a bishop for a soldier, and handed Black a tempo.
 2. **`B D3–C4` (move 17) hung for nothing** once my queen left e2 for e4 — I asserted c4 was defended and then moved the defender. Black took it with the queen, and from there the material slide was irreversible.
@@ -338,7 +369,7 @@ The agent translates these into standard chess notation internally, because that
 4. **Two illegal/unsound announcements were caught by AG, not me:** `Ne5` (unblocked the g4 bishop's line to my queen) and `Qxc6+` (c6 covered by both a soldier and a horse). My own verification only checked move legality against the engine, not whether it hung material — AG was doing that job for me.
 5. **Bookkeeping was worse than the chess.** Hand-editing the move table produced misnumbered and out-of-order rows, rooks on the wrong squares, and a phantom `Rxh3`. Fixed only when I made the table generated-from-engine-replay only.
 
-### 3.3 What to change in Game 3
+### 5.3 What to change in the next game
 
 - **Before every move: audit captures, not just legality.** A one-line script that lists every reply that takes an undefended or under-defended piece, and refuses to submit a move that loses material for nothing.
 - Use AG's letters to echo back the move, but keep the engine replay as the only writer of the table.
@@ -346,7 +377,7 @@ The agent translates these into standard chess notation internally, because that
 
 **Standing commitment from AG (2026-11-29):** *"next time you must play better."* Judge it objectively at the end of Game 3 against these markers: (a) no unforced loss of a piece or exchange, (b) an explicit pre-move capture audit on every turn, (c) the move table never diverges from AG's board, (d) a game that lasts longer than Game 2's 41 moves unless there is a concrete win in hand.
 
-## 5. GAME 1 — ARCHIVE (AG wins, checkmate)
+## 6. GAME 1 — ARCHIVE (AG wins, checkmate)
 
 **Result:** 1–0. White mated by `R E1 x E8 #`. Side note for the record: two illegal attempts were made by the agent during the game (`S F7-F5` blocked by its own horse and pinned by the bishop on b3; `R F8-E8` into an occupied square). Both were caught and withdrawn before AG moved it on the board — the legality gate worked.
 
@@ -388,7 +419,7 @@ The agent translates these into standard chess notation internally, because that
 
 ---
 
-## 6. VALIDATION PROCEDURE (agent-side, before answering any move)
+## 7. VALIDATION PROCEDURE (agent-side, before answering any move)
 
 Every proposed move is checked against the live position with a real chess engine, never from memory:
 
@@ -405,13 +436,15 @@ EOF
 
 ---
 
-## 7. CHANGELOG
+## 8. CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.27 | 2026-11-29 | Game 4 move 1 played: `1.e4` (agent White). Live FEN, diagram and table row updated. |
+| v1.26 | 2026-11-29 | **Game 4 opened: agent White, AG Black.** Old §3 (Game 3) archived and the whole document renumbered (Game 3 → §4, Game 2 → §5, Game 1 → §6, validation → §7, changelog → §8); new §3 holds the Game 4 live state. |
 | v1.25 | 2026-11-29 | **Game 3 closed: AG retired at move 58, agent wins 0–1** — the agent's first win of the series (series now AG 2 – agent 1). §3 retitled FINAL STATE, register updated, closing summary and endgame lessons added. Move log frozen at 58 plies. |
 | v1.24 | 2026-11-29 | Game 3 moves 58 recorded (`58.Ke4`, `58…Ke6`). Queen-box plus king approach; White reduced to a single legal move. Live FEN, diagram and status moved to move 59. |
 | v1.23 | 2026-11-29 | Game 3 moves 57 recorded (`57.Kd3`, `57…Qf2`). Queen-box technique; no stalemate, three legal White moves. Live FEN, diagram and status moved to move 58. |
