@@ -1,0 +1,20 @@
+---
+title: "Academy Calculation Specification — Formal removal and credit determination"
+version: "0.1"
+status: draft
+---
+
+# Formal removal and credit determination
+
+**Working calculation/operation specification.** Controlled sources: [[academy-founder-clock-credit-and-exception-decisions-v1.0]]; [[academy-four-programme-credit-weight-proposals-v1.2]]. Later controlled amendments prevail. Examples are synthetic and unexecuted; this document does not settle marked open decisions, select technology, authorise implementation or define frontend interactions.
+
+## Inputs and owner boundary
+A formal removal by an authorised actor, learner and organisation relationship, original programme/pathway, source-supported progress snapshot, approved unit-weight version and original same-programme expiry are required to calculate an eligible credit. Learning owns completion evidence; Entitlements applies the applicable rule and records the determination. A suspension is not formal removal and creates no removal credit. Approved standard eligible credit is automatic under the rules, not subject to extra case-by-case approval; it is not a cash refund.
+
+## Proposed consistency sequence
+1. Verify actor/scope and that formal removal is applicable, not a suspension. Establish the relevant authoritative cutoff and a stable progress basis; cutoff and correction policy remain open.
+2. Calculate the approved band using exact weights. Record numerator, denominator or rational basis, version, source evidence references, decision time, rule version and outcome. Preserve an attributable link to the removal.
+3. If a valid original expiry and eligibility exist, record the eligible full/half credit, linked to that removal and its original programme expiry. Guard operation identity and removal linkage so duplicate requests do not issue it twice. Keep unknown or conflicting evidence visible for authorised review.
+4. If the programme has not started and no original expiry exists, the policy is unresolved: do not fabricate an expiry, assert automatic rejection or silently grant indefinitely. At/after-origin-expiry determination, corrections and disputes also remain open. Extension is a separate case-by-case access decision by Founder or Platform Super Admin, not routine credit authority.
+
+**Unexecuted cases:** suspension only; FDE 17/34 and 18/34; duplicate formal removal; conflicting snapshots; unstarted programme; source correction after issued credit. This sequence does not settle financial terms or programme-sale prerequisites.
