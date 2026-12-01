@@ -46,3 +46,5 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 **D-589:** The Founder confirmed the goal of completing required non-frontend authoring before the dedicated frontend discussion. [[academy-auth-detail-batch-v0.1|Eight focused Auth components]] are drafts; the [[academy-infra-requirements-batch-v0.1|previous Infra requirements batch]] is approved at preliminary input scope only.
 
 **D-590:** [[academy-auth-focused-design-batch-approval-v1.0|Auth batch approved at working scope]]; [[academy-commercial-lifecycle-detailed-design-v0.1|connected commercial lifecycle design]] drafted across eight items. Detailed approvals and decisions remain open.
+
+**D-591:** [[academy-commercial-lifecycle-design-approval-v1.0|Commercial lifecycle design approved at working scope]]; [[academy-learning-assessment-connected-design-v0.1|learning and assessment connected design]] drafted. Detailed approvals and decisions remain open.

@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 432 |
+| `04_Architecture` | 433 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 350 |
+| `09_Engineering-and-Build` | 351 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -259,3 +259,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-589:** [[academy-non-frontend-authoring-workflow-decision-v1.0|Non-frontend authoring direction]] confirmed; [[academy-auth-detail-batch-v0.1|focused Auth design]] drafted. Previous infrastructure requirements are approved at preliminary input scope only; no development authorised.
 
 **D-590:** [[academy-auth-focused-design-batch-approval-v1.0|Auth batch approved at working scope]]; [[academy-commercial-lifecycle-detailed-design-v0.1|connected commercial lifecycle design]] drafted across eight items. Detailed approvals and decisions remain open.
+
+**D-591:** [[academy-commercial-lifecycle-design-approval-v1.0|Commercial lifecycle design approved at working scope]]; [[academy-learning-assessment-connected-design-v0.1|learning and assessment connected design]] drafted. Detailed approvals and decisions remain open.
