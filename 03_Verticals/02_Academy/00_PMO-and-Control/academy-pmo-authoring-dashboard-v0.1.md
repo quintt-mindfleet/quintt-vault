@@ -353,4 +353,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-580:** [[academy-quality-requirements-batch-approval-v1.0|Quality requirements]] approved at working scope; [[academy-logical-record-models-batch-v0.1|eight logical record models]] were later approved at working scope under D-581. No physical schema or execution authorised.
 
-**D-581:** [[academy-logical-record-models-batch-approval-v1.0|Logical record models]] approved at working scope; [[academy-application-operations-batch-v0.1|eight application operation packs]] remain drafts. No protocol or implementation authorised.
+**D-581:** [[academy-logical-record-models-batch-approval-v1.0|Logical record models]] approved at working scope; [[academy-application-operations-batch-v0.1|eight application operation packs]] were later approved at working scope under D-582. No protocol or implementation authorised.
+
+**D-582:** [[academy-application-operations-batch-approval-v1.0|Application operations]] approved at working scope; [[academy-worker-candidates-batch-v0.1|eight background-work candidates]] remain drafts. No scheduling or execution authorised.

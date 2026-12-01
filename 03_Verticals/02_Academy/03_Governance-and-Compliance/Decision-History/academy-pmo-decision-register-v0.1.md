@@ -599,6 +599,7 @@ tags: [academy, pmo, decisions, living]
 | D-579 | Decision | Founder approved eight persona interaction briefs at their stated conceptual discussion scope and directed the next batch. | [[academy-persona-interaction-batch-approval-v1.0|Approval record]] selects no screens, charters, models or expanded authority. |
 | D-580 | Decision | Founder approved eight cross-cutting quality requirement packs at their stated working scope and directed the next batch. | [[academy-quality-requirements-batch-approval-v1.0|Approval record]] sets no numerical targets, technology or executed results. |
 | D-581 | Decision | Founder approved eight logical record models at their stated working scope and directed the next batch. | [[academy-logical-record-models-batch-approval-v1.0|Approval record]] does not select physical schema, grant access or authorise execution. |
+| D-582 | Decision | Founder approved eight application operation packs at their stated working scope and directed the next batch. | [[academy-application-operations-batch-approval-v1.0|Approval record]] does not select protocol, grant permissions or authorise execution. |
 
 ## Changelog
 

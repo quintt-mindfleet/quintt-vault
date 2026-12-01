@@ -6,7 +6,7 @@ status: draft
 
 # Application operation candidates — eight connected drafts
 
-Following [[academy-logical-record-models-batch-approval-v1.0|D-581]], these drafts expand 32 selected application operations into request facts, trusted-owner checks, factual outcomes and boundaries. They build on [[academy-build-api-operation-envelope-matrix-v0.1|the earlier operation envelope]] and existing [[academy-cross-domain-contract-packs-batch-v0.1|contract packs]], not replace them.
+Following [[academy-logical-record-models-batch-approval-v1.0|D-581]], these packs, approved at working scope under [[academy-application-operations-batch-approval-v1.0|D-582]], expand 32 selected application operations into request facts, trusted-owner checks, factual outcomes and boundaries. They build on [[academy-build-api-operation-envelope-matrix-v0.1|the earlier operation envelope]] and existing [[academy-cross-domain-contract-packs-batch-v0.1|contract packs]], not replace them.
 
 | Draft | Logical owner(s) |
 |---|---|
