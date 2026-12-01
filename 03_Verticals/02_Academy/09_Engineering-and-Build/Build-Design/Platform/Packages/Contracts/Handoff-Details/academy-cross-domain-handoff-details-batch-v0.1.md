@@ -21,4 +21,4 @@ Following [[academy-technical-options-batch-approval-v1.0|D-573]], these eight c
 
 Each handoff requires independent current authority, appropriate evidence and truthful pending/unknown results. Full frontend, physical schemas, tools, contracts, test plans and Tech PMO remain to be finalised. No selected tools, development, tests or release follow from this batch.
 
-**Further working detail:** [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] propose source facts, minimal payload references, consumers, independent current checks and recovery; no broker, wire schema or tests are selected.
+**Further working detail:** [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] are approved at working scope (D-629) and specify source facts, minimal payload references, consumers, independent current checks and recovery; no broker, wire schema or tests are selected.

@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 470 |
+| `04_Architecture` | 471 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 536 |
+| `09_Engineering-and-Build` | 537 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -328,4 +328,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-627:** [[academy-cross-domain-acceptance-approval-v1.0|Acceptance scenarios approved at working scope]]; [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] approved at working scope (D-628) as planning inputs. No development, product tests or release are authorised.
 
-**D-628:** [[academy-implementation-slices-approval-v1.0|Implementation slices approved at working scope]]; [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] drafted. No broker, product tests or development are approved.
+**D-628:** [[academy-implementation-slices-approval-v1.0|Implementation slices approved at working scope]]; [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] approved at working scope (D-629). No broker, product tests or development are approved.
+
+**D-629:** [[academy-domain-event-contracts-approval-v1.0|Domain event contracts approved at working scope]]; [[academy-state-transition-contracts-batch-v0.1|25 state transition contracts]] drafted. No physical schema, product tests or development are approved.

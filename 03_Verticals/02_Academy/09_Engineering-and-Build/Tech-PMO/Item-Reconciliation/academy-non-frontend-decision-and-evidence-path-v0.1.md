@@ -73,4 +73,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Implementation planning:** [[academy-implementation-slices-batch-v0.1|25 proposed slices]], approved at working scope (D-628), map scope, dependencies, acceptance and holds to existing DT tasks. Technology, complete design, actual ownership, execution authority and evidence remain open.
 
-**Domain events:** [[academy-domain-event-contracts-batch-v0.1|25 candidate event contracts]] specify source ownership, references, current rechecks and safe recovery; implementation and unexecuted verification remain open.
+**Domain events:** [[academy-domain-event-contracts-batch-v0.1|25 candidate event contracts]], approved at working scope (D-629), specify source ownership, references, current rechecks and safe recovery; implementation and unexecuted verification remain open.
+
+**State transitions:** [[academy-state-transition-contracts-batch-v0.1|25 logical transition contracts]] detail state dimensions, guards, evidence and race/unknown handling; physical implementation and checks remain open.
