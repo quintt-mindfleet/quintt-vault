@@ -20,3 +20,5 @@ Following [[academy-worker-candidates-batch-approval-v1.0|D-583]], these packs, 
 | [[academy-synthetic-acceptance-assessment-release-v0.1|Human assessment and release gates]] | SA-H1, SA-H2 |
 
 These scenarios are selected examples, not full requirement coverage, runnable tests, passing results, or release evidence. Founder approval of the completed [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO]] remains required before development; all tools and environments remain unselected.
+
+**Further working detail:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] specify synthetic fixtures, actions, expected observations, negative controls and evidence; none is executed or authorised for execution.

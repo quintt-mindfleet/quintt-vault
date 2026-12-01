@@ -67,4 +67,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Operational evidence:** [[academy-operational-evidence-signals-batch-v0.1|25 candidate signal contracts]], approved at working scope (D-625), specify boundaries, counting, unknowns, response and unexecuted checks; monitoring technology and operational commitments remain open.
 
-**API interactions:** [[academy-api-interaction-contracts-batch-v0.1|25 logical request/response contracts]] detail consumer-visible facts, current authority, conflicts and unexecuted checks; protocol and implementation remain open.
+**API interactions:** [[academy-api-interaction-contracts-batch-v0.1|25 logical request/response contracts]], approved at working scope (D-626), detail consumer-visible facts, current authority, conflicts and unexecuted checks; protocol and implementation remain open.
+
+**Cross-domain verification:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 acceptance scenario specifications]] define fixtures, actions, expected outcomes and evidence; no scenario has been executed.

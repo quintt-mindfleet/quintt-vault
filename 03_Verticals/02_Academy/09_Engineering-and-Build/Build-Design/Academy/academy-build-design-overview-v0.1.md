@@ -109,4 +109,6 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-624:** [[academy-data-change-migration-approval-v1.0|Data change and migration contracts approved at working scope]]; [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] approved at working scope (D-625). No live alert, product tests or development are approved.
 
-**D-625:** [[academy-operational-evidence-signals-approval-v1.0|Operational evidence and signals approved at working scope]]; [[academy-api-interaction-contracts-batch-v0.1|25 API interaction contracts]] drafted. No endpoints, product tests or development are approved.
+**D-625:** [[academy-operational-evidence-signals-approval-v1.0|Operational evidence and signals approved at working scope]]; [[academy-api-interaction-contracts-batch-v0.1|25 API interaction contracts]] approved at working scope (D-626). No endpoints, product tests or development are approved.
+
+**D-626:** [[academy-api-interaction-contracts-approval-v1.0|API interaction contracts approved at working scope]]; [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] drafted and unexecuted. No product tests or development are authorised.
