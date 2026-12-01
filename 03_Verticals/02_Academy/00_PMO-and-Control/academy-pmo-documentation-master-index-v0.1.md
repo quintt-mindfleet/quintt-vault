@@ -354,4 +354,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-596:** [[academy-physical-design-proposal-approval-v1.0|PostgreSQL proposals approved at working scope]]; [[academy-calculation-specifications-batch-v0.1|eight clock and credit specifications]] drafted. Open decisions and detailed approval remain; no tests have run.
 
-**D-597:** [[academy-calculation-specifications-approval-v1.0|Clock and credit specifications approved at working scope]]; [[academy-enforcement-design-batch-v0.1|eight access-enforcement specifications]] drafted. No mechanism, product test or development is approved.
+**D-597:** [[academy-calculation-specifications-approval-v1.0|Clock and credit specifications approved at working scope]]; [[academy-enforcement-design-batch-v0.1|eight access-enforcement specifications]] approved at working scope (D-598). No mechanism, product test or development is approved.
+
+**D-598:** [[academy-enforcement-specifications-approval-v1.0|Access enforcement working approval]]; [[academy-communication-delivery-batch-v0.1|communications delivery design]] drafted for 49 existing event requirements. No provider, template, product test or development is approved.
