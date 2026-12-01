@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 288; indexed master decisions D-001–611. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 289; indexed master decisions D-001–612. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -348,6 +348,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-588** — Founder approved eight Platform responsibility maps at their stated working scope and directed the next batch.
 - **D-610** — Founder approved first 25 source-to-design trace units at working scope and directed the next batch.
 - **D-611** — Founder approved the second 25 source-to-design traces at working scope and directed the next batch.
+- **D-612** — Founder approved 25 communications event handoff contracts at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 120; indexed master decisions D-001–611. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 121; indexed master decisions D-001–612. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -177,6 +177,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-569** — Founder approved eight experience requirements briefs at their stated discussion-input scope and directed the…
 - **D-576** — Founder approved ten communications event detail packs at their stated working scope and directed the next batch.
 - **D-599** — Founder approved communications delivery design at working scope and directed further non-frontend work.
+- **D-612** — Founder approved 25 communications event handoff contracts at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
