@@ -36,3 +36,5 @@ No new decision, vendor selection, legal opinion, development or test execution 
 ## Bulk resolution work
 
 [[academy-source-design-resolution-plan-01-v0.1|Working resolution plan]] and [[academy-source-design-trace-batch-01-v0.1|25 source-to-design trace entries]] apply existing decisions to concrete interfaces and failure handling. Residual qualified legal, operational and controlled decision gates are explicitly identified; no individual approval is inferred.
+
+**Second bulk trace:** [[academy-source-design-trace-batch-02-v0.1|25 further scoped traces]] and [[academy-source-design-resolution-plan-02-v0.1|cross-domain working resolutions]] advance remaining source interfaces and failure paths; the first batch has working-scope approval under D-610. Residual policy, legal, capacity and technical gates remain explicit.

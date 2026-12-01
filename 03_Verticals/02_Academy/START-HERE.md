@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 451 |
+| `04_Architecture` | 452 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 491 |
+| `09_Engineering-and-Build` | 518 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -290,4 +290,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-608:** [[academy-human-assessment-design-approval-v1.0|Human assessment workflow approved at working scope]]; [[academy-build-design-status-report-v0.1|build-design status report]] records current progress and remaining work.
 
-**D-609:** [[academy-bulk-nonfrontend-completion-direction-v1.0|Bulk non-frontend completion direction]]; [[academy-source-design-trace-batch-01-v0.1|25 scoped source-to-design traces]] drafted. This is not exhaustive coverage, a passed product test or development approval.
+**D-609:** [[academy-bulk-nonfrontend-completion-direction-v1.0|Bulk non-frontend completion direction]]; [[academy-source-design-trace-batch-01-v0.1|25 scoped source-to-design traces]] approved at working scope (D-610). This is not exhaustive coverage, a passed product test or development approval.
+
+**D-610:** [[academy-source-design-trace-batch-01-approval-v1.0|First trace batch approved at working scope]]; [[academy-source-design-trace-batch-02-v0.1|25 additional scoped source-to-design traces]] drafted. No exhaustive audit, product tests or development are claimed.
