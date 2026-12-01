@@ -21,4 +21,4 @@ Following [[academy-non-frontend-authoring-workflow-decision-v1.0|D-589]], this 
 
 The earlier [[academy-infra-requirements-batch-v0.1|infrastructure requirements]] are approved at preliminary input scope only; this batch does not select technology or resolve an open business exception. Frontend discussion remains separate. Candidate checks are unexecuted and the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO register]] continues to report BD-M01 in progress.
 
-**Further operation detail:** [[academy-identity-operation-contracts-batch-v0.1|25 identity, address, recovery and role-context operation contracts]] are proposed. They select no identity provider or physical enforcement and do not execute tests or authorise development.
+**Further operation detail:** [[academy-identity-operation-contracts-batch-v0.1|25 identity, address, recovery and role-context operation contracts]] are approved at working scope (D-621). They select no identity provider or physical enforcement and do not execute tests or authorise development.

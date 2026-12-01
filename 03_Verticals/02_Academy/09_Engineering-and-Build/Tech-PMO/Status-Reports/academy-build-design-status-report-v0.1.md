@@ -66,4 +66,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-619:** [[academy-persona-support-operation-contracts-batch-v0.1|25 persona, oversight and support operation contracts]] approved at working scope (D-620). These are not new grants, deployed actors, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-620:** [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operation contracts]] drafted. These are not new grants, a selected identity provider, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-620:** [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operation contracts]] approved at working scope (D-621). These are not new grants, a selected identity provider, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-621:** [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] drafted. These are not selected jobs, a queue, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

@@ -6,6 +6,8 @@ status: draft
 
 # Identity, recovery and scoped authority — 25 operation contracts
 
+**Working approval:** [[academy-identity-operation-contract-approval-v1.0|D-621]] approves this batch at its stated working scope; provider, proof, timing and verification choices remain open.
+
 Following [[academy-persona-support-operation-contract-approval-v1.0|D-620]], these 25 logical operations refine [[academy-auth-detail-batch-v0.1|the focused Auth working design]] and [[academy-application-operations-identity-v0.1|identity operation candidates]]. The locked [[academy-authorization-architecture-v1.6|authorisation architecture]], [[academy-role-template-reporting-and-persona-recommendation-decision-v1.0|D-558]] and later controlled amendments prevail. No screen, onboarding field, identity provider, wire protocol, physical schema, role grant or development is approved by this draft.
 
 ## Shared identity and operation boundary

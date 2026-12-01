@@ -99,4 +99,6 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-619:** [[academy-learning-assessment-operation-contract-approval-v1.0|Learning and assessment operations approved at working scope]]; [[academy-persona-support-operation-contracts-batch-v0.1|25 persona, oversight and support operations]] approved at working scope (D-620). No actor inventory, product tests or development are approved.
 
-**D-620:** [[academy-persona-support-operation-contract-approval-v1.0|Persona and support operations approved at working scope]]; [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operations]] drafted. No identity provider, product tests or development are approved.
+**D-620:** [[academy-persona-support-operation-contract-approval-v1.0|Persona and support operations approved at working scope]]; [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operations]] approved at working scope (D-621). No identity provider, product tests or development are approved.
+
+**D-621:** [[academy-identity-operation-contract-approval-v1.0|Identity and recovery operations approved at working scope]]; [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] drafted. No job schedule, queue, product tests or development are approved.

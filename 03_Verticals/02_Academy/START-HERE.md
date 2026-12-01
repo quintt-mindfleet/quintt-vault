@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 462 |
+| `04_Architecture` | 463 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 528 |
+| `09_Engineering-and-Build` | 529 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -312,4 +312,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-619:** [[academy-learning-assessment-operation-contract-approval-v1.0|Learning and assessment operations approved at working scope]]; [[academy-persona-support-operation-contracts-batch-v0.1|25 persona, oversight and support operations]] approved at working scope (D-620). No actor inventory, product tests or development are approved.
 
-**D-620:** [[academy-persona-support-operation-contract-approval-v1.0|Persona and support operations approved at working scope]]; [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operations]] drafted. No identity provider, product tests or development are approved.
+**D-620:** [[academy-persona-support-operation-contract-approval-v1.0|Persona and support operations approved at working scope]]; [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operations]] approved at working scope (D-621). No identity provider, product tests or development are approved.
+
+**D-621:** [[academy-identity-operation-contract-approval-v1.0|Identity and recovery operations approved at working scope]]; [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] drafted. No job schedule, queue, product tests or development are approved.
