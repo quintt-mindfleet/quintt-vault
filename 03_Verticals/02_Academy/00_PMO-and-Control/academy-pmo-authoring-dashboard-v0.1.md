@@ -457,4 +457,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-635:** [[academy-adversarial-assurance-approval-v1.0|Adversarial assurance scenarios approved at working scope]]; [[academy-reconciliation-playbooks-batch-v0.1|25 reconciliation playbooks]] approved at working scope (D-636), with unexecuted probes. No live repair, product tests or development are authorised.
 
-**D-636:** [[academy-reconciliation-playbooks-approval-v1.0|Reconciliation playbooks approved at working scope]]; [[academy-logical-api-message-contracts-batch-v0.1|25 logical API message contracts]] drafted. No protocol, product tests or development are authorised.
+**D-636:** [[academy-reconciliation-playbooks-approval-v1.0|Reconciliation playbooks approved at working scope]]; [[academy-logical-api-message-contracts-batch-v0.1|25 logical API message contracts]] approved at working scope (D-637). No protocol, product tests or development are authorised.
+
+**D-637:** [[academy-logical-api-message-contracts-approval-v1.0|Logical API message contracts approved at working scope]]; [[academy-service-handler-algorithms-batch-v0.1|25 service-handler algorithms]] drafted. No implementation, product tests or development are authorised.

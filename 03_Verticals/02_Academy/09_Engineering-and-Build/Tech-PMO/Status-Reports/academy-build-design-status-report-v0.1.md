@@ -98,4 +98,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-635:** [[academy-reconciliation-playbooks-batch-v0.1|25 reconciliation playbooks]] approved at working scope (D-636). These are not staffed operational procedures, executed drills or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-636:** [[academy-logical-api-message-contracts-batch-v0.1|25 logical API message contracts]] drafted. These are not implemented endpoints, selected protocol, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-636:** [[academy-logical-api-message-contracts-batch-v0.1|25 logical API message contracts]] approved at working scope (D-637). These are not implemented endpoints, selected protocol, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-637:** [[academy-service-handler-algorithms-batch-v0.1|25 service-handler algorithms]] drafted. These are not executable code, implemented controls, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

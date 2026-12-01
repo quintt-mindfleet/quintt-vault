@@ -6,6 +6,8 @@ status: draft
 
 # Logical API message contracts — 25 field-level designs
 
+**Working approval:** [[academy-logical-api-message-contracts-approval-v1.0|D-637]] approves this batch at its stated working scope; wire protocol, implementation and verification remain open.
+
 Following [[academy-reconciliation-playbooks-approval-v1.0|D-636]], these message designs refine the approved-scope [[academy-api-interaction-contracts-batch-v0.1|X17 interactions]], [[academy-record-integrity-specifications-batch-v0.1|D22 integrity]], [[academy-record-access-enforcement-contracts-batch-v0.1|P23 access]], [[academy-commit-boundary-specifications-batch-v0.1|T24 commits]] and [[academy-reconciliation-playbooks-batch-v0.1|Q27 reconciliation]]. They specify proposed logical data shape and field handling—not routes, a wire schema, database tables, selected protocol, framework, provider, permission or implementation. Controlled sources and later decisions prevail; D-606 keeps the API in Platform `apps/api` initially.
 
 ## Field and outcome semantics
