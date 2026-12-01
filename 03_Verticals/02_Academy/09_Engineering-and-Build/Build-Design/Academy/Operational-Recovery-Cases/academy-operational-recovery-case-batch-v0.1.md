@@ -6,6 +6,8 @@ status: draft
 
 # Operational recovery — 25 scoped case contracts
 
+**Working approval:** [[academy-operational-recovery-case-approval-v1.0|D-614]] approves this batch at its stated working scope; staffing, operating choices and unexecuted drills remain open.
+
 Following [[academy-privacy-lifecycle-contract-approval-v1.0|D-613]], these 25 proposed case-specific recovery flows expand the four Founder-approved [[academy-runbook-access-telemetry-failure-v1.1|access/trace]], [[academy-runbook-learning-payment-disruption-v1.1|learning/payment]], [[academy-runbook-persona-pause-and-recovery-v1.1|persona safety]] and [[academy-runbook-backup-restore-and-service-recovery-v1.1|backup/restore]] runbooks at their stated D-467 scope. Existing rules and later controlled amendments prevail. The named responders are logical responsibilities, **not appointed personnel**. This batch selects no provider, implementation, incident severity, deadline, response promise, RPO/RTO or physical infrastructure. Its 25 cases are not new business requirements, comprehensive operational coverage, executed drills or release authorisation.
 
 ## Shared proposed case record and escalation

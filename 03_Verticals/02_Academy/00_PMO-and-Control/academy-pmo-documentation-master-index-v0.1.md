@@ -380,4 +380,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-612:** [[academy-communications-event-handoff-approval-v1.0|Communications handoffs approved at working scope]]; [[academy-privacy-lifecycle-contract-batch-v0.1|25 privacy and data lifecycle contracts]] approved at working scope (D-613). Rights, lawful basis and retention require qualified review; no product tests or development are claimed.
 
-**D-613:** [[academy-privacy-lifecycle-contract-approval-v1.0|Privacy and lifecycle contracts approved at working scope]]; [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] drafted. No operational staffing, product tests or development are claimed.
+**D-613:** [[academy-privacy-lifecycle-contract-approval-v1.0|Privacy and lifecycle contracts approved at working scope]]; [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] approved at working scope (D-614). No operational staffing, product tests or development are claimed.
+
+**D-614:** [[academy-operational-recovery-case-approval-v1.0|Recovery cases approved at working scope]]; [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] drafted. No physical schema, product tests or development are approved.
