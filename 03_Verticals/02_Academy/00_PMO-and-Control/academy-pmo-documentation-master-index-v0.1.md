@@ -362,4 +362,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-600:** [[academy-retrieval-design-approval-v1.0|Retrieval working approval]]; [[academy-dependency-plan-batch-v0.1|technical recommendations and dependency plan]] approved at decision-preparation scope (D-601). No stack, package pin, test or development is approved.
 
-**D-601:** [[academy-dependency-plan-approval-v1.0|Dependency-plan preparation approval]]; [[academy-decision-case-batch-v0.1|nine non-frontend decision cases]] drafted. Their recommendations are not decisions; no development is approved.
+**D-601:** [[academy-dependency-plan-approval-v1.0|Dependency-plan preparation approval]]; [[academy-decision-case-batch-v0.1|nine non-frontend decision cases]] approved at preparation scope (D-602). Their recommendations are not decisions; no development is approved.
+
+**D-602:** [[academy-decision-cases-preparation-approval-v1.0|Decision-case preparation approval]]; [[academy-founder-priority-decision-questions-v0.1|four priority questions]] await separate decisions. Preparation approval adopts no proposed option.
