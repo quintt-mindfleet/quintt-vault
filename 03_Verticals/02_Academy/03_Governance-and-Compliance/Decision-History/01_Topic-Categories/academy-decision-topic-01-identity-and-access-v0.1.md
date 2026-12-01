@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 236; indexed master decisions D-001–577. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 237; indexed master decisions D-001–578. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -296,6 +296,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-558** — Founder approved standard policies and dependencies applied by approved role templates, with contextual…
 - **D-560** — Founder approved the eight connected contract, integrity and verification drafts at their stated working-design…
 - **D-565** — Founder approved the task and verification planning batch at its stated working scope and directed the next batch.
+- **D-578** — Founder approved eight access boundary example packs at their stated working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

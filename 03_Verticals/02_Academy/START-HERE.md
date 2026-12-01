@@ -112,9 +112,9 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 |---|---:|
 | `00_PMO-and-Control` | 13 |
 | `01_Vision-and-Scope` | 7 |
-| `02_Product-and-Experience` | 30 |
+| `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 419 |
+| `04_Architecture` | 420 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
@@ -232,4 +232,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-576:** [[academy-communications-event-detail-batch-approval-v1.0|Communications details]] approved at working scope; [[academy-data-lifecycle-batch-v0.1|eight data lifecycle designs]] were later approved at working scope under D-577. No execution authorised.
 
-**D-577:** [[academy-data-lifecycle-batch-approval-v1.0|Data lifecycle designs]] approved at working scope; [[academy-access-examples-batch-v0.1|eight access example packs]] remain drafts. No data processing or execution authorised.
+**D-577:** [[academy-data-lifecycle-batch-approval-v1.0|Data lifecycle designs]] approved at working scope; [[academy-access-examples-batch-v0.1|eight access example packs]] were later approved at working scope under D-578. No data processing or execution authorised.
+
+**D-578:** [[academy-access-examples-batch-approval-v1.0|Access examples]] approved at working scope; [[academy-persona-interaction-batch-v0.1|eight persona interaction briefs]] remain drafts for Founder-led discussion. No grants or execution authorised.

@@ -6,7 +6,7 @@ status: draft
 
 # Access boundary examples — eight draft packs
 
-Following [[academy-data-lifecycle-batch-approval-v1.0|D-577]], these packs provide 32 selected synthetic requests and expected policy boundaries. They elaborate the [[academy-build-policy-resource-boundary-matrix-v0.1|working policy matrix]] and existing authorities; they are not a replacement authority matrix, approved grants, actual tests or an exhaustive list of roles or operations.
+Following [[academy-data-lifecycle-batch-approval-v1.0|D-577]], these packs, approved at working scope under [[academy-access-examples-batch-approval-v1.0|D-578]], provide 32 selected synthetic requests and expected policy boundaries. They elaborate the [[academy-build-policy-resource-boundary-matrix-v0.1|working policy matrix]] and existing authorities; they are not a replacement authority matrix, approved grants, actual tests or an exhaustive list of roles or operations.
 
 | Pack | Review scope |
 |---|---|
