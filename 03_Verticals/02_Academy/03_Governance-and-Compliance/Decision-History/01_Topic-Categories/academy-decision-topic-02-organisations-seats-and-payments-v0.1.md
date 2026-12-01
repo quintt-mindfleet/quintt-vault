@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 95; indexed master decisions D-001–596. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 96; indexed master decisions D-001–597. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -155,6 +155,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-552** — Founder confirmed each same-programme half credit retains its own original expiry; two halves can supply a full…
 - **D-553** — Founder selected deliberate FQP start after confirmed eligibility as the one-year validity anchor for directly…
 - **D-591** — Founder approved the commercial lifecycle connected design at working scope and directed further non-frontend…
+- **D-597** — Founder approved clock and credit calculation specifications at working scope and directed further non-frontend…
 
 
 <!-- DECISION-IDS:END -->
