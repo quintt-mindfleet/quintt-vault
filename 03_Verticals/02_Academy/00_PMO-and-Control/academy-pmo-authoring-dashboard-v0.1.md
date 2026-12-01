@@ -343,4 +343,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-575:** [[academy-exception-handling-batch-approval-v1.0|Exception handling packs]] approved at working scope; [[academy-communications-event-detail-batch-v0.1|ten communications event detail packs]] were later approved at working scope under D-576. No messages sent or execution authorised.
 
-**D-576:** [[academy-communications-event-detail-batch-approval-v1.0|Communications details]] approved at working scope; [[academy-data-lifecycle-batch-v0.1|eight data lifecycle designs]] remain drafts. No execution authorised.
+**D-576:** [[academy-communications-event-detail-batch-approval-v1.0|Communications details]] approved at working scope; [[academy-data-lifecycle-batch-v0.1|eight data lifecycle designs]] were later approved at working scope under D-577. No execution authorised.
+
+**D-577:** [[academy-data-lifecycle-batch-approval-v1.0|Data lifecycle designs]] approved at working scope; [[academy-access-examples-batch-v0.1|eight access example packs]] remain drafts. No data processing or execution authorised.
