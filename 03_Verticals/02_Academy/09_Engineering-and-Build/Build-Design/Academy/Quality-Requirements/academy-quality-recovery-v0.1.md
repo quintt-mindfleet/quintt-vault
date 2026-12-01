@@ -18,3 +18,5 @@ status: draft
 **Open decisions:** Recovery-point and recovery-time objectives, cloud environments, backup services, ownership, failover and retention require decisions after build requirements. No AWS infrastructure is selected.
 
 **Status:** All verification is future candidate work, not a passed test, selected tool, quantitative target or release finding. Formalise applicable measurement, owner, evidence location and gate in the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO]] before seeking Founder approval of the completed plan. No implementation or deployment is authorised.
+
+**Further working detail:** [[academy-reconciliation-playbooks-batch-v0.1|25 reconciliation playbooks]] propose source comparisons, conditional interventions, closure evidence and unexecuted probes; no live repair, staffing, targets or drills are authorised.
