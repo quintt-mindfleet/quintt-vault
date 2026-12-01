@@ -414,4 +414,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-629:** [[academy-domain-event-contracts-approval-v1.0|Domain event contracts approved at working scope]]; [[academy-state-transition-contracts-batch-v0.1|25 state transition contracts]] approved at working scope (D-630). No physical schema, product tests or development are approved.
 
-**D-630:** [[academy-state-transition-contracts-approval-v1.0|State transition contracts approved at working scope]]; [[academy-record-integrity-specifications-batch-v0.1|25 record integrity specifications]] drafted. No database technology, DDL, product tests or development are approved by this batch.
+**D-630:** [[academy-state-transition-contracts-approval-v1.0|State transition contracts approved at working scope]]; [[academy-record-integrity-specifications-batch-v0.1|25 record integrity specifications]] approved at working scope (D-631). No database technology, DDL, product tests or development are approved by this batch.
+
+**D-631:** [[academy-record-integrity-specifications-approval-v1.0|Record integrity specifications approved at working scope]]; [[academy-record-access-enforcement-contracts-batch-v0.1|25 record access enforcement contracts]] drafted. No new grants, product tests or development are approved.

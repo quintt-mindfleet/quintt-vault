@@ -100,7 +100,7 @@ Following [[academy-protected-artifact-lifecycle-approval-v1.0|D-623]], this bat
 
 - **Inputs and boundary:** Account identifiers, account category, scoped owner and verified source associations.
 - **Authority and invariant:** Maintain separate B2C and B2B account contexts; address or person matching is not permission to merge histories.
-- **Proposed mapping or control:** Map each account to a distinct target reference and document lineage without collapsing identities on shared email.
+- **Proposed mapping or control:** Map each account to a distinct target reference and document lineage without collapsing identities. A source conflict claiming the same currently associated email across accounts must be held for authorised resolution, not imported as valid.
 - **Failure and recovery:** Ambiguous identity mappings remain unresolved under authorised review, with no cross-account access or destructive merge.
 - **Candidate verification — unexecuted:** Same learner holds personal and sponsored accounts: migration retains two independent contexts.
 - **Remaining gate:** Identifier strategy, proof, mapping review and retention remain open.

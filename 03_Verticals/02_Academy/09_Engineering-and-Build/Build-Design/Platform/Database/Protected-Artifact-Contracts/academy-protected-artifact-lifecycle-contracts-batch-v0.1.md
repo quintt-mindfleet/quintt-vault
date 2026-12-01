@@ -253,7 +253,7 @@ The owning domain establishes meaning and lifecycle; file/storage and retrieval 
 - **Authority and current guard:** Identify authorised requester, exact records and separately governed exclusions; do not treat a request as blanket authority for all linked accounts.
 - **Effect and evidence:** Generate scoped package with manifest of included categories and tracked delivery state; minimise sensitive metadata.
 - **Failure and recovery:** If source inventory is incomplete or destination uncertain, disclose incomplete status and hold unsafe delivery rather than claiming exhaustive export.
-- **Candidate verification — unexecuted:** Two separate account scopes share an email address: do not silently merge their records.
+- **Candidate verification — unexecuted:** A request claims the same address for two separate account scopes: treat the conflicting association as unverified/invalid under the one-account rule, and do not merge or disclose records.
 - **Open implementation or policy gate:** Legal basis, scope, format, response deadlines and staffing remain open.
 
 ## F14-23 — Deletion and hold propagation

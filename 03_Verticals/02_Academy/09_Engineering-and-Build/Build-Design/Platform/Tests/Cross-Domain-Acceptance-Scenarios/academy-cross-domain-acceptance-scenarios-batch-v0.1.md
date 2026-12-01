@@ -23,7 +23,7 @@ For each future run record code/configuration revision, authorised environment, 
 - **Synthetic setup:** Synthetic person has personal account P and sponsored account S, each with different progress and a current session.
 - **Action sequence:** Select P and read its progress; select S and read its progress; revoke the S organisation relationship and attempt the same S read.
 - **Expected observations:** Each authorised view contains only its own account’s progress; after revocation a fresh protected S read is blocked, without changing P.
-- **Negative control:** A shared email, earlier selection or cached account reference does not merge histories or create access.
+- **Negative control:** An attempted association of the same email to both accounts is invalid under the one-account rule; an earlier selection or cached account reference does not merge histories or create access.
 - **Evidence to capture:** Capture contextual decisions and authorised aggregate record references, not email, tokens or lesson content.
 - **Open before future execution:** Context/session binding, role evidence and safe error semantics.
 
