@@ -6,6 +6,8 @@ status: draft
 
 # Learning progress, removal and credit
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 **Logical owner(s):** Learning / Organisations / Entitlements. Sources: [[academy-build-data-credit-fractions-integrity-v0.1]]; [[academy-transaction-removal-credit-v0.1]]; [[academy-quality-requirements-batch-approval-v1.0|D-580]] approves quality requirements at working scope. This expands earlier working record/integrity packs; existing controlled decisions prevail.
 
 | Conceptual record | Minimum facts / relationships to resolve | Ownership and transition condition | Important invariant / limit |

@@ -6,6 +6,8 @@ status: draft
 
 # 05 — Removal and programme-credit contract pack
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 > **Working contract pack, not a final protocol or permission to build.** Applies [[academy-operation-record-policy-evidence-batch-approval-v1.0|D-561]] at its stated scope. Fields are logical references, not a selected schema; candidate checks are unexecuted. Approved source requirements and later controlled decisions govern.
 
 **Source anchors:** [[academy-build-entitlement-credit-operation-record-policy-trace-v0.1]], [[academy-four-programme-credit-weight-proposals-v1.2]], [[academy-fqp-and-half-credit-expiry-controlled-amendment-v1.0]].

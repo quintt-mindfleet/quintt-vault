@@ -6,6 +6,8 @@ status: draft
 
 # Runtime and API framework
 
+> **Current decision update:** [[academy-api-platform-repository-decision-v1.0|D-606]] decides the API remains inside Platform initially. Earlier open-status language below is historical; later extraction needs a separate decision.
+
 **Decision-preparation draft** for DT-02, DT-03, DT-06; expands [[academy-transaction-boundaries-batch-approval-v1.0|D-572]] and [[academy-tech-dependency-candidate-register-v0.1|candidate dependency register]]. Comparisons are logical trade-offs, not verified vendor claims or selected products. Existing approved decisions and locked ADRs prevail.
 
 | Option | Potential benefit | Cost or risk to evaluate |

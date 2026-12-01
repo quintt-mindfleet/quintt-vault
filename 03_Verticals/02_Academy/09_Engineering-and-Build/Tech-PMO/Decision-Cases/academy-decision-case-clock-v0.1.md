@@ -6,6 +6,8 @@ status: draft
 
 # Calendar, clock evidence and exact cutoff
 
+> **Current decision update:** D-603 selects India business calendar and programme access before expiry. This preparation case is historical for those choices; evidence/precision remain open. [[academy-programme-calendar-boundary-decision-v1.0|Decision]].
+
 **Decision-preparation draft, not a decision or implementation authority.** The stated recommendation is for review, not an approved default. Controlled sources and later amendments prevail. Examples are synthetic and unexecuted; dates, amounts and actors are illustrative. Business choices need the authorised decision-maker, and privacy/legal matters require appropriate qualified input. No package, provider, development, product test or release is authorised.
 
 ## Binding rules and question

@@ -6,6 +6,8 @@ status: draft
 
 # Clock, eligibility and credit exceptions
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 **Selected operational design, not a live process.** Sources: [[academy-handoff-completion-eligibility-v0.1]]; [[academy-handoff-progress-removal-v0.1]]; [[academy-cross-domain-handoff-details-approval-v1.0|D-574]] approves selected handoff details at working scope only. Existing controlled policies prevail.
 
 | Trigger | Safe immediate treatment | Information to affected people | Ownership and evidence / open work |

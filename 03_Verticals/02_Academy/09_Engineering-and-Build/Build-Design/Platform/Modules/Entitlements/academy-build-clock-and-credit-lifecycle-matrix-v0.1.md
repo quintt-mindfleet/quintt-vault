@@ -6,6 +6,8 @@ status: draft
 
 # Clock, invitation and credit lifecycle matrix
 
+> **Current decision update:** D-603–D-605 decide the programme calendar/cutoff, specified pre-start credit exception and credit redemption boundary; historical statements below that these are open are superseded only for those scopes. [[academy-programme-calendar-boundary-decision-v1.0|Calendar]], [[academy-prestart-sponsored-credit-decision-v1.0|pre-start credit]], [[academy-credit-redemption-boundary-decision-v1.0|redemption]].
+
 > Connected working draft following [[academy-operation-level-platform-design-batch-approval-v1.0|D-559]]. Approved requirements prevail; unresolved choices, candidate records and unexecuted tests are not implementation, operational or release authority.
 
 ## Approved anchors and candidate transition controls

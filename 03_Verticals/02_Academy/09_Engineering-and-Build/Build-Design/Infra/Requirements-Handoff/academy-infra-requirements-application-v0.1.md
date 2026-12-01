@@ -6,6 +6,8 @@ status: draft
 
 # Application and background execution
 
+> **Current decision update:** [[academy-api-platform-repository-decision-v1.0|D-606]] decides the API remains inside Platform initially. Earlier open-status language below is historical; later extraction needs a separate decision.
+
 **Early requirements input for BD-I03.** Sources: [[academy-platform-ownership-batch-v0.1]]; [[academy-worker-candidates-batch-v0.1]]; [[academy-platform-ownership-batch-approval-v1.0|D-588]] approves Platform maps at working scope only. This is not a detailed infrastructure design or service selection.
 
 | Concern | Build-derived requirement or question | Guardrail / undecided detail |

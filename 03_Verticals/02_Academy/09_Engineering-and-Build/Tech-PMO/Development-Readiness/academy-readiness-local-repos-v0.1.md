@@ -6,6 +6,8 @@ status: draft
 
 # Repositories, local development and access
 
+> **Current decision update:** [[academy-api-platform-repository-decision-v1.0|D-606]] decides the API remains inside Platform initially. Earlier open-status language below is historical; later extraction needs a separate decision.
+
 **Draft component of TP-04; not a green-flag submission.** Sources: [[academy-local-design-batch-v0.1]]; [[academy-completion-criteria-foundations-v0.1]]; [[academy-local-design-batch-approval-v1.0|D-586]] approves local design at working scope only. Existing controlled decisions prevail.
 
 **Purpose:** Define a safe future local starting point for two independent Platform and Infra repositories, the separate vault and synthetic-only development data.

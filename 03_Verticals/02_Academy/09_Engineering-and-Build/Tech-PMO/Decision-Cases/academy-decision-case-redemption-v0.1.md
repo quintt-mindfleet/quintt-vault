@@ -6,6 +6,8 @@ status: draft
 
 # Credit fractions, boundaries and redemption races
 
+> **Current decision update:** D-605 selects strict validity before expiry at committed redemption; reservation and valuation remain open. [[academy-credit-redemption-boundary-decision-v1.0|Decision]].
+
 **Decision-preparation draft, not a decision or implementation authority.** The stated recommendation is for review, not an approved default. Controlled sources and later amendments prevail. Examples are synthetic and unexecuted; dates, amounts and actors are illustrative. Business choices need the authorised decision-maker, and privacy/legal matters require appropriate qualified input. No package, provider, development, product test or release is authorised.
 
 ## Existing rules and open choice

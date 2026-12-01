@@ -6,6 +6,8 @@ status: draft
 
 # Account Verification
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 **Logical event owner(s):** Identity / account verification. Source: [[academy-communications-business-event-review-bulk-v1.0|D-551 approved business-event requirements]]; [[academy-exception-handling-batch-approval-v1.0|D-575]] approves prior exception designs at working scope. This pack expands the approved rows for design; it does not approve copy, a provider, a channel, a new recipient grant or legal basis. Later controlled decisions override older source text.
 
 ## Source-linked event requirements

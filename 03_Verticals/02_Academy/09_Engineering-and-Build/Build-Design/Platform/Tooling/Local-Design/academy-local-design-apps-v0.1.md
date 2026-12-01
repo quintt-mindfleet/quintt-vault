@@ -6,6 +6,8 @@ status: draft
 
 # Local application and worker profile
 
+> **Current decision update:** [[academy-api-platform-repository-decision-v1.0|D-606]] decides the API remains inside Platform initially. Earlier open-status language below is historical; later extraction needs a separate decision.
+
 **Draft authoring for BD-F03; not a setup instruction.** Sources: [[academy-application-operations-batch-v0.1]]; [[academy-worker-candidates-batch-v0.1]]; [[academy-completion-criteria-batch-approval-v1.0|D-585]] approves proposed completion criteria at working scope only. Earlier approved directions prevail.
 
 **Purpose:** Model how the approved Platform `apps/{frontend,api,workers}`, modules and shared packages will collaborate locally without selecting a runtime, framework, ports, queue or separate service architecture. API separate-repository status remains unanswered; the approved current tree remains the baseline unless changed.

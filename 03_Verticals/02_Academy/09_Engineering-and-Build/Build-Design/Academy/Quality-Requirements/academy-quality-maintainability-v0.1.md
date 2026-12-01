@@ -6,6 +6,8 @@ status: draft
 
 # Maintainability, versioning and development handoff
 
+> **Current decision update:** [[academy-api-platform-repository-decision-v1.0|D-606]] decides the API remains inside Platform initially. Earlier open-status language below is historical; later extraction needs a separate decision.
+
 **Cross-cutting build-design requirements draft.** Sources: [[academy-tech-pmo-task-packs-index-v0.1]]; [[academy-technical-options-supply-chain-v0.1]]; [[academy-persona-interaction-batch-approval-v1.0|D-579]] approves persona briefs at discussion scope. Existing controlled requirements prevail.
 
 | Concern | Candidate requirement or boundary | Future verification evidence |
