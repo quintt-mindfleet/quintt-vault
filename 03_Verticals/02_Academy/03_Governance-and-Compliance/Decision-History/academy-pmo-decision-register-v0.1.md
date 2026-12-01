@@ -633,6 +633,7 @@ tags: [academy, pmo, decisions, living]
 | D-613 | Direction | Founder approved the 25 privacy and data lifecycle contracts at working scope and directed the next batch. | [[academy-privacy-lifecycle-contract-approval-v1.0|Approval]] leaves legal, provider and operational decisions open. |
 | D-614 | Direction | Founder approved the 25 operational recovery case contracts at working scope and directed the next batch. | [[academy-operational-recovery-case-approval-v1.0|Approval]] does not appoint staff, execute drills or approve development. |
 | D-615 | Direction | Founder approved the 25 transaction and record invariant contracts at working scope and directed the next batch. | [[academy-transaction-invariant-contract-approval-v1.0|Approval]] does not approve physical schema or execute product tests. |
+| D-616 | Direction | Founder approved the 25 capability decision contracts at working scope and directed the next batch. | [[academy-capability-decision-contract-approval-v1.0|Approval]] creates no new grants and executes no tests. |
 
 ## Changelog
 
