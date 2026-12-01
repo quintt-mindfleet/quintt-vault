@@ -52,4 +52,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-612:** [[academy-privacy-lifecycle-contract-batch-v0.1|25 privacy and data lifecycle contracts]] approved at working scope (D-613). They are not new legal decisions or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-613:** [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] drafted; these are not executed drills, new business requirements or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-613:** [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] approved at working scope (D-614); these are not executed drills, new business requirements or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-614:** [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] drafted. These are not a selected schema, executed checks, new requirements or a project completion percentage. Statuses and development gates remain unchanged.
