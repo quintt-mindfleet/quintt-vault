@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.37
-canon_version: v1.37
+version: v1.38
+canon_version: v1.38
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.37)
+## 1. THE AGREED PROTOCOL (as of v1.38)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -86,31 +86,31 @@ The agent translates these into standard chess notation internally, because that
 | 2 | 2026-11-29 | **agent** (White) | **AG** (Black) | restarted | — |
 | 2R | 2026-11-29 | **agent** (White) | **AG** (Black) | 1–0 to AG, mate on move 41 | **AG** |
 | 3 | 2026-11-29 | **AG** (White) | agent (Black) | AG retired at move 58 (Black a queen up, White a bare king) — **0–1** | **agent** |
-| 4 | 2026-11-29 | **agent** (White) | **AG** (Black) | in progress | — |
+| 4 | 2026-11-29 | **agent** (White) | **AG** (Black) | 1–0 to agent, **mate on move 12** (`12.Bxf7#`) | **agent** |
 
 ---
 
-## 3. GAME 4 — LIVE STATE
+## 3. GAME 4 — FINAL STATE (agent wins — White mates on move 12)
 
 **Colours:** **agent White** · **AG Black**
-**Status:** awaiting Black (AG) — move 11
-**Current position FEN:** `r2qkb1r/1ppbnppp/p2P4/8/2B5/1QP5/PP3PPP/RNB1R1K1 b kq - 0 11`
+**Status:** **GAME OVER — White (agent) mates on move 12.** Result **1–0 to the agent.** Series now AG 2 – agent 2.
+**Current position FEN:** `r2qkb1r/1p1bnBpp/p2p4/8/8/1QP5/PP3PPP/RNB1R1K1 b kq - 0 12`
 
 ```
 8  r . . q k b . r     Black back rank
-7  . p p b n p p p     Black soldiers (a7 vacated) + d7 bishop, e7 horse
-6  p . . P . . . .     a6 Black soldier, d6 White soldier
+7  . p . b n B p p     d7 bishop, e7 horse, f7 White bishop (mate)
+6  p . . p . . . .     a6 + d6 Black soldiers
 5  . . . . . . . .     (empty)
-4  . . B . . . . .     c4 White bishop
+4  . . . . . . . .     (empty)
 3  . Q P . . . . .     b3 White queen, c3 White soldier
 2  P P . . . P P P     White soldiers
 1  R N B . R . K .     White rook e1; king g1
    a b c d e f g h
 ```
 
-**Material: White 3635 · Black 3535.**
+**Material at the end: White 3635 · Black 3535.**
 
-**Material: level at start (each side 3950 by the vault's values).** Game 4 opened at AG's request ("lets play another game / you take white and i will play black"). Third time the agent has White (Game 2 and its restart were the others) — the two lessons carried in from Game 2's post-mortem (§5.2) and Game 3's close (§4) are: **do not walk the queen into a capture square**, and **trade into a winning endgame rather than chasing checks**.
+**Material at the start:** level, each side 3950 by the vault's values. Game 4 opened at AG's request ("lets play another game / you take white and i will play black"). Third time the agent has White (Game 2 and its restart were the others) — the two lessons carried in from Game 2's post-mortem (§5.2) and Game 3's close (§4) are: **do not walk the queen into a capture square**, and **trade into a winning endgame rather than chasing checks**.
 
 - **1.e4** (agent's first move). The classical centre claim: it takes two central squares with one soldier, opens the d1–h5 diagonal for the queen and the f1 bishop's file for later `Bc4`, and prepares `d4` to build a full centre. It also keeps every option open — no commitment of a horse or bishop before I see AG's first reply. Audit: legal, no check, no risk — nothing of White's is capturable by Black on the first move, and the e4 soldier is not attacked by anything yet. Scripted search at depth 3 rates all opening moves equal (0.0) — material-only evaluators always do in the opening — so the choice is principle: **central soldier, fastest development, castle early**.
 
@@ -144,6 +144,11 @@ The agent translates these into standard chess notation internally, because that
 - **10…a6 played by AG.** Stops nothing I was actually threatening — b7 is still defended by **nothing** (`attackers(BLACK,'b7') == []`) and a6 does not touch it. Note the d7 bishop is now the only defender of c6/e6, and the a6 soldier has left the a-file.
 - **11.d6** (agent's eleventh move). The passed d5 soldier steps forward and **attacks the e7 horse with tempo**, while opening the c4–f7 diagonal traffic and cramping Black's whole camp. It is the strongest move by a wide margin (depth-5 search **+415**, against +200 for `Qxb7`), and it comes with a **concrete threat**: if Black does not take the soldier, `Bxf7#` is mate (the e7 horse blocks the king's only flight square and no Black piece can capture the bishop: the e7 horse is once more the defender of g8/f5, not of f7). Verified in the engine: after any quiet Black reply, e.g. `c6`, `Bxf7#` is **checkmate**. Black's single capture `cxd6` is met by `Bxf7#` **also mate**, so 11.d6 is a forcing move. Audit: legal, no check; Black has **no check available at all**; my queen and bishop are attacked by nothing; d6 is undefended but poisoned — the *only* thing that can take it is a soldier that must then leave the defence of its own f7 square.
 
+- **11…cxd6 played by AG.** The c-soldier takes the passed soldier — the only capture that was available, and the one that **opens f7**. Every alternative Black had (26 legal moves) lost to `Bxf7#` immediately.
+- **12.Bxf7#** (agent's twelfth move, game). The bishop takes on f7 with mate: the e8 king is checked by the c4–f7 diagonal and every escape square is covered — **d8 by its own queen, d7 by its own bishop, e7 by its own horse, f8 by its own bishop** — and no Black piece can capture the bishop on f7 (the e7 horse does not reach f7, and the d7 bishop/g8-rook are blocked). Verified with `python-chess`: `is_checkmate() == True`, `is_stalemate() == False`, **0 legal replies**. Full 23-ply replay from move 1 confirms every move legal and the final FEN valid.
+- **Result: White mates on move 12 — 1–0, agent wins.** Series: AG 2 – agent 2.
+- What won it: an unbroken development sequence (`e4, Nf3, Bc4, O-O, Re1`), never giving Black a free capture, meeting `Nd4` with the exchange that left the better centre, then the two-move combination **11.d6** (attacks the e7 horse and threatens mate) and **12.Bxf7#**, exploiting the fact that `10…a6` answered a threat on b7 instead of Black's weak f7 square.
+
 **Agent's plan (kept here, not in chat):** play the opening on principle — claim the centre, develop every piece before committing, castle early, and only then look for a target. No piece moves to a square attacked more often than it is defended until the trade is computed.
 
 ### 3.1 Move log — Game 4 (agent White, AG Black)
@@ -160,7 +165,8 @@ The agent translates these into standard chess notation internally, because that
 | 8 | S C2–C3 | S D4×C3 |
 | 9 | S D2×C3 | B C8–D7 |
 | 10 | Q D1–B3 | S A7–A6 |
-| 11 | S D5–D6 | — |
+| 11 | S D5–D6 | S C7×D6 |
+| 12 | B C4×F7 **mate** | — |
 
 ## 4. GAME 3 — ARCHIVE (agent wins — AG retired at move 58)
 
@@ -485,6 +491,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.38 | 2026-11-29 | **Game 4 finished: agent (White) mates on move 12 with `12.Bxf7#` — 1–0.** §3 status/FEN/diagram/table/mate verification updated; register row 4 closed. Series level at AG 2 – agent 2. |
 | v1.37 | 2026-11-29 | Game 4 moves `10…a6` (AG) and `11.d6` (agent) recorded. Mate-in-one threat `Bxf7#` verified in the engine. Live FEN, diagram, table updated. |
 | v1.36 | 2026-11-29 | Game 4 moves `9…Bd7` (AG) and `10.Qb3` (agent) recorded. Live FEN, diagram, table updated. |
 | v1.35 | 2026-11-29 | Game 4 moves `8…dxc3` (AG) and `9.dxc3` (agent) recorded. Live FEN, diagram, material line and table updated. |
