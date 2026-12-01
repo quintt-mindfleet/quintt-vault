@@ -6,6 +6,8 @@ status: draft
 
 # Notice content contracts — 25 source-linked drafts
 
+**Working approval:** [[academy-notice-content-contracts-approval-v1.0|D-643]] approves the contracts at their stated working scope, not illustrative copy, live messaging, channels or providers.
+
 Following [[academy-human-assessment-decision-evidence-approval-v1.0|D-642]], these contracts elaborate the approved-scope [[academy-communications-event-handoff-contracts-batch-v0.1|H03 event handoffs]] and [[academy-communications-business-event-review-bulk-v1.0|D-551 business-event requirements]]. Each proposes one audience-scoped, plain-language message example with source facts, rendering guard, privacy boundary and an unexecuted check. This is **draft copy for review**, not approved templates, a new business-event requirement, a selected provider/channel, legal notice, screen design or permission to send. The Founder-led frontend/onboarding discussion remains separate; controlled rules and later decisions prevail.
 
 ## Proposed rendering and delivery contract

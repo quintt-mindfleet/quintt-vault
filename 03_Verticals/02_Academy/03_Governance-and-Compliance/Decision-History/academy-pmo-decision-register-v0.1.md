@@ -660,6 +660,7 @@ tags: [academy, pmo, decisions, living]
 | D-640 | Direction | Founder approved the 25 database concurrency schedules at working scope and directed the next batch. | [[academy-database-concurrency-schedules-approval-v1.0|Approval]] is not executed testing or resolution of expiry-at-commit. |
 | D-641 | Direction | Founder approved the 25 temporal decision and evidence contracts at working scope and directed the next batch. | [[academy-temporal-decision-evidence-contracts-approval-v1.0|Approval]] does not resolve commit-time proof or D-604 calendar calculation. |
 | D-642 | Direction | Founder approved the 25 human assessment decision-evidence contracts at working scope and directed the next batch. | [[academy-human-assessment-decision-evidence-approval-v1.0|Approval]] does not amend standards or authorise live assessment. |
+| D-643 | Direction | Founder approved the 25 notice content contracts at working scope and directed the next batch. | [[academy-notice-content-contracts-approval-v1.0|Approval]] does not approve illustrative copy or live sending. |
 
 ## Changelog
 

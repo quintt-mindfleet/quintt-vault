@@ -101,4 +101,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Assessment decision evidence:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 proposed contracts]], approved at working scope (D-642), trace six AG dimensions, eight FDE capability areas and evidence handoffs; operational and verification gates remain open.
 
-**Notice content:** [[academy-notice-content-contracts-batch-v0.1|25 proposed contracts]] connect existing event handoffs to illustrative copy, source facts, recipient guards and unexecuted checks; final wording and delivery remain open.
+**Notice content:** [[academy-notice-content-contracts-batch-v0.1|25 proposed contracts]], approved at working scope (D-643), connect existing event handoffs to illustrative copy, source facts, recipient guards and unexecuted checks; final wording and delivery remain open.
+
+**Retrieval projections:** [[academy-retrieval-projection-contracts-batch-v0.1|25 proposed family-specific projections]] specify source paths, maximum candidate data, current authority and exclusion; admission and actual safeguards remain open.
