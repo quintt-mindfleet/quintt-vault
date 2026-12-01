@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 427; indexed master decisions D-001–598. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 428; indexed master decisions D-001–599. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -487,6 +487,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-596** — Founder approved PostgreSQL physical-design proposals at working scope and directed continued non-frontend work.
 - **D-597** — Founder approved clock and credit calculation specifications at working scope and directed further non-frontend…
 - **D-598** — Founder approved the access enforcement specifications at working scope and directed further non-frontend work.
+- **D-599** — Founder approved communications delivery design at working scope and directed further non-frontend work.
 
 
 <!-- DECISION-IDS:END -->

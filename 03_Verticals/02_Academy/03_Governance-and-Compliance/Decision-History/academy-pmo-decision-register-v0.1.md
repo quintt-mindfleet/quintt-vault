@@ -616,6 +616,7 @@ tags: [academy, pmo, decisions, living]
 | D-596 | Direction | Founder approved PostgreSQL physical-design proposals at working scope and directed continued non-frontend work. | [[academy-physical-design-proposal-approval-v1.0|Approval]] does not select a final schema or authorise development. |
 | D-597 | Direction | Founder approved clock and credit calculation specifications at working scope and directed further non-frontend work. | [[academy-calculation-specifications-approval-v1.0|Approval]] leaves open policy cases, final design and development authority unresolved. |
 | D-598 | Direction | Founder approved the access enforcement specifications at working scope and directed further non-frontend work. | [[academy-enforcement-specifications-approval-v1.0|Approval]] does not select mechanisms or authorise tests or development. |
+| D-599 | Direction | Founder approved communications delivery design at working scope and directed further non-frontend work. | [[academy-communication-delivery-design-approval-v1.0|Approval]] does not select delivery mechanisms or authorise tests or development. |
 
 ## Changelog
 
