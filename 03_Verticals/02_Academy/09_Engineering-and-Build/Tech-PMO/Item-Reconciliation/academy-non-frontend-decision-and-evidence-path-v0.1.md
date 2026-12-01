@@ -75,4 +75,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Domain events:** [[academy-domain-event-contracts-batch-v0.1|25 candidate event contracts]], approved at working scope (D-629), specify source ownership, references, current rechecks and safe recovery; implementation and unexecuted verification remain open.
 
-**State transitions:** [[academy-state-transition-contracts-batch-v0.1|25 logical transition contracts]] detail state dimensions, guards, evidence and race/unknown handling; physical implementation and checks remain open.
+**State transitions:** [[academy-state-transition-contracts-batch-v0.1|25 logical transition contracts]], approved at working scope (D-630), detail state dimensions, guards, evidence and race/unknown handling; physical implementation and checks remain open.
+
+**Record integrity:** [[academy-record-integrity-specifications-batch-v0.1|25 candidate record specifications]] define conditional facts, key semantics, protection and concurrent recovery; physical schema and checks remain open.

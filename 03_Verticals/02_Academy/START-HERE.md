@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 471 |
+| `04_Architecture` | 472 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 537 |
+| `09_Engineering-and-Build` | 538 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -330,4 +330,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-628:** [[academy-implementation-slices-approval-v1.0|Implementation slices approved at working scope]]; [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] approved at working scope (D-629). No broker, product tests or development are approved.
 
-**D-629:** [[academy-domain-event-contracts-approval-v1.0|Domain event contracts approved at working scope]]; [[academy-state-transition-contracts-batch-v0.1|25 state transition contracts]] drafted. No physical schema, product tests or development are approved.
+**D-629:** [[academy-domain-event-contracts-approval-v1.0|Domain event contracts approved at working scope]]; [[academy-state-transition-contracts-batch-v0.1|25 state transition contracts]] approved at working scope (D-630). No physical schema, product tests or development are approved.
+
+**D-630:** [[academy-state-transition-contracts-approval-v1.0|State transition contracts approved at working scope]]; [[academy-record-integrity-specifications-batch-v0.1|25 record integrity specifications]] drafted. No database technology, DDL, product tests or development are approved by this batch.
