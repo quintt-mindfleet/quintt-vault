@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 486 |
+| `04_Architecture` | 487 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 552 |
+| `09_Engineering-and-Build` | 553 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -361,3 +361,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-643:** [[academy-notice-content-contracts-approval-v1.0|Notice content contracts approved at working scope]]; [[academy-retrieval-projection-contracts-batch-v0.1|25 retrieval projection contracts]] drafted. No source admission, provider, product tests or development are authorised.
 
 **D-644:** [[academy-consolidation-handoff-direction-v1.0|Focused consolidation direction]]; [[academy-non-frontend-consolidation-handoff-baseline-v0.1|34-item handoff crosswalk and 25 gap groups]] drafted. Frontend/infrastructure discussions can begin when useful; detailed approval and the Founder development green flag remain separate.
+
+**Current focused round:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves the consolidation baseline as a planning aid. [[academy-identity-commercial-decision-packet-v0.1|Identity and commercial decision packet]] proposes flows, a D-604 calendar question and an explicit D-605 hold pending enforceable proof; it does not approve these choices or P35, final design or development.

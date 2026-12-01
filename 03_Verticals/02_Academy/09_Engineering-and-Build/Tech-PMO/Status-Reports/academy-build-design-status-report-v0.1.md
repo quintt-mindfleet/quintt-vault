@@ -115,3 +115,5 @@ No reliable completion-date estimate is established. The status should be refres
 **Later update — D-643:** [[academy-retrieval-projection-contracts-batch-v0.1|25 retrieval projection contracts]] drafted. These are not admitted data, implemented policy, executed checks or a completion percentage; expiry-at-commit proof remains open. Statuses and development gates remain unchanged.
 
 **Later update — D-644:** [[academy-non-frontend-consolidation-handoff-baseline-v0.1|Consolidation baseline]] maps 34 provisional items and groups 25 focused gaps. Three to five rounds including this one are a planning target, not a forecast; retrieval projections remain separately pending review. Statuses and development gates remain unchanged.
+
+**Current focused round:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves the consolidation baseline as a planning aid. [[academy-identity-commercial-decision-packet-v0.1|Identity and commercial decision packet]] proposes flows, a D-604 calendar question and an explicit D-605 hold pending enforceable proof; it does not approve these choices or P35, final design or development.

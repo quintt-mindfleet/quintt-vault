@@ -106,3 +106,5 @@ No new decision, vendor selection, legal opinion, development or test execution 
 **Retrieval projections:** [[academy-retrieval-projection-contracts-batch-v0.1|25 proposed family-specific projections]] specify source paths, maximum candidate data, current authority and exclusion; admission and actual safeguards remain open.
 
 **Consolidation:** [[academy-non-frontend-consolidation-handoff-baseline-v0.1|34-item evidence crosswalk and 25 focused gaps]] provides a bounded handoff path without claiming exhaustive requirements, approved projections or completed detailed design (D-644).
+
+**Current focused round:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves the consolidation baseline as a planning aid. [[academy-identity-commercial-decision-packet-v0.1|Identity and commercial decision packet]] proposes flows, a D-604 calendar question and an explicit D-605 hold pending enforceable proof; it does not approve these choices or P35, final design or development.
