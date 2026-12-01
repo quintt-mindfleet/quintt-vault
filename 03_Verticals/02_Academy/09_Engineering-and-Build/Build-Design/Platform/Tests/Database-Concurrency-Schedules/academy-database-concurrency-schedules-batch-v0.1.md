@@ -6,6 +6,8 @@ status: draft
 
 # Database concurrency verification — 25 proposed schedules
 
+**Working approval:** [[academy-database-concurrency-schedules-approval-v1.0|D-640]] approves this batch at its stated working scope; all schedules remain unexecuted and expiry-at-commit proof remains open.
+
 Following [[academy-postgresql-integrity-design-approval-v1.0|D-639]], these schedules turn [[academy-postgresql-integrity-design-batch-v0.1|K30 candidate integrity designs]] into repeatable, controlled transaction interleavings. They identify fixtures, barrier ordering, outcomes and evidence to capture; they are not executed tests, executable harness code, selected PostgreSQL version/isolation/DDL, provider verification, permission for live access or development approval. Controlled sources and later decisions prevail.
 
 ## Proposed harness and execution controls
