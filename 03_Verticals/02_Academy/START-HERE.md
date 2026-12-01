@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 436 |
+| `04_Architecture` | 437 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 383 |
+| `09_Engineering-and-Build` | 392 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -267,3 +267,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-593:** [[academy-integration-design-approval-v1.0|Expanded integration approved at working scope]]; [[academy-item-reconciliation-index-v0.1|all 34 provisional items reconciled to current design evidence and specific remaining work]]. This is not an exhaustive clause audit or final design approval.
 
 **D-594:** [[academy-item-reconciliation-approval-v1.0|Item reconciliation approved at working scope]]; [[academy-record-contract-batch-v0.1|eight logical record and operation contracts]] drafted. No physical design or development authority is implied.
+
+**D-595:** [[academy-record-contract-batch-approval-v1.0|Logical record contracts approved at working scope]]; [[academy-physical-design-proposal-batch-v0.1|eight physical-design proposals]] drafted. No schema, tests or development are approved.

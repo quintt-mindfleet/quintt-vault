@@ -612,6 +612,7 @@ tags: [academy, pmo, decisions, living]
 | D-592 | Direction | Founder approved the learning and assessment design at working scope and requested larger batches across existing provisional items. | [[academy-learning-assessment-design-approval-v1.0|Approval]] leaves detailed decisions and development authority open. |
 | D-593 | Direction | Founder approved the expanded integration batch at working scope and directed further non-frontend progress. | [[academy-integration-design-approval-v1.0|Approval]] leaves final detailed approval and development authority open. |
 | D-594 | Direction | Founder approved the 34-item reconciliation at working scope and directed further non-frontend design. | [[academy-item-reconciliation-approval-v1.0|Approval]] is not a clause audit, detailed design approval or development authority. |
+| D-595 | Direction | Founder approved the logical record and operation contracts at working scope and directed continued non-frontend design. | [[academy-record-contract-batch-approval-v1.0|Approval]] leaves physical design, open decisions and development authority unresolved. |
 
 ## Changelog
 

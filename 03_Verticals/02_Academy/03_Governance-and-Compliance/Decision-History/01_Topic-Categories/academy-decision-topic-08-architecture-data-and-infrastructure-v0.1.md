@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 99; indexed master decisions D-001–594. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 100; indexed master decisions D-001–595. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -159,6 +159,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-587** — Founder approved eight development-readiness components at their stated working scope and directed the next batch.
 - **D-588** — Founder approved eight Platform responsibility maps at their stated working scope and directed the next batch.
 - **D-593** — Founder approved the expanded integration batch at working scope and directed further non-frontend progress.
+- **D-595** — Founder approved the logical record and operation contracts at working scope and directed continued…
 
 
 <!-- DECISION-IDS:END -->
