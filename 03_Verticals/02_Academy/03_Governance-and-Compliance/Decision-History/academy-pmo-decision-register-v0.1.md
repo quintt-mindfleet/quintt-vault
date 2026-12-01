@@ -655,6 +655,7 @@ tags: [academy, pmo, decisions, living]
 | D-635 | Direction | Founder approved the 25 adversarial assurance scenarios at working scope and directed the next batch. | [[academy-adversarial-assurance-approval-v1.0|Approval]] is not executed testing, certification or development authority. |
 | D-636 | Direction | Founder approved the 25 reconciliation playbooks at working scope and directed the next batch. | [[academy-reconciliation-playbooks-approval-v1.0|Approval]] does not authorise live repair, drills or development. |
 | D-637 | Direction | Founder approved the 25 logical API message contracts at working scope and directed the next batch. | [[academy-logical-api-message-contracts-approval-v1.0|Approval]] selects no wire protocol or framework and authorises no development. |
+| D-638 | Direction | Founder approved the 25 service handler algorithms at working scope and directed the next batch. | [[academy-service-handler-algorithms-approval-v1.0|Approval]] is not implementation, executed testing or development authority. |
 
 ## Changelog
 

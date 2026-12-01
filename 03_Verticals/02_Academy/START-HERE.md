@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 479 |
+| `04_Architecture` | 480 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 545 |
+| `09_Engineering-and-Build` | 546 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -346,4 +346,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-636:** [[academy-reconciliation-playbooks-approval-v1.0|Reconciliation playbooks approved at working scope]]; [[academy-logical-api-message-contracts-batch-v0.1|25 logical API message contracts]] approved at working scope (D-637). No protocol, product tests or development are authorised.
 
-**D-637:** [[academy-logical-api-message-contracts-approval-v1.0|Logical API message contracts approved at working scope]]; [[academy-service-handler-algorithms-batch-v0.1|25 service-handler algorithms]] drafted. No implementation, product tests or development are authorised.
+**D-637:** [[academy-logical-api-message-contracts-approval-v1.0|Logical API message contracts approved at working scope]]; [[academy-service-handler-algorithms-batch-v0.1|25 service-handler algorithms]] approved at working scope (D-638). No implementation, product tests or development are authorised.
+
+**D-638:** [[academy-service-handler-algorithms-approval-v1.0|Service-handler algorithms approved at working scope]]; [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] drafted. Expiry-at-commit proof, physical choices and verification remain open; no development is authorised.
