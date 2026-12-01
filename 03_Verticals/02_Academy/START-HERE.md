@@ -89,7 +89,7 @@ The existing numbered folders are a **location map, not a claim that all content
 |---|---|
 | `00_PMO-and-Control` | Working status, decisions, reviews, risks and gates; open the [PMO Start Here](00_PMO-and-Control/START-HERE.md) for its folder map and review queue. |
 | `01_Vision-and-Scope` | [[academy-product-scope-and-first-release-boundary-v0.8|Product scope and first-release boundary]]. |
-| `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.4|User experience and journeys]]. |
+| `02_Product-and-Experience` | [[academy-user-experience-and-journeys-v0.5|User experience and journeys]]. |
 | `03_Governance-and-Compliance` | [[academy-governance-ethics-privacy-security-requirements-v0.3|Governance, ethics, privacy and security requirements]]. |
 | `04_Architecture` | [[academy-system-and-component-architecture-v1.1|A11 map]], foundations, system designs, persona charters and reconciliation. |
 | `05_ADR` | Reserved for architecture decision records; some inherited ADRs remain elsewhere. See [[academy-inherited-technical-decision-review-v1.0|inherited technical review]]. |
@@ -113,8 +113,8 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
 | `00_PMO-and-Control` | 13 |
-| `01_Vision-and-Scope` | 15 |
-| `02_Product-and-Experience` | 41 |
+| `01_Vision-and-Scope` | 12 |
+| `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
 | `04_Architecture` | 492 |
 | `05_ADR` | 5 |
