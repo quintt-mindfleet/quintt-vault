@@ -60,4 +60,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-616:** [[academy-retrieval-source-family-contracts-batch-v0.1|25 full-scope source-family contracts]] approved at working scope (D-617). These are not source admissions, new permissions, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-617:** [[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]] drafted. These are not new offers, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-617:** [[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]] approved at working scope (D-618). These are not new offers, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-618:** [[academy-learning-assessment-operation-contracts-batch-v0.1|25 learning, assessment and qualification operation contracts]] drafted. These are not new assessment rules, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

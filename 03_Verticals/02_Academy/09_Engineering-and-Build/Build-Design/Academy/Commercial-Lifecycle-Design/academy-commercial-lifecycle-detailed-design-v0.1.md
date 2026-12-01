@@ -85,4 +85,4 @@ Before this package can be submitted as a completed design, produce a requiremen
 
 ## Further operation-level design
 
-[[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]] expand the lifecycle into proposed request facts, trusted guards, scoped outcomes and recovery cases. These are draft logical interfaces, not new offers, selected protocol, implemented controls or executed tests. Controlled source decisions continue to govern.
+[[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]], approved at working scope (D-618), expand the lifecycle into proposed request facts, trusted guards, scoped outcomes and recovery cases. These are working logical interfaces, not new offers, selected protocol, implemented controls or executed tests. Controlled source decisions continue to govern.

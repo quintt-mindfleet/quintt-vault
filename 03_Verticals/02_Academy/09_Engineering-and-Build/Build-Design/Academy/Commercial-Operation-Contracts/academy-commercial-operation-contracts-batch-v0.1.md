@@ -6,6 +6,8 @@ status: draft
 
 # Commercial lifecycle — 25 scoped operation contracts
 
+**Working approval:** [[academy-commercial-operation-contract-approval-v1.0|D-618]] approves this batch at its stated working scope; offers, physical interfaces and verification remain open.
+
 Following [[academy-retrieval-source-family-contract-approval-v1.0|D-617]], this batch refines [[academy-commercial-lifecycle-detailed-design-v0.1|the working commercial lifecycle]] and the existing [[academy-application-operations-batch-v0.1|application operation candidates]] into 25 logically callable operations. Each specifies request facts, trusted guard, factual result, race/recovery behaviour and an unexecuted example. They are proposed contracts, not endpoints, wire formats, schema, new commercial offers, approved monetary values or executed product tests. Controlled decisions and later amendments prevail.
 
 ## Shared envelope, authority and outcome semantics
