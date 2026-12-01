@@ -6,7 +6,7 @@ status: draft
 
 # Technical options comparison — eight connected drafts
 
-Following [[academy-transaction-boundaries-batch-approval-v1.0|D-572]], this batch compares choices that could implement the approved modular direction and selected logical boundaries. It is decision preparation, not a stack selection or completed Tech PMO. Existing controlled decisions and locked technical ADRs remain effective pending their own reconciliation.
+Following [[academy-transaction-boundaries-batch-approval-v1.0|D-572]], this batch, approved at preparation scope under [[academy-technical-options-batch-approval-v1.0|D-573]], compares choices that could implement the approved modular direction and selected logical boundaries. It is decision preparation, not a stack selection or completed Tech PMO. Existing controlled decisions and locked technical ADRs remain effective pending their own reconciliation.
 
 | Comparison | Provisional task connections |
 |---|---|
