@@ -78,4 +78,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-625:** [[academy-api-interaction-contracts-batch-v0.1|25 API interaction contracts]] approved at working scope (D-626). These are not implemented endpoints, selected wire schemas, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-626:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] drafted. These are not executed product tests, exhaustive coverage or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-626:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] approved at working scope (D-627). These are not executed product tests, exhaustive coverage or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-627:** [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] drafted as planning inputs. These are not completed tasks, an approved execution order, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

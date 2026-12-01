@@ -6,6 +6,8 @@ status: draft
 
 # Cross-domain acceptance — 25 scenario specifications
 
+**Working approval:** [[academy-cross-domain-acceptance-approval-v1.0|D-627]] approves these specifications at their stated working scope; none has been executed and coverage remains incomplete.
+
 Following [[academy-api-interaction-contracts-approval-v1.0|D-626]], these proposed scenarios expand the working [[academy-synthetic-acceptance-batch-v0.1|D-584 synthetic acceptance packs]] and [[academy-api-interaction-contracts-batch-v0.1|logical API interaction contracts]]. Each identifies reproducible fixture, actions, expected boundary, negative control and evidence needs. They remain **unexecuted design specifications**: no product code, real account, learner data, provider call, test environment or test result is claimed. No tooling, implementation, legal/business policy or release is authorised. Controlled requirements and later decisions prevail.
 
 ## Future execution discipline

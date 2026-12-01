@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 222; indexed master decisions D-001–626. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 223; indexed master decisions D-001–627. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -282,6 +282,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-592** — Founder approved the learning and assessment design at working scope and requested larger batches across…
 - **D-603** — Founder selected India-time calendar anniversaries and programme access valid strictly before expiry.
 - **D-619** — Founder approved the 25 learning, assessment and qualification operation contracts at working scope and…
+- **D-627** — Founder approved the 25 cross-domain acceptance scenario specifications at working scope and directed the next…
 
 
 <!-- DECISION-IDS:END -->

@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 468 |
+| `04_Architecture` | 469 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 534 |
+| `09_Engineering-and-Build` | 535 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -324,4 +324,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-625:** [[academy-operational-evidence-signals-approval-v1.0|Operational evidence and signals approved at working scope]]; [[academy-api-interaction-contracts-batch-v0.1|25 API interaction contracts]] approved at working scope (D-626). No endpoints, product tests or development are approved.
 
-**D-626:** [[academy-api-interaction-contracts-approval-v1.0|API interaction contracts approved at working scope]]; [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] drafted and unexecuted. No product tests or development are authorised.
+**D-626:** [[academy-api-interaction-contracts-approval-v1.0|API interaction contracts approved at working scope]]; [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] approved at working scope (D-627) and unexecuted. No product tests or development are authorised.
+
+**D-627:** [[academy-cross-domain-acceptance-approval-v1.0|Acceptance scenarios approved at working scope]]; [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] drafted as planning inputs. No development, product tests or release are authorised.
