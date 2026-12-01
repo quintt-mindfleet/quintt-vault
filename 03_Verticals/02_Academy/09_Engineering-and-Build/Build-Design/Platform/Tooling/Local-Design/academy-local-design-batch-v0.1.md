@@ -6,7 +6,7 @@ status: draft
 
 # Local development design — eight connected drafts
 
-Following [[academy-completion-criteria-batch-approval-v1.0|D-585]], these eight drafts start detailed authoring of **BD-F03: local tooling and developer workflow**. They are planning inputs for the Founder-reported Intel Mac, OrbStack and two-repository direction—not instructions to make changes now. The Founder’s stated path and installed tools have not been independently verified.
+Following [[academy-completion-criteria-batch-approval-v1.0|D-585]], these eight designs, approved at working scope under [[academy-local-design-batch-approval-v1.0|D-586]], start detailed authoring of **BD-F03: local tooling and developer workflow**. They are planning inputs for the Founder-reported Intel Mac, OrbStack and two-repository direction—not instructions to make changes now. The Founder’s stated path and installed tools have not been independently verified.
 
 | Draft | Focus |
 |---|---|

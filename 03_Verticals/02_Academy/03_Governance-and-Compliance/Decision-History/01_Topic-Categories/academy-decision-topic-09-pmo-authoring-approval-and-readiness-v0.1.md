@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 415; indexed master decisions D-001–585. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 416; indexed master decisions D-001–586. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -475,6 +475,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-583** — Founder approved eight background-work candidates at their stated working scope and directed the next batch.
 - **D-584** — Founder approved eight synthetic acceptance specification packs at their stated working scope and directed the…
 - **D-585** — Founder approved eight detailed-design completion criteria packs at their stated planning scope and directed…
+- **D-586** — Founder approved eight local development designs at their stated working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
