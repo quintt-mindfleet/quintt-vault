@@ -337,4 +337,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-572:** [[academy-transaction-boundaries-batch-approval-v1.0|Logical transaction designs]] approved at working scope; [[academy-technical-options-batch-v0.1|eight technical comparisons]] were later approved at preparation scope under D-573. No technology selection or implementation authorised.
 
-**D-573:** [[academy-technical-options-batch-approval-v1.0|Technical comparisons]] approved at preparation scope; [[academy-cross-domain-handoff-details-batch-v0.1|eight handoff details]] remain drafts. No tool selection or implementation authorised.
+**D-573:** [[academy-technical-options-batch-approval-v1.0|Technical comparisons]] approved at preparation scope; [[academy-cross-domain-handoff-details-batch-v0.1|eight handoff details]] were later approved at working scope under D-574. No tool selection or implementation authorised.
+
+**D-574:** [[academy-cross-domain-handoff-details-approval-v1.0|Handoff details]] approved at working scope; [[academy-exception-handling-batch-v0.1|eight operational exception packs]] remain drafts. No implementation or execution authorised.

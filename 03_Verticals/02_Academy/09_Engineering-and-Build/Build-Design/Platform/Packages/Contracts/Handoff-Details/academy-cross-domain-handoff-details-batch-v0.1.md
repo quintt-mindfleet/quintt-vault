@@ -6,7 +6,7 @@ status: draft
 
 # Cross-domain handoff details — eight drafts
 
-Following [[academy-technical-options-batch-approval-v1.0|D-573]], these eight connected designs expand existing [[academy-cross-domain-contract-packs-batch-v0.1|approved working contract packs]] with owner responsibilities, logical facts, outcomes, failure handling and examples. They are not a new protocol or a complete requirements catalogue.
+Following [[academy-technical-options-batch-approval-v1.0|D-573]], these eight connected designs, approved at working scope under [[academy-cross-domain-handoff-details-approval-v1.0|D-574]], expand existing [[academy-cross-domain-contract-packs-batch-v0.1|approved working contract packs]] with owner responsibilities, logical facts, outcomes, failure handling and examples. They are not a new protocol or a complete requirements catalogue.
 
 | Handoff | Logical owners |
 |---|---|
