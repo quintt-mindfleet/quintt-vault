@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 100; indexed master decisions D-001–645. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 102; indexed master decisions D-001–647. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -160,6 +160,8 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-605** — Founder selected credit validity strictly before expiry and at committed redemption.
 - **D-607** — Founder approved working reconciliation of clock, credit and API repository decisions and directed further…
 - **D-618** — Founder approved the 25 commercial lifecycle operation contracts at working scope and directed the next batch.
+- **D-646** — Founder selected India-time calendar anniversary for the specified D-604 pre-start credit, including leap-day…
+- **D-647** — Founder placed affected time-limited credit redemption on hold pending enforceable expiry-at-commit design.
 
 
 <!-- DECISION-IDS:END -->

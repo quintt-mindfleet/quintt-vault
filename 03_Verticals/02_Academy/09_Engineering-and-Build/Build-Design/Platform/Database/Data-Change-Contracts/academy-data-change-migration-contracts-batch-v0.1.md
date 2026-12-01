@@ -6,6 +6,8 @@ status: draft
 
 # Data change and migration — 25 contracts
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-data-change-migration-approval-v1.0|D-624]] approves this batch at its stated working scope; mappings, approvals, recovery and verification remain open.
 
 Following [[academy-protected-artifact-lifecycle-approval-v1.0|D-623]], this batch refines [[academy-integration-change-sequence-v0.1|delivery and change sequencing]], [[academy-integration-database-integrity-v0.1|database integrity]] and [[academy-protected-artifact-lifecycle-contracts-batch-v0.1|protected-artifact lifecycle]]. It covers initial schema evolution and any later authorised import, backfill, cutover or restoration; it does **not** assert that a production system or legacy dataset exists. Logical contracts and candidate checks are working designs, not approved SQL, a selected engine/tool, executed migration, established staffing, new business policy or permission to develop.

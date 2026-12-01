@@ -6,6 +6,8 @@ status: draft
 
 # Retrieval projection contracts — 25 scoped designs
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 Following [[academy-notice-content-contracts-approval-v1.0|D-643]], these proposals refine [[academy-retrieval-source-family-contracts-batch-v0.1|K08 source-family contracts]], [[academy-retrieval-design-query-v0.1|authorised retrieval flow]], [[academy-authorization-architecture-v1.6|authorisation v1.6]] and [[academy-lumi-learning-memory-lifecycle-v1.0|Lumi memory lifecycle]]. Each defines a purpose-limited candidate path and minimal projection—not an admitted source, production database view, new grant, selected model/index/provider or permission to process data. Controlled authority and later decisions prevail. Full-scope retrieval is not curriculum-only and this document does not select pgvector or any other technology.
 
 ## Common projection and recipient contract

@@ -139,7 +139,7 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-639:** [[academy-postgresql-integrity-design-approval-v1.0|PostgreSQL integrity strategies approved at working scope]]; [[academy-database-concurrency-schedules-batch-v0.1|25 database concurrency schedules]] approved at working scope (D-640) and unexecuted. Expiry-at-commit proof remains open; no development is authorised.
 
-**D-640:** [[academy-database-concurrency-schedules-approval-v1.0|Database concurrency schedules approved at working scope]]; [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 temporal decision and evidence contracts]] approved at working scope (D-641). Commit-time proof and D-604 calendar calculation remain open; no development is authorised.
+**D-640:** [[academy-database-concurrency-schedules-approval-v1.0|Database concurrency schedules approved at working scope]]; [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 temporal decision and evidence contracts]] approved at working scope (D-641). Commit-time proof remains open; D-646 later decides the D-604 calendar; no development is authorised.
 
 **D-641:** [[academy-temporal-decision-evidence-contracts-approval-v1.0|Temporal decision and evidence contracts approved at working scope]]; [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] approved at working scope (D-642). No live assessment, product tests or development are authorised.
 
@@ -149,4 +149,6 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-644:** [[academy-consolidation-handoff-direction-v1.0|Focused consolidation direction]]; [[academy-non-frontend-consolidation-handoff-baseline-v0.1|34-item handoff crosswalk and 25 gap groups]] drafted. Frontend/infrastructure discussions can begin when useful; detailed approval and the Founder development green flag remain separate.
 
-**Current focused round:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves the consolidation baseline as a planning aid. [[academy-identity-commercial-decision-packet-v0.1|Identity and commercial decision packet]] proposes flows, a D-604 calendar question and an explicit D-605 hold pending enforceable proof; it does not approve these choices or P35, final design or development.
+**Current focused round:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves the consolidation baseline as a planning aid. [[academy-identity-commercial-decision-packet-v0.1|Identity and commercial decision packet]] proposes identity/commercial flows. D-646 subsequently decides the D-604 calendar; D-647 holds affected redemption pending enforceable proof. Other proposals, P35, final design and development remain unapproved.
+
+**Latest Founder decisions:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646 India-calendar pre-start credit]] and [[academy-credit-redemption-capability-hold-decision-v1.0|D-647 affected redemption hold]]. Trusted removal evidence and D-605 enforcement remain open; neither decision approves P35, final design or development.

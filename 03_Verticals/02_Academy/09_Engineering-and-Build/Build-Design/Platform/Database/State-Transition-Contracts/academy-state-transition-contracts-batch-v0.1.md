@@ -6,6 +6,8 @@ status: draft
 
 # State transitions — 25 logical contracts
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-state-transition-contracts-approval-v1.0|D-630]] approves this batch at its stated working scope; physical schema, implementation and verification remain open.
 
 Following [[academy-domain-event-contracts-approval-v1.0|D-629]], these proposed transition contracts refine the [[academy-lifecycle-flows-batch-v0.1|D-568 lifecycle flows]], [[academy-transaction-invariant-contracts-batch-v0.1|transaction invariants]] and [[academy-domain-event-contracts-batch-v0.1|domain event contracts]]. They make source state, guarded transitions, separate dimensions and race handling explicit without inventing an approved database schema, exhaustive state machine, workflow policy or implemented system. Existing controlled requirements and later decisions prevail.

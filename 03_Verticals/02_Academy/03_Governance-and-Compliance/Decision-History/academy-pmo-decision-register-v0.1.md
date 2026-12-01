@@ -663,6 +663,8 @@ tags: [academy, pmo, decisions, living]
 | D-643 | Direction | Founder approved the 25 notice content contracts at working scope and directed the next batch. | [[academy-notice-content-contracts-approval-v1.0|Approval]] does not approve illustrative copy or live sending. |
 | D-644 | Direction | Founder approved proceeding with focused consolidation and a bounded handoff approach. | [[academy-consolidation-handoff-direction-v1.0|Direction]] is a planning target, not approval of the prior retrieval draft, detailed designs or development. |
 | D-645 | Working approval | Founder approved the consolidation baseline as a planning aid and directed the next focused batch. | [[academy-consolidation-baseline-approval-v1.0|Approval]] does not close its gaps or approve P35, detailed design, development or release. |
+| D-646 | Decision | Founder selected India-time calendar anniversary for the specified D-604 pre-start credit, including leap-day mapping. | [[academy-prestart-credit-india-calendar-decision-v1.0|Decision]]; timestamp evidence, precision, other cases and terms remain open. |
+| D-647 | Direction | Founder placed affected time-limited credit redemption on hold pending enforceable expiry-at-commit design. | [[academy-credit-redemption-capability-hold-decision-v1.0|Hold]] does not cancel rights, approve reservation or waive D-605; independent proof and review remain required. |
 
 ## Changelog
 

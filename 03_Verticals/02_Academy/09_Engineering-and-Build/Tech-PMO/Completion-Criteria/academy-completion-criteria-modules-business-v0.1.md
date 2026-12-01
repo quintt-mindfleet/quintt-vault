@@ -17,7 +17,7 @@ status: draft
 
 ## Current limits / remaining decisions
 
-[[academy-prestart-sponsored-credit-decision-v1.0|D-604]] fixes qualifying paid sponsored pre-start FDE/FQP credit at one year after formal removal, not an undetermined duration; its exact calendar/leap-day calculation remains open. D-605's expiry-at-commit mechanism, credit valuation, human capacity, provider terms, privacy/retention and specific interfaces remain open; statutory duties and independent human assessment remain.
+[[academy-prestart-sponsored-credit-decision-v1.0|D-604]] fixes qualifying paid sponsored pre-start FDE/FQP credit at one year after formal removal, not an undetermined duration; [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] specifies the India-calendar anniversary and leap-day mapping; trustworthy removal time, precision and evidence remain open. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption pending an enforceable D-605 mechanism. Credit valuation, human capacity, provider terms, privacy/retention and specific interfaces remain open; statutory duties and independent human assessment remain.
 
 ## Counting rule
 

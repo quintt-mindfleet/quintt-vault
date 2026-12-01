@@ -6,6 +6,8 @@ status: draft
 
 # API interactions — 25 request and response contracts
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-api-interaction-contracts-approval-v1.0|D-626]] approves this batch at its stated working scope; protocol, implementation and verification remain open.
 
 Following [[academy-operational-evidence-signals-approval-v1.0|D-625]], these proposed logical interactions refine the [[academy-build-api-operation-envelope-matrix-v0.1|API operation envelope]], [[academy-integration-api-contracts-v0.1|cross-module API boundary]] and the existing domain contracts. They specify consumer-visible facts and owner responsibilities, not endpoint routes, HTTP codes, an OpenAPI schema, selected framework, new permission, product tests or development authorisation. Under D-606 the API is initially inside Platform `apps/api`; later extraction needs a deliberate decision. Controlled decisions and independent domain checks prevail.

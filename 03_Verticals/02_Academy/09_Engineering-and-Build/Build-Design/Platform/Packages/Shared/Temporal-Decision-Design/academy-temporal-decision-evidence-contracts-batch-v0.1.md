@@ -6,7 +6,7 @@ status: draft
 
 # Temporal decisions and evidence — 25 scoped contracts
 
-**Working approval:** [[academy-temporal-decision-evidence-contracts-approval-v1.0|D-641]] approves this batch at its stated working scope; actual commit proof, recovery and D-604 calendar calculation remain open.
+**Working approval:** [[academy-temporal-decision-evidence-contracts-approval-v1.0|D-641]] approves this batch at its stated working scope; actual commit proof and recovery remain open; [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] later decides the D-604 calendar, and [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption.
 
 Following [[academy-database-concurrency-schedules-approval-v1.0|D-640]], these contracts refine [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-database-concurrency-schedules-batch-v0.1|C31 concurrency schedules]]. Each distinguishes the event whose time matters from observations, specifies a proposed decision rule, an unexecuted boundary example and unresolved gates. They are working design, not a change to controlled policy, selected clock or database, executed test, financial terms, reservation approval or development authority.
 
@@ -144,9 +144,9 @@ Examples use synthetic clocks and data and are **unexecuted**. After separately 
 **Source:** [[academy-programme-calendar-boundary-decision-v1.0|Controlling or working evidence]].
 
 - **Facts and temporal anchor:** An approved programme starts on 29 February at a specific Asia/Kolkata local time and the following year is not leap.
-- **Decision / proposed handling:** Map 29 February to 28 February of the following year at the same local time, then convert to the chosen technical instant. This is a programme-year rule, not automatically the D-604 pre-start credit rule.
+- **Decision / proposed handling:** Map 29 February to 28 February of the following year at the same local time, then convert to the chosen technical instant. D-646 separately adopts this convention for the specified D-604 pre-start credit.
 - **Synthetic boundary example — unexecuted:** 29 February 2024 10:00 Asia/Kolkata → 28 February 2025 10:00 Asia/Kolkata; at that instant original programme access has expired.
-- **Remaining gate:** Time library/version, precision and separately decided D-604 credit calculation.
+- **Remaining gate:** Time library/version, precision and trustworthy time evidence.
 
 ## T32-15 — Access expiry and extension
 
@@ -234,9 +234,9 @@ Examples use synthetic clocks and data and are **unexecuted**. After separately 
 **Source:** [[academy-prestart-sponsored-credit-decision-v1.0|Controlling or working evidence]].
 
 - **Facts and temporal anchor:** Paid sponsored FDE bundle or paid sponsored FQP is formally removed before its own start with no paid unit complete; FQP carries original pathway.
-- **Decision / proposed handling:** Full same-programme credit expires one year after formal removal; do not invent a start or calculate a precise deadline by silently applying D-603. Direct/complimentary cases and paid-unit completion are not automatically covered.
-- **Synthetic boundary example — unexecuted:** Qualifying removal on 29 February requires the approved D-604-specific calendar/leap-day calculation before a precise expiry can be asserted.
-- **Remaining gate:** Founder/legal review of precise calendar/leap-day calculation, time precision, offer, pricing and correction.
+- **Decision / proposed handling:** Full same-programme credit expires one India-calendar year after formal removal under D-646; do not invent a start or silently extend D-603. Direct/complimentary cases and paid-unit completion are not automatically covered.
+- **Synthetic boundary example — unexecuted:** Qualifying removal on 29 February 2028 at 10:00 India time expires on 28 February 2029 at 10:00 India time, subject to trustworthy removal evidence.
+- **Remaining gate:** Authoritative removal time, time precision, offer, pricing, legal review and correction.
 
 ## T32-25 — Secondary-address inactivity and renewal
 
@@ -249,4 +249,4 @@ Examples use synthetic clocks and data and are **unexecuted**. After separately 
 
 ## Scope and decision boundary
 
-The 25 contracts clarify selected temporal decisions, not an exhaustive time inventory, implemented clock, provider, schema, reservation rule, accounting procedure or completion percentage. D-604's exact credit calendar calculation is still open; the D-605 actual-commit proof and acceptable recovery of unknowns are unresolved. India is the target for learner-data storage and AI processing with a narrow fictional-project exception. The 34 provisional Tech PMO items remain in progress. Completed Tech PMO and explicit Founder approval precede development in a separate chat; frontend/onboarding and release remain separate decisions.
+The 25 contracts clarify selected temporal decisions, not an exhaustive time inventory, implemented clock, provider, schema, reservation rule, accounting procedure or completion percentage. D-646 decides the D-604 calendar convention; D-647 holds affected redemption while D-605 actual-commit proof and acceptable recovery of unknowns remain unresolved. India is the target for learner-data storage and AI processing with a narrow fictional-project exception. The 34 provisional Tech PMO items remain in progress. Completed Tech PMO and explicit Founder approval precede development in a separate chat; frontend/onboarding and release remain separate decisions.
