@@ -144,6 +144,22 @@ These are palettes for discussion, not approved tokens. One accent can carry pri
 
 Solid-pair WCAG luminance spot checks: light action text against its page / white text against its action fill, respectively, are Night Signal **5.50:1 / 5.94:1**, Rose & Grove **8.49:1 / 9.44:1**, Prismatic Current **6.68:1 / 7.30:1**. Dark action against its page / dark-page-coloured text on action fill are Night Signal **7.72:1 / 7.72:1**, Rose & Grove **9.33:1 / 9.33:1**, Prismatic Current **8.54:1 / 8.54:1**. The supporting accent text against its page also exceeds 4.5:1 in each study; rounded numbers are descriptive. This is not a conformance audit: rendered controls, adjacent backgrounds, focus, illustrations and status treatments all require further checking.
 
+### Founder-supplied three-colour studies
+
+The Founder requested that the accent be the brightest, most attention-grabbing colour and supplied three exact combinations. These straight-on studies use the same composition for a like-for-like colour comparison. The focal stroke and small swatch are illustrations, not a logo or approved control. White/cream, deep base and vivid accent are used as supplied; black is added only for the outer presentation frame and text on the illustrative accent swatch.
+
+| Study | Light base | Dark base | Pop accent |
+|---|---|---|---|
+| [[colour-founder-whitewash-olive-pink.png|Whitewash / Olive / Pink]] | `#EBE7E2` | `#313607` | `#D9399C` |
+| [[colour-founder-plum-rice-matcha.png|Plum / Rice / Matcha]] | `#F7E9D7` | `#3D1219` | `#95CA41` |
+| [[colour-founder-green-cream-vermilion.png|Green / Cream / Vermilion]] | `#F6E4CD` | `#243518` | `#EB4418` |
+
+**Interpretation:** make the accent the most vivid, chromatic focal colour and keep other colourful elements restrained. Literally highest luminance across an entire light appearance cannot be achieved with these exact values: each white/cream base is lighter than its accent. A different interpretation of “brightest” or different base values would need Founder discussion; do not silently change the supplied hex values.
+
+**Contrast and semantics:** a WCAG sRGB solid-pair calculation gives accent against light base **3.40:1**, **1.63:1** and **3.15:1**, respectively; none meets the 4.5:1 normal-text target. Accent against dark base is **3.02:1**, **8.32:1** and **3.36:1**, respectively. Black text on the three accent fills is **5.02:1**, **10.80:1** and **5.37:1**. These rounded figures cover only the named pairs, not every component or accessibility requirement. Use the dark base for readable text on light surfaces, or independently verify another appropriate treatment; never assume the accent itself is suitable for small text against the light base. If a rendered control uses an accent fill, test its actual label, outline, surrounding surfaces, focus and states. Green and vermilion also risk confusion with success and error: functional states remain distinct in role and require labels and other non-colour cues. Neither the images nor these spot checks constitute accessibility conformance.
+
+All three are Founder-proposed explorations, not a selected palette. Palette choice precedes any regeneration of the approved QUINT concept; typography, screen design and production assets remain separate decisions.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -159,3 +175,4 @@ Solid-pair WCAG luminance spot checks: light action text against its page / whit
 | Colour-pattern exploration | Applied the Founder’s accent principles to three light/dark palette candidates with status colours, use guidance and contrast spot checks. | Recommendations only; no colour, accessibility standard, existing-system amendment, screen or implementation approved. Typography remains a separate discussion. |
 | Visual colour studies | Added three comparable straight-on light/dark visual studies at the Founder’s request, using the existing QUINT concept as an illustrative reference. | Review aids only; no palette, screen, typography, slogan or new QUINT asset approved. |
 | Multi-colour accent direction | Recorded the Founder’s clarification, example colour relationships and palette-first sequence; added three comparable multi-colour studies. | Discussion candidates only. Moon-white hex needs confirmation; no palette chosen or logo regenerated. |
+| Founder-supplied colour studies | Added side-by-side appearance studies for three exact Founder-supplied palettes and recorded accent-contrast and functional-colour considerations. | Candidates only; no palette, screen, typography or regenerated QUINT asset approved. |
