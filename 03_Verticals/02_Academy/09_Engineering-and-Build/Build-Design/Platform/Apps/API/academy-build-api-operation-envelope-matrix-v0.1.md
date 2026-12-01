@@ -28,3 +28,5 @@ Outcome vocabulary follows [[academy-developer-design-shared-conventions-v1.1|ap
 | `credit.remove` / `credit.apply` | authorised allocation/removal or credit references | Entitlements computes approved bands and prevents duplicate consumption | Missing original expiry, valuation, transaction race remain open; no guessed use. |
 
 Exact transport, endpoint names, status codes, pagination, representation and provider signatures remain design decisions. Candidate tests: spoofed claims, duplicate key with changed payload, inaccessible prior result, cross-org reads, remote effect timeout and unsafe error. None executed.
+
+**Further working detail:** [[academy-api-interaction-contracts-batch-v0.1|25 API interaction contracts]] draft consumer requests, authorised responses, current guards and uncertainty handling; no protocol, endpoints or product tests are selected.

@@ -6,6 +6,8 @@ status: draft
 
 # Operational evidence — 25 candidate signal contracts
 
+**Working approval:** [[academy-operational-evidence-signals-approval-v1.0|D-625]] approves this batch at its stated working scope; instrumentation, operational choices and verification remain open.
+
 Following [[academy-data-change-migration-approval-v1.0|D-624]], these contracts refine the Founder-approved [[academy-observability-telemetry-requirements-v1.1|D-467 telemetry requirements]], [[academy-observability-alert-catalog-v1.1|alert catalogue]] and [[academy-operational-recovery-case-batch-v0.1|recovery cases]]. Where an existing ID is cited its controlled meaning prevails; other signals are candidate extensions, not already-approved live alerts. This document selects no monitoring platform, alert, threshold, schedule, personnel or infrastructure. The checks are **unexecuted**; the logical responders are not appointments.
 
 ## Common evidence envelope

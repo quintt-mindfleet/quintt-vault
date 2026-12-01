@@ -17,4 +17,4 @@ status: draft
 
 **Handoff boundary:** Link a later actual requirement to its source, owner, decision, environment and verification evidence. Complete build design before detailed infrastructure selection. No cloud account/resource, data use, repository, configuration or test is authorised or claimed here. Existing legal duties and independent human assessment remain.
 
-**Further working detail:** [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] draft source-specific measures, unknown handling and response boundaries; they select no platform, alert, staff or threshold.
+**Further working detail:** [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] are approved at working scope (D-625) and specify source-specific measures, unknown handling and response boundaries; they select no platform, alert, staff or threshold.
