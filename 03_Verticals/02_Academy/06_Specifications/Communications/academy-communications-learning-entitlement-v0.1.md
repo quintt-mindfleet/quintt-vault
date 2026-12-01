@@ -16,7 +16,7 @@ tags: [academy, communications, functional-specification, draft]
 
 > **Draft functional requirements for Founder review.** Source requirements prevail. Message IDs, wording, timing beyond explicitly approved rules, channel/provider and delivery mechanisms are proposals—not authorised live communications. Checks are unexecuted; no real person or system was contacted.
 
-**Sources:** [[academy-learning-content-eligibility-lifecycle-v1.0]]; [[academy-experience-learner-home-v1.0]]; [[academy-experience-lesson-delivery-v1.0]].
+**Sources:** [[academy-learning-content-eligibility-lifecycle-v1.0]]; [[academy-experience-learner-home-v1.1|academy-experience-learner-home-v1.0 (current file; historical reference v1.0)]]; [[academy-experience-lesson-delivery-v1.0]].
 
 | ID / trigger | Intended recipient and factual content | Boundary / open detail |
 |---|---|---|

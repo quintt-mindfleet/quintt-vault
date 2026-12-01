@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-user-experience-and-journeys-v0.3]]", "[[academy-product-scope-and-first-release-boundary-v0.4]]", "[[academy-experience-identity-onboarding-v1.0]]", "[[academy-experience-catalogue-purchase-v1.0]]", "[[academy-experience-learner-home-v1.0]]", "[[academy-experience-lesson-delivery-v1.0]]", "[[academy-experience-tutor-memory-v1.0]]", "[[academy-experience-organisation-verification-v1.0]]", "[[academy-experience-organisation-seats-invitations-v1.0]]", "[[academy-experience-sponsored-learner-reporting-v1.0]]", "[[academy-experience-assessment-certification-v1.0]]", "[[academy-experience-faculty-qualification-work-v1.0]]", "[[academy-experience-support-notices-continuity-v1.0]]"]
+related: ["[[academy-user-experience-and-journeys-v0.3]]", "[[academy-product-scope-and-first-release-boundary-v0.4]]", "[[academy-experience-identity-onboarding-v1.0]]", "[[academy-experience-catalogue-purchase-v1.0]]", "[[academy-experience-learner-home-v1.1|academy-experience-learner-home-v1.0 (current file; historical reference v1.0)]]", "[[academy-experience-lesson-delivery-v1.0]]", "[[academy-experience-tutor-memory-v1.0]]", "[[academy-experience-organisation-verification-v1.0]]", "[[academy-experience-organisation-seats-invitations-v1.0]]", "[[academy-experience-sponsored-learner-reporting-v1.0]]", "[[academy-experience-assessment-certification-v1.0]]", "[[academy-experience-faculty-qualification-work-v1.0]]", "[[academy-experience-support-notices-continuity-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/02_Product-and-Experience/Interaction-Specifications/academy-experience-interaction-batch-v1.0.md"
 tags: [academy, product-experience, interaction-specification, locked]
 ---
@@ -25,7 +25,7 @@ These 12 approved files translate the approved [[academy-user-experience-and-jou
 |---|---|
 | [[academy-experience-identity-onboarding-v1.0|Identity, verification and onboarding]] | Direct and sponsored users establish the correct account and context |
 | [[academy-experience-catalogue-purchase-v1.0|Catalogue, purchase and payment]] | Explore eligible offerings and understand payment |
-| [[academy-experience-learner-home-v1.0|Learner home, progress and expiry]] | Learner sees truthful progress and available next steps |
+| [[academy-experience-learner-home-v1.1|Learner home, progress and expiry (current file; historical reference v1.0)]] | Learner sees truthful progress and available next steps |
 | [[academy-experience-lesson-delivery-v1.0|Lesson, audio and programme access]] | Learner reads, listens and understands gated access |
 | [[academy-experience-tutor-memory-v1.0|Tutor interaction and learner memory]] | Entitled learner uses disclosed AI and controls memory |
 | [[academy-experience-organisation-verification-v1.0|Organisation registration and verification]] | Organisation representative sees verification state |

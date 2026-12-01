@@ -9,7 +9,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, pmopod]
-related: ["[[academy-operating-architecture-v1.1]]", "[[academy-product-scope-and-first-release-boundary-v0.6]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]", "[[academy-l2-governed-learner-journey-v1.0]]", "[[academy-l2-ag-completion-and-fde-study-gates-v1.0]]"]
+related: ["[[academy-operating-architecture-v1.1]]", "[[academy-product-scope-and-first-release-boundary-v0.8|academy-product-scope-and-first-release-boundary-v0.6 (current file; historical reference v0.6)]]", "[[academy-organisation-programme-entitlement-detailed-specification-v1.3]]", "[[academy-l2-governed-learner-journey-v1.0]]", "[[academy-l2-ag-completion-and-fde-study-gates-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/03_Components/SYS-04_Programme-and-Entitlements/academy-l2-paid-programme-start-validity-and-expiry-v1.2.md"
 tags: [academy, architecture, level-2, component, locked]
 ---
@@ -25,7 +25,7 @@ tags: [academy, architecture, level-2, component, locked]
 
 ## Source and identified Level 2 handoff
 
-[[academy-operating-architecture-v1.1|Operating Foundation]] §§3–4 distinguishes programme access periods. [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 clock amendment]] supersedes the old D-022 start trigger at stated scope; [[academy-product-scope-and-first-release-boundary-v0.6|current product scope]] and relevant governing source rules apply. No clock implementation is selected.
+[[academy-operating-architecture-v1.1|Operating Foundation]] §§3–4 distinguishes programme access periods. [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 clock amendment]] supersedes the old D-022 start trigger at stated scope; [[academy-product-scope-and-first-release-boundary-v0.8|current product scope (current file; historical reference v0.6)]] and relevant governing source rules apply. No clock implementation is selected.
 
 ## Logical transitions
 

@@ -3,7 +3,7 @@ title: "Quintuple Academy — User Experience and Journeys"
 type: vertical-kb
 status: locked
 version: v0.5
-supersedes: "[[academy-user-experience-and-journeys-v0.4]]"
+supersedes: "https://github.com/quintt-mindfleet/quintt-vault/blob/60b60c9f323a93808ff62d018aeaf03b4fc5a596/03_Verticals/02_Academy/02_Product-and-Experience/academy-user-experience-and-journeys-v0.4.md"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -11,7 +11,7 @@ agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, ethicspod, pmopod]
 related:
   - "[[academy-product-definition-and-vision-v0.2]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.5]]"
+  - "[[academy-product-scope-and-first-release-boundary-v0.8|academy-product-scope-and-first-release-boundary-v0.5 (current file; historical reference v0.5)]]"
   - "[[academy-learning-experience-architecture-v1.2]]"
   - "[[academy-authorization-architecture-v1.2]]"
   - "[[academy-assessment-and-certification-architecture-v1.2]]"
@@ -28,7 +28,7 @@ tags: [academy, user-experience, journeys, onboarding, approved]
 > **D-541 controlled clock update.** Direct learner AG validity begins at AG purchase, including the AG component of a direct AG + FDE bundle. For sponsored prepaid learners, AG begins when that learner accepts the invitation, not at the organisation’s earlier bulk purchase. FDE in an AG + FDE learner bundle, direct or sponsored, begins when the learner starts FDE. Each remains one year; free preview does not start a clock. Apply payment verification, acceptance, access authority and FDE prerequisites independently. The seven-day invitation period begins when Academy issues/queues the invitation, not at confirmed delivery. Earlier clock statements in predecessor documents are historical. Details and separate gates: [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 clock amendment]].
 
 
-> **Founder-approved and locked.** This document consolidates experience directions; it is not a screen design, completed specification, implementation, legal opinion or release approval. The [[academy-product-scope-and-first-release-boundary-v0.5|approved scope]] and locked architecture and programme authorities remain in force. Open matters are not decided by examples in this document.
+> **Founder-approved and locked.** This document consolidates experience directions; it is not a screen design, completed specification, implementation, legal opinion or release approval. The [[academy-product-scope-and-first-release-boundary-v0.8|approved scope (current file; historical reference v0.5)]] and locked architecture and programme authorities remain in force. Open matters are not decided by examples in this document.
 
 ## 1. Experience principles and boundaries
 
@@ -108,7 +108,7 @@ Users can submit support requests in Academy and see their request status, with 
 
 A faculty candidate sees distinct stages: application, eligibility review, applicable prerequisites, FQP progress and qualification. Quintuple reviews candidates and any claimed discount before self-funded payment. AG FQP study requires completion of the full AG programme including formal requirements; provisional acceptance may permit bundle purchase beforehand. Approved AG FQP sources require verified full completion before study; certificate issuance may follow verification. Verification arrangements remain open. Experienced technical FDE FQP applicants may enter through the application and fictional practical pre-check without completing FDE.
 
-An authorised organisation representative can nominate experienced staff and see allowance and high-level nomination/pathway status within approved privacy boundaries. Complimentary access follows Quintuple acceptance for the relevant pathway. Nomination, access, qualification and subsequent assignment are separate; an organisation cannot appoint a Quintuple assessor. The approved allowance and thresholds are in [[academy-product-scope-and-first-release-boundary-v0.5|the scope]].
+An authorised organisation representative can nominate experienced staff and see allowance and high-level nomination/pathway status within approved privacy boundaries. Complimentary access follows Quintuple acceptance for the relevant pathway. Nomination, access, qualification and subsequent assignment are separate; an organisation cannot appoint a Quintuple assessor. The approved allowance and thresholds are in [[academy-product-scope-and-first-release-boundary-v0.8|the scope (current file; historical reference v0.5)]].
 
 ### 6.3 Assigned faculty and assessors
 
@@ -138,5 +138,5 @@ See [[academy-pmo-master-index-v0.1|PMO master index]] for decisions and status.
 | v0.2 | 2026-11-23 | Incorporated Founder-approved AG completion before FDE study beyond the free preview; prior version preserved, verification implementation remains open. |
 | v0.3 | 2026-11-23 | Incorporated Founder-approved historical-status corrections for existing seat-credit and AG FQP decisions; substantive rules and open implementation preserved. |
 | v0.4 | 2026-11-23 | D-541 controlled programme/invitation clock clarification at stated scope; predecessor preserved. Access, review, test and release gates remain separate. |
-
 | v0.5 | 2026-11-23 | Add controlled D-556 pre-product experience direction; preserve existing journeys, safeguards and unresolved detailed design. |
+| Consolidation | Founder direction | Kept this current file; removed redundant revision files and repaired Academy links. Approved wording and scope are unchanged. Historical exact text: [v0.4 historical snapshot](https://github.com/quintt-mindfleet/quintt-vault/blob/60b60c9f323a93808ff62d018aeaf03b4fc5a596/03_Verticals/02_Academy/02_Product-and-Experience/academy-user-experience-and-journeys-v0.4.md). Prior source references retain their cited version in link labels; this file may include later amendments. |

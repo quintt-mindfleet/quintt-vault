@@ -9,7 +9,7 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, cfopod, legalpod, ethicspod, pmopod]
-related: ["[[academy-authorization-architecture-v1.2]]", "[[academy-product-scope-and-first-release-boundary-v0.5]]", "[[academy-sys-03-learner-organisation-architecture-v1.0]]", "[[academy-sys-04-programme-entitlements-architecture-v1.0]]", "[[academy-identity-account-access-detailed-specification-v1.7]]", "[[academy-pmo-master-index-v0.1]]"]
+related: ["[[academy-authorization-architecture-v1.2]]", "[[academy-product-scope-and-first-release-boundary-v0.8|academy-product-scope-and-first-release-boundary-v0.5 (current file; historical reference v0.5)]]", "[[academy-sys-03-learner-organisation-architecture-v1.0]]", "[[academy-sys-04-programme-entitlements-architecture-v1.0]]", "[[academy-identity-account-access-detailed-specification-v1.7]]", "[[academy-pmo-master-index-v0.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-organisation-programme-entitlement-detailed-specification-v1.9.md"
 tags: [academy, specification, organisation, entitlements, programme, traceability, locked]
 ---
@@ -19,7 +19,7 @@ tags: [academy, specification, organisation, entitlements, programme, traceabili
 > **D-541 controlled clock update.** Direct learner AG validity begins at AG purchase, including the AG component of a direct AG + FDE bundle. For sponsored prepaid learners, AG begins when that learner accepts the invitation, not at the organisation’s earlier bulk purchase. FDE in an AG + FDE learner bundle, direct or sponsored, begins when the learner starts FDE. Each remains one year; free preview does not start a clock. Apply payment verification, acceptance, access authority and FDE prerequisites independently. The seven-day invitation period begins when Academy issues/queues the invitation, not at confirmed delivery. Earlier clock statements in predecessor documents are historical. Details and separate gates: [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 clock amendment]].
 
 
-> **Founder-approved initial detailed specification, not build-ready.** Covers SYS-03/CMP-04–05 and SYS-04/CMP-06–08, including their boundaries with payments, content and formal assessment. It builds on the [[academy-identity-account-access-detailed-specification-v1.7|approved initial identity specification]] without changing it. Source authorities, including [[academy-authorization-architecture-v1.2|Authorization]] §§2, 4–5 and [[academy-product-scope-and-first-release-boundary-v0.5|Product Scope]], prevail if this synthesis conflicts. Trace is for the selected decisions listed, not an exhaustive audit. Acceptance checks are candidates, not executed evidence.
+> **Founder-approved initial detailed specification, not build-ready.** Covers SYS-03/CMP-04–05 and SYS-04/CMP-06–08, including their boundaries with payments, content and formal assessment. It builds on the [[academy-identity-account-access-detailed-specification-v1.7|approved initial identity specification]] without changing it. Source authorities, including [[academy-authorization-architecture-v1.2|Authorization]] §§2, 4–5 and [[academy-product-scope-and-first-release-boundary-v0.8|Product Scope (current file; historical reference v0.5)]], prevail if this synthesis conflicts. Trace is for the selected decisions listed, not an exhaustive audit. Acceptance checks are candidates, not executed evidence.
 
 ## 1. Key distinctions
 

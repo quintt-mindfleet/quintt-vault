@@ -3,7 +3,7 @@ title: "Quintuple Academy — Product Scope, First-Release Boundary and Glossary
 type: vertical-kb
 status: locked
 version: v0.8
-supersedes: "[[academy-product-scope-and-first-release-boundary-v0.7]]"
+supersedes: "https://github.com/quintt-mindfleet/quintt-vault/blob/60b60c9f323a93808ff62d018aeaf03b4fc5a596/03_Verticals/02_Academy/01_Vision-and-Scope/academy-product-scope-and-first-release-boundary-v0.7.md"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -215,24 +215,7 @@ The next authoring layers are product and experience, governance, architecture a
 | v0.3 | 2026-11-23 | Incorporated Founder-approved AG completion before FDE study beyond the free preview; prior version preserved, verification implementation remains open. |
 | v0.4 | 2026-11-23 | Incorporated Founder-approved historical-status corrections for existing seat-credit and AG FQP decisions; substantive rules and open implementation preserved. |
 | v0.5 | 2026-11-23 | D-541 controlled programme/invitation clock clarification at stated scope; predecessor preserved. Access, review, test and release gates remain separate. |
-
-
-## Controlled amendment record
-
-| Version | Date | Change |
-|---|---|---|
 | v0.6 | 2026-11-23 | Apply D-546 deliberate FDE start clarification; preserve predecessor and independent design and review gates. |
-
-
-## Controlled amendment record
-
-| Version | Date | Change |
-|---|---|---|
 | v0.7 | 2026-11-23 | Apply D-547 elapsed invitation duration at stated scope; preserve predecessor and independent review gates. |
-
-
-## Controlled amendment record
-
-| Version | Date | Change |
-|---|---|---|
 | v0.8 | 2026-11-23 | Apply Founder D-549 rules and D-550 review-timing scope; preserve predecessor, unresolved details and applicable safeguards. |
+| Consolidation | Founder direction | Kept this current file; removed redundant revision files and repaired Academy links. Approved wording and scope are unchanged. Historical exact text: [v0.5 historical snapshot](https://github.com/quintt-mindfleet/quintt-vault/blob/60b60c9f323a93808ff62d018aeaf03b4fc5a596/03_Verticals/02_Academy/01_Vision-and-Scope/academy-product-scope-and-first-release-boundary-v0.5.md), [v0.6 historical snapshot](https://github.com/quintt-mindfleet/quintt-vault/blob/60b60c9f323a93808ff62d018aeaf03b4fc5a596/03_Verticals/02_Academy/01_Vision-and-Scope/academy-product-scope-and-first-release-boundary-v0.6.md), [v0.7 historical snapshot](https://github.com/quintt-mindfleet/quintt-vault/blob/60b60c9f323a93808ff62d018aeaf03b4fc5a596/03_Verticals/02_Academy/01_Vision-and-Scope/academy-product-scope-and-first-release-boundary-v0.7.md). Prior source references retain their cited version in link labels; this file may include later amendments. |

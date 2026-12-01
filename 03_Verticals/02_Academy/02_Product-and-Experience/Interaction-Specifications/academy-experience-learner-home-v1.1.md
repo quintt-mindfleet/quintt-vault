@@ -3,12 +3,12 @@ title: "Academy — Learner home, progress and expiry"
 type: vertical-kb
 status: locked
 version: v1.1
-supersedes: "[[academy-experience-learner-home-v1.0]]"
+supersedes: "https://github.com/quintt-mindfleet/quintt-vault/blob/60b60c9f323a93808ff62d018aeaf03b4fc5a596/03_Verticals/02_Academy/02_Product-and-Experience/Interaction-Specifications/academy-experience-learner-home-v1.0.md"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-experience-interaction-batch-v1.0]]", "[[academy-user-experience-and-journeys-v0.4]]", "[[academy-component-spec-enrolment-eligibility-v1.0]]"]
+related: ["[[academy-experience-interaction-batch-v1.0]]", "[[academy-user-experience-and-journeys-v0.5|academy-user-experience-and-journeys-v0.4 (current file; historical reference v0.4)]]", "[[academy-component-spec-enrolment-eligibility-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/02_Product-and-Experience/Interaction-Specifications/academy-experience-learner-home-v1.1.md"
 tags: [academy, product-experience, interaction-specification, locked]
 ---
@@ -20,7 +20,7 @@ tags: [academy, product-experience, interaction-specification, locked]
 
 > **Founder-approved interaction requirements at stated scope (D-468).** Source documents prevail. These are not approved UI, visual designs, exact fields, technical stack, implemented screens, tests or permission to build. Outstanding decisions are not silently selected.
 
-**Users:** direct or sponsored learner in the active authorised account. **Sources:** [[academy-user-experience-and-journeys-v0.4]] §3–4; [[academy-component-spec-enrolment-eligibility-v1.0]].
+**Users:** direct or sponsored learner in the active authorised account. **Sources:** [[academy-user-experience-and-journeys-v0.5|academy-user-experience-and-journeys-v0.4 (current file; historical reference v0.4)]] §3–4; [[academy-component-spec-enrolment-eligibility-v1.0]].
 
 | State | What is shown / action | Boundary / exception |
 |---|---|---|
@@ -40,3 +40,4 @@ tags: [academy, product-experience, interaction-specification, locked]
 | v0.1 | 2026-11-23 | Drafted bounded interaction states and unexecuted acceptance examples. |
 | v1.0 | 2026-11-23 | Founder approved this selected interaction authoring at stated scope (D-468); open choices and checks remain. |
 | v1.1 | 2026-11-23 | D-541 controlled programme/invitation clock clarification at stated scope; predecessor preserved. Access, review, test and release gates remain separate. |
+| Consolidation | Founder direction | Kept this current file; removed redundant revision files and repaired Academy links. Approved wording and scope are unchanged. Historical exact text: [v1.0 historical snapshot](https://github.com/quintt-mindfleet/quintt-vault/blob/60b60c9f323a93808ff62d018aeaf03b4fc5a596/03_Verticals/02_Academy/02_Product-and-Experience/Interaction-Specifications/academy-experience-learner-home-v1.0.md). Prior source references retain their cited version in link labels; this file may include later amendments. |
