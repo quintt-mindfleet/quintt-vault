@@ -97,4 +97,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Concurrency verification:** [[academy-database-concurrency-schedules-batch-v0.1|25 synthetic schedules]], approved at working scope (D-640), specify barriers, expected invariants and evidence; none executed. Expiry-at-commit evidence and physical design remain open.
 
-**Temporal decisions:** [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 proposed contracts]] distinguish event anchors, strict boundaries and candidate commit-proof intervals; viable implementation and recovery remain open.
+**Temporal decisions:** [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 proposed contracts]], approved at working scope (D-641), distinguish event anchors, strict boundaries and candidate commit-proof intervals; viable implementation and recovery remain open.
+
+**Assessment decision evidence:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 proposed contracts]] trace six AG dimensions, eight FDE capability areas and evidence handoffs; operational and verification gates remain open.

@@ -23,3 +23,5 @@ Following [[academy-clock-credit-design-reconciliation-approval-v1.0|D-607]], th
 Open: exact operational policies, reviewer capacity, legal/retention, provider, safe file execution, programme clause trace and test evidence. Frontend/onboarding remain in the separate Founder-led discussion; completed Tech PMO and explicit Founder approval precede development in a separate chat. Release is independently decided.
 
 **Further working detail:** [[academy-learning-assessment-operation-contracts-batch-v0.1|25 learning, human assessment and qualification operation contracts]], approved at working scope (D-619), propose exact requests, authority, evidence and unexecuted checks. They do not settle assessment policy, appoint reviewers or execute tests.
+
+**Further working detail:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] detail controlled AG and FDE criteria, evidence and handoffs without creating a numeric rubric or authorising live assessment.
