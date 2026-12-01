@@ -662,6 +662,7 @@ tags: [academy, pmo, decisions, living]
 | D-642 | Direction | Founder approved the 25 human assessment decision-evidence contracts at working scope and directed the next batch. | [[academy-human-assessment-decision-evidence-approval-v1.0|Approval]] does not amend standards or authorise live assessment. |
 | D-643 | Direction | Founder approved the 25 notice content contracts at working scope and directed the next batch. | [[academy-notice-content-contracts-approval-v1.0|Approval]] does not approve illustrative copy or live sending. |
 | D-644 | Direction | Founder approved proceeding with focused consolidation and a bounded handoff approach. | [[academy-consolidation-handoff-direction-v1.0|Direction]] is a planning target, not approval of the prior retrieval draft, detailed designs or development. |
+| D-645 | Working approval | Founder approved the consolidation baseline as a planning aid and directed the next focused batch. | [[academy-consolidation-baseline-approval-v1.0|Approval]] does not close its gaps or approve P35, detailed design, development or release. |
 
 ## Changelog
 

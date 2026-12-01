@@ -148,3 +148,5 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 **D-643:** [[academy-notice-content-contracts-approval-v1.0|Notice content contracts approved at working scope]]; [[academy-retrieval-projection-contracts-batch-v0.1|25 retrieval projection contracts]] drafted. No source admission, provider, product tests or development are authorised.
 
 **D-644:** [[academy-consolidation-handoff-direction-v1.0|Focused consolidation direction]]; [[academy-non-frontend-consolidation-handoff-baseline-v0.1|34-item handoff crosswalk and 25 gap groups]] drafted. Frontend/infrastructure discussions can begin when useful; detailed approval and the Founder development green flag remain separate.
+
+**Current focused round:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves the consolidation baseline as a planning aid. [[academy-identity-commercial-decision-packet-v0.1|Identity and commercial decision packet]] proposes flows, a D-604 calendar question and an explicit D-605 hold pending enforceable proof; it does not approve these choices or P35, final design or development.
