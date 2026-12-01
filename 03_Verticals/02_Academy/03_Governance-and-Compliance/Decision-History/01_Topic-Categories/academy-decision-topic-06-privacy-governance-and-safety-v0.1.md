@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 170; indexed master decisions D-001–612. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 171; indexed master decisions D-001–613. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -230,6 +230,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-609** — Founder directed completion of remaining non-frontend design in batches of 20–25 trace/design items, without…
 - **D-610** — Founder approved first 25 source-to-design trace units at working scope and directed the next batch.
 - **D-611** — Founder approved the second 25 source-to-design traces at working scope and directed the next batch.
+- **D-613** — Founder approved the 25 privacy and data lifecycle contracts at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

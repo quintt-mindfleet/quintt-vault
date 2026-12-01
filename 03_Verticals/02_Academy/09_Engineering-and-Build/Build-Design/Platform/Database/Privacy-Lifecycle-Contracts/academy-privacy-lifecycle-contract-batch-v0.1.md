@@ -6,6 +6,8 @@ status: draft
 
 # Privacy requests and lifecycle — 25 scoped design items
 
+**Working approval:** [[academy-privacy-lifecycle-contract-approval-v1.0|D-613]] approves this batch at its stated working scope; legal, operational and detailed-design decisions remain open.
+
 Following [[academy-communications-event-handoff-approval-v1.0|D-612]], this working batch turns the approved [[academy-privacy-rights-improvement-review-controlled-amendment-proposal-v1.0|IA-22, SG-19 and SG-20 direction]] and [[academy-data-lifecycle-batch-approval-v1.0|D-577 lifecycle drafts]] into 25 scoped operational contracts. Each names an owner, boundaries, failure handling and an **unexecuted** synthetic probe. They are design proposals, not new legal entitlements, automatic rights outcomes, approved data uses or an exhaustive data inventory. Existing controlled decisions and independently authorised access prevail. The 25 are not 25 new requirements or a project-completion percentage.
 
 ## Shared operating model — proposal

@@ -83,4 +83,6 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-611:** [[academy-source-design-trace-batch-02-approval-v1.0|Second trace batch approved at working scope]]; [[academy-communications-event-handoff-contracts-batch-v0.1|25 cross-module communications handoff contracts]] approved at working scope (D-612). No exhaustive audit, product tests or development are claimed.
 
-**D-612:** [[academy-communications-event-handoff-approval-v1.0|Communications handoffs approved at working scope]]; [[academy-privacy-lifecycle-contract-batch-v0.1|25 privacy and data lifecycle contracts]] drafted. Rights, lawful basis and retention require qualified review; no product tests or development are claimed.
+**D-612:** [[academy-communications-event-handoff-approval-v1.0|Communications handoffs approved at working scope]]; [[academy-privacy-lifecycle-contract-batch-v0.1|25 privacy and data lifecycle contracts]] approved at working scope (D-613). Rights, lawful basis and retention require qualified review; no product tests or development are claimed.
+
+**D-613:** [[academy-privacy-lifecycle-contract-approval-v1.0|Privacy and lifecycle contracts approved at working scope]]; [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] drafted. No operational staffing, product tests or development are claimed.
