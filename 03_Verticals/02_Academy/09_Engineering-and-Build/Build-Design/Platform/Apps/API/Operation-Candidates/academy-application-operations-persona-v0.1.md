@@ -17,4 +17,4 @@ status: draft
 
 **Design boundary:** This is a logical application operation catalogue, not approved endpoint paths, HTTP verbs, field types, database schema or an access grant. Actor, resource, purpose and current policy must be independently enforced. Exact protocol, errors, operation ownership, idempotency, retention and evidence are open. Examples are unexecuted; no development, real data access or release is authorised.
 
-**Further operation detail:** [[academy-persona-support-operation-contracts-batch-v0.1|25 persona, oversight and support operation contracts]] are proposed. They select no actor inventory or provider and do not execute tests or authorise development.
+**Further operation detail:** [[academy-persona-support-operation-contracts-batch-v0.1|25 persona, oversight and support operation contracts]] are approved at working scope (D-620). They select no actor inventory or provider and do not execute tests or authorise development.

@@ -55,4 +55,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Learning and human assessment operations:** [[academy-learning-assessment-operation-contracts-batch-v0.1|25 source-linked operations]], approved at working scope (D-619), detail content, progress, assessment, human review, qualification and credential issuance; assessment staffing and unexecuted verification remain open.
 
-**Persona, oversight and support operations:** [[academy-persona-support-operation-contracts-batch-v0.1|25 source-linked operations]] detail independent authority, denied-request review, pause/restart, memory and human handoffs. No actor inventory, provider or tests are approved.
+**Persona, oversight and support operations:** [[academy-persona-support-operation-contracts-batch-v0.1|25 source-linked operations]], approved at working scope (D-620), detail independent authority, denied-request review, pause/restart, memory and human handoffs. No actor inventory, provider or tests are approved.
+
+**Identity and recovery operations:** [[academy-identity-operation-contracts-batch-v0.1|25 Auth operations]] detail account separation, address proof, renewal, recovery, session and scoped authority. Provider and unexecuted verification remain open.

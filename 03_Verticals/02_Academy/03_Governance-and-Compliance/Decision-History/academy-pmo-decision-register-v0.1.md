@@ -637,6 +637,7 @@ tags: [academy, pmo, decisions, living]
 | D-617 | Direction | Founder approved the 25 full-scope retrieval source-family contracts at working scope and directed the next batch. | [[academy-retrieval-source-family-contract-approval-v1.0|Approval]] admits no sources and executes no tests. |
 | D-618 | Direction | Founder approved the 25 commercial lifecycle operation contracts at working scope and directed the next batch. | [[academy-commercial-operation-contract-approval-v1.0|Approval]] creates no offer and executes no tests. |
 | D-619 | Direction | Founder approved the 25 learning, assessment and qualification operation contracts at working scope and directed the next batch. | [[academy-learning-assessment-operation-contract-approval-v1.0|Approval]] adds no assessment rules and executes no tests. |
+| D-620 | Direction | Founder approved the 25 persona, oversight and support operation contracts at working scope and directed the next batch. | [[academy-persona-support-operation-contract-approval-v1.0|Approval]] selects no actor inventory, provider or tests. |
 
 ## Changelog
 
