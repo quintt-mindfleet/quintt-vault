@@ -77,4 +77,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **State transitions:** [[academy-state-transition-contracts-batch-v0.1|25 logical transition contracts]], approved at working scope (D-630), detail state dimensions, guards, evidence and race/unknown handling; physical implementation and checks remain open.
 
-**Record integrity:** [[academy-record-integrity-specifications-batch-v0.1|25 candidate record specifications]] define conditional facts, key semantics, protection and concurrent recovery; physical schema and checks remain open.
+**Record integrity:** [[academy-record-integrity-specifications-batch-v0.1|25 candidate record specifications]], approved at working scope (D-631), define conditional facts, key semantics, protection and concurrent recovery; physical schema and checks remain open.
+
+**Record access:** [[academy-record-access-enforcement-contracts-batch-v0.1|25 data-path enforcement contracts]] specify conditional reads/writes, current checks and independent boundaries. Earlier conflicting-email examples are clarified to preserve one-account-per-email; no new permission or executed test is implied.

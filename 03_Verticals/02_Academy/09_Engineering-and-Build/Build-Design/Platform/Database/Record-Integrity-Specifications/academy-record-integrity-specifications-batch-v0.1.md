@@ -6,6 +6,8 @@ status: draft
 
 # Record integrity — 25 candidate specifications
 
+**Working approval:** [[academy-record-integrity-specifications-approval-v1.0|D-631]] approves this batch at its stated working scope; physical schema, implementation and verification remain open.
+
 Following [[academy-state-transition-contracts-approval-v1.0|D-630]], these specifications refine the [[academy-physical-design-proposal-batch-v0.1|eight working physical design proposals]], [[academy-state-transition-contracts-batch-v0.1|25 logical transition contracts]] and [[academy-domain-event-contracts-batch-v0.1|event contracts]]. Each identifies candidate fields, key/integrity semantics, ownership, concurrent failure boundaries and an **unexecuted** probe. They are not approved DDL, a selected engine/version, actual tables, complete entity coverage or authority to develop. Logical groupings may map to one, multiple or no physical tables after detailed design; existing controlled requirements and later decisions prevail.
 
 ## Field notation and enforcement discipline
@@ -19,7 +21,7 @@ Candidate keys and uniqueness statements describe needed semantics, not approved
 **Source:** [[academy-physical-proposal-identity-v0.1|Controlled or working design]]. **Logical owner:** Auth.
 
 - **Candidate facts:** `account_ref` R; `category` R; `lifecycle_state` R; `organisation_ref` C for applicable sponsored context; `revision` R. Actor/session references remain distinct.
-- **Key and integrity proposal:** Candidate key: opaque account reference. Each account is its own B2C or B2B context; a shared email is not a key to merge histories.
+- **Key and integrity proposal:** Candidate key: opaque account reference. Each account is its own B2C or B2B context; an associated email cannot belong to multiple accounts, and an identity or address claim cannot merge histories.
 - **Business / boundary invariant:** Organisation link must resolve under Organisations ownership and current relationship; account revision supports guarded updates, not cross-record authorisation.
 - **Access and minimisation:** Auth writes; permitted users and services read only their independently authorised account scope. Avoid addresses, tokens or chat content in the core record.
 - **Concurrency / correction:** A shared subject or address must not merge personal and sponsored progress; stale context must not override a revoked relationship.

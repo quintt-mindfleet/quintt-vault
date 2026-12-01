@@ -86,4 +86,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-629:** [[academy-state-transition-contracts-batch-v0.1|25 state transition contracts]] approved at working scope (D-630). These are not implemented state machines, approved physical schemas, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-630:** [[academy-record-integrity-specifications-batch-v0.1|25 record integrity specifications]] drafted. These are not implemented tables, approved DDL, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-630:** [[academy-record-integrity-specifications-batch-v0.1|25 record integrity specifications]] approved at working scope (D-631). These are not implemented tables, approved DDL, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-631:** [[academy-record-access-enforcement-contracts-batch-v0.1|25 record access enforcement contracts]] drafted; four earlier conflicting-email examples clarified to preserve controlled one-account-per-email rules. No new grants, implemented policies, product checks or project completion percentage are implied. Statuses and development gates remain unchanged.
