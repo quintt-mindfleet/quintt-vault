@@ -6,9 +6,11 @@ status: draft
 
 # Founder discussion handoff — Academy non-frontend design
 
+**Working approval:** [[academy-founder-discussion-handoff-approval-v1.0|D-650]] records Founder approval to use this as the discussion starting point. Remaining authoring and decisions are not complete; P35 and development remain separately unapproved.
+
 ## Checkpoint and how to use this package
 
-This is a **discussion handoff**, assembled after the Founder approved the previous [[academy-learning-persona-privacy-handoff-v0.1|learning/persona/privacy packet]] at working scope ([[academy-learning-persona-privacy-handoff-approval-v1.0|D-649]]). It gives the Founder one starting point for frontend, infrastructure and remaining non-frontend decisions. It is **not a claim that the build design or Tech PMO is complete**, a final approval request, a technology/provider selection, or authority to develop or release. Working approval of this package would not automatically resolve its open items or approve the separate P35 draft.
+This is a **discussion handoff**, assembled after the Founder approved the previous [[academy-learning-persona-privacy-handoff-v0.1|learning/persona/privacy packet]] at working scope ([[academy-learning-persona-privacy-handoff-approval-v1.0|D-649]]). It gives the Founder one starting point for frontend, infrastructure and remaining non-frontend decisions. It is **not a claim that the build design or Tech PMO is complete**, a final approval request, a technology/provider selection, or authority to develop or release. Its D-650 working approval does not resolve the open items or approve the separate P35 draft.
 
 The [[academy-tech-pmo-authoring-and-delivery-register-v0.1|canonical register]] has **34 provisional items: 34 in progress, zero finally approved**. The [[academy-non-frontend-consolidation-handoff-baseline-v0.1|item crosswalk]] partitions them into 24 core, four cross-cutting, five infrastructure and one frontend; each appears once. The 28 core/cross-cutting rows include Tech PMO dependencies on frontend and infrastructure. Five infrastructure rows contain preliminary inputs, not final designs. These counts do not establish completeness or an overall completion percentage, and the scope inventory is not an exhaustive atomic requirements audit. Product development and product tests have not started.
 
@@ -74,13 +76,13 @@ The D-551 review has 49 unique approved business-event IDs. The prior crosswalk 
 
 ## Completion and approval gates
 
-1. **Discussion handoff:** Founder may decide whether this package is sufficient to start/structure frontend and infrastructure discussions with unresolved dependencies visible. Such a decision is not final item approval, provider selection, development or release.
+1. **Discussion handoff:** Under D-650 the Founder approved this package for starting/structuring frontend and infrastructure discussions with unresolved dependencies visible. That is not final item approval, provider selection, development or release.
 2. **Detailed design and Tech PMO:** review each applicable item against its [[academy-completion-criteria-batch-v0.1|completion criteria]], controlled source and scoped decisions; resolve or explicitly hold dependent features, reconcile omissions, task sequencing, actual ownership, safety/privacy, version choices and frontend/infra outcomes. Current working approvals are not final item approvals.
 3. **Development:** completed Tech PMO and explicit Founder approval in a separate chat are required. A planned scenario or proof obligation is not an executed test. D-647 is not lifted by a general readiness decision without the required compliant mechanism and applicable review.
 4. **Release:** separately decide after actual applicable verification, operational evidence and mandatory legal/security/privacy and independent human-assessment safeguards. D-550 defers optional external assurance, not mandatory duties.
 
-## Explicit Founder checkpoint and next focused work
+## Founder checkpoint and next focused work
 
-- **Checkpoint request:** Is this package adequate as a working **discussion handoff**, with the open ledger and holds intact? Approval would not mark the 34 items complete or approve development.
+- **Checkpoint resolved:** Founder approved the package as a working discussion handoff (D-650), with open ledger and holds intact. The 34 items are not marked complete, and development is not approved.
 - **Separate pending review:** [[academy-retrieval-projection-contracts-batch-v0.1|P35 retrieval projection contracts]] have not received their own working-scope approval. Please review them separately; even approval would not admit individual sources, select a provider, close G14 or authorise development.
 - **Next:** begin the Founder-led frontend or requirements-led infrastructure discussion when useful; in parallel prioritise actual blocking decision cases (identity withdrawal/canonicalisation, invitation timing, G07 prevention and offers/provider/legal). Complete the non-frontend source/requirement inventory and individual item evidence, rather than manufacturing a completion percentage. The original 3–5 focused-round estimate was a planning target, not a guarantee; this is the fourth including consolidation, and the open ledger shows why full detailed design is not yet complete.

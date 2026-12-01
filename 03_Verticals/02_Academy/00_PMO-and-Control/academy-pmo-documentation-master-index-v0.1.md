@@ -451,3 +451,5 @@ tags: [academy, pmo, primary-view, living]
 **D-648 focused round:** [[academy-identity-commercial-packet-approval-v1.0|Identity/commercial packet working approval]]; [[academy-learning-persona-privacy-handoff-v0.1|learning, assessment, persona and privacy handoff]] and [[academy-communications-event-coverage-handoff-v0.1|communications event crosswalk]] drafted. D-647 hold remains; P35, final design, providers and development are not approved.
 
 **D-649 checkpoint:** [[academy-learning-persona-privacy-handoff-approval-v1.0|Previous handoff approved at working scope]]. [[academy-founder-discussion-handoff-v0.1|Founder discussion handoff]] and [[academy-communications-remaining-event-reconciliation-v0.1|24-event reconciliation]] drafted; P35 remains separately unapproved, D-647 hold remains and no development is authorised.
+
+**D-650:** [[academy-founder-discussion-handoff-approval-v1.0|Founder approved]] the [[academy-founder-discussion-handoff-v0.1|working discussion handoff]]. Frontend and infrastructure discussions may begin; further authoring, detailed item review, P35 and the separate development green flag remain open.
