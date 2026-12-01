@@ -628,6 +628,7 @@ tags: [academy, pmo, decisions, living]
 | D-608 | Direction | Founder approved the human assessment workflow at working scope and requested build-design status. | [[academy-human-assessment-design-approval-v1.0|Approval]] leaves detailed design, operational decisions, tests and development open. |
 | D-609 | Direction | Founder directed completion of remaining non-frontend design in batches of 20–25 trace/design items, without repeated discussions on available vault information; stable technology and screen-by-screen frontend discussions remain separate. | [[academy-bulk-nonfrontend-completion-direction-v1.0|Direction]] preserves controlled decisions, legal/assessment safeguards and development gates. |
 | D-610 | Direction | Founder approved first 25 source-to-design trace units at working scope and directed the next batch. | [[academy-source-design-trace-batch-01-approval-v1.0|Approval]] does not close residual decisions, detailed design or product tests. |
+| D-611 | Direction | Founder approved the second 25 source-to-design traces at working scope and directed the next batch. | [[academy-source-design-trace-batch-02-approval-v1.0|Approval]] leaves detailed design, legal and operational dependencies open. |
 
 ## Changelog
 

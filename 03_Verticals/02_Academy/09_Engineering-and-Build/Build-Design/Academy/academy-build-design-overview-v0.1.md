@@ -79,4 +79,6 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-609:** [[academy-bulk-nonfrontend-completion-direction-v1.0|Bulk non-frontend completion direction]]; [[academy-source-design-trace-batch-01-v0.1|25 scoped source-to-design traces]] approved at working scope (D-610). This is not exhaustive coverage, a passed product test or development approval.
 
-**D-610:** [[academy-source-design-trace-batch-01-approval-v1.0|First trace batch approved at working scope]]; [[academy-source-design-trace-batch-02-v0.1|25 additional scoped source-to-design traces]] drafted. No exhaustive audit, product tests or development are claimed.
+**D-610:** [[academy-source-design-trace-batch-01-approval-v1.0|First trace batch approved at working scope]]; [[academy-source-design-trace-batch-02-v0.1|25 additional scoped source-to-design traces]] approved at working scope (D-611). No exhaustive audit, product tests or development are claimed.
+
+**D-611:** [[academy-source-design-trace-batch-02-approval-v1.0|Second trace batch approved at working scope]]; [[academy-communications-event-handoff-contracts-batch-v0.1|25 cross-module communications handoff contracts]] drafted. No exhaustive audit, product tests or development are claimed.
