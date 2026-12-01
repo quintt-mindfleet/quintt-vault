@@ -6,7 +6,7 @@ status: draft
 
 # Cross-cutting quality requirements — eight drafts
 
-Following [[academy-persona-interaction-batch-approval-v1.0|D-579]], these selected requirements connect build and user experience to later verification. They intentionally do not invent service levels, numerical performance targets, provider choices or legal conclusions. They are not a complete nonfunctional specification or evidence that any test has passed.
+Following [[academy-persona-interaction-batch-approval-v1.0|D-579]], these selected requirements, approved at working scope under [[academy-quality-requirements-batch-approval-v1.0|D-580]], connect build and user experience to later verification. They intentionally do not invent service levels, numerical performance targets, provider choices or legal conclusions. They are not a complete nonfunctional specification or evidence that any test has passed.
 
 | Area | Four selected concerns |
 |---|---|
