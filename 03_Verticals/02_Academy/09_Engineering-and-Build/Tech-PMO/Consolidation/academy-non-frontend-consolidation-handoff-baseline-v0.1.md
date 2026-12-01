@@ -8,6 +8,8 @@ status: draft
 
 Following the Founder's approval of the focused consolidation approach ([[academy-consolidation-handoff-direction-v1.0|D-644]]), this round replaces further automatic 25-item layering with an actionable baseline of the **existing** [[academy-tech-pmo-authoring-and-delivery-register-v0.1|34 provisional items]]. It draws on the earlier [[academy-item-reconciliation-index-v0.1|eight-group reconciliation]], [[academy-completion-criteria-batch-v0.1|completion criteria]], [[academy-non-frontend-decision-and-evidence-path-v0.1|evidence path]] and subsequent working batches. It identifies concrete gaps and exit evidence; it is not a clause-level audit or proof of exhaustive Academy scope, staffing, completed design, executed tests or final approval. Earlier contradictory draft wording on API placement and pre-start credit duration is corrected in the current completion-criteria documents; controlled decisions remain authoritative.
 
+**Founder decisions:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-calendar anniversary for D-604; [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected time-limited redemption pending enforceable proof. Time evidence and implementation remain open.
+
 **Working update:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves this baseline as a planning aid, not gap closure. The [[academy-identity-commercial-decision-packet-v0.1|next focused packet]] develops G02–G09; its policy proposals and proof gaps remain open.
 
 ## What is counted and what is not
@@ -21,7 +23,7 @@ The register contains **34 planning items**, all **in progress**: 28 core non-fr
 1. Cover each of the 28 core/cross-cutting planning items with an owning design, relevant controlled source and concrete next decision or known gap; record what remains unmapped or excluded. Link—not copy—stable approved-scope artifacts. Review whether the inventory itself omits an important source family; do not assert exhaustive clause-level coverage from these rows.
 2. For every material dependency document a responsible **role category**, decision authority, effect on the affected feature and next evidence. Separate already-decided policy, a technical proposal, a business/legal question and a future execution result. Unknown staff and provider capabilities stay unknown.
 3. Make unresolved decisions visible in the frontend/infra brief: data/permission boundaries, workflows and states for frontend; region, workload, data flows, security, availability, recovery and technology choices for infra. These discussions may **begin now**; no UI screen or cloud service is selected here.
-4. Do not call D-605 solved until the actual committed effect can be kept strictly before each contributor's expiry and supported by trusted durability/time evidence; do not call D-604 exact credit calendar settled. Identify an explicit hold on dependent development if proof is missing, not a fabricated workaround.
+4. Do not call D-605 solved until the actual committed effect can be kept strictly before each contributor's expiry and supported by trusted durability/time evidence; apply D-646 to the D-604 credit calendar. D-647 holds affected redemption until proof and prevention are available, not a fabricated workaround.
 5. Publish one navigable handoff, status/decision list and dependency-aware next steps; make a Founder checkpoint decision on whether the handoff is adequate. A discussion handoff is not an item approval, a release gate or development authority. Actual product tests are planned here and executed only after separately authorised development.
 
 ## Current item crosswalk and next action
@@ -41,7 +43,7 @@ The register contains **34 planning items**, all **in progress**: 28 core non-fr
 | BD-M03 | Core | [[academy-learning-assessment-operation-contracts-batch-v0.1|Working input]] | G10, G14, G18 | Identify approved source/version publication and withdrawal authority, asset lineage and admitted retrieval destinations. |
 | BD-M04 | Core | [[academy-learning-assessment-operation-contracts-batch-v0.1|Working input]] | G06, G11, G12 | Map programme-specific progress, qualifying activities, preview and correction to authoritative learning/assessment sources. |
 | BD-M05 | Core | [[academy-commercial-operation-contracts-batch-v0.1|Working input]] | G03, G04, G05 | Complete organisation review, delegated cohort scope, seat capacity and invitation state ownership. |
-| BD-M06 | Core | [[academy-temporal-decision-evidence-contracts-batch-v0.1|Working input]] | G06, G07, G08 | Apply decided clocks/credit and resolve the D-604 calendar and D-605 actual-commit mechanism before affected operations can be designed as ready. |
+| BD-M06 | Core | [[academy-temporal-decision-evidence-contracts-batch-v0.1|Working input]] | G06, G07, G08 | Apply decided clocks/credit and apply the D-646 calendar and resolve the D-605 actual-commit mechanism before affected operations can be designed as ready. |
 | BD-M07 | Core | [[academy-commercial-operation-contracts-batch-v0.1|Working input]] | G08, G09 | Bind approved offers to verified payments, provider evidence, dispute/refund and unknown remote outcomes. |
 | BD-M08 | Core | [[academy-human-assessment-decision-evidence-batch-v0.1|Working input]] | G12, G18, G24 | Consolidate AG/FDE evidence, human assignment, safe actual FDE run/test and fairness; no live assessment implied. |
 | BD-M09 | Core | [[academy-human-assessment-completion-v0.1|Working input]] | G12, G13 | Separate verified completion, FQP qualification, credential issue/delivery and operational assignment with an accessible learner-owned credential route. |
@@ -107,14 +109,14 @@ These are **not 25 new requirements or 25 further rounds**. They group existing 
 ### G06 — Programme clocks and pre-start credit
 
 - **Responsible role category:** Entitlements / Founder for unresolved policy.
-- **Remaining work:** Apply already decided D-603 start/anniversary and D-604 one-year pre-start sponsored exception; prepare a precise D-604 calendar/leap-day proposal without silently extending D-603.
-- **Evidence / decision to close:** An attributable time model, source evidence and explicitly resolved D-604 calendar calculation or an approved scoped hold; do not invent a programme start.
+- **Remaining work:** Apply already decided D-603 start/anniversary and D-604 one-year pre-start sponsored exception; apply D-646 India-calendar/leap-day rule for the D-604 credit, then resolve timestamp, evidence and precision.
+- **Evidence / decision to close:** An attributable time model, removal-time source evidence and precision applying D-646; do not invent a programme start.
 - **Milestone:** D.
 
 ### G07 — Credit redemption at actual commit
 
 - **Responsible role category:** Entitlements / database / Founder if rule interpretation needed.
-- **Remaining work:** Resolve D-605 physical-commit meaning, strict validity, no double consumption and unknown outcomes; the candidate proof interval is not itself a solution.
+- **Remaining work:** D-647 holds affected redemption. Resolve D-605 physical-commit meaning, strict validity, no double consumption and unknown outcomes; the candidate proof interval is not itself a solution.
 - **Evidence / decision to close:** A design that prevents an invalid committed business effect and demonstrates trustworthy timing/durability/failover evidence; otherwise the feature is explicitly held and not claimed ready.
 - **Milestone:** D.
 
@@ -247,7 +249,7 @@ These are **not 25 new requirements or 25 further rounds**. They group existing 
 ## Bounded working sequence — target, not forecast
 
 - **This round — consolidation:** crosswalk the 34 items, identify the 25 distinct decision groupings above, correct specific stale draft criteria and define handoff versus development/release gates. This is not a full source audit.
-- **Next focused round:** prepare actionable solutions/decision cases for the high-impact identity and commercial boundaries G02–G09, especially D-604's calendar and D-605's actual-commit issue. Do not ask again about D-603–606 already decided, and do not present a proposal as the Founder's decision.
+- **Next focused round:** the identity/commercial packet covers G02–G09. D-646 resolves the calendar convention; D-647 holds affected redemption while the D-605 actual-commit mechanism remains open. Do not ask again about D-603–606 already decided, and do not present a proposal as the Founder's decision.
 - **Following focused round(s):** close or assign evidence for source admission, assessment, support/privacy, contracts and verification (G10–G24); reuse existing material and document only real deltas. Begin version comparison and frontend/infra discussion when useful rather than waiting for an artificial 100% marker.
 - **Handoff checkpoint:** produce the single review package, known holds, design-to-item links and next decisions; ask for Founder review. The suggested **3–5 total rounds including this one** is a working target, not an evidence-based duration or guarantee. If scope/decisions prevent the checkpoint, report the specific blocker and revise the plan instead of generating indefinite batches.
 

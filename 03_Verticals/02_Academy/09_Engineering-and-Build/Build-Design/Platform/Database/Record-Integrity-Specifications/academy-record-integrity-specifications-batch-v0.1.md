@@ -6,6 +6,8 @@ status: draft
 
 # Record integrity — 25 candidate specifications
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-record-integrity-specifications-approval-v1.0|D-631]] approves this batch at its stated working scope; physical schema, implementation and verification remain open.
 
 Following [[academy-state-transition-contracts-approval-v1.0|D-630]], these specifications refine the [[academy-physical-design-proposal-batch-v0.1|eight working physical design proposals]], [[academy-state-transition-contracts-batch-v0.1|25 logical transition contracts]] and [[academy-domain-event-contracts-batch-v0.1|event contracts]]. Each identifies candidate fields, key/integrity semantics, ownership, concurrent failure boundaries and an **unexecuted** probe. They are not approved DDL, a selected engine/version, actual tables, complete entity coverage or authority to develop. Logical groupings may map to one, multiple or no physical tables after detailed design; existing controlled requirements and later decisions prevail.

@@ -6,6 +6,8 @@ status: draft
 
 # Full-scope retrieval — 25 source-family contracts
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-retrieval-source-family-contract-approval-v1.0|D-617]] approves this batch at its stated working scope; source admission, providers and verification remain open.
 
 Following [[academy-capability-decision-contract-approval-v1.0|D-616]], this batch expands the [[academy-retrieval-design-families-v0.1|existing full-scope source matrix]] and [[academy-retrieval-design-approval-v1.0|D-600 working approval]] into 25 source-specific candidate routes. Controlled [[academy-corpus-and-persona-knowledge-boundary-v1.2|corpus v1.2]], [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|L2 admission/retrieval]] and [[academy-authorization-architecture-v1.6|authorisation v1.6]] prevail. This is **not** a list of sources actually admitted, a complete inventory, permission to index personal data, an approved model/provider or a decision to train models. Exact sources and purposes require authorised review.

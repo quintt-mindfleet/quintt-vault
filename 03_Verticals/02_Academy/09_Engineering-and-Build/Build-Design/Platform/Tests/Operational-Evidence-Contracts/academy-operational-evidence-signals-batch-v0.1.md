@@ -6,6 +6,8 @@ status: draft
 
 # Operational evidence — 25 candidate signal contracts
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-operational-evidence-signals-approval-v1.0|D-625]] approves this batch at its stated working scope; instrumentation, operational choices and verification remain open.
 
 Following [[academy-data-change-migration-approval-v1.0|D-624]], these contracts refine the Founder-approved [[academy-observability-telemetry-requirements-v1.1|D-467 telemetry requirements]], [[academy-observability-alert-catalog-v1.1|alert catalogue]] and [[academy-operational-recovery-case-batch-v0.1|recovery cases]]. Where an existing ID is cited its controlled meaning prevails; other signals are candidate extensions, not already-approved live alerts. This document selects no monitoring platform, alert, threshold, schedule, personnel or infrastructure. The checks are **unexecuted**; the logical responders are not appointments.

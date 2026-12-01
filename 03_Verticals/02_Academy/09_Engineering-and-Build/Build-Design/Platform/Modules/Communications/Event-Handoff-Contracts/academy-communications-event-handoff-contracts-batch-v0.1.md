@@ -6,6 +6,8 @@ status: draft
 
 # Communications event handoffs — 25 scoped design items
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-communications-event-handoff-approval-v1.0|D-612]] approves this batch at its stated working scope; legal, operational, provider and detailed-design decisions remain open.
 
 Following [[academy-source-design-trace-batch-02-approval-v1.0|D-611]], this batch makes **25 specific cross-module handoffs** more operational than the existing event packs: authoritative facts, recipient boundaries, dispatch revalidation, ambiguous outcomes and candidate probes are explicit. These are existing event identifiers, not 25 additional business requirements or a claim of exhaustive coverage. [[academy-communications-business-event-review-bulk-v1.0|D-551 business-event approval]] covers its stated scope; [[academy-communication-delivery-design-approval-v1.0|D-599]] approved the earlier delivery design at working scope. Later controlled decisions prevail, especially [[academy-prestart-sponsored-credit-decision-v1.0|D-604]] and [[academy-credit-redemption-boundary-decision-v1.0|D-605]]. Earlier packs are working evidence, not final implementation or legal authority.

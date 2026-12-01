@@ -6,6 +6,8 @@ status: draft
 
 # Database concurrency verification — 25 proposed schedules
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-database-concurrency-schedules-approval-v1.0|D-640]] approves this batch at its stated working scope; all schedules remain unexecuted and expiry-at-commit proof remains open.
 
 Following [[academy-postgresql-integrity-design-approval-v1.0|D-639]], these schedules turn [[academy-postgresql-integrity-design-batch-v0.1|K30 candidate integrity designs]] into repeatable, controlled transaction interleavings. They identify fixtures, barrier ordering, outcomes and evidence to capture; they are not executed tests, executable harness code, selected PostgreSQL version/isolation/DDL, provider verification, permission for live access or development approval. Controlled sources and later decisions prevail.

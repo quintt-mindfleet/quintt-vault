@@ -6,6 +6,8 @@ status: draft
 
 # Commercial lifecycle — 25 scoped operation contracts
 
+> **Later decision update:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] selects the India-time anniversary and leap-day mapping for the specified D-604 credit; earlier statements below that its calendar is undecided are historical. [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]] holds affected redemption until the D-605 committed-effect boundary is enforceable. Trusted removal-time evidence, precision, unknown outcomes and other stated gates remain open. This update does not approve the surrounding draft or execute tests.
+
 **Working approval:** [[academy-commercial-operation-contract-approval-v1.0|D-618]] approves this batch at its stated working scope; offers, physical interfaces and verification remain open.
 
 Following [[academy-retrieval-source-family-contract-approval-v1.0|D-617]], this batch refines [[academy-commercial-lifecycle-detailed-design-v0.1|the working commercial lifecycle]] and the existing [[academy-application-operations-batch-v0.1|application operation candidates]] into 25 logically callable operations. Each specifies request facts, trusted guard, factual result, race/recovery behaviour and an unexecuted example. They are proposed contracts, not endpoints, wire formats, schema, new commercial offers, approved monetary values or executed product tests. Controlled decisions and later amendments prevail.
