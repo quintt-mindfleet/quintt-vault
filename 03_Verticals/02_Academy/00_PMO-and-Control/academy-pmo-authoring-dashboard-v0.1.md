@@ -469,4 +469,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-641:** [[academy-temporal-decision-evidence-contracts-approval-v1.0|Temporal decision and evidence contracts approved at working scope]]; [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] approved at working scope (D-642). No live assessment, product tests or development are authorised.
 
-**D-642:** [[academy-human-assessment-decision-evidence-approval-v1.0|Human assessment decision evidence approved at working scope]]; [[academy-notice-content-contracts-batch-v0.1|25 notice content contracts]] drafted. Wording, providers and sending are not approved; no development is authorised.
+**D-642:** [[academy-human-assessment-decision-evidence-approval-v1.0|Human assessment decision evidence approved at working scope]]; [[academy-notice-content-contracts-batch-v0.1|25 notice content contracts]] approved at working scope (D-643); illustrative copy and sending remain unapproved. Wording, providers and sending are not approved; no development is authorised.
+
+**D-643:** [[academy-notice-content-contracts-approval-v1.0|Notice content contracts approved at working scope]]; [[academy-retrieval-projection-contracts-batch-v0.1|25 retrieval projection contracts]] drafted. No source admission, provider, product tests or development are authorised.

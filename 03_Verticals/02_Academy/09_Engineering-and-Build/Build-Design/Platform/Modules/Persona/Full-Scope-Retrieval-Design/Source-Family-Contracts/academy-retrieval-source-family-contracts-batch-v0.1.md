@@ -10,6 +10,8 @@ status: draft
 
 Following [[academy-capability-decision-contract-approval-v1.0|D-616]], this batch expands the [[academy-retrieval-design-families-v0.1|existing full-scope source matrix]] and [[academy-retrieval-design-approval-v1.0|D-600 working approval]] into 25 source-specific candidate routes. Controlled [[academy-corpus-and-persona-knowledge-boundary-v1.2|corpus v1.2]], [[academy-l2-corpus-admission-and-scoped-retrieval-v1.0|L2 admission/retrieval]] and [[academy-authorization-architecture-v1.6|authorisation v1.6]] prevail. This is **not** a list of sources actually admitted, a complete inventory, permission to index personal data, an approved model/provider or a decision to train models. Exact sources and purposes require authorised review.
 
+**Further working detail:** [[academy-retrieval-projection-contracts-batch-v0.1|25 retrieval projection contracts]] propose purpose-limited data shapes, recipient checks and lifecycle rules; no source or technology is admitted or selected.
+
 ## Shared proposed routing and controls
 
 - **Route by purpose and volatility:** for approved source material, scoped search is a candidate only after exact source/version, rights, classification, permitted persona/task and representation are individually admitted. For current operational facts, prefer an independently authorised, scoped owner lookup; old index text is not current truth. Protected files use a separate object boundary. A suggested route is not a grant, final technology choice or a promise that a human or service exists.

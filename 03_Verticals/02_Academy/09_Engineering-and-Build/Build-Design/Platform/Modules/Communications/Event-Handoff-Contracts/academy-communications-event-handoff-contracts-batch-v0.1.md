@@ -10,7 +10,7 @@ status: draft
 
 Following [[academy-source-design-trace-batch-02-approval-v1.0|D-611]], this batch makes **25 specific cross-module handoffs** more operational than the existing event packs: authoritative facts, recipient boundaries, dispatch revalidation, ambiguous outcomes and candidate probes are explicit. These are existing event identifiers, not 25 additional business requirements or a claim of exhaustive coverage. [[academy-communications-business-event-review-bulk-v1.0|D-551 business-event approval]] covers its stated scope; [[academy-communication-delivery-design-approval-v1.0|D-599]] approved the earlier delivery design at working scope. Later controlled decisions prevail, especially [[academy-prestart-sponsored-credit-decision-v1.0|D-604]] and [[academy-credit-redemption-boundary-decision-v1.0|D-605]]. Earlier packs are working evidence, not final implementation or legal authority.
 
-**Further working detail:** [[academy-notice-content-contracts-batch-v0.1|25 notice content contracts]] propose conditional copy and source/recipient guards; wording, channels and sending are not approved.
+**Further working detail:** [[academy-notice-content-contracts-batch-v0.1|25 notice content contracts]] are approved at working scope (D-643) and propose conditional copy and source/recipient guards; wording, channels and sending are not approved.
 
 ## Shared proposed handoff controls
 
