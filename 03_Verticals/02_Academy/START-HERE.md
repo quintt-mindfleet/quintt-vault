@@ -113,7 +113,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
 | `00_PMO-and-Control` | 13 |
-| `01_Vision-and-Scope` | 16 |
+| `01_Vision-and-Scope` | 15 |
 | `02_Product-and-Experience` | 41 |
 | `03_Governance-and-Compliance` | 44 |
 | `04_Architecture` | 492 |
