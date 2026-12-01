@@ -410,4 +410,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-627:** [[academy-cross-domain-acceptance-approval-v1.0|Acceptance scenarios approved at working scope]]; [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] approved at working scope (D-628) as planning inputs. No development, product tests or release are authorised.
 
-**D-628:** [[academy-implementation-slices-approval-v1.0|Implementation slices approved at working scope]]; [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] drafted. No broker, product tests or development are approved.
+**D-628:** [[academy-implementation-slices-approval-v1.0|Implementation slices approved at working scope]]; [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] approved at working scope (D-629). No broker, product tests or development are approved.
+
+**D-629:** [[academy-domain-event-contracts-approval-v1.0|Domain event contracts approved at working scope]]; [[academy-state-transition-contracts-batch-v0.1|25 state transition contracts]] drafted. No physical schema, product tests or development are approved.

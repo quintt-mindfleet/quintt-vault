@@ -6,6 +6,8 @@ status: draft
 
 # Cross-domain events — 25 candidate contracts
 
+**Working approval:** [[academy-domain-event-contracts-approval-v1.0|D-629]] approves this batch at its stated working scope; physical routing, schemas and verification remain open.
+
 Following [[academy-implementation-slices-approval-v1.0|D-628]], these logical contracts refine [[academy-cross-domain-handoff-details-batch-v0.1|D-574 cross-domain handoffs]], [[academy-worker-execution-contracts-batch-v0.1|worker execution]] and [[academy-api-interaction-contracts-batch-v0.1|API interactions]]. They specify the *facts that would be communicated*, minimal references, consumer obligations and recovery—not a selected broker, deployed topic, approved wire schema, business event catalogue replacement, new grant or implementation authority. Producers and consumers are logical responsibilities, not separate deployed services. Sources and later controlled decisions prevail.
 
 ## Proposed event envelope and processing boundary
