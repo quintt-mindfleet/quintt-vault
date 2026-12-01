@@ -52,6 +52,17 @@ None of these tools alone supplies a finished high-quality character, animation 
 - An AI-generated [[quint-governance-presence-exploration.png|QUINT presence concept]] was offered as two visual options and the Founder selected one for exploration. It is a **2D still**, not a 3D model or animated asset. It is not proven to contain five mathematically valid Möbius strips; the rendering and its colours are not a final logo, approved palette, trademark clearance, or approval of an implementation. Use it to discuss form, material and mood, not to claim that a governance control has been verified.
 - Illustrative responsive placement, non-visual/text access, a still or reduced-motion alternative, and real state-driven communication remain to be designed and tested. Never use the visual alone to communicate permissions or falsely imply a completed check.
 
+### Persona visual samples — Founder review
+
+At the Founder’s request, four AI-generated visual samples explore one consistent human-like 3D-rendered family. They are **2D still images**, not rigged 3D models, animated characters or approved personas; likeness, perceived gender, clothing, colour and assignment to a role are illustrative, not decisions. These are intentionally realistic-looking, so an eventual interface must identify the personas as AI, not imply they are real people. The palette remains for separate review. Accessibility, image and likeness rights, technical feasibility and the non-visual experience remain open.
+
+- [[persona-nex-concept.png|Nexor / Nex — coordination concept]]
+- [[persona-lumi-concept.png|Lumitor / Lumi — learning concept]]
+- [[persona-orbi-concept.png|Orbitor / Orbi — support concept]]
+- [[persona-pris-concept.png|Prismor / Pris — ethics advisory concept]]
+
+The samples can be discussed as an overall family and individually; the Founder can approve, reject or request revisions. None grants persona authority or changes existing scope, privacy, access, assessment or release rules.
+
 ### Founder discussion questions
 
 1. What should the QUINT concept communicate most strongly: continuity and connection, or the five foundations as individually recognisable elements? Can one mark also be its animated presence?
@@ -66,3 +77,4 @@ None of these tools alone supplies a finished high-quality character, animation 
 | Discussion update | Recorded stage-one milestone, Founder’s 3D/persona exploration, candidate interaction principles and tool research in this same document. | Founder requested discussion; all personality, visual and technology recommendations remain open. |
 | Concept exploration | Recorded abstract QUINT direction, text-only AI conversation for this release, a responsive persona element and the selected still for discussion. | At this stage the selection was a visual preference, not approval of a logo, palette, finished model, conversational voice, change to prepared lesson audio or development. |
 | Concept approval | Founder approved the selected QUINT image as a design concept and requested brand-voice-led colour rather than a single plain colour, to be explored in the colour-palette discussion. | Concept approved; final logo, specific colours, 3D model, motion, implementation and release remain open. |
+| Persona visual exploration | Generated one still-image sample each for Nex, Lumi, Orbi and Pris at the Founder’s request, linked in this document. | Draft concepts for review; no persona appearance, palette, 3D model, animation or product implementation approved. |
