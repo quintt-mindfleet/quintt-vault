@@ -1,0 +1,15 @@
+---
+title: "Academy — Database ownership and transactional invariants"
+version: "0.1"
+status: draft
+---
+
+# Database ownership and transactional invariants
+
+**Existing PMO items advanced:** BD-F01, BD-P02. Sources: [[academy-transaction-boundaries-batch-v0.1]]; [[academy-data-lifecycle-batch-v0.1]]. Controlled authorities and later amendments prevail. This is a working design, not final design approval or implementation authority.
+
+**Baseline:** one PostgreSQL database, module-owned records and restricted access; no schema-per-module or particular ORM is selected. Each domain declares its authoritative records and supported operations. Other modules consume authorised contracts rather than performing unrestricted writes. References to learner, organisation, version and originating evidence remain stable enough to reconstruct decisions; their physical type and deletion approach are not yet chosen.
+
+**Invariants:** guard concurrent last-seat reservations and invitation acceptance against expiry/cancellation; prevent duplicate evidence/submission finalisation, duplicate credit consumption and repeated credential issuance; keep each credit's origin and expiry; preserve version-specific human decisions. Enforce the chosen invariants with database constraints and transaction isolation/locking appropriate to the eventual design, tested under concurrency; merely checking in application code before a write is insufficient. Do not assume that transactions span payment provider, storage or message delivery.
+
+**Security and migrations:** trusted actor context must not be supplied directly by clients; privilege, pooled-connection reset, migration/owner roles, background workers and potential RLS bypass paths must be designed and verified independently. RLS is not selected or automatically effective for privileged paths. Migrations are versioned and reviewable; destructive or irreversible changes require approved recovery/rollback handling, not a promise that every migration can be reversed. Unexecuted: parallel last-seat, duplicate credit, tenant boundary through privileged role, pooled context leakage. Open: schema, isolation, identity propagation, RLS and migration tooling.
