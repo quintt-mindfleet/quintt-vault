@@ -6,6 +6,10 @@ status: draft
 
 # Non-frontend decision cases — nine review packets
 
+> **Current decision update:** [[academy-api-platform-repository-decision-v1.0|D-606]] decides the API remains inside Platform initially. Earlier open-status language below is historical; later extraction needs a separate decision.
+
+> **Current decision update:** D-603–D-606 decide the four specific questions in [[academy-founder-priority-decision-questions-v0.1|the priority brief]]. Other proposals and any remaining details stay open; the preparation text below predates those choices.
+
 Following [[academy-dependency-plan-approval-v1.0|D-601]], these packets make genuine unresolved business, technical and operating choices concrete. They preserve existing Founder decisions and present alternatives, trade-offs and proposed recommendations; **none is a new decision**. Do not regard approval of this preparatory batch as acceptance of each recommendation. Qualified legal/privacy input is needed where applicable.
 
 | Case | Why it matters |

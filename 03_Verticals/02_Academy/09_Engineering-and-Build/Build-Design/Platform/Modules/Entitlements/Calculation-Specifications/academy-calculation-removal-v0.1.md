@@ -6,6 +6,8 @@ status: draft
 
 # Formal removal and credit determination
 
+> **Current decision update:** D-604 decides the specified paid sponsored pre-start FDE bundle/FQP case; the historical open statement and requirement for an original expiry below do not apply to that exception. Other missing-expiry cases remain open. [[academy-prestart-sponsored-credit-decision-v1.0|Current decision]].
+
 **Working calculation/operation specification.** Controlled sources: [[academy-founder-clock-credit-and-exception-decisions-v1.0]]; [[academy-four-programme-credit-weight-proposals-v1.2]]. Later controlled amendments prevail. Examples are synthetic and unexecuted; this document does not settle marked open decisions, select technology, authorise implementation or define frontend interactions.
 
 ## Inputs and owner boundary
@@ -18,3 +20,9 @@ A formal removal by an authorised actor, learner and organisation relationship, 
 4. If the programme has not started and no original expiry exists, the policy is unresolved: do not fabricate an expiry, assert automatic rejection or silently grant indefinitely. At/after-origin-expiry determination, corrections and disputes also remain open. Extension is a separate case-by-case access decision by Founder or Platform Super Admin, not routine credit authority.
 
 **Unexecuted cases:** suspension only; FDE 17/34 and 18/34; duplicate formal removal; conflicting snapshots; unstarted programme; source correction after issued credit. This sequence does not settle financial terms or programme-sale prerequisites.
+
+## Current D-604 exception — paid sponsored unstarted programme
+
+For the selected paid sponsored FDE bundle programme or paid sponsored FQP, when formal removal occurs before that programme starts and **no paid unit was completed**, create a full same-programme credit that expires one year after removal. FQP stays on the same FQP and original faculty/assessor/combined pathway. Identify authoritative removal and no-start/no-paid-unit evidence; preserve per-removal idempotency, origin and factual status. Never invent an original programme expiry, start a programme or treat credit as cash. The controlled decision is [[academy-prestart-sponsored-credit-decision-v1.0|D-604]].
+
+An unstarted programme outside this specified paid sponsored scope or with completed paid units is not automatically governed by this exception. The exact calendar interpretation for one year after removal, formal-removal evidence, terms and actual paid FQP offer remain unresolved. Unexecuted: eligible zero-progress sponsored FDE removal → full same-FDE credit; sponsored FQP faculty-only → full same-FQP faculty credit; suspension, complimentary FQP and direct purchase → do not apply this exception by assumption; duplicate removal → no duplicate issuance.

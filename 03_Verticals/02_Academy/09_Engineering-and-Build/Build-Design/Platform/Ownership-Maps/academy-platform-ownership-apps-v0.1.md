@@ -6,6 +6,8 @@ status: draft
 
 # Application entry points
 
+> **Current decision update:** [[academy-api-platform-repository-decision-v1.0|D-606]] decides the API remains inside Platform initially. Earlier open-status language below is historical; later extraction needs a separate decision.
+
 **Proposed responsibility map**, not a code tree creation instruction. Sources: [[academy-application-operations-batch-v0.1]]; [[academy-worker-candidates-batch-v0.1]]; [[academy-development-readiness-batch-approval-v1.0|D-587]] approves readiness components at working scope only. Approved logical repository structure and controlled decisions prevail.
 
 | Approved location / boundary | Candidate responsibility | Must not infer | Open design or future verification |

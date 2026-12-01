@@ -6,6 +6,8 @@ status: draft
 
 # Removal-credit evidence and exception review
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 **Logical functional owner(s):** Learning / Organisations / Entitlements. Sources: [[academy-application-operations-credit-v0.1]]; [[academy-transaction-removal-credit-v0.1]]; [[academy-application-operations-batch-approval-v1.0|D-582]] approves selected application operations at working scope only. Prior controlled decisions and [[academy-build-workers-dispatch-recovery-v0.1|worker boundary design]] prevail.
 
 **Work intent:** Support an authorised formal-removal calculation or investigate missing/conflicting progress/expiry evidence; normal eligible standard credit remains automatic under the approved rules, not an added human-approval gate.

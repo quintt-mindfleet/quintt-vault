@@ -6,6 +6,8 @@ status: draft
 
 # Connected Platform pillar draft batch
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 **Review basis:** eight connected draft groups cover the twelve approved module groupings below. They are early build-design drafts, not approval of detailed interfaces, a complete implementation blueprint, an executable test plan or authorisation to build. The Founder requested bulk drafting with recommendations using the approved experience mental model; retain all existing scope and safeguards. Frontend experience is reserved for active Founder participation. Requirements that remain genuinely open cannot be assumed away.
 
 | Group | Modules | Draft | Cross-boundary focus |

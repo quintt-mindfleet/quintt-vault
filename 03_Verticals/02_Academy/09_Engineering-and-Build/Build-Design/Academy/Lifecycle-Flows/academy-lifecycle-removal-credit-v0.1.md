@@ -6,6 +6,8 @@ status: draft
 
 # Formal removal and credit lifecycle
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 **Working design, not an executable specification.** Sources: [[academy-decision-readiness-clocks-credit-v0.1]]; [[academy-candidate-execution-tests-entitlement-credit-v0.1]]; [[academy-decision-readiness-batch-approval-v1.0|D-567]] approves decision preparation only. Existing controlled decisions take precedence.
 
 | Step | Intended transition and evidence | Exception, hold or boundary |

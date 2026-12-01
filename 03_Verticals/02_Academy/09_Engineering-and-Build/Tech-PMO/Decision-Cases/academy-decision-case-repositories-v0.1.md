@@ -6,6 +6,8 @@ status: draft
 
 # API repository placement and change control
 
+> **Current decision update:** D-606 selects the API inside Platform initially; future extraction needs deliberate approval. [[academy-api-platform-repository-decision-v1.0|Decision]].
+
 **Decision-preparation draft, not a decision or implementation authority.** The stated recommendation is for review, not an approved default. Controlled sources and later amendments prevail. Examples are synthetic and unexecuted; dates, amounts and actors are illustrative. Business choices need the authorised decision-maker, and privacy/legal matters require appropriate qualified input. No package, provider, development, product test or release is authorised.
 
 ## Existing direction and question

@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 238; indexed master decisions D-001–602. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 239; indexed master decisions D-001–606. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -298,6 +298,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-565** — Founder approved the task and verification planning batch at its stated working scope and directed the next batch.
 - **D-578** — Founder approved eight access boundary example packs at their stated working scope and directed the next batch.
 - **D-598** — Founder approved the access enforcement specifications at working scope and directed further non-frontend work.
+- **D-603** — Founder selected India-time calendar anniversaries and programme access valid strictly before expiry.
 
 
 <!-- DECISION-IDS:END -->

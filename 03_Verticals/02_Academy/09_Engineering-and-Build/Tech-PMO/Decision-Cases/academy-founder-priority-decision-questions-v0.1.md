@@ -6,6 +6,8 @@ status: draft
 
 # Priority Founder decision questions
 
+> **Current decision update:** The Founder answered all four questions: [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]]. The option text below is preserved as the original decision prompt, not the current decision record.
+
 Following [[academy-decision-cases-preparation-approval-v1.0|D-602]], this brief isolates four decisions needed to complete affected design. It does not record answers. Options are proposals; any answer must be recorded as a controlled decision and checked against contractual and legal requirements before implementation. Other unresolved questions remain open.
 
 ## 1. Programme calendar and expiry instant

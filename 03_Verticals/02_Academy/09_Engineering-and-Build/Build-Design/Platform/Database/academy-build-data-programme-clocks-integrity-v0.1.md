@@ -6,6 +6,8 @@ status: draft
 
 # 04 — Programme entitlement and clocks: record and integrity design
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 > **Working logical design, not DDL or implementation approval.** Builds on [[academy-cross-domain-contract-packs-approval-v1.0|D-562]] and authoritative sources. Record names/fields are candidate concepts; R means required for the stated record or state, C means conditional—not a database nullability decision. No tests have been executed.
 
 **Source inputs:** [[academy-data-design-entitlement-payment-v1.5]], [[academy-build-contract-programme-clock-v0.1]], [[academy-fqp-start-and-credit-pathway-controlled-amendment-v1.0]].

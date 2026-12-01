@@ -620,6 +620,10 @@ tags: [academy, pmo, decisions, living]
 | D-600 | Direction | Founder approved full-scope retrieval and protected-source specifications at working scope and directed further non-frontend work. | [[academy-retrieval-design-approval-v1.0|Approval]] selects no technology or source and does not authorise tests or development. |
 | D-601 | Direction | Founder approved technical recommendation and dependency planning at decision-preparation scope and directed further non-frontend work. | [[academy-dependency-plan-approval-v1.0|Approval]] selects no stack or package and does not authorise tests or development. |
 | D-602 | Direction | Founder approved non-frontend decision cases at preparation scope and directed further work. | [[academy-decision-cases-preparation-approval-v1.0|Approval]] adopts no individual recommendation; choices remain open. |
+| D-603 | Decision | Founder selected India-time calendar anniversaries and programme access valid strictly before expiry. | [[academy-programme-calendar-boundary-decision-v1.0|Controlled decision]] preserves approved starts and invitation clock. |
+| D-604 | Decision | Founder selected full credit expiring one year after formal removal for specified paid sponsored unstarted FDE bundle or FQP with no paid units completed. | [[academy-prestart-sponsored-credit-decision-v1.0|Controlled decision]] is a narrow exception; FQP pathway restrictions and open offer details remain. |
+| D-605 | Decision | Founder selected credit validity strictly before expiry and at committed redemption. | [[academy-credit-redemption-boundary-decision-v1.0|Controlled decision]] preserves separate half expiries and pathway restrictions. |
+| D-606 | Decision | Founder selected API inside Platform repository initially. | [[academy-api-platform-repository-decision-v1.0|Controlled decision]] preserves the two-repository direction; future extraction requires a decision. |
 
 ## Changelog
 

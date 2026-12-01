@@ -6,6 +6,8 @@ status: draft
 
 # Removal before programme start
 
+> **Current decision update:** D-604 selects full credit one year after removal for the specifically described paid sponsored unstarted FDE bundle/FQP case with no paid units completed. Other cases and precise calendar calculation remain open. [[academy-prestart-sponsored-credit-decision-v1.0|Decision]].
+
 **Decision-preparation draft, not a decision or implementation authority.** The stated recommendation is for review, not an approved default. Controlled sources and later amendments prevail. Examples are synthetic and unexecuted; dates, amounts and actors are illustrative. Business choices need the authorised decision-maker, and privacy/legal matters require appropriate qualified input. No package, provider, development, product test or release is authorised.
 
 ## Binding rules and missing fact

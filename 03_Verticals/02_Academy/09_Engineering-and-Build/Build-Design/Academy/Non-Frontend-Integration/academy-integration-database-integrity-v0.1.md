@@ -6,6 +6,8 @@ status: draft
 
 # Database ownership and transactional invariants
 
+> **Decision update:** [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-api-platform-repository-decision-v1.0|D-606]] supersede any earlier open statements below only within their stated scopes. Other unresolved cases and implementation details remain open.
+
 **Existing PMO items advanced:** BD-F01, BD-P02. Sources: [[academy-transaction-boundaries-batch-v0.1]]; [[academy-data-lifecycle-batch-v0.1]]. Controlled authorities and later amendments prevail. This is a working design, not final design approval or implementation authority.
 
 **Baseline:** one PostgreSQL database, module-owned records and restricted access; no schema-per-module or particular ORM is selected. Each domain declares its authoritative records and supported operations. Other modules consume authorised contracts rather than performing unrestricted writes. References to learner, organisation, version and originating evidence remain stable enough to reconstruct decisions; their physical type and deletion approach are not yet chosen.

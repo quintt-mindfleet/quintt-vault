@@ -395,4 +395,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-601:** [[academy-dependency-plan-approval-v1.0|Dependency-plan preparation approval]]; [[academy-decision-case-batch-v0.1|nine non-frontend decision cases]] approved at preparation scope (D-602). Their recommendations are not decisions; no development is approved.
 
-**D-602:** [[academy-decision-cases-preparation-approval-v1.0|Decision-case preparation approval]]; [[academy-founder-priority-decision-questions-v0.1|four priority questions]] await separate decisions. Preparation approval adopts no proposed option.
+**D-602:** [[academy-decision-cases-preparation-approval-v1.0|Decision-case preparation approval]]; [[academy-founder-priority-decision-questions-v0.1|four priority questions]] answered individually in D-603–D-606. Preparation approval adopts no proposed option.
+
+**D-603–D-606:** Founder decided [[academy-programme-calendar-boundary-decision-v1.0|programme calendar]], [[academy-prestart-sponsored-credit-decision-v1.0|specified pre-start credit]], [[academy-credit-redemption-boundary-decision-v1.0|redemption cutoff]] and [[academy-api-platform-repository-decision-v1.0|initial API repository]]. Other cases, precise credit-calendar calculation and detailed design remain open.
