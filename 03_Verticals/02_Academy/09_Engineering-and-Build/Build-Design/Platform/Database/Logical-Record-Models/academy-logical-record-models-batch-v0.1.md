@@ -6,7 +6,7 @@ status: draft
 
 # Logical record models — eight connected drafts
 
-Following [[academy-quality-requirements-batch-approval-v1.0|D-580]], these eight drafts expand 32 selected conceptual record groupings with minimum facts, owner/transition conditions and invariants. They build on the prior [[academy-record-integrity-design-packs-batch-v0.1|record-integrity packs]], not replace them. They are not a complete data inventory or physical database schema.
+Following [[academy-quality-requirements-batch-approval-v1.0|D-580]], these eight models, approved at working scope under [[academy-logical-record-models-batch-approval-v1.0|D-581]], expand 32 selected conceptual record groupings with minimum facts, owner/transition conditions and invariants. They build on the prior [[academy-record-integrity-design-packs-batch-v0.1|record-integrity packs]], not replace them. They are not a complete data inventory or physical database schema.
 
 | Model | Logical owner(s) |
 |---|---|

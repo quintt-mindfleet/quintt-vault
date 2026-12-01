@@ -351,4 +351,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-579:** [[academy-persona-interaction-batch-approval-v1.0|Persona briefs]] approved at discussion scope; [[academy-quality-requirements-batch-v0.1|eight quality requirement packs]] were later approved at working scope under D-580. No UI, technology or implementation authorised.
 
-**D-580:** [[academy-quality-requirements-batch-approval-v1.0|Quality requirements]] approved at working scope; [[academy-logical-record-models-batch-v0.1|eight logical record models]] remain drafts. No physical schema or execution authorised.
+**D-580:** [[academy-quality-requirements-batch-approval-v1.0|Quality requirements]] approved at working scope; [[academy-logical-record-models-batch-v0.1|eight logical record models]] were later approved at working scope under D-581. No physical schema or execution authorised.
+
+**D-581:** [[academy-logical-record-models-batch-approval-v1.0|Logical record models]] approved at working scope; [[academy-application-operations-batch-v0.1|eight application operation packs]] remain drafts. No protocol or implementation authorised.
