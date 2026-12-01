@@ -6,7 +6,7 @@ status: draft
 
 # Synthetic acceptance specifications — eight draft packs
 
-Following [[academy-worker-candidates-batch-approval-v1.0|D-583]], these packs develop 16 selected, named scenarios into concrete synthetic setup, action and expected outcomes, plus open execution decisions. They extend—not replace—the [[academy-task-and-verification-batch-v0.1|earlier candidate verification packs]]. **None has been executed.**
+Following [[academy-worker-candidates-batch-approval-v1.0|D-583]], these packs, approved at working scope under [[academy-synthetic-acceptance-batch-approval-v1.0|D-584]], develop 16 selected, named scenarios into concrete synthetic setup, action and expected outcomes, plus open execution decisions. They extend—not replace—the [[academy-task-and-verification-batch-v0.1|earlier candidate verification packs]]. **None has been executed.**
 
 | Pack | Scenario IDs |
 |---|---|

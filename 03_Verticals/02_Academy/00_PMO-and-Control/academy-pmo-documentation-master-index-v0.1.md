@@ -326,4 +326,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-582:** [[academy-application-operations-batch-approval-v1.0|Application operations]] approved at working scope; [[academy-worker-candidates-batch-v0.1|eight background-work candidates]] were later approved at working scope under D-583. No scheduling or execution authorised.
 
-**D-583:** [[academy-worker-candidates-batch-approval-v1.0|Background-work candidates]] approved at working scope; [[academy-synthetic-acceptance-batch-v0.1|eight synthetic acceptance packs]] remain drafts and unexecuted. No scheduling or execution authorised.
+**D-583:** [[academy-worker-candidates-batch-approval-v1.0|Background-work candidates]] approved at working scope; [[academy-synthetic-acceptance-batch-v0.1|eight synthetic acceptance packs]] were later approved at working scope under D-584 and remain unexecuted. No scheduling or execution authorised.
+
+**D-584:** [[academy-synthetic-acceptance-batch-approval-v1.0|Synthetic acceptance specifications]] approved at working scope, unexecuted; [[academy-completion-criteria-batch-v0.1|eight completion criteria packs]] remain drafts. No development or execution authorised.
