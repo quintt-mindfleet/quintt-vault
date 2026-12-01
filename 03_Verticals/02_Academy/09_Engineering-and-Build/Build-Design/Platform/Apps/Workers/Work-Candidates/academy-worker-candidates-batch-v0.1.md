@@ -6,7 +6,7 @@ status: draft
 
 # Background work candidates — eight connected drafts
 
-Following [[academy-application-operations-batch-approval-v1.0|D-582]], these drafts describe eight selected post-request work flows, their minimum current checks, factual outcomes and failure handling. They complement the [[academy-build-workers-dispatch-recovery-v0.1|earlier worker boundary design]] and [[academy-transaction-boundaries-batch-v0.1|logical transaction designs]]; they do not replace domain authority or establish an exhaustive job inventory.
+Following [[academy-application-operations-batch-approval-v1.0|D-582]], these candidates, approved at working scope under [[academy-worker-candidates-batch-approval-v1.0|D-583]], describe eight selected post-request work flows, their minimum current checks, factual outcomes and failure handling. They complement the [[academy-build-workers-dispatch-recovery-v0.1|earlier worker boundary design]] and [[academy-transaction-boundaries-batch-v0.1|logical transaction designs]]; they do not replace domain authority or establish an exhaustive job inventory.
 
 | Candidate | Functional owners |
 |---|---|
