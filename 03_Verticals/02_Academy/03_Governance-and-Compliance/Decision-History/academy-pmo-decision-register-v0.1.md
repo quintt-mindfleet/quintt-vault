@@ -658,6 +658,7 @@ tags: [academy, pmo, decisions, living]
 | D-638 | Direction | Founder approved the 25 service handler algorithms at working scope and directed the next batch. | [[academy-service-handler-algorithms-approval-v1.0|Approval]] is not implementation, executed testing or development authority. |
 | D-639 | Direction | Founder approved the 25 PostgreSQL integrity strategies at working scope and directed the next batch. | [[academy-postgresql-integrity-design-approval-v1.0|Approval]] selects no schema or version and does not resolve expiry-at-commit proof. |
 | D-640 | Direction | Founder approved the 25 database concurrency schedules at working scope and directed the next batch. | [[academy-database-concurrency-schedules-approval-v1.0|Approval]] is not executed testing or resolution of expiry-at-commit. |
+| D-641 | Direction | Founder approved the 25 temporal decision and evidence contracts at working scope and directed the next batch. | [[academy-temporal-decision-evidence-contracts-approval-v1.0|Approval]] does not resolve commit-time proof or D-604 calendar calculation. |
 
 ## Changelog
 

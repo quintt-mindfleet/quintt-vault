@@ -465,4 +465,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-639:** [[academy-postgresql-integrity-design-approval-v1.0|PostgreSQL integrity strategies approved at working scope]]; [[academy-database-concurrency-schedules-batch-v0.1|25 database concurrency schedules]] approved at working scope (D-640) and unexecuted. Expiry-at-commit proof remains open; no development is authorised.
 
-**D-640:** [[academy-database-concurrency-schedules-approval-v1.0|Database concurrency schedules approved at working scope]]; [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 temporal decision and evidence contracts]] drafted. Commit-time proof and D-604 calendar calculation remain open; no development is authorised.
+**D-640:** [[academy-database-concurrency-schedules-approval-v1.0|Database concurrency schedules approved at working scope]]; [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 temporal decision and evidence contracts]] approved at working scope (D-641). Commit-time proof and D-604 calendar calculation remain open; no development is authorised.
+
+**D-641:** [[academy-temporal-decision-evidence-contracts-approval-v1.0|Temporal decision and evidence contracts approved at working scope]]; [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] drafted. No live assessment, product tests or development are authorised.

@@ -6,6 +6,8 @@ status: draft
 
 # Temporal decisions and evidence — 25 scoped contracts
 
+**Working approval:** [[academy-temporal-decision-evidence-contracts-approval-v1.0|D-641]] approves this batch at its stated working scope; actual commit proof, recovery and D-604 calendar calculation remain open.
+
 Following [[academy-database-concurrency-schedules-approval-v1.0|D-640]], these contracts refine [[academy-programme-calendar-boundary-decision-v1.0|D-603]], [[academy-prestart-sponsored-credit-decision-v1.0|D-604]], [[academy-credit-redemption-boundary-decision-v1.0|D-605]] and [[academy-database-concurrency-schedules-batch-v0.1|C31 concurrency schedules]]. Each distinguishes the event whose time matters from observations, specifies a proposed decision rule, an unexecuted boundary example and unresolved gates. They are working design, not a change to controlled policy, selected clock or database, executed test, financial terms, reservation approval or development authority.
 
 ## Time and proof model
