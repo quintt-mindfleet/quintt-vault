@@ -359,4 +359,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-583:** [[academy-worker-candidates-batch-approval-v1.0|Background-work candidates]] approved at working scope; [[academy-synthetic-acceptance-batch-v0.1|eight synthetic acceptance packs]] were later approved at working scope under D-584 and remain unexecuted. No scheduling or execution authorised.
 
-**D-584:** [[academy-synthetic-acceptance-batch-approval-v1.0|Synthetic acceptance specifications]] approved at working scope, unexecuted; [[academy-completion-criteria-batch-v0.1|eight completion criteria packs]] remain drafts. No development or execution authorised.
+**D-584:** [[academy-synthetic-acceptance-batch-approval-v1.0|Synthetic acceptance specifications]] approved at working scope, unexecuted; [[academy-completion-criteria-batch-v0.1|eight completion criteria packs]] were later approved at planning scope under D-585. No development or execution authorised.
+
+**D-585:** [[academy-completion-criteria-batch-approval-v1.0|Completion criteria]] approved at planning scope; [[academy-local-design-batch-v0.1|eight local development design drafts]] start BD-F03 authoring. No setup or execution authorised.

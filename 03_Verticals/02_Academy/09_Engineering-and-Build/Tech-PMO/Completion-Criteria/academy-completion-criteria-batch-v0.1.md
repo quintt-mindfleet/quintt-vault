@@ -6,7 +6,7 @@ status: draft
 
 # Detailed design completion criteria — eight draft packs
 
-Following [[academy-synthetic-acceptance-batch-approval-v1.0|D-584]], these criteria explain what remains before the **existing 34 Tech PMO authoring items** could be presented for detailed design review. They group the register for readability, not add new counted items or declare completion. The inventory is provisional; the criteria and eventual completion/weighting method need review.
+Following [[academy-synthetic-acceptance-batch-approval-v1.0|D-584]], these criteria, approved at planning scope under [[academy-completion-criteria-batch-approval-v1.0|D-585]], explain what remains before the **existing 34 Tech PMO authoring items** could be presented for detailed design review. They group the register for readability, not add new counted items or declare completion. The inventory is provisional; the criteria and eventual completion/weighting method need review.
 
 | Pack | Existing register items |
 |---|---|
@@ -21,6 +21,8 @@ Following [[academy-synthetic-acceptance-batch-approval-v1.0|D-584]], these crit
 
 ## Honest progress interpretation
 
-As of this batch, 27 of 34 authoring items are **in progress** and seven **not started**; zero are submitted for review, finally approved or formally blocked. This is an item-status snapshot, not a defensible total-completion percentage: items are unequal in scope and effort, the inventory is provisional, and “in progress” does not quantify how much of any item is done. Development and test execution are not started. Approved working batches and locked higher-level decisions represent substantial work, but do not convert any of the 34 items into final detailed-design approval.
+At the time this criteria batch was drafted, 27 of 34 authoring items are **in progress** and seven **not started**; zero are submitted for review, finally approved or formally blocked. This is an item-status snapshot, not a defensible total-completion percentage: items are unequal in scope and effort, the inventory is provisional, and “in progress” does not quantify how much of any item is done. Development and test execution are not started. Approved working batches and locked higher-level decisions represent substantial work, but do not convert any of the 34 items into final detailed-design approval.
 
 Before calculating a completion percentage, agree scope boundaries, item completion criteria, the denominator and any effort weights; validate actual evidence and avoid conflating design, implementation and tests. Founder-led frontend and Founder approval of the completed Tech PMO remain prerequisites to development. Optional external assurance remains deferred under D-550 without waiving mandatory duties or independent human assessment.
+
+**Current update:** BD-F03 local-design authoring has since begun: 28 of 34 items are in progress and six not started. This is not 82.4% completion; the reasons above still apply. See the [[academy-tech-pmo-executive-dashboard-v0.1|dashboard]] for current status.

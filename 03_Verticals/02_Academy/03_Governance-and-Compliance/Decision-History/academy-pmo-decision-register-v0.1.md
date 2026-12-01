@@ -602,6 +602,7 @@ tags: [academy, pmo, decisions, living]
 | D-582 | Decision | Founder approved eight application operation packs at their stated working scope and directed the next batch. | [[academy-application-operations-batch-approval-v1.0|Approval record]] does not select protocol, grant permissions or authorise execution. |
 | D-583 | Decision | Founder approved eight background-work candidates at their stated working scope and directed the next batch. | [[academy-worker-candidates-batch-approval-v1.0|Approval record]] selects no queue, schedule, provider or execution. |
 | D-584 | Decision | Founder approved eight synthetic acceptance specification packs at their stated working scope and directed the next batch. | [[academy-synthetic-acceptance-batch-approval-v1.0|Approval record]] does not imply test execution, complete coverage or development authority. |
+| D-585 | Decision | Founder approved eight detailed-design completion criteria packs at their stated planning scope and directed the next batch. | [[academy-completion-criteria-batch-approval-v1.0|Approval record]] does not establish full inventory, weights, overall percentage or final detailed design approvals. |
 
 ## Changelog
 
