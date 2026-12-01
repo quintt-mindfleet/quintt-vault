@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 441 |
+| `04_Architecture` | 442 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 432 |
+| `09_Engineering-and-Build` | 442 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -276,4 +276,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-598:** [[academy-enforcement-specifications-approval-v1.0|Access enforcement working approval]]; [[academy-communication-delivery-batch-v0.1|communications delivery design]] approved at working scope (D-599) for 49 existing event requirements. No provider, template, product test or development is approved.
 
-**D-599:** [[academy-communication-delivery-design-approval-v1.0|Communications delivery working approval]]; [[academy-retrieval-design-batch-v0.1|full-scope retrieval and protected-source design]] drafted. No source ingestion, provider, test or development is approved.
+**D-599:** [[academy-communication-delivery-design-approval-v1.0|Communications delivery working approval]]; [[academy-retrieval-design-batch-v0.1|full-scope retrieval and protected-source design]] approved at working scope (D-600). No source ingestion, provider, test or development is approved.
+
+**D-600:** [[academy-retrieval-design-approval-v1.0|Retrieval working approval]]; [[academy-dependency-plan-batch-v0.1|technical recommendations and dependency plan]] drafted for evaluation. No stack, package pin, test or development is approved.
