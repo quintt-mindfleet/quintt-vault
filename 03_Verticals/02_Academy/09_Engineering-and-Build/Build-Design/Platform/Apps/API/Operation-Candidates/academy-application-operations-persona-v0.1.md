@@ -16,3 +16,5 @@ status: draft
 | Request sensitive support | User/case, task purpose and minimum needed context. | Applicable learner approval or existing limited authorised exception and current support scope. | Provide a permitted handoff or factual pending/denied status without transferring unrelated private chat. | Human support exception does not automatically grant persona access; exact channels/capacity remain open. |
 
 **Design boundary:** This is a logical application operation catalogue, not approved endpoint paths, HTTP verbs, field types, database schema or an access grant. Actor, resource, purpose and current policy must be independently enforced. Exact protocol, errors, operation ownership, idempotency, retention and evidence are open. Examples are unexecuted; no development, real data access or release is authorised.
+
+**Further operation detail:** [[academy-persona-support-operation-contracts-batch-v0.1|25 persona, oversight and support operation contracts]] are proposed. They select no actor inventory or provider and do not execute tests or authorise development.

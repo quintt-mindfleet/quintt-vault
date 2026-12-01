@@ -6,6 +6,8 @@ status: draft
 
 # Learning, human assessment and qualifications — 25 operation contracts
 
+**Working approval:** [[academy-learning-assessment-operation-contract-approval-v1.0|D-619]] approves this batch at its stated working scope; assessment rules, staffing and verification remain separately governed.
+
 Following [[academy-commercial-operation-contract-approval-v1.0|D-618]], these 25 logical operations refine [[academy-human-assessment-batch-v0.1|the nine human-assessment working specifications]] and the [[academy-application-operations-batch-v0.1|application operation candidates]]. Controlled [[academy-assessment-and-certification-architecture-v1.2|assessment architecture]], [[ag-assessment-complete-content-proposal-v0.1|AG standard]], [[fde-independent-human-decision-standards-v1.0|FDE standard]], authorisation and later decisions prevail. They are proposed interfaces and evidence needs, not implemented endpoints, physical schema, new assessment rules, selected tools or executed tests.
 
 ## Shared operation boundary
