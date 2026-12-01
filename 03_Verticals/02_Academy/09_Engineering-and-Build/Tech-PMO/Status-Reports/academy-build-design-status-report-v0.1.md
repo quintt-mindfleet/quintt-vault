@@ -56,4 +56,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-614:** [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] approved at working scope (D-615). These are not a selected schema, executed checks, new requirements or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-615:** [[academy-capability-decision-contracts-batch-v0.1|25 capability decision contracts]] drafted. These are not new permissions, selected enforcement, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-615:** [[academy-capability-decision-contracts-batch-v0.1|25 capability decision contracts]] approved at working scope (D-616). These are not new permissions, selected enforcement, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-616:** [[academy-retrieval-source-family-contracts-batch-v0.1|25 full-scope source-family contracts]] drafted. These are not source admissions, new permissions, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

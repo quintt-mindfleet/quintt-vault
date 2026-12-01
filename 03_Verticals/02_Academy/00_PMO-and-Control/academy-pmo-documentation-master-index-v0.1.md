@@ -384,4 +384,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-614:** [[academy-operational-recovery-case-approval-v1.0|Recovery cases approved at working scope]]; [[academy-transaction-invariant-contracts-batch-v0.1|25 transaction and record invariants]] approved at working scope (D-615). No physical schema, product tests or development are approved.
 
-**D-615:** [[academy-transaction-invariant-contract-approval-v1.0|Transaction invariants approved at working scope]]; [[academy-capability-decision-contracts-batch-v0.1|25 capability decision contracts]] drafted. No new grants, product tests or development are claimed.
+**D-615:** [[academy-transaction-invariant-contract-approval-v1.0|Transaction invariants approved at working scope]]; [[academy-capability-decision-contracts-batch-v0.1|25 capability decision contracts]] approved at working scope (D-616). No new grants, product tests or development are claimed.
+
+**D-616:** [[academy-capability-decision-contract-approval-v1.0|Capability contracts approved at working scope]]; [[academy-retrieval-source-family-contracts-batch-v0.1|25 full-scope retrieval family contracts]] drafted. No source admission, provider, product tests or development are approved.

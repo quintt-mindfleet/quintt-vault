@@ -6,6 +6,8 @@ status: draft
 
 # Capability decision contracts — 25 scoped access operations
 
+**Working approval:** [[academy-capability-decision-contract-approval-v1.0|D-616]] approves this batch at its stated working scope; no new grants, physical enforcement or tests are approved.
+
 Following [[academy-transaction-invariant-contract-approval-v1.0|D-615]], these 25 operation-specific contracts translate the locked [[academy-authorization-architecture-v1.6|authorisation architecture]] and its later controlled amendments into proposed evidence, decision and protected-effect boundaries. [[academy-enforcement-specifications-approval-v1.0|D-598]] approved the earlier enforcement batch at working scope. Each operation must also satisfy any applicable legal, safety, entitlement and source-specific conditions. This document grants no new role or permission, selects no policy engine, API protocol, RLS/physical role, file provider or frontend design, and is not an implemented control or completed detailed design.
 
 ## Shared decision and enforcement contract

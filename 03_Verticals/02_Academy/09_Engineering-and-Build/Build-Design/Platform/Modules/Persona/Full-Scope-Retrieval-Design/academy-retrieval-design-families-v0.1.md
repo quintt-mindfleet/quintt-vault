@@ -26,3 +26,5 @@ This matrix identifies source *families for design*, not a complete inventory or
 **Unexecuted probes:** a sponsor asks for private learner chat; a learner searches for an assessment key; an authorised assessor asks for an unrelated organisation's evidence; a persona attempts to use a payment notice as proof of current entitlement. Each must be checked at the specific source and purpose, not by source family label alone.
 
 **Open:** enumerate actual sources, fields, rights and purposes with owners; decide which are admitted, which require live lookup and which must never be indexed for a given purpose.
+
+**Further working detail:** [[academy-retrieval-source-family-contracts-batch-v0.1|25 source-family contracts]] propose candidate purpose-specific search or owner lookups with independent checks. They do not admit any source or approve a provider.
