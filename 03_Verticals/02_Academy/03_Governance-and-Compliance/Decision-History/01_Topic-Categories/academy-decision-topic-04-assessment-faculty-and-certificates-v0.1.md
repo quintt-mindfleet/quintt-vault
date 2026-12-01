@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 151; indexed master decisions D-001–577. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 152; indexed master decisions D-001–578. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -211,6 +211,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-552** — Founder confirmed each same-programme half credit retains its own original expiry; two halves can supply a full…
 - **D-553** — Founder selected deliberate FQP start after confirmed eligibility as the one-year validity anchor for directly…
 - **D-561** — Founder approved the eight connected operation, record, policy and evidence traces at their stated…
+- **D-578** — Founder approved eight access boundary example packs at their stated working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

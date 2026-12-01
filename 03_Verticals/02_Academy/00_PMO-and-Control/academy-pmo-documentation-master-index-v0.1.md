@@ -314,4 +314,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-576:** [[academy-communications-event-detail-batch-approval-v1.0|Communications details]] approved at working scope; [[academy-data-lifecycle-batch-v0.1|eight data lifecycle designs]] were later approved at working scope under D-577. No execution authorised.
 
-**D-577:** [[academy-data-lifecycle-batch-approval-v1.0|Data lifecycle designs]] approved at working scope; [[academy-access-examples-batch-v0.1|eight access example packs]] remain drafts. No data processing or execution authorised.
+**D-577:** [[academy-data-lifecycle-batch-approval-v1.0|Data lifecycle designs]] approved at working scope; [[academy-access-examples-batch-v0.1|eight access example packs]] were later approved at working scope under D-578. No data processing or execution authorised.
+
+**D-578:** [[academy-access-examples-batch-approval-v1.0|Access examples]] approved at working scope; [[academy-persona-interaction-batch-v0.1|eight persona interaction briefs]] remain drafts for Founder-led discussion. No grants or execution authorised.
