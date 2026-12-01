@@ -27,4 +27,4 @@ This matrix identifies source *families for design*, not a complete inventory or
 
 **Open:** enumerate actual sources, fields, rights and purposes with owners; decide which are admitted, which require live lookup and which must never be indexed for a given purpose.
 
-**Further working detail:** [[academy-retrieval-source-family-contracts-batch-v0.1|25 source-family contracts]] propose candidate purpose-specific search or owner lookups with independent checks. They do not admit any source or approve a provider.
+**Further working detail:** [[academy-retrieval-source-family-contracts-batch-v0.1|25 source-family contracts]], approved at working scope (D-617), propose candidate purpose-specific search or owner lookups with independent checks. They do not admit any source or approve a provider.
