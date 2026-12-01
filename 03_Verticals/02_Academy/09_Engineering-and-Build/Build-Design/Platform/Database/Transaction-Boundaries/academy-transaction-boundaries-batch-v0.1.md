@@ -21,4 +21,4 @@ Following [[academy-cross-domain-walkthrough-batch-approval-v1.0|D-571]], these 
 
 These are selected high-risk transitions, not exhaustive atomic coverage. They do not change the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|single provisional task sequence]]. All candidate checks remain unexecuted; Founder approval of the completed Tech PMO precedes development and release is separately decided.
 
-**Further working detail:** [[academy-commit-boundary-specifications-batch-v0.1|25 commit boundary specifications]] draft local cuts, independent effects, guards, races and recovery; no SQL, isolation level or execution is approved.
+**Further working detail:** [[academy-commit-boundary-specifications-batch-v0.1|25 commit boundary specifications]] are approved at working scope (D-633) and detail local cuts, independent effects, guards, races and recovery; no SQL, isolation level or execution is approved.

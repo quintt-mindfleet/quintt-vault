@@ -6,6 +6,8 @@ status: draft
 
 # Commit boundaries — 25 transaction specifications
 
+**Working approval:** [[academy-commit-boundary-specifications-approval-v1.0|D-633]] approves this batch at its stated working scope; SQL, isolation, ownership and verification remain open.
+
 Following [[academy-record-access-enforcement-approval-v1.0|D-632]], these proposed transaction cuts refine [[academy-transaction-boundaries-batch-v0.1|D-572 logical boundaries]], [[academy-transaction-invariant-contracts-batch-v0.1|D-615 invariants]], [[academy-record-integrity-specifications-batch-v0.1|record integrity]] and [[academy-state-transition-contracts-batch-v0.1|state transitions]]. Each names a candidate local commit set, separate effects, current guard, adversarial interleaving, recovery and unexecuted verification. They are working design proposals, not selected SQL, isolation level, broker, provider, staffing, physical schema, executed test or authority to develop. Controlled decisions and later amendments prevail.
 
 ## Interpretation of atomicity and concurrent authority
