@@ -89,4 +89,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Reconciliation:** [[academy-reconciliation-playbooks-batch-v0.1|25 proposed playbooks]], approved at working scope (D-636), specify owning evidence, conditional interventions and closure boundaries. Operating authorisation, staffing and drills remain open.
 
-**Logical messages:** [[academy-logical-api-message-contracts-batch-v0.1|25 proposed API field contracts]] specify request/result shapes, authority and disclosure. Wire protocol, detailed review and unexecuted checks remain open.
+**Logical messages:** [[academy-logical-api-message-contracts-batch-v0.1|25 proposed API field contracts]], approved at working scope (D-637), specify request/result shapes, authority and disclosure. Wire protocol, detailed review and unexecuted checks remain open.
+
+**Service handlers:** [[academy-service-handler-algorithms-batch-v0.1|25 proposed ordered algorithms]] specify checks, guarded transitions, disclosure and recovery. Physical mechanism and verification remain open.
