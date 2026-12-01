@@ -10,6 +10,8 @@ status: draft
 
 Following [[academy-operational-evidence-signals-approval-v1.0|D-625]], these proposed logical interactions refine the [[academy-build-api-operation-envelope-matrix-v0.1|API operation envelope]], [[academy-integration-api-contracts-v0.1|cross-module API boundary]] and the existing domain contracts. They specify consumer-visible facts and owner responsibilities, not endpoint routes, HTTP codes, an OpenAPI schema, selected framework, new permission, product tests or development authorisation. Under D-606 the API is initially inside Platform `apps/api`; later extraction needs a deliberate decision. Controlled decisions and independent domain checks prevail.
 
+**Further working detail:** [[academy-logical-api-message-contracts-batch-v0.1|25 logical API message contracts]] propose field shapes and validation without selecting a wire protocol or authorising implementation.
+
 ## Common request and response envelope — working proposal
 
 A request carries operation-specific references and requested purpose; a server independently authenticates actor and resolves current account, organisation, relationship, role, resource, consent and permitted action. Client-supplied identity, scope, price, time, result or file link is a claim, never proof. A correlation reference identifies an interaction; it is not a permission, a durable business result or an idempotency key. Proposed mutations carry a scoped operation/idempotency identity bound to actor, operation, scope and payload fingerprint; replay of the same intent is reconciled with the original authorised outcome, changed intent conflicts, and lookup of any stored result needs **current** permission. Exact key scope, retention, concurrency and protocol remain open.
