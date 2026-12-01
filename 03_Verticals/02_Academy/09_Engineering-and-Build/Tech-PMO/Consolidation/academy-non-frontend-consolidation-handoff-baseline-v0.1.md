@@ -12,6 +12,8 @@ Following the Founder's approval of the focused consolidation approach ([[academ
 
 **Working update:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves this baseline as a planning aid, not gap closure. The [[academy-identity-commercial-decision-packet-v0.1|next focused packet]] develops G02–G09; its policy proposals and proof gaps remain open.
 
+**Next focused handoff:** [[academy-learning-persona-privacy-handoff-v0.1|Learning, assessment, persona and privacy]] develops G10–G18 and relevant interface/verification dependencies; [[academy-communications-event-coverage-handoff-v0.1|the 49-event crosswalk]] distinguishes exact matches from remaining reconciliation. No gaps are automatically closed.
+
 ## What is counted and what is not
 
 The register contains **34 planning items**, all **in progress**: 28 core non-frontend/cross-cutting items, five infrastructure items with preliminary input only, and one frontend item for a separate Founder-led discussion. The 28 includes four Tech PMO items which also depend on frontend and infrastructure outputs. These categories partition the same 34 rows below; they are not new scope units or verified complete requirements. Working-scope approvals of batches are not detailed-item approval. The latest [[academy-retrieval-projection-contracts-batch-v0.1|retrieval projections]] remain a draft pending their own working-scope review: approving this consolidation approach is not automatically approval of that prior batch. No defensible overall completion percentage or fixed completion forecast exists yet.

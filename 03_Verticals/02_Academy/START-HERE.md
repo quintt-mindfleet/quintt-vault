@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 489 |
+| `04_Architecture` | 490 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 553 |
+| `09_Engineering-and-Build` | 555 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -365,3 +365,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **Current focused round:** [[academy-consolidation-baseline-approval-v1.0|D-645]] approves the consolidation baseline as a planning aid. [[academy-identity-commercial-decision-packet-v0.1|Identity and commercial decision packet]] proposes identity/commercial flows. D-646 subsequently decides the D-604 calendar; D-647 holds affected redemption pending enforceable proof. Other proposals, P35, final design and development remain unapproved.
 
 **Latest Founder decisions:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646 India-calendar pre-start credit]] and [[academy-credit-redemption-capability-hold-decision-v1.0|D-647 affected redemption hold]]. Trusted removal evidence and D-605 enforcement remain open; neither decision approves P35, final design or development.
+
+**D-648 focused round:** [[academy-identity-commercial-packet-approval-v1.0|Identity/commercial packet working approval]]; [[academy-learning-persona-privacy-handoff-v0.1|learning, assessment, persona and privacy handoff]] and [[academy-communications-event-coverage-handoff-v0.1|communications event crosswalk]] drafted. D-647 hold remains; P35, final design, providers and development are not approved.

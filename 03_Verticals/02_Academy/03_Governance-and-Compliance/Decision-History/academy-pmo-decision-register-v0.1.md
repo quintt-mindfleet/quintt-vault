@@ -665,6 +665,7 @@ tags: [academy, pmo, decisions, living]
 | D-645 | Working approval | Founder approved the consolidation baseline as a planning aid and directed the next focused batch. | [[academy-consolidation-baseline-approval-v1.0|Approval]] does not close its gaps or approve P35, detailed design, development or release. |
 | D-646 | Decision | Founder selected India-time calendar anniversary for the specified D-604 pre-start credit, including leap-day mapping. | [[academy-prestart-credit-india-calendar-decision-v1.0|Decision]]; timestamp evidence, precision, other cases and terms remain open. |
 | D-647 | Direction | Founder placed affected time-limited credit redemption on hold pending enforceable expiry-at-commit design. | [[academy-credit-redemption-capability-hold-decision-v1.0|Hold]] does not cancel rights, approve reservation or waive D-605; independent proof and review remain required. |
+| D-648 | Working approval | Founder reiterated the redemption hold, approved the identity/commercial packet at working scope and directed the next focused batch. | [[academy-identity-commercial-packet-approval-v1.0|Approval]] does not decide other open policies, approve P35 or authorise development. |
 
 ## Changelog
 

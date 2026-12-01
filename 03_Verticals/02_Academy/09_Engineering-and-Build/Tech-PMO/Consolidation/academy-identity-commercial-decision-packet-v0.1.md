@@ -8,6 +8,8 @@ status: draft
 
 This second focused round follows the Founder's approval of the [[academy-non-frontend-consolidation-handoff-baseline-v0.1|consolidation baseline]] in [[academy-consolidation-baseline-approval-v1.0|D-645]]. It brings gaps G02–G09 into a single working design and decision packet. It reuses [[academy-authorization-architecture-v1.6|authorisation v1.6]], [[academy-identity-operation-contracts-batch-v0.1|A12 identity]], [[academy-commercial-operation-contracts-batch-v0.1|C09 commercial operations]], [[academy-database-concurrency-schedules-batch-v0.1|C31 schedules]] and [[academy-temporal-decision-evidence-contracts-batch-v0.1|T32 temporal contracts]]; controlled decisions prevail. This packet is a **proposal**, not new policy, a choice of database/provider, proof of implementation or approval to develop. Examples are synthetic and tests unexecuted. G02–G09 remain open until the specified decisions and evidence are obtained; this packet does not imply that an approved handoff closes them.
 
+**Working approval:** [[academy-identity-commercial-packet-approval-v1.0|D-648]] approves this packet at its stated working scope; it does not turn other proposals into policy or approve P35.
+
 **Decision update:** The Founder selected the India-time anniversary in [[academy-prestart-credit-india-calendar-decision-v1.0|D-646]] and placed affected credit redemption on hold in [[academy-credit-redemption-capability-hold-decision-v1.0|D-647]]. Neither response approved the other proposals in this packet or P35.
 
 ## Review and decision summary
@@ -94,7 +96,7 @@ D-605 requires the actual committed redemption `C` strictly before **each** cont
 
 ## Decision handoff and scope
 
-- **Founder:** D-646 and D-647 decide the calendar and hold only. Separately decide the active/only-address withdrawal policy after seeing its accessibility, security and legal trade-offs. Other packet proposals and P35, provider, final designs and development remain unapproved.
+- **Founder:** D-646 and D-647 decide the calendar and hold only. Separately decide the active/only-address withdrawal policy after seeing its accessibility, security and legal trade-offs. Other packet proposals are working design, not selected policies; P35, provider, final designs and development remain unapproved.
 - **Auth/Organisations:** supply supported-address equivalence and claim lifetime, precise secondary timing, complete role-action-scope matrix, review evidence and working calendar, and a provable invitation acceptance boundary.
 - **Entitlements/database:** present an actual compliant D-605 enforcement/proof design or retain the scoped hold; specify authoritative removal event and correction. **Commercial/finance/legal:** approve applicable offer/terms and review provider and customer-rights consequences.
 - **PMO:** carry open decisions and holds into the frontend and infrastructure discussions and the canonical register. All 34 provisional items remain in progress; the baseline remains a handoff tool, not exhaustive atomic coverage. Finish Tech PMO and obtain explicit Founder approval in a separate chat before development; release and mandatory safeguards are separately decided.
