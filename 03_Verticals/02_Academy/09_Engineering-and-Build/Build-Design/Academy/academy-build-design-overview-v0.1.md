@@ -48,3 +48,5 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 **D-590:** [[academy-auth-focused-design-batch-approval-v1.0|Auth batch approved at working scope]]; [[academy-commercial-lifecycle-detailed-design-v0.1|connected commercial lifecycle design]] drafted across eight items. Detailed approvals and decisions remain open.
 
 **D-591:** [[academy-commercial-lifecycle-design-approval-v1.0|Commercial lifecycle design approved at working scope]]; [[academy-learning-assessment-connected-design-v0.1|learning and assessment connected design]] drafted. Detailed approvals and decisions remain open.
+
+**D-592:** [[academy-learning-assessment-design-approval-v1.0|Learning/assessment design approved at working scope]]; [[academy-non-frontend-integration-batch-v0.1|12-file expanded integration batch]] drafted across existing provisional items. Detailed decisions and approvals remain open.

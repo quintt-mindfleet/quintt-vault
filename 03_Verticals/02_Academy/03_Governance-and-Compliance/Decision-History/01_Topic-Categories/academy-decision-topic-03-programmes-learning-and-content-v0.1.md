@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 219; indexed master decisions D-001–591. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 220; indexed master decisions D-001–592. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -279,6 +279,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-549** — Founder approved the invitation expiry boundary, annual anniversary/leap-day rule, evidence-based actual…
 - **D-551** — Founder approved the presented four-programme credit-weight tables, including AG project/review stages, and the…
 - **D-552** — Founder confirmed each same-programme half credit retains its own original expiry; two halves can supply a full…
+- **D-592** — Founder approved the learning and assessment design at working scope and requested larger batches across…
 
 
 <!-- DECISION-IDS:END -->
