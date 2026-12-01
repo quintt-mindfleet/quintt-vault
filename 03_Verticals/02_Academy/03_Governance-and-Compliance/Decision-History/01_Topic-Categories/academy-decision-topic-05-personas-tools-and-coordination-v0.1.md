@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 297; indexed master decisions D-001–620. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 298; indexed master decisions D-001–621. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -357,6 +357,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-618** — Founder approved the 25 commercial lifecycle operation contracts at working scope and directed the next batch.
 - **D-619** — Founder approved the 25 learning, assessment and qualification operation contracts at working scope and…
 - **D-620** — Founder approved the 25 persona, oversight and support operation contracts at working scope and directed the…
+- **D-621** — Founder approved the 25 identity, recovery and role-context operation contracts at working scope and directed…
 
 
 <!-- DECISION-IDS:END -->

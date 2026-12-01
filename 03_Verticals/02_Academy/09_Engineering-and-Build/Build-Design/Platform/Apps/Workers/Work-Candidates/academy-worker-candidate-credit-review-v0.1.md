@@ -14,11 +14,11 @@ status: draft
 
 **Minimum inputs and current checks:** removal and actor authority, learner/programme and original expiry, approved programme-weight version and completed units, existing credit/consumption state, and FQP pathway if relevant. Suspension is not a formal removal.
 
-**Safe result and evidence:** calculate exact fractions against ≤20% full, >20–50% half, >50% none and preserve each originating same-programme expiry. Two eligible same-programme halves combine only while both are valid; a later half survives an earlier unused expiry. FQP remains same FQP/pathway.
+**Safe result and evidence:** calculate exact fractions against ≤20% full, >20–50% half, >50% none and preserve each applicable originating expiry; the specified D-604 paid sponsored pre-start exception uses one year after removal, with precise calendar calculation still open. Two eligible same-programme halves combine only while both are valid; a later half survives an earlier unused expiry. FQP remains same FQP/pathway.
 
-**Failure and retry:** repeated removal or worker processing must not issue credit twice. If credit valuation, pre-start FQP expiry or the authoritative progress cut-off is unresolved, hold only the affected question rather than invent a rule. Concurrent redemption needs the approved local concurrency boundary and must not consume a fraction twice.
+**Failure and retry:** repeated removal or worker processing must not issue credit twice. D-604 resolves the specified paid sponsored pre-start exception, while its precise calendar calculation and other cases remain open. If valuation, applicable expiry calculation or authoritative progress cutoff is unresolved, hold only the affected question rather than invent a rule. Concurrent redemption needs the approved local concurrency boundary and must not consume a fraction twice.
 
-**Unexecuted review:** threshold edge, duplicate removal, late progress, two expiries and concurrent consumption. Open: trusted cut-off, valuation, expiry race, exception authority and correction.
+**Unexecuted review:** threshold edge, duplicate removal, late progress, two expiries and concurrent consumption. D-605 sets validity strictly before each expiry at committed redemption. Open: trusted cutoff, valuation, reservation, concurrency implementation, other exception authority and correction.
 
 ## Planning boundary
 
