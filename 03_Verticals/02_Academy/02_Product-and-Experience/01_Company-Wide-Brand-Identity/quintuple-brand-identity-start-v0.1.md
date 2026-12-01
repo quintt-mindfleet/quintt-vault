@@ -15,3 +15,44 @@ The Founder has described a premium, rich experience with inspiration from Apple
 **Not selected:** final logo or loop rendering, colours, fonts, brand lockups, dark/light modes, design tokens, screen layouts, accessibility standard, technology or implementation. After the foundation is reviewed, prepare recommendations and later **two or three separate sample UI layouts** for Founder choice. Originality, legibility, licensing, accessibility and trademark review remain relevant; no production claim or public asset follows from a sample.
 
 The existing website is a later application of the new identity, after Academy development and production go-live as the Founder directed. No website changes are made here.
+
+## Brand personality and experience — active discussion
+
+The Founder considers brand scope and hierarchy complete as the first discussion stage and wants to discuss the brand personality and experience next. This milestone does not independently approve unresolved technical architecture, visual design, trademarks or development. Existing [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|D-554]] names QUINT as the technology layer intended to power MindFleet and distinguishes it from the personas; the Founder subsequently described QUINT as a central governance layer. The detailed technical relationship still needs controlled reconciliation, without presuming a deployed system.
+
+The Founder wants an AI-native experience centred on identifiable AI personas, not a conventional chatbot attached to an ordinary interface. They are exploring 3D characters and realistic conversation, with early models that can be improved rather than delaying progress for visual perfection. How to visualise QUINT and how to visualise each persona are separate choices. D-556 already records the AI-native direction and the 3D concept as exploratory: [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|pre-product experience direction]].
+
+### Working recommendation — not an approved design
+
+- **Personality:** capable, clear, thoughtful and accountable; warm without pretending to be human; calm and respectful without being passive. The identity should explain uncertainty and limitations and let the user direct, question and choose.
+- **QUINT:** explore a restrained visual signature for the governing environment, perhaps informed by—but not assumed to be—the five-loop concept. It should not be confused with Nex or represented as an extra human approver. Any visual status must be backed by actual evidence; animation or a symbol does not prove a control has run.
+- **Personas:** explore a family of identifiable characters with a common visual grammar but distinct roles. A refined, stylised human-like 3D identity is one promising direction to compare with realistic digital-human and non-human options. Human-like conversation means clarity, timing and responsiveness, not a claim that the persona is human. The Founder has not selected gender, likeness, appearance, voice, animation, avatar type or realism level.
+- **Interaction:** conversation and structured content should work together. Make the persona's role visible, distinguish a suggestion from an action and its actual state, enable user control and show useful evidence where authorised. Do not imply a handoff or action occurred if it did not. Important states must not depend only on colour, sound or motion.
+- **Inclusive fallbacks:** equivalent core tasks via text and accessible semantic controls, keyboard/screen-reader support, captions or transcripts for any voice, reduced-motion/static option, and graceful no-3D/low-bandwidth fallback. A static representation is not an inferior experience or a different permission model. Voice input/output, privacy, processing locations and consent remain separate decisions.
+- **Iterate:** consider one representative persona with simple, replaceable assets and a small set of truthful presentation states before detailed visual refinement. Preserve a path for an artist to improve the character without changing its governed identity or permissions. A concept exercise is not approval to build Academy.
+
+### Tool research — shortlist, not a selection
+
+| Tool | Best candidate role | Qualification |
+|---|---|---|
+| PlayCanvas | Candidate real-time web 3D engine for code-controlled characters and environment. Its [engine documentation](https://developer.playcanvas.com/user-manual/engine/) describes WebGL 2 / WebGPU, animation, glTF and MIT-licensed core. | Visual quality depends on assets and lighting, not the engine alone; verify device performance and product/editor/hosting terms. |
+| Needle Engine | Candidate when artists need a Blender/Unity-to-web pipeline; its [documentation](https://engine.needle.tools/docs/why.html) describes a three.js and glTF-based workflow. | [Commercial licensing](https://engine.needle.tools/docs/reference/faq.html) and hosting/export terms need review. |
+| Spline | Candidate for quick visual 3D scene exploration and embedded interactive accents; [code export](https://docs.spline.design/exporting-your-scene/web/exporting-as-code) supports React and other formats. | [Self-hosted export](https://docs.spline.design/exporting-your-scene/web/exporting-as-self-hosted-project) is listed as Enterprise; check dependencies, licensing, security, ownership and portability before adoption. Not assumed to solve realistic character rigging or lip sync. |
+| Three.js / React Three Fiber | Additional candidate for code-led web 3D and, if React is chosen, a React scene layer; see [React Three Fiber documentation](https://r3f.docs.pmnd.rs/getting-started/your-first-scene). | Requires more assembly; React itself is not yet selected for this work. |
+| Remotion | Candidate for code-driven **video** explainers, not the primary live avatar engine; [official site](https://www.remotion.dev/) and [licensing](https://www.remotion.dev/pricing). | Verify commercial licence and rendering/data handling; a pre-rendered video is not the same as an interactive avatar. |
+| Manim | Candidate for scripted mathematical and technical explainer animations; its [quickstart](https://docs.manim.community/en/stable/tutorials/quickstart.html) renders video. | Not the primary live interactive persona engine. |
+
+None of these tools alone supplies a finished high-quality character, animation rig, voice, reliable lip sync, governance or accessible UI. Gaussian splatting is worth evaluating for scanned scenes if needed, but should not be assumed to be the right representation for an expressive, deforming speaking character. Evaluate actual asset quality, commercial rights, authoring and runtime costs, offline/self-hosting options, device performance, privacy and supplier dependencies before choosing. No library or provider has been approved.
+
+### Founder discussion questions
+
+1. Should QUINT be a recognisable abstract governing presence, a visible named system status, or another visual concept—and when should it appear?
+2. Should personas resemble realistic humans, stylised humans, or distinctive non-human identities? How realistic should their conversation feel, and should voice be optional?
+3. Which identity and scenario should be explored first? A concept model is distinct from the later two or three sample layouts for the same screen.
+
+## Change log
+
+| Revision | Change | Decision / status |
+|---|---|---|
+| 0.1 | Created company-wide identity work area and recorded Founder design inputs. | Discussion draft; no visual design or technology selected. |
+| Discussion update | Recorded stage-one milestone, Founder’s 3D/persona exploration, candidate interaction principles and tool research in this same document. | Founder requested discussion; all personality, visual and technology recommendations remain open. |
