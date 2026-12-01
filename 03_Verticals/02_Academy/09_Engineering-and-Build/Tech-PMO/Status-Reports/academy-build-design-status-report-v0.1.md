@@ -72,4 +72,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-622:** [[academy-protected-artifact-lifecycle-contracts-batch-v0.1|25 protected artifact lifecycle contracts]] approved at working scope (D-623). These are not selected storage, approved policy, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-623:** [[academy-data-change-migration-contracts-batch-v0.1|25 data change and migration contracts]] drafted. These do not imply existing production, an executed migration, product tests or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-623:** [[academy-data-change-migration-contracts-batch-v0.1|25 data change and migration contracts]] approved at working scope (D-624). These do not imply existing production, an executed migration, product tests or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-624:** [[academy-operational-evidence-signals-batch-v0.1|25 operational evidence and signal contracts]] drafted. These are not implemented metrics, live alerts, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

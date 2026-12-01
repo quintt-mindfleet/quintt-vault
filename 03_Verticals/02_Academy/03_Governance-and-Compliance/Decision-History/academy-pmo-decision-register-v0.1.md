@@ -641,6 +641,7 @@ tags: [academy, pmo, decisions, living]
 | D-621 | Direction | Founder approved the 25 identity, recovery and role-context operation contracts at working scope and directed the next batch. | [[academy-identity-operation-contract-approval-v1.0|Approval]] selects no identity provider, new grants or tests. |
 | D-622 | Direction | Founder approved the 25 background work execution and recovery contracts at working scope and directed the next batch. | [[academy-worker-execution-contract-approval-v1.0|Approval]] selects no queue, schedule, provider, new policy or tests. |
 | D-623 | Direction | Founder approved the 25 protected artifact lifecycle contracts at working scope and directed the next batch. | [[academy-protected-artifact-lifecycle-approval-v1.0|Approval]] selects no storage provider, new legal policy or tests. |
+| D-624 | Direction | Founder approved the 25 data change and migration contracts at working scope and directed the next batch. | [[academy-data-change-migration-approval-v1.0|Approval]] does not imply existing production, approve migration execution, technology, policy or tests. |
 
 ## Changelog
 
