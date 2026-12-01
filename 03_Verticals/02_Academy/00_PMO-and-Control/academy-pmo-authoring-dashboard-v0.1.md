@@ -341,4 +341,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-574:** [[academy-cross-domain-handoff-details-approval-v1.0|Handoff details]] approved at working scope; [[academy-exception-handling-batch-v0.1|eight operational exception packs]] were later approved at working scope under D-575. No implementation or execution authorised.
 
-**D-575:** [[academy-exception-handling-batch-approval-v1.0|Exception handling packs]] approved at working scope; [[academy-communications-event-detail-batch-v0.1|ten communications event detail packs]] remain drafts. No messages sent or execution authorised.
+**D-575:** [[academy-exception-handling-batch-approval-v1.0|Exception handling packs]] approved at working scope; [[academy-communications-event-detail-batch-v0.1|ten communications event detail packs]] were later approved at working scope under D-576. No messages sent or execution authorised.
+
+**D-576:** [[academy-communications-event-detail-batch-approval-v1.0|Communications details]] approved at working scope; [[academy-data-lifecycle-batch-v0.1|eight data lifecycle designs]] remain drafts. No execution authorised.

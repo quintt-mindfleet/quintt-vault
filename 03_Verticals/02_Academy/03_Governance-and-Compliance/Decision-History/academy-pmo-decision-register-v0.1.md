@@ -593,6 +593,7 @@ tags: [academy, pmo, decisions, living]
 | D-573 | Decision | Founder approved eight technical comparisons at their stated decision-preparation scope and directed the next batch. | [[academy-technical-options-batch-approval-v1.0|Approval record]] does not select technology, providers or authorise execution. |
 | D-574 | Decision | Founder approved eight cross-domain handoff details at their stated working scope and directed the next batch. | [[academy-cross-domain-handoff-details-approval-v1.0|Approval record]] does not select protocol, schema, tools or authorise execution. |
 | D-575 | Decision | Founder approved eight operational exception packs at their stated working scope and directed the next batch. | [[academy-exception-handling-batch-approval-v1.0|Approval record]] does not establish live procedures, service commitments or executed tests. |
+| D-576 | Decision | Founder approved ten communications event detail packs at their stated working scope and directed the next batch. | [[academy-communications-event-detail-batch-approval-v1.0|Approval record]] does not select templates, providers, recipients beyond existing authority or authorise execution. |
 
 ## Changelog
 

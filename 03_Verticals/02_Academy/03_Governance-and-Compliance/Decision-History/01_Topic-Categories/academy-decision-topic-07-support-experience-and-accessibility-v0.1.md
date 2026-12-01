@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 118; indexed master decisions D-001–575. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 119; indexed master decisions D-001–576. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -175,6 +175,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-551** — Founder approved the presented four-programme credit-weight tables, including AG project/review stages, and the…
 - **D-556** — Founder approved the AI-native pre-product experience mental model and QUINT as a governed, Founder-controlled…
 - **D-569** — Founder approved eight experience requirements briefs at their stated discussion-input scope and directed the…
+- **D-576** — Founder approved ten communications event detail packs at their stated working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
