@@ -339,3 +339,5 @@ tags: [academy, pmo, primary-view, living]
 **D-588:** [[academy-platform-ownership-batch-approval-v1.0|Platform maps]] approved at working scope; [[academy-infra-requirements-batch-v0.1|eight preliminary infrastructure requirements packs]] remain drafts. No infrastructure selection, deployment or execution authorised.
 
 **D-589:** [[academy-non-frontend-authoring-workflow-decision-v1.0|Non-frontend authoring direction]] confirmed; [[academy-auth-detail-batch-v0.1|focused Auth design]] drafted. Previous infrastructure requirements are approved at preliminary input scope only; no development authorised.
+
+**D-590:** [[academy-auth-focused-design-batch-approval-v1.0|Auth batch approved at working scope]]; [[academy-commercial-lifecycle-detailed-design-v0.1|connected commercial lifecycle design]] drafted across eight items. Detailed approvals and decisions remain open.

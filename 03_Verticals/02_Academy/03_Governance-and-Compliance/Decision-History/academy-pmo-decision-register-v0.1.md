@@ -607,6 +607,7 @@ tags: [academy, pmo, decisions, living]
 | D-587 | Decision | Founder approved eight development-readiness components at their stated working scope and directed the next batch. | [[academy-development-readiness-batch-approval-v1.0|Approval record]] is not the completed Tech PMO or a development green flag. |
 | D-588 | Decision | Founder approved eight Platform responsibility maps at their stated working scope and directed the next batch. | [[academy-platform-ownership-batch-approval-v1.0|Approval record]] does not create repositories, services or implementation authority. |
 | D-589 | Direction | Founder confirmed the goal to author required non-frontend work toward detailed completion before the dedicated frontend discussion. | [[academy-non-frontend-authoring-workflow-decision-v1.0|Workflow direction]] also approves the preceding Infra batch at preliminary input scope only, not open options or development. |
+| D-590 | Direction | Founder approved the focused Auth design at its stated working scope and directed continued non-frontend design. | [[academy-auth-focused-design-batch-approval-v1.0|Approval]] leaves detailed Auth decisions and development authority open. |
 
 ## Changelog
 

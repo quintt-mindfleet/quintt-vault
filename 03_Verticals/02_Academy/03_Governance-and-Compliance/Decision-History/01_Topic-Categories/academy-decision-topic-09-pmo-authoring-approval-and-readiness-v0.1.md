@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 418; indexed master decisions D-001–589. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 419; indexed master decisions D-001–590. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -478,6 +478,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-586** — Founder approved eight local development designs at their stated working scope and directed the next batch.
 - **D-587** — Founder approved eight development-readiness components at their stated working scope and directed the next batch.
 - **D-588** — Founder approved eight Platform responsibility maps at their stated working scope and directed the next batch.
+- **D-590** — Founder approved the focused Auth design at its stated working scope and directed continued non-frontend design.
 
 
 <!-- DECISION-IDS:END -->
