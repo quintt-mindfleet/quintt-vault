@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 463 |
+| `04_Architecture` | 464 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 529 |
+| `09_Engineering-and-Build` | 530 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -314,4 +314,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-620:** [[academy-persona-support-operation-contract-approval-v1.0|Persona and support operations approved at working scope]]; [[academy-identity-operation-contracts-batch-v0.1|25 identity and recovery operations]] approved at working scope (D-621). No identity provider, product tests or development are approved.
 
-**D-621:** [[academy-identity-operation-contract-approval-v1.0|Identity and recovery operations approved at working scope]]; [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] drafted. No job schedule, queue, product tests or development are approved.
+**D-621:** [[academy-identity-operation-contract-approval-v1.0|Identity and recovery operations approved at working scope]]; [[academy-worker-execution-contracts-batch-v0.1|25 background work contracts]] approved at working scope (D-622). No job schedule, queue, product tests or development are approved.
+
+**D-622:** [[academy-worker-execution-contract-approval-v1.0|Background work contracts approved at working scope]]; [[academy-protected-artifact-lifecycle-contracts-batch-v0.1|25 protected artifact lifecycle contracts]] drafted. No storage provider, product tests or development are approved.

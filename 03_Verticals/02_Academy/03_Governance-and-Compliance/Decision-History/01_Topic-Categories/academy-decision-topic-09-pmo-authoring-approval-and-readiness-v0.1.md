@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 446; indexed master decisions D-001–621. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 447; indexed master decisions D-001–622. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -506,6 +506,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-619** — Founder approved the 25 learning, assessment and qualification operation contracts at working scope and…
 - **D-620** — Founder approved the 25 persona, oversight and support operation contracts at working scope and directed the…
 - **D-621** — Founder approved the 25 identity, recovery and role-context operation contracts at working scope and directed…
+- **D-622** — Founder approved the 25 background work execution and recovery contracts at working scope and directed the next…
 
 
 <!-- DECISION-IDS:END -->

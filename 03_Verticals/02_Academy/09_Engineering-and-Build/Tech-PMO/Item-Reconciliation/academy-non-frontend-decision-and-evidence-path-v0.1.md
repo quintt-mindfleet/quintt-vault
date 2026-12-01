@@ -59,4 +59,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Identity and recovery operations:** [[academy-identity-operation-contracts-batch-v0.1|25 Auth operations]], approved at working scope (D-621), detail account separation, address proof, renewal, recovery, session and scoped authority. Provider and unexecuted verification remain open.
 
-**Background execution:** [[academy-worker-execution-contracts-batch-v0.1|25 scoped work contracts]] specify trigger, current authority, factual outcome, retries and recovery; no selected queue, schedule or executed tests.
+**Background execution:** [[academy-worker-execution-contracts-batch-v0.1|25 scoped work contracts]], approved at working scope (D-622), specify trigger, current authority, factual outcome, retries and recovery; no selected queue, schedule or executed tests.
+
+**Protected artifacts:** [[academy-protected-artifact-lifecycle-contracts-batch-v0.1|25 lifecycle contracts]] draft evidence ownership, current access, retrieval, disposition and recovery boundaries; policy, storage and unexecuted verification remain open.
