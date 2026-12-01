@@ -6,7 +6,7 @@ status: draft
 
 # Persona interaction discussion — eight conceptual briefs
 
-Following [[academy-access-examples-batch-approval-v1.0|D-578]], these briefs describe selected Academy journeys with its existing distinct AI identities. They are intended to support a **Founder-led frontend conversation**, not approve visual design, UI, new charters or expanded permissions. Personas remain within Platform for now; QUINT is governed technology and conceptual Founder oversight, not a replacement persona or human approver.
+Following [[academy-access-examples-batch-approval-v1.0|D-578]], these briefs, approved at discussion scope under [[academy-persona-interaction-batch-approval-v1.0|D-579]], describe selected Academy journeys with its existing distinct AI identities. They are intended to support a **Founder-led frontend conversation**, not approve visual design, UI, new charters or expanded permissions. Personas remain within Platform for now; QUINT is governed technology and conceptual Founder oversight, not a replacement persona or human approver.
 
 | Brief | People and AI identities |
 |---|---|
