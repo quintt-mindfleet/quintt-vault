@@ -108,4 +108,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-640:** [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 temporal decision and evidence contracts]] approved at working scope (D-641). These are not implemented controls, executed checks, selected terms or a completion percentage; actual commit-time proof remains open. Statuses and development gates remain unchanged.
 
-**Later update — D-641:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] drafted. No live assessment, implementation, product checks or completion percentage is claimed; actual commit proof remains open. Statuses and development gates remain unchanged.
+**Later update — D-641:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] approved at working scope (D-642). No live assessment, implementation, product checks or completion percentage is claimed; actual commit proof remains open. Statuses and development gates remain unchanged.
+
+**Later update — D-642:** [[academy-notice-content-contracts-batch-v0.1|25 notice content contracts]] drafted. These are not approved live templates, sent messages, executed checks or a completion percentage; expiry-at-commit proof remains open. Statuses and development gates remain unchanged.

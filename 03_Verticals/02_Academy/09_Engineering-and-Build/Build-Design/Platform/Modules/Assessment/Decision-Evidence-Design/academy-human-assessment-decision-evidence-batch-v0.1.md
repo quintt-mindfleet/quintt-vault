@@ -6,6 +6,8 @@ status: draft
 
 # Human assessment decision evidence — 25 design contracts
 
+**Working approval:** [[academy-human-assessment-decision-evidence-approval-v1.0|D-642]] approves this batch at its stated working scope; staffing, live use and verification remain open.
+
 Following [[academy-temporal-decision-evidence-contracts-approval-v1.0|D-641]], this batch makes [[academy-human-assessment-batch-v0.1|working human assessment design]] more concrete: seven intake/assignment requirements, six AG dimensions, eight FDE capability areas and four outcome/qualification handoffs. The controlled [[academy-assessment-and-certification-architecture-v1.2|assessment architecture]], [[ag-assessment-complete-content-proposal-v0.1|AG standard]], [[fde-independent-human-decision-standards-v1.0|FDE standard]] and later decisions prevail. This is a proposed evidence and service design, not a new rubric, threshold, permission, selected provider, implemented workflow, live assessment or completed detailed design.
 
 ## Shared evidence record and decision semantics

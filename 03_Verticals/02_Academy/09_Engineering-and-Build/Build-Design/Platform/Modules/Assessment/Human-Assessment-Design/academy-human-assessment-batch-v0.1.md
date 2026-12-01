@@ -24,4 +24,4 @@ Open: exact operational policies, reviewer capacity, legal/retention, provider, 
 
 **Further working detail:** [[academy-learning-assessment-operation-contracts-batch-v0.1|25 learning, human assessment and qualification operation contracts]], approved at working scope (D-619), propose exact requests, authority, evidence and unexecuted checks. They do not settle assessment policy, appoint reviewers or execute tests.
 
-**Further working detail:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] detail controlled AG and FDE criteria, evidence and handoffs without creating a numeric rubric or authorising live assessment.
+**Further working detail:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] are approved at working scope (D-642) and detail controlled AG and FDE criteria, evidence and handoffs without creating a numeric rubric or authorising live assessment.
