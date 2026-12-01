@@ -102,4 +102,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-637:** [[academy-service-handler-algorithms-batch-v0.1|25 service-handler algorithms]] approved at working scope (D-638). These are not executable code, implemented controls, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-638:** [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] drafted. These are not selected schema, implemented controls, executed checks or a project completion percentage; expiry-at-commit proof remains open. Statuses and development gates remain unchanged.
+**Later update — D-638:** [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] approved at working scope (D-639). These are not selected schema, implemented controls, executed checks or a project completion percentage; expiry-at-commit proof remains open. Statuses and development gates remain unchanged.
+
+**Later update — D-639:** [[academy-database-concurrency-schedules-batch-v0.1|25 database concurrency schedules]] drafted and unexecuted. These are not implemented controls, test results or a completion percentage; expiry-at-commit proof remains open. Statuses and development gates remain unchanged.

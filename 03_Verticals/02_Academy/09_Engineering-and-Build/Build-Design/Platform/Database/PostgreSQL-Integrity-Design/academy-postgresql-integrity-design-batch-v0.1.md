@@ -6,6 +6,8 @@ status: draft
 
 # PostgreSQL integrity design — 25 candidate strategies
 
+**Working approval:** [[academy-postgresql-integrity-design-approval-v1.0|D-639]] approves this batch at its stated working scope; physical choices and expiry-at-commit proof remain open.
+
 Following [[academy-service-handler-algorithms-approval-v1.0|D-638]], these proposals refine [[academy-record-integrity-specifications-batch-v0.1|D22 records]], [[academy-commit-boundary-specifications-batch-v0.1|T24 commit cuts]], [[academy-record-access-enforcement-contracts-batch-v0.1|P23 access]] and [[academy-service-handler-algorithms-batch-v0.1|A29 handlers]]. They turn logical invariants into concrete candidate keys, constraints and concurrent-write strategies. The approved initial direction is one PostgreSQL database, not a selected version, DDL, schema, migration tool, managed service, isolation level or RLS implementation. Names and illustrative data structures are logical, not actual tables or development authority; a selected alternative must prove equivalent invariants.
 
 ## Physical-design discipline

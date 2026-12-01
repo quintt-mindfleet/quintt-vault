@@ -93,4 +93,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Service handlers:** [[academy-service-handler-algorithms-batch-v0.1|25 proposed ordered algorithms]], approved at working scope (D-638), specify checks, guarded transitions, disclosure and recovery. Physical mechanism and verification remain open.
 
-**PostgreSQL integrity:** [[academy-postgresql-integrity-design-batch-v0.1|25 proposed physical strategies]] specify candidate keys, constraints and concurrency. Proving expiry at actual commit, physical choices and verification remain open.
+**PostgreSQL integrity:** [[academy-postgresql-integrity-design-batch-v0.1|25 proposed physical strategies]], approved at working scope (D-639), specify candidate keys, constraints and concurrency. Proving expiry at actual commit, physical choices and verification remain open.
+
+**Concurrency verification:** [[academy-database-concurrency-schedules-batch-v0.1|25 synthetic schedules]] specify barriers, expected invariants and evidence; none executed. Expiry-at-commit evidence and physical design remain open.
