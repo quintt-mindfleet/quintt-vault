@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 98; indexed master decisions D-001–606. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 99; indexed master decisions D-001–607. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -158,6 +158,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-597** — Founder approved clock and credit calculation specifications at working scope and directed further non-frontend…
 - **D-604** — Founder selected full credit expiring one year after formal removal for specified paid sponsored unstarted FDE…
 - **D-605** — Founder selected credit validity strictly before expiry and at committed redemption.
+- **D-607** — Founder approved working reconciliation of clock, credit and API repository decisions and directed further…
 
 
 <!-- DECISION-IDS:END -->
