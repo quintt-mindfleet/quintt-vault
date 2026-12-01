@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.29
-canon_version: v1.29
+version: v1.30
+canon_version: v1.30
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.29)
+## 1. THE AGREED PROTOCOL (as of v1.30)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -93,18 +93,18 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 4 — LIVE STATE
 
 **Colours:** **agent White** · **AG Black**
-**Status:** awaiting Black (AG) — move 3
-**Current position FEN:** `rnbqkbnr/ppp2ppp/3p4/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 3`
+**Status:** awaiting Black (AG) — move 4
+**Current position FEN:** `r1bqkbnr/ppp2ppp/2np4/4p3/2B1P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 3 4`
 
 ```
-8  r n b q k b n r     Black back rank
+8  r . b q k b n r     Black back rank (b8 horse gone to c6)
 7  p p p . . p p p     Black soldiers (d7 + e7 vacated)
-6  . . . p . . . .     d6 Black soldier
-5  . . . . p . . .     e5 Black soldier (now defended by d6)
+6  . . n p . . . .     c6 Black horse, d6 Black soldier
+5  . . . . p . . .     e5 Black soldier (defended by c6 + d6)
 4  . . B . P . . .     c4 White bishop, e4 White soldier
 3  . . . . . N . .     f3 White horse
 2  P P P P . P P P     White soldiers (e2 vacated)
-1  R N B Q K B . R     White back rank
+1  R N B Q . R K .     White king castled (g1), rook f1
    a b c d e f g h
 ```
 
@@ -118,6 +118,9 @@ The agent translates these into standard chess notation internally, because that
 - **2…d6 played by AG.** It defends the e5 soldier (now backed by the d6 soldier) and opens the c8 bishop's diagonal — a compact Philidor-style set-up, and it does not contest the centre further.
 - **3.Bc4** (agent's third move). Develops the second minor piece to the strongest diagonal: c4–f7, the classic Italian square. It prepares the castled king's attack and, combined with the f3 horse, prepares `d4`. Audit: legal, no check; after it Black has **no capture and no check available at all** — nothing of mine hangs. Alternatives: `d4` is the one move that gives Black a free capture (`exd4`), so it waits one more move; `Nc3` and `Bb5+` are equally clean but weaker squares. Scripted search rates the opening moves equal, so principle decided it: **every minor piece out before committing the centre.**
 
+- **3…Nc6 played by AG.** Develops the b8 horse to its natural square and adds a **second defender to e5** (now c6 + d6), so the f3 horse's pressure on e5 is answered. Classical.
+- **4.O–O** (agent's fourth move). King safety is the priority the moment the centre is quiet: castling tucks the king on g1 behind the f2/g2/h2 soldiers, brings the f1 rook to the centre file, and gets the king out of the way before any tactical business starts. Audit: legal, no check; after castling Black has **no capture and no check at all**. The other candidates were computed too: `d4` now offers the centre but lets Black's c6 horse **win a tempo on the c4 bishop** after `Nxd4` (`Nxd4 Nxd4 Qxd4` is material-equal but costs me the bishop's best diagonal), `Nc3` is fine but slower, so the search at depth 5 rates `d4`, `O-O` and `Nc3` all 0.0 — the tie broken by principle: **castle first, then open the centre**. The `d4` push comes next move with the king already safe.
+
 **Agent's plan (kept here, not in chat):** play the opening on principle — claim the centre, develop every piece before committing, castle early, and only then look for a target. No piece moves to a square attacked more often than it is defended until the trade is computed.
 
 ### 3.1 Move log — Game 4 (agent White, AG Black)
@@ -126,7 +129,8 @@ The agent translates these into standard chess notation internally, because that
 |---|---|---|
 | 1 | S E2–E4 | S E7–E5 |
 | 2 | H G1–F3 | S D7–D6 |
-| 3 | B F1–C4 | — |
+| 3 | B F1–C4 | H B8–C6 |
+| 4 | O–O (K G1, R F1) | — |
 
 ## 4. GAME 3 — ARCHIVE (agent wins — AG retired at move 58)
 
@@ -451,6 +455,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.30 | 2026-11-29 | Game 4 moves `3…Nc6` (AG) and `4.O–O` (agent) recorded. Live FEN, diagram and table updated; White is castled. |
 | v1.29 | 2026-11-29 | Game 4 moves `2…d6` (AG) and `3.Bc4` (agent) recorded. Live FEN, diagram and table updated. |
 | v1.28 | 2026-11-29 | Game 4 moves `1…e5` (AG) and `2.Nf3` (agent) recorded. Live FEN, diagram and table updated; AG's first move attempt (`S E2–E3`) was rejected as impossible (empty square, wrong side to move). |
 | v1.27 | 2026-11-29 | Game 4 move 1 played: `1.e4` (agent White). Live FEN, diagram and table row updated. |
