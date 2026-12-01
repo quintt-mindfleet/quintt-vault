@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 428 |
+| `04_Architecture` | 429 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 322 |
+| `09_Engineering-and-Build` | 331 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -250,4 +250,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-585:** [[academy-completion-criteria-batch-approval-v1.0|Completion criteria]] approved at planning scope; [[academy-local-design-batch-v0.1|eight local development designs]] were later approved at working scope under D-586. No setup or execution authorised.
 
-**D-586:** [[academy-local-design-batch-approval-v1.0|Local design]] approved at working scope; [[academy-development-readiness-batch-v0.1|eight readiness components]] start TP-04 authoring. No setup or execution authorised.
+**D-586:** [[academy-local-design-batch-approval-v1.0|Local design]] approved at working scope; [[academy-development-readiness-batch-v0.1|eight readiness components]] were later approved at working scope under D-587. No setup or execution authorised.
+
+**D-587:** [[academy-development-readiness-batch-approval-v1.0|Readiness components]] approved at working scope; [[academy-platform-ownership-batch-v0.1|eight Platform responsibility maps]] remain drafts. No green flag or execution authorised.

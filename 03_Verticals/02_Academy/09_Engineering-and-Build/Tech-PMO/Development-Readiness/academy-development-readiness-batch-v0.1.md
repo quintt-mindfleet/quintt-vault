@@ -6,7 +6,7 @@ status: draft
 
 # Development readiness package — eight draft components
 
-Following [[academy-local-design-batch-approval-v1.0|D-586]], this batch starts authoring **TP-04: development readiness and Founder approval package**. These eight components specify the future evidence and decisions needed for a meaningful green-flag review. They are not a completed package, a passed readiness check or an approval to develop.
+Following [[academy-local-design-batch-approval-v1.0|D-586]], this batch, approved at working scope under [[academy-development-readiness-batch-approval-v1.0|D-587]], starts authoring **TP-04: development readiness and Founder approval package**. These eight working components specify the future evidence and decisions needed for a meaningful green-flag review. They are not a completed package, a passed readiness check or an approval to develop.
 
 | Component | Purpose |
 |---|---|
