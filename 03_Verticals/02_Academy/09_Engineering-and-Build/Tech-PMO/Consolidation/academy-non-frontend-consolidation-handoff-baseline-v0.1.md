@@ -14,6 +14,8 @@ Following the Founder's approval of the focused consolidation approach ([[academ
 
 **Next focused handoff:** [[academy-learning-persona-privacy-handoff-v0.1|Learning, assessment, persona and privacy]] develops G10–G18 and relevant interface/verification dependencies; [[academy-communications-event-coverage-handoff-v0.1|the 49-event crosswalk]] distinguishes exact matches from remaining reconciliation. No gaps are automatically closed.
 
+**Founder discussion package:** [[academy-founder-discussion-handoff-v0.1|single handoff]] consolidates known decisions, holds, frontend/infra inputs and the existing gap ledger; it does not claim complete design or close the items.
+
 ## What is counted and what is not
 
 The register contains **34 planning items**, all **in progress**: 28 core non-frontend/cross-cutting items, five infrastructure items with preliminary input only, and one frontend item for a separate Founder-led discussion. The 28 includes four Tech PMO items which also depend on frontend and infrastructure outputs. These categories partition the same 34 rows below; they are not new scope units or verified complete requirements. Working-scope approvals of batches are not detailed-item approval. The latest [[academy-retrieval-projection-contracts-batch-v0.1|retrieval projections]] remain a draft pending their own working-scope review: approving this consolidation approach is not automatically approval of that prior batch. No defensible overall completion percentage or fixed completion forecast exists yet.
