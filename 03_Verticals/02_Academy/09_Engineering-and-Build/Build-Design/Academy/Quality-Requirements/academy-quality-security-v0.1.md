@@ -19,4 +19,4 @@ status: draft
 
 **Status:** All verification is future candidate work, not a passed test, selected tool, quantitative target or release finding. Formalise applicable measurement, owner, evidence location and gate in the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO]] before seeking Founder approval of the completed plan. No implementation or deployment is authorised.
 
-**Further working detail:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 adversarial assurance scenarios]] propose concrete misuse conditions, independent controls and unexecuted synthetic probes; they do not claim vulnerabilities, tested controls or security certification.
+**Further working detail:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 adversarial assurance scenarios]] are approved at working scope (D-635) and propose concrete misuse conditions, independent controls and unexecuted synthetic probes; they do not claim vulnerabilities, tested controls or security certification.

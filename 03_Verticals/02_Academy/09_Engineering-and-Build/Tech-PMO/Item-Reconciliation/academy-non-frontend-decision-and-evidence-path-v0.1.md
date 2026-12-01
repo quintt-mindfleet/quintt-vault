@@ -85,4 +85,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **External-service boundaries:** [[academy-external-service-boundary-contracts-batch-v0.1|25 candidate contracts]], approved at working scope (D-634), specify minimum data, provider-specific evidence and uncertain-effect handling. Provider evaluation, legal/terms review and product verification remain open.
 
-**Adversarial assurance:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 unexecuted threat-and-control scenarios]] specify misuse paths, independent safeguards and synthetic verification. Actual risk assessment, controls and evidence remain open.
+**Adversarial assurance:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 unexecuted threat-and-control scenarios]], approved at working scope (D-635), specify misuse paths, independent safeguards and synthetic verification. Actual risk assessment, controls and evidence remain open.
+
+**Reconciliation:** [[academy-reconciliation-playbooks-batch-v0.1|25 proposed playbooks]] specify owning evidence, conditional interventions and closure boundaries. Operating authorisation, staffing and drills remain open.

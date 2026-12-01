@@ -6,6 +6,8 @@ status: draft
 
 # Adversarial assurance — 25 threat-and-control scenarios
 
+**Working approval:** [[academy-adversarial-assurance-approval-v1.0|D-635]] approves this batch at its stated working scope; controls, implementation and verification remain open.
+
 Following [[academy-external-service-boundary-approval-v1.0|D-634]], these scenarios refine [[academy-record-access-enforcement-contracts-batch-v0.1|record access]], [[academy-commit-boundary-specifications-batch-v0.1|transaction cuts]], [[academy-external-service-boundary-contracts-batch-v0.1|external-service boundaries]] and [[academy-cross-domain-acceptance-scenarios-batch-v0.1|synthetic acceptance]]. They identify concrete misuse or failure paths, independent safeguards, safe handling and future verification. They are **unexecuted** security design proposals, not evidence of a vulnerability, a selected security product, an actual risk rating, permission to access a live system or an exhaustive threat model. Existing controlled authority and later decisions prevail.
 
 ## Assurance and evidence boundary

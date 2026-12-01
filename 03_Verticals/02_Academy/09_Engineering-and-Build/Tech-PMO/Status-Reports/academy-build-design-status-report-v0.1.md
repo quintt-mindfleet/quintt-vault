@@ -94,4 +94,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-633:** [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] approved at working scope (D-634). These are not selected providers, completed due diligence, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-634:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 adversarial assurance scenarios]] drafted. These are not identified production vulnerabilities, implemented controls, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-634:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 adversarial assurance scenarios]] approved at working scope (D-635). These are not identified production vulnerabilities, implemented controls, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-635:** [[academy-reconciliation-playbooks-batch-v0.1|25 reconciliation playbooks]] drafted. These are not staffed operational procedures, executed drills or a project completion percentage. Statuses and development gates remain unchanged.
