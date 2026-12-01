@@ -44,11 +44,19 @@ The Founder wants an AI-native experience centred on identifiable AI personas, n
 
 None of these tools alone supplies a finished high-quality character, animation rig, voice, reliable lip sync, governance or accessible UI. Gaussian splatting is worth evaluating for scanned scenes if needed, but should not be assumed to be the right representation for an expressive, deforming speaking character. Evaluate actual asset quality, commercial rights, authoring and runtime costs, offline/self-hosting options, device performance, privacy and supplier dependencies before choosing. No library or provider has been approved.
 
+### Founder clarification — text interaction and QUINT exploration
+
+- The Founder confirmed QUINT as **an abstract, recognisable governing presence**. Explore the historical five Möbius-inspired loop concept, including whether a shared visual form might serve both the mark and the animated QUINT presence. A shared mark is an option, not a final logo or visual identity decision.
+- The Founder wants an initial **3D persona-style element that adapts to different screen sizes**. The current release's interactive AI conversation is **text-based**; facial expressions, lip sync and conversational voice are not needed for this release. Conversational voice and greater avatar realism can be explored in phase two, without treating that phase or its implementation as approved.
+- This conversational-voice direction does not by itself remove the separate first-release direction for **prepared English lesson audio** in [[academy-product-scope-and-first-release-boundary-v0.8|Academy scope]] §§2 and 5. Prepared lesson audio is not a live voice conversation. Any change to that separate scope needs explicit review.
+- An AI-generated [[quint-governance-presence-exploration.png|QUINT presence concept]] was offered as two visual options and the Founder selected one for exploration. It is a **2D still**, not a 3D model or animated asset. It is not proven to contain five mathematically valid Möbius strips; the rendering and its colours are not a final logo, approved palette, trademark clearance, or approval of an implementation. Use it to discuss form, material and mood, not to claim that a governance control has been verified.
+- Illustrative responsive placement, non-visual/text access, a still or reduced-motion alternative, and real state-driven communication remain to be designed and tested. Never use the visual alone to communicate permissions or falsely imply a completed check.
+
 ### Founder discussion questions
 
-1. Should QUINT be a recognisable abstract governing presence, a visible named system status, or another visual concept—and when should it appear?
-2. Should personas resemble realistic humans, stylised humans, or distinctive non-human identities? How realistic should their conversation feel, and should voice be optional?
-3. Which identity and scenario should be explored first? A concept model is distinct from the later two or three sample layouts for the same screen.
+1. What should the QUINT concept communicate most strongly: continuity and connection, or the five foundations as individually recognisable elements? Can one mark also be its animated presence?
+2. Which persona and first-use scenario should we explore once QUINT's direction is clearer? Specific persona form, motion, colours and toolchain remain open.
+3. Does the Founder intend any change to **prepared lesson audio**, or is only interactive conversational voice deferred? Existing lesson-audio scope remains unchanged unless separately revised.
 
 ## Change log
 
@@ -56,3 +64,4 @@ None of these tools alone supplies a finished high-quality character, animation 
 |---|---|---|
 | 0.1 | Created company-wide identity work area and recorded Founder design inputs. | Discussion draft; no visual design or technology selected. |
 | Discussion update | Recorded stage-one milestone, Founder’s 3D/persona exploration, candidate interaction principles and tool research in this same document. | Founder requested discussion; all personality, visual and technology recommendations remain open. |
+| Concept exploration | Recorded abstract QUINT direction, text-only AI conversation for this release, a responsive persona element and the selected still for discussion. | The concept selection is a visual preference, not approval of a logo, palette, finished model, conversational voice, change to prepared lesson audio or development. |
