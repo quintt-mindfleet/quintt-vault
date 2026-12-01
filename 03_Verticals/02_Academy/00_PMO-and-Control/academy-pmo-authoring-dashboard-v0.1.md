@@ -339,4 +339,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-573:** [[academy-technical-options-batch-approval-v1.0|Technical comparisons]] approved at preparation scope; [[academy-cross-domain-handoff-details-batch-v0.1|eight handoff details]] were later approved at working scope under D-574. No tool selection or implementation authorised.
 
-**D-574:** [[academy-cross-domain-handoff-details-approval-v1.0|Handoff details]] approved at working scope; [[academy-exception-handling-batch-v0.1|eight operational exception packs]] remain drafts. No implementation or execution authorised.
+**D-574:** [[academy-cross-domain-handoff-details-approval-v1.0|Handoff details]] approved at working scope; [[academy-exception-handling-batch-v0.1|eight operational exception packs]] were later approved at working scope under D-575. No implementation or execution authorised.
+
+**D-575:** [[academy-exception-handling-batch-approval-v1.0|Exception handling packs]] approved at working scope; [[academy-communications-event-detail-batch-v0.1|ten communications event detail packs]] remain drafts. No messages sent or execution authorised.

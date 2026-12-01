@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 30 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 416 |
+| `04_Architecture` | 417 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 221 |
+| `09_Engineering-and-Build` | 232 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -226,4 +226,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-573:** [[academy-technical-options-batch-approval-v1.0|Technical comparisons]] approved at preparation scope; [[academy-cross-domain-handoff-details-batch-v0.1|eight handoff details]] were later approved at working scope under D-574. No tool selection or implementation authorised.
 
-**D-574:** [[academy-cross-domain-handoff-details-approval-v1.0|Handoff details]] approved at working scope; [[academy-exception-handling-batch-v0.1|eight operational exception packs]] remain drafts. No implementation or execution authorised.
+**D-574:** [[academy-cross-domain-handoff-details-approval-v1.0|Handoff details]] approved at working scope; [[academy-exception-handling-batch-v0.1|eight operational exception packs]] were later approved at working scope under D-575. No implementation or execution authorised.
+
+**D-575:** [[academy-exception-handling-batch-approval-v1.0|Exception handling packs]] approved at working scope; [[academy-communications-event-detail-batch-v0.1|ten communications event detail packs]] remain drafts. No messages sent or execution authorised.

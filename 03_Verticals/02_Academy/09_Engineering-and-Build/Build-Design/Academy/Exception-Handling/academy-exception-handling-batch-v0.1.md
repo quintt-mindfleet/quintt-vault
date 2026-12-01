@@ -6,7 +6,7 @@ status: draft
 
 # Operational exception handling — eight draft packs
 
-Following [[academy-cross-domain-handoff-details-approval-v1.0|D-574]], this batch develops 32 selected exception treatments across eight areas. Each distinguishes safe immediate treatment, information to affected people, functional ownership and evidence/open work. These are planning drafts, not operational playbooks, service commitments or exhaustive coverage.
+Following [[academy-cross-domain-handoff-details-approval-v1.0|D-574]], this batch, approved at working scope under [[academy-exception-handling-batch-approval-v1.0|D-575]], develops 32 selected exception treatments across eight areas. Each distinguishes safe immediate treatment, information to affected people, functional ownership and evidence/open work. These are working designs, not operational playbooks, service commitments or exhaustive coverage.
 
 | Pack | Scope |
 |---|---|
