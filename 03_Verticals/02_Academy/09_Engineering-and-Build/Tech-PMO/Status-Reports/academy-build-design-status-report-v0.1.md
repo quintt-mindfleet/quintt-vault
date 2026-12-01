@@ -46,4 +46,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Subsequent work:** [[academy-source-design-trace-batch-01-v0.1|25 scoped trace entries]] and [[academy-source-design-resolution-plan-01-v0.1|working operational resolutions]] have since been drafted under D-609. They are not an exhaustive audit or final item approval; the register remains authoritative for status.
 
-**Later update:** First 25 scoped trace entries approved at working scope (D-610); [[academy-source-design-trace-batch-02-v0.1|25 further scoped entries]] drafted. Together 50 is a trace-unit count, not a completed requirements or overall-progress percentage. Current item statuses remain in the register.
+**Later update:** First 25 scoped trace entries approved at working scope (D-610); [[academy-source-design-trace-batch-02-v0.1|25 further scoped entries]] approved at working scope (D-611). Together 50 is a trace-unit count, not a completed requirements or overall-progress percentage. Current item statuses remain in the register.
+
+**Later update — D-611:** [[academy-communications-event-handoff-contracts-batch-v0.1|25 event-specific handoff contracts]] drafted. These build on existing business events and are not 25 new requirements or a project completion percentage; statuses and development gates remain unchanged.
