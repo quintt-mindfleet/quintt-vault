@@ -41,4 +41,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Current handoffs:** [[academy-communications-event-handoff-contracts-batch-v0.1|25 event-specific contracts]], approved at working scope (D-612), connect owner facts, recipient checks, stale-state handling and recovery. These are proposed interfaces, not new business decisions, an exhaustive audit or executed tests.
 
-**Privacy lifecycle:** [[academy-privacy-lifecycle-contract-batch-v0.1|25 scoped contracts]] advance verified requests, record-specific decisions, deletion/restriction reconciliation and restore protection; legal and operational dependencies remain open.
+**Privacy lifecycle:** [[academy-privacy-lifecycle-contract-batch-v0.1|25 scoped contracts]], approved at working scope (D-613), advance verified requests, record-specific decisions, deletion/restriction reconciliation and restore protection; legal and operational dependencies remain open.
+
+**Recovery cases:** [[academy-operational-recovery-case-batch-v0.1|25 scenario-specific recovery contracts]] propose containment, reconciliation and evidence-based exit against existing runbooks. Staffing, tooling and unexecuted drills remain open.

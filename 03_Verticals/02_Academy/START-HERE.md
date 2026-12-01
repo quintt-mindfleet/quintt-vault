@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 454 |
+| `04_Architecture` | 455 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 520 |
+| `09_Engineering-and-Build` | 521 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -296,4 +296,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-611:** [[academy-source-design-trace-batch-02-approval-v1.0|Second trace batch approved at working scope]]; [[academy-communications-event-handoff-contracts-batch-v0.1|25 cross-module communications handoff contracts]] approved at working scope (D-612). No exhaustive audit, product tests or development are claimed.
 
-**D-612:** [[academy-communications-event-handoff-approval-v1.0|Communications handoffs approved at working scope]]; [[academy-privacy-lifecycle-contract-batch-v0.1|25 privacy and data lifecycle contracts]] drafted. Rights, lawful basis and retention require qualified review; no product tests or development are claimed.
+**D-612:** [[academy-communications-event-handoff-approval-v1.0|Communications handoffs approved at working scope]]; [[academy-privacy-lifecycle-contract-batch-v0.1|25 privacy and data lifecycle contracts]] approved at working scope (D-613). Rights, lawful basis and retention require qualified review; no product tests or development are claimed.
+
+**D-613:** [[academy-privacy-lifecycle-contract-approval-v1.0|Privacy and lifecycle contracts approved at working scope]]; [[academy-operational-recovery-case-batch-v0.1|25 operational recovery case contracts]] drafted. No operational staffing, product tests or development are claimed.
