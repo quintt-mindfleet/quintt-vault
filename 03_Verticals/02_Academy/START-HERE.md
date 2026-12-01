@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 460 |
+| `04_Architecture` | 461 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 526 |
+| `09_Engineering-and-Build` | 527 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -308,4 +308,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-617:** [[academy-retrieval-source-family-contract-approval-v1.0|Retrieval family contracts approved at working scope]]; [[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]] approved at working scope (D-618). No live offers, product tests or development are approved.
 
-**D-618:** [[academy-commercial-operation-contract-approval-v1.0|Commercial operation contracts approved at working scope]]; [[academy-learning-assessment-operation-contracts-batch-v0.1|25 learning, assessment and qualification operations]] drafted. No new assessment rules, product tests or development are approved.
+**D-618:** [[academy-commercial-operation-contract-approval-v1.0|Commercial operation contracts approved at working scope]]; [[academy-learning-assessment-operation-contracts-batch-v0.1|25 learning, assessment and qualification operations]] approved at working scope (D-619). No new assessment rules, product tests or development are approved.
+
+**D-619:** [[academy-learning-assessment-operation-contract-approval-v1.0|Learning and assessment operations approved at working scope]]; [[academy-persona-support-operation-contracts-batch-v0.1|25 persona, oversight and support operations]] drafted. No actor inventory, product tests or development are approved.

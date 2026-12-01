@@ -95,4 +95,6 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-617:** [[academy-retrieval-source-family-contract-approval-v1.0|Retrieval family contracts approved at working scope]]; [[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]] approved at working scope (D-618). No live offers, product tests or development are approved.
 
-**D-618:** [[academy-commercial-operation-contract-approval-v1.0|Commercial operation contracts approved at working scope]]; [[academy-learning-assessment-operation-contracts-batch-v0.1|25 learning, assessment and qualification operations]] drafted. No new assessment rules, product tests or development are approved.
+**D-618:** [[academy-commercial-operation-contract-approval-v1.0|Commercial operation contracts approved at working scope]]; [[academy-learning-assessment-operation-contracts-batch-v0.1|25 learning, assessment and qualification operations]] approved at working scope (D-619). No new assessment rules, product tests or development are approved.
+
+**D-619:** [[academy-learning-assessment-operation-contract-approval-v1.0|Learning and assessment operations approved at working scope]]; [[academy-persona-support-operation-contracts-batch-v0.1|25 persona, oversight and support operations]] drafted. No actor inventory, product tests or development are approved.

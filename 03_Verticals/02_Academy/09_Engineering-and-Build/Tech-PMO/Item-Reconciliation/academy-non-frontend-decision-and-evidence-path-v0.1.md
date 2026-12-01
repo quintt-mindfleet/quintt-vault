@@ -53,4 +53,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Commercial operations:** [[academy-commercial-operation-contracts-batch-v0.1|25 operation-level contracts]], approved at working scope (D-618), advance scoped inputs, authority, state, race handling and recovery; offers and physical mechanisms remain open.
 
-**Learning and human assessment operations:** [[academy-learning-assessment-operation-contracts-batch-v0.1|25 source-linked operations]] detail content, progress, assessment, human review, qualification and credential issuance; assessment staffing and unexecuted verification remain open.
+**Learning and human assessment operations:** [[academy-learning-assessment-operation-contracts-batch-v0.1|25 source-linked operations]], approved at working scope (D-619), detail content, progress, assessment, human review, qualification and credential issuance; assessment staffing and unexecuted verification remain open.
+
+**Persona, oversight and support operations:** [[academy-persona-support-operation-contracts-batch-v0.1|25 source-linked operations]] detail independent authority, denied-request review, pause/restart, memory and human handoffs. No actor inventory, provider or tests are approved.
