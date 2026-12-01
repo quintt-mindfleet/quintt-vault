@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 456; indexed master decisions D-001–631. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 457; indexed master decisions D-001–632. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -516,6 +516,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-629** — Founder approved the 25 cross-domain event contracts at working scope and directed the next batch.
 - **D-630** — Founder approved the 25 state transition contracts at working scope and directed the next batch.
 - **D-631** — Founder approved the 25 record integrity specifications at working scope and directed the next batch.
+- **D-632** — Founder approved the 25 record access enforcement contracts at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

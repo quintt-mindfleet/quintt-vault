@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 240; indexed master decisions D-001–631. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 241; indexed master decisions D-001–632. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -300,6 +300,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-598** — Founder approved the access enforcement specifications at working scope and directed further non-frontend work.
 - **D-603** — Founder selected India-time calendar anniversaries and programme access valid strictly before expiry.
 - **D-621** — Founder approved the 25 identity, recovery and role-context operation contracts at working scope and directed…
+- **D-632** — Founder approved the 25 record access enforcement contracts at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
