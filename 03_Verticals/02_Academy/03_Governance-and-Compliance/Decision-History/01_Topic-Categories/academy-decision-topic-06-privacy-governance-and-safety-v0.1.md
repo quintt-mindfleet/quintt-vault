@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 167; indexed master decisions D-001–608. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 168; indexed master decisions D-001–609. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -227,6 +227,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-542** — Founder approved the presented Level 4 clock reconciliation/evidence and data-rights/protected-evidence working…
 - **D-561** — Founder approved the eight connected operation, record, policy and evidence traces at their stated…
 - **D-600** — Founder approved full-scope retrieval and protected-source specifications at working scope and directed further…
+- **D-609** — Founder directed completion of remaining non-frontend design in batches of 20–25 trace/design items, without…
 
 
 <!-- DECISION-IDS:END -->

@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 450 |
+| `04_Architecture` | 451 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 464 |
+| `09_Engineering-and-Build` | 491 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -289,3 +289,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-607:** [[academy-clock-credit-design-reconciliation-approval-v1.0|Founder-decision reconciliation approved at working scope]]; [[academy-human-assessment-batch-v0.1|human assessment and qualification workflow]] drafted. No product tests, development or release are authorised.
 
 **D-608:** [[academy-human-assessment-design-approval-v1.0|Human assessment workflow approved at working scope]]; [[academy-build-design-status-report-v0.1|build-design status report]] records current progress and remaining work.
+
+**D-609:** [[academy-bulk-nonfrontend-completion-direction-v1.0|Bulk non-frontend completion direction]]; [[academy-source-design-trace-batch-01-v0.1|25 scoped source-to-design traces]] drafted. This is not exhaustive coverage, a passed product test or development approval.

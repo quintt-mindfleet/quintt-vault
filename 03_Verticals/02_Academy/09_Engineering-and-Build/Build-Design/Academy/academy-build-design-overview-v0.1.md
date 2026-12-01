@@ -76,3 +76,5 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 **D-607:** [[academy-clock-credit-design-reconciliation-approval-v1.0|Founder-decision reconciliation approved at working scope]]; [[academy-human-assessment-batch-v0.1|human assessment and qualification workflow]] drafted. No product tests, development or release are authorised.
 
 **D-608:** [[academy-human-assessment-design-approval-v1.0|Human assessment workflow approved at working scope]]; [[academy-build-design-status-report-v0.1|build-design status report]] records current progress and remaining work.
+
+**D-609:** [[academy-bulk-nonfrontend-completion-direction-v1.0|Bulk non-frontend completion direction]]; [[academy-source-design-trace-batch-01-v0.1|25 scoped source-to-design traces]] drafted. This is not exhaustive coverage, a passed product test or development approval.

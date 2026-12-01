@@ -626,6 +626,7 @@ tags: [academy, pmo, decisions, living]
 | D-606 | Decision | Founder selected API inside Platform repository initially. | [[academy-api-platform-repository-decision-v1.0|Controlled decision]] preserves the two-repository direction; future extraction requires a decision. |
 | D-607 | Direction | Founder approved working reconciliation of clock, credit and API repository decisions and directed further non-frontend work. | [[academy-clock-credit-design-reconciliation-approval-v1.0|Approval]] changes no D-603–D-606 rule or outstanding development/release gates. |
 | D-608 | Direction | Founder approved the human assessment workflow at working scope and requested build-design status. | [[academy-human-assessment-design-approval-v1.0|Approval]] leaves detailed design, operational decisions, tests and development open. |
+| D-609 | Direction | Founder directed completion of remaining non-frontend design in batches of 20–25 trace/design items, without repeated discussions on available vault information; stable technology and screen-by-screen frontend discussions remain separate. | [[academy-bulk-nonfrontend-completion-direction-v1.0|Direction]] preserves controlled decisions, legal/assessment safeguards and development gates. |
 
 ## Changelog
 
