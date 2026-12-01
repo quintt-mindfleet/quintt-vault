@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 458; indexed master decisions D-001–633. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 459; indexed master decisions D-001–634. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -518,6 +518,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-631** — Founder approved the 25 record integrity specifications at working scope and directed the next batch.
 - **D-632** — Founder approved the 25 record access enforcement contracts at working scope and directed the next batch.
 - **D-633** — Founder approved the 25 commit boundary specifications at working scope and directed the next batch.
+- **D-634** — Founder approved the 25 external-service boundary contracts at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

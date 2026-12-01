@@ -420,4 +420,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-632:** [[academy-record-access-enforcement-approval-v1.0|Record access contracts approved at working scope]]; [[academy-commit-boundary-specifications-batch-v0.1|25 commit boundary specifications]] approved at working scope (D-633). No SQL, product tests or development are approved.
 
-**D-633:** [[academy-commit-boundary-specifications-approval-v1.0|Commit boundary specifications approved at working scope]]; [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] drafted. No provider due diligence, product tests or development are claimed.
+**D-633:** [[academy-commit-boundary-specifications-approval-v1.0|Commit boundary specifications approved at working scope]]; [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] approved at working scope (D-634). No provider due diligence, product tests or development are claimed.
+
+**D-634:** [[academy-external-service-boundary-approval-v1.0|External-service boundaries approved at working scope]]; [[academy-adversarial-assurance-scenarios-batch-v0.1|25 adversarial assurance scenarios]] drafted and unexecuted. No security certification, product tests or development are approved.

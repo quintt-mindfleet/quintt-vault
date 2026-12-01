@@ -92,4 +92,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-632:** [[academy-commit-boundary-specifications-batch-v0.1|25 commit boundary specifications]] approved at working scope (D-633), and the earlier removal/credit transaction draft reconciled to D-604/D-605. No implemented transactions, executed checks or project completion percentage are implied. Statuses and development gates remain unchanged.
 
-**Later update — D-633:** [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] drafted. These are not selected providers, completed due diligence, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-633:** [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] approved at working scope (D-634). These are not selected providers, completed due diligence, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-634:** [[academy-adversarial-assurance-scenarios-batch-v0.1|25 adversarial assurance scenarios]] drafted. These are not identified production vulnerabilities, implemented controls, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
