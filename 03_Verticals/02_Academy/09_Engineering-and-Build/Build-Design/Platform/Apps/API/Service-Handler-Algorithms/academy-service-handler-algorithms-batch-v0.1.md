@@ -6,6 +6,8 @@ status: draft
 
 # Service handler algorithms — 25 ordered designs
 
+**Working approval:** [[academy-service-handler-algorithms-approval-v1.0|D-638]] approves this batch at its stated working scope; physical controls, implementation and verification remain open.
+
 Following [[academy-logical-api-message-contracts-approval-v1.0|D-637]], these ordered service-handler designs turn the approved-scope [[academy-logical-api-message-contracts-batch-v0.1|L28 logical messages]] and [[academy-commit-boundary-specifications-batch-v0.1|T24 transaction cuts]] into actionable check → guarded transition → result → recovery sequences. They are proposed algorithms, not executable code, a final service split, a wire protocol, SQL, a new grant or development approval. Existing controlled sources and later decisions prevail. The API remains initially inside Platform `apps/api` under D-606.
 
 ## Common algorithm and non-atomic boundary

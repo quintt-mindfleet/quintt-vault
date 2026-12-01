@@ -91,4 +91,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Logical messages:** [[academy-logical-api-message-contracts-batch-v0.1|25 proposed API field contracts]], approved at working scope (D-637), specify request/result shapes, authority and disclosure. Wire protocol, detailed review and unexecuted checks remain open.
 
-**Service handlers:** [[academy-service-handler-algorithms-batch-v0.1|25 proposed ordered algorithms]] specify checks, guarded transitions, disclosure and recovery. Physical mechanism and verification remain open.
+**Service handlers:** [[academy-service-handler-algorithms-batch-v0.1|25 proposed ordered algorithms]], approved at working scope (D-638), specify checks, guarded transitions, disclosure and recovery. Physical mechanism and verification remain open.
+
+**PostgreSQL integrity:** [[academy-postgresql-integrity-design-batch-v0.1|25 proposed physical strategies]] specify candidate keys, constraints and concurrency. Proving expiry at actual commit, physical choices and verification remain open.

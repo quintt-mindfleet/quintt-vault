@@ -428,4 +428,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-636:** [[academy-reconciliation-playbooks-approval-v1.0|Reconciliation playbooks approved at working scope]]; [[academy-logical-api-message-contracts-batch-v0.1|25 logical API message contracts]] approved at working scope (D-637). No protocol, product tests or development are authorised.
 
-**D-637:** [[academy-logical-api-message-contracts-approval-v1.0|Logical API message contracts approved at working scope]]; [[academy-service-handler-algorithms-batch-v0.1|25 service-handler algorithms]] drafted. No implementation, product tests or development are authorised.
+**D-637:** [[academy-logical-api-message-contracts-approval-v1.0|Logical API message contracts approved at working scope]]; [[academy-service-handler-algorithms-batch-v0.1|25 service-handler algorithms]] approved at working scope (D-638). No implementation, product tests or development are authorised.
+
+**D-638:** [[academy-service-handler-algorithms-approval-v1.0|Service-handler algorithms approved at working scope]]; [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] drafted. Expiry-at-commit proof, physical choices and verification remain open; no development is authorised.
