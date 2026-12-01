@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 490 |
+| `04_Architecture` | 491 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 555 |
+| `09_Engineering-and-Build` | 557 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -367,3 +367,5 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **Latest Founder decisions:** [[academy-prestart-credit-india-calendar-decision-v1.0|D-646 India-calendar pre-start credit]] and [[academy-credit-redemption-capability-hold-decision-v1.0|D-647 affected redemption hold]]. Trusted removal evidence and D-605 enforcement remain open; neither decision approves P35, final design or development.
 
 **D-648 focused round:** [[academy-identity-commercial-packet-approval-v1.0|Identity/commercial packet working approval]]; [[academy-learning-persona-privacy-handoff-v0.1|learning, assessment, persona and privacy handoff]] and [[academy-communications-event-coverage-handoff-v0.1|communications event crosswalk]] drafted. D-647 hold remains; P35, final design, providers and development are not approved.
+
+**D-649 checkpoint:** [[academy-learning-persona-privacy-handoff-approval-v1.0|Previous handoff approved at working scope]]. [[academy-founder-discussion-handoff-v0.1|Founder discussion handoff]] and [[academy-communications-remaining-event-reconciliation-v0.1|24-event reconciliation]] drafted; P35 remains separately unapproved, D-647 hold remains and no development is authorised.
