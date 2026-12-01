@@ -72,3 +72,5 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 **D-602:** [[academy-decision-cases-preparation-approval-v1.0|Decision-case preparation approval]]; [[academy-founder-priority-decision-questions-v0.1|four priority questions]] answered individually in D-603–D-606. Preparation approval adopts no proposed option.
 
 **D-603–D-606:** Founder decided [[academy-programme-calendar-boundary-decision-v1.0|programme calendar]], [[academy-prestart-sponsored-credit-decision-v1.0|specified pre-start credit]], [[academy-credit-redemption-boundary-decision-v1.0|redemption cutoff]] and [[academy-api-platform-repository-decision-v1.0|initial API repository]]. Other cases, precise credit-calendar calculation and detailed design remain open.
+
+**D-607:** [[academy-clock-credit-design-reconciliation-approval-v1.0|Founder-decision reconciliation approved at working scope]]; [[academy-human-assessment-batch-v0.1|human assessment and qualification workflow]] drafted. No product tests, development or release are authorised.

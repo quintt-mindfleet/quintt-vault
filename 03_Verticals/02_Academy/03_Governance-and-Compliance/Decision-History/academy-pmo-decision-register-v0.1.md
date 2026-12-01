@@ -624,6 +624,7 @@ tags: [academy, pmo, decisions, living]
 | D-604 | Decision | Founder selected full credit expiring one year after formal removal for specified paid sponsored unstarted FDE bundle or FQP with no paid units completed. | [[academy-prestart-sponsored-credit-decision-v1.0|Controlled decision]] is a narrow exception; FQP pathway restrictions and open offer details remain. |
 | D-605 | Decision | Founder selected credit validity strictly before expiry and at committed redemption. | [[academy-credit-redemption-boundary-decision-v1.0|Controlled decision]] preserves separate half expiries and pathway restrictions. |
 | D-606 | Decision | Founder selected API inside Platform repository initially. | [[academy-api-platform-repository-decision-v1.0|Controlled decision]] preserves the two-repository direction; future extraction requires a decision. |
+| D-607 | Direction | Founder approved working reconciliation of clock, credit and API repository decisions and directed further non-frontend work. | [[academy-clock-credit-design-reconciliation-approval-v1.0|Approval]] changes no D-603–D-606 rule or outstanding development/release gates. |
 
 ## Changelog
 
