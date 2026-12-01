@@ -48,4 +48,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update:** First 25 scoped trace entries approved at working scope (D-610); [[academy-source-design-trace-batch-02-v0.1|25 further scoped entries]] approved at working scope (D-611). Together 50 is a trace-unit count, not a completed requirements or overall-progress percentage. Current item statuses remain in the register.
 
-**Later update — D-611:** [[academy-communications-event-handoff-contracts-batch-v0.1|25 event-specific handoff contracts]] drafted. These build on existing business events and are not 25 new requirements or a project completion percentage; statuses and development gates remain unchanged.
+**Later update — D-611:** [[academy-communications-event-handoff-contracts-batch-v0.1|25 event-specific handoff contracts]] approved at working scope (D-612). These build on existing business events and are not 25 new requirements or a project completion percentage; statuses and development gates remain unchanged.
+
+**Later update — D-612:** [[academy-privacy-lifecycle-contract-batch-v0.1|25 privacy and data lifecycle contracts]] drafted. They are not new legal decisions or a project completion percentage. Statuses and development gates remain unchanged.
