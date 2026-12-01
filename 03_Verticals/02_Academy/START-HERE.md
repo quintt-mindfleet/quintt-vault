@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 483 |
+| `04_Architecture` | 484 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 549 |
+| `09_Engineering-and-Build` | 550 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -354,4 +354,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-640:** [[academy-database-concurrency-schedules-approval-v1.0|Database concurrency schedules approved at working scope]]; [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 temporal decision and evidence contracts]] approved at working scope (D-641). Commit-time proof and D-604 calendar calculation remain open; no development is authorised.
 
-**D-641:** [[academy-temporal-decision-evidence-contracts-approval-v1.0|Temporal decision and evidence contracts approved at working scope]]; [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] drafted. No live assessment, product tests or development are authorised.
+**D-641:** [[academy-temporal-decision-evidence-contracts-approval-v1.0|Temporal decision and evidence contracts approved at working scope]]; [[academy-human-assessment-decision-evidence-batch-v0.1|25 human assessment decision-evidence contracts]] approved at working scope (D-642). No live assessment, product tests or development are authorised.
+
+**D-642:** [[academy-human-assessment-decision-evidence-approval-v1.0|Human assessment decision evidence approved at working scope]]; [[academy-notice-content-contracts-batch-v0.1|25 notice content contracts]] drafted. Wording, providers and sending are not approved; no development is authorised.

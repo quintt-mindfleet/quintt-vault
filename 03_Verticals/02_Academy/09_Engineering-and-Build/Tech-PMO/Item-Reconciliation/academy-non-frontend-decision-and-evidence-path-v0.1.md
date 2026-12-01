@@ -99,4 +99,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Temporal decisions:** [[academy-temporal-decision-evidence-contracts-batch-v0.1|25 proposed contracts]], approved at working scope (D-641), distinguish event anchors, strict boundaries and candidate commit-proof intervals; viable implementation and recovery remain open.
 
-**Assessment decision evidence:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 proposed contracts]] trace six AG dimensions, eight FDE capability areas and evidence handoffs; operational and verification gates remain open.
+**Assessment decision evidence:** [[academy-human-assessment-decision-evidence-batch-v0.1|25 proposed contracts]], approved at working scope (D-642), trace six AG dimensions, eight FDE capability areas and evidence handoffs; operational and verification gates remain open.
+
+**Notice content:** [[academy-notice-content-contracts-batch-v0.1|25 proposed contracts]] connect existing event handoffs to illustrative copy, source facts, recipient guards and unexecuted checks; final wording and delivery remain open.
