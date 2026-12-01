@@ -80,4 +80,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-626:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] approved at working scope (D-627). These are not executed product tests, exhaustive coverage or a project completion percentage. Statuses and development gates remain unchanged.
 
-**Later update — D-627:** [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] drafted as planning inputs. These are not completed tasks, an approved execution order, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+**Later update — D-627:** [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] approved at working scope (D-628) as planning inputs. These are not completed tasks, an approved execution order, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
+
+**Later update — D-628:** [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] drafted. These are not implemented events, an approved broker, executed checks or a project completion percentage. Statuses and development gates remain unchanged.

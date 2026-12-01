@@ -6,6 +6,8 @@ status: draft
 
 # Implementation planning — 25 dependency-aware slices
 
+**Working approval:** [[academy-implementation-slices-approval-v1.0|D-628]] approves these slices at their stated working scope; exact sequence, technology, execution authority and verification remain open.
+
 Following [[academy-cross-domain-acceptance-approval-v1.0|D-627]], these proposed slices refine the [[academy-tech-pmo-task-packs-index-v0.1|eight approved working task packs]], the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|provisional DT-01–DT-21 sequence]] and [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 unexecuted cross-domain scenarios]]. They specify boundaries, upstream evidence, acceptance, hold conditions and exclusions, not an approved execution order or new status tracker. `B19` identifiers are cross-reference labels, **not** independent inventoried work or completed tasks; mapping to DT items is indicative and not one-to-one. Resolve integration dependencies and any sequence conflict in the canonical Tech PMO before execution.
 
 ## Universal gate and relationship to decisions

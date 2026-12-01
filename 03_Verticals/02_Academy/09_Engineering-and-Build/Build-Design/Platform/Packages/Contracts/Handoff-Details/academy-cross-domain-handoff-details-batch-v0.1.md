@@ -20,3 +20,5 @@ Following [[academy-technical-options-batch-approval-v1.0|D-573]], these eight c
 | [[academy-handoff-event-dispatch-v0.1|Business event to communications and recovery]] | Domain event owner → Communications / support |
 
 Each handoff requires independent current authority, appropriate evidence and truthful pending/unknown results. Full frontend, physical schemas, tools, contracts, test plans and Tech PMO remain to be finalised. No selected tools, development, tests or release follow from this batch.
+
+**Further working detail:** [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] propose source facts, minimal payload references, consumers, independent current checks and recovery; no broker, wire schema or tests are selected.
