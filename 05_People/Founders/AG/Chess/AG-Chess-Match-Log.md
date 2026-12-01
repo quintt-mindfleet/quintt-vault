@@ -2,8 +2,8 @@
 title: AG — Chess Match Log
 type: personal-record
 status: living
-version: v1.34
-canon_version: v1.34
+version: v1.35
+canon_version: v1.35
 last_updated: 2026-11-29
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Closed IP
@@ -27,7 +27,7 @@ tags: [personal, closed-ip, chess, gameplay-log, cognition]
 
 ---
 
-## 1. THE AGREED PROTOCOL (as of v1.34)
+## 1. THE AGREED PROTOCOL (as of v1.35)
 
 These are the rules AG and the agent agreed to. Changing any of them requires AG's explicit say-so, recorded in the changelog.
 
@@ -93,22 +93,22 @@ The agent translates these into standard chess notation internally, because that
 ## 3. GAME 4 — LIVE STATE
 
 **Colours:** **agent White** · **AG Black**
-**Status:** awaiting Black (AG) — move 8
-**Current position FEN:** `r1bqkb1r/ppp1nppp/8/3P4/2Bp4/2P5/PP1P1PPP/RNBQR1K1 b kq - 0 8`
+**Status:** awaiting Black (AG) — move 9
+**Current position FEN:** `r1bqkb1r/ppp1nppp/8/3P4/2B5/2P5/PP3PPP/RNBQR1K1 b kq - 0 9`
 
 ```
-8  r . b q k b . r     Black back rank (g8 horse now e7)
+8  r . b q k b . r     Black back rank (g8 horse on e7)
 7  p p p . n p p p     Black soldiers + e7 horse
 6  . . . . . . . .     (empty)
 5  . . . P . . . .     d5 White soldier
-4  . . B p . . . .     c4 White bishop, d4 Black soldier
+4  . . B . . . . .     c4 White bishop
 3  . . P . . . . .     c3 White soldier
-2  P P . P . P P P     White soldiers (c2 vacated)
+2  P P . . . P P P     White soldiers (c2 and d2 vacated)
 1  R N B Q R . K .     White rook e1; king g1
    a b c d e f g h
 ```
 
-**Material: White 3735 · Black 3535 — White a bishop up, Black holding the d4 soldier as compensation. That soldier is now **challenged by c3 and defended by nothing** (e5 is gone, e7 horse does not cover d4).**
+**Material: White 3635 · Black 3535 — White a bishop-soldier edge up, and White's d5 soldier is passed and defended by the c4 bishop.**
 
 **Material: level at start (each side 3950 by the vault's values).** Game 4 opened at AG's request ("lets play another game / you take white and i will play black"). Third time the agent has White (Game 2 and its restart were the others) — the two lessons carried in from Game 2's post-mortem (§5.2) and Game 3's close (§4) are: **do not walk the queen into a capture square**, and **trade into a winning endgame rather than chasing checks**.
 
@@ -135,6 +135,9 @@ The agent translates these into standard chess notation internally, because that
 - **7…Ne7 played by AG.** The g8 horse blocks the e-file in front of its own king — the standard answer to a rook check. It does **not** touch the d4 soldier's support: after `e5` left, d4 is defended by nothing (`attackers(BLACK,'d4') == []`).
 - **8.c3** (agent's eighth move). Puts the c-soldier under the d4 soldier: my d5 soldier and the c4 bishop already squeeze it, and c3 offers the trade on my terms. If Black takes (`dxc3`) I recapture with `Nxc3` — **White 3635 v Black 3535**, still a bishop up, and the d-file is cleared for the rook. `Qxd5` is legal for Black but drops the queen to `Bxd5`/`cxd5` idea, so it is not a real threat. Audit: legal, no check; Black has **no check at all** available; my c4 bishop is attacked by nothing. Depth-4 search: `c3` +100, `Bb5+` +100, `Qe2` +100, `Nc3` **−115** (blocks the c-soldier and lets `dxc3` hit a defended-but-loose soldier) — so the direct challenge is the move.
 
+- **8…dxc3 played by AG.** Takes the challenge; the d4 soldier lands on c3, deep in my half and undefended.
+- **9.dxc3** (agent's ninth move). Recaptures **with the d-soldier, not the horse or the b-soldier** — and that choice matters. Recapturing with `dxc3` builds a **second and third soldier in the centre** (c3 + d5), keeps the b1 horse free to develop, and leaves the b2 soldier as the shield in front of the castled king; the search rates it **+180 against +100 for `Nxc3` and `bxc3`**. After it Black has exactly **one capture on the whole board — `Qxd5` — and that queen is capturable by `cxd5`/`Bxd5`**, so it is not a real threat. Audit: legal, no check; material **White 3635 · Black 3535** — the exchange (horse for horse + c-soldier) has left me a soldier-and-bishop edge with the better centre.
+
 **Agent's plan (kept here, not in chat):** play the opening on principle — claim the centre, develop every piece before committing, castle early, and only then look for a target. No piece moves to a square attacked more often than it is defended until the trade is computed.
 
 ### 3.1 Move log — Game 4 (agent White, AG Black)
@@ -148,7 +151,8 @@ The agent translates these into standard chess notation internally, because that
 | 5 | S E4×D5 | H C6–D4 |
 | 6 | H F3×D4 | S E5×D4 |
 | 7 | R F1–E1 (check) | H G8–E7 |
-| 8 | S C2–C3 | — |
+| 8 | S C2–C3 | S D4×C3 |
+| 9 | S D2×C3 | — |
 
 ## 4. GAME 3 — ARCHIVE (agent wins — AG retired at move 58)
 
@@ -473,6 +477,7 @@ EOF
 | v1.0 | 2026-11-29 | Created after Game 1. Records the agreed gameplay protocol, archives Game 1, holds the Game 2 live state, and documents the engine-based legality gate. |
 | v1.1 | 2026-11-29 | AG clarified the division of labour: the vault is the agent's board, not AG's record — AG plays from the physical board and never needs the file. Colour is no longer fixed to AG=White; colours are agreed per match and recorded per match. |
 | v1.2 | 2026-11-29 | Game 2 colours set: agent White, AG Black. Moves 1.e4 e6 2.d4 recorded. FEN and board diagram updated to the live position. |
+| v1.35 | 2026-11-29 | Game 4 moves `8…dxc3` (AG) and `9.dxc3` (agent) recorded. Live FEN, diagram, material line and table updated. |
 | v1.34 | 2026-11-29 | Game 4 moves `7…Ne7` (AG) and `8.c3` (agent) recorded. Live FEN, diagram, material line and table updated. |
 | v1.33 | 2026-11-29 | Game 4 moves `6…exd4` (AG) and `7.Re1+` (agent, check) recorded. Live FEN, diagram, material line and table updated. |
 | v1.32 | 2026-11-29 | Game 4 moves `5…Nd4` (AG) and `6.Nxd4` (agent) recorded. Live FEN, diagram, material line and table updated. |
