@@ -349,4 +349,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-578:** [[academy-access-examples-batch-approval-v1.0|Access examples]] approved at working scope; [[academy-persona-interaction-batch-v0.1|eight persona interaction briefs]] were later approved at discussion scope under D-579. No grants or execution authorised.
 
-**D-579:** [[academy-persona-interaction-batch-approval-v1.0|Persona briefs]] approved at discussion scope; [[academy-quality-requirements-batch-v0.1|eight quality requirement packs]] remain drafts. No UI, technology or implementation authorised.
+**D-579:** [[academy-persona-interaction-batch-approval-v1.0|Persona briefs]] approved at discussion scope; [[academy-quality-requirements-batch-v0.1|eight quality requirement packs]] were later approved at working scope under D-580. No UI, technology or implementation authorised.
+
+**D-580:** [[academy-quality-requirements-batch-approval-v1.0|Quality requirements]] approved at working scope; [[academy-logical-record-models-batch-v0.1|eight logical record models]] remain drafts. No physical schema or execution authorised.

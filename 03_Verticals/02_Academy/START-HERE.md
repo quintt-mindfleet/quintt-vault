@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 421 |
+| `04_Architecture` | 422 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 259 |
+| `09_Engineering-and-Build` | 268 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -236,4 +236,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-578:** [[academy-access-examples-batch-approval-v1.0|Access examples]] approved at working scope; [[academy-persona-interaction-batch-v0.1|eight persona interaction briefs]] were later approved at discussion scope under D-579. No grants or execution authorised.
 
-**D-579:** [[academy-persona-interaction-batch-approval-v1.0|Persona briefs]] approved at discussion scope; [[academy-quality-requirements-batch-v0.1|eight quality requirement packs]] remain drafts. No UI, technology or implementation authorised.
+**D-579:** [[academy-persona-interaction-batch-approval-v1.0|Persona briefs]] approved at discussion scope; [[academy-quality-requirements-batch-v0.1|eight quality requirement packs]] were later approved at working scope under D-580. No UI, technology or implementation authorised.
+
+**D-580:** [[academy-quality-requirements-batch-approval-v1.0|Quality requirements]] approved at working scope; [[academy-logical-record-models-batch-v0.1|eight logical record models]] remain drafts. No physical schema or execution authorised.
