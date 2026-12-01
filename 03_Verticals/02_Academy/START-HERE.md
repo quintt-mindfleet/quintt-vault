@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 426 |
+| `04_Architecture` | 427 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 304 |
+| `09_Engineering-and-Build` | 313 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -246,4 +246,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-583:** [[academy-worker-candidates-batch-approval-v1.0|Background-work candidates]] approved at working scope; [[academy-synthetic-acceptance-batch-v0.1|eight synthetic acceptance packs]] were later approved at working scope under D-584 and remain unexecuted. No scheduling or execution authorised.
 
-**D-584:** [[academy-synthetic-acceptance-batch-approval-v1.0|Synthetic acceptance specifications]] approved at working scope, unexecuted; [[academy-completion-criteria-batch-v0.1|eight completion criteria packs]] remain drafts. No development or execution authorised.
+**D-584:** [[academy-synthetic-acceptance-batch-approval-v1.0|Synthetic acceptance specifications]] approved at working scope, unexecuted; [[academy-completion-criteria-batch-v0.1|eight completion criteria packs]] were later approved at planning scope under D-585. No development or execution authorised.
+
+**D-585:** [[academy-completion-criteria-batch-approval-v1.0|Completion criteria]] approved at planning scope; [[academy-local-design-batch-v0.1|eight local development design drafts]] start BD-F03 authoring. No setup or execution authorised.
