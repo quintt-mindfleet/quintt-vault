@@ -419,4 +419,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-616:** [[academy-capability-decision-contract-approval-v1.0|Capability contracts approved at working scope]]; [[academy-retrieval-source-family-contracts-batch-v0.1|25 full-scope retrieval family contracts]] approved at working scope (D-617). No source admission, provider, product tests or development are approved.
 
-**D-617:** [[academy-retrieval-source-family-contract-approval-v1.0|Retrieval family contracts approved at working scope]]; [[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]] drafted. No live offers, product tests or development are approved.
+**D-617:** [[academy-retrieval-source-family-contract-approval-v1.0|Retrieval family contracts approved at working scope]]; [[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]] approved at working scope (D-618). No live offers, product tests or development are approved.
+
+**D-618:** [[academy-commercial-operation-contract-approval-v1.0|Commercial operation contracts approved at working scope]]; [[academy-learning-assessment-operation-contracts-batch-v0.1|25 learning, assessment and qualification operations]] drafted. No new assessment rules, product tests or development are approved.
