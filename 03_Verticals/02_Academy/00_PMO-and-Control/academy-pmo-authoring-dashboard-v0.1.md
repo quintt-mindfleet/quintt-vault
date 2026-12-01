@@ -461,4 +461,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-637:** [[academy-logical-api-message-contracts-approval-v1.0|Logical API message contracts approved at working scope]]; [[academy-service-handler-algorithms-batch-v0.1|25 service-handler algorithms]] approved at working scope (D-638). No implementation, product tests or development are authorised.
 
-**D-638:** [[academy-service-handler-algorithms-approval-v1.0|Service-handler algorithms approved at working scope]]; [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] drafted. Expiry-at-commit proof, physical choices and verification remain open; no development is authorised.
+**D-638:** [[academy-service-handler-algorithms-approval-v1.0|Service-handler algorithms approved at working scope]]; [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] approved at working scope (D-639). Expiry-at-commit proof, physical choices and verification remain open; no development is authorised.
+
+**D-639:** [[academy-postgresql-integrity-design-approval-v1.0|PostgreSQL integrity strategies approved at working scope]]; [[academy-database-concurrency-schedules-batch-v0.1|25 database concurrency schedules]] drafted and unexecuted. Expiry-at-commit proof remains open; no development is authorised.

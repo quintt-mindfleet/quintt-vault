@@ -10,7 +10,7 @@ status: draft
 
 Following [[academy-state-transition-contracts-approval-v1.0|D-630]], these specifications refine the [[academy-physical-design-proposal-batch-v0.1|eight working physical design proposals]], [[academy-state-transition-contracts-batch-v0.1|25 logical transition contracts]] and [[academy-domain-event-contracts-batch-v0.1|event contracts]]. Each identifies candidate fields, key/integrity semantics, ownership, concurrent failure boundaries and an **unexecuted** probe. They are not approved DDL, a selected engine/version, actual tables, complete entity coverage or authority to develop. Logical groupings may map to one, multiple or no physical tables after detailed design; existing controlled requirements and later decisions prevail.
 
-**Further working detail:** [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] propose keys, constraints and concurrency mechanisms; implementation and expiry-at-commit proof remain open.
+**Further working detail:** [[academy-postgresql-integrity-design-batch-v0.1|25 PostgreSQL integrity strategies]] are approved at working scope (D-639) and propose keys, constraints and concurrency mechanisms; implementation and expiry-at-commit proof remain open.
 
 ## Field notation and enforcement discipline
 
