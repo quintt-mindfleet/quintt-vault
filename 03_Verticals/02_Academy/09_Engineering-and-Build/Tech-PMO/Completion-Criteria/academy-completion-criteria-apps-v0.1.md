@@ -11,13 +11,13 @@ status: draft
 ## Proposed evidence needed for detailed design review
 
 1. **Frontend:** work with Founder to approve detailed journeys, accessible states and visual/interaction design; separately resolve authorisation-tailored onboarding after signup and during payment without inventing fields now.
-2. **API:** resolve the unanswered separate-repository question while preserving current approved Platform `apps/api` direction unless changed; specify trusted context, versioned interfaces, errors and cross-module ownership.
+2. **API:** apply [[academy-api-platform-repository-decision-v1.0|D-606]]: API starts inside Platform at `apps/api`; a later separate repository requires a deliberate approved decision. Specify trusted context, versioned interfaces, errors and cross-module ownership.
 3. **Workers:** define bounded work categories, execution identity, current authorisation, durable handoff, retries, reconciliation and human escalation; select a mechanism only after requirements are approved.
 4. For each app link detailed design, relevant source and approved future verification/evidence; compatibility and actual test results are separate from authoring approval.
 
 ## Current limits / remaining decisions
 
-Working briefs are not final UX or protocol; model/provider, runtime, worker queue and repository boundaries remain open.
+Working briefs are not final UX or protocol; model/provider, runtime, worker queue and detailed ownership remain open. D-606 resolves initial API placement; later extraction is not automatic.
 
 ## Counting rule
 

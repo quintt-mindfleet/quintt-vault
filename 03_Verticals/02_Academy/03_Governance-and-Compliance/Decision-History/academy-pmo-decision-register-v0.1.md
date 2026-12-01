@@ -661,6 +661,7 @@ tags: [academy, pmo, decisions, living]
 | D-641 | Direction | Founder approved the 25 temporal decision and evidence contracts at working scope and directed the next batch. | [[academy-temporal-decision-evidence-contracts-approval-v1.0|Approval]] does not resolve commit-time proof or D-604 calendar calculation. |
 | D-642 | Direction | Founder approved the 25 human assessment decision-evidence contracts at working scope and directed the next batch. | [[academy-human-assessment-decision-evidence-approval-v1.0|Approval]] does not amend standards or authorise live assessment. |
 | D-643 | Direction | Founder approved the 25 notice content contracts at working scope and directed the next batch. | [[academy-notice-content-contracts-approval-v1.0|Approval]] does not approve illustrative copy or live sending. |
+| D-644 | Direction | Founder approved proceeding with focused consolidation and a bounded handoff approach. | [[academy-consolidation-handoff-direction-v1.0|Direction]] is a planning target, not approval of the prior retrieval draft, detailed designs or development. |
 
 ## Changelog
 
