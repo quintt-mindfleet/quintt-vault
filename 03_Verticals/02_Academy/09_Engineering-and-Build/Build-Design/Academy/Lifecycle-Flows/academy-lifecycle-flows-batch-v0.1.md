@@ -21,4 +21,4 @@ After [[academy-decision-readiness-batch-approval-v1.0|D-567]], this batch, appr
 
 Cross-domain links: identity informs all flows; verified payment precedes applicable sponsored invitation; invitation acceptance and eligible initiation anchor separate clocks; learning evidence informs formal removal and assessment; assessments remain human; release independently verifies the integrated journeys. The [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO register]] remains the single provisional task sequence. No scenario has been executed.
 
-**Further working detail:** [[academy-state-transition-contracts-batch-v0.1|25 state transition contracts]] draft separate state dimensions, guarded transitions, races and evidence; this is not an approved schema, policy or implemented system.
+**Further working detail:** [[academy-state-transition-contracts-batch-v0.1|25 state transition contracts]] are approved at working scope (D-630) and detail separate state dimensions, guarded transitions, races and evidence; this is not an approved schema, policy or implemented system.
