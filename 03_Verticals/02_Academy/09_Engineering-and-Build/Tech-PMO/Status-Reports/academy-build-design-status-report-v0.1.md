@@ -90,4 +90,6 @@ No reliable completion-date estimate is established. The status should be refres
 
 **Later update — D-631:** [[academy-record-access-enforcement-contracts-batch-v0.1|25 record access enforcement contracts]] approved at working scope (D-632); four earlier conflicting-email examples clarified to preserve controlled one-account-per-email rules. No new grants, implemented policies, product checks or project completion percentage are implied. Statuses and development gates remain unchanged.
 
-**Later update — D-632:** [[academy-commit-boundary-specifications-batch-v0.1|25 commit boundary specifications]] drafted, and the earlier removal/credit transaction draft reconciled to D-604/D-605. No implemented transactions, executed checks or project completion percentage are implied. Statuses and development gates remain unchanged.
+**Later update — D-632:** [[academy-commit-boundary-specifications-batch-v0.1|25 commit boundary specifications]] approved at working scope (D-633), and the earlier removal/credit transaction draft reconciled to D-604/D-605. No implemented transactions, executed checks or project completion percentage are implied. Statuses and development gates remain unchanged.
+
+**Later update — D-633:** [[academy-external-service-boundary-contracts-batch-v0.1|25 external-service boundary contracts]] drafted. These are not selected providers, completed due diligence, executed checks or a project completion percentage. Statuses and development gates remain unchanged.
