@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 102; indexed master decisions D-001–600. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 103; indexed master decisions D-001–601. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -162,6 +162,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-595** — Founder approved the logical record and operation contracts at working scope and directed continued…
 - **D-596** — Founder approved PostgreSQL physical-design proposals at working scope and directed continued non-frontend work.
 - **D-600** — Founder approved full-scope retrieval and protected-source specifications at working scope and directed further…
+- **D-601** — Founder approved technical recommendation and dependency planning at decision-preparation scope and directed…
 
 
 <!-- DECISION-IDS:END -->

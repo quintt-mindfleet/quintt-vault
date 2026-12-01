@@ -26,3 +26,7 @@ This groups genuine unresolved choices by dependency and likely authority, not a
 4. Undertake the separately deferred Founder-led frontend/onboarding discussion, complete and submit the Tech PMO, and obtain explicit Founder approval before development in a separate chat. Release remains separately decided.
 
 No new decision, vendor selection, legal opinion, development or test execution is claimed here.
+
+## Concrete case packets
+
+[[academy-decision-case-batch-v0.1|Nine decision cases]] now compare genuine open questions, trade-offs, recommended review directions and dependencies. They are proposals, not individual Founder decisions or proof of legal/operational capacity.

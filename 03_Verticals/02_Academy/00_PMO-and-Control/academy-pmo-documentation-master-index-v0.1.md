@@ -360,4 +360,6 @@ tags: [academy, pmo, primary-view, living]
 
 **D-599:** [[academy-communication-delivery-design-approval-v1.0|Communications delivery working approval]]; [[academy-retrieval-design-batch-v0.1|full-scope retrieval and protected-source design]] approved at working scope (D-600). No source ingestion, provider, test or development is approved.
 
-**D-600:** [[academy-retrieval-design-approval-v1.0|Retrieval working approval]]; [[academy-dependency-plan-batch-v0.1|technical recommendations and dependency plan]] drafted for evaluation. No stack, package pin, test or development is approved.
+**D-600:** [[academy-retrieval-design-approval-v1.0|Retrieval working approval]]; [[academy-dependency-plan-batch-v0.1|technical recommendations and dependency plan]] approved at decision-preparation scope (D-601). No stack, package pin, test or development is approved.
+
+**D-601:** [[academy-dependency-plan-approval-v1.0|Dependency-plan preparation approval]]; [[academy-decision-case-batch-v0.1|nine non-frontend decision cases]] drafted. Their recommendations are not decisions; no development is approved.

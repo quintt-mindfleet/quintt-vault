@@ -618,6 +618,7 @@ tags: [academy, pmo, decisions, living]
 | D-598 | Direction | Founder approved the access enforcement specifications at working scope and directed further non-frontend work. | [[academy-enforcement-specifications-approval-v1.0|Approval]] does not select mechanisms or authorise tests or development. |
 | D-599 | Direction | Founder approved communications delivery design at working scope and directed further non-frontend work. | [[academy-communication-delivery-design-approval-v1.0|Approval]] does not select delivery mechanisms or authorise tests or development. |
 | D-600 | Direction | Founder approved full-scope retrieval and protected-source specifications at working scope and directed further non-frontend work. | [[academy-retrieval-design-approval-v1.0|Approval]] selects no technology or source and does not authorise tests or development. |
+| D-601 | Direction | Founder approved technical recommendation and dependency planning at decision-preparation scope and directed further non-frontend work. | [[academy-dependency-plan-approval-v1.0|Approval]] selects no stack or package and does not authorise tests or development. |
 
 ## Changelog
 
