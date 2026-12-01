@@ -118,6 +118,16 @@ As a proposed minimum design target, WCAG 2.2 AA specifies [4.5:1 for normal tex
 
 **Working recommendation:** B is the most distinctive of these starting points for a premium, intelligent persona-led identity, while A is the clearest conservative alternative. C is plausible but requires the most care around success semantics. The existing [[Brand-Color-System-v2.0|colour-system source]] has locked frontmatter, an approved metadata entry and a migrated-review-pending note, and claims broad authority. Its existing amethyst and other colours are relevant context, but these candidates do not amend or supersede that source; any adopted replacement requires explicit controlled reconciliation. The existing website remains deferred. Typography, font licensing and script coverage follow as a separate discussion; screen layouts follow later.
 
+### Visual colour studies — Founder review
+
+At the Founder’s request, three straight-on visual studies use the **same composition** to make the accent and its light/dark surroundings directly comparable:
+
+- [[colour-study-a-signal-blue.png|A — Signal Blue]]
+- [[colour-study-b-intelligent-amethyst.png|B — Intelligent Amethyst]]
+- [[colour-study-c-deep-teal.png|C — Deep Teal]]
+
+Each study applies the candidate’s listed solid colour values to backgrounds, surfaces, type, buttons and swatches; functional-state colours are shown with labels. The selected QUINT concept still is reused with a slight illustrative colour tint, not re-created as an approved coloured logo or 3D asset. Image tint, placeholder copy, typeface and the sample composition are solely for comparing colour, not proposed approvals of a screen, tagline, typography or QUINT material. Display settings can affect perceived colour. Contrast calculations above cover specified solid pairs, not the rendered image, artwork or all interface states. No palette has been selected.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -131,3 +141,4 @@ As a proposed minimum design target, WCAG 2.2 AA specifies [4.5:1 for normal tex
 | Persona charter baseline | Linked the four Founder-approved Academy persona charters and adjusted the discussion plan to build on their approved roles and behavioural boundaries. | Documentation clarification only; does not approve new personality traits, visual treatment, permissions or implementation. |
 | Broader persona-led experience | Captured the Founder’s examples as brand-level illustrations and clarified that onboarding and other individual screens will be discussed in their own design phases. | Discussion input; no screen, charter amendment, access change, new agent or implementation approved. |
 | Colour-pattern exploration | Applied the Founder’s accent principles to three light/dark palette candidates with status colours, use guidance and contrast spot checks. | Recommendations only; no colour, accessibility standard, existing-system amendment, screen or implementation approved. Typography remains a separate discussion. |
+| Visual colour studies | Added three comparable straight-on light/dark visual studies at the Founder’s request, using the existing QUINT concept as an illustrative reference. | Review aids only; no palette, screen, typography, slogan or new QUINT asset approved. |
