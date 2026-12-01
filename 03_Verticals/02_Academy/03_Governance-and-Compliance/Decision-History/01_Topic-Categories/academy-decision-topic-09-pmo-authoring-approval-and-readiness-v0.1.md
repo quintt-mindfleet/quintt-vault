@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 451; indexed master decisions D-001–626. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 452; indexed master decisions D-001–627. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -511,6 +511,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-624** — Founder approved the 25 data change and migration contracts at working scope and directed the next batch.
 - **D-625** — Founder approved the 25 operational evidence and signal contracts at working scope and directed the next batch.
 - **D-626** — Founder approved the 25 API interaction contracts at working scope and directed the next batch.
+- **D-627** — Founder approved the 25 cross-domain acceptance scenario specifications at working scope and directed the next…
 
 
 <!-- DECISION-IDS:END -->

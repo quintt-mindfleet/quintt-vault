@@ -69,4 +69,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **API interactions:** [[academy-api-interaction-contracts-batch-v0.1|25 logical request/response contracts]], approved at working scope (D-626), detail consumer-visible facts, current authority, conflicts and unexecuted checks; protocol and implementation remain open.
 
-**Cross-domain verification:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 acceptance scenario specifications]] define fixtures, actions, expected outcomes and evidence; no scenario has been executed.
+**Cross-domain verification:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 acceptance scenario specifications]], approved at working scope (D-627), define fixtures, actions, expected outcomes and evidence; no scenario has been executed.
+
+**Implementation planning:** [[academy-implementation-slices-batch-v0.1|25 proposed slices]] map scope, dependencies, acceptance and holds to existing DT tasks. Technology, complete design, actual ownership, execution authority and evidence remain open.

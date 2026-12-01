@@ -21,4 +21,4 @@ Following [[academy-worker-candidates-batch-approval-v1.0|D-583]], these packs, 
 
 These scenarios are selected examples, not full requirement coverage, runnable tests, passing results, or release evidence. Founder approval of the completed [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO]] remains required before development; all tools and environments remain unselected.
 
-**Further working detail:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] specify synthetic fixtures, actions, expected observations, negative controls and evidence; none is executed or authorised for execution.
+**Further working detail:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] are approved at working scope (D-627) and specify synthetic fixtures, actions, expected observations, negative controls and evidence; none is executed or authorised for execution.

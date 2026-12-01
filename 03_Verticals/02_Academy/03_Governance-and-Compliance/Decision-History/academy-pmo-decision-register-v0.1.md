@@ -644,6 +644,7 @@ tags: [academy, pmo, decisions, living]
 | D-624 | Direction | Founder approved the 25 data change and migration contracts at working scope and directed the next batch. | [[academy-data-change-migration-approval-v1.0|Approval]] does not imply existing production, approve migration execution, technology, policy or tests. |
 | D-625 | Direction | Founder approved the 25 operational evidence and signal contracts at working scope and directed the next batch. | [[academy-operational-evidence-signals-approval-v1.0|Approval]] selects no live alerts, thresholds, providers, staffing or tests. |
 | D-626 | Direction | Founder approved the 25 API interaction contracts at working scope and directed the next batch. | [[academy-api-interaction-contracts-approval-v1.0|Approval]] selects no endpoint, protocol, provider, new grant or test. |
+| D-627 | Direction | Founder approved the 25 cross-domain acceptance scenario specifications at working scope and directed the next batch. | [[academy-cross-domain-acceptance-approval-v1.0|Approval]] is not executed testing, exhaustive coverage or development authority. |
 
 ## Changelog
 
