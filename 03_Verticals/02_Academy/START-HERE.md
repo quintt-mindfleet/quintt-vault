@@ -114,12 +114,12 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `01_Vision-and-Scope` | 7 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
-| `04_Architecture` | 458 |
+| `04_Architecture` | 459 |
 | `05_ADR` | 5 |
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 524 |
+| `09_Engineering-and-Build` | 525 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -304,4 +304,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 **D-615:** [[academy-transaction-invariant-contract-approval-v1.0|Transaction invariants approved at working scope]]; [[academy-capability-decision-contracts-batch-v0.1|25 capability decision contracts]] approved at working scope (D-616). No new grants, product tests or development are claimed.
 
-**D-616:** [[academy-capability-decision-contract-approval-v1.0|Capability contracts approved at working scope]]; [[academy-retrieval-source-family-contracts-batch-v0.1|25 full-scope retrieval family contracts]] drafted. No source admission, provider, product tests or development are approved.
+**D-616:** [[academy-capability-decision-contract-approval-v1.0|Capability contracts approved at working scope]]; [[academy-retrieval-source-family-contracts-batch-v0.1|25 full-scope retrieval family contracts]] approved at working scope (D-617). No source admission, provider, product tests or development are approved.
+
+**D-617:** [[academy-retrieval-source-family-contract-approval-v1.0|Retrieval family contracts approved at working scope]]; [[academy-commercial-operation-contracts-batch-v0.1|25 commercial operation contracts]] drafted. No live offers, product tests or development are approved.

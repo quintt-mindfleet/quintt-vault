@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 293; indexed master decisions D-001–616. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 294; indexed master decisions D-001–617. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -353,6 +353,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-614** — Founder approved the 25 operational recovery case contracts at working scope and directed the next batch.
 - **D-615** — Founder approved the 25 transaction and record invariant contracts at working scope and directed the next batch.
 - **D-616** — Founder approved the 25 capability decision contracts at working scope and directed the next batch.
+- **D-617** — Founder approved the 25 full-scope retrieval source-family contracts at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->
