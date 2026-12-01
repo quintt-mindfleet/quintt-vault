@@ -6,6 +6,8 @@ status: draft
 
 # Transaction and record invariants — 25 scoped design items
 
+**Working approval:** [[academy-transaction-invariant-contract-approval-v1.0|D-615]] approves this batch at its stated working scope; physical schema, isolation, legal and verification gates remain open.
+
 Following [[academy-operational-recovery-case-approval-v1.0|D-614]], these 25 proposed invariants refine the [[academy-record-contract-batch-v0.1|working logical record contracts]] and [[academy-physical-design-proposal-batch-v0.1|PostgreSQL proposal batch]] into module-owned facts, protected commit boundaries, conflicts and synthetic probes. Existing controlled decisions prevail. This is a proposal for the approved single PostgreSQL database direction, **not** approved SQL, final schema, physical role or isolation-level selection, implementation, new policy or proof of coverage. No product test has run.
 
 ## Shared constraints and evidence model

@@ -20,7 +20,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 
 <!-- DECISION-IDS:START -->
 
-**Candidate matches:** 439; indexed master decisions D-001–614. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
+**Candidate matches:** 440; indexed master decisions D-001–615. Previews are truncated quotations, not complete decisions; search the master index for each ID to read its full wording and context.
 
 #### [[academy-decision-trace-batch-001-040-v1.0|D-001-040 trace]]
 
@@ -499,6 +499,7 @@ This page is a **navigation aid**, not a decision, exhaustive thematic audit, au
 - **D-612** — Founder approved 25 communications event handoff contracts at working scope and directed the next batch.
 - **D-613** — Founder approved the 25 privacy and data lifecycle contracts at working scope and directed the next batch.
 - **D-614** — Founder approved the 25 operational recovery case contracts at working scope and directed the next batch.
+- **D-615** — Founder approved the 25 transaction and record invariant contracts at working scope and directed the next batch.
 
 
 <!-- DECISION-IDS:END -->

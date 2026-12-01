@@ -45,4 +45,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Recovery cases:** [[academy-operational-recovery-case-batch-v0.1|25 scenario-specific recovery contracts]], approved at working scope (D-614), propose containment, reconciliation and evidence-based exit against existing runbooks. Staffing, tooling and unexecuted drills remain open.
 
-**Transaction invariants:** [[academy-transaction-invariant-contracts-batch-v0.1|25 source-linked logical invariants]] advance module records, atomic boundaries, concurrency and recovery. Physical enforcement and unexecuted verification remain open.
+**Transaction invariants:** [[academy-transaction-invariant-contracts-batch-v0.1|25 source-linked logical invariants]], approved at working scope (D-615), advance module records, atomic boundaries, concurrency and recovery. Physical enforcement and unexecuted verification remain open.
+
+**Capability decisions:** [[academy-capability-decision-contracts-batch-v0.1|25 operation-specific access contracts]] map locked matrix rules to current-scope checks, bounded effects and unexecuted negative probes; no new grant is created.

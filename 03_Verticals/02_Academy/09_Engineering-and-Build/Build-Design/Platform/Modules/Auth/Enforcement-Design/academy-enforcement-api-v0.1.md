@@ -18,6 +18,6 @@ status: draft
 For retryable mutations, bind operation identity and request fingerprint to the authenticated scope. Same key plus same authorised intent returns the recorded factual outcome; a different intent is conflict. Recheck permission before disclosing an earlier result; a caller whose authority was revoked must not recover sensitive facts by replay. Do not expose hidden-resource existence or raw provider evidence in error text. Actual protocol, error codes, key lifetime and identity mechanism remain to be selected.
 
 ## Example boundary probes — unexecuted
-Forged role, cross-organisation object ID, unavailable policy, replay with changed payload and revoked caller reading old idempotent result all yield no protected disclosure or extra effect. Resolve separate API-repository question without changing approved Platform apps/api by assumption.
+Forged role, cross-organisation object ID, unavailable policy, replay with changed payload and revoked caller reading old idempotent result all yield no protected disclosure or extra effect. [[academy-api-platform-repository-decision-v1.0|D-606]] places the API in Platform `apps/api` initially; later extraction requires separate approval.
 
-**Open:** API protocol, safe error codes, idempotency lifetime, identity mechanism and repository question.
+**Open:** API protocol, safe error codes, idempotency lifetime, identity mechanism and deployment topology. D-606 resolves initial repository placement only.
