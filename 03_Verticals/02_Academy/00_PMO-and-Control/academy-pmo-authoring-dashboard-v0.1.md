@@ -365,4 +365,6 @@ Use [architecture navigation](../04_Architecture/START-HERE.md) to focus first o
 
 **D-586:** [[academy-local-design-batch-approval-v1.0|Local design]] approved at working scope; [[academy-development-readiness-batch-v0.1|eight readiness components]] were later approved at working scope under D-587. No setup or execution authorised.
 
-**D-587:** [[academy-development-readiness-batch-approval-v1.0|Readiness components]] approved at working scope; [[academy-platform-ownership-batch-v0.1|eight Platform responsibility maps]] remain drafts. No green flag or execution authorised.
+**D-587:** [[academy-development-readiness-batch-approval-v1.0|Readiness components]] approved at working scope; [[academy-platform-ownership-batch-v0.1|eight Platform responsibility maps]] were later approved at working scope under D-588. No green flag or execution authorised.
+
+**D-588:** [[academy-platform-ownership-batch-approval-v1.0|Platform maps]] approved at working scope; [[academy-infra-requirements-batch-v0.1|eight preliminary infrastructure requirements packs]] remain drafts. No infrastructure selection, deployment or execution authorised.

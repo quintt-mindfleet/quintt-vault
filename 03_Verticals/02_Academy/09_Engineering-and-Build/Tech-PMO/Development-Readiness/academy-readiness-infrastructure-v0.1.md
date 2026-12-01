@@ -12,7 +12,7 @@ status: draft
 
 **Evidence to assemble:** environment and trust boundaries, identity/IAM, network/data/application topology, applicable India learner-data storage and AI-processing restrictions, secret references, scoped monitoring, backup and restore, cost, ownership, recovery and infrastructure policy/testing plan. Link each actual service choice to its decision and current support/region evidence.
 
-**Current starting point:** the five Infra authoring items are not started. AWS and S3 for suitable files are directions, not proof of chosen cloud services or a deployment. Restore verification, operational owners, retention and quantified recovery objectives remain open.
+**Current starting point:** the five Infra items have preliminary [[academy-infra-requirements-batch-v0.1|requirements inputs]] in draft; detailed design and service selection have not started. AWS and S3 for suitable files are directions, not proof of chosen cloud services or a deployment. Restore verification, operational owners, retention and quantified recovery objectives remain open.
 
 **Hold and decision:** do not create environments or imply production approval now. Build design precedes detailed infrastructure selection. The completed Tech PMO must describe prerequisite design/approval dependencies; production release remains an independent human decision.
 

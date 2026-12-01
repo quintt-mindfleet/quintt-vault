@@ -17,7 +17,7 @@ status: draft
 
 ## Current limits / remaining decisions
 
-All five Infra register items remain not started as detailed authoring; S3 is a direction for suitable files, not a deployed service or selected cloud stack.
+All five Infra items have preliminary [[academy-infra-requirements-batch-v0.1|requirements inputs]] in draft, while detailed infrastructure design and service selection remain open; S3 is a direction for suitable files, not a deployed service or selected cloud stack.
 
 ## Counting rule
 
