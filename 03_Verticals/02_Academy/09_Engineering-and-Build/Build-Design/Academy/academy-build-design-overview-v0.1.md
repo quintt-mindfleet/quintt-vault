@@ -113,4 +113,6 @@ The Founder approval of the completed Tech PMO is the development green flag. Ch
 
 **D-626:** [[academy-api-interaction-contracts-approval-v1.0|API interaction contracts approved at working scope]]; [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 cross-domain acceptance scenarios]] approved at working scope (D-627) and unexecuted. No product tests or development are authorised.
 
-**D-627:** [[academy-cross-domain-acceptance-approval-v1.0|Acceptance scenarios approved at working scope]]; [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] drafted as planning inputs. No development, product tests or release are authorised.
+**D-627:** [[academy-cross-domain-acceptance-approval-v1.0|Acceptance scenarios approved at working scope]]; [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] approved at working scope (D-628) as planning inputs. No development, product tests or release are authorised.
+
+**D-628:** [[academy-implementation-slices-approval-v1.0|Implementation slices approved at working scope]]; [[academy-domain-event-contracts-batch-v0.1|25 domain event contracts]] drafted. No broker, product tests or development are approved.

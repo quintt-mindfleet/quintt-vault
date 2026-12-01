@@ -71,4 +71,6 @@ No new decision, vendor selection, legal opinion, development or test execution 
 
 **Cross-domain verification:** [[academy-cross-domain-acceptance-scenarios-batch-v0.1|25 acceptance scenario specifications]], approved at working scope (D-627), define fixtures, actions, expected outcomes and evidence; no scenario has been executed.
 
-**Implementation planning:** [[academy-implementation-slices-batch-v0.1|25 proposed slices]] map scope, dependencies, acceptance and holds to existing DT tasks. Technology, complete design, actual ownership, execution authority and evidence remain open.
+**Implementation planning:** [[academy-implementation-slices-batch-v0.1|25 proposed slices]], approved at working scope (D-628), map scope, dependencies, acceptance and holds to existing DT tasks. Technology, complete design, actual ownership, execution authority and evidence remain open.
+
+**Domain events:** [[academy-domain-event-contracts-batch-v0.1|25 candidate event contracts]] specify source ownership, references, current rechecks and safe recovery; implementation and unexecuted verification remain open.

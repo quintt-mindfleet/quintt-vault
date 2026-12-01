@@ -645,6 +645,7 @@ tags: [academy, pmo, decisions, living]
 | D-625 | Direction | Founder approved the 25 operational evidence and signal contracts at working scope and directed the next batch. | [[academy-operational-evidence-signals-approval-v1.0|Approval]] selects no live alerts, thresholds, providers, staffing or tests. |
 | D-626 | Direction | Founder approved the 25 API interaction contracts at working scope and directed the next batch. | [[academy-api-interaction-contracts-approval-v1.0|Approval]] selects no endpoint, protocol, provider, new grant or test. |
 | D-627 | Direction | Founder approved the 25 cross-domain acceptance scenario specifications at working scope and directed the next batch. | [[academy-cross-domain-acceptance-approval-v1.0|Approval]] is not executed testing, exhaustive coverage or development authority. |
+| D-628 | Direction | Founder approved the 25 dependency-aware implementation planning slices at working scope and directed the next batch. | [[academy-implementation-slices-approval-v1.0|Approval]] is not a final sequence, technology decision, executed test or development authority. |
 
 ## Changelog
 
