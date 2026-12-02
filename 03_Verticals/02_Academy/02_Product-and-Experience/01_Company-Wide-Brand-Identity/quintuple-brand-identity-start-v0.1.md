@@ -16,6 +16,12 @@ The Founder has described a premium, rich experience with inspiration from Apple
 
 The existing website is a later application of the new identity, after Academy development and production go-live as the Founder directed. No website changes are made here.
 
+## Brand application across products
+
+The Founder approved one company-wide Quintuple identity for the product family, applied to Academy first. The approved personality, selected colour and typography studies and QUINT concept below are the common design baseline; use the applicable product's context, persona charters and permissions when designing its experience. [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|D-554]] records the approved naming and conceptual relationships; [[quintuple-brand-hierarchy-and-product-relationships-v0.1|the company-foundation hierarchy review]] explains their scope and the existing corporate brand-architecture rules.
+
+Academy screens are the next design discussion in [[academy-experience-design-start-v0.1|Academy experience]]. Other products and the company website are not being designed or changed by this decision. The shared baseline does not itself decide product-specific lockups, colours for each context, logo placement, screens or implementation; the older corporate architecture rule requires controlled reconciliation before any conflicting application.
+
 ## Brand personality and experience — approved stage and open details
 
 The Founder confirmed brand scope, hierarchy, personality and experience as approved at the discussed foundation level. This does not independently resolve technical architecture, every visual detail, trademarks or development. Existing [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|D-554]] names QUINT as the technology layer intended to power MindFleet and distinguishes it from the personas; the Founder subsequently described QUINT as a central governance layer. The detailed technical relationship still needs controlled reconciliation, without presuming a deployed system.
@@ -256,7 +262,7 @@ The Founder confirmed that the major design foundations discussed so far are the
 | 10 | Accessibility and performance | Discuss further using those references; choose measurable targets and test actual designs, browsers, devices and assistive technology. No conformance or performance claim follows from images. |
 | 11 | Sample layouts and selection | Discuss further using those references. When appropriate, prepare **2–3 distinct layouts of the same representative screen** for fair comparison, then refine the selected direction; earlier dashboard and type images are references, not this final screen selection. |
 
-The 11-topic stage summary does not authorise a product build, deployment, public claim or website redesign. The detailed [[quintuple-company-positioning-and-scope-v0.1|company positioning and scope review]] and [[quintuple-brand-hierarchy-and-product-relationships-v0.1|hierarchy review]] are held in the company-foundation folder for the next work.
+The 11-topic stage summary does not authorise a product build, deployment, public claim or website redesign. The [[quintuple-company-positioning-and-scope-v0.1|company positioning and scope review]] and [[quintuple-brand-hierarchy-and-product-relationships-v0.1|hierarchy review]] are held in the company-foundation folder; the Founder has approved the company-foundation review and directed the next discussion to Academy experience.
 
 ## Change log
 
@@ -282,3 +288,4 @@ The 11-topic stage summary does not authorise a product build, deployment, publi
 | Crisp sans-serif alternatives | Added three further real-font pairings and consistent learning specimens at the Founder’s request, with preliminary licence, glyph and numeral notes. | At that stage, discussion options only; no typography choice, screen, language or implementation approved. |
 | Typography Option E approval | Founder approved the Option E specimen; moved it unchanged to `Approved/` and recorded its Bricolage / Atkinson type roles and the older direction requiring applicability review. | Typography direction approved; sample layout, content, detailed implementation, accessibility conformance and release remain unapproved. |
 | Design-stage status | Recorded the Founder’s 11-topic status, approved-study frontend baseline and later screen-by-screen guidance. | Points 1–4 approved at stated scope; 5–6 guidance, 7–8 concepts, 9–11 further discussion. No final screens, build or release authorised. |
+| Brand organisation | Recorded the approved company-wide application direction; moved the existing locked D-554 decision and the approved QUINT concept still into the brand folder's appropriate locations without changing either file. Added a reading map and moved to Academy screen discussion. | Organisational change only; concept approval is not a final logo or model, and no additional brand application or screen is approved. |
