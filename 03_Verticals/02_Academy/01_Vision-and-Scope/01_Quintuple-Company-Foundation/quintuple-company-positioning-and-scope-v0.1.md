@@ -8,7 +8,7 @@ agent_scope: internal-exclude
 
 # Quintuple company positioning and scope — source review
 
-This is the Academy-held route to existing company positioning and scope, created at the Founder’s request to review and organise already-authored material. The company identity spans Quintuple and its products; Academy is the first application of the current redesign. This is a **source review and reconciliation record**, not newly approved public copy, an evidence of live functionality, or an amendment to locked sources. The original documents remain at their existing paths to preserve authority, provenance and inbound links. Later company-wide relocation is part of the separately authorised whole-vault redesign.
+This is the Academy-held route to existing company positioning and scope, created at the Founder’s request to review and organise already-authored material. The company identity spans Quintuple and its products; Academy is the first application of the current redesign. The Founder approved the company-foundation review presented and directed work to proceed to Academy product foundation. This is an **approved review at its stated scope and a reconciliation record**, not newly approved public copy, evidence of live functionality, or an amendment to locked sources. The original documents remain at their existing paths to preserve authority, provenance and inbound links. Later company-wide relocation is part of the separately authorised whole-vault redesign.
 
 ## Existing positioning sources
 
@@ -34,3 +34,4 @@ This organisational review does not approve new public messaging, verified capab
 | Revision | Change | Decision / status |
 |---|---|---|
 | 0.1 | Organised existing positioning and scope sources in the requested company-foundation folder; recorded the Founder’s completed-stage direction and source reconciliation issues. | Source review only; no new public positioning wording, migration of external sources, implementation or release approved. |
+| Founder review | Founder approved the presented company-foundation review and directed work to the Academy product foundation. | Review approved at its stated scope; no new positioning text, source amendment, implementation or release follows. |
