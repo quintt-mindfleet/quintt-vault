@@ -58,10 +58,11 @@ The Founder-approved [[fde-industry-scenario-review-index-v0.1|FDE scenario revi
 - [[fde-industry-scenario-review-index-v0.1|FDE scenario index]], [[fde-industry-scenario-and-project-blueprint-v0.1|scenario and project blueprint]] and [[fde-f1-foundation-project-activity-pilot-v0.1|F1 project pilot]]: approved authored fictional baseline at its stated scope, not release evidence.
 - [[academy-sys-04-programme-entitlements-specification-v1.0|SPEC-04]] and [[academy-sys-07-assessment-faculty-specification-v1.0|SPEC-07]]: FDE preview/prerequisite and independently governed assessment.
 
-**Suggested design sequence:** first resolve whether to reuse L05 and design its missing formative-feedback state, then consider scenario selection and a representative scenario brief; next review continuing project and technical handoff/checks, and finally the conditional scenario-change state. The Founder may change this order. No visual has been selected for these new S08-specific states yet.
+**Design progress:** the Founder chose to start with P01. Under the selection-as-approval direction, the selected [[academy-s08-practice-response-visual-study.png|FDE practice-response desktop visual]] is approved as a static visual; see [[academy-experience-design-start-v0.1|the work area]] for source and limitations. P02 feedback and the other S08-specific views and states remain to be designed. A suggested sequence is feedback, scenario selection and a representative scenario brief, continuing project and technical handoff/checks, then conditional scenario change. The Founder may change this order.
 
 ## Change log
 
 | Revision | Change | Decision / status |
 |---|---|---|
-| 0.1 | Reviewed the practice, scenario, project, entitlement and assessment sources; proposed view families, overlap with existing lesson visuals, states and boundaries. | Draft for Founder discussion; no new screen, feature, process, implementation or release approved. |
+| 0.1 | Reviewed the practice, scenario, project, entitlement and assessment sources; proposed view families, overlap with existing lesson visuals, states and boundaries. | Draft for Founder discussion; no screen, feature, process, implementation or release approved by the inventory. |
+| P01 visual | Linked the selected FDE practice-response visual and recorded the remaining view families. | P01 static visual approved under selection-as-approval; functionality, implementation and release remain separate. |
