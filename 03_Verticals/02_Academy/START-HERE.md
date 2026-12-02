@@ -116,7 +116,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 |---|---:|
 | `00_PMO-and-Control` | 13 |
 | `01_Vision-and-Scope` | 13 |
-| `02_Product-and-Experience` | 49 |
+| `02_Product-and-Experience` | 50 |
 | `03_Governance-and-Compliance` | 44 |
 | `04_Architecture` | 492 |
 | `05_ADR` | 5 |
