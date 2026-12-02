@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 
 **Purpose:** translate the Founder-approved [[academy-lesson-experience-and-content-blueprint-v1.1|Lesson Experience and Content Blueprint v1.1]], related architecture, system specifications and an actual AG lesson into a practical list of learner-facing views for screen-by-screen design. The Founder approved the [[academy-lumi-ag-learning-path-study.png|S05 learning-path desktop visual]] and asked for this list **before** S06 visual design.
 
-This is a **discussion proposal**, not an approved fixed route, mandatory screen count, implemented renderer or release decision. The blueprint explicitly says that a learning step is **not necessarily a separate screen**. Several steps may share a screen; a rich step may need more than one state. Exact content, page boundaries, accessibility behaviour and progression must be reviewed against each approved lesson and programme.
+This is a **discussion proposal**, not an approved fixed route, mandatory screen count, implemented renderer or release decision. Since the inventory was drafted, the Founder has approved [[academy-experience-design-start-v0.1|one representative desktop visual for each of L01–L08]], at the visual scope and limitations recorded there; that does not approve the inventory as a fixed route, generated content, functionality or release. The blueprint explicitly says that a learning step is **not necessarily a separate screen**. Several steps may share a screen; a rich step may need more than one state. Exact content, page boundaries, accessibility behaviour and progression must be reviewed against each approved lesson and programme.
 
 ## 1. How the lesson is organised
 
@@ -99,4 +99,5 @@ Begin with a **shared lesson reading view** that can accommodate the opening/pur
 
 | Revision | Change | Decision / status |
 |---|---|---|
-| 0.1 | Reviewed the lesson blueprint, relevant architecture and system specifications; mapped proposed S06 view families, shared controls, boundaries and actual AG Lesson 01 steps. | Draft for Founder discussion; no additional gates, screen layouts, implementation or release approved. |
+| 0.1 | Reviewed the lesson blueprint, relevant architecture and system specifications; mapped proposed S06 view families, shared controls, boundaries and actual AG Lesson 01 steps. | Draft for Founder discussion at that stage; no additional gates, screen layouts, implementation or release approved by the inventory. |
+| Visual studies | Linked the later Founder-approved representative L01–L08 desktop studies and retained the inventory's content and governance boundaries. | Static visuals approved at stated scope; inventory, interaction states, implementation and release remain separate. |
