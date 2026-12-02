@@ -15,10 +15,11 @@ This is the starting point for the Founder-approved organisational structure. It
 1. [[quintuple-company-vision-statement-v1.0|Quintuple company vision statement — Founder-approved]].
 2. [[quintuple-vision-and-founders-perspective-v0.1|Vision and Founder’s perspective — approved discussion narrative and context]].
 3. [[quintuple-company-vision-mission-and-values-v0.1|Company vision, mission and values — existing source wording and review questions]].
-4. [[quintuple-brand-hierarchy-and-product-relationships-v0.1|Brand hierarchy and product relationships — source-backed map and open decisions]].
-5. [[quintuple-origin-and-logo-concept-v0.1|Founder’s historical origin and five-loop logo concept]].
+4. [[quintuple-company-positioning-and-scope-v0.1|Company positioning and scope — existing sources, review and reconciliation]].
+5. [[quintuple-brand-hierarchy-and-product-relationships-v0.1|Brand hierarchy and product relationships — approved stage, source-backed map and open details]].
+6. [[quintuple-origin-and-logo-concept-v0.1|Founder’s historical origin and five-loop logo concept]].
 
-The Founder approved the discussion perspective and the company vision statement. Vision v1.0 records the controlled replacement of corporate strategy §5.1 vision wording; the earlier source remains in place and affected external references still need reconciliation when authorised. The corporate strategy says `locked` in metadata and “For Founder ratification” in its body; do not infer the status of other provisions. D-554 controls its selected QUINT and MindFleet naming relationship. Mission, values, logo and colour remain open for Founder discussion.
+The Founder approved the discussion perspective and the company vision statement and now identifies the vision, mission and values stage as complete. Vision v1.0 records the controlled replacement of corporate strategy §5.1 vision wording; the earlier source remains in place and affected external references still need reconciliation when authorised. The corporate strategy says `locked` in metadata and “For Founder ratification” in its body; exact historical mission/value expressions and status must not be inferred solely from stage completion. D-554 controls its selected QUINT and MindFleet naming relationship. The Founder confirmed the scope/hierarchy stage and selected palette, typography and QUINT concept at their stated scope; final logo, detailed components and screen decisions remain open.
 
 ## Next: Academy product foundation
 
@@ -26,7 +27,7 @@ Use [[academy-product-foundation-review-index-v0.1|Academy foundation review ind
 
 ## Visual identity and experience
 
-The [[quintuple-brand-identity-start-v0.1|company-wide brand identity work area]] will hold the discussed visual direction; [[academy-experience-design-start-v0.1|Academy experience work area]] will apply the selected identity screen by screen. Existing [[academy-frontend-design-craft-discussion-guidance-v0.1|Founder-provided frontend design guidance]] remains a discussion input. No palette, font, mark, screen or technology is selected by this structure.
+The [[quintuple-brand-identity-start-v0.1|company-wide brand identity work area]] records the Founder’s 11-topic status and approved studies; [[academy-experience-design-start-v0.1|Academy experience work area]] will apply that identity screen by screen. [[academy-frontend-design-craft-discussion-guidance-v0.1|Apple-inspired and Founder research guidance]] applies where appropriate. Primary and secondary palette options, typography direction and an abstract QUINT concept are selected at their recorded scope; this structure does not select a final mark, screen or technology.
 
 ## Preservation and later cleanup
 

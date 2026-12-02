@@ -16,7 +16,7 @@ tags: [academy, navigation, routing, draft]
 
 This is the **single starting point for Academy**. It helps the Founder and authorised agents find the right source; it is a navigation aid, not a new policy, approval, live system or permission to read restricted material. The existing source documents remain authoritative within their stated scopes. This is an Academy pilot and does not change the rest of the vault.
 
-**Company and product foundation:** [Vision and Scope Start Here](01_Vision-and-Scope/START-HERE.md) links the [[quintuple-company-vision-statement-v1.0|Founder-approved company vision]], hierarchy review and Founder’s logo concept, held within Academy for this stage. The vision approval does not approve a final logo, palette or website change; existing sources remain authoritative within their applicable scope and subject to controlled amendments.
+**Company and product foundation:** [Vision and Scope Start Here](01_Vision-and-Scope/START-HERE.md) links the [[quintuple-company-vision-statement-v1.0|Founder-approved company vision]], [[quintuple-company-positioning-and-scope-v0.1|positioning and scope source review]], approved hierarchy stage and Founder’s logo concept, held within Academy for this stage. The [[quintuple-brand-identity-start-v0.1|brand work area]] records selected palettes, typography and the approved QUINT concept at their stated scope. None of these approvals selects a final logo or authorises a website change; existing sources remain authoritative within their applicable scope and subject to controlled amendments.
 
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
@@ -113,7 +113,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | Academy folder | Markdown files in folder and subfolders |
 |---|---:|
 | `00_PMO-and-Control` | 13 |
-| `01_Vision-and-Scope` | 12 |
+| `01_Vision-and-Scope` | 13 |
 | `02_Product-and-Experience` | 39 |
 | `03_Governance-and-Compliance` | 44 |
 | `04_Architecture` | 492 |
