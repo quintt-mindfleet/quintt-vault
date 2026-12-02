@@ -146,7 +146,7 @@ Solid-pair WCAG luminance spot checks: light action text against its page / whit
 
 ### Founder-supplied three-colour studies
 
-The Founder requested that the accent be the brightest, most attention-grabbing colour and supplied three exact combinations. These straight-on studies use the same composition for a like-for-like colour comparison. The focal stroke and small swatch are illustrations, not a logo or approved control. White/cream, deep base and vivid accent are used as supplied; black is added only for the outer presentation frame and text on the illustrative accent swatch.
+The Founder requested that the accent be the brightest, most attention-grabbing colour and supplied three exact combinations. The original straight-on studies used the same composition for a like-for-like comparison. At the Founder’s later request, the primary and secondary PNGs at their existing paths were revised into AI-generated dashboard colour concepts; they are no longer the original exact-swatch boards and do not have identical layouts. The original primary and secondary studies remain available in Git at commit [`deb70add70ec3bb9490174f25745dd1234e3a307`](https://github.com/quintt-mindfleet/quintt-vault/tree/deb70add70ec3bb9490174f25745dd1234e3a307/03_Verticals/02_Academy/02_Product-and-Experience/01_Company-Wide-Brand-Identity/Concepts). The unselected Whitewash / Olive / Pink image remains the original study.
 
 | Study | Light base | Dark base | Pop accent |
 |---|---|---|---|
@@ -182,6 +182,17 @@ The Founder corrected the initial interpretation: **apply the colours to the QUI
 
 These are **illustrative 2D renders**, not editable 3D models, exact recolourings, production-ready logos or proof of mathematically exact Möbius geometry. AI generation, illumination and transparency can shift colours and change the reference's geometry; the named hex values above, not rendered pixels, are the selected palette references. Choosing a candidate for viewing does not itself approve a final logo, exact geometry, material, motion or typography. The possible shared visual language between company logo and QUINT presence remains open. Trademark, accessible use, actual component states and colour accuracy still need review. The existing [[Brand-Color-System-v2.0|colour-system source]] requires controlled reconciliation before any final company-wide replacement; this selection does not silently amend it or authorise implementation.
 
+### Refined dashboard colour concepts — review only
+
+The Founder asked to revise the two existing selected palette PNGs into illustrative Academy dashboard previews using the supplied Apple-inspired design guidance, rather than generate further logo images. The two existing image paths now show those concepts:
+
+- [[colour-founder-green-cream-vermilion.png|Primary — green / cream / vermilion dashboard colour concept]]
+- [[colour-founder-plum-rice-matcha.png|Secondary — plum / rice / matcha dashboard colour concept]]
+
+These stills explore hierarchy, spacing, restrained accent, soft depth and legibility in the spirit of the supplied guidance, adapted to Quintuple; they are not copies of Apple assets. They are **not interactive prototypes** and cannot demonstrate pointer feedback, spring behaviour, interruptibility, reduced-motion alternatives or performance. Such interaction principles need implementation and accessibility testing at a separately authorised design/prototyping phase.
+
+Both are AI-generated visual impressions, not pixel-exact palette specifications or final screen layouts. They use different arrangements and therefore are not a controlled comparison of layout. The primary image contains garbled placeholder text and an incorrect brand spelling; the secondary includes fictional learner, course and schedule details and uses a QUINT-like graphic in the Lumi panel. These are generation artefacts, **not approved copy, persona representation, features, data, access or curriculum**. Lumi and QUINT remain distinct identities. The text, visual contrast, semantic status colours, responsive and accessible presentation all need actual design and testing. The original selected palette hex values and persona charters, not pixels or fictitious UI content, remain the reference.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -200,3 +211,4 @@ These are **illustrative 2D renders**, not editable 3D models, exact recolouring
 | Founder-supplied colour studies | Added side-by-side appearance studies for three exact Founder-supplied palettes and recorded accent-contrast and functional-colour considerations. | Candidates only; no palette, screen, typography or regenerated QUINT asset approved. |
 | Night / Moon / Blue comparison | Added the Founder’s last requested blue-accent study in the same composition as the preceding three. | At that stage moon white remained provisional; no palette or regenerated QUINT asset had been approved. |
 | Palette options and element colour studies | Recorded the Founder’s primary and secondary palette selections and correction that colour belongs on the QUINT form; added one selected AI-generated study for each option. | Palette priorities selected; remaining palettes are concepts. The generated images are review studies, not final logo, geometry, materials, 3D assets or implementation approval. |
+| Refined dashboard colour concepts | Revised the primary and secondary palette PNGs in place into Founder-requested Apple-inspired dashboard visual concepts; preserved earlier studies in Git history and noted generated artefacts. | Static review aids only; no final screen, typography, feature, interaction, accessibility conformance or implementation approved. |
