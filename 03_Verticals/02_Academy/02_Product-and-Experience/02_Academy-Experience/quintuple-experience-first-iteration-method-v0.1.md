@@ -39,7 +39,7 @@ The Founder envisions separately authored, code-friendly reusable assets and a c
 
 The Founder supplied a [Drive asset folder](https://drive.google.com/drive/folders/1lKA_fOd9eMXzoRi5p6LqLo0EgJrwm5PP) containing **Logo 3d Model concept**. Its listed files include `model.obj` (211,766,504 bytes), `model.mtl`, and diffuse, metallic and roughness images. The material file was inspected; the OBJ exceeded the connector's 100 MB download limit and its geometry, rigging and animation were **not** inspected. It is a concept reference, not a final logo, approved geometry or production-ready asset. The model remains in Drive; no model or texture is imported into Git here.
 
-The Founder expressly wants a **separate future infrastructure/development conversation** to discuss the asset package, source formats, tooling, deployment, optimisation, motion, integration, security and release. Do not silently decide those questions here or treat an image or initial design specimen as production code. The [[quintuple-visual-foundation-batch-review-v0.1|visual foundation batch]] remains a collection of design references; any specific theme mapping, final asset or additional visual approval needs its own decision.
+The Founder expressly wants a **separate future infrastructure/development conversation** to discuss the asset package, source formats, tooling, deployment, optimisation, motion, integration, security and release. Do not silently decide those questions here or treat an image or initial design specimen as production code. The [[quintuple-visual-foundation-batch-review-v0.1|visual foundation batch]] remains a collection of draft design references. The Founder subsequently approved the [[academy-connected-organisation-platform-experience-v0.1|starting context-to-theme direction]]; final treatments, assets and additional visual approval need separate review.
 
 ## 4. Handoff minimum for an iteration
 
@@ -58,3 +58,4 @@ A role, persona, access to a document or a successful tool call does not grant t
 | Revision | Change | Decision / status |
 |---|---|---|
 | 0.1 | Recorded the experience-first iteration and handoff mental model, the Founder's description of QUINT as the vault/method, asset reference and separate future infrastructure discussion. | Founder approved recording the agreed working principle in Academy at discussed scope, with later location review. No implementation, final asset or release authorised. |
+| Connected-experience direction | Linked the later approved starting context-to-theme direction and retained separate final-treatment, asset and infrastructure decisions. | Discussion direction approved; visual studies, implementation and release remain separate. |

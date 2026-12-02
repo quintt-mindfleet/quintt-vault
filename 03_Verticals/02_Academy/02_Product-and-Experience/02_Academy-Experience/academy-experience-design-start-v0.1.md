@@ -498,6 +498,10 @@ The Founder approved recording the [[quintuple-experience-first-iteration-method
 
 The Founder directed continuation of the pending direct-learner commercial views after the experience-first method was recorded, and subsequently **approved all three visuals together at static-visual scope**. The [[academy-b2c-commercial-batch-review-v0.1|B2C commercial batch review]] presents C01 programme options, C02 an unconfirmed-payment example and C03 payment versus access, now in `Approved/`. These B2C IDs are separate from S11 C01–C03 results IDs. The review documents illustrative terms, persona, states and controls, missing full checkout/renewal, factual payment/access boundaries, AG/FDE conditions and relevant source links. No price, entitlement, implemented service, persona authority or release is established.
 
+### Connected learner, organisation and platform experience
+
+The Founder approved the discussed organisation-first, Quintuple platform-next sequence, considering Campus and MindFleet reuse, and the starting context-to-theme direction. The [[academy-connected-organisation-platform-experience-v0.1|connected-experience record]] maps illustrative handoffs, independent controls and proposed B01–B08 views for discussion. It does not approve those views or imply that the existing learner visuals exhaust all B2C states. Onboarding design remains last; final themes, functional scope, implementation and release remain separate.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -590,3 +594,4 @@ The Founder directed continuation of the pending direct-learner commercial views
 | B2C commercial batch visual approval | Moved the reviewed C01–C03 visuals to `Approved/`, repaired review links and preserved checkout/renewal omissions and factual payment/access boundaries. | Founder approved all three together at static-visual scope; actual terms, persona authority, functionality and release remain separate. |
 | S07 Lumi Tutor batch review | Prepared five distinct contextual teaching, alternative explanation, optional memory, preview and unavailable-state studies for combined review, with source boundaries and known defects. | Founder agreed the proposed batch; visuals at that time awaited review. S06/S07 identifier clarification, charter reconciliation, functionality and release remain separate. |
 | S07 Lumi Tutor batch visual approval | Moved the unchanged U01–U05 visuals to `Approved/` and repaired review links, preserving image defects and governance boundaries. | Founder approved all five as static visual references. Identity, copy, actual permissions, functionality and release remain separate. |
+| Connected organisation and platform direction | Linked the agreed operating mental model, starting theme direction, illustrative handoffs and proposed organisation view families. | Founder approved the organisation-first/platform-next sequence and discussed starting themes; proposed views, detailed treatment, controls and implementation remain separate. |
