@@ -14,6 +14,6 @@ The proposed [[academy-frontend-account-access-trust-screen-inventory-v0.1|S13/S
 
 The [[academy-s15-fqp-batch-review-v0.1|S15 Faculty Qualification Workspace batch review]] collects six distinct Lumi-led visuals and the agreed reuse of learner patterns. The Founder approved all six together at static-visual scope; documented corrections, programme rules, persona identity, access, qualification, assignment and release remain separately governed.
 
-The [[academy-b2c-commercial-batch-review-v0.1|B2C C01–C03 commercial batch review]] presents direct programme options, an unconfirmed-payment example and purchase/access status as three draft visuals awaiting Founder review. Actual commercial terms, access, persona authority, implementation and release remain separate. These B2C IDs are distinct from the S11 results C01–C03 IDs.
+The [[academy-b2c-commercial-batch-review-v0.1|B2C C01–C03 commercial batch review]] presents direct programme options, an unconfirmed-payment example and purchase/access status; the Founder approved all three at static-visual scope. Actual commercial terms, access, persona authority, implementation and release remain separate. These B2C IDs are distinct from the S11 results C01–C03 IDs.
 
 Use [[academy-tech-pmo-authoring-and-delivery-register-v0.1|the Tech PMO register]] for the current authoring item, dependencies and status. Follow approved Academy requirements and existing applicable safeguards; document responsibilities, interfaces, data, security, dependencies, test evidence and handoff before seeking approval.
