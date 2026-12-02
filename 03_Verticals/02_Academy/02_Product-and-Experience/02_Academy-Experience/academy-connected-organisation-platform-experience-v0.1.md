@@ -12,7 +12,7 @@ tags: [academy, organisation, b2b, platform, experience, reuse, draft]
 
 # Connected learner, organisation and platform experience
 
-> **Founder-approved discussion direction:** design the Academy organisation experience first, then the connected Quintuple platform experience, considering potential Campus and MindFleet reuse throughout; onboarding design remains last. The Founder also agreed to the proposed starting palette treatment and subsequently agreed the view families in §5 for a batch review. This is a paraphrase of the discussed intent, not verbatim speech, visual approval, an amendment to locked authorities, a technical architecture, permission to build or a release decision. The [[academy-b2b-organisation-batch-review-v0.1|eight visual studies]] await review.
+> **Founder-approved discussion direction:** design the Academy organisation experience first, then the connected Quintuple platform experience, considering potential Campus and MindFleet reuse throughout; onboarding design remains last. The Founder also agreed to the proposed starting palette treatment and the view families in §5 for a batch review, and approved the [[academy-b2b-organisation-batch-review-v0.1|eight resulting studies]] as static visual references. This is a paraphrase of the discussed intent, not verbatim speech, an amendment to locked authorities, a technical architecture, permission to build or a release decision. Documented image defects and operational boundaries remain separate.
 
 ## 1. One connected experience, different responsibilities
 
@@ -62,7 +62,7 @@ Academy B2B may inform reusable organisation patterns for **Campus**, while Camp
 
 ## 5. Proposed B2B visual batch for discussion
 
-The approved destination inventory B01–B08 is a **coverage checklist**, not a required eight-page flow. The Founder agreed these representative desktop view families for a combined review. The resulting [[academy-b2b-organisation-batch-review-v0.1|eight studies]] are draft images awaiting Founder review; each illustrates a specific state, not all states or a live service. Quintuple-side views follow in a separate connected batch.
+The approved destination inventory B01–B08 is a **coverage checklist**, not a required eight-page flow. The Founder agreed these representative desktop view families for a combined review and approved the resulting [[academy-b2b-organisation-batch-review-v0.1|eight studies]] as static visual references; each illustrates a specific state, not all states or a live service. The review preserves known defects and operational boundaries. Quintuple-side views follow in a separate connected batch.
 
 | ID | Proposed view | Representative state and connected handoff |
 |---|---|---|
@@ -82,4 +82,5 @@ No single view establishes access, a real organisation, actual data, a final per
 | Revision | Change | Decision / status |
 |---|---|---|
 | 0.1 | Recorded the connected learner/organisation/platform mental model, shared patterns, illustrative handoffs and initial theme direction; proposed B01–B08 representative views for discussion. | Founder approved the discussed organisation-first, platform-next sequence and starting theme direction. At that time the screen families remained proposed; no visuals, implementation or release approved by this record. |
-| Organisation batch for review | Linked eight generated B01–B08 representative studies and documented their defects and operational limits in a batch review. | Founder agreed the view families and requested generation; visual studies await review, while implementation and release remain separate. |
+| Organisation batch for review | Linked eight generated B01–B08 representative studies and documented their defects and operational limits in a batch review. | Founder agreed the view families and requested generation; at that time visual studies awaited review, while implementation and release remained separate. |
+| Organisation batch visual approval | Recorded approval of the eight unchanged visuals at static scope and linked their corrected `Approved/` locations in the review. | Founder approved the visual references; known defects, permission and implementation boundaries remain separate. |
