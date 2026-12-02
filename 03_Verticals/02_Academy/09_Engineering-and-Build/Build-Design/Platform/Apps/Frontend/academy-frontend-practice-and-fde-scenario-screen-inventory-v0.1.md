@@ -14,7 +14,7 @@ The [[academy-frontend-major-pages-and-persona-navigation-v0.1|approved major-pa
 
 ## 1. Relationship to the lesson visuals
 
-The approved lesson visuals already cover an initial [[academy-lesson-practice-visual-study.png|practice response]] (L05), [[academy-lesson-application-visual-study.png|application note]] (L06), and [[academy-lesson-understanding-check-visual-study.png|reflection]] (L07). Reuse these where suitable rather than redesigning the same entry view. They do **not** yet establish formative-feedback, technical execution, scenario choice or saved-work/recovery designs. Practice occurs after the relevant teaching in the approved programme sequence; it is not automatically formal assessment. Actual programme activities determine whether a view or state is needed and whether it is required or optional.
+The approved lesson visuals already cover an initial [[academy-lesson-practice-visual-study.png|practice response]] (L05), [[academy-lesson-application-visual-study.png|application note]] (L06), and [[academy-lesson-understanding-check-visual-study.png|reflection]] (L07). Reuse these where suitable rather than redesigning the same entry view. Subsequent S08 visual studies cover an FDE practice response and a self-check presentation, but do **not** establish feedback behaviour, technical execution, scenario choice or saved-work/recovery functionality. Practice occurs after the relevant teaching in the approved programme sequence; it is not automatically formal assessment. Actual programme activities determine whether a view or state is needed and whether it is required or optional.
 
 ## 2. Proposed S08 view families
 
@@ -58,7 +58,7 @@ The Founder-approved [[fde-industry-scenario-review-index-v0.1|FDE scenario revi
 - [[fde-industry-scenario-review-index-v0.1|FDE scenario index]], [[fde-industry-scenario-and-project-blueprint-v0.1|scenario and project blueprint]] and [[fde-f1-foundation-project-activity-pilot-v0.1|F1 project pilot]]: approved authored fictional baseline at its stated scope, not release evidence.
 - [[academy-sys-04-programme-entitlements-specification-v1.0|SPEC-04]] and [[academy-sys-07-assessment-faculty-specification-v1.0|SPEC-07]]: FDE preview/prerequisite and independently governed assessment.
 
-**Design progress:** the Founder chose to start with P01. Under the selection-as-approval direction, the selected [[academy-s08-practice-response-visual-study.png|FDE practice-response desktop visual]] is approved as a static visual; see [[academy-experience-design-start-v0.1|the work area]] for source and limitations. P02 feedback and the other S08-specific views and states remain to be designed. A suggested sequence is feedback, scenario selection and a representative scenario brief, continuing project and technical handoff/checks, then conditional scenario change. The Founder may change this order.
+**Design progress:** under the selection-as-approval direction, the selected [[academy-s08-practice-response-visual-study.png|P01 FDE practice-response desktop visual]] and [[academy-s08-formative-feedback-visual-study.png|P02 self-check desktop visual]] are approved as static visuals; see [[academy-experience-design-start-v0.1|the work area]] for sources and limitations. Other feedback conditions and the remaining S08-specific view families remain to be designed. A suggested sequence is scenario selection and a representative scenario brief, continuing project and technical handoff/checks, then conditional scenario change. The Founder may change this order.
 
 ## Change log
 
@@ -66,3 +66,4 @@ The Founder-approved [[fde-industry-scenario-review-index-v0.1|FDE scenario revi
 |---|---|---|
 | 0.1 | Reviewed the practice, scenario, project, entitlement and assessment sources; proposed view families, overlap with existing lesson visuals, states and boundaries. | Draft for Founder discussion; no screen, feature, process, implementation or release approved by the inventory. |
 | P01 visual | Linked the selected FDE practice-response visual and recorded the remaining view families. | P01 static visual approved under selection-as-approval; functionality, implementation and release remain separate. |
+| P02 visual | Linked the selected self-check feedback visual and recorded its illustrative scope. | P02 static visual approved under selection-as-approval; feedback behaviour, implementation and release remain separate. |
