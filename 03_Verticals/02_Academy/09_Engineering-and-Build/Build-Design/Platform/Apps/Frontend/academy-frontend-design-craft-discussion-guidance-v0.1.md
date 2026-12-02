@@ -8,9 +8,21 @@ status: draft
 
 The Founder provided research and preferences to guide the **screen-by-screen** Academy frontend discussion. This document preserves those ideas as design guidance, not a claim that every technique, UI element, threshold, framework, accessibility standard, screen or product feature has been approved. Existing controlled requirements and future screen-specific decisions prevail. Use alongside [[academy-experience-requirements-batch-v0.1|experience discussion inputs]], [[academy-quality-accessibility-v0.1|accessibility draft]] and the [[academy-founder-discussion-handoff-v0.1|approved discussion handoff]]. Some research below is qualified to avoid overstating accessibility, browser support, payment safety or actual product behaviour. No app, code, layout, test or release is approved by this document.
 
-## Apply to every screen
+## Screen-by-screen review guidance
 
 Discuss the actor and account/context, purpose and primary task first. Then agree information hierarchy, content and actions; layout across device/container sizes; permissions and source of truth; loading, empty, success, pending, partial, error and unavailable states; keyboard/screen-reader and reduced-motion behaviour; and unresolved dependencies. Show truthful status with a clear recovery route and avoid exposing another account's data. Decide screens and visual language with the Founder, rather than prescribing a site map or inventing onboarding fields. Record decisions and open questions screen by screen.
+
+## Founder’s Apple-inspired skill and research — apply where appropriate
+
+The Founder identified the supplied **Apple-inspired design skill** as a major design reference alongside the other design research, principles, laws and rules in this document. These are tools to select and adapt **where useful**, not a checklist requiring every technique on every screen. Design should remain distinctively Quintuple, not a copy of Apple branding or proprietary interface assets. Existing approved product, privacy, accessibility and governance obligations still apply; design heuristics do not override them. Screen decisions remain with the Founder.
+
+- **Purpose, agency and craft:** favour clear hierarchy, immediate understandable feedback, meaningful choices, coherent spatial relationships, legible typography and restrained depth. Use shadows, translucency and polish only when they help the task; verify contrast on the actual backgrounds and provide solid alternatives.
+- **Direct, interruptible interaction where warranted:** explore immediate press feedback, natural 1:1 gesture tracking, motion from the current visible state, continuity at interruption, predictable origins and matching enter/exit paths. Consider spring, velocity, momentum projection or elastic resistance only for interactions that benefit; the supplied example values and formulas are starting points for testing, not mandatory durations, physics or library selection. Do not commit an action merely on pointer-down. Offer accessible keyboard and non-gesture alternatives.
+- **Inclusive and truthful presentation:** respect reduced-motion, contrast, text sizing and reduced-transparency needs with tested supported fallbacks; browser support varies. Never depend on motion, sound or colour alone to convey a state. Do not introduce haptics, sound, gesture-only controls, voice or animation merely because the reference mentions them. Distinguish suggestion, pending and confirmed backend state.
+- **Typography and material:** consider optical sizing where supported, size-appropriate tracking and leading, text scaling, and foreground contrast; a system-font default is a candidate, not a final font choice. Translucency or blur can communicate hierarchy but should not be stacked or used over busy content when it harms readability. Typography, colour application, motion and component design are to be reviewed in context.
+- **Prototype and measure later:** static previews cannot prove responsive interaction, accessibility, fluid motion or performance. Interactive prototyping and user testing are useful when separately authorised; the guidance does not itself approve code, technology, development or release. Evaluate claims and browser support from the supplied research before relying on them.
+
+The Founder-selected colour-study images and dashboard previews are linked from the [[quintuple-brand-identity-start-v0.1|company-wide identity work area]]. They are different artefacts: exact palette studies and illustrative dashboard concepts respectively. Dashboard details are not approved product requirements.
 
 ## Typography, composition and spatial layout
 
@@ -58,4 +70,11 @@ Prefer real or clearly labelled illustrative states; no invented users, metrics,
 
 ## What remains to decide
 
-The exact first screen, target actor, journey order, content, visual identity, typography, colours, density, motion, accessibility target and supported devices will be agreed with the Founder as relevant. The eight [[academy-experience-requirements-batch-v0.1|experience briefs]] and existing protected business rules are useful starting inputs, but they are not a complete final frontend specification. Record any missing backend decision encountered during discussion rather than inventing an answer or requiring an arbitrary percentage before conversation can begin. P35, frontend technology, development and release remain separately unapproved.
+The exact screen, target actor, journey order, content, typography, density, motion, accessibility target and supported devices will be agreed with the Founder as relevant. The Founder-selected primary and secondary palette options are recorded in the [[quintuple-brand-identity-start-v0.1|brand identity work area]]; detailed application remains for review. The eight [[academy-experience-requirements-batch-v0.1|experience briefs]] and existing protected business rules are useful starting inputs, but they are not a complete final frontend specification. Record any missing backend decision encountered during discussion rather than inventing an answer or requiring an arbitrary percentage before conversation can begin. P35, frontend technology, development and release remain separately unapproved.
+
+## Change log
+
+| Revision | Change | Decision / status |
+|---|---|---|
+| 0.1 | Recorded the Founder’s frontend craft research as screen-discussion guidance. | Draft guidance; no screens or implementation approved. |
+| Apple-inspired design skill | Recorded the Founder’s direction to use the supplied skill as a major reference alongside other research, applying techniques where appropriate rather than as universal requirements. Linked the selected colour options and separate dashboard concepts. | Guidance only; existing controlled requirements remain in force and no interaction, framework or development authorised. |
