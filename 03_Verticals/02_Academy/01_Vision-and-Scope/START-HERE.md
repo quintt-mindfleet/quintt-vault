@@ -23,7 +23,7 @@ The Founder approved the discussion perspective and the company vision statement
 
 ## Next: Academy product foundation
 
-Use [[academy-product-foundation-review-index-v0.1|Academy foundation review index]] to navigate the locked [[academy-product-definition-and-vision-v0.2|Academy vision]] and [[academy-product-scope-and-first-release-boundary-v0.8|product scope v0.8]], read with applicable later decisions. Academy-specific reconciliation is a subsequent step, not automatically complete because this index exists.
+The Founder approved the presented company-foundation review and directed work here. Use [[academy-product-foundation-review-index-v0.1|Academy foundation review index]] for the locked [[academy-product-definition-and-vision-v0.2|Academy definition, vision and mission]] and [[academy-product-scope-and-first-release-boundary-v0.8|product scope v0.8]], read with applicable later decisions. The product review identifies Academy positioning as an open discussion without reopening its approved vision and mission by default.
 
 ## Visual identity and experience
 
