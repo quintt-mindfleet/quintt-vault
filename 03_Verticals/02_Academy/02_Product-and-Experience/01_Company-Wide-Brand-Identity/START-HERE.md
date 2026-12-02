@@ -18,6 +18,8 @@ Read [colour palette](quintuple-brand-identity-start-v0.1.md#colour-palette--exp
 
 Font sizing and deployment, full design tokens, exact materials, logo, components, accessibility verification and screen designs remain open. Reconcile the older Academy font direction and corporate colour-system authority as described in the work area before implementation.
 
+**Pending visual foundation batch:** [[quintuple-visual-foundation-batch-review-v0.1|Review three theme studies, three backdrop studies, a local colour-comparison specimen and the persona asset brief]]. The Founder requested a unified review; these new studies and proposed audience mappings await approval. The PNGs are flattened references, not recolourable production assets.
+
 ## 3. Brand application across products
 
 Read [brand application across products](quintuple-brand-identity-start-v0.1.md#brand-application-across-products) and the locked [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|D-554 naming and relationship decision]]. One company-wide identity applies across the product family, with Academy first. The company website is a later application after Academy development and production go-live; no redesign of other products or the website follows from this record.

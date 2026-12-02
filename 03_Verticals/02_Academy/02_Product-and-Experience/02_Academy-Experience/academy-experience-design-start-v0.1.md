@@ -484,6 +484,10 @@ This initial route-selection example does not establish a live request service, 
 
 The Founder approved the direction for a professional Lumi-led FQP workspace, the six proposed view families and reuse of suitable existing learner, support and account patterns; the Founder requested one combined visual review instead of image-by-image selection. After review, the Founder **approved all six F01–F06 images together at static-visual scope**. The [[academy-s15-fqp-batch-review-v0.1|S15 batch review]] presents the visuals, now in `Approved/`, with source boundaries and observed defects. Figure appearances are placeholders, the states and services are illustrative, and approved eligibility, supervision, independent human qualification and separate assignment remain authoritative. Broader FQP states, accessible/responsive design and implementation remain open.
 
+### Reusable visual foundation — pending batch review
+
+The Founder requested a reusable approach for shared layouts, colour themes, backdrops and consistent persona assets, and asked to review the whole set together. The [[quintuple-visual-foundation-batch-review-v0.1|visual foundation batch review]] holds three illustrative theme treatments, three backdrop studies, a local same-layout accent comparison specimen and a persona asset brief. These new studies and any proposed B2C/B2B/platform theme mapping **await Founder review**. Existing approved palettes and typography retain their prior scope. The PNGs are flattened references, not editable production layers or proof of colour accuracy, accessibility, motion, final persona identity, implementation or release; independently authored and tested assets remain necessary.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -570,3 +574,4 @@ The Founder approved the direction for a professional Lumi-led FQP workspace, th
 | S13/S14 privacy or account request visual | Offered T08 desktop layouts with request routes and privacy-conscious handoff; documented garbled route copy and unimplemented recipient, submission and status states. | Selected static visual approved under selection-as-approval; privacy copy, human route, request handling and release remain separate. |
 | S15 FQP batch review | Recorded the agreed six professional Lumi-led view families, learner-pattern reuse and a combined review of six draft static concepts. | Direction approved; at the time visual concepts awaited Founder review. Qualification, assignment, persona identity, implementation and release remain separate. |
 | S15 FQP batch visual approval | Moved the six reviewed F01–F06 visuals to `Approved/`, repaired the review links and preserved known defects and governance limitations. | Founder approved all six together at static-visual scope; additional states, identity, corrections, implementation and release remain separate. |
+| Reusable visual foundation batch | Prepared theme and backdrop studies, a local colour comparison specimen and a persona asset brief in response to the Founder's direction. | New studies and audience-to-theme mappings await batch review; existing palette and typography approvals remain at their prior scope. |
