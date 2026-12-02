@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 
 This area will hold Founder-reviewed visual identity work for Quintuple and its products, with Academy as the first application. It is located under Academy for the current vault redesign, not because the identity applies to Academy alone. Start with the [[quintuple-company-vision-mission-and-values-v0.1|company foundation]], [[quintuple-brand-hierarchy-and-product-relationships-v0.1|brand hierarchy]] and the [[quintuple-origin-and-logo-concept-v0.1|Founder’s five-loop concept]].
 
-The Founder has described a premium, rich experience with inspiration from Apple's clarity and craft, adapted to Quintuple's own identity. The [[academy-frontend-design-craft-discussion-guidance-v0.1|frontend craft research]] is a discussion input, not a fixed design system. The existing [[Brand-Color-System-v2.0|company colour-system source]] is historical/current-source evidence to review: its metadata and text have different review-status wording, and it is **not automatically the new palette**. A final replacement or amendment requires an explicit controlled decision.
+The Founder has described a premium, rich experience with inspiration from Apple's clarity and craft, adapted to Quintuple's own identity. The Founder identified the supplied Apple-inspired skill as a major reference alongside other [[academy-frontend-design-craft-discussion-guidance-v0.1|frontend craft research]], principles and design laws; apply them where appropriate, not as universal mandates. This is guidance, not a fixed design system or a change to binding requirements. The existing [[Brand-Color-System-v2.0|company colour-system source]] is historical/current-source evidence to review: its metadata and text have different review-status wording, and it is **not automatically the new palette**. A final replacement or amendment requires an explicit controlled decision.
 
 **Founder-selected colour options:** cutting-mat green / cream / vermilion is primary, and deep plum / rice white / matcha is secondary, as detailed below. Other palette studies remain concepts. **Not selected:** final logo or loop rendering, fonts, brand lockups, dark/light mode rules, design tokens, screen layouts, accessibility standard, technology or implementation. After recommendations are discussed, prepare **two or three separate sample UI layouts** for Founder choice. Originality, legibility, licensing, accessibility and trademark review remain relevant; no production claim or public asset follows from a sample.
 
@@ -146,7 +146,7 @@ Solid-pair WCAG luminance spot checks: light action text against its page / whit
 
 ### Founder-supplied three-colour studies
 
-The Founder requested that the accent be the brightest, most attention-grabbing colour and supplied three exact combinations. The original straight-on studies used the same composition for a like-for-like comparison. At the Founder’s later request, the primary and secondary PNGs at their existing paths were revised into AI-generated dashboard colour concepts; they are no longer the original exact-swatch boards and do not have identical layouts. The original primary and secondary studies remain available in Git at commit [`deb70add70ec3bb9490174f25745dd1234e3a307`](https://github.com/quintt-mindfleet/quintt-vault/tree/deb70add70ec3bb9490174f25745dd1234e3a307/03_Verticals/02_Academy/02_Product-and-Experience/01_Company-Wide-Brand-Identity/Concepts). The unselected Whitewash / Olive / Pink image remains the original study.
+The Founder requested that the accent be the brightest, most attention-grabbing colour and supplied three exact combinations. The original straight-on studies used the same composition for a like-for-like comparison. The primary and secondary studies were mistakenly replaced with dashboard concepts. At the Founder’s request the exact original study PNGs have now been restored from Git commit [`deb70add70ec3bb9490174f25745dd1234e3a307`](https://github.com/quintt-mindfleet/quintt-vault/tree/deb70add70ec3bb9490174f25745dd1234e3a307/03_Verticals/02_Academy/02_Product-and-Experience/01_Company-Wide-Brand-Identity/Concepts) into `Approved/`, while the dashboard previews have separate names and paths. The unselected Whitewash / Olive / Pink image remains an original concept.
 
 | Study | Light base | Dark base | Pop accent |
 |---|---|---|---|
@@ -175,6 +175,8 @@ The Founder selected **Green / Cream / Vermilion as the primary option** and **P
 | Primary | Cutting-mat green `#243518` | Cream `#F6E4CD` | Vermilion `#EB4418` | [[colour-founder-green-cream-vermilion.png|Colour study]] |
 | Secondary | Deep plum `#3D1219` | Rice white `#F7E9D7` | Matcha green `#95CA41` | [[colour-founder-plum-rice-matcha.png|Colour study]] |
 
+**Colour application guidance:** use the light and deep values as calm page, surface or text foundations as appropriate to the appearance; let the accent be the most vivid coloured focal point, applied sparingly for the most important action or highlight. The 60–30–10 proportion is a flexible composition guide, not a quota. Do not use the accent alone for small text on its listed light base: the preceding contrast spot checks show both combinations below 4.5:1. Black text on each accent fill was checked above, but other text shades, button boundaries, focus and all actual adjacent surfaces still need testing. Vermilion and matcha must not be confused with error or success: use distinct functional treatments plus clear labels and non-colour cues. These are usage directions and tested pairs, not final tokens, a complete functional palette, an accessibility standard or a conformance claim.
+
 The Founder corrected the initial interpretation: **apply the colours to the QUINT element itself, not just to its background**. Using the Founder-supplied image from a free 2D-to-3D conversion as a visual reference alongside the previously approved [[quint-governance-presence-exploration.png|QUINT concept]], the following AI-generated images explore colour in the interwoven form on a neutral background. The Founder selected one comparison candidate for each:
 
 - [[quint-element-primary-green-cream-vermilion.png|Primary — green, cream and vermilion element study]]
@@ -182,12 +184,19 @@ The Founder corrected the initial interpretation: **apply the colours to the QUI
 
 These are **illustrative 2D renders**, not editable 3D models, exact recolourings, production-ready logos or proof of mathematically exact Möbius geometry. AI generation, illumination and transparency can shift colours and change the reference's geometry; the named hex values above, not rendered pixels, are the selected palette references. Choosing a candidate for viewing does not itself approve a final logo, exact geometry, material, motion or typography. The possible shared visual language between company logo and QUINT presence remains open. Trademark, accessible use, actual component states and colour accuracy still need review. The existing [[Brand-Color-System-v2.0|colour-system source]] requires controlled reconciliation before any final company-wide replacement; this selection does not silently amend it or authorise implementation.
 
-### Refined dashboard colour concepts — review only
+### Approved palette studies and dashboard preview concepts
 
-The Founder asked to revise the two existing selected palette PNGs into illustrative Academy dashboard previews using the supplied Apple-inspired design guidance, rather than generate further logo images. The two existing image paths now show those concepts:
+The Founder directed that both selected palette studies and the two previewed dashboard concepts be organised in the new `Approved/` folder. The restored studies show the exact supplied swatches; the separately named dashboard images are AI-generated **visual reference concepts**, not the palette specifications or final screen designs. The Founder approved their organisation as preview references; fictional copy, accidental UI content and incorrect persona imagery are not thereby approved as product requirements. Folder location does not imply build, deployment, accessibility certification or screen-specific approval.
 
-- [[colour-founder-green-cream-vermilion.png|Primary — green / cream / vermilion dashboard colour concept]]
-- [[colour-founder-plum-rice-matcha.png|Secondary — plum / rice / matcha dashboard colour concept]]
+**Exact original colour studies:**
+
+- [[colour-founder-green-cream-vermilion.png|Primary — green / cream / vermilion colour study]]
+- [[colour-founder-plum-rice-matcha.png|Secondary — plum / rice / matcha colour study]]
+
+**Separate dashboard concepts:**
+
+- [[dashboard-concept-green-cream-vermilion.png|Primary — green / cream / vermilion dashboard preview]]
+- [[dashboard-concept-plum-rice-matcha.png|Secondary — plum / rice / matcha dashboard preview]]
 
 These stills explore hierarchy, spacing, restrained accent, soft depth and legibility in the spirit of the supplied guidance, adapted to Quintuple; they are not copies of Apple assets. They are **not interactive prototypes** and cannot demonstrate pointer feedback, spring behaviour, interruptibility, reduced-motion alternatives or performance. Such interaction principles need implementation and accessibility testing at a separately authorised design/prototyping phase.
 
@@ -211,4 +220,5 @@ Both are AI-generated visual impressions, not pixel-exact palette specifications
 | Founder-supplied colour studies | Added side-by-side appearance studies for three exact Founder-supplied palettes and recorded accent-contrast and functional-colour considerations. | Candidates only; no palette, screen, typography or regenerated QUINT asset approved. |
 | Night / Moon / Blue comparison | Added the Founder’s last requested blue-accent study in the same composition as the preceding three. | At that stage moon white remained provisional; no palette or regenerated QUINT asset had been approved. |
 | Palette options and element colour studies | Recorded the Founder’s primary and secondary palette selections and correction that colour belongs on the QUINT form; added one selected AI-generated study for each option. | Palette priorities selected; remaining palettes are concepts. The generated images are review studies, not final logo, geometry, materials, 3D assets or implementation approval. |
-| Refined dashboard colour concepts | Revised the primary and secondary palette PNGs in place into Founder-requested Apple-inspired dashboard visual concepts; preserved earlier studies in Git history and noted generated artefacts. | Static review aids only; no final screen, typography, feature, interaction, accessibility conformance or implementation approved. |
+| Refined dashboard colour concepts | Revised the primary and secondary palette PNGs in place into Founder-requested Apple-inspired dashboard visual concepts; preserved earlier studies in Git history and noted generated artefacts. | At that stage, static review aids; no final screen, typography, feature, interaction, accessibility conformance or implementation approved. |
+| Restored colour studies and approved references | Restored the original exact-swatch PNGs, separated both dashboard concepts from the studies and placed all four references in `Approved/` at the Founder’s direction; recorded colour-use and Apple-inspired guidance. | Primary and secondary colour choices remain selected; dashboard previews are approved as visual references, not detailed screen, feature, technology, accessibility or build approval. |
