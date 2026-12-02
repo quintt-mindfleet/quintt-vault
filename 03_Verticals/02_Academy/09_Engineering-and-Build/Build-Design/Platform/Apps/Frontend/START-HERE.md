@@ -6,4 +6,6 @@ The Founder approved the [[academy-lumi-ag-learning-path-study.png|S05 learning-
 
 The proposed [[academy-frontend-professional-review-screen-inventory-v0.1|S10 Professional Review inventory]] maps possible learner views, programme differences and S09/S11 handoffs for discussion. One representative desktop visual for each of R01–R07, including [[academy-s10-awaiting-assessment-visual-study.png|R07 awaiting human assessment]], is approved at static-visual scope; full notices, actual checks, evidence recording, support, implementation and release remain separate.
 
+The proposed [[academy-frontend-results-feedback-certificate-screen-inventory-v0.1|S11 results, feedback and certificate inventory]] maps possible learner views and separates human outcomes, completion, issuance and verification; it is a discussion draft, not visual, process, implementation or release approval.
+
 Use [[academy-tech-pmo-authoring-and-delivery-register-v0.1|the Tech PMO register]] for the current authoring item, dependencies and status. Follow approved Academy requirements and existing applicable safeguards; document responsibilities, interfaces, data, security, dependencies, test evidence and handoff before seeking approval.

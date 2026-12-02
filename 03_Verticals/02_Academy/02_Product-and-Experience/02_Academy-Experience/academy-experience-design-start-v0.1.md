@@ -274,6 +274,10 @@ The recorded evidence and pending outcome are **illustrative**, not actual revie
 
 One representative static desktop visual is now selected for each of the seven **proposed** S10 view families; this is not a fixed seven-page flow or approval of all states, functionality or assessment operations. S09 evidence status may be reused, and S11 outcomes and certificates remain separate.
 
+### S11 — Results, feedback and certificates inventory
+
+The Founder directed progression to S11 after the seven representative S10 visuals. The proposed [[academy-frontend-results-feedback-certificate-screen-inventory-v0.1|S11 screen inventory]] maps human outcomes and deferrals, meaningful feedback, challenge and reassessment, verified completion, separate certificate issuance and scoped verification. It is a discussion draft, not a fixed page count, approved outcome or certificate design, operational process, implementation or release. S09 submission and S10 Professional Review status are not themselves outcomes; AG and FDE retain their programme-specific standards and conditions.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -324,3 +328,4 @@ One representative static desktop visual is now selected for each of the seven *
 | S10 interruption and support visual | Offered R05 desktop layouts for an illustrative uncertain response state; documented fair handling, truthful status and unresolved recovery and support arrangements. | Selected static visual approved under selection-as-approval; actual interruption handling, support, implementation and release remain separate. |
 | S10 review completion and handoff visual | Offered R06 desktop layouts for an illustrative recorded review and pending human outcome; documented durable-recording, uncertain-finalisation and S11 boundaries. | Selected static visual approved under selection-as-approval; actual receipt, status, implementation and release remain separate. |
 | S10 awaiting human assessment visual and representative set | Offered R07 desktop layouts for illustrative pending assessment and linked the seven representative S10 visuals; documented garbled review-window copy, duplicated footer and actual-state requirements. | Selected static visual approved under selection-as-approval; S10 families are not a fixed page count and actual states, processes, implementation and release remain separate. |
+| S11 results, feedback and certificates inventory | Founder directed progression to S11; mapped proposed views, programme-specific outcomes and certificate/verification boundaries to current sources. | Discussion draft; no S11 visuals, outcomes, certificates, implementation or learner release approved by the inventory. |
