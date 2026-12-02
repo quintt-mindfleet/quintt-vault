@@ -35,3 +35,4 @@ This organisational review does not approve new public messaging, verified capab
 |---|---|---|
 | 0.1 | Organised existing positioning and scope sources in the requested company-foundation folder; recorded the Founder’s completed-stage direction and source reconciliation issues. | Source review only; no new public positioning wording, migration of external sources, implementation or release approved. |
 | Founder review | Founder approved the presented company-foundation review and directed work to the Academy product foundation. | Review approved at its stated scope; no new positioning text, source amendment, implementation or release follows. |
+| Source location | Founder confirmed the corporate originals should remain where they are for now; consider separation and relocation during the complete vault redesign. | No external source moved or amended. |
