@@ -1,14 +1,14 @@
 ---
 title: "Academy Frontend — Major Pages and Persona Navigation"
 version: "0.1"
-status: draft
+status: locked
 classification: Hybrid IP
 agent_scope: internal-exclude
 ---
 
 # Academy frontend — major pages and persona navigation
 
-**Purpose:** Founder discussion inventory of major user-facing destinations, informed by Academy Build-Design and approved interaction requirements. This is a **draft navigation map**, not a decision that every row is a separate URL or screen, a comprehensive requirements trace, a technical design, an approved release scope or permission to build. Related destinations can become tabs, panels, conversational transitions or separate pages when their screens are discussed. Existing locked authorities and later decisions prevail.
+**Founder-approved working inventory:** The Founder reviewed and approved this major-page inventory at the destination-group level. It is informed by Academy Build-Design and approved interaction requirements, but is not a decision that every row is a separate URL or screen, a comprehensive requirements trace, a technical design, an approved release scope or permission to build. Related destinations can become tabs, panels, conversational transitions or separate pages when their screens are discussed. Existing locked authorities and later decisions prevail; the identified persona-charter reconciliation remains necessary.
 
 ## 1. Founder’s direction and working model
 
@@ -20,7 +20,7 @@ The Founder’s initial examples are Lumi for learning, Orbi for support, Pris f
 
 **How the existing authorization model applies:** [[academy-authorization-architecture-v1.6|Authorization v1.6]] checks identity, role, scope, relationship, attributes, policy, entitlement and conditions, and separately checks the **persona actor**, purpose and each read, advice, request, handoff or action. A user's role is important but does not automatically grant the persona the user’s complete authority or private data. Restrictions, privacy and separate reserved human decisions still apply. The Founder may have broader platform authority, but no role alone creates blanket access to private learner content. QUINT is distinct from Nex and independent controls enforce permissions; routine permitted responses do not require manual human approval of every response.
 
-**Charter reconciliation:** the current [[academy-lumi-persona-charter-v1.0|Lumi]] charter limits teaching to entitled learners (no teaching Tutor in free preview), and [[academy-orbi-persona-charter-v1.0|Orbi]] has bounded support authority. The current [[academy-pris-persona-charter-v1.0|Pris]] charter limits its audience to authorised governance requesters, and the [[academy-nex-persona-charter-v1.0|Nex]] charter limits its audience to the Founder, other personas and authorised support in defined tasks. The Founder’s universal-access direction is broader than those stated audiences and needs a **controlled reconciliation** of the charters and related requirements before implementation. It does not silently amend the existing locked documents or remove their safeguards. The permitted non-teaching interaction, page navigation and specific data/action scope for each persona and context remain to be designed.
+**Charter reconciliation:** the Founder confirmed that a free-preview learner should be able to use Lumi for **general navigation and introductions**, while teaching assistance remains restricted until the relevant entitlement is held. The current [[academy-lumi-persona-charter-v1.0|Lumi]] charter limits teaching to entitled learners (no teaching Tutor in free preview); reconcile this non-teaching interaction with the charter and associated requirements before implementation. [[academy-orbi-persona-charter-v1.0|Orbi]] has bounded support authority. The current [[academy-pris-persona-charter-v1.0|Pris]] charter limits its audience to authorised governance requesters, and the [[academy-nex-persona-charter-v1.0|Nex]] charter limits its audience to the Founder, other personas and authorised support in defined tasks. The Founder’s universal-access direction is broader than those stated audiences and needs a **controlled reconciliation** of the charters and related requirements before implementation. It does not silently amend the existing locked documents or remove their safeguards. The permitted non-teaching interaction, page navigation and specific data/action scope for each persona and context remain to be designed.
 
 ### Illustration: the same Nex, different contexts
 
@@ -36,7 +36,7 @@ These examples explain the direction, not newly granted permissions or a complet
 
 ## 2. Entry and shared learner destinations
 
-These are candidate major **destination groups** for direct B2C and, where entitled, sponsored B2B learners. A group's states do not automatically need distinct pages.
+These are Founder-approved major **destination groups** for direct B2C and, where entitled, sponsored B2B learners. A group's states do not automatically need distinct pages; individual designs and detailed behaviour remain open.
 
 | ID | Major page / destination | Purpose and relevant states | Source / scope |
 |---|---|---|---|
@@ -46,7 +46,7 @@ These are candidate major **destination groups** for direct B2C and, where entit
 | S04 | **Programme discovery and programme details** | Explore permitted Academy and AG/FDE information, prerequisites, free lessons and eligible paths. | [[academy-experience-catalogue-purchase-v1.0|Catalogue and purchase]]; email verification precedes Academy/programme information and free lessons. |
 | S05 | **My programmes / learning path** | Authorised programme, next eligible lesson, progress, current access and expiry; distinguish preview, paid, blocked and unknown states. | [[academy-experience-learner-home-v1.1|Learner home]]; no cross-account transfer. |
 | S06 | **Lesson and prepared audio** | Authorised written lesson, prepared English audio and progress; include free-preview and unavailable states. | [[academy-experience-lesson-delivery-v1.0|Lesson delivery]]; first two AG and FDE lessons are free under the approved rules, without teaching Tutor. |
-| S07 | **Learning interaction with Lumi** | Entitled learners ask questions, request explanations and receive guided learning support alongside approved content. This could be a surface within S06 rather than a separate page. | [[academy-experience-tutor-memory-v1.0|Tutor and memory]]; no Tutor teaching in free preview and no AI certification. |
+| S07 | **Learning interaction with Lumi** | Entitled learners ask questions, request explanations and receive guided learning support alongside approved content. The Founder also approved general navigation and introductions for free-preview learners, without teaching assistance. This could be a surface within S06 rather than a separate page. | [[academy-experience-tutor-memory-v1.0|Tutor and memory]]; no Tutor teaching in free preview and no AI certification. Non-teaching access requires controlled charter reconciliation. |
 | S08 | **Practice and FDE scenario work** | Formative practice and feedback, and relevant FDE scenario-pack selection and work instructions, as permitted by the programme. | [[academy-learning-assessment-connected-design-v0.1|Learning/assessment connected design]] and [[academy-experience-lesson-delivery-v1.0|lesson delivery]]; external/local work is distinct from an Academy-hosted coding agent. |
 | S09 | **Assessment and evidence submission** | Readiness, disclosed instructions, eligible submissions, actual recorded status and interrupted/review-pending cases; protect assessment material. | [[academy-experience-assessment-certification-v1.0|Assessment requirements]]; assigned human authority and programme rules apply. |
 | S10 | **Professional Review** | Explain the designated formal AI-conducted recorded interaction and its evidence use; handle eligibility, acknowledgement, interruption and human review honestly. | [[academy-experience-assessment-certification-v1.0|Assessment requirements]]; this is not a claim that AI makes the final decision. |
@@ -84,7 +84,7 @@ B2B sponsored learners reuse appropriate shared learner destinations in their ow
 
 ## 5. Platform users — Founder, Super Admin and Operations Admin
 
-These are **candidate destination groups**, not a grant of access to every platform role. The same persona-led home can adapt to the active platform role and scope, but each item and action must be evaluated against [[academy-authorization-architecture-v1.6|Authorization v1.6]] and [[academy-l2-platform-administration-and-sensitive-access-v1.0|platform administration and sensitive access]]. Founder, Platform Super Admin and Platform Operations Admin are distinct roles; one person may hold more than one role, checked independently.
+These are **Founder-approved destination groups**, not a grant of access to every platform role. The same persona-led home can adapt to the active platform role and scope, but each item and action must be evaluated against [[academy-authorization-architecture-v1.6|Authorization v1.6]] and [[academy-l2-platform-administration-and-sensitive-access-v1.0|platform administration and sensitive access]]. Founder, Platform Super Admin and Platform Operations Admin are distinct roles; one person may hold more than one role, checked independently.
 
 | ID | Major page / destination | Working purpose | Access and design boundary |
 |---|---|---|---|
@@ -120,7 +120,7 @@ These are **candidate destination groups**, not a grant of access to every platf
 1. Is the expanded platform-user destination list complete enough for major-page review, and are any areas better combined before screen design?
 2. For the same persona, how should interaction differ between Founder, platform admins, organisation owner/admin and individual learners? Which actions are advice, requests or execution, and which information is permitted for each context?
 3. Should a persona open a dedicated conversation space, navigate directly to pages, or provide both? How should accessible direct navigation coexist with the persona-led experience?
-4. What exact non-teaching interaction should be available with Lumi in free preview, and which Pris/Nex roles or audience changes require controlled charter amendments? Existing restrictions remain until reconciled.
+4. How should the approved free-preview Lumi navigation and introductions work in detail, and which Lumi/Pris/Nex roles or audience changes require controlled charter amendments? Existing restrictions remain until reconciled.
 5. For onboarding after login, how should new, returning and interrupted users encounter it, and when does verification occur? Do not assume a bypass of the existing verification requirement.
 
 ## Sources reviewed
@@ -135,4 +135,5 @@ These are **candidate destination groups**, not a grant of access to every platf
 | Revision | Change | Decision / status |
 |---|---|---|
 | 0.1 | Compiled candidate shared learner, B2C commercial and B2B organisation destinations from existing build-design and interaction material; captured the Founder’s persona-home direction and charter reconciliation points. | Draft for Founder discussion; no new persona permission, UI, implementation or release approved. |
-| Contextual access and platform users | Recorded the Founder’s direction for all user types to access all personas under contextual controls; clarified onboarding follows login while its design is last; added Founder, Super Admin and Operations Admin destination groups. | Founder’s direction recorded for discussion; reconcile affected locked charters and detailed authority before implementation. Page inventory remains draft. |
+| Contextual access and platform users | Recorded the Founder’s direction for all user types to access all personas under contextual controls; clarified onboarding follows login while its design is last; added Founder, Super Admin and Operations Admin destination groups. | Founder’s direction recorded for discussion; reconcile affected locked charters and detailed authority before implementation. At that stage the inventory was draft. |
+| Founder approval | Founder approved the major-page inventory and confirmed Lumi should provide general navigation and introductions in free preview, while teaching remains entitlement-gated. | Inventory approved at destination-group level; individual designs, detailed behaviour, charter reconciliation, implementation and release remain separate. |
