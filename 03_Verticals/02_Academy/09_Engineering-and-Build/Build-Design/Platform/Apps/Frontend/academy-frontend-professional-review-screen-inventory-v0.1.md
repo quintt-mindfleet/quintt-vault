@@ -37,10 +37,11 @@ These are **seven possible view families**, not seven mandatory pages or a newly
 - [[ag-ai-conducted-professional-review-content-v0.1|AG Professional Review]] and [[fde-professional-review-learner-brief-v1.0|FDE Professional Review learner brief]]: programme-specific formal conversation, evidence and disclosed boundaries; content approval is not learner release. Reconcile the older human-led architecture wording through an authorised change rather than silently amending it.
 - [[academy-assessment-faculty-certificate-detailed-specification-v2.4|Assessment detailed specification]] and [[academy-l2-assessment-review-window-and-delay-v1.0|review window and delay]]: current assessment, human authority and truthful expected-window requirements. [[academy-frontend-assessment-evidence-screen-inventory-v0.1|S09 inventory]] holds submission and receipt boundaries.
 
-**Recommended first visual:** R01 overview and readiness, followed by R02 rules and R04 conversation. Design the preflight, interruption and completion states around these views without assuming each becomes a standalone page. Illustrative visuals are not approved copy, proof of functioning controls or approval to collect formal evidence.
+**Design progress:** the Founder chose to begin with R01. Under selection-as-approval, the chosen [[academy-s10-review-overview-visual-study.png|R01 overview and readiness desktop visual]] is approved as a static visual; see [[academy-experience-design-start-v0.1|the work area]] for its source and limitations, including incomplete notices, illustrative status and the distinction between a Lumi navigation entry and the formal reviewer. R02 rules and R04 conversation are suggested next; design preflight, interruption and completion states without assuming each becomes a standalone page. Illustrative visuals are not approved copy, proof of functioning controls or approval to collect formal evidence.
 
 ## Change log
 
 | Revision | Change | Decision / status |
 |---|---|---|
-| 0.1 | Mapped potential S10 learner views, AG/FDE differences, interruption and S09/S11 handoffs against current sources. | Discussion draft; no visuals, processes, implementation or learner release approved. |
+| 0.1 | Mapped potential S10 learner views, AG/FDE differences, interruption and S09/S11 handoffs against current sources. | Discussion draft; no visuals, processes, implementation or learner release approved by the inventory. |
+| R01 visual | Linked the selected AG overview/readiness layout and recorded its illustrative status, incomplete notices and reviewer/persona boundaries. | R01 static visual approved under selection-as-approval; actual conditions, behaviour, implementation and release remain separate. |
