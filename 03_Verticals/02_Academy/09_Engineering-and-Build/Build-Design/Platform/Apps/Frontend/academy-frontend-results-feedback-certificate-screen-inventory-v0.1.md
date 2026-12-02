@@ -40,10 +40,11 @@ Eight families are a **proposal**, not eight mandatory pages. C01/C06 could shar
 - [[ag-assessment-complete-content-proposal-v0.1|AG assessment content]], [[fde-independent-human-decision-standards-v1.0|FDE standard]], [[fde-assessment-feedback-and-reassessment-v0.1|FDE feedback and reassessment]] and [[fde-certificate-and-issuance-proposal-v0.1|FDE certificate content]]: programme-specific evidence, feedback and remaining operational gates. Historical draft wording is governed by each source's later approval or amendment notes; publication does not authorise learner release.
 - [[academy-frontend-assessment-evidence-screen-inventory-v0.1|S09 inventory]] and [[academy-frontend-professional-review-screen-inventory-v0.1|S10 inventory]]: submission, recorded interaction and status handoffs; neither is a final outcome.
 
-**Recommended first visual:** C01 results and certificate overview, using one shared layout with programme- and state-specific content. Then discuss the outcome and feedback states before certificate issuance/verification. The proposal is not a new process or visual approval.
+**Design progress:** the Founder chose to begin with C01. Under selection-as-approval, the chosen [[academy-s11-results-overview-visual-study.png|C01 results and certificate overview desktop visual]] is approved as a static visual; see [[academy-experience-design-start-v0.1|the work area]] for its sources and limitations, including illustrative states and a potentially misleading checked certificate icon. Outcome and feedback states, then certificate issuance/verification, remain for separate screen-by-screen discussion. The inventory and visual do not approve a new process, outcome, certificate or release.
 
 ## Change log
 
 | Revision | Change | Decision / status |
 |---|---|---|
-| 0.1 | Mapped proposed S11 learner views, outcomes, feedback, challenge, certificate and AG/FDE boundaries against current sources. | Discussion draft; no new visual, process, certificate, implementation or release approved. |
+| 0.1 | Mapped proposed S11 learner views, outcomes, feedback, challenge, certificate and AG/FDE boundaries against current sources. | Discussion draft; no new visual, process, certificate, implementation or release approved by the inventory. |
+| C01 visual | Linked the selected AG overview layout; recorded its illustrative states and potentially misleading checked certificate icon. | C01 static visual approved under selection-as-approval; actual outcomes, issuance, implementation and release remain separate. |
