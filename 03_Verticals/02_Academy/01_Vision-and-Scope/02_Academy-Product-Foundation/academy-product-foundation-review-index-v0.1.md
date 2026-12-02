@@ -30,18 +30,38 @@ The locked [[academy-product-scope-and-first-release-boundary-v0.8|Academy Produ
 4. **Experience direction:** [[academy-pre-product-experience-and-quint-oversight-decision-v1.0|D-556]] frames AI-native persona and structured interactions without selecting screens or granting extra authority. The Founder later envisaged responsive, basically animated 3D persona elements; the technical implementation and specific appearance remain open. [[academy-user-experience-and-journeys-v0.5|experience and journeys v0.5]] remains an input; read it with later decisions and [[academy-experience-requirements-batch-v0.1|experience briefs]].
 5. **Discussion and delivery dependencies:** the [[academy-founder-discussion-handoff-v0.1|approved discussion handoff]] records dependencies and does not replace controlled sources. The [[quintuple-brand-identity-start-v0.1|brand work area]] records approved visual studies; individual Academy screens will be discussed separately in the [[academy-experience-design-start-v0.1|Academy experience work area]].
 
-## 3. Points to carry into product-foundation review
+## 3. Academy positioning — Founder-approved direction
 
-- **Product positioning:** the locked product vision explicitly leaves final category and commercial expression open. “AI-native learning infrastructure” and “governance-first AI-native learning experience platform” were candidates, not approved final positioning or evidence of capability. Review this separately rather than reopening the approved product vision and mission by default.
+The Founder approved the positioning direction presented after the product-foundation review, including the recommendation to describe Academy as a **learning and qualification platform** and the following starting expression:
+
+> Quintuple Academy helps people develop and demonstrate real capabilities through structured learning, AI support and accountable human assessment.
+
+This approval records the presented direction and expression; it does not establish evidence that all capabilities are deployed or approve every related public claim. The locked product vision historically left final category and commercial expression open. Its text is preserved, and this later approval records the direction selected since that text was written; any further detailed commercial copy and substantiation remain separate.
+
+## 4. Points to carry into product-foundation review
+
+- **Product positioning:** use the Founder-approved direction above rather than treating the older “AI-native learning infrastructure” and “governance-first AI-native learning experience platform” candidates as independently approved claims.
 - **Scope versus delivery:** the release boundary describes intended scope, not a launched or validated redesigned product. Commercial terms, operational capacity, privacy, accessibility, provider checks, testing and other gates remain to be specified or evidenced. Fresh requirements and development are the selected direction; historic MVP material is not proof of readiness or automatic reuse.
 - **People and governance:** personas are identifiable AI with distinct roles and separately checked authority. Human review or assessment applies where specified, not as manual approval of every AI response. B2C and B2B accounts and emails remain separate; sponsors do not automatically see private tutor conversations or raw answers.
-- **Review, not relocation:** the two locked primary sources remain at their existing Academy paths, where their existing links and history continue to work. This folder is the review route; a future migration requires an assessed scope and inbound-link and authority review. Do not silently amend or move locked sources.
+- **Preservation:** the two locked primary sources are now in this folder, moved without changing their contents. Their authority, subsequent amendments and historical evidence remain intact; no product development or release follows.
 
-**Suggested next discussion:** decide whether to develop Academy's product positioning and commercial expression now, using the existing approved definition and vision as the starting point. This is a proposal for discussion, not an approved new category or public claim.
+## 5. Relocation and path compatibility
+
+At the Founder's direction, the approved sources were moved into this folder. Paths below are relative to `03_Verticals/02_Academy/01_Vision-and-Scope/`:
+
+| Document | Former path | Current path |
+|---|---|---|
+| [[academy-product-definition-and-vision-v0.2|Product definition and vision]] | `academy-product-definition-and-vision-v0.2.md` | `02_Academy-Product-Foundation/academy-product-definition-and-vision-v0.2.md` |
+| [[academy-product-scope-and-first-release-boundary-v0.8|Product scope and first-release boundary]] | `academy-product-scope-and-first-release-boundary-v0.8.md` | `02_Academy-Product-Foundation/academy-product-scope-and-first-release-boundary-v0.8.md` |
+
+The files retain their unique names, approval and byte-identical contents, including their historical `vault_path` metadata, which therefore points to the old location. The table is the path mapping for consumers of that metadata; correcting locked metadata needs a separately controlled change. Obsidian basename links continue to target the relocated files. A repository text scan found no other references to the two old full paths apart from their own frontmatter; external or untracked consumers were not assessed. Git history preserves the prior locations. The historical v0.4 scope remains at its existing path for inbound historical references, not as the current scope.
+
+The company foundation already holds its approved company vision and the company positioning and hierarchy reviews. Their underlying locked corporate sources remain outside Academy, as required by the Academy-only change boundary, and are linked rather than silently duplicated or deleted.
 
 ## Change log
 
 | Revision | Change | Decision / status |
 |---|---|---|
 | 0.1 | Created a reading route to Academy product definition, scope and later decisions. | Draft index; underlying locked sources retain their own authority. |
-| Product-foundation review | Recorded the Founder's direction to proceed; summarised the approved product foundation, important boundaries and the open product-positioning question. | Review aid; no new product wording, amendment, implementation or release approved. |
+| Product-foundation review | Recorded the Founder's direction to proceed; summarised the approved product foundation, important boundaries and the then-open product-positioning question. | Review aid; no new product wording, amendment, implementation or release approved at that stage. |
+| Positioning and relocation | Recorded Founder approval of the presented Academy positioning direction and expression; relocated the two approved product sources into this folder without content changes and mapped their former paths. | Positioning approved at its presented scope; locked source text and independent implementation and release gates remain unchanged. |
