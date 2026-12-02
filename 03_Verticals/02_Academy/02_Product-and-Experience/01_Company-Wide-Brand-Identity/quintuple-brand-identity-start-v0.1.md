@@ -160,6 +160,12 @@ The Founder requested that the accent be the brightest, most attention-grabbing 
 
 All three are Founder-proposed explorations, not a selected palette. Palette choice precedes any regeneration of the approved QUINT concept; typography, screen design and production assets remain separate decisions.
 
+### Last comparison study — Night / Moon / Blue
+
+At the Founder’s request, [[colour-founder-night-moon-blue.png|a fourth visual study]] repeats the same composition as the three studies above using night black `#010A12`, bioluminescent blue `#1AACEA`, and **provisional** moon white `#F1F7FB`. The moon-white spelling supplied, `1f1f7fb`, has seven hexadecimal digits; confirmation is still needed. This study intentionally uses no violet or other competing accent; it is separate from the earlier Night Signal proposal. The display frame and sample text on blue use black; the illustration does not regenerate QUINT.
+
+Solid-pair contrast spot checks: blue against the provisional moon white is **2.39:1**, so it is not suitable for normal text there; blue against night black is **7.72:1**, and black text on blue is **8.13:1**. These pair calculations do not establish accessibility conformance for a page or control. This is a comparison sample, not palette approval or a decision to regenerate the logo.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -176,3 +182,4 @@ All three are Founder-proposed explorations, not a selected palette. Palette cho
 | Visual colour studies | Added three comparable straight-on light/dark visual studies at the Founder’s request, using the existing QUINT concept as an illustrative reference. | Review aids only; no palette, screen, typography, slogan or new QUINT asset approved. |
 | Multi-colour accent direction | Recorded the Founder’s clarification, example colour relationships and palette-first sequence; added three comparable multi-colour studies. | Discussion candidates only. Moon-white hex needs confirmation; no palette chosen or logo regenerated. |
 | Founder-supplied colour studies | Added side-by-side appearance studies for three exact Founder-supplied palettes and recorded accent-contrast and functional-colour considerations. | Candidates only; no palette, screen, typography or regenerated QUINT asset approved. |
+| Night / Moon / Blue comparison | Added the Founder’s last requested blue-accent study in the same composition as the preceding three. | Moon white remains provisional; no palette or regenerated QUINT asset approved. |
