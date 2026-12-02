@@ -492,6 +492,10 @@ The Founder requested a reusable approach for shared layouts, colour themes, bac
 
 The Founder approved recording the [[quintuple-experience-first-iteration-method-v0.1|experience-first iteration method]] in Academy for later review of its appropriate company-wide location. The method captures the Founder's mental model of the vault and method as QUINT's current form, visual experience before development, reusable assets and evidence-based handoffs between iterations. The supplied Drive 3D logo remains a concept; package, animation, tooling and implementation belong in the separately requested future infrastructure/development conversation. No locked authority, operational control, final asset, implementation or release is silently approved by this record.
 
+### B2C C01–C03 — commercial experience batch review
+
+The Founder directed continuation of the pending direct-learner commercial views after the experience-first method was recorded. The [[academy-b2c-commercial-batch-review-v0.1|B2C commercial batch review]] holds three **draft static visuals awaiting review**: C01 programme options, C02 an unconfirmed-payment example and C03 payment versus access. These B2C IDs are separate from S11 C01–C03 results IDs. The review documents illustrative terms, persona, states and controls, missing full checkout/renewal, factual payment/access boundaries, AG/FDE conditions and relevant source links. No price, entitlement, implemented service, persona authority or release is established.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -580,3 +584,4 @@ The Founder approved recording the [[quintuple-experience-first-iteration-method
 | S15 FQP batch visual approval | Moved the six reviewed F01–F06 visuals to `Approved/`, repaired the review links and preserved known defects and governance limitations. | Founder approved all six together at static-visual scope; additional states, identity, corrections, implementation and release remain separate. |
 | Reusable visual foundation batch | Prepared theme and backdrop studies, a local colour comparison specimen and a persona asset brief in response to the Founder's direction. | New studies and audience-to-theme mappings await batch review; existing palette and typography approvals remain at their prior scope. |
 | Experience-first iteration method | Recorded the Founder's vault/QUINT mental model, visual-first iteration, reusable foundations, evidence handoff and separate future infrastructure discussion in Academy. | Founder approved the working principle at discussed scope; later company-wide location, technical choices, implementation and release remain separate. |
+| B2C C01–C03 commercial batch | Prepared direct programme-option, unconfirmed-payment and purchase/access static examples with commercial, persona and factual-state boundaries for combined review. | Founder directed continuation; three draft visuals await review. Actual terms, service, implementation and release remain separate. |
