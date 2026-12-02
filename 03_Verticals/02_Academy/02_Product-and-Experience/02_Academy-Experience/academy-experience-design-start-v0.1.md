@@ -226,6 +226,10 @@ The example illustrates guidance for a hypothetical FDE project version, not an 
 
 One representative static desktop visual is now selected for each of the eight **proposed** S09 view families; this is not a fixed eight-page flow or approval of all states, functionality or assessment operations. S10 Professional Review and S11 outcome/certificate experiences remain separate.
 
+### S10 — Professional Review screen inventory
+
+The Founder directed moving to S10 and requested a discussion of its screens. The proposed [[academy-frontend-professional-review-screen-inventory-v0.1|Professional Review screen inventory]] maps the recorded AI-conducted text interaction, notices, actual readiness and human assignment, interruption, completion and human-review handoff, with AG/FDE differences. It is a discussion draft, not an approved fixed page count, visual, assessment process, implementation or release. S09 remains the evidence-submission context and S11 owns outcomes and certificates; the older architecture's human-led wording requires authorised reconciliation rather than silent amendment.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -268,3 +272,4 @@ One representative static desktop visual is now selected for each of the eight *
 | S09 review and submit visual | Offered A06 desktop layouts for a hypothetical FDE pre-submission review; recorded the misleading confirmation wording and missing real evidence identification. | Selected static visual approved under selection-as-approval; actual submission, receipt, implementation and release remain separate. |
 | S09 receipt and status visual | Offered A07 desktop layouts for an illustrative FDE project receipt and truthful review status; recorded example-only values, durable receipt and S10/S11 boundaries. | Selected static visual approved under selection-as-approval; actual receipt, status, interactions, implementation and release remain separate. |
 | S09 revision visual and representative set | Offered A08 desktop layouts for illustrative FDE evidence revision guidance and linked the eight selected S09 representative visuals; documented open cutoff, version and correction details. | Selected A08 static visual approved under selection-as-approval; S09 screen families are not a fixed page count and actual states, operations, implementation and release remain separate. |
+| S10 Professional Review inventory | Founder requested a discussion of S10 screens; mapped proposed views, AG/FDE differences and S09/S11 boundaries to current sources. | Discussion draft; no S10 visuals, processes, implementation or learner release approved. |
