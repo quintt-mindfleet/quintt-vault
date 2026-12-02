@@ -19,6 +19,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 **Company and product foundation:** [Vision and Scope Start Here](01_Vision-and-Scope/START-HERE.md) links the [[quintuple-company-vision-statement-v1.0|Founder-approved company vision]], [[quintuple-company-positioning-and-scope-v0.1|positioning and scope source review]], approved hierarchy stage and Founder’s logo concept, held within Academy for this stage. The [company-wide brand identity folder](02_Product-and-Experience/01_Company-Wide-Brand-Identity/START-HERE.md) organises personality, design principles, selected palettes, typography, the approved QUINT concept and product application at their stated scope. Continue to [[academy-experience-design-start-v0.1|Academy experience]] for screen-by-screen discussion. None of these approvals selects a final logo or authorises a website change; existing sources remain authoritative within their applicable scope and subject to controlled amendments.
 
 
+**Experience-first iteration method:** [[quintuple-experience-first-iteration-method-v0.1|The Founder-approved working principle]] records the vault/QUINT mental model, visual-first review and reusable iteration handoff in Academy for later location review. Technical implementation and the separate infrastructure/development discussion remain open.
+
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
 **Current PMO direction (D-465):** Use the [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] to reach the three primary views. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records approved moves; development planning remains deferred.
@@ -114,7 +116,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 |---|---:|
 | `00_PMO-and-Control` | 13 |
 | `01_Vision-and-Scope` | 13 |
-| `02_Product-and-Experience` | 43 |
+| `02_Product-and-Experience` | 44 |
 | `03_Governance-and-Compliance` | 44 |
 | `04_Architecture` | 492 |
 | `05_ADR` | 5 |

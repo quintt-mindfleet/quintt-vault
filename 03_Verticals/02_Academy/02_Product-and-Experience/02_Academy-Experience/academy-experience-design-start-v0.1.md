@@ -488,6 +488,10 @@ The Founder approved the direction for a professional Lumi-led FQP workspace, th
 
 The Founder requested a reusable approach for shared layouts, colour themes, backdrops and consistent persona assets, and asked to review the whole set together. The [[quintuple-visual-foundation-batch-review-v0.1|visual foundation batch review]] holds three illustrative theme treatments, three backdrop studies, a local same-layout accent comparison specimen and a persona asset brief. These new studies and any proposed B2C/B2B/platform theme mapping **await Founder review**. Existing approved palettes and typography retain their prior scope. The PNGs are flattened references, not editable production layers or proof of colour accuracy, accessibility, motion, final persona identity, implementation or release; independently authored and tested assets remain necessary.
 
+### Experience-first iteration and QUINT method
+
+The Founder approved recording the [[quintuple-experience-first-iteration-method-v0.1|experience-first iteration method]] in Academy for later review of its appropriate company-wide location. The method captures the Founder's mental model of the vault and method as QUINT's current form, visual experience before development, reusable assets and evidence-based handoffs between iterations. The supplied Drive 3D logo remains a concept; package, animation, tooling and implementation belong in the separately requested future infrastructure/development conversation. No locked authority, operational control, final asset, implementation or release is silently approved by this record.
+
 ## Change log
 
 | Revision | Change | Decision / status |
@@ -575,3 +579,4 @@ The Founder requested a reusable approach for shared layouts, colour themes, bac
 | S15 FQP batch review | Recorded the agreed six professional Lumi-led view families, learner-pattern reuse and a combined review of six draft static concepts. | Direction approved; at the time visual concepts awaited Founder review. Qualification, assignment, persona identity, implementation and release remain separate. |
 | S15 FQP batch visual approval | Moved the six reviewed F01–F06 visuals to `Approved/`, repaired the review links and preserved known defects and governance limitations. | Founder approved all six together at static-visual scope; additional states, identity, corrections, implementation and release remain separate. |
 | Reusable visual foundation batch | Prepared theme and backdrop studies, a local colour comparison specimen and a persona asset brief in response to the Founder's direction. | New studies and audience-to-theme mappings await batch review; existing palette and typography approvals remain at their prior scope. |
+| Experience-first iteration method | Recorded the Founder's vault/QUINT mental model, visual-first iteration, reusable foundations, evidence handoff and separate future infrastructure discussion in Academy. | Founder approved the working principle at discussed scope; later company-wide location, technical choices, implementation and release remain separate. |
