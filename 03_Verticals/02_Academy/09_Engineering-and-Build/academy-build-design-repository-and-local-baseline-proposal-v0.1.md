@@ -14,4 +14,13 @@ The Founder approved an integrated modular platform initially, with one PostgreS
 
 Reported local setup: `/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/Quint-Academy` is the intended umbrella (path spelling as supplied, unverified); a 2019 Intel MacBook Pro with 16 GB memory, approximately 213 GB free at screenshot time, macOS Tahoe 26.5.2; OrbStack, PostgreSQL, pgAdmin 4, 1Password, Git, VS Code and OpenCode are installed according to the Founder. AWS is available. The Founder intends OrbStack for local services and pgAdmin for inspection. Versions, access, connection, resource needs and compatibility are not yet verified; do not alter an existing database. Use synthetic development data subject to approved design.
 
+The later [[academy-infrastructure-local-and-epic-planning-baseline-v0.1|infrastructure, local setup and epic planning baseline]] records the Founder-approved planning approach and primary candidates, including founder-only epic validation before public release. Actual setup, exact versions, final provider choices and deployment remain separate.
+
 Follow [[academy-tech-pmo-executive-dashboard-v0.1|Tech PMO dashboard]] and [[academy-tech-pmo-authoring-and-delivery-register-v0.1|register]] for current status. Build design and PMO authoring proceed in parallel; infrastructure choices follow build requirements. Plan complete scope and dependencies before development. The completed Tech PMO needs Founder approval before development; changes to approved decisions or sequence follow the agreed ADR process. No live systems, credentials, test execution, releases, repositories or local folders are created by this record.
+
+## Change log
+
+| Revision | Change | Decision / status |
+|---|---|---|
+| 0.1 | Recorded approved repository/module foundations and the reported local setup. | Discussion record; versions and setup remain unverified and development authority is separate. |
+| Infrastructure planning route | Linked the later local and AWS planning baseline and founder-validation epics. | Founder approved the planning baseline; setup, development and release remain separate. |

@@ -19,7 +19,9 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 **Company and product foundation:** [Vision and Scope Start Here](01_Vision-and-Scope/START-HERE.md) links the [[quintuple-company-vision-statement-v1.0|Founder-approved company vision]], [[quintuple-company-positioning-and-scope-v0.1|positioning and scope source review]], approved hierarchy stage and Founder’s logo concept, held within Academy for this stage. The [company-wide brand identity folder](02_Product-and-Experience/01_Company-Wide-Brand-Identity/START-HERE.md) organises personality, design principles, selected palettes, typography, the approved QUINT concept and product application at their stated scope. Continue to [[academy-experience-design-start-v0.1|Academy experience]] for screen-by-screen discussion. None of these approvals selects a final logo or authorises a website change; existing sources remain authoritative within their applicable scope and subject to controlled amendments.
 
 
-**Experience-first iteration method:** [[quintuple-experience-first-iteration-method-v0.1|The Founder-approved working principle]] records the vault/QUINT mental model, visual-first review and reusable iteration handoff in Academy for later location review. Technical implementation and the separate infrastructure/development discussion remain open.
+**Experience-first iteration method:** [[quintuple-experience-first-iteration-method-v0.1|The Founder-approved working principle]] records the vault/QUINT mental model, visual-first review and reusable iteration handoff in Academy for later location review. Technical implementation remains separate.
+
+**Infrastructure and epic planning:** [[academy-infrastructure-local-and-epic-planning-baseline-v0.1|The Founder-approved local-first planning baseline]] records primary candidates, four internal-validation/continuity epics, and the proposed domain and transition. Final service/version choices, setup, development and release remain separate.
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
@@ -103,7 +105,7 @@ The existing numbered folders are a **location map, not a claim that all content
 | `11_Commercial` | Commercial work; unresolved terms are not selected by this navigation page. |
 | `12_Programmes` | AG, FDE and their faculty qualification programme sources; respect access restrictions and version status. |
 | `13_Tutor-Scripts` | Scripts, approved audio naming and related delivery authoring. |
-| `14_Infrastructure` | [[academy-aws-infrastructure-and-credit-evidence-v0.1|AWS evidence]]; credit snapshot is not a live inventory. |
+| `14_Infrastructure` | [[academy-infrastructure-local-and-epic-planning-baseline-v0.1|Local and AWS planning baseline]]; [[academy-aws-infrastructure-and-credit-evidence-v0.1|AWS evidence]] is a snapshot, not a live inventory. |
 | `Archive` | Historical Academy reference, not automatically current authority. Do not change or use it to override current sources without review. |
 
 <!-- ACADEMY-DIRECTORY-INVENTORY:START -->
@@ -128,7 +130,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
 | `13_Tutor-Scripts` | 98 |
-| `14_Infrastructure` | 13 |
+| `14_Infrastructure` | 14 |
 | `Archive` | 50 |
 
 <!-- ACADEMY-DIRECTORY-INVENTORY:END -->
@@ -375,3 +377,9 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 **D-649 checkpoint:** [[academy-learning-persona-privacy-handoff-approval-v1.0|Previous handoff approved at working scope]]. [[academy-founder-discussion-handoff-v0.1|Founder discussion handoff]] and [[academy-communications-remaining-event-reconciliation-v0.1|24-event reconciliation]] drafted; P35 remains separately unapproved, D-647 hold remains and no development is authorised.
 
 **D-650:** [[academy-founder-discussion-handoff-approval-v1.0|Founder approved]] the [[academy-founder-discussion-handoff-v0.1|working discussion handoff]]. Frontend and infrastructure discussions may begin; further authoring, detailed item review, P35 and the separate development green flag remain open.
+
+## Change log
+
+| Revision | Change | Decision / status |
+|---|---|---|
+| Infrastructure planning route | Linked the local and AWS planning baseline and updated the infrastructure folder route. | Founder approved the planning baseline at stated scope; development and release remain separate. |
