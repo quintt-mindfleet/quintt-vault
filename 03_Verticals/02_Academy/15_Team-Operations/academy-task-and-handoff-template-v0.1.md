@@ -9,6 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[academy-voice-and-translation-operations-guide-v0.1]]"
+  - "[[academy-regional-pronunciation-test-workflow-v0.1]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
   - "[[academy-audio-filename-dictionary-v0.3]]"
   - "[[academy-audio-source-lineage-checklist-v1.0]]"
@@ -28,8 +29,9 @@ Copy this template into a separate working record for each task. Do not edit app
 | Date opened | `<YYYY-MM-DD>` |
 | Requested by | `<name / role>` |
 | Task owner | `<name / role>` |
-| Task type | `<learning / payload / voice test / translation / listening QC / filename check / other>` |
+| Task type | `<learning / payload / voice test / pronunciation test / translation / listening QC / filename check / other>` |
 | Current label | `<Not started / Source checked / Draft payload / Ready for review / Changes requested / Approved for next step / Blocked>` |
+| Payload status | `<draft only / reviewed / production-approved by Founder; or "not applicable">` |
 | Next decision owner | `<Founder / reviewer / team member>` |
 | Classification | `<Hybrid IP / other as recorded>` |
 | Access restriction | `<as recorded in the source>` |
@@ -76,6 +78,8 @@ Before drafting:
 - [ ] No product development, deployment, infrastructure or database work.
 - [ ] No pull request, merge or push to `main`.
 - [ ] No audio generation, translation release or upload unless separately authorised.
+- [ ] The proposed shared Google Drive handoff is not treated as approved; no folder created and no upload made.
+- [ ] No claim that the SPOC's Arena account can select the branch until that is tested.
 - [ ] No claim of approval that has not happened.
 
 ## 5. Prepared payload or draft
@@ -111,6 +115,16 @@ Complete only when a controlled test is separately authorised.
 | Reviewer | `<name>` |
 | Decision | `<accepted for this test / retest / unresolved / rejected>` |
 
+## 6A. Regional pronunciation test record
+
+Use one row per test; add rows as needed. See [[academy-regional-pronunciation-test-workflow-v0.1|the regional pronunciation test workflow]] for the finite seed set and limits.
+
+| Test ID | Source / segment | Language | Canonical item | Regional test text | Code-mixed spans | Voice label / ID | Provider / settings | Context | Result | Human reviewer | Decision |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `<ID>` | `<source vX.Y, segment>` | `<ta / hi / te / ml / kn>` | `<name / acronym / term / number / sentence>` | `<reviewed wording>` | `<English spans retained>` | `<as displayed>` | `<site / speed>` | `<isolated / carrier / sentence / boundary>` | `<heard>` | `<name / role>` | `<pass for this test / retest / unresolved / rejected>` |
+
+A pass is limited to this test, voice, context, source version and date. It is not language, provider, production or learner-release approval. This test set does not cover every possible word.
+
 ## 7. Listening and QC record
 
 | Field | Entry |
@@ -137,6 +151,8 @@ Complete only when a controlled test is separately authorised.
 | Reviewer | `<name / role>` |
 | Review date | `<YYYY-MM-DD>` |
 | Founder decision needed | `<yes / no; describe>` |
+| Handoff destination | `<proposed shared Google Drive / later S3 / not selected>` |
+| Destination authority | `<owner, permissions, access list, retention, naming and upload authority confirmed? or "not confirmed">` |
 | Next action | `<one concrete action>` |
 | Handoff recipient | `<name / role>` |
 
@@ -151,3 +167,4 @@ Complete only when a controlled test is separately authorised.
 | Date | Change | Author |
 |---|---|---|
 | `<YYYY-MM-DD>` | `<created / updated>` | `<name>` |
+| 2026-12-03 | Added payload status, regional pronunciation test record, Drive-vs-S3 handoff fields and GitHub access caveat. | Quintuple KB |

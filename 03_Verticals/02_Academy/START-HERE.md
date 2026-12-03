@@ -135,7 +135,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `12_Programmes` | 411 |
 | `13_Tutor-Scripts` | 98 |
 | `14_Infrastructure` | 14 |
-| `15_Team-Operations` | 4 |
+| `15_Team-Operations` | 5 |
 
 <!-- ACADEMY-DIRECTORY-INVENTORY:END -->
 

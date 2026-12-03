@@ -20,6 +20,7 @@ related:
   - "[[academy-audio-source-lineage-checklist-v1.0]]"
   - "[[academy-audio-source-manifest-batch-v1.0]]"
   - "[[academy-voice-and-translation-operations-guide-v0.1]]"
+  - "[[academy-regional-pronunciation-test-workflow-v0.1]]"
   - "[[academy-task-and-handoff-template-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/15_Team-Operations/START-HERE.md"
 tags: [academy, team-operations, onboarding, voice, translation, draft]
@@ -37,7 +38,7 @@ Use it to:
 
 - understand how Quintuple, QUINT, MindFleet and Quintuple Academy relate;
 - find the current Academy product, brand and script sources;
-- prepare a clean spoken payload from an approved English master;
+- prepare a source-linked draft spoken payload from an approved English master, without treating it as production approval;
 - prepare a regional-language script for fluent human review;
 - run and record a listening or quality check;
 - prepare a task handoff without changing approved source material.
@@ -58,13 +59,14 @@ Read these in order. Stop when you have enough for the task; you do not need the
 8. [[academy-audio-filename-dictionary-v0.3|Audio filename dictionary]] — planned object paths and revision rules, not proof of audio. Locked.
 9. [[academy-audio-source-lineage-checklist-v1.0|Audio source and lineage checklist]] and [[academy-audio-source-manifest-batch-v1.0|Audio source manifest batch]] — source/version traceability and the 918 planned keys. Both locked.
 10. [[academy-voice-and-translation-operations-guide-v0.1|Voice and translation operations guide]] — the working procedure.
-11. [[academy-task-and-handoff-template-v0.1|Task and handoff template]] — use this for every real task.
+11. [[academy-regional-pronunciation-test-workflow-v0.1|Regional pronunciation test workflow]] — the finite test set and record for Tamil, Hindi, Telugu, Malayalam and Kannada.
+12. [[academy-task-and-handoff-template-v0.1|Task and handoff template]] — use this for every real task.
 
 ## 3. How to work with Arena
 
 Open this folder in Arena and start a session with an explicit instruction:
 
-> Read `AGENTS.md` and `START-HERE.md` in `03_Verticals/02_Academy/15_Team-Operations/`. Confirm the current Git branch is `team/academy-operations`. Then help me with the task below. Use only the Academy sources named in `START-HERE.md`. Do not open or merge a pull request, do not push to `main`, and do not generate or upload audio.
+> Read `AGENTS.md` and `START-HERE.md` in `03_Verticals/02_Academy/15_Team-Operations/`. Confirm the current Git branch is `team/academy-operations`. Then help me with the task below. Use the Academy sources named in `START-HERE.md` and follow relevant links within `03_Verticals/02_Academy/`, including individual approved English master scripts. Do not use unrelated vault material. Do not open or merge a pull request, do not push to `main`, and do not generate or upload audio.
 
 Then state the task, the programme and lesson, the language, the source version if known, and what decision you need.
 
@@ -85,7 +87,7 @@ Arena should answer from the named sources, show the source link, distinguish ap
 - Do not open, merge or close a pull request; do not push to `main`; do not change branch protections or repository settings.
 - Do not commit or push unless the Founder explicitly asks for that exact action.
 - Do not write product code, choose architecture, deploy, provision infrastructure, change a database or use credentials.
-- Do not generate audio, run a batch voice job, translate a full lesson, upload to Drive or S3, or create cloud folders without separate written authority.
+- Do not generate audio, run a batch voice job, translate a full lesson, upload to Google Drive or S3, or create cloud folders without separate written authority. The proposed shared Google Drive handoff is not yet approved; do not create it or upload to it.
 - Do not ask for or expose secrets, credentials, learner personal data or Closed IP.
 - Do not edit a locked English master or silently "fix" approved wording.
 - Do not claim that a voice, translation, file or provider is approved when it is not.
@@ -98,10 +100,12 @@ Arena should answer from the named sources, show the source link, distinguish ap
 | Audio generation | Not authorised by the locked voice sources. Do not generate production audio from this workspace. |
 | Voice provider | Edge-TTS.com is the Founder's candidate. Its operator, commercial rights, terms, retention, security and processing location remain unverified. |
 | Voice choice | `English – India – NeerjaExpressive` is first preference and `English – India – Neerja` second. This is a candidate direction pending controlled listening and approval. |
-| Translations | English is the master. Each regional language needs a separate script and fluent human review of meaning and pronunciation. |
+| Draft payload | The team may prepare a source-linked draft spoken payload from an approved English master. It is preparation for review, not production approval, provider use, audio generation, upload or learner release. |
+| Translations | English is the master. Each regional language needs a separate script and fluent human review of meaning and pronunciation. Use the finite [[academy-regional-pronunciation-test-workflow-v0.1|regional pronunciation test workflow]] for names, acronyms, technical terms, numbers and code-mixed speech. |
 | Filenames and paths | Dictionary v0.3 defines planned object keys. A key is not evidence that audio exists, was uploaded or was approved. |
 | Learner release | Separate decision. No learner release follows from script, filename or workspace access. |
-| Drive / S3 | No verified folder ID, bucket access or upload authority is recorded here. Do not create or upload. |
+| Drive handoff | A shared Google Drive location for reviewed audio is the team's proposal only. No folder has been created and no upload may occur. The Founder must confirm owner, destination, permissions, access list, retention, naming and upload authority before use. |
+| S3 / production upload | Separate from any Drive handoff. No bucket access or upload authority is recorded here. A Drive handoff is not an S3 upload and authorises neither. |
 
 ## 6. Watch-outs and unresolved conflicts
 
@@ -124,7 +128,14 @@ If a task depends on one of these, record the conflict in the handoff and ask th
 
 Escalate rather than guess when the source, version, language reviewer, filename, voice, provider or approval is unclear.
 
-## 8. Using this branch in Arena
+## 8. GitHub access and Arena branch selection
+
+Viewing and saving are different permissions.
+
+| Action | What is needed | What it does not mean |
+|---|---|---|
+| View / read | A GitHub account with read access to the private repository, and an Arena GitHub connection that can resolve the repository and branch. | It does not grant write, commit, push, pull request, merge, repository settings or external upload. |
+| Save / push | Write access to the repository or the relevant branch, an Arena connection permitted to commit and push, and branch rules that allow the update. | It does not grant `main`, pull request or merge rights, provider approval, Google Drive/S3 upload or learner release. |
 
 Repository-side facts:
 
@@ -132,10 +143,13 @@ Repository-side facts:
 - Branch: `team/academy-operations`
 - Workspace entry: `03_Verticals/02_Academy/15_Team-Operations/START-HERE.md`
 
-In Arena, connect the account that has been granted repository access, select the Quintuple vault repository and the `team/academy-operations` branch, open the workspace entry file, and give the session the instruction in section 3. Arena's account and workspace labels may differ; verify the selected repository and branch before starting work. If the branch is not visible, the account lacks access or the repository connection is not authorised; ask the Founder rather than creating a new repository or sharing credentials.
+The SPOC's Arena account may need both repository access and an authorised Arena GitHub connection. **Do not promise that the SPOC's Arena account can select this existing branch until that has been tested.** Arena's account and workspace labels may differ. In Arena, connect the account, select the repository and branch, open the workspace entry file, and verify the selected repository and branch before starting work.
+
+If the branch is not visible, the account lacks access or the repository connection is not authorised. If read-only access is available but save/push is not, the team can view and draft in the session but cannot save changes to the branch; use the task template and ask the Founder or an authorised committer to handle the save. Do not request a personal access token in chat, share credentials, create a new repository or change GitHub settings.
 
 ## Changelog
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-12-03 | Created the Academy team-operations entry point and reading path; recorded current voice, translation, provider, filename and approval gates; flagged the legacy batch README conflict and related source uncertainties. |
+| v0.1 | 2026-12-03 | Clarified Academy link scope and draft-payload status; added the regional pronunciation workflow; separated the proposed Google Drive handoff from later S3 production upload; distinguished view/read from save/push GitHub access and recorded that Arena branch selection remains untested. |

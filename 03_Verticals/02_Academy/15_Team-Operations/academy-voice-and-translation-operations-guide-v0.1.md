@@ -14,6 +14,7 @@ related:
   - "[[academy-audio-filename-dictionary-v0.3]]"
   - "[[academy-audio-source-lineage-checklist-v1.0]]"
   - "[[academy-audio-source-manifest-batch-v1.0]]"
+  - "[[academy-regional-pronunciation-test-workflow-v0.1]]"
   - "[[academy-task-and-handoff-template-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/15_Team-Operations/academy-voice-and-translation-operations-guide-v0.1.md"
 tags: [academy, team-operations, voice, translation, qc, protocol, draft]
@@ -73,6 +74,8 @@ If any check fails, mark the task `Blocked` and ask the Founder. Do not fill the
 ## 4. English master and spoken payload
 
 The English written master is authoritative. Never edit or overwrite it to make a voice task easier. Work in a separate working record or payload file.
+
+The team may prepare a **source-linked draft spoken payload** from an approved English master. Record the source title, path, version, segment and payload version, and label it `Draft payload`. This is preparation for review only; it is not production approval, provider approval, audio generation, upload or learner release. Actual external-provider use, audio generation, Google Drive or S3 upload and learner release remain separately gated.
 
 A copy-and-paste payload contains only the words and ordinary punctuation intended to be spoken. Remove:
 
@@ -140,6 +143,8 @@ English remains the master. A regional script is a separate reviewed derivative,
 
 Tamil, Hindi, Telugu, Malayalam and Kannada are in scope for the team's planning. Other languages are not silently omitted or promised; ask the Founder.
 
+Use [[academy-regional-pronunciation-test-workflow-v0.1|the regional pronunciation test workflow]] to build a finite, source-linked test set for names, acronyms, technical terms, numbers and code-mixed speech. It records each test, voice, context, result and human reviewer. It does not claim coverage of every possible word and does not approve a language, voice or provider.
+
 ## 8. Listening and quality check
 
 At minimum, check:
@@ -179,7 +184,7 @@ Use these labels only for team tasks. They are not vault document statuses.
 |---|---|
 | `Not started` | Task recorded; no source work yet. |
 | `Source checked` | Source, version and scope verified; drafting may start. |
-| `Draft payload` | Spoken payload or translation draft prepared; not reviewed. |
+| `Draft payload` | Source-linked spoken payload or translation draft prepared; not reviewed and not production-approved. |
 | `Ready for review` | Named reviewer can check it. |
 | `Changes requested` | Reviewer found issues; correct and re-check. |
 | `Approved for next step` | The named approver permits the next defined step only. |
@@ -207,3 +212,4 @@ A clean stop with a recorded reason is better than an invented answer.
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-12-03 | Created the draft team workflow for source checking, English payload preparation, candidate voice testing, regional-language review, listening QC, filenames and handoff. Explicitly preserves the current no-generation, no-upload and no-release boundaries. |
+| v0.1 | 2026-12-03 | Clarified that the team may prepare a source-linked draft payload without production approval; added the finite regional pronunciation test workflow; separated the proposed Google Drive reviewed-audio handoff from any later production/S3 upload. |
