@@ -3,7 +3,7 @@ title: "Academy — Start Here"
 type: vertical-kb
 status: draft
 version: v0.1
-last_updated: 2026-11-23
+last_updated: 2026-12-03
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -15,6 +15,8 @@ tags: [academy, navigation, routing, draft]
 # Academy — Start Here
 
 This is the **single starting point for Academy**. It helps the Founder and authorised agents find the right source; it is a navigation aid, not a new policy, approval, live system or permission to read restricted material. The existing source documents remain authoritative within their stated scopes. This is an Academy pilot and does not change the rest of the vault.
+
+**Team workspace (branch `team/academy-operations`):** [Team Operations](15_Team-Operations/START-HERE.md) is the guided workspace for Academy learning, voice, translation and QC tasks. It is not product-development, deployment or learner-release authority.
 
 **Company and product foundation:** [Vision and Scope Start Here](01_Vision-and-Scope/START-HERE.md) links the [[quintuple-company-vision-statement-v1.0|Founder-approved company vision]], [[quintuple-company-positioning-and-scope-v0.1|positioning and scope source review]], approved hierarchy stage and Founder’s logo concept, held within Academy for this stage. The [company-wide brand identity folder](02_Product-and-Experience/01_Company-Wide-Brand-Identity/START-HERE.md) organises personality, design principles, selected palettes, typography, the approved QUINT concept and product application at their stated scope. Continue to [[academy-experience-design-start-v0.1|Academy experience]] for screen-by-screen discussion. None of these approvals selects a final logo or authorises a website change; existing sources remain authoritative within their applicable scope and subject to controlled amendments.
 
@@ -108,6 +110,7 @@ The existing numbered folders are a **location map, not a claim that all content
 | `12_Programmes` | AG, FDE and their faculty qualification programme sources; respect access restrictions and version status. |
 | `13_Tutor-Scripts` | Scripts, approved audio naming and related delivery authoring. |
 | `14_Infrastructure` | [[academy-infrastructure-local-and-epic-planning-baseline-v0.1|Local and AWS planning baseline]]; [[academy-aws-infrastructure-and-credit-evidence-v0.1|AWS evidence]] is a snapshot, not a live inventory. |
+| `15_Team-Operations` | [Team operations workspace](15_Team-Operations/START-HERE.md) for guided learning, voice, translation and QC tasks on the `team/academy-operations` branch; not product-development or release authority. |
 
 <!-- ACADEMY-DIRECTORY-INVENTORY:START -->
 
@@ -132,6 +135,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `12_Programmes` | 411 |
 | `13_Tutor-Scripts` | 98 |
 | `14_Infrastructure` | 14 |
+| `15_Team-Operations` | 4 |
 
 <!-- ACADEMY-DIRECTORY-INVENTORY:END -->
 
@@ -168,6 +172,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | v0.1 | 2026-11-23 | Recorded D-435 fresh-build clarification; superseded earlier legacy-default blocker wording in this living view. |
 | v0.1 | 2026-11-23 | Linked the focused fresh-baseline correction proposal. |
 | v0.1 | 2026-11-23 | Recorded D-437: twelve approved corrections applied to three current controlled versions; checks remain unexecuted. |
+| v0.1 | 2026-12-03 | Added the branch-scoped `15_Team-Operations` route for guided Academy learning, voice, translation and QC tasks; not product-development or release authority. |
 
 **Current clock authority:** [[academy-programme-and-invitation-clock-controlled-amendment-v1.0|D-541 programme and invitation clocks]] supersedes conflicting start-trigger wording in older locked documents at its stated scope; earlier workpacks preserve historical assumptions. Consult the controlled successors and independent access/review gates.
 
