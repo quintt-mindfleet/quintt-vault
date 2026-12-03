@@ -12,7 +12,7 @@ tags: [quintuple, brand, design-specimen, draft]
 
 # Local theme explorer specimen — source
 
-The repository excludes `.html` files, so this optional local design specimen is preserved as vault-native Markdown. To use it, copy the complete code block into a local file named `foundation-theme-explorer-study.html` and open that file in a browser. It runs without a backend, network dependency or saved settings. It is a **draft visual comparison**, not product code, a production asset, an approved theme mapping or an accessibility audit. The first and second treatments use the selected palette reference values; the platform treatment is a quieter proposed use of the first, not a new approved palette. The action control in the preview is deliberately non-functional.
+The repository excludes `.html` files, so this optional local design specimen is preserved as vault-native Markdown. To use it, copy the complete code block into a local file named `foundation-theme-explorer-study.html` and open that file in a browser. It runs without a backend, network dependency or saved settings. It is a **draft visual comparison**, not product code, a production asset, an approved final theme treatment or an accessibility audit. The Founder subsequently approved the [[academy-connected-organisation-platform-experience-v0.1|discussed starting context-to-theme direction]], not this specimen. The first and second treatments use the selected palette reference values; the platform treatment is a quieter proposed use of the first, not a new approved palette. The action control in the preview is deliberately non-functional.
 
 ```html
 <!doctype html>
@@ -65,4 +65,5 @@ theme.addEventListener('change',setTheme);accent.addEventListener('input',render
 
 | Revision | Change | Decision / status |
 |---|---|---|
-| 0.1 | Preserved the self-contained local visual comparison specimen as Markdown source in accordance with the vault's `.html` exclusion. | Founder requested batch exploration; specimen and proposed mappings await review. No product implementation approved. |
+| 0.1 | Preserved the self-contained local visual comparison specimen as Markdown source in accordance with the vault's `.html` exclusion. | Founder requested batch exploration; at that time the specimen and proposed mappings awaited review. No product implementation approved. |
+| Theme-status clarification | Clarified the later approved starting context-to-theme direction without approving this specimen. | Final treatments and product implementation remain separate. |
