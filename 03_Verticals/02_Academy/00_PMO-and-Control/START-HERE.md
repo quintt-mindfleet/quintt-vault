@@ -24,7 +24,7 @@ This is a navigation page, not a fourth dashboard. The three primary PMO views a
 
 The Founder approved [[academy-communications-specification-batch-v0.1|communications functional specifications]] at stated scope (D-471); their controlled version promotion remains pending. The [architecture navigation](../04_Architecture/START-HERE.md) follows the Founder-directed top-down structure; [[academy-level2-system-architecture-relocation-manifest-v0.1|the Level 2 relocation manifest]] records the logical system files.
 
-A development execution register will be prepared later from sufficiently complete requirements; development and release need separate authority. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records supporting file moves. The [[academy-pmo-master-index-v0.1|existing master index]] remains authoritative for decisions. Existing trackers remain transitional source records; their older summaries can be stale. Return to [Academy Start Here](../START-HERE.md).
+The draft [[academy-tech-pmo-epic-sprint-task-plan-v0.1|Tech PMO Epic → Sprint → Task plan]] now proposes the execution sequence for Founder review, with local configuration first; [[academy-tech-pmo-authoring-and-delivery-register-v0.1|the Tech PMO register]] retains the separate authoring-item counts. Development and release need separate authority. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records supporting file moves; no moves are made by this navigation update. The [[academy-pmo-master-index-v0.1|existing master index]] remains authoritative for decisions. Existing trackers remain transitional source records; their older summaries can be stale. Return to [Academy Start Here](../START-HERE.md).
 
 **Level 2 architecture (D-490):** Founder approved nine further clarifications at stated scope; [[academy-level2-completion-inventory-v0.1|eighty-one source-derived component documents]] are approved in total. All 184 working groups have preliminary Level 2 matches; full atomic and downstream reconciliation remains open.
 
@@ -37,3 +37,4 @@ A development execution register will be prepared later from sufficiently comple
 |---|---|---|
 | v0.1 | 2026-11-23 | Simplified navigation after approved reorganisation (D-465); earlier page preserved as [[academy-pmo-start-here-before-reorganisation-v0.1|historical snapshot]]. |
 | v0.1 | 2026-11-23 | Linked the Level 2 system architecture relocation manifest. |
+| Epic-plan route | Linked the draft Tech PMO execution sequence and separate authoring register. | Founder requested the plan; approval and execution remain separate; no relocation. |

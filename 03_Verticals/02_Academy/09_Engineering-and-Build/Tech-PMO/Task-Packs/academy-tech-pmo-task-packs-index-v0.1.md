@@ -6,7 +6,7 @@ status: draft
 
 # Connected Tech PMO task packs
 
-Following [[academy-task-verification-planning-batch-approval-v1.0|D-565]], these eight packs, approved at working scope under [[academy-tech-pmo-task-packs-approval-v1.0|D-566]], expand the **21 proposed DT tasks** in the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|single Tech PMO task sequence]]. They are planning material, not a competing status register, final sequence, approved design, development instruction or test result. No task has started.
+Following [[academy-task-verification-planning-batch-approval-v1.0|D-565]], these eight packs, approved at working scope under [[academy-tech-pmo-task-packs-approval-v1.0|D-566]], expand the earlier **21 proposed DT tasks** retained in the [[academy-tech-pmo-authoring-and-delivery-register-v0.1|Tech PMO register]]. The later [[academy-tech-pmo-epic-sprint-task-plan-v0.1|Epic → Sprint → Task plan]] crosswalks these working inputs to the single proposed execution sequence, with local setup first. Neither plan is approved to execute; these packs are not a competing status register or proof of a test. No task has started.
 
 | Pack | Proposed task coverage | Scope |
 |---|---|---|
@@ -19,6 +19,12 @@ Following [[academy-task-verification-planning-batch-approval-v1.0|D-565]], thes
 | [[academy-tech-task-pack-assessment-qualification-v0.1|7. Assessment and qualification]] | DT-13, DT-14 | Independent human outcomes, evidence, FQP and certificate boundaries |
 | [[academy-tech-task-pack-experience-integration-release-v0.1|8. Experience, integration and release]] | DT-17, DT-19, DT-20, DT-21 | Founder-led frontend, full journey integration, verification and separate release |
 
-Every pack identifies inputs, after-authorisation acceptance evidence, holds and handoffs. All candidate checks remain unexecuted. The register remains authoritative for task dependencies and status; the [[academy-tech-pmo-executive-dashboard-v0.1|dashboard]] reports its clusters. Dependencies, actual task granularity and whole-scope trace remain provisional. Frontend, stack, package versions, providers, infrastructure, open business decisions, evidence storage and final ADR authority still need design and approval before the Founder can approve the completed Tech PMO and authorise development.
+Every pack identifies inputs, after-authorisation acceptance evidence, holds and handoffs. All candidate checks remain unexecuted. The [[academy-tech-pmo-epic-sprint-task-plan-v0.1|proposed task plan]] holds the newer execution sequence and task-status approach; the register remains the source for its separate authoring-item counts and the [[academy-tech-pmo-executive-dashboard-v0.1|dashboard]] summarises both dimensions. Later static frontend approvals and the approved local-first candidate baseline are real; exact package versions, providers, infrastructure, evidence storage and final authority remain open at their applicable scopes. The Founder development green flag and per-action permissions remain separate.
 
 **Further working detail:** [[academy-implementation-slices-batch-v0.1|25 dependency-aware implementation slices]] are approved at working scope (D-628) and map indicatively to DT-01–DT-21 with proposed acceptance, hold and exclusion boundaries; they are neither an approved execution order nor a new status tracker.
+
+## Change log
+
+| Revision | Change | Decision / status |
+|---|---|---|
+| Epic-plan crosswalk | Clarified the relationship of the eight earlier working packs to the newer proposed epic/sprint/task sequence. | Existing working approvals preserved; new plan and execution remain separate. |
