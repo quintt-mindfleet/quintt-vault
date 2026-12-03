@@ -98,7 +98,7 @@ The Founder proposed **`www.academy.quintt.co.in`** for Academy and directing **
 
 ## 7. Evidence and next decisions
 
-1. Map S01–S16, commercial, B2B and platform destinations and their dependencies to the four epics using [[academy-experience-coverage-and-handoff-review-v0.1|the coverage review]]. Define founder-validation acceptance and exact module boundaries; visual approval is not proof of working journeys.
+1. Review the draft [[academy-experience-epic-map-and-validation-plan-v0.1|experience epic map and Founder-validation plan]], which maps S01–S16, commercial, B2B and platform destinations and their dependencies using [[academy-experience-coverage-and-handoff-review-v0.1|the coverage review]]. Decide epic placement and acceptance; visual approval is not proof of working journeys.
 2. Validate the actual local machine, current tools and compatible versions without changing them. Complete the trusted-context, schema and policy design before claiming the local setup works.
 3. Compare Fargate and EC2 end-to-end costs under a documented workload and availability scenario. Include RDS class/storage/backups, network, ingress, logs, S3 and transfer, email and AI use, credits and non-credit charges. No workload, price quote or six-to-eight-month forecast has been independently established.
 4. Evaluate selected service candidates and real integration behaviour, including India handling, support, rights, legal/privacy and required independent review. Define operator/incident responsibility and measurable recovery objectives. No real provider or production data access follows automatically.
@@ -110,3 +110,4 @@ The Founder proposed **`www.academy.quintt.co.in`** for Academy and directing **
 | Revision | Change | Decision / status |
 |---|---|---|
 | 0.1 | Recorded local-first infrastructure and dependency planning baseline; four founder-validation epics, primary service candidates, proposed domain/transition and verification needs. | Founder approved the presented planning baseline. Exact products/versions, configurations, costs, epic acceptance, implementation and public release remain separate. |
+| Epic map route | Linked the draft destination-level epic map, dependencies and proposed Founder walkthroughs. | Founder requested the map; detailed placement and acceptance remain for review. |

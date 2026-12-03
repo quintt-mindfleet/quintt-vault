@@ -22,7 +22,7 @@ The [[academy-connected-organisation-platform-experience-v0.1|connected organisa
 
 The [[academy-s16-onboarding-batch-review-v0.1|S16 onboarding batch review]] presents eight states from generic welcome and verification to direct, sponsored, organisation, platform and interrupted contexts; the Founder approved all eight as static visual references. Documented defects, detailed verification/invitation order, fields, recovery, persona authority, implementation and release remain separate.
 
-The draft [[academy-experience-coverage-and-handoff-review-v0.1|end-to-end experience coverage and handoff review]] maps representative visuals to destination groups and prioritises unresolved cross-context work. It is not journey completion, authority to build or a release gate.
+The draft [[academy-experience-coverage-and-handoff-review-v0.1|end-to-end experience coverage and handoff review]] maps representative visuals to destination groups and prioritises unresolved cross-context work. The draft [[academy-experience-epic-map-and-validation-plan-v0.1|experience epic map and Founder-validation plan]] proposes their placement and dependencies across the Founder’s four epics. Neither is journey completion, authority to build or a release gate.
 
 Use [[academy-tech-pmo-authoring-and-delivery-register-v0.1|the Tech PMO register]] for the current authoring item, dependencies and status. Follow approved Academy requirements and existing applicable safeguards; document responsibilities, interfaces, data, security, dependencies, test evidence and handoff before seeking approval.
 
@@ -31,3 +31,4 @@ Use [[academy-tech-pmo-authoring-and-delivery-register-v0.1|the Tech PMO registe
 | Revision | Change | Decision / status |
 |---|---|---|
 | Coverage handoff route | Added a route to the cross-experience coverage and handoff review. | The review is draft; existing static approvals do not approve implementation or release. |
+| Epic map route | Linked the draft destination-level epic map and Founder-validation plan. | Detailed epic scope and acceptance are proposals; no implementation or release approval. |
