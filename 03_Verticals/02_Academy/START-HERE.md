@@ -21,7 +21,7 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Experience-first iteration method:** [[quintuple-experience-first-iteration-method-v0.1|The Founder-approved working principle]] records the vault/QUINT mental model, visual-first review and reusable iteration handoff in Academy for later location review. Technical implementation remains separate.
 
-**Infrastructure and epic planning:** [[academy-infrastructure-local-and-epic-planning-baseline-v0.1|The Founder-approved local-first planning baseline]] records primary candidates, four internal-validation/continuity epics, and the proposed domain and transition. Final service/version choices, setup, development and release remain separate.
+**Infrastructure and epic planning:** [[academy-infrastructure-local-and-epic-planning-baseline-v0.1|The Founder-approved local-first planning baseline]] records primary candidates, four internal-validation/continuity epics, and the proposed domain and transition. The draft [[academy-experience-epic-map-and-validation-plan-v0.1|experience epic map]] proposes destination placement, shared foundations and Founder walkthroughs. Detailed epic acceptance, final service/version choices, setup, development and release remain separate.
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
@@ -125,7 +125,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `06_Specifications` | 223 |
 | `07_Data-Model` | 15 |
 | `08_Contracts` | 17 |
-| `09_Engineering-and-Build` | 567 |
+| `09_Engineering-and-Build` | 568 |
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
@@ -383,3 +383,4 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | Revision | Change | Decision / status |
 |---|---|---|
 | Infrastructure planning route | Linked the local and AWS planning baseline and updated the infrastructure folder route. | Founder approved the planning baseline at stated scope; development and release remain separate. |
+| Epic-map route | Linked the draft experience-to-epic map and Founder-validation plan. | Founder requested the mapping; its detailed allocations and acceptance remain proposed. |
