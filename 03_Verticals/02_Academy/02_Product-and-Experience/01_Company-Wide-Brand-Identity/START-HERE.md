@@ -18,7 +18,7 @@ Read [colour palette](quintuple-brand-identity-start-v0.1.md#colour-palette--exp
 
 Font sizing and deployment, full design tokens, exact materials, logo, components, accessibility verification and screen designs remain open. Reconcile the older Academy font direction and corporate colour-system authority as described in the work area before implementation.
 
-**Pending visual foundation batch:** [[quintuple-visual-foundation-batch-review-v0.1|Review three theme studies, three backdrop studies, a local colour-comparison specimen and the persona asset brief]]. The Founder requested a unified review; these new studies and proposed audience mappings await approval. The PNGs are flattened references, not recolourable production assets.
+**Draft visual foundation batch:** [[quintuple-visual-foundation-batch-review-v0.1|Review three theme studies, three backdrop studies, a local colour-comparison specimen and the persona asset brief]]. The Founder subsequently approved the [[academy-connected-organisation-platform-experience-v0.1|discussed starting context-to-theme direction]]; these particular studies and final treatments remain draft. The PNGs are flattened references, not recolourable production assets.
 
 ## 3. Brand application across products
 
@@ -40,3 +40,4 @@ Continue to [[academy-experience-design-start-v0.1|Academy experience design]], 
 | Revision | Change | Decision / status |
 |---|---|---|
 | 0.1 | Mapped the three requested brand topics to the existing consolidated work area; recorded the move of D-554 and the approved QUINT concept, and the route to Academy experience. | Navigation and path mapping; existing approvals retain their stated scope. |
+| Theme-status clarification | Updated the foundation route to reflect the later approved starting context-to-theme direction without approving the draft studies. | Clarifies the recorded decision; final treatment and assets remain separate. |
