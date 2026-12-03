@@ -25,6 +25,8 @@ This is the **single starting point for Academy**. It helps the Founder and auth
 
 **Current authority correction (D-435):** [[academy-fresh-build-legacy-applicability-decision-v1.0|Old Academy legacy is void by default for the fresh build]]. Earlier statements below about mandatory legacy ADR reconciliation, P003 gates or pending legacy-only amendments are historical and do not block fresh authoring. Approved current Academy rules and applicable non-legacy canon remain; no new operational authority.
 
+**Legacy archive removal:** The Founder directed removal of `03_Verticals/02_Academy/Archive/` and chose Git history rather than relocation of its 50 files. The [pre-removal snapshot](https://github.com/quintt-mindfleet/quintt-vault/tree/4bed0f90ab2f0a0758f1a3281fbb250a5a9e0c85/03_Verticals/02_Academy/Archive) preserves their prior paths and contents subject to repository access and history retention. This is not a governed vault archive or secure erasure. Existing links and paths, including in locked historical records, can no longer resolve in the current vault and have not been silently rewritten. The choice conflicts with the retention provisions in [[Vault-Master-Architecture-v1.2]] and [[Vault-Architecture-ADR-v1.0]]; it is a scoped Founder-directed removal, not an amendment of those authorities. Reconcile the governance conflict and source references separately.
+
 **Current PMO direction (D-465):** Use the [[academy-pmo-authoring-dashboard-v0.1|PMO dashboard]] to reach the three primary views. The [[academy-pmo-reorganisation-relocation-manifest-v0.1|relocation manifest]] records approved moves; development planning remains deferred.
 
 **Architecture navigation (D-471):** [Architecture Start Here](04_Architecture/START-HERE.md) organises foundations, system/component architecture, designs, charters, decisions and reviews.
@@ -106,7 +108,6 @@ The existing numbered folders are a **location map, not a claim that all content
 | `12_Programmes` | AG, FDE and their faculty qualification programme sources; respect access restrictions and version status. |
 | `13_Tutor-Scripts` | Scripts, approved audio naming and related delivery authoring. |
 | `14_Infrastructure` | [[academy-infrastructure-local-and-epic-planning-baseline-v0.1|Local and AWS planning baseline]]; [[academy-aws-infrastructure-and-credit-evidence-v0.1|AWS evidence]] is a snapshot, not a live inventory. |
-| `Archive` | Historical Academy reference, not automatically current authority. Do not change or use it to override current sources without review. |
 
 <!-- ACADEMY-DIRECTORY-INVENTORY:START -->
 
@@ -131,7 +132,6 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `12_Programmes` | 411 |
 | `13_Tutor-Scripts` | 98 |
 | `14_Infrastructure` | 14 |
-| `Archive` | 50 |
 
 <!-- ACADEMY-DIRECTORY-INVENTORY:END -->
 
@@ -147,6 +147,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 
 | Version | Date | Change |
 |---|---|---|
+| v0.1 | 2026-11-23 | Recorded Founder-directed legacy archive removal, snapshot, broken-reference impact and unresolved retention-rule conflict; refreshed folder navigation. |
 | v0.1 | 2026-11-23 | Created one Academy entry point for Founder navigation and agent routing; folder inventory maintained separately from source authority. |
 | v0.1 | 2026-11-23 | Linked the PMO entry point and documented its controlled folder reorganisation. |
 | v0.1 | 2026-11-23 | Recorded initial A11 and PMO organisation approval (D-425); detailed source trace, reconciliation and readiness remain open. |

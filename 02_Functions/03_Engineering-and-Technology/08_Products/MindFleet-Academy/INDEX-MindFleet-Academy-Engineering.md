@@ -22,9 +22,9 @@ tags: [mindfleet-academy, product-index, engineering, index]
 
 # MindFleet Academy — Engineering Index
 
-> **Function-level outline. Detailed files live in the vertical.**
+> **Historical function-level outline; do not treat its entries as current authority.**
 >
-> Each entry below links to the authoritative file in `03_Verticals/02_Academy/`. This index is a navigation hub — read it to see what exists, click through to the vertical for details.
+> The Founder directed removal of the Academy legacy archive from the current vault. The paths listed under Detailed Documents are historical and may not resolve; some were already stale. Consult the [pre-removal archive snapshot](https://github.com/quintt-mindfleet/quintt-vault/tree/4bed0f90ab2f0a0758f1a3281fbb250a5a9e0c85/03_Verticals/02_Academy/Archive) for evidence, subject to access restrictions. Git history is not the governed vault archive. For current Academy routes, start at [Academy Start Here](../../../../03_Verticals/02_Academy/START-HERE.md); assess source authority rather than assuming old specifications or readiness claims apply.
 
 ---
 
@@ -51,7 +51,7 @@ tags: [mindfleet-academy, product-index, engineering, index]
 
 ---
 
-## Detailed Documents (in Vertical)
+## Historical Detailed Documents (former vertical paths)
 
 ### 01_Architecture
 
@@ -142,6 +142,7 @@ tags: [mindfleet-academy, product-index, engineering, index]
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
+| v1.3 | 2026-11-23 | Flagged the outline and former archive paths as historical after Founder-directed removal; linked pre-removal snapshot and current Academy navigation. | Arena |
 | v1.3 | 2026-11-23 | Updated paths to physically relocated legacy Academy architectures; location does not supersede or change their lifecycle status. | Arena |
 | v1.2 | 2026-11-13 | Added the Production-Live Delivery Tracker as the first status entry and clarified that it is the source of truth for source-only, MVP-cutover and full-rollout decisions. Reclassified the N-XXX task register as execution detail rather than final release authority. | Arena |
 | v1.1 | 2026-11-07 | Added ADR-P007 (TTS model), P008 (Scheduled Premium Mentor v1.1), P009 (GPU Sizing v1.1), P010 (Lesson Voiceover). Added marketing content link. | masterpod (Strategy & Capital) |
