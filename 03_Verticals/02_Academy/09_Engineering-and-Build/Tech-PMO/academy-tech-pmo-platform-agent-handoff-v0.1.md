@@ -15,7 +15,8 @@ tags: [academy, tech-pmo, handoff, platform, draft]
 
 - **Repository:** Platform only. The Mac path is `/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/Quint-Academy/quint-academy-platform`. Remote: `quintt-ai/quint-academy-platform`, branch `main`.
 - **Infra repository:** separate agent instance. No infra task is active. Do not start infra work from this handoff.
-- **Coordinating account:** this Arena account (planning and verification). The Founder relays prompts and results. Arena cannot access the Mac directly.
+- **Working model (from 2026-12-03):** OpenCode on the Mac is no longer available. Code is implemented by the Arena 2 Platform instance through GitHub `quintt-ai/quint-academy-platform`, which is the source of truth. This Arena account (vault) plans, writes prompts and verifies evidence. It does not access the Mac or GitHub code directly.
+- **Database-backed checks:** the local Postgres exists only on the Founder's Mac. The Arena 2 instance runs non-database checks (typecheck, unit and frontend tests, builds) in its own environment. The Founder runs integration checks (`pnpm test:local`) on the Mac and reports the full output.
 
 ## 2. Repository state at handoff
 
@@ -70,10 +71,10 @@ Run only these read-only checks. Do not commit, push or change files until both 
 
 ## 7. Working method
 
-1. Run the open §4 checks read-only and report full output.
+1. In a clone of `origin/main` (commit `49a3057` or later), run the open §4 checks read-only against git history and report full output. The `postgres-roles` ordering check needs the file contents, not the database.
 2. If both pass, record T04 complete in the plan, dashboard and register (Arena will do this).
 3. Arena scopes T05 (direct registration, login, session, verification and recovery, with the local identity simulator). Wait for that scope before changing code.
-4. For each task: Arena writes a bounded prompt, the agent executes it on the Mac, reports full output, and Arena verifies the evidence before the plan is updated.
+4. For each task: Arena writes a bounded prompt, the Arena 2 Platform instance implements it on GitHub and reports full output, and Arena verifies the evidence before the plan is updated. Database-backed checks run on the Mac, through the Founder, with full output reported back.
 
 ## 8. Reporting format
 
