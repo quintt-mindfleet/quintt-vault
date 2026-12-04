@@ -32,23 +32,27 @@ The authoritative list of files, with their decisions and MD5 checksums, is the 
 ## 2. Verification before any load
 
 1. For every manifest row, find the Drive file by its folder path and name. Read its `md5Checksum`. It must equal the manifest MD5. Files are uploaded as plain Markdown or PNG, not converted to Google Docs. If a checksum differs, do not load that file; list it in the report.
-2. Count the files per decision. Expected counts: seed 197; fqp-confirm 49; seed-metadata-review 77; review-needed 13; faculty-internal-hold 18; hold-draft 19; excluded-protected 5; excluded-archive 2; reference-only 31; design-reference 105.
+2. Count the files per decision. Expected counts: seed 50; fqp-confirm 49; seed-metadata-review 77; review-needed 13; faculty-internal-hold 43; hold-draft 19; hold-lesson-review 11; hold-non-lesson-review 111; excluded-protected 5; excluded-archive 2; reference-only 31; design-reference 105. Total 516.
 3. Report any missing or extra file. Do not load a partial set silently.
 
 ## 3. What to load (by decision)
 
 | Decision | Load? | Rule |
 |---|---|---|
-| `seed` (197) | Yes, as **unpublished** content | Lessons, practice activities, applied-project and assessment content for AG and FDE, from the locked files only. |
-| `fqp-confirm` (49) | **Only after Founder confirms** (section 5, item 1) | FQP lessons and practice under `05_Faculty-and-Delivery`. |
+| `seed` (50) | Yes, as **unpublished** content | Learner-facing lesson files only (AG `ag-mNN-lNN-*` and FDE `fde-mNN-uNN-lNN-*`), locked, with no internal, guidance, tutor, review, assessor or activity token in the file name. |
+| `hold-lesson-review` (11) | No, until Arena 1 reviews each file | Lesson-pattern files whose names contain a review token (for example "use-case", "project", "practice"). Several are learner lessons; Arena 1 decides file by file. |
+| `hold-non-lesson-review` (111) | No, until Arena 1 reviews | Module overviews, activity and practice files, teaching cases, programme definitions, scenarios, and review indexes. Activity and case files are needed by T16, so they are priority for review. |
+| `fqp-confirm` (49) | **Only after Founder confirms** | FQP lessons, practice and overviews under `05_Faculty-and-Delivery`. |
 | `seed-metadata-review` (77) | **Only after Founder confirms** | Script registers: keys and status metadata only, not learner text. |
 | `review-needed` (13) | No | Assessment blueprints, review indexes, and Independent Human Decision standards. Held for Arena 1 review. |
-| `faculty-internal-hold` (18) | No | Faculty guidance, review and quality guidance, and assessor material. Faculty content is loaded after the live platform exists. |
+| `faculty-internal-hold` (43) | No | Faculty guidance, review and quality guidance, assessor material, and the "Internal Learning Guidance" companion file for each AG lesson (25 files, tutor-facing). Faculty content is loaded after the live platform exists. |
 | `hold-draft` (19) | No | Status is not `locked`. |
 | `excluded-protected` (5) | **Never** | Protected assessor materials. Must not be learner-visible in any store the learner app can read. |
 | `excluded-archive` (2) | No | Archive. |
 | `reference-only` (31) | No | Supporting evidence and traces. |
 | `design-reference` (105) | No | Design references. Not seeded into content. Used only by the design phase later. |
+
+Scope correction (2026-12-04): the first manifest (197 seed) classed tutor guidance, blueprints, indexes and proposals as seed. The corrected manifest keeps only 50 lesson files as seed. The change record below lists it.
 
 Audio scripts (`English-Master-Scripts`, `Regional-Scripts`) are not loaded. Audio is produced by a separate team. The Platform uses only the audio object keys from the dictionary.
 
@@ -82,3 +86,4 @@ Audio scripts (`English-Master-Scripts`, `Regional-Scripts`) are not loaded. Aud
 | Revision | Change |
 |---|---|
 | v0.1 (2026-12-04) | Created from the Drive upload by the Founder. Manifest with MD5 checksums created. Draft pending Founder confirmation. |
+| v0.1a (2026-12-04) | Narrowed the seed set from 197 to 50 learner lessons after review. The first pass wrongly included tutor guidance and internal items. Added the hold-lesson-review and hold-non-lesson-review categories. Moved 25 AG "internal-guidance" companion files to faculty-internal-hold. Final: seed 50, hold-lesson-review 11, faculty-internal-hold 43. |
