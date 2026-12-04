@@ -34,8 +34,8 @@ tags: [academy, tech-pmo, handoff, platform, draft]
 | T01 local configuration | Complete at approved scope | User-reported | Existing `quint-academy-postgres` reused by Founder decision. Stop/restart check passed. Provenance timestamps consistent. |
 | T02 repository baselines | Complete at read-only scope | User-reported | Both repos matched, remotes without embedded credentials, env files ignored. Push permission untested. |
 | T03 toolchain and lockfile | Complete at toolchain scope | User-reported | Frozen install from `pnpm-lock.yaml`. MPL-2.0 accepted for two build-time packages (see §5). |
-| T04 test isolation, guarded reset, fixtures | Committed and pushed. **One check still open (see §4).** | User-reported | Commit `49a3057` on `main`. |
-| T05 onwards | Not started | — | Scope to be decided after the T04 check. |
+| T04 test isolation, guarded reset, fixtures | **Complete.** Commit `49a3057` on `main`. Arena 2 git-history review passed all §4 checks. | Mac runs user-reported; review done on a fresh clone. |
+| T05 identity and sessions | **Next.** Inventory of existing identity code and tests first, then scope. | — |
 
 ## 4. Open T04 check (first action for the new instance)
 

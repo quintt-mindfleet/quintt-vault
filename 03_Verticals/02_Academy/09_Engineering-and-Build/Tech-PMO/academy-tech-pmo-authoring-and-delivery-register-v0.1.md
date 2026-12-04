@@ -293,6 +293,7 @@ Complete full-scope design and package planning, resolve material dependencies, 
 
 | Revision | Change | Decision / status |
 |---|---|---|
+| T04 complete (2026-12-03) | Recorded T04 completion: test isolation to `academy_test`, guarded reset, synthetic fixtures, and the git-history review that passed. | Execution evidence (user-reported Mac runs plus Arena 2 review); no new database-backed run. |
 | T03 complete (user-reported, 2026-12-03) | Recorded the reviewed toolchain, lockfile install, licence review and verification results; MPL-2.0 exception for two build-time packages. | Execution evidence (user-reported); no product tests. |
 | T02 complete (user-reported, 2026-12-03) | Recorded the read-only repository baseline for Platform and Infra, including remote, env-ignore and tracked-template checks. | Execution evidence (user-reported); push permission untested. |
 | T01 complete (user-reported, 2026-12-03) | Recorded T01 completion at the approved local scope, with the stop/restart evidence and consistent provenance timestamps. | Execution evidence (user-reported); no product tests run. |
