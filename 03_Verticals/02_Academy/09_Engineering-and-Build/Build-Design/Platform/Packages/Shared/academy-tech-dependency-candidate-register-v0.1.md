@@ -16,6 +16,7 @@ The following `latest` values were read from the npm registry during this drafti
 
 | Candidate package | Registry latest observed | Declared Node engine | Registry-declared licence | Possible purpose, if selected |
 |---|---|---|---|---|
+| `three` | 0.187.0 | not declared in registry metadata | MIT | APPROVED 2026-12-03 for the QUINT and logo 3D mark (frontend only, exact pin, no runtime dependencies); see the brief `academy-tech-pmo-quint-logo-3d-brief-v0.1.md`. Unpacked size 21 MB is the package, not the shipped bundle. |
 | `typescript` | 7.0.2 | >=16.20.0 | Apache-2.0 | App/type tooling |
 | `react` | 19.3.1 | >=0.10.0 | MIT | UI library; experience design remains Founder-led |
 | `vite` | 8.4.0 | ^20.19.0 or >=22.12.0 | MIT | Candidate frontend development/build tooling |

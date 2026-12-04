@@ -32,8 +32,8 @@ Mac commands are in the Founder command sheet (section 4). The checkpoint is not
 |---|---|---|---|---|
 | M1 | Platform checkpoint (section 1) | Mac access | Database tests on `academy_test`, typecheck, frontend checks | Ready to run |
 | M2 | Lesson seeding (T13, T15) | Founder decision on the approved curriculum source version (T13) and the Mac | Local seed of approved AG, FDE and FQP content into `academy_test` | Blocked by T13 decision |
-| M3 | QUINT 3D source inspection (T10) | Mac file access. The source is about 212 MB OBJ and must not enter Git | Read-only inspection of geometry, rigging, size and format; a licence and performance brief | Ready for a read-only inspection once the Founder names the file path |
-| M4 | T11 candidate 3D masters | T10 | Depends on M3 | Blocked by M3 |
+| M3 | QUINT 3D source inspection (T10) | Mac file access. The source is about 212 MB OBJ and must not enter Git | Read-only inspection of geometry, rigging, size and format; a licence and performance brief | Closed 2026-12-03 as superseded. The Founder confirmed the OBJ is a partial, raw sample. T10 is now the written brief `academy-tech-pmo-quint-logo-3d-brief-v0.1.md`. |
+| M4 | T11 candidate 3D masters | T10 | Depends on M3 | Closed 2026-12-03 as superseded. T11 part 1 (logo and QUINT mark) is built in code by Arena 2 without the Mac. Persona masters are not yet scheduled. |
 | M5 | Platform `main` fast-forward | M1 passing, and the Gate 1 Mac merge | One fast-forward from the arena branch to `main` at the gate | Decision recorded in row 1.29: fast-forward once, at the Gate 1 merge |
 
 ## 3. Items not on the Mac, but related
