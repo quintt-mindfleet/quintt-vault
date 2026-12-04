@@ -40,7 +40,7 @@ tags: [academy, tech-pmo, handoff, platform, draft]
 | T02 repository baselines | Complete at read-only scope | User-reported | Both repos matched, remotes without embedded credentials, env files ignored. Push permission untested. |
 | T03 toolchain and lockfile | Complete at toolchain scope | User-reported | Frozen install from `pnpm-lock.yaml`. MPL-2.0 accepted for two build-time packages (see §5). |
 | T04 test isolation, guarded reset, fixtures | **Complete.** Commit `49a3057` on `main`. Arena 2 git-history review passed all §4 checks. | Mac runs user-reported; review done on a fresh clone. |
-| T05 identity and sessions | **Next.** Inventory of existing identity code and tests first, then scope. | — |
+| T05 identity and sessions | **In implementation (authorised 2026-12-03, Sprint 2 approved).** Scope: `academy-tech-pmo-t05-identity-scope-v0.1.md` v0.2. | Evidence pending. |
 
 ## 4. Open T04 check (first action for the new instance)
 

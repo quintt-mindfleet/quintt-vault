@@ -65,6 +65,8 @@ The local channel is an interface, `VerificationChannel.deliver(email, code)`. T
 - Unverified account with a forced session row gets `403` on programmes, home and a lesson route.
 - `state` is `pending` for an unverified account and `verified` after verification.
 
+**Also changed (correction, v0.2):** any integration file that obtains a verification code through the fixed `verifyCode` option or `simulate-verify` helper must read the code from the local channel instead. This applies to the shared verified-session helper and any file that calls it. Only the code source changes; assertions stay the same.
+
 **Unchanged:** every other assertion in the 18 integration files, and all Platform tests, stay as they are.
 
 ## 5. Verification
