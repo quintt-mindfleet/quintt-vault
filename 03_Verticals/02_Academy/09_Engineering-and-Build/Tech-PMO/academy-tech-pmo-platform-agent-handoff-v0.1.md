@@ -15,8 +15,13 @@ tags: [academy, tech-pmo, handoff, platform, draft]
 
 - **Repository:** Platform only. The Mac path is `/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/Quint-Academy/quint-academy-platform`. Remote: `quintt-ai/quint-academy-platform`, branch `main`.
 - **Infra repository:** separate agent instance. No infra task is active. Do not start infra work from this handoff.
-- **Working model (from 2026-12-03):** OpenCode on the Mac is no longer available. Code is implemented by the Arena 2 Platform instance through GitHub `quintt-ai/quint-academy-platform`, which is the source of truth. This Arena account (vault) plans, writes prompts and verifies evidence. It does not access the Mac or GitHub code directly.
-- **Database-backed checks:** the local Postgres exists only on the Founder's Mac. The Arena 2 instance runs non-database checks (typecheck, unit and frontend tests, builds) in its own environment. The Founder runs integration checks (`pnpm test:local`) on the Mac and reports the full output.
+- **Working model (Founder direction, 2026-12-03):**
+  - Development is still at the start. It is local-only in posture: no deploy, no AWS services, no real users or data. GitHub hosts the repositories, but the work is treated as local development.
+  - One branch, `main`, for both Platform (`quintt-ai/quint-academy-platform`) and Infra (`quintt-ai/quint-academy-infra`). No clones and no extra branches. Work in the existing workspace on `main`.
+  - `main` is the complete development baseline. Branch protection and branch-based development start only after Academy development is complete, by Founder decision.
+  - This Arena account (vault) plans, writes prompts and verifies evidence. It does not access the Mac or GitHub code directly.
+  - The Arena 2 instance implements. Its session may be bound to its own branch; if so, it must report that and wait for direction, not switch branches on its own.
+- **Database-backed checks (open, under discussion):** the canonical local Postgres is on the Founder's Mac and is not reachable from outside. Options under discussion: (a) the Founder runs `pnpm test:local` on the Mac and reports output; (b) the implementer runs a disposable Postgres 16 inside its own sandbox, for example the npm package `embedded-postgres`, with synthetic credentials only; (c) exposing the Mac database to a remote host is not recommended. Until decided, the Arena 2 instance runs non-database checks and reports which database checks are pending.
 
 ## 2. Repository state at handoff
 
@@ -71,7 +76,7 @@ Run only these read-only checks. Do not commit, push or change files until both 
 
 ## 7. Working method
 
-1. In a clone of `origin/main` (commit `49a3057` or later), run the open §4 checks read-only against git history and report full output. The `postgres-roles` ordering check needs the file contents, not the database.
+1. In the existing Platform workspace on `main` (commit `49a3057` or later; no clones, no new branches), run the open §4 checks read-only and report full output. The `postgres-roles` ordering check needs the file contents, not the database.
 2. If both pass, record T04 complete in the plan, dashboard and register (Arena will do this).
 3. Arena scopes T05 (direct registration, login, session, verification and recovery, with the local identity simulator). Wait for that scope before changing code.
 4. For each task: Arena writes a bounded prompt, the Arena 2 Platform instance implements it on GitHub and reports full output, and Arena verifies the evidence before the plan is updated. Database-backed checks run on the Mac, through the Founder, with full output reported back.
