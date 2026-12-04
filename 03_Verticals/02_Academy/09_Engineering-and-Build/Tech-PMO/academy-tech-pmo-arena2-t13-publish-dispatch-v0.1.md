@@ -1,7 +1,7 @@
 ---
 title: "Academy Tech PMO — Arena 2 dispatch: T13 publish and authorised read (v0.1)"
 type: vertical-kb
-status: dispatched
+status: reported
 version: v0.1
 date: 2026-12-04
 owner: Anand Ganesan (Founder & MD)
@@ -88,8 +88,28 @@ REPORT (required format)
 - The migration number follows 0016 and is additive.
 - No learner route exists for publish or read.
 
-## 4. Change record
+## 5. Arena 2 report: T13 finish (received 2026-12-04)
+
+Arena 2 reports `4c7f3ce` on `arena/4250bc0b-quint-academy-platform` (on top of `ad3ea68`), 8 files, +1,528/−24. Parts A, B and C are reported complete. Root suite 176/177; the one failure is the pre-existing `toolchain.test.ts` Node-version check. T13 suites 60/60. Frontend 46/46 (unchanged). Migration 0017 applied to `academy_test` only.
+
+Arena 1 review (not verified; the Platform repo is not readable from this session):
+
+| Item | Status |
+|---|---|
+| Part A: index committed (66 rows, 3 columns, no lesson text) | Accepted on report. Arena 2 narrowed the index from 72 to 66 rows. The Founder approved committing the index, not the narrowing; the six dropped rows are recorded in the manifest, so Arena 1 accepts the narrowing. |
+| Part B: owner-only, audited, idempotent publish; append-only events; dual-layer refusal | Accepted on report. |
+| Part C: read service, published-only, forced-row protected check, app-role matrix | Accepted on report. No HTTP route added. |
+| Migration 0003 chain | Risk: `tooling/local/migrate.sh` fails at 0002 on an evolved database. Arena 2 applied 0017 directly, as with 0016. Mac consolidation must use the clean reset path, not a re-run on the sandbox. |
+| Sandbox audit events (51) | Accepted. Sandbox-only state, never committed. |
+| Phase A branch | Still gates the merge to `main`. |
+
+Status: T13 is reported complete on the Platform side. Arena 1 verification waits for the Mac consolidation pass.
+
+## 6. What Arena 1 checks on return
+
+## 7. Change record
 
 | Revision | Change |
 |---|---|
 | v0.1 (2026-12-04) | Founder decided: owner command, audited; index committed. Prompt prepared for T13 publish and authorised read. |
+| v0.1b (2026-12-04) | Arena 2 T13 finish report recorded (`4c7f3ce`, unverified). Status: reported. |
