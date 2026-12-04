@@ -17,7 +17,7 @@ tags: [academy, tech-pmo, handoff, platform, draft]
 - **Infra repository:** separate agent instance. No infra task is active. Do not start infra work from this handoff.
 - **Working model (Founder direction, 2026-12-03):**
   - Development is still at the start. It is local-only in posture: no deploy, no AWS services, no real users or data. GitHub hosts the repositories, but the work is treated as local development.
-  - One branch, `main`, for both Platform (`quintt-ai/quint-academy-platform`) and Infra (`quintt-ai/quint-academy-infra`). No clones and no extra branches. Work in the existing workspace on `main`.
+  - No clones. Each repository has one long-running working branch per Arena 2 instance, kept open for the whole development: Platform (`quintt-ai/quint-academy-platform`) uses `arena/4250bc0b-quint-academy-platform`; Infra uses its own instance branch, likewise kept open. Work is pushed to that branch and merged into `main` as and when required. No other branches are created.
   - `main` is the complete development baseline. Branch protection and branch-based development start only after Academy development is complete, by Founder decision.
   - This Arena account (vault) plans, writes prompts and verifies evidence. It does not access the Mac or GitHub code directly.
   - The Arena 2 instance implements. Its session may be bound to its own branch; if so, it must report that and wait for direction, not switch branches on its own.
