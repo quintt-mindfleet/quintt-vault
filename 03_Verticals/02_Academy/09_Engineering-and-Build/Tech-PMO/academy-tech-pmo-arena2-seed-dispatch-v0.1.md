@@ -1,7 +1,7 @@
 ---
 title: "Academy Tech PMO — Arena 2 dispatch: content seed from Drive (v0.1)"
 type: vertical-kb
-status: dispatched
+status: reported
 version: v0.1
 date: 2026-12-04
 owner: Anand Ganesan (Founder & MD)
@@ -83,7 +83,25 @@ REPORT (required format)
 8. Any deviation from this prompt, stated plainly.
 ```
 
-## 3. What Arena 1 checks on return
+## 3. Arena 2 report (received 2026-12-04) and Arena 1 review
+
+Arena 2 reports `ad3ea68` on `arena/4250bc0b-quint-academy-platform` (`e13fc6a..ad3ea68`), 72 files (+7,605/−0): 66 Markdown lessons under `content-seed/from-drive/`, migration `0016_content_lesson_version.sql`, loader and selection logic under `tooling/content-seed/`, two new test suites (41 tests), and a one-line `tsconfig.json` change.
+
+Reported counts: selected 66 (50 seed, 16 seed-fqp-lesson); Drive checksums verified 66/66; mismatches 0; missing 0; loaded 66 (AG 24, FDE 42). All `vault_status = locked`. `published` is false for all 66 rows. The migration is applied to `academy_test` only.
+
+Arena 1 review:
+
+| Item | Status |
+|---|---|
+| Counts and decisions | Accepted on report. Arena 1 cannot read the Platform repo to verify. |
+| `published` column (default false) | Accepted. It matches "unpublished by default", and no path can set it true. |
+| `content-seed/drive-index.tsv` left uncommitted | Arena 1 amends the prompt: commit it. It holds Drive IDs and checksums only, no lesson text, and the loader cannot run from the repo without it. Founder to confirm. |
+| Postgres at `127.0.0.1:5433` | Arena 2 to confirm it is the sandbox database, not the Mac. Low risk, since the sandbox cannot reach the Mac loopback. |
+| Test suite | Root suite 157/158. The one failure is the pre-existing `toolchain.test.ts` Node 26 check, unchanged. |
+| Branch | Lives on the Phase A branch. Merge to `main` waits for the Phase A decision. |
+| T13 | Open. Publish, authorised read and object-access checks are not built. |
+
+## 4. What Arena 1 checks on return
 
 - Count is 66; checksums verified; mismatches listed.
 - No unpublished-flag violations; no excluded-decision loads.
@@ -91,8 +109,9 @@ REPORT (required format)
 - Node version and test counts reported.
 - Any new migration number follows the existing sequence.
 
-## 4. Change record
+## 5. Change record
 
 | Revision | Change |
 |---|---|
 | v0.1 (2026-12-04) | Dispatch prepared after Founder decisions. Manifest and instructions uploaded to the Drive content root. |
+| v0.1a (2026-12-04) | Arena 2 report recorded (`ad3ea68`, unverified). Review table added. Status: reported. |
