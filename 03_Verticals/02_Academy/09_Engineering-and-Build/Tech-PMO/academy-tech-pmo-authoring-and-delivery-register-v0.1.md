@@ -293,4 +293,12 @@ Complete full-scope design and package planning, resolve material dependencies, 
 
 | Revision | Change | Decision / status |
 |---|---|---|
+| T03 complete (user-reported, 2026-12-03) | Recorded the reviewed toolchain, lockfile install, licence review and verification results; MPL-2.0 exception for two build-time packages. | Execution evidence (user-reported); no product tests. |
+| T02 complete (user-reported, 2026-12-03) | Recorded the read-only repository baseline for Platform and Infra, including remote, env-ignore and tracked-template checks. | Execution evidence (user-reported); push permission untested. |
+| T01 complete (user-reported, 2026-12-03) | Recorded T01 completion at the approved local scope, with the stop/restart evidence and consistent provenance timestamps. | Execution evidence (user-reported); no product tests run. |
+| T01 verification (user-reported, 2026-12-03) | Recorded read-only verification of the reused local Postgres container, database and compose facts. | Verification evidence only; no product test or repeat-startup evidence added. |
+| Founder decision — reuse local DB (2026-12-03) | Recorded reuse of the dedicated local Postgres container and volume for Academy development, with non-destructive verification required first. | Founder decision; no execution evidence added. |
+| T01 preflight (user-reported, 2026-12-03) | Recorded the Mac preflight results and the existing running planned Postgres container and volume as an open decision; no setup or data inspection performed. | Preflight evidence only; no execution or test evidence added. |
+| Founder access decision (2026-12-03) | Recorded `main` for Platform commits, preflight with per-install confirmation, OpenCode on the Mac via the Founder, and read-only infra inspection for T02 preparation. | Founder decision; no execution evidence added. |
+| Founder plan decision (2026-12-03) | Recorded G0 for Sprint 1 only, T01–T60 numbering as governing, and four-epic completion target in the plan; 34 authoring counts unchanged. | Founder decision; T01 waits for the access/authority discussion. No execution evidence added. |
 | Epic-plan reconciliation | Linked the new proposed 60-task plan, identified the DT list as historical working input, and recorded the Founder-directed OpenCode/Arena 2 relay while preserving the 34 authoring-item counts and approvals. | Founder requested a complete plan and local setup first; the new sequence is draft for review and is not a development green flag. |
