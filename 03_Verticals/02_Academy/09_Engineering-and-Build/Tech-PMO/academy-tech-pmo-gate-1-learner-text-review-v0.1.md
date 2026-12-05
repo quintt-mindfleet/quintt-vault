@@ -365,3 +365,28 @@ Not in the stop list: the plain words "approve", "approves", "approved" (in ordi
 **Approval step (CTO rule R4).** Before any publish, each repaired paragraph for the rows above is shown in full to the Founder. No publish request is made before that.
 
 **Status.** Not release-ready. The Drive check is incomplete (16/117). No publish. No Mac step.
+
+## 21. Decisions on Arena 2's full pass (2026-12-05)
+
+**Accepted.** The Drive walk checked all 117 manifest MD5s; no failure. Arena 1 spot-checked two lessons directly in Drive (`ag-m01-l01-beyond-the-model-v1.0.md`, `ag-m02-l03-governance-across-the-lifecycle-v1.0.md`); both match the manifest. The extraction (117 bodies, repeat match) and the Node 26.14.0 counts (targeted 109, root 230, typecheck passed) are accepted as reported. Arena 2's WIP and rules commits (`08c143d`, `e32c2c6`) are reported, not verified on the remote.
+
+**Correction.** R10 matched 15 rows, not 16. The earlier figure was an Arena 1 counting error.
+
+**Four rendered stop-scan hits: teaching text, kept.**
+- `2c53c98d` line 140: "a policy describing an approval does not by itself prove that approval happened in practice." Governance teaching.
+- `5cf15163` line 18: heading "Continuous Delivery and Release Gates." Course title.
+- `5cf15163` line 27: "continuous delivery and release gates in the FDE pathway." Course content.
+- `d23e074c` line 34: "Mark the decision `not authorised / pending review`…" Scenario instruction.
+
+The stop list was too broad for these. It is narrowed (v0.4): sentence-initial "Approval …" forms and "operational release gate" stay; the generic "approval does not" and standalone "release gate" are removed.
+
+**Residual wording not caught by the list (new removals).**
+- **R5w (approved class R5, widened).** "Earlier draft references describe the prior review state." and "… record the prior review state." are internal review status. They are removed (approved class in §16, wording widened to the observed text).
+- **R13.** "Duration must be tested." / "Duration requires validation." are internal review status about duration. Removed, same class as R10.
+- **R14.** "Ordered steps are working content identities, not a final database or frontend schema." and "The step labels identify ordered authoring units, not an implemented schema." are builder notes. Removed. The approved limit "This is not a tutor script or an implemented coding environment." (M1) stays.
+
+**Count corrections to the repaired paragraphs.** Arena 2's repaired paragraphs for the 14 link-repair rows and the R10 rows still contain R5w, R13 and R14 sentences. They are not approved and must be re-issued after v0.4.
+
+**Pending: 36 orphaned "See." connectors (R15, not decided).** The 36 FDE bodies keep "See." in a historical-reference blockquote after the archive link is rendered. These are likely the same 36 files that carried the "Source and release notes" section removed under F-1. Arena 2 sends the raw text of each blockquote, one line per row. Arena 1 then decides the exact removal. Expected outcome: remove the whole provenance blockquote, not only the connector.
+
+**Status.** Not release-ready. Re-run after v0.4, then R15, then full repaired paragraphs for Founder approval. No publish. No Mac step.
