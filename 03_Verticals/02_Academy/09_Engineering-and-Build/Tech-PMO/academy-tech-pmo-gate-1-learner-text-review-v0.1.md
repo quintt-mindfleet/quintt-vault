@@ -724,3 +724,19 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Next.** Arena 2 corrects the audit string, runs tests, pushes on the Platform branch (fast-forward only), and reports. Then the Founder runs the read-only Mac dry run from the committed script. The Mac publish needs a separate Founder go after that.
 
 **Status.** No publish. No database write. No Mac run. Content set approved (§34).
+
+## 36. Audit-reason fix accepted; hash-type distinction recorded (Arena 2, 2026-12-05)
+
+**Commit.** Platform branch `arena/4250bc0b-quint-academy-platform`, `4fd0131`, fast-forward from `d6c7e99`. Change: the audit string in `mac-gate-1-republish.mjs` only. The wrapper `.sh` has no audit string and is unchanged.
+
+**Audit reason (accepted).** "Gate 1 learner-text revision; approval ref: Founder approval 2026-12-05, review §33 option A; new body hash per row. SHA-256: <actual candidate-body SHA-256>". The requested text is exact; the SHA-256 is appended per row, as "new body hash per row" requires.
+
+**Hash types (recorded).** The expected-body table file has a SHA-256 checksum (`5aceb4f0…5b80` for the changed set). Its per-row pre- and post-body columns are MD5. The per-row checks stay MD5, as built. The audit reason uses a freshly computed SHA-256 of each candidate body, not a relabelled MD5.
+
+**Checks reported.** Node 26.14.0: targeted 121 passed, root 242 passed, typecheck passed. Fake-client check: both audit calls carry the requested wording and the body SHA-256. Sandbox read-only check without the wrapper: 117 matched; zero pre-hash mismatches; 96 changed, 21 unchanged; stop hits, residuals, dangling connectors and name fragments 0.
+
+**Not done.** No Mac wrapper run. No publish, unpublish or database-row write.
+
+**Next (Arena 1).** Arena 2 confirms the exact Mac command and its no-write behaviour; then the Founder runs the read-only Mac dry run from the committed script `4fd0131`. The Mac publish needs a separate Founder go.
+
+**Status.** Content set approved (§34). Audit reason fixed (`4fd0131`). Dry run not yet run on Mac.
