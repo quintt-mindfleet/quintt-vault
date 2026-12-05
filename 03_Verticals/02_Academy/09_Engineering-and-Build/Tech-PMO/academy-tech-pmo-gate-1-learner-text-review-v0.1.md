@@ -853,3 +853,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Decision.** The owner check is not passed. The write is not authorised by this event. The Founder re-runs the check as one clean block, with the exit status printed afterwards, and sends the full output back. No write runs until a passing owner check is recorded and §43 is confirmed.
 
 **Status.** Owner check pending. Write not run. No database change. No publish.
+
+## 45. Owner check: silent failure, exit 1 (Founder run, 2026-12-05)
+
+**Received.** The clean §44 block printed no output and `exit=1`. No PASS or STOP line; the owner check did not run.
+
+**Likely cause (not confirmed).** A silent `test` step failed: most likely the commit-hash check (`HEAD` not equal to `1f8f815…`), or the branch check. The `git pull` would normally print a message, so it probably did not run either.
+
+**Decision.** No command change and no forced pull. Read-only diagnostics first: current branch, `HEAD`, the remote branch tip, the last three commits, and working-tree status. The owner check runs only after `HEAD` equals `1f8f815…` and the owner check is run cleanly.
+
+**Status.** Owner check not passed. Write not authorised. No database change. No publish.
