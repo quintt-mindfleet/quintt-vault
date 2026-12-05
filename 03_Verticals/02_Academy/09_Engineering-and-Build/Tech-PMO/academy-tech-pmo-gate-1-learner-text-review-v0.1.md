@@ -1295,3 +1295,20 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Item 6 (remote).** Fresh `ls-remote` after the test push: `a96bb35998a71e54210e0b607a711ce39118a07a`. It is not `46abce1`. Accepted only once shown as a fast-forward child of `46abce1` with `git show --stat`. Scope of that commit: the test file only (per Arena 2). Verify on the next report.
 
 **Status.** R-5 open (paid revocation now added to scope; T23). T13 open. T14 accepted on report with conditions (§72) and the test commit to verify. Suites pending the guard review. No publish to `academy_test`. No Mac.
+
+## 75. Guard draft reviewed; suites held until routed through the guard; smoke test allowed (Arena 1 CTO review, 2026-12-05)
+
+**Commit and remote (verified by Arena 2 report).** `a96bb35` is a direct child of `46abce1`; one file (`tests/integration/t14-direct-discovery.test.ts`, 19 insertions, 2 deletions). Fresh `ls-remote`: `a96bb35998a71e54210e0b607a711ce39118a07a`. Accepted; confirm again at Mac consolidation.
+
+**Guard draft (`tests/support/disposable-guard.ts`, uncommitted).** Review:
+- Sound in shape: private cluster with `listen_addresses=''`; Unix socket in a private directory; generated database name checked against a fixed pattern before interpolation; refusal of any non-owned target; drop with FORCE; stop attempted before removing the data directory; clean environment (no inherited libpq target).
+- Not sufficient to run any suite. The existing helpers, the local verification guard and some scripts are hard-coded to `academy_test` and TCP 5433. A suite that does not go through this guard would still touch `academy_test`. Arena 2 states this itself.
+- No application or test path imports the guard. Good, but also means the suites are unprotected until routed.
+
+**Decision.**
+1. **Suites held.** The T13 suite and the root suite do not run until every database connection in them goes through the guard. Required proof: a grep for `academy_test`, `5433`, `DATABASE_URL`, and every connection string in tests and tooling, with each hit either routed through the guard or confirmed unreachable from the suite.
+2. **Smoke test allowed now.** Commit the guard as a separate test-support file, and run only a smoke test: create a disposable database, run `SELECT current_database()`, drop it, and stop the cluster. Before and after, list database names (not row data). Report `academy_test` present and unchanged by name. No seed, no publish, no suite.
+3. **Stop conditions.** Any suite or helper that cannot be routed through the guard is a stop. Any guard failure to drop or stop the cluster is a stop; report the directory and process state. No retry on stop.
+4. **Next review.** After the smoke test and the routing grep, Arena 2 sends the full routing diff for review. Then, and only then, the T13 suite and the root suite may run on a disposable database.
+
+**Status.** Guard approved in principle; suites held; smoke test allowed. T13 open. R-5 open (§73–74). No publish to `academy_test`. No Mac.
