@@ -667,3 +667,31 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Publish request (to follow).** Once the inventory passes, Arena 1 prepares the publish request for the Founder. It will list: the 96 changed rows; the rewrites g1–g4 and the §27 table; the F-2 title renderings (34, plus `ae5a853f` and `be2b691b`); the R11 and removal inventory; the A6 sentence flagged as the Founder-approved rewrite; the case-identity restorations (as additions); and the dry-run result. The Founder's approval is needed before any Mac step. Nothing is published.
 
 **Status.** Nothing published. No database write. No Mac step.
+
+## 33. Inventory of bare links accepted; publish request for the final set (Arena 2 inventory, candidate `d6c7e99`, 2026-12-05)
+
+**Inventory result.** 436 bare-link occurrences across the 96 changed source files: 53 title-rendered (targets published); 383 omitted.
+- 320 of the 383 are front-matter metadata, excluded from both the published body and the candidate. Nothing in learner text changes for these.
+- 60 of the 320 are metadata links to published targets, marked STOP by the inventory rule. **Accepted: no action.** Front matter is not rendered as learner text, so F-2 (which governs learner text) does not apply. No metadata is inserted into learner paragraphs.
+- 63 omissions are in body text. All 63 targets are outside the 117 published rows. **Accepted** under F-2 ("if the target is not published, remove the link and any clause or line it leaves empty").
+
+**Arena 1 check against the manifest (v0.2, 117 load rows).** I checked the target slugs independently:
+- all 53 title-rendered targets are among the 117 load rows;
+- none of the 63 removed body targets is among the 117. Their manifest decisions are `hold-non-lesson-review`, `hold-lesson-internal-note`, `hold-draft`, `hold-embedded-internal`, `faculty-internal-hold`, `fqp-hold`, `review-needed` or `excluded-archive`; `ag-fqp-m04-l01-v0.1-superseded-2026-11-23` is not in the manifest.
+
+**Result.** The bare-link rule is satisfied for the final set. No row changes from this inventory. The tables stay at `d6c7e99` (changed 96, unchanged 21).
+
+**Publish request (for the Founder).** The final set is 96 learner lessons (unpublish, replace, republish with the audit reason; version tags unchanged). Learner-visible changes, by type:
+1. **Internal status and approval wording removed** (option A): "Content approval …", "approved as authored", "Founder-approved", "learner-release approval", draft and pending-status sentences; the "Source and release notes" and "Source and review notes" sections (F-1), and the R15 pointer blockquotes.
+2. **Internal architecture references removed**: "locked authorisation architecture or rules" (`79431bdc`, `7513a2f2`, `c334bf47`); pending-status sentences in `99069147` and `7513a2f2`.
+3. **Companion lines fixed (F-2)**: 36 lessons now name their companion lesson by its title (34 rows, plus `ae5a853f` and `be2b691b`); 63 removed clauses point to lessons held outside the published set.
+4. **Wording rewrites (§27 table, g1–g4)**: e.g. "This is not a tutor script, a provided coding agent or an implemented practice environment." and "This is a fictional teaching case, …".
+5. **Founder sentence rewrite (A6, index 147)** in `52bccaea`: "A reviewable record of at least one relevant actual application run or test, not a live demonstration, was selected." The attribution to the Founder is removed. The wording reads without a named subject; the Founder is asked to confirm it.
+6. **Case-identity lines restored (review §12, indices 3, 5, 7)** in `b6286940`, `4f482ca2`, `2dd256cc`: the case identity, context and suggested use are learner content; the status segment is removed. These lines are **new to learners** (the published text lacks them).
+7. Invisible spacing changes only (trailing spaces); no learner-visible effect.
+
+**Open for the Founder.** Item 6 is the only choice that changes what learners read. Options: publish with the case-identity lines (recommended, per §12); or hold those three lessons at published text with the other changes applied.
+
+**Next steps after approval.** Arena 2 prepares the Mac dry-run command with the approval reference; the dry run is read-only. The republish on Mac needs a separate Founder go after the dry run.
+
+**Status.** Nothing published. No database write. No Mac step.
