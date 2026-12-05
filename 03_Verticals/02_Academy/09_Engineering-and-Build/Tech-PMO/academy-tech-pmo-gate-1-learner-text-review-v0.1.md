@@ -405,3 +405,29 @@ It is an internal provenance pointer to a Git snapshot and an index file. Learne
 **Repaired paragraphs.** Arena 2's full paragraphs for the 14 link-repair rows, the 15 R10 rows and the rows changed by R5w, R13 and R14 are accepted as the text for the Founder's approval pack, subject to the R15 removal. Nothing is published.
 
 **Status.** Not release-ready until R15 is applied and the rerun passes: pending-link wording 117/117; residuals 0; stop hits 0; dangling 0; name fragments 0; tests passed. Then the final changed-row list (IDs) and the approval pack. No publish. No Mac step.
+
+## 23. Gate result for the learner-text revision; approval pack (Arena 2, sandbox commit `8a52b31`, 2026-12-05)
+
+**Gate checks (all pass).** R15 applied to 36 rows, all matched exactly. Pending-link wording 117/117. Residuals 0 in all 117 rows. Stop-scan hits 0 on rendered text. Dangling labels 0. Name fragments 0. The eight zero-flag rows (cf8235ee, cefa5cbf, 12ecff89, 453393db, 96dd29ab, 7513a2f2, ba04f21c, d1f49624) were re-checked in the same run: residual 0 and no stop hits. Whole-body comparison against `6b66d19`: no change beyond the R15 line and adjacent blank lines. Node 26.14.0: targeted 112, root 233, typecheck and `git diff --check` passed.
+
+**Test change (noted).** Arena 2 updated one outdated test expectation: it still required pending wording to block all 117 rows. The injected-pending-wording failure test is kept. The expectation now matches the clean state.
+
+**Changed rows.** 96, listed in `academy-tech-pmo-gate-1-changed-rows-v0.1.txt`. Every row touched by R15 is in the 96. Unchanged rows: 21.
+
+**Approval pack, by rule class (sentences changed / rows).**
+- Internal-status sentences removed: R1 3/3; R2 3/3; R3 10/10; R4 6/6; R5 5/5; R5w 36/36; R6 30/30; R7 6/6; R8 30/30; R13 6/6; R14 6/6.
+- Provenance and internal pointers removed: R9 6/6; R11 2/2; R15 108/36 (three sentences in each of 36 blockquotes).
+- Wiki-link and dangling connectors removed: R10 15/15 (internal workload sentences).
+- Status word removed: X1 6/6 (the word "approved" in the F1 application sentence).
+- Approval clauses deleted from otherwise kept sentences: K3 15/15; K10 1/1.
+- Limits kept with approval clauses removed (wording deleted, nothing added): K1 6/6; K2 30/30; K4 15/15; K5 9/9; K7 3/3; K8 8/8; K9 6/6; M1 1/1; M2 5/5.
+- Labels: L1 0/0.
+
+**Founder-facing decisions in this pack.**
+1. Approve publishing the 96 changed rows as a new published version (option A rule applied).
+2. Approve the content classes above, including removal of internal pointers and workload wording.
+3. Open question carried from T13b-r1: `ag-fqp-m04-l02` lost one teaching sentence with its internal reference. The Founder may reinstate it. Options: (a) keep as now; (b) reinstate the sentence with the internal reference removed; (c) reinstate in full, which needs a fresh review. Arena 1 recommends (a) until the content owner has seen the sentence.
+
+**Mac step.** Republishing the 96 rows is a new publish. Per the standing rule, a Mac run needs a separate Founder go after a dry-run plan. The republish script is not yet drafted. Arena 2 drafts it and a dry-run plan in the sandbox without running it on the Mac (plan row 2.10).
+
+**Status.** Gate checks pass. Publish awaits the Founder's content approval and the separate Mac go. Nothing is published. No Mac step has run.
