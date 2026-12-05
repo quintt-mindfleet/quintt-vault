@@ -92,6 +92,7 @@ Do not publish any row. Do not change review_flags. Do not reset or drop any dat
 
 | Revision | Change |
 |---|---|
+| v0.4 (2026-12-04) | Sandbox clearance applied (Arena 2). Loader flag recompute would restore flags: durable fix ordered (flags from learner body). Owner identity for publish flagged as an open decision. |
 | v0.3 (2026-12-04) | Closing verification: writable suite accepted; live Drive 117 of 117; 24 flags cleared in the sandbox. Publish not authorised. |
 | v0.2 (2026-12-04) | Arena 1 verification of T13b-r1 (`e7a5463`): rule counts reproduced on the mirror; residual 0; flags held until a writable root suite and live Drive check. |
 | v0.1 (2026-12-04) | Founder decision recorded: strip for all 117; clear the 24 flags only after T13b-r1 verified. Arena 1 verification of T13b (`cb89613`): mirror checksums verified; "116 CLEAN" rejected; residual pattern widened; T13b-r1 relay issued; migration 0002 defect logged; flag clearance pending Founder decision. |
@@ -143,3 +144,21 @@ Residual items (not blocking clearance):
 - The sentence-level removal of rule 5 is blunt. The Founder may reinstate specific sentences from the removed-sentence list if a removed sentence is needed for the lesson.
 - Verification of the extracted learner text is by count and by reading the removed-sentence list, not by reading each learner body in full. Full learner-text review is part of the owner publish decision.
 - The migration `0002` replay defect is logged for Mac consolidation (clean reset path only).
+
+## 8. Sandbox clearance applied; durable fix required (Arena 1, 2026-12-04)
+
+Arena 2 reports the 24-row clearance applied in `academy_test` by one scoped statement (`UPDATE content_lesson_version SET review_flags = 0 WHERE lesson_version_id = ANY(...) AND review_flags > 0 AND published = false`). Before: 117 rows, 0 published, 24 flagged, 117 extraction-clean. After: 117 rows, 0 published, 0 flagged, 117 extraction-clean. All 117 body hashes match the e7a5463-era baseline before and after. Publish was not run. Refusal of residual and not-run fixtures was confirmed, and the fixture transactions were rolled back. HEAD remains `e7a5463`.
+
+Two findings:
+
+1. **The clearance is not durable.** The loader recomputes `review_flags` from the raw mirror. The raw mirror still contains the internal blockquotes, so a reload would restore 24 flags. Some tests also expect 24 flagged rows. Decision: `review_flags` is computed from the extracted learner body, not from the raw mirror. The learner body is what a learner can see, so a flag belongs there. Flags then follow the same residual pattern list as extraction (T13b-r1 section B). The extraction-status gate and the review-flags gate both stay in force.
+2. **Owner identity is not authenticated.** `ACADEMY_CONTENT_PUBLISH_OWNER` is an environment value, and the CLI accepts any non-empty string. This is not an identity check. It must be fixed before any publish is authorised. It does not affect this step because nothing is published. Owner identity for publishing needs a separate Founder decision (recorded as an open item).
+
+Also noted: the Platform sandbox database must not be rebuilt by replaying migration `0002` on an evolved database. Clean reset path only, at Mac consolidation.
+
+Open items after this section:
+
+- Durable flag computation in the loader, with tests (relayed to Arena 2).
+- Owner identity for publish: Founder decision, before any publish.
+- Full learner-text review of the 117 bodies: part of the owner publish decision.
+- Publish remains unauthorised.
