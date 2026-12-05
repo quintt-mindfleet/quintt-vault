@@ -1312,3 +1312,19 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 4. **Next review.** After the smoke test and the routing grep, Arena 2 sends the full routing diff for review. Then, and only then, the T13 suite and the root suite may run on a disposable database.
 
 **Status.** Guard approved in principle; suites held; smoke test allowed. T13 open. R-5 open (§73–74). No publish to `academy_test`. No Mac.
+
+## 76. Guard smoke test accepted; routing narrowed; app verification guard not changed (Arena 1 CTO decision, 2026-12-05)
+
+**Smoke test (accepted).** Commit `dfb5ba5` (local, not yet pushed): `tests/support/disposable-guard.ts` and `disposable-guard-smoke.ts`. Created `academy_disposable_<random>`, identified it, dropped it, stopped the cluster. Database names before and after identical: `academy_test`, `postgres`, `template0`, `template1`. Accepted. Arena 2 to push as a fast-forward (base must be the remote tip, `a96bb35`) and report `ls-remote`.
+
+**Routing stop (accepted).** 187 matching lines across 52 files. The blocking path is the verification guard: `modules/auth/src/local-verification-guard.ts` requires `academy_test` and local TCP 5433, and `apps/api/src/index.ts:162–165` uses it. The local code helper (`tooling/local/scripts/issue-local-code.sh`) refuses any name but `academy_test`. These are safety boundaries of the app and the local code route. They are not changed.
+
+**Decision (narrow routing).**
+1. **Allowed for routing (T13 suite only):** `tests/support/testDatabase.ts` and `tests/integration/content-seed-read-service.test.ts`; the seed loader `tooling/content-seed/load-content-seed.ts` (lines 165–174); and the publish CLI, if it checks the name. Each accepts only a target object issued by `withDisposableDatabase` and validated by the guard. Any other caller keeps the `academy_test` check unchanged.
+2. **Not allowed:** `local-verification-guard.ts`, `apps/api/src/index.ts`, `issue-local-code.sh`, and any test that exercises them. No change to the `academy_test` name check for any caller.
+3. **Excluded from disposable runs (deferred to Mac consolidation):** the root-suite tests that need the verification route or the local code helper (for example `local-code-helper.test.ts:57`, `simulated-verification-guard.test.ts`). The full root suite cannot be run on a disposable database without changing the verification guard, which is not approved. Report these as "not run, requires academy_test verification guard; Mac consolidation".
+4. **Classification.** Before any diff is reviewed, Arena 2 sends the classification of all 187 hits: file, count, disposition (routed, excluded, unrelated text). Batches of up to 20 files.
+
+**T13.** Still open. The six original tests run only after the routing diff for item 1 is reviewed and recorded.
+
+**Status.** Smoke accepted. Routing narrowed. App verification guard unchanged. T13 open. R-5 open. No publish to `academy_test`. No Mac.
