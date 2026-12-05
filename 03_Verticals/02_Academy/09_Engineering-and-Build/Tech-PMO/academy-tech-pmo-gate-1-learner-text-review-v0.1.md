@@ -984,3 +984,21 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Not yet authorised.** The write command pinned to `8d4a85b8…` has not been received. Arena 1 has requested it, with the list of write-path changes since `1f8f815`. The Founder does not run any write until Arena 1 has reviewed that command. The Founder's go (§39) applies to the reviewed command only.
 
 **Status.** Owner check passed (§54). Dry run passed at this commit (§55). Write not run. No database change. No publish.
+
+## 56. Write command and verifier reviewed at `8d4a85b8` (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text, no run).** Write command pinned to `8d4a85b8…` with `--reviewed-plan-hash 2796bc88…c3` and the §33 approval reference; explicit AWS unset list plus a check that stops if any `AWS_` name remains; Node 26.14.0 test; HEAD pin. Read-only verifier command pinned to the same commit, with expected `PASS verification changed=96 unchanged=21 version-tags-unchanged=117 published=117 publish-events=192 publish-attempts=192 audit-rows=384`. Fixture tests at `8d4a85b8`: 34 passed across the three files; typecheck passed; no live PostgreSQL run.
+
+**Changes since `1f8f815` (reviewed).**
+- `mac-gate-1-republish-checks.mjs`: the expected owner ID corrected (`46100ee5…`) for preflight and the locked recheck; owner-list and owner-reporting helpers added. This touches the write path only through the owner ID, which passed at this commit (§54). Verifier and audit logic unchanged.
+- `mac-gate-1-republish.mjs`: owner-list dispatch and database-derived owner-check output. Apply step and transaction unchanged.
+- Test files: fixtures only.
+Arena 1 accepts this. Condition: Arena 2 confirms the write path does not call the owner-list helper (read-only listing must not run inside the write).
+
+**Stop rules (accepted).** Fingerprint mismatch: `STOP reviewed-plan-mismatch` before any identity write. Verifier runs automatically after the write attempt, including a failed one. Do not retry on STOP or on a missing verifier PASS.
+
+**Residual risk (accepted, §43).** Write SQL and verifier not run against live PostgreSQL. A failure before commit rolls back the content work and its audit inserts; identity-session writes sit outside the transaction.
+
+**Decision.** The command and verifier are approved for the Founder's run, subject to the condition above. The Founder's go (§39) applies to this reviewed command. Founder confirms in the next message before the run.
+
+**Status.** Write not run. No database change. No publish.
