@@ -1063,3 +1063,22 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Mac check (after a–c pass).** Arena 2 supplies a committed, read-only scan script for `academy_test` on the Mac. It reads the published bodies and applies the same narrowed rules, prints counts and row IDs, and writes nothing. The Founder runs it. This is the direct check of the Mac state.
 
 **Status.** Gate 1 open. The sandbox stop is recorded as not a finding on the Mac. Learner text on the Mac is not yet cleared: the candidate scan and the Mac scan are pending. No database change. No publish.
+
+## 61. Candidate checks pass at `8d4a85b8`; read-only Mac body scan committed (Arena 1 review, 2026-12-05)
+
+**Candidate checks (Arena 2, generated from committed sources and extraction code; not the sandbox database).**
+- Changed rows: 96/96 candidate-body MD5s match the expected table (table SHA-256 `5aceb4f0…5b80`).
+- Unchanged rows: 21/21 match the unchanged table's pre-hashes.
+- Narrowed operational stop scan: 0 hits in the 96 changed and 0 in the 21 unchanged rows. Standalone `release gate` and `reusable (Context )?Pack` excluded; `operational release gate` kept (§§18, 21, 29). Accepted.
+- Dangling connectors: 0, after excluding three "able to:" introductions that lead into lists. Accepted only with the condition below.
+- Bare `[[` links: 0. Name fragments: 0 (heuristic, not a proof against every fragment).
+- Case-identity lines in `b6286940`, `4f482ca2`, `2dd256cc`: present; 12 asterisks on the line, 76 in the body.
+- Sandbox `academy_test`: pre-revision, not the Mac (§60).
+
+**Condition.** The three excluded "able to:" lines are shown in full, with the row ID and line, in the Mac scan's output or a committed note. The exclusion is a rule in the scan, named and fixed, not a per-row choice. Arena 1 reviews it before the dangling count is recorded as clean.
+
+**Read-only Mac scan.** Committed at `7ea67fff`, Arena 2 report; fixture tests 30 passed; typecheck passed. Read-only transaction; no publish; no database write. Expected final line: `PASS body-scan published=117 changed=96 unchanged=21 stops=0 dangling=0 wiki-links=0 name-fragments=0 case-identities=3 body-mismatches=0`.
+
+**Decision.** The Founder runs the read-only Mac scan at `7ea67fff…`. Its output is the Mac-state check. Gate 1 learner text is cleared on the Mac only if that output matches the expected final line, with the exclusion condition met.
+
+**Status.** Mac scan pending. Gate 1 open. No database change. No publish.
