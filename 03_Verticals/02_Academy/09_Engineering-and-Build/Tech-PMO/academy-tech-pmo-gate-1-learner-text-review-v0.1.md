@@ -695,3 +695,18 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Next steps after approval.** Arena 2 prepares the Mac dry-run command with the approval reference; the dry run is read-only. The republish on Mac needs a separate Founder go after the dry run.
 
 **Status.** Nothing published. No database write. No Mac step.
+
+## 34. Founder decision on the publish request (2026-12-05)
+
+**Decision: option A.** The Founder approved the republish of the final set of 96 lessons as listed in §33, including the case-identity lines restored in `b6286940`, `4f482ca2` and `2dd256cc`. Approval reference: Founder approval 2026-12-05, review §33 option A.
+
+**Scope of approval.** Approves the content change set only. It does not approve the Mac run. The Mac republish needs a separate Founder go after the read-only dry run.
+
+**Pre-conditions before the dry run (set by Arena 1).**
+1. Arena 2 confirms that the four single-asterisk rows (`d1f49624`, `acc13fbf`, `e5e2c038`, `0d2bdf42`) are intended italics. If not, they are corrected before the dry run.
+2. Arena 2 regenerates the expected-body table (`gate-1-republish-expected.tsv`) for the final set of 96 and reports its SHA-256. The table must match `d6c7e99`.
+3. The read-only dry run uses the committed republish script in dry-run mode, run as `bash <path>` with Node 26.14.0 pinned. No database write.
+
+**Audit reason for the Mac run (once the go is given).** "Gate 1 learner-text revision; approval ref: Founder approval 2026-12-05, review §33 option A; new body hash per row." Version tags unchanged.
+
+**Status.** Approved for the content set. Nothing published. No database write. Mac run not yet authorised.
