@@ -194,3 +194,17 @@ Residuals (59 hits in 55 rows) and decisions:
 Arena 2 must not add new wording beyond R4 without listing it for approval.
 
 Gate: no publish. The residual gate must show zero residuals, and this preview must be re-run after R1 to R4 are applied. The Founder publish request follows that.
+
+## 14. R1–R3 result and corrections (Arena 2 report on `5245362`, 2026-12-05)
+
+Result: R1 48 edits (48 paragraphs, 44 rows); R2 188 edits (98 paragraphs, 93 rows; 144 newly removed, 44 already removed); R3 1 edit (1 row). Residual flags zero in all 117 rows. No name fragments. All 117 bodies match extraction from verified bytes (rolled back; published rows unchanged). Targeted 107 passed; root 228 passed; typecheck passed. Commit `5245362`.
+
+Corrections by Arena 1:
+
+- **R3 withdrawn.** The one `Status:` hit (row `e8a422df…`) is a TypeScript teaching example: `type CaseRecord = { case_id: string; status: "open" | "closed" };`. It is teaching content, not an internal label. Removing the field breaks the example, and the next paragraph still describes the removed union. Option A keeps teaching content. Restore the original example. Gate rule change: the residual pattern for status is the bold internal label `**Status:**` only, not the word "Status:" in code or prose.
+- **Changed-row count 101 → 96 is unexplained.** Arena 2 must explain why five rows that were changed in the previous preview are no longer changed (which edits were reverted, and why). Until explained, no row list is accepted.
+- **R2 scope is not yet verified.** 144 sentences are newly removed. Arena 1 must see them to confirm that no teaching content was removed. Arena 2 to provide the list (see relay).
+- **R4 still pending.** The nine connector repairs must be shown in full before/after for approval. They are approved only with the publish request.
+- **Release preflight block.** Arena 2 says release preflight remains blocked independently of the residual gate, without naming the reason. The reason must be stated.
+
+Status: not release-ready. No publish. Founder publish request to follow only after R2 and R4 are verified and the count is explained.
