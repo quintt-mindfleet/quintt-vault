@@ -883,3 +883,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Decision.** The owner-check block fetches again, pulls fast-forward, and tests `HEAD` against `1f8f815…` before any check runs. If the remote URL is not `quintt-ai/quint-academy-platform`, or the tip is not `1f8f815`, the check stops.
 
 **Status.** Owner check not yet run. Write not authorised. No database change. No publish.
+
+## 48. Silent exit 1 again; probable cause in the first command (Founder run, 2026-12-05)
+
+**Received.** The §47 block printed no output, not even `git remote -v`, and returned `exit=1`.
+
+**Probable cause (not confirmed).** The first command, `unset -m 'AWS_*'`, returns a nonzero status when no `AWS_` variables are set. Under `&&` the chain then stops before any output. The earlier successful dry run had `AWS_` variables set in that session; the current shell may not.
+
+**Fix.** Replace that step with an explicit `unset` of the known AWS variable names, which returns 0 when a name is unset. Print progress at each step. List only the names of any remaining `AWS_` variables, never their values. The owner-check wrapper's own guard still refuses if any `AWS_` variable remains. The hash test stays before the owner check.
+
+**Status.** Owner check not run. Write not authorised. No database change. No publish.
