@@ -797,3 +797,18 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Not changed.** The 96-row set, the content, the version tags and the approval reference. The Founder's go (§39) still stands, but it applies only to a command that meets items 1–3. The fingerprint guard and single-transaction design are accepted.
 
 **Status.** Not run. No write, publish, unpublish or database-row change. Arena 2 to revise the command and add the verifier; Arena 1 reviews before the Founder runs anything.
+
+## 41. Owner ID and revision conditions (Arena 1 decision, 2026-12-05)
+
+**Owner ID.** Arena 2 could not confirm in its sandbox that `c7fee5f7-0682-4e31-b941-4322758ac760` is the owner-assignment ID. That check was on the sandbox database, which is not the Mac. The vault records `c7fee5f7…` as the Mac owner-bootstrap output from the 405cf79 run (`anand.ganesan@quintt.co.in`, action `grant`; rows 1.73–1.75). Decision: accept it as the Mac owner-assignment ID. If Arena 2 needs an independent check, the revision includes a read-only query the Founder runs on the Mac. No session or owner is substituted.
+
+**Conditions for the revised write path.**
+1. **Fingerprint before identity writes.** The write path recomputes the plan fingerprint and compares it with `2796bc88…c3` before the in-run owner session route writes any identity, code or session state. A mismatch stops with `STOP reviewed-plan-mismatch`, with no identity write.
+2. **Recheck under the content transaction's locks.** The fingerprint is rechecked inside the serializable content transaction, before its commit. Any mismatch rolls back.
+3. **Session route must not create owner records.** The approved helper may issue a session for the existing owner only. It must not create a new owner assignment, a second account, or enrolments. If it would, STOP.
+4. **Post-commit verifier (read-only).** Implemented and tested before the command is sent. It fails closed: an in-flight or uncertain commit, a missing row, or any count mismatch exits nonzero with a STOP line, and the Founder is told not to rerun until the state is verified.
+5. **Testing.** Verifier and fingerprint guard tested on fixtures in the sandbox, not on real seed rows. No write to any real `academy_test` row in the sandbox.
+
+**Not changed.** The 96-row set, content, version tags, approval reference, and the Founder's go (§39), which still applies only to a command meeting these conditions.
+
+**Status.** Revision in progress with Arena 2. Nothing run. No database change.
