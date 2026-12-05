@@ -740,3 +740,19 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Next (Arena 1).** Arena 2 confirms the exact Mac command and its no-write behaviour; then the Founder runs the read-only Mac dry run from the committed script `4fd0131`. The Mac publish needs a separate Founder go.
 
 **Status.** Content set approved (§34). Audit reason fixed (`4fd0131`). Dry run not yet run on Mac.
+
+## 37. Mac read-only dry run: command and expected result (Arena 2 reply, 2026-12-05)
+
+**Status of this section.** Arena 2's claims about the Mac command, the no-write proof and the expected output are recorded as reported. Arena 1 cannot read the Mac or the Platform repository, so these are not verified by Arena 1. The Founder's run output is the check.
+
+**Command (zsh, repository root, Founder runs from mobile).** Fetch and fast-forward the Platform branch to at least `4fd0131`; unset `AWS_*`; set the pinned Node 26.14.0 path; confirm the Node version; run `bash tooling/local/scripts/mac-gate-1-republish.sh --dry-run --approval-ref 'Founder approval 2026-12-05, review §33 option A'`. Each step must succeed before the next. Stop on any failure; do not force.
+
+**No-write proof (reported).** The dry run opens a READ ONLY transaction. The plan read uses SELECTs without row locks. It prints the plan, then rolls back and returns before the apply step and its commit. The unpublish, body update and publish calls exist only in the apply step, which the dry run never reaches. The audit function is reached only through the publish call. The wrapper's Docker checks are SELECTs.
+
+**Expected output (reported).** 96 PLAN lines, then `PASS dry-run rows=117 changed=96 unchanged=21 pre-hash-mismatches=0 planned-unpublish=96 planned-replace=96 planned-verify=96 planned-publish=96 fingerprint=<64-character SHA-256>`. The PASS line does not show name fragments or every dangling-connector pattern. Those were checked separately in the sandbox (zero). A STOP line, a nonzero exit or a missing PASS summary is a failure.
+
+**Container checks (reported).** The wrapper checks that `quint-academy-postgres` is running, port 5433, project `quint-academy-local`, service `postgres`, volume `quint-academy-pg-data`, database `academy_test`, and logging settings `none,-1,0`. Any failing check stops the run. Do not weaken or bypass a check.
+
+**Next.** The Founder runs the dry run and reports the final summary line and the fingerprint. Arena 1 records both in §38. The Mac publish needs a separate Founder go; this dry run does not authorise it.
+
+**Status.** No Mac run yet. No publish. No database write. Content set approved (§34). Audit reason fixed (`4fd0131`).
