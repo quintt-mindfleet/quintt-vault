@@ -949,3 +949,15 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Pin.** The owner check and the write command pin HEAD to the new commit after that change. The write command is re-reviewed before any run.
 
 **Status.** Owner check not yet run at the new commit. Write not authorised. No database change. No publish.
+
+## 53. PASS line uses database ID; owner check pinned to `8d4a85b8` (Arena 1 review, 2026-12-05)
+
+**Received.** Arena 2 commit `8d4a85b8db0281218d3667b208ec77850aa4e881` (fast-forward from `7e63531`; reported, remote check reported by Arena 2). The owner-check PASS line prints the ID the database returned, after all checks and cleanup pass. Fixture tests: 34 passed; typecheck passed. Tests cover: the formatter uses its supplied row ID; a different database ID stops without PASS; PASS follows the remaining checks and cleanup.
+
+**Review.** Accepted, against the §52 condition. Not verified on the Mac; the owner-check run is the check.
+
+**Pins.** The owner check and the write command pin HEAD to `8d4a85b8…`. The write command is re-reviewed at that HEAD before any Founder run; the Founder's go (§39) applies to that reviewed command only.
+
+**Next.** The Founder runs the owner check at `8d4a85b8…`. A `PASS` line must show `46100ee5…` from the database, with the other checks passing. Any STOP ends the sequence; no write.
+
+**Status.** Owner check not yet run at this commit. Write not authorised. No database change. No publish.
