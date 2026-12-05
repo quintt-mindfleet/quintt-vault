@@ -92,6 +92,7 @@ Do not publish any row. Do not change review_flags. Do not reset or drop any dat
 
 | Revision | Change |
 |---|---|
+| v0.3 (2026-12-04) | Closing verification: writable suite accepted; live Drive 117 of 117; 24 flags cleared in the sandbox. Publish not authorised. |
 | v0.2 (2026-12-04) | Arena 1 verification of T13b-r1 (`e7a5463`): rule counts reproduced on the mirror; residual 0; flags held until a writable root suite and live Drive check. |
 | v0.1 (2026-12-04) | Founder decision recorded: strip for all 117; clear the 24 flags only after T13b-r1 verified. Arena 1 verification of T13b (`cb89613`): mirror checksums verified; "116 CLEAN" rejected; residual pattern widened; T13b-r1 relay issued; migration 0002 defect logged; flag clearance pending Founder decision. |
 
@@ -121,3 +122,24 @@ Not yet verified (flags stay blocked until both are done):
 Once both are complete and reported, Arena 1 clears the 24 flags and records the result as a new plan row. Publishing remains a separate owner decision.
 
 Sentence-level note for the Founder: the rule 5 sentence removal is blunt, and it removes some teaching sentences as well as internal references (two cases above). The Founder may reinstate specific sentences, from the list in `extraction-review.json`, if a removed sentence is needed for the lesson.
+
+## 7. Closing verification and flag clearance (Arena 1, 2026-12-04)
+
+Conditions set in section 6 for clearing the 24 flags, and their status:
+
+| Condition | Result |
+|---|---|
+| Writable root suite on `academy_test` (Arena 2 report, HEAD `e7a5463`) | 192 passed, 1 failed. The one failure is the existing Node-26 check (sandbox Node v22.22.3). Accepted. |
+| Seed state before and after the suite | 117 rows before and after; 0 published; 24 flagged; extraction clean 117 of 117; body hashes and flags matched; no reload needed. Accepted. |
+| Post-suite verification to mirror | 117 of 117 rows matched to the mirror; flags and extraction matched. Accepted. |
+| Live Drive check, 117 files (Arena 1, `search_files` by name, `md5Checksum`) | 117 of 117 found once each; MD5 matches manifest v0.2 for all 117; none missing; none extra. Accepted. |
+| Rule counts reproduced on the mirror (Arena 1 approximation) | Rule 5: 86 sentences, 45 with "Founder", 44 rows (match). Rule 6: 7 links (match). Rule 4: 100 vs 106 (paragraph-split tolerance). Residual 0 on the approximation. Accepted. |
+| Sentence review of the 45 "Founder" sentences | Internal authorship and governance statements. Two teaching-relevant cases accepted (section 6). Accepted. |
+
+Decision: the 24 flagged rows (AG 16, FDE FQP 8) have `review_flags` cleared to 0 in the local sandbox. Clearance is a data change in the sandbox only; it is recorded here and in plan row 1.58. The manifest v0.2 `review_flags` column still shows the pre-clearance state; this section is the record of clearance. Publishing is not authorised by this decision. Owner publish remains a separate decision, and no row is published by this work.
+
+Residual items (not blocking clearance):
+
+- The sentence-level removal of rule 5 is blunt. The Founder may reinstate specific sentences from the removed-sentence list if a removed sentence is needed for the lesson.
+- Verification of the extracted learner text is by count and by reading the removed-sentence list, not by reading each learner body in full. Full learner-text review is part of the owner publish decision.
+- The migration `0002` replay defect is logged for Mac consolidation (clean reset path only).
