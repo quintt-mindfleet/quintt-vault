@@ -274,3 +274,24 @@ Arena 2 reported that §15-B was not available to it. The rules below are theref
 
 **Status**
 Not release-ready until: the rules above are applied; no uncovered sentence remains; residual flags are zero in all 117 rows; dangling labels are zero; name fragments are zero; all 117 bodies match extraction from verified bytes.
+
+## 17. Decisions on the uncovered sentences (Arena 2 STOP report on `560781456`, 2026-12-05)
+
+Arena 2's stop rule fired on 57 occurrences in 51 rows. Nothing was changed. Each uncovered group is decided below (Arena 1). Option A applies: learner-facing limits are kept, internal approval and release statements are removed. The conjunction "or" may be repositioned; no other words are added.
+
+| Rule | Exact source sentence (Arena 2 text) | Decision | Output (deletion only, except "or") | Rows (Arena 2 count) |
+|---|---|---|---|---|
+| K7 | "Use is limited to suitable formative activities after checking fit; learner release remains separate." | Rewrite: keep the limit | "Use is limited to suitable formative activities after checking fit." | 3 |
+| K8 | "This lesson does not authorise real learner access or certify anyone." | Rewrite: keep the certification limit | "This lesson does not certify anyone." | 8 |
+| M2 | "Prepared audio, the coding environment, external agents and learner release are not authorised or assumed." (4 rows other than e8a422df) | Apply the same approved rewrite as e8a422df, for consistency | "Prepared audio, the coding environment, external agents are not assumed." | 4 |
+| R7 | "Content approval is not learner release or operational approval." | Remove (internal approval) | (sentence removed) | 6 |
+| R8 | "Content approval does not authorise learner release or operational use." | Remove (internal approval) | (sentence removed) | 30 |
+| K9 | "This is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated." | Rewrite: keep the limit, delete internal clauses | "This is not formal assessment, a score." | 6 |
+
+Corrections to §16:
+- K1, K4 and K5 outputs may reposition "or" as shown there. This is allowed. No other word is added.
+- The "This is not formal assessment…" variant (without "activity") is covered by K9 above, not by K6.
+
+Rules for Arena 2 after this decision: apply R1 to R8, K1 to K9 and M2; the two approved mixed sentences; the nine link repairs. Any sentence still uncovered after this application is a STOP again.
+
+Status: not release-ready until Arena 2 reports zero uncovered sentences, zero residuals in all 117 rows, zero dangling labels, zero name fragments, and all 117 bodies matching extraction from verified bytes.
