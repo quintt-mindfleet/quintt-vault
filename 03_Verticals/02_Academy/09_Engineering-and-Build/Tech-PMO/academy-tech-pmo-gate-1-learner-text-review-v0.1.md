@@ -473,3 +473,39 @@ It is an internal provenance pointer to a Git snapshot and an index file. Learne
 - Arena 2 reports the rendered learner text sentences containing the bare word "approved" (count and sentences, in batches of 40 lines). Nothing is changed on this list without the Founder's decision.
 
 **Status.** Nothing published. No Mac step. The Mac run needs a separate Founder go after the dry run.
+
+## 26. Republish inputs reported; learner-text scan triage; republish held (Arena 2 sandbox commit `62284031`, table commit `8a79922`, 2026-12-05)
+
+**Process note.** The local vault checkout had uncommitted edits (31 entries, mostly Build-Design files and `AGENTS.md`) and was not at the remote tip. Before syncing, Arena 1 archived every modified and untracked file, the status and the diff stat to `/home/user/arena-backup-20261203-vault/` (outside the repository). The checkout was then synchronised to `origin/arena/107d58d2-quintt-vault` at `e5e1337` (fast-forward, no force). The archived review file matched the remote; the other archived edits are not vault content and are not reapplied here. Build-Design and `AGENTS.md` edits are not yet compared with the remote and remain in the archive.
+
+**Results of Arena 2's report.**
+- **Uniqueness (task 1).** No constraint on (lesson, version) or on publish events by lesson and version. Accepted as reported. The Mac dry run repeats the check read-only.
+- **Expected-body table (task 2).** Committed as `content-seed/gate-1-republish-expected.tsv` at `8a79922c97eedcb08324e65c54b45e4cb39c169`. SHA-256 `6d83bb4a5f5e2c19b7eec735a348c592bdf3852b62338bf62be9ac7d42d08c54`. Recorded here, not the table. Arena 2 also committed a separate 21-row baseline for unchanged rows; its SHA-256 is still to be reported. The table is superseded if it is regenerated after the Founder decision in decision 3 of this section.
+- **Pre-change hashes (task 3).** Read-only sandbox dry run: 117/117 match, 0 mismatches. This is sandbox evidence only. The Mac must repeat the check before any write.
+- **Markdown in stored bodies (task 4).** 80 rows contain source Markdown bold (`**`). No row contains `***`. Four rows also contain single `*` (`d1f49624`, `acc13fbf`, `e5e2c038`, `0d2bdf42`). Ruling: bold teaching labels such as `**Action**` are source Markdown and render as bold. They are not a defect and are not changed. The `***` seen in the report was report formatting only. Arena 2 to confirm the single `*` occurrences are intended italics.
+- **Bare "approved" scan (task 5).** 221 lines reported across six batches; no changes made. Arena 1 triage:
+
+| Group | Sentence type | Rows (approx.) | Ruling |
+|---|---|---|---|
+| T | Teaching vocabulary and learner limits: "approved environment / procedure / process / route / channel / access / safeguards", "Quintuple-approved human assessor", fictional dialogue and case sentences | Many | Keep (teaching vocabulary; learner-facing limits kept). |
+| (a) | "The approved AG written lessons remain the source for subject content." | 8 (`bb153583`, `c334bf47`, `cefa5cbf`, `12ecff89`, `453393db`, `96dd29ab`, `7513a2f2`, `ba04f21c`) | Internal status. Pending Founder decision (§25). Recommended: delete "approved ". |
+| (b) | "Connect the concept to the progressive project after its scenario and practice are approved." | 21 | Internal authoring status. Recommended: delete the clause, leaving "Connect the concept to the progressive project." Pending Founder decision. |
+| (c) | "An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack." and "… an approved teaching case." (in the formative-activity sentence) | 10 | Internal review status. Recommended: delete the Context Pack sentence; delete "approved " in the formative-activity sentence. Pending Founder decision. |
+| (d) | "This is an approved fictional teaching case, not a real organisation …" | 3 (`b6286940`, `4f482ca2`, `2dd256cc`) | Internal status. Recommended: delete "approved ". Pending Founder decision. |
+| (e) | Single status lines: "The draft proposes FC1–FC8 … not yet an approved standard." (`99069147`); "remain to be approved" (`96dd29ab`); "not yet approved assumptions" (`3f8a9d56`); "not an approved product schema" (`4b0be6a1`); "have their own review status" (`cefa5cbf`); "not yet the programme's approved progressive project" (`d1f49624`); "not the approved AG assessment rubric" (`453393db`); "not an approved Academy gate" (`be2b691b`) | 8 | Internal or draft status. Recommended: remove or reword. Pending Founder decision. |
+| (f) | Not a bare "approved" hit: "reconciled with locked authorisation rules" (`c334bf47`, line 23); "the locked authorisation architecture" (`7513a2f2`, line 39) | 2 at least | Internal architecture reference. Founder option B removed the same kind of reference from `ag-fqp-m04-l02`. Recommended: remove the same reference here. Arena 2 to scan for "locked" in learner text. Pending Founder decision. |
+
+- **Republish tooling (tasks 6–8).** Drafts `tooling/local/scripts/mac-gate-1-republish.mjs` and `.sh` accepted for review. Not run. The draft uses one transaction for the changes. Accepted only if: each row still produces its own unpublish and publish audit event; any failure rolls back all rows; the dry-run fingerprint binds all 117 expected hashes; and the sandbox write path is rehearsed with rollback before any Mac dry run. Tests reported: targeted 118, root 239, typecheck passed (Node 26.14.0; sandbox; not verified by Arena 1).
+- **Commit (task 9).** `62284031f1cc1c1ea3dd0994aa36558a45d547f2` on the Platform sandbox branch; reported.
+
+**Decisions (Arena 1).**
+1. **Republish held.** No Mac dry run and no sandbox rehearsal until the Founder decides the wording rule (decision 3 in this section). One consolidated learner-text change set and one republish are preferred over several, so each row is published once more.
+2. **Table regenerated after the decision.** The table and its SHA-256 above are provisional. Arena 2 regenerates them once the change set is fixed; Arena 1 records the new SHA-256.
+3. **Business question to the Founder.** Two questions (decision 3 in this section), recorded with the recommendation. Nothing is applied until the Founder answers.
+4. **Write path requirements (for when resumed).** Per-row audit events inside one transaction; full rollback on any failure; fingerprint binds 117 expected hashes; audit reason names the Gate 1 learner-text revision, the approval reference and the new body hash; version tags unchanged.
+
+**Status.** Nothing published. No database write. No Mac step. The published learner text is unchanged.
+
+**Founder questions (decision 3 in this section).**
+- Q1 (wording rule): (A) status only, recommended: remove internal approval, draft and pending-status wording (groups a–e), keep teaching uses and learner limits; (B) broader: also remove "approved" where it describes content or cases; (C) keep current wording, only the §25 deletion.
+- Q2 (locked references): remove the "locked authorisation" references in group (f), recommended; or keep.
