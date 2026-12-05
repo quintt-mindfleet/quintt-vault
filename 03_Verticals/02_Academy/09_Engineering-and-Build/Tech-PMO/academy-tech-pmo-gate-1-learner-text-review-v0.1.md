@@ -1002,3 +1002,13 @@ Arena 1 accepts this. Condition: Arena 2 confirms the write path does not call t
 **Decision.** The command and verifier are approved for the Founder's run, subject to the condition above. The Founder's go (§39) applies to this reviewed command. Founder confirms in the next message before the run.
 
 **Status.** Write not run. No database change. No publish.
+
+## 57. Founder final go received; run held for one condition (Arena 1, 2026-12-05)
+
+**Received.** The Founder answered option A to the final go question: run the reviewed write command at `8d4a85b8…` (fingerprint `2796bc88…c3`, approval reference per §33).
+
+**Held.** The §56 condition is still open: Arena 2 must confirm that the write path does not call the owner-list helper added in `8d4a85b8`. No write runs until that confirmation is in the vault. The Founder's go stays valid for the reviewed command as written; the hold is on the condition only.
+
+**Release.** When Arena 2 confirms, Arena 1 records it here and tells the Founder to run the command. Any change to the command requires a new review.
+
+**Status.** Write not run. Owner check and read-only dry run passed at `8d4a85b8` (§54, §55). No database change. No publish.
