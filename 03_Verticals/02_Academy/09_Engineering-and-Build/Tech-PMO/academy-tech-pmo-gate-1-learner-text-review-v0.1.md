@@ -509,3 +509,40 @@ It is an internal provenance pointer to a Git snapshot and an index file. Learne
 **Founder questions (decision 3 in this section).**
 - Q1 (wording rule): (A) status only, recommended: remove internal approval, draft and pending-status wording (groups a–e), keep teaching uses and learner limits; (B) broader: also remove "approved" where it describes content or cases; (C) keep current wording, only the §25 deletion.
 - Q2 (locked references): remove the "locked authorisation" references in group (f), recommended; or keep.
+
+## 27. Founder decisions on the wording rule and locked references (2026-12-05)
+
+**Founder decisions.**
+- Q1 (wording rule): **option A, status only.** Remove learner-facing wording about internal approval, draft or pending status. Keep teaching uses of "approved" and learner-facing limits (for example "separately approved access and safeguards").
+- Q2 (locked references): **yes, remove.** Remove the internal "locked authorisation" architecture or rules references, as in option B.
+
+**Exact rewrites to apply in the sandbox (Arena 2).** Match each sentence exactly. If a match count differs from the expected count, STOP for that sentence and report.
+
+| Group | Current sentence | Replacement | Expected rows |
+|---|---|---|---|
+| a | The approved AG written lessons remain the source for subject content. | The AG written lessons remain the source for subject content. | 8 |
+| b | Connect the concept to the progressive project after its scenario and practice are approved. | Connect the concept to the progressive project. | 21 |
+| c1 | An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack. | (delete sentence) | 10 |
+| c2 | These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. | These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or a teaching case. | 10 |
+| d | This is an approved fictional teaching case, not a real organisation, a formal assessment, legal advice or evidence of a deployed system. | This is a fictional teaching case, not a real organisation, a formal assessment, legal advice or evidence of a deployed system. | 3 |
+| e1 | The draft proposes FC1–FC8 capability areas and no unresolved material gap; it is not yet an approved standard. | (delete sentence) | 1 (`99069147`) |
+| e2 | Detailed handling, retention and privacy rules remain to be approved. | (delete sentence) | 1 (`96dd29ab`) |
+| e3 | GitHub account, repository visibility and sharing are not yet approved assumptions. | GitHub account, repository visibility and sharing are not assumed. | 1 (`3f8a9d56`) |
+| e4 | This is a proposed learning contract, not an approved product schema. | This is a proposed learning contract, not a product schema. | 1 (`4b0be6a1`) |
+| e5 | Approved teaching cases and Context Packs have their own review status; an invented classroom example is not automatically an approved reusable pack. | An invented classroom example is not automatically a reusable pack. | 1 (`cefa5cbf`) |
+| e6 | it is not yet the programme's approved progressive project | it is not the programme's progressive project | 1 (`d1f49624`) |
+| e7 | not the approved AG assessment rubric | not the AG assessment rubric | 1 (`453393db`) |
+| e8 | not an approved Academy gate | not an Academy gate | 1 (`be2b691b`) |
+| f1 | A candidate's potential future involvement with real learner material requires a specifically approved, limited process reconciled with locked authorisation rules. | A candidate's potential future involvement with real learner material requires a specifically approved, limited process. | 1 (`c334bf47`, line 23) |
+| f2 | Even a prepared candidate cannot proceed with real learner material until the locked authorisation architecture and the proposed candidate access are reconciled through an approved mechanism. | Even a prepared candidate cannot proceed with real learner material until the proposed candidate access is reconciled through an approved mechanism. | 1 (`7513a2f2`, line 39) |
+
+Teaching uses of "approved" (approved environment, procedure, process, route, channel, access, safeguards, fallback, design, standards; "Quintuple-approved human assessor"; fictional dialogue and case sentences) are not changed.
+
+**Scope and sequence.**
+1. Arena 2 applies these rewrites to the sandbox from the published (405cf79) body for every row. The republish set is every row whose body changes against the published body. The 96-row set is no longer the whole set. Version tags do not change.
+2. Arena 2 reruns the stop scan with these added explicit status phrases: `remains? to be approved`, `not yet (the programme's )?approved`, `review status`, `reusable (Context )?Pack`, `draft proposes`, `locked authori[sz]ation`. The stop list still covers only explicit internal-status phrases.
+3. Arena 2 reports a new changed-row list and new expected hashes. The table and the 21-row baseline are regenerated and committed. Arena 2 reports both SHA-256 values.
+4. Arena 1 reviews every changed paragraph in full (R4) before any publish request goes to the Founder. Each repaired paragraph is shown before and after.
+5. A new publish approval from the Founder is needed for the new set. The earlier option A approval covered the 96-row set and does not cover these rewrites. Mac run needs a separate go.
+
+**Status.** Nothing published. No Mac step. No database write.
