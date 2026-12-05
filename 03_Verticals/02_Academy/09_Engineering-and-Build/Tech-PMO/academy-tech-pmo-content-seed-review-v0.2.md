@@ -57,8 +57,30 @@ Held after this review: `hold-lesson-internal-note` 9; `hold-embedded-internal` 
 - The FDE FQP lesson notes cite PR #412. That is internal and must not reach a learner.
 - The AG FQP lessons carry no internal note in the file. Arena 1 scanned all of them; none is flagged.
 
-## 5. Change record
+## 5. Correction (v0.3, 2026-12-04): the gate covers all 117 files
+
+The review flag in section 2 counted only blockquote notes. Arena 1's check of the loaded files found three more learner-visible hazards that the flag does not see:
+
+- A `## CHANGELOG` section (internal version history, including approval rows) in 117 of 117 files.
+- Vault wiki links (`[[…]]`) in the learner body of 105 files (52 seed, 8 FQP, 45 practice).
+- Approval paragraphs outside blockquotes, for example "**Founder-approved practice content.**" in practice files.
+
+Consequence: no file is publishable yet, not only the 24 flagged. Publish stays refused until T13b produces a learner body for each row and a residual check passes. The seed load itself is unaffected, because loading is unpublished.
+
+T13b extraction rules (Arena 2 implements; Arena 1 checks residuals and spot-checks):
+
+1. Remove frontmatter (already done).
+2. Remove blockquote lines matching the authoring pattern.
+3. Remove the `## CHANGELOG` section and everything after it.
+4. Replace wiki links `[[target|label]]` with the label; replace `[[target]]` with nothing.
+5. Remove leading paragraphs that match the authoring pattern (approval and release wording), within the first five blocks only.
+6. Residual check on the result: no `[[`, no `CHANGELOG`, and no authoring pattern. A file with a residual is not publishable; it is reported with the matching line.
+
+Rules 2–5 remove only authoring and internal text. Arena 1 reviews every residual and any learner text removed beyond the authoring lines.
+
+## 6. Change record
 
 | Revision | Change |
 |---|---|
+| v0.3 (2026-12-04) | Correction: publish gate covers all 117 files. CHANGELOG, wiki links and approval paragraphs found. T13b extraction rules added. |
 | v0.2 (2026-12-04) | Review of held files. 49 practice files and 2 lessons added to the load. 14 files moved to publish-gated holds. Publish gate defined. Load set 117. |
