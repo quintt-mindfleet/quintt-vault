@@ -390,3 +390,18 @@ The stop list was too broad for these. It is narrowed (v0.4): sentence-initial "
 **Pending: 36 orphaned "See." connectors (R15, not decided).** The 36 FDE bodies keep "See." in a historical-reference blockquote after the archive link is rendered. These are likely the same 36 files that carried the "Source and release notes" section removed under F-1. Arena 2 sends the raw text of each blockquote, one line per row. Arena 1 then decides the exact removal. Expected outcome: remove the whole provenance blockquote, not only the connector.
 
 **Status.** Not release-ready. Re-run after v0.4, then R15, then full repaired paragraphs for Founder approval. No publish. No Mac step.
+
+## 22. Decisions on Arena 2's rerun under v0.4 (2026-12-05)
+
+**Accepted.** Stop-scan hits after the narrowed list: 0. The four earlier hits are teaching text and unchanged. Residual flags: 0 in all 117 rows. Dangling labels 0; name fragments 0. Rule counts are accepted as reported (R5w 36/36, R13 6/6, R14 6/6, R10 15/15, R11 2/2, K3 15/15, and the rest). Node 26.14.0: targeted 111 passed, root 232 passed, typecheck passed. Compared with `e32c2c6`, 42 bodies changed; a sentence-level comparison found no changes outside R5w, R13 and R14. Commit `6b66d19` (sandbox only) is reported, not verified on the remote.
+
+**R12.** Arena 2 listed "R12 not specified". No rule R12 exists in this set. No action.
+
+**R15 decided: remove the blockquote.** The 36 raw blockquotes are identical:
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
+It is an internal provenance pointer to a Git snapshot and an index file. Learners must not see repository history. The whole blockquote is removed. No replacement wording. This follows the option A rule that internal notes do not reach learners (review §10) and the provenance class (review §9).
+
+**Repaired paragraphs.** Arena 2's full paragraphs for the 14 link-repair rows, the 15 R10 rows and the rows changed by R5w, R13 and R14 are accepted as the text for the Founder's approval pack, subject to the R15 removal. Nothing is published.
+
+**Status.** Not release-ready until R15 is applied and the rerun passes: pending-link wording 117/117; residuals 0; stop hits 0; dangling 0; name fragments 0; tests passed. Then the final changed-row list (IDs) and the approval pack. No publish. No Mac step.
