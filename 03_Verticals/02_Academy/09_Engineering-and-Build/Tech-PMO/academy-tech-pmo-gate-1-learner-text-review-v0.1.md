@@ -961,3 +961,16 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Next.** The Founder runs the owner check at `8d4a85b8…`. A `PASS` line must show `46100ee5…` from the database, with the other checks passing. Any STOP ends the sequence; no write.
 
 **Status.** Owner check not yet run at this commit. Write not authorised. No database change. No publish.
+
+## 54. Owner check PASS at `8d4a85b8` (Founder run, 2026-12-05)
+
+**Received.** Clean block: branch confirmed; fetch fast-forwarded `ce46662..8d4a85b`; HEAD = origin = `8d4a85b8…`; hash test passed. Output: `PASS owner-assignment id=46100ee5-5863-4aa2-9163-d0ef6a109c15 email=anand.ganesan@quintt.co.in simulated-content-owner=active verified=true direct=true entitlements=0 organisation-membership-schema=absent`; exit 0.
+
+**Meaning.** The owner check passes for `anand.ganesan@quintt.co.in` on the Mac `academy_test`. The ID is the one the database returned (§53). The check is read-only.
+
+**Next steps, in order.**
+1. Read-only dry run at `8d4a85b8…`, to confirm the reviewed fingerprint `2796bc88…c3` and the expected counts. No write.
+2. Arena 2 supplies the write command pinned to `8d4a85b8…`, and states whether any write-path code changed between `1f8f815` and `8d4a85b8`. Arena 1 reviews it.
+3. Founder runs the write only after (1) and (2) pass review. The Founder's go (§39) applies to that reviewed command only.
+
+**Status.** Owner check passed. Dry run and write not yet run at this commit. No database change. No publish.
