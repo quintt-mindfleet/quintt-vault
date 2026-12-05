@@ -133,3 +133,16 @@ Commit `77ed29e` reported on the Platform branch (F-1/F-2 code; not yet verified
 ### Gating
 
 No Mac step. The 81 changed rows need a new Founder publish approval after T-1 is fixed and the ledger re-run shows no content loss. Gate 1 remains open.
+
+## 10. Founder decision B-1 (2026-12-05) and implementation rules
+
+**Founder chose option A:** keep Founder mentions that belong to teaching examples; remove approval labels, change logs and internal notes; learner text must not carry internal approval or release status.
+
+Implementation rules (CTO, for Arena 2):
+
+1. **Whole sentences only.** Remove a sentence only when it is on an explicit internal-phrase list (approval or status wording, release or access wording, internal provenance or repository links, internal review instructions). Never split on initials, abbreviations or other full stops inside names. A fixture test must cover "Dr B. R. Ambedkar".
+2. **Founder sentences are reviewed one by one.** Arena 2 lists every whole sentence in learner text that contains "Founder" (source row, first 80 characters, proposed action keep or remove, reason). Arena 1 decides each item. Teaching examples are kept.
+3. **Source and release notes (F-1).** The internal instructions are removed. Public source attribution may stay as a plain-text line with no link to the private repository. Arena 2 reports any public citation that would be lost.
+4. **Bare wiki-links (F-2)** are replaced by the target lesson title when the target is one of the 117 published rows. Otherwise the clause is removed. Labelled links are unchanged.
+5. **Ledger re-run.** After the change, the ledger shows only the listed internal sentences removed. No learner sentence outside the list is removed. No name fragments.
+6. **Sandbox only.** Regenerate in a rolled-back transaction and report counts. Do not persist changes to the published rows.
