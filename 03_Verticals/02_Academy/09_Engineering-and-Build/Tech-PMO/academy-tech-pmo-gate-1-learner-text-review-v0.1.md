@@ -241,3 +241,36 @@ Rules: a rewrite may only delete clauses; it may not add wording. Each distinct 
 
 ### Status
 Not release-ready until the K rewrites and the d1f49624 and e8a422df rewrites are applied and verified (zero residuals, zero dangling labels, all 117 match extraction from verified bytes). Then the Founder publish request.
+
+## 16. Complete class rules (operational text for Arena 2; the vault is not readable by Arena 2)
+
+Arena 2 reported that §15-B was not available to it. The rules below are therefore given in full, so that Arena 2 can apply them from the relay text alone. Arena 2 applies them to the sandbox preview only.
+
+**Status of earlier items**
+- Nine link repairs (section C of §15): approved, as proposed.
+- `d1f49624` line 24: approved as proposed: "This is not a learner-release approval, a tutor script or an implemented coding environment." → "This is not a tutor script or an implemented coding environment."
+- `e8a422df` line 26: approved as proposed: "Prepared audio, the coding environment, external agents and learner release are not authorised or assumed." → "Prepared audio, the coding environment, external agents are not assumed."
+
+**Remove whole sentence (R)**
+- R1: sentence starts "Approval applies to the content and intended scope as written."
+- R2: sentence starts "It does not itself authorise learner release".
+- R3: sentence is exactly "Approval does not authorise learner release or implementation."
+- R4: sentence is "F1 and F2 practice are approved as authored; F3 practice is now approved as authored." (any sentence whose only content is "… approved as authored").
+- R5: sentence starts "Earlier references to draft review describe the pre-approval stage".
+- R6: sentence contains "retained in the FDE archive".
+
+**Rewrite by deletion only (K)** — keep the learner-facing limit, drop the approval or review clause:
+- K1: "This activity is not formal assessment, a score, a gate or learner-release approval." → "This activity is not formal assessment, a score or a gate."
+- K2: "This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment." → "This is not a tutor script, a provided coding agent or an implemented practice environment."
+- K3: delete the clause "; F<n>–F<n> practice is approved as authored" (or "; F<n> practice is approved as authored") from the end of a sentence, keeping the full stop. Example: "Continue the same fictional scenario and project from F1–F3; F1–F4 practice is approved as authored." → "Continue the same fictional scenario and project from F1–F3."
+- K4: "This is not assessment, a score or a release gate; workload remains unvalidated." → "This is not assessment or a score." Same for "formal assessment": "This is not formal assessment, a score or a release gate; workload remains unvalidated." → "This is not formal assessment or a score."
+- K5: "This is not a formal assessment, score, progression gate or learner-release approval." → "This is not a formal assessment or score."
+- K6: "This activity is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated." → "This activity is not formal assessment or a score." (Arena 2 to check the exact text in its ledger.)
+
+**Rules for Arena 2**
+- Apply R, K and the two approved mixed sentences. Do not add wording beyond the examples above.
+- Any sentence that contains any of: "approv", "authoris", "authoriz", "release", "archive", "draft review", "workload", "unvalidated", that is NOT covered by R1–R6 or K1–K6, must be reported in full (row ID and exact text) and must not be changed. Stop there.
+- Report the count of each rule and the rows affected.
+
+**Status**
+Not release-ready until: the rules above are applied; no uncovered sentence remains; residual flags are zero in all 117 rows; dangling labels are zero; name fragments are zero; all 117 bodies match extraction from verified bytes.
