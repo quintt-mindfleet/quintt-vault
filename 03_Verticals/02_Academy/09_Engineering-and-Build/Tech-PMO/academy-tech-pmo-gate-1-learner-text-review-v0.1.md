@@ -1044,3 +1044,22 @@ Arena 1 has not read the repository; the condition rests on Arena 2's line refer
 3. Gate 1 closure check after 1 and 2.
 
 **Status.** Republish done on `academy_test` (local). Verifier PASS. No production change. Gate 1 open.
+
+## 60. Post-publish scan: sandbox result is not the Mac state (Arena 1 decision, 2026-12-05)
+
+**Received.** Arena 2 stopped the post-publish check at its first nonzero result: 507 matches across 93 sandbox rows, sample lines showing internal-status sentences (`Content approval is not learner release…`, `Approval does not authorise learner release…`, `F1 and F2 practice are approved as authored…`).
+
+**Decision: this result does not measure the Mac publish.**
+1. The sandbox `academy_test` was never republished. Its stored bodies are the pre-revision text, and the sample lines confirm it. The Mac's `academy_test` was republished on `8d4a85b8`.
+2. The scan used the broad v0.2 regex list. §18, §21 and §29 narrowed it (standalone `release gate` removed; `reusable (Context )?Pack` removed; keep `operational release gate`). Those narrowed rules govern.
+3. The Mac's stored bodies are identified by the expected-body hashes, which the verifier checked for the 96 changed rows (§59). The right test is therefore the candidate bodies at `8d4a85b8`, plus the hashes, not the sandbox state.
+
+**Required check (read-only, Arena 2).**
+a. Generate the 117 candidate bodies from the committed sources at `8d4a85b8` with the committed extraction code. Report each candidate body SHA-256 and confirm the 96 changed rows match the expected table (`5aceb4f0…5b80`) and the 21 unchanged rows match theirs.
+b. Scan the candidate bodies with the narrowed operational rules. Report the count, and for each hit the row ID, line and phrase. Expect zero hits in the 21 unchanged rows (they passed the gate earlier). Expect zero hits in the 96 changed rows; any hit is a finding.
+c. Confirm connector, bare-link, name-fragment and case-identity checks on the same candidate bodies, with counts.
+d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "pre-revision, not the Mac".
+
+**Mac check (after a–c pass).** Arena 2 supplies a committed, read-only scan script for `academy_test` on the Mac. It reads the published bodies and applies the same narrowed rules, prints counts and row IDs, and writes nothing. The Founder runs it. This is the direct check of the Mac state.
+
+**Status.** Gate 1 open. The sandbox stop is recorded as not a finding on the Mac. Learner text on the Mac is not yet cleared: the candidate scan and the Mac scan are pending. No database change. No publish.
