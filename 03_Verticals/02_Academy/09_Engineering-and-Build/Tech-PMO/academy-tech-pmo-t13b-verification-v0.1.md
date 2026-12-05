@@ -43,7 +43,8 @@ Arena 1's count is not a reproduction of Arena 2's code. It shows that Arena 2's
 ## 3. Decision (Arena 1)
 
 - **Rejected for publish readiness:** the "116 CLEAN" result. The T13b extraction is accepted in principle, but the residual pattern and the sentence-level rules must be corrected and re-run.
-- **Still blocked:** all 24 flagged rows. Clearing `review_flags` waits for T13b-r1 verification and the Founder's decision on flag clearance (see the question to the Founder).
+- **Founder decision (2026-12-04), recorded:** internal notes are stripped from the learner text of all 117 rows. The 24 flagged rows are cleared (`review_flags` set to 0) only after T13b-r1 passes with zero residuals and Arena 1 verifies the re-run. Publishing remains a separate owner decision; no row is published by this work.
+- **Still blocked until T13b-r1 verified:** all 24 flagged rows.
 - **Not published:** no row is published by this work. Learner release is a separate Founder decision.
 - **Migration 0002 replay (defect logged):** the cause is recorded. It is not fixed in this round. Mac consolidation uses the clean reset path only. Migration `0002` must not be replayed on an evolved database, and `migrate.sh` is not run on an evolved database. Defect owner: migration tooling, to be fixed before the Mac merge.
 - **Lost policies:** `identity_account_app` and `identity_session_app` were restored in the sandbox. No further reset is authorised without a report first.
@@ -91,4 +92,4 @@ Do not publish any row. Do not change review_flags. Do not reset or drop any dat
 
 | Revision | Change |
 |---|---|
-| v0.1 (2026-12-04) | Arena 1 verification of T13b (`cb89613`): mirror checksums verified; "116 CLEAN" rejected; residual pattern widened; T13b-r1 relay issued; migration 0002 defect logged; flag clearance pending Founder decision. |
+| v0.1 (2026-12-04) | Founder decision recorded: strip for all 117; clear the 24 flags only after T13b-r1 verified. Arena 1 verification of T13b (`cb89613`): mirror checksums verified; "116 CLEAN" rejected; residual pattern widened; T13b-r1 relay issued; migration 0002 defect logged; flag clearance pending Founder decision. |
