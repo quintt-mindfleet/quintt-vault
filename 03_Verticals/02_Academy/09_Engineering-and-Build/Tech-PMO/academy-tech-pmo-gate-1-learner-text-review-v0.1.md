@@ -873,3 +873,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Decision.** The owner check cannot run on a commit that is not on the remote. Arena 2 pushes `1f8f815` to the Platform branch as a fast-forward from `4fd0131`, and reports the output of `git ls-remote origin refs/heads/arena/4250bc0b-quint-academy-platform`. If the push is rejected, Arena 2 reports the exact rejection; no force.
 
 **Status.** Owner check not run. Write not authorised. No database change. No publish.
+
+## 47. Remote tip now `1f8f815` (Arena 2 report, 2026-12-05)
+
+**Report.** Arena 2 ran `git ls-remote origin refs/heads/arena/4250bc0b-quint-academy-platform` twice. Both returned `1f8f815ee419f756a699993b7bbbd2bf72f19ba3`. No further push was needed. Arena 2 cannot explain the earlier Mac observation of `4fd0131`.
+
+**Open question.** The Mac's earlier `origin/…` reference was `4fd0131` (§46). Possible causes, not established: the push landed after the Mac's fetch; or the Mac's `origin` URL differs from the one Arena 2 pushed to. Check: `git remote -v` on the Mac must show the Platform repository under `quintt-ai`.
+
+**Decision.** The owner-check block fetches again, pulls fast-forward, and tests `HEAD` against `1f8f815…` before any check runs. If the remote URL is not `quintt-ai/quint-academy-platform`, or the tip is not `1f8f815`, the check stops.
+
+**Status.** Owner check not yet run. Write not authorised. No database change. No publish.
