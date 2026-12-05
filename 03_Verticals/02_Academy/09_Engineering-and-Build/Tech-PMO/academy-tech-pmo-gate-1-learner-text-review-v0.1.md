@@ -1170,3 +1170,18 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Next.** Gate 2 (B2B) and Gate 3 (platform owner module) locally, per the Founder's priority. The Gate 3 owner module scope and the Gate 2 scope need a Founder decision before Arena 2 is dispatched.
 
 **Status.** Gate 1 closed locally, R-3 open under conditions. No database change in this step. No publish.
+
+## 68. Correction to §67; Gate 3 dispatch held (Arena 1, 2026-12-05)
+
+**Correction.** §67 closed "Gate 1" under the Founder's acceptance wording (all AG, FDE and FQP lessons loaded; complete auth). The plan defines its checkpoint G1 differently: T32, Founder validation of the B2C epic (section 5; plan row 1.18 and the G1 notes). T14–T32 are not started in the plan (T14 onward, including T31 integration and T32 review). §67 therefore closed the learner-text and seed gate, not checkpoint G1. The record must say so.
+
+**Gate 3 dispatch held.** The plan's G3 is T51 (Founder validation of the complete B2C, B2B and P01–P13 journeys). The owner module the plan records for publication is T47 (content operations, publication, author/reviewer/publisher separation), which depends on T13, T24 and T44. T44 depends on T43, which depends on T30 and T35–T42. Gate 3 cannot be built locally in isolation from that chain. The Founder's priority (2026-12-04) also puts the full B2C product first.
+
+**Founder decision on Gate 3 scope (2026-12-05): option A, plan scope as recorded.** Read against the plan, this means the T47 publication and owner scope, sequenced after the dependencies above. It does not mean building Gate 3 now. No Arena 2 dispatch for Gate 3 is issued in this step.
+
+**Decisions needed from the Founder (business and sequence, not technical).**
+- A. Keep §67 as "Gate 1 closed (learner text and seed; auth on simulated route)" and begin the remaining B2C work (T14–T32) next. Recommended: matches the Founder's priority.
+- B. Reopen Gate 1 to the plan's G1 (T32) before anything else; this means completing T14–T32 first, then recording G1.
+- C. Start Gate 3 owner module now, with the T43–T47 dependencies stubbed. Not recommended: stubs would hide the publication dependencies the plan requires.
+
+**Status.** Gate 3 dispatch held. Gate 1 (§67) stands only as the learner-text and seed gate. No database change. No publish. No Arena 2 instruction issued in this step.
