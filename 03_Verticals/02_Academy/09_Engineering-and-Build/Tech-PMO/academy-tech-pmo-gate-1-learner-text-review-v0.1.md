@@ -616,3 +616,31 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 3. Regenerate tables and SHA-256 values after the corrections. Show again only the paragraphs changed by corrections 1–4.
 
 **Status.** Nothing published. No database write. No Mac step. Founder publish approval is required after the corrections are reviewed.
+
+## 31. Corrections to §30 after checking the approved rules; guard basis for bare links (Arena 2 report on candidate `b52a205`, 2026-12-05)
+
+**Arena 1 corrections to §30.** Two of my §30 decisions were wrong. I withdraw them.
+
+- **Correction 1 withdrawn (`52bccaea`, line 12).** The sentence "A reviewable record of at least one relevant actual application run or test, not a live demonstration, was selected." is the A6 rewrite of Founder sentence index 147 (§12: "Rewrite, attribution only, substance kept"). Attribution to the Founder is removed; substance is kept. This is an approved decision. The sentence **is restored**. Because the wording change is listed in the publish request for the Founder to see (§12), it is flagged there. Its grammar ("was selected", no named subject) is not changed by this review; the Founder sees it as approved wording.
+- **Correction 3 withdrawn (bare-link labels).** The F-2 rule (§8 and §9, item 4) already approves rendering a bare wiki-link as the target lesson's title, taken from the target's front matter (text after " — "), when the target is one of the 117 published rows. Otherwise the clause is removed. Arena 2's 34 title renderings follow F-2. The "source label" stop was a guard error: it looked for a display label that F-2 does not require. Guard basis changes to the F-2 check, below.
+
+**Correction 2 stands (`c334bf47`, line 17).** Remove the one trailing space the candidate adds to this published line. This is whitespace only. The rest of the row's changes stay.
+
+**Corrected basis for bare links (F-2).** For each bare wiki-link in a changed row:
+- the target must be one of the 117 published rows;
+- the inserted text must equal the text after " — " in that target's front matter, exactly;
+- if the target is not published, the clause is removed as F-2 and R11 provide (R11, §23 table: "Remove the whole sentence" for `ae5a853f` and `be2b691b`).
+
+**Targets to confirm.** `ae5a853f` (target `fde-m03-u01-l03-identity-and-authorization`) and `be2b691b` (F4 equivalent). If either target is one of the 117 published rows, F-2 requires the title rendering, not removal. Arena 2 reports yes or no for each.
+
+**Case-identity lines (`b6286940`, `4f482ca2`, `2dd256cc`).** The 12 added asterisks per row come from the case-identity line restored from source. §12 (indices 3, 5, 7) keeps the case-identity line as learner content and removes only the status segment. Bold teaching labels are not status labels (R3). Accepted, subject to full before and after display of each paragraph and an exact count of the asterisks, all of them in bold teaching labels.
+
+**Required next steps (Arena 2).**
+1. Restore the `52bccaea` line 12 sentence exactly as in the candidate before correction 1 (the A6 rewrite). Report that the row is back in the changed set.
+2. Remove the trailing space in `c334bf47` line 17 only.
+3. Replace the source-label stop with the F-2 check above. Report, for each of the 34 title rows: target published yes/no; title equal to text after " — " yes/no. A row failing either check is stopped and reported.
+4. Report the target status for `ae5a853f` and `be2b691b`, and the R11 result for `be2b691b`.
+5. Show, in full, before and after, every changed paragraph in the 34 title rows, in batches of 10 (R4). Show the three case-identity paragraphs with the exact asterisk count.
+6. Rerun the gate and the read-only dry run. Report the preflight count and the changed-row count. Expected changed count: 96 (95 plus `52bccaea`). Expected unchanged: 21. Regenerate both tables and report SHA-256 values.
+
+**Status.** Nothing published. No database write. No Mac step. Founder publish approval is required after these steps.
