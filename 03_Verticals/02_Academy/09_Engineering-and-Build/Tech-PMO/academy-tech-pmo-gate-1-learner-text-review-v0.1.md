@@ -1257,3 +1257,23 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Completion source (design only, §71).** Received. Accepted as a proposal for review. Not built. Its design depends on T25–T27. No migration without separate approval. FDE beyond preview stays refused until built.
 
 **Status.** T14 accepted on report with conditions 1, 3 and 4. T13 open (condition 2). No publish. No Mac. No database change.
+
+## 73. R-5 stop resolved for preview writes; paid gate conditions (Arena 1 CTO decision, 2026-12-05)
+
+**Arena 2 stop report (item 1).** Two learner-reachable GET routes insert entitlement rows: `GET /v1/home` (via `ensurePreview`, `apps/api/src/index.ts:374–392`; `modules/auth/src/home-store.ts:27–31`) and `GET /v1/entitlements` (via `list()`, `apps/api/src/index.ts:494–512`; `modules/auth/src/entitlement-store.ts:34–36`). The insert is for preview entitlements only and does nothing on conflict (`entitlement-store.ts:20–29`). Both routes sit behind the learner-write safe-stop guard. Items 2–4 not run; remote not re-checked.
+
+**Review.** Learner-state writes during GET /home and GET /entitlements are the approved design (T08-A C1, §§ on T07 ruling 4). Preview entitlement creation on those routes is therefore accepted. The stop condition in §72 was written for paid entitlement writes, and Arena 2 correctly found none, but the condition as worded also catches any entitlement write. Clarified below.
+
+**Decision (CTO).**
+1. Learner routes may write only `preview` entitlements, as now. Any learner-reachable path that writes a paid, issued or other non-preview entitlement is a stop.
+2. The AG paid gate must require an entitlement of kind `paid`, active and within its time bounds. A `preview` row must never satisfy it. Arena 2 must show the query and a test where a preview row alone does not unlock AG beyond preview.
+3. Database-level enforcement (the app role able to insert only `preview`) is a T23 item with a migration. It needs separate approval. It is not done in T14.
+4. R-5 stays open until T23. Until then the paid AG path is not production-grade and must not carry real payments.
+
+**Required from Arena 2 (report in text, with file and line references).**
+- Show the paid-gate query and confirm it filters on kind `paid`, status and time bounds.
+- Add the test: a preview entitlement does not unlock AG beyond preview (fixture, disposable database or unit test; not `academy_test`).
+- Confirm that no learner-reachable route writes a `paid` entitlement. Cite the grep.
+- Items 2–4 from §72 (T13 unpublished-row denial on a disposable database; full root suite on a disposable database; fresh `git ls-remote` SHA).
+
+**Status.** R-5 open (scoped to paid writes and the paid gate). T13 open. T14 accepted on report with conditions (§72). No publish. No Mac. No migration.
