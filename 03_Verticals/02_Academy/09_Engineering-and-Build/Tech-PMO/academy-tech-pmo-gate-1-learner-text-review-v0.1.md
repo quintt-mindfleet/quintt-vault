@@ -1096,3 +1096,16 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Open.** Dangling connectors report 0 only if the three "able to:" exclusions are a named, fixed rule. Arena 2 has not yet shown the three lines in full, or the rule name. Until then the dangling count is not accepted as clean. Required from Arena 2: the rule name and its location in `gate-1-body-scan.mjs`; the three lines in full with row ID and line number; a fixture test that asserts the exclusion is exactly those patterns.
 
 **Status.** Gate 1 learner-text check on the Mac: passed except the dangling count, which is pending the disclosure. Gate 1 open. No database change by this step (read-only scan). No publish.
+
+## 63. Founder decision on R-1 (2026-12-05)
+
+**Decision: option A.** Residual R-1 (per-network rate limiting on sign-in and verification) is accepted for Gate 1. The protection already built (send cooldown and daily cap, T08-D) stands for Gate 1. Per-network rate limiting is built before any public launch, scheduled in a later gate.
+
+**Scope.** This closes the R-1 condition for Gate 1 only. It does not approve public launch, AWS, or any production use. R-1 stays on the residual register until built.
+
+**Still open for Gate 1 close.**
+1. Dangling-connector count on the Mac: pending the three "able to:" exclusion disclosure (§62).
+2. R-3 (real provider flow awaits D11 provider selection): open residual; Gate 1 closes with it recorded, subject to the Founder's confirmation. Not decided here.
+3. R-4 (missing 404 test for absent auth routes): low risk; recorded as open for Gate 1; Arena 2 adds the test in the next Platform batch.
+
+**Status.** R-1 accepted. Gate 1 close waits for item 1 and the Founder's confirmation on item 2. No database change. No publish.
