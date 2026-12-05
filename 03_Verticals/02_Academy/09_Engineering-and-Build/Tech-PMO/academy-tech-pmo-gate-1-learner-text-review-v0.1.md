@@ -208,3 +208,36 @@ Corrections by Arena 1:
 - **Release preflight block.** Arena 2 says release preflight remains blocked independently of the residual gate, without naming the reason. The reason must be stated.
 
 Status: not release-ready. No publish. Founder publish request to follow only after R2 and R4 are verified and the count is explained.
+
+## 15. Arena 2 inline report (72e2189): decisions (Arena 1, 2026-12-05)
+
+Arena 2 pasted the report inline. Its contents are accepted as described, with the decisions below.
+
+### A. Count change (101 to 96)
+Accepted. Six rows reverted to the published label rendering (`fde-fqp-…-practice-v0.1` labelled links), and one row (`244e5f39`) is newly changed. Net −5.
+
+### B. The 144 newly removed sentences
+Decision by class (Arena 1; each class is applied to every matching row):
+
+| Class | Example (Arena 2 text) | Decision |
+|---|---|---|
+| R-a: approval scope or authorisation sentence | "Approval applies to the content and intended scope as written." / "It does not itself authorise learner release…" / "Approval does not authorise learner release or implementation." | **Remove** (internal). |
+| R-b: approval status | "F1 and F2 practice are approved as authored; F3 practice is now approved as authored." | **Remove** (internal). |
+| R-c: provenance and draft history | "Earlier references to draft review describe the pre-approval stage…" / "…retained in the FDE archive…" | **Remove** (internal). |
+| K-a: learner-facing limit with an approval clause | "This activity is not formal assessment, a score, a gate or learner-release approval." | **Rewrite**: keep the limit, drop the approval clause → "This activity is not formal assessment, a score or a gate." |
+| K-b: learner-facing limit about what is not available | "This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment." | **Rewrite**: keep the availability limit, drop the approval clause → "This is not a tutor script, a provided coding agent or an implemented practice environment." |
+| K-c: teaching instruction with an approval clause | "Continue the same fictional scenario and project from F1–F3; F1–F4 practice is approved as authored." | **Rewrite**: keep the instruction → "Continue the same fictional scenario and project from F1–F3." |
+| K-d: workload and review-state statements | "This is not assessment, a score or a release gate; workload remains unvalidated." | **Rewrite**: keep "This is not assessment or a score." Drop the release-gate and workload-review clauses. |
+| d1f49624 (line 24) and e8a422df (line 26) | mixed availability and approval text | **Arena 2 to propose the exact rewrite** of each sentence in full. Remove any clause about learner release or authorisation; keep availability limits. |
+
+Rules: a rewrite may only delete clauses; it may not add wording. Each distinct rewritten sentence template is listed once, with its before text, after text and row count, for the Founder publish request. Arena 2 must not invent new wording.
+
+### C. Nine link repairs
+**Accepted** as proposed. The removed clause "; see  and the F2 project application" points to a held, unpublished target. Arena 2 applies the proposed wording in the sandbox. The Founder approves the wording inside the publish request.
+
+### D. Release preflight and Mac guard
+- `pending-link-wording matched=108/117` clears once the nine repairs are applied.
+- The Mac baseline guard needs the F-2 published-target snapshot (T-2, row 1.96) and an intentional guard update. This is a separate work item. Arena 2 designs it, without running the Mac script, and reports the design in its next report.
+
+### Status
+Not release-ready until the K rewrites and the d1f49624 and e8a422df rewrites are applied and verified (zero residuals, zero dangling labels, all 117 match extraction from verified bytes). Then the Founder publish request.
