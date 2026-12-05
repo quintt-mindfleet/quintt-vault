@@ -893,3 +893,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Fix.** Replace that step with an explicit `unset` of the known AWS variable names, which returns 0 when a name is unset. Print progress at each step. List only the names of any remaining `AWS_` variables, never their values. The owner-check wrapper's own guard still refuses if any `AWS_` variable remains. The hash test stays before the owner check.
 
 **Status.** Owner check not run. Write not authorised. No database change. No publish.
+
+## 49. Owner check ran and stopped: `owner-assignment-not-verified` (Founder run, 2026-12-05)
+
+**Received.** Step-by-step block ran cleanly. Mac `origin` is `https://github.com/quintt-ai/quint-academy-platform.git`. No `AWS_` variables. The fetch moved the remote branch `4fd0131..1f8f815`. `HEAD` = `origin` = `1f8f815…`; hash test passed. The owner check printed `STOP owner-assignment-not-verified` and exited 1.
+
+**Meaning.** The guard did its job: the ID `c7fee5f7-0682-4e31-b941-4322758ac760` is not verified as the active simulated content-owner assignment on the Mac, with the expected email. No substitute owner is selected. Nothing was written.
+
+**Decision.** The write remains blocked. Arena 2 supplies a read-only listing (`--owner-list` or equivalent) that prints, for every simulated content-owner assignment in `academy_test`: the assignment ID, the account email, the role, active status, and creation time. Names and status only: no session, code, token, password, or entitlement values. The listing is run on the Mac after the same hash test. The result decides whether the expected ID in the owner check is wrong, or the assignment is absent. No ID is substituted without a Founder-visible match to `anand.ganesan@quintt.co.in`.
+
+**Status.** Owner check failed closed. Write not authorised. No database change. No publish.
