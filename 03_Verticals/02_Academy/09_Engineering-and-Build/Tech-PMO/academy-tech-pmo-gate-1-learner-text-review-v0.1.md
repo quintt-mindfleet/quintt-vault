@@ -822,3 +822,24 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Required before the write.** A read-only Mac check, run by the Founder from a committed script or a committed read-only query, which shows for `c7fee5f7-0682-4e31-b941-4322758ac760`: the owner-assignment record exists in `academy_test`; its account email is `anand.ganesan@quintt.co.in`; its platform-owner role is active; and it is not an enrolment or organisation membership. Arena 2 supplies the query. If the check fails or the ID is absent, STOP; no substitution.
 
 **Unchanged.** Conditions 1–5 in §41 still apply. The Founder's go (§39) applies only to a command that meets them and passes this check.
+
+## 43. Revised write path reviewed; owner check first (Arena 1, 2026-12-05)
+
+**Received.** Arena 2 revision committed on the Platform branch, `1f8f815`. No Mac command, database write or publish was run. Fixture tests: 25 passed, 0 failed; typecheck and shell syntax passed. No live PostgreSQL validation.
+
+**Review against §41 conditions.**
+1. **Read-only owner check (`--owner-check`).** Accepted. Checks the exact assignment ID and email, active simulated content-owner assignment, verified direct account, zero entitlements, and no enrolment or membership relation. Stops on any failure. No substitute owner.
+2. **Fingerprint guard.** Accepted. Checked before identity writes and again under the serializable content transaction's row locks.
+3. **Session route.** Accepted with a limit: it writes identity-code and session state for the checked existing account. It creates no account, owner assignment, enrolment or membership, and does not publish. These writes sit outside the content transaction.
+4. **Verifier.** Accepted. Read-only; checks per-row SHA-256 audit reasons; uses an advisory lock for this script's writer; exits nonzero with STOP on any missing row, count mismatch or unresolved state. Expected PASS: `changed=96 unchanged=21 version-tags-unchanged=117 published=117 publish-events=192 publish-attempts=192 audit-rows=384`.
+5. **No rerun rule.** Accepted: no rerun on STOP or missing verifier PASS.
+
+**Residual risk (accepted).** The write SQL has not run against live PostgreSQL. A failure before commit rolls back the content work and its audit inserts. The identity-session writes are the only side effects outside the transaction. The verifier and the owner check are the controls. Accepted on the basis that no scratch database is created in the shared Postgres (only `academy_test` changes) and that the owner check runs first.
+
+**Sequence (Founder).**
+1. Run the read-only owner check (§ revision, `--owner-check`). Send back its full output. If it does not pass, stop.
+2. Only after a passing owner check, and only after this review is confirmed: run the write command (`--execute`, reviewed hash `2796bc88…c3`). The wrapper runs the verifier automatically after the attempt.
+3. Send back the write's PASS or STOP line, and the verifier's PASS line.
+4. Never rerun the write after a STOP or a missing verifier PASS.
+
+**Status.** Owner check not yet run. Write not run. The Founder's go (§39) still applies to the write command only.
