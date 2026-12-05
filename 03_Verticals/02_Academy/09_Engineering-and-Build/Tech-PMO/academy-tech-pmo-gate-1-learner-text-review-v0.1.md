@@ -1235,3 +1235,25 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Open.** T13 object-access check still owed by Arena 2 (sandbox only). T14 not closed.
 
 **Status.** T14 proceeds with the interim rule. No migration. No publish. No Mac.
+
+## 72. T14 reported at `46abce1`; accepted on report with conditions; T13 stays open (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2 report).** Commit `46abce1` (fast-forward from `22b9cef`; reported): 4 files, 170 insertions. Verified accounts discover published AG and FDE lessons and read the first two of each. FDE beyond preview refused for all learners, including paid. Learner progress not used for access. AG beyond preview requires an active, time-bounded paid entitlement. 65 selected fixture tests passed (18 T14); typecheck passed. Not the full database suite.
+
+**Review against the plan and §71.**
+- Interim FDE rule applied as decided: refused unconditionally; truthful; tested. Accepted.
+- "First two AG/FDE lessons" read as two of AG and two of FDE, consistent with the four preview IDs already in the code. Accepted; Founder to confirm the reading when next reviewing the preview scope.
+- Learner progress not used for gating. Accepted.
+- Denial coverage (unverified, expired and revoked sessions, FDE beyond preview, AG without entitlement, unknown and unpublished or flagged objects, error leakage) is the right set. Accepted.
+
+**Condition 1 (entitlement writes) — R-5, open.** Arena 2 reports that the `academy_app` role can insert entitlement rows. The AG paid gate is therefore only as strong as that trust boundary. Required: Arena 2 confirms, by code search, that no learner-reachable route writes or updates entitlements. If one does, stop and report before any further work. Otherwise the gap is recorded as R-5 and closed in T23 (programme entitlements), which is where entitlements are issued. Until then the paid AG path is not production-grade, and nothing may rely on it for real payment.
+
+**Condition 2 (T13) — open.** The original T13 test file skipped all six tests (no unpublished clean row in the sandbox). The actual unpublished-row RLS denial is therefore untested. The read-only check of 117 published objects is accepted as partial evidence only. T13 closes when the unpublished-denial test runs on a disposable database (not `academy_test`, not the Mac). Arena 2 must not insert or publish rows in `academy_test` to make the test run.
+
+**Condition 3 (remote) — pending.** Arena 1 cannot read the Platform remote from this workspace, and the Mac is parked (§70). `46abce1` is accepted on report. It is verified at Mac consolidation. Later Arena 2 commits build on it; any non-fast-forward is a stop.
+
+**Condition 4 (test scope).** Run the full root suite on a disposable database, not `academy_test`, so the change is checked beyond the 65-test selection.
+
+**Completion source (design only, §71).** Received. Accepted as a proposal for review. Not built. Its design depends on T25–T27. No migration without separate approval. FDE beyond preview stays refused until built.
+
+**Status.** T14 accepted on report with conditions 1, 3 and 4. T13 open (condition 2). No publish. No Mac. No database change.
