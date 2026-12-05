@@ -1185,3 +1185,13 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 - C. Start Gate 3 owner module now, with the T43–T47 dependencies stubbed. Not recommended: stubs would hide the publication dependencies the plan requires.
 
 **Status.** Gate 3 dispatch held. Gate 1 (§67) stands only as the learner-text and seed gate. No database change. No publish. No Arena 2 instruction issued in this step.
+
+## 69. Founder decision: B2C continues in plan order (2026-12-05); T14 dispatched
+
+**Decision.** Founder chose option A (§68): Gate 1 stays closed as the learner-text and seed gate (§67). B2C continues in plan order, T14 to T32. Gate 3 is held.
+
+**T14 dispatch.** `academy-tech-pmo-arena2-b2c-t14-dispatch-v0.1.md`. Scope: direct AG/FDE discovery; first two AG/FDE lessons previewed only after verification; FDE beyond preview only after verified full AG completion and an applicable entitlement. No publish, seed change, migration, deployment, AWS or Mac command in this task.
+
+**T13 status.** Done for the publish and read on the Mac (row 1.90; republish and verifier §59; body scan §62). Not closed: the plan requires "object access independently checked", and Arena 2 has not yet reported that check. T13 closes when it is reported.
+
+**Status.** T14 dispatched, awaiting Arena 2 report. No database change. No publish.
