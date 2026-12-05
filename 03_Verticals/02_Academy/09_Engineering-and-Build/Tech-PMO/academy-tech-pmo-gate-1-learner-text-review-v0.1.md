@@ -644,3 +644,26 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 6. Rerun the gate and the read-only dry run. Report the preflight count and the changed-row count. Expected changed count: 96 (95 plus `52bccaea`). Expected unchanged: 21. Regenerate both tables and report SHA-256 values.
 
 **Status.** Nothing published. No database write. No Mac step. Founder publish approval is required after these steps.
+
+## 32. Paragraph review complete; inventory of removed bare links required before the publish request (Arena 2 report on candidate `d6c7e99`, 2026-12-05)
+
+**Result.** Changed set 96; unchanged 21; read-only dry run PASS (117 matched; zero pre-hash mismatches; no write mode run). Gate: preflight 117/117; residuals, stop hits, dangling connectors and name fragments 0; extraction clean 117/117; Node 26.14.0 targeted 121, root 242; typecheck passed. Tables committed as `d6c7e99`: changed SHA-256 `5aceb4f0…b80`; unchanged SHA-256 `025fd220…5b8`? (see the table commit; Arena 1 records the full hashes in the publish request).
+
+**Accepted.**
+- All 34 F-2 title rows and `ae5a853f` and `be2b691b` (targets published; titles equal the text after " — ").
+- `52bccaea` A6 sentence restored (review §12, index 147; wording flagged in the publish request).
+- `c334bf47` line 17 trailing space removed.
+- The case-identity paragraphs `b6286940`, `4f482ca2`, `2dd256cc` (review §12, indices 3, 5, 7): status segment removed, case-identity line kept. Each has 12 asterisks, all in bold teaching labels (`Case identity:`, `Context:`, `Suggested use:`). Each body has 76 asterisks in total, all teaching labels (also `Case facts:` and `Your task:`). Note: these restored lines are learner content that the published text lacks; they are listed in the publish request as additions.
+- Trailing spaces at paragraph ends in the candidate, and the double space in "General service operations  ·": accepted as not learner-visible; no further change required. Arena 2 must add no other whitespace.
+
+**Required before the publish request.** Arena 2 reports an inventory of every bare wiki-link removed in any changed row (for example "from [[…]]" in "Use your chosen fictional pack from [[…]]", "see [[…]]" in the F-series "Use the same fictional scenario…" sentences, and any other clause removed). For each:
+- row ID (8 characters) and line;
+- target slug;
+- published yes/no (among the 117);
+- the action taken.
+
+**Rule.** F-2 requires a published target to be rendered by its title, not removed. A removal is valid only where the target is not published. If any removed link has a published target, Arena 2 stops for that row and reports it; Arena 1 decides the wording.
+
+**Publish request (to follow).** Once the inventory passes, Arena 1 prepares the publish request for the Founder. It will list: the 96 changed rows; the rewrites g1–g4 and the §27 table; the F-2 title renderings (34, plus `ae5a853f` and `be2b691b`); the R11 and removal inventory; the A6 sentence flagged as the Founder-approved rewrite; the case-identity restorations (as additions); and the dry-run result. The Founder's approval is needed before any Mac step. Nothing is published.
+
+**Status.** Nothing published. No database write. No Mac step.
