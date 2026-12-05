@@ -1,0 +1,94 @@
+---
+title: "Academy Tech PMO — T13b verification and rule correction (v0.1)"
+type: vertical-kb
+status: decision-recorded
+version: v0.1
+date: 2026-12-04
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+tags: [academy, tech-pmo, arena-2, t13b, verification, publish-gate]
+---
+
+# T13b verification and rule correction (v0.1)
+
+Arena 2 reported T13b at Platform commit `cb89613` (branch `arena/4250bc0b-quint-academy-platform`). This record gives Arena 1's verification, the decision it leads to, and the corrected rule set for re-run as T13b-r1.
+
+## 1. What Arena 2 reported
+
+- 117 rows processed; 116 CLEAN; 1 residual (`ag-fqp-m04-l02-v0.1.md`, learner-body line 15, pattern `Founder-approved`).
+- Rule totals: 24 blockquotes removed; 117 CHANGELOG sections removed; 161 wiki links transformed; 101 approval blocks processed; 8 blank-line runs collapsed.
+- The 24 flagged rows are extraction-clean but stay blocked by `review_flags`.
+- Migration `0019_learner_extraction.sql` adds the stored body, status and rules. Publish refuses residual or not-run rows in both the CLI and the database. Read service returns `learner_body` only for published rows.
+- Verify report: 117 rows, generated from captured Drive observations (`content-seed/drive-observations.tsv`), not a fresh live query.
+- Lost policies: the log shows migration `0002` replayed after `0012`, failing on `s.token`. Migration `0002` drops both app policies before recreating them. The invoking command is not identified.
+- Root suite 188 passed, 1 failed (`toolchain.test.ts` Node-26 check; sandbox Node v22.22.3). Typecheck passed.
+
+## 2. What Arena 1 verified (vault mirror, read-only)
+
+| Check | Result |
+|---|---|
+| Vault mirror bytes vs manifest v0.2 MD5, all 117 load rows | 117 of 117 match. No missing files. |
+| Residual `ag-fqp-m04-l02-v0.1.md` | Line 4 of the source carries the bold label "**Founder-approved and locked written lesson.**" with learner-facing sentences in the same paragraph ("All scenarios in this lesson are fictional; practice is formative…"). The label is internal and must be removed; the fictional and formative sentences are learner-safe and are kept. |
+| Arena 1 independent run of the rules, residual scan on the learner body | Not clean. Hazards below remain after Arena 2's stated rules. |
+
+Learner-body hazards Arena 2's residual pattern does not cover (checked by Arena 1 on the vault mirror after the stated rules):
+
+1. **Links to the private vault repository, learner-visible.** Six `seed` FDE lessons (`fde-m01-u01-l01` to `fde-m01-u02-l03`) carry "Adapted from [...](https://github.com/quintt-mindfleet/quintt-vault/…)" provenance lines. The pattern `github.com` and `quintt-vault` is not in the residual list.
+2. **Founder-review wording outside the first five blocks, not caught by "Founder-approved".** Examples: "**Founder-reviewed and approved written lesson.** The Founder approved…" (FDE lessons, 81 files contain a Founder-review or draft reference somewhere in the learner body), "Draft for Founder review" (the 8 FDE FQP files), "Earlier draft references describe the pre-approval stage" (FDE F1 and practice files), and "Status: Founder-approved" inside the AG case-identity line.
+3. **Approval label in mixed paragraphs.** The eight AG FQP lessons, three AG case files and nine AG practice files keep "**Founder-approved and locked…**" or "**Founder-approved practice content.**" as a lead-in sentence in a paragraph that also carries learner-facing text. Arena 2's residual check passes these only if the lead-in was removed with the paragraph; Arena 2 must report which.
+
+Arena 1's count is not a reproduction of Arena 2's code. It shows that Arena 2's residual pattern is too narrow and that its "116 CLEAN" overstates the result for the learner body.
+
+## 3. Decision (Arena 1)
+
+- **Rejected for publish readiness:** the "116 CLEAN" result. The T13b extraction is accepted in principle, but the residual pattern and the sentence-level rules must be corrected and re-run.
+- **Still blocked:** all 24 flagged rows. Clearing `review_flags` waits for T13b-r1 verification and the Founder's decision on flag clearance (see the question to the Founder).
+- **Not published:** no row is published by this work. Learner release is a separate Founder decision.
+- **Migration 0002 replay (defect logged):** the cause is recorded. It is not fixed in this round. Mac consolidation uses the clean reset path only. Migration `0002` must not be replayed on an evolved database, and `migrate.sh` is not run on an evolved database. Defect owner: migration tooling, to be fixed before the Mac merge.
+- **Lost policies:** `identity_account_app` and `identity_session_app` were restored in the sandbox. No further reset is authorised without a report first.
+
+## 4. Relayable prompt: T13b-r1 (for Arena 2)
+
+```
+ROLE: Arena 2, Platform repository. Implement, test and report. Do not deploy.
+
+BRANCH: arena/4250bc0b-quint-academy-platform, on cb89613. Keep apps/api/src/server.ts out of commits. Keep google_drive/ untracked. Do not touch main, auth, infrastructure, AWS, or migrations 0001–0019 (except the 0019 comment fix below).
+
+GOAL: learner bodies for all 117 rows contain no internal text. Re-run extraction from the committed mirror, not from stored bodies.
+
+A. EXTRACTION RULES (add to the existing rules; keep the rest)
+1. Remove any blockquote line that matches the authoring pattern (existing).
+2. Remove the CHANGELOG section (existing).
+3. Replace wiki links (existing).
+4. Remove the bold lead-in sentence of any paragraph whose text matches "Founder-approved", "Founder-reviewed", "Founder reviewed", "approved and locked", "Draft for Founder review" or "Status: Founder-approved". If the paragraph has learner-facing sentences after the lead-in, keep those sentences and remove only the lead-in. Learner steps and instructions are never removed.
+5. Remove every sentence in the learner body that contains the word "Founder" (case-insensitive), anywhere in the body. Remove every sentence that contains "Earlier draft references", "pre-approval", "PR #", "github.com", "quintt-vault", or "Draft for Founder review".
+6. For markdown links whose URL contains "github.com" or "quintt-vault", keep the link text only if it is learner-facing; otherwise remove the whole line. Report which.
+7. Keep "authorise", "internal quality note", "internal" and "approved" wherever they describe the subject matter (for example "an internal quality note" in a lesson about evaluation). Do not remove them unless they match rules 4–6.
+8. Collapse blank-line runs (existing).
+
+B. RESIDUAL CHECK (on the learner body after A)
+CLEAN only if none of these match, case-insensitive, anywhere in the body: "founder", "github.com", "quintt-vault", "PR #", "delivery note", "[[", "CHANGELOG" (case-sensitive), "Earlier draft", "pre-approval", "approved and locked", "Draft for", "Status: Founder".
+Store the result per row, with the matched line for any residual.
+
+C. FIX MIGRATION 0019 COMMENT (no logic change)
+Migration 0019's header comment says the residual check passed for the 116 rows. Correct it to describe the rules above and the residual pattern list. No behaviour change.
+
+D. REPORT (required)
+1. Commit hash, pushed branch.
+2. Rule counts: rules 4, 5, 6 totals; how many learner bodies changed.
+3. Residual count after re-run (expected 0). For any residual: row, line, matched pattern.
+4. Per-class counts: rows with a github/quintt-vault link removed; rows with a Founder sentence removed; rows with a lead-in removed.
+5. The mixed-paragraph list: for each paragraph where sentences were kept after a lead-in, give the file name and the removed lead-in text (first 80 characters). Arena 1 uses this to check learner text.
+6. Drive IDs: give the Drive file IDs and checksums from content-seed/drive-index.tsv (IDs and checksums only, no lesson text) so Arena 1 can run a live Drive check. Repo commit of drive-index.tsv is already approved.
+7. Tests: add a test for each new rule (github link removal; Founder sentence removal; lead-in with learner sentence kept). Root suite and typecheck. Report the existing toolchain.test.ts failure separately.
+8. Deviations, stated plainly.
+
+Do not publish any row. Do not change review_flags. Do not reset or drop any database object.
+```
+
+## 5. Change record
+
+| Revision | Change |
+|---|---|
+| v0.1 (2026-12-04) | Arena 1 verification of T13b (`cb89613`): mirror checksums verified; "116 CLEAN" rejected; residual pattern widened; T13b-r1 relay issued; migration 0002 defect logged; flag clearance pending Founder decision. |
