@@ -1138,3 +1138,13 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 - Review of the R-4 commit by Arena 1; then Gate 1 close recorded.
 
 **Status.** R-1 accepted (§63); R-3 accepted as open (this section). Gate 1 close waits only on R-4. No database change in this step. No publish.
+
+## 66. R-4 test reported at `22b9cef`; remote not yet verified (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2 report).** `tests/integration/auth-unknown-route.test.ts` added, test file only. Covers POST and GET to two unknown auth paths; asserts the standard 404 shape (`statusCode`, `error`, `message`), with no stack trace or route list. Fake in-memory pool; no seed, publish, database or Mac path. Fixture tests 47 passed; typecheck passed (Node 26.14.0). Fast-forward from `072ca11` reported as `22b9cef4118f577f669ee847aaf578cbcf0f4a29`.
+
+**Review.** Scope is right: test only, no route or auth change. One note for the record: the 404 shape is Fastify's default error body, not the application's own `{error: "not_found"}` tombstone shape. The test pins what the app returns; it does not change it. Accepted as R-4 coverage.
+
+**Not verified.** Arena 1 cannot read the Platform remote (`ls-remote` from this workspace returns "Repository not found"). Per the rule for Arena 2 push reports, the commit is not counted as landed until a remote fetch shows it. Requested: Founder runs `git fetch origin` and `git ls-remote origin refs/heads/arena/4250bc0b-quint-academy-platform` on the Mac, and reports the SHA, which should be `22b9cef4118f577f669ee847aaf578cbcf0f4a29`.
+
+**Gate 1 status.** R-4 open until the remote shows `22b9cef`. Once it does, Gate 1 is recorded as closed with R-3 open (§65) and R-1 accepted (§63). No database change. No publish.
