@@ -974,3 +974,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 3. Founder runs the write only after (1) and (2) pass review. The Founder's go (§39) applies to that reviewed command only.
 
 **Status.** Owner check passed. Dry run and write not yet run at this commit. No database change. No publish.
+
+## 55. Read-only dry run PASS at `8d4a85b8`; write command still outstanding (Founder run, 2026-12-05)
+
+**Received.** Clean block: branch confirmed; fetch reported up to date; HEAD = `8d4a85b8…`; hash test passed. Dry run exit 0: `PASS dry-run rows=117 changed=96 unchanged=21 pre-hash-mismatches=0 planned-unpublish=96 planned-replace=96 planned-verify=96 planned-publish=96 fingerprint=2796bc8815fbf8e1408a799f919a1d406c50010ab6e9b33e25c8c66d9ace08c3`. The 96 PLAN lines match the §38 set (same row list and hashes as the earlier dry run at `4fd0131`).
+
+**Check.** The fingerprint equals the reviewed plan hash in the write command. Counts equal §38.
+
+**Not yet authorised.** The write command pinned to `8d4a85b8…` has not been received. Arena 1 has requested it, with the list of write-path changes since `1f8f815`. The Founder does not run any write until Arena 1 has reviewed that command. The Founder's go (§39) applies to the reviewed command only.
+
+**Status.** Owner check passed (§54). Dry run passed at this commit (§55). Write not run. No database change. No publish.
