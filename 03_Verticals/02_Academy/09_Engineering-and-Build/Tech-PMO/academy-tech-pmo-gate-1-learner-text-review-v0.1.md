@@ -295,3 +295,29 @@ Corrections to §16:
 Rules for Arena 2 after this decision: apply R1 to R8, K1 to K9 and M2; the two approved mixed sentences; the nine link repairs. Any sentence still uncovered after this application is a STOP again.
 
 Status: not release-ready until Arena 2 reports zero uncovered sentences, zero residuals in all 117 rows, zero dangling labels, zero name fragments, and all 117 bodies matching extraction from verified bytes.
+
+## 18. Stop rule narrowed to internal-status phrases (Arena 2 STOP on prototype, 2026-12-05)
+
+**What happened.** Arena 2 applied the templates from §17 to a prototype. Its stop rule flagged 586 sentence occurrences in 115 rows. Most are ordinary teaching sentences that contain the words "approve", "authorised" or "release", for example "A dispatcher at Harbour Dairy Distribution approves a suggested delivery order." (`2c53c98d`, line 31) and "Here, the stated scenario says the dispatcher can approve or change the suggestion." (line 89). Those sentences must stay.
+
+**Cause.** The stop rule in §16 used plain keywords ("approv", "authoris", "release", "workload"). That is too broad. It treats teaching vocabulary as internal status. The fault is in the rule, not in the content.
+
+**Decision.** The stop rule now matches only the following internal-status phrases. A sentence is uncovered only when it contains one of these and is not already covered by R1–R8, K1–K9 or M2.
+
+| Class | Phrase pattern (case-insensitive unless stated) |
+|---|---|
+| Founder status | `Founder[- ](approved\|reviewed)`, `Founder approved`, `Founder reviewed`, `Draft for Founder`, `awaiting Founder review`, `Founder review` |
+| Approval status | `approved as authored`, `approval (applies\|does not\|is not)`, `Content approval`, `pre-approval stage`, `draft review` |
+| Release or access status | `(does not\|not) authori[sz]e (real )?learner`, `authori[sz]e learner release`, `learner release (remains\|or operational)`, `learner-release approval`, `operational (release\|approval\|use)`, `release gate` |
+| Review state | `workload remains unvalidated`, `unvalidated` (only where it follows a workload or assessment statement) |
+| Provenance | `retained in the FDE archive`, `legacy archive`, `retain appropriate attribution`, `verify .{0,80} before learner release` |
+| Labels | `\*\*Status:\*\*` (bold label only), `locked (document\|written lesson\|F1 content)` |
+| Machinery | `\[\[`, `quintt-mindfleet`, `github\.com/quintt` |
+
+Not in the stop list: the plain words "approve", "approves", "approved" (in ordinary teaching use), "authorise" and "authorised" (in ordinary teaching use), "release" (in ordinary teaching use), and "Founder" in a teaching example kept under option A.
+
+**Acceptance.** Arena 2 reports only sentences that match this list and are not covered. Each one is quoted in full, with row ID and source line. A cap of 40 lines per report applies; further matches are sent in batches. Teaching sentences are not reported.
+
+**Residuals.** The prototype left residual flags on 14 rows. Arena 2 must give the exact matched phrase and the sentence for each. No row is cleared until its residuals are explained.
+
+**Status.** Not release-ready. No publish. No Mac step.
