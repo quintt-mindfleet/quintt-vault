@@ -1148,3 +1148,25 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Not verified.** Arena 1 cannot read the Platform remote (`ls-remote` from this workspace returns "Repository not found"). Per the rule for Arena 2 push reports, the commit is not counted as landed until a remote fetch shows it. Requested: Founder runs `git fetch origin` and `git ls-remote origin refs/heads/arena/4250bc0b-quint-academy-platform` on the Mac, and reports the SHA, which should be `22b9cef4118f577f669ee847aaf578cbcf0f4a29`.
 
 **Gate 1 status.** R-4 open until the remote shows `22b9cef`. Once it does, Gate 1 is recorded as closed with R-3 open (§65) and R-1 accepted (§63). No database change. No publish.
+
+## 67. R-4 closed; Gate 1 closed locally with R-3 open (Arena 1 decision, 2026-12-05)
+
+**R-4 verified.** Founder ran `git ls-remote` and `git log` on the Mac: `origin/arena/4250bc0b-quint-academy-platform` = `22b9cef4118f577f669ee847aaf578cbcf0f4a29`, with `072ca11` and `7ea67ff` directly below. The R-4 test (`tests/integration/auth-unknown-route.test.ts`) is on the remote. Closed. The 404 shape it pins is Fastify's default; not changed by this commit.
+
+**Gate 1 close conditions, as met.**
+- Learner text: republish done (§59, `PASS republish rows=96`; `PASS verification changed=96 unchanged=21 version-tags-unchanged=117 published=117 publish-events=192 publish-attempts=192 audit-rows=384`). Mac body scan at `7ea67ff`: `PASS body-scan published=117 changed=96 unchanged=21 stops=0 dangling=0 wiki-links=0 name-fragments=0 case-identities=3 body-mismatches=0` (§62). Dangling exclusion accepted (§64).
+- Seed: 117 load rows loaded and published on the Mac (row 1.90); Drive cross-verification (117/117 MD5) reported earlier.
+- Auth: complete on the simulated local route (T07, T08; unknown-route coverage R-4). Real provider flow is not built (R-3).
+- Residuals: R-1 accepted (§63), per-network rate limiting built before public launch. R-3 open (§65), D11 before any real sign-up. R-4 closed (this section).
+
+**Gate 1 status.** Closed locally. This is not AWS, not public launch and not production. No further publish is approved by this step.
+
+**Conditions carried forward.**
+1. No real email provider is connected before D11 (§65).
+2. R-1 per-network rate limiting is a launch prerequisite, scheduled in a later gate (§63).
+3. Mac working copy is at `7ea67ff`; fast-forward to `22b9cef` before any Mac command that pins HEAD.
+4. Gate 1 "complete auth" is met on the simulated route only; the real flow is a named gap (§65).
+
+**Next.** Gate 2 (B2B) and Gate 3 (platform owner module) locally, per the Founder's priority. The Gate 3 owner module scope and the Gate 2 scope need a Founder decision before Arena 2 is dispatched.
+
+**Status.** Gate 1 closed locally, R-3 open under conditions. No database change in this step. No publish.
