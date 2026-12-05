@@ -843,3 +843,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 4. Never rerun the write after a STOP or a missing verifier PASS.
 
 **Status.** Owner check not yet run. Write not run. The Founder's go (§39) still applies to the write command only.
+
+## 44. Owner check not yet evidenced (Founder run, 2026-12-05)
+
+**What was received.** The Founder pasted the §43 owner-check command in zsh. The terminal printed only the prompt: no owner-check output, no PASS or STOP line.
+
+**Possible causes (not established).** (a) A `test` step in the `&&` chain failed silently, so later steps, including the owner check, did not run. (b) The pasted text was altered: the script path appeared as `++tooling/local/scripts/[mac-gate-1-republish.sh](…)++`, which is not a valid command. If the path was mangled and the command ran, bash would print an error, and none appeared.
+
+**Decision.** The owner check is not passed. The write is not authorised by this event. The Founder re-runs the check as one clean block, with the exit status printed afterwards, and sends the full output back. No write runs until a passing owner check is recorded and §43 is confirmed.
+
+**Status.** Owner check pending. Write not run. No database change. No publish.
