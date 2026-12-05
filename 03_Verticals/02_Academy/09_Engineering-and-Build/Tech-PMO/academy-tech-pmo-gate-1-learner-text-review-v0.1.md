@@ -158,3 +158,22 @@ Arena 2 regenerated the preview at `2d32f5f` (Platform, sandbox only). Published
 - Status: **not ready to publish.** 102 rows are flagged by design while Founder sentences are undecided.
 
 Arena 1 cannot open the ledger link from the report (fetch failed). Arena 1 needs the ledger in the report text, in batches, to decide each sentence against option A. Decisions will be recorded here.
+
+## 12. Arena 1 decisions on the 151 Founder sentences (2026-12-05)
+
+Basis: option A (plan row 1.94). Arena 2's "keep" and "remove" proposals were not accepted as they stood. Each entry is decided below by index in the ledger that Arena 2 sent in the report text (batches 1 to 3, indexes 1 to 151, order preserved). The 151 indexes are each assigned exactly once.
+
+| Decision | Indexes | Count | Reason |
+|---|---|---|---|
+| Remove whole sentence (bold approval or status label, "Draft for Founder review", "Founder-approved and locked", "Founder-approved practice content") | 2, 4, 6, 8–18, 20, 22–27, 29, 30, 32, 33, 35, 36, 38, 39, 41, 42, 44, 45, 47, 49, 51, 53, 55 … 103 (every odd index from 47 to 103 that is a label), 105–141, 143–146, 149–151 | see note | Approval and status labels are internal (option A). |
+| Remove segment only: "· **Status:** Founder-approved" | 3, 5, 7 | 3 | The case-identity line (context and suggested use) is learner content and is kept. Only the status segment is deleted. |
+| Remove whole sentence (plain approval statement) | 31, 34, 37, 40, 43 ("The Founder reviewed and approved F1."); 46, 48, … 104 (every even index, "The Founder approved all FDE lessons as authored.") | 5 + 30 | Approval status, not teaching. |
+| Remove whole sentence (internal governance or review, not a teaching example) | 1 (legacy-source note, Founder review of framework), 21 (Founder's curriculum and faculty authority), 28 (approval of candidate-involvement mechanism), 142 (assessment standard awaiting Founder review), 148 (US/EU processing "acceptable in principle to the Founder") | 5 | Internal governance and release or access wording. Index 148 is also an unapproved policy position (provider decision D11 is open) and must not reach learners. |
+| Keep | 19 (Ambedkar teaching illustration: "The Founder's constitutional illustration…") | 1 | Teaching example. Option A. |
+| Rewrite, attribution only, substance kept | 147 ("The Founder selected a reviewable record…") | 1 | Teaching content kept. Attribution to the Founder removed; the wording change is listed in the publish request for the Founder to see. |
+
+Notes:
+- The residual gate counts only internal-phrase matches, not every Founder mention. Teaching mentions (19) must pass. The gate is listed in the relay (Arena 2).
+- Arena 2's "review flags after removal" simulation (94 rows still flagged) reflects the broad Founder rule, not the content. It is superseded by the rule change.
+- The `locked` usage in 3 rows (accepted in §3) is not a status label and is not on the gate list.
+- Index 147 and 19 are the only Founder sentences that remain.
