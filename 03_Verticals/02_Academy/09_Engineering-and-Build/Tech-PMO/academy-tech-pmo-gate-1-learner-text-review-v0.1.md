@@ -1012,3 +1012,18 @@ Arena 1 accepts this. Condition: Arena 2 confirms the write path does not call t
 **Release.** When Arena 2 confirms, Arena 1 records it here and tells the Founder to run the command. Any change to the command requires a new review.
 
 **Status.** Write not run. Owner check and read-only dry run passed at `8d4a85b8` (§54, §55). No database change. No publish.
+
+## 58. Owner-list condition confirmed; write released (Arena 1, 2026-12-05)
+
+**Founder re-run.** Dry run at `8d4a85b8`, HEAD pinned: `PASS dry-run rows=117 changed=96 unchanged=21 pre-hash-mismatches=0 planned-unpublish=96 planned-replace=96 planned-verify=96 planned-publish=96 fingerprint=2796bc8815fbf8e1408a799f919a1d406c50010ab6e9b33e25c8c66d9ace08c3`; exit 0. The fingerprint matches the reviewed command.
+
+**Condition (§56) confirmed by Arena 2 with line references, at `8d4a85b8`.**
+1. `args()` requires exactly one mode. `main()` dispatches owner-list (line 149), owner-check (150), verify (151) and dry run (152). Execute runs preflight and session issuance (123–140, 153–154), then the locked recheck and apply (155–158). Neither execute nor verify reaches the owner-list branch or calls `listOwners`. The shell's automatic verifier is invoked at `mac-gate-1-republish.sh:30–33`.
+2. `listOwners` (`mac-gate-1-republish-checks.mjs:21–31`) runs only `SELECT` queries. Its only CLI call is the `--owner-list` branch (line 149).
+3. The helper is exported (line 21) and imported (`mac-gate-1-republish.mjs:14`). Importing does not call it. The write path calls the distinct `checkOwner`.
+
+Arena 1 has not read the repository; the condition rests on Arena 2's line references and the dry-run and owner-check results at this commit. The Founder's run output is the final check.
+
+**Release.** The Founder's go (§39, final go §57) applies to the reviewed command in §56 at `8d4a85b8`, and is now released. The write is run once. Its output is sent back in full.
+
+**Status.** Write released; not yet run at the time of this entry. No database change yet. No publish yet.
