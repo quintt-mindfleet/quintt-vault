@@ -1195,3 +1195,24 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **T13 status.** Done for the publish and read on the Mac (row 1.90; republish and verifier §59; body scan §62). Not closed: the plan requires "object access independently checked", and Arena 2 has not yet reported that check. T13 closes when it is reported.
 
 **Status.** T14 dispatched, awaiting Arena 2 report. No database change. No publish.
+
+## 70. Mac activities parked; remaining development through Arena 2 only (Founder, 2026-12-05)
+
+**Founder instruction.** The Founder is away from the Mac and works from mobile. All Mac activities are parked. Remaining development runs Arena 1 to Arena 2 only. The Mac consolidated pass happens when the Founder confirms Mac access.
+
+**Immediate Mac activities.** None outstanding. The Mac body scan at `7ea67ff` is complete (§62). The republish and verifier are complete (§59). The Mac working copy is at `7ea67ff`, one commit behind the Platform remote tip `22b9cef`; this fast-forward is parked to the consolidated pass.
+
+**Parked to the consolidated Mac pass.**
+1. Fast-forward Mac Platform working copy `7ea67ff` → `22b9cef` (and later tips).
+2. Mac consolidated gate for T06–T08, L-01, I-01 (plan row 1.28).
+3. Any Mac run, publish or database command, including the Mac publish (separate go).
+4. Mac dependency list, curriculum copy and PNG copy (already parked).
+5. Mac owner-bootstrap audit reconciliation (`405cf79`, `c7fee5f7-…`), open since §51.
+
+**Standing rules while parked.**
+- Arena 2 dispatches contain no Mac commands. Arena 2 uses its sandbox and fixture tests only.
+- Arena 2 sandbox `academy_test` holds pre-revision learner text. It is not the reference for learner-facing checks. The reference is the Mac (§59, §62).
+- No publish, seed change or database write outside sandbox tests.
+- No AWS. No deployment. No real email provider before a D11 decision (§65).
+
+**Status.** Mac parked. No database change. No publish. Next report: Arena 2 T14 reply.
