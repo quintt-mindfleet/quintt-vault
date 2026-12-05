@@ -1,0 +1,67 @@
+{
+  "version": "gate1-learner-text-rules-v0.2",
+  "recorded": "2026-12-05",
+  "decisions_source": "academy-tech-pmo-gate-1-learner-text-review-v0.1.md sections 10, 12 to 18 (plan rows 1.94 to 2.05)",
+  "scope": {
+    "drive_root_folder_id": "1zyu9m0CEO4e2p_0OoBo4QRixmB6gGjiw",
+    "drive_programmes_folder_id": "1yrFzCQqNNBR8ehv-9JmlEmsobGu8Et2m",
+    "manifest_drive_file_id": "1jUKpV1bBtzfMdR9zewN6QjtWPz-VFwMT",
+    "manifest_md5": "e13ebedd8f2f273fa673335c4b8664f2",
+    "path_base": "manifest relative_path is relative to the 12_Programmes folder",
+    "load_decisions": ["seed", "seed-fqp-lesson", "seed-practice"],
+    "expected_load_rows": 117
+  },
+  "steps": [
+    "1. Source check: for each load row, resolve relative_path under 12_Programmes in Drive; read the file's md5Checksum; it must equal the manifest md5 for that row. Count matches. Any mismatch or missing file stops that row and is reported by row ID.",
+    "2. Extraction: extract learner body from the checksum-verified bytes using the existing extractor and its sentence segmenter. Do not add a generic sentence splitter. Confirm 117 extracted bodies.",
+    "3. Apply rules in this order: L1, rewrite_exact, rewrite_pattern, remove_sentence. Log sentences changed and rows affected for each rule.",
+    "4. Stop scan: apply stop_patterns to the result. Report every hit with row ID (first 8 characters), source line and full sentence. Do not change a hit. Reports go out in batches of at most 40 lines.",
+    "5. Residual flags: recompute review_flags per row from the result. Zero required in all 117 rows. Any residual must be explained phrase by phrase.",
+    "6. Link checks: the nine link repairs stay in place. Dangling-label count must be zero. Pending-link-wording check must be 117/117.",
+    "7. Name fragments: zero required.",
+    "8. Tests under Node 26.14.0: targeted content-seed and guard tests, root suite, typecheck. Report counts.",
+    "9. Roll back all database work. Do not persist changes to published rows. Do not publish. Do not run the Mac script."
+  ],
+  "L1_bold_labels": {
+    "remove": "the literal label token '**Status:** ' at the start of a line (keep the text after it)",
+    "never": "change anything inside fenced code blocks; keep TypeScript and code examples"
+  },
+  "rewrite_exact": [
+    {"id": "M1", "from": "This is not a learner-release approval, a tutor script or an implemented coding environment.", "to": "This is not a tutor script or an implemented coding environment."},
+    {"id": "M2", "from": "Prepared audio, the coding environment, external agents and learner release are not authorised or assumed.", "to": "Prepared audio, the coding environment, external agents are not assumed."},
+    {"id": "K1", "from": "This activity is not formal assessment, a score, a gate or learner-release approval.", "to": "This activity is not formal assessment, a score or a gate."},
+    {"id": "K2", "from": "This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment.", "to": "This is not a tutor script, a provided coding agent or an implemented practice environment."},
+    {"id": "K4a", "from": "This is not assessment, a score or a release gate; workload remains unvalidated.", "to": "This is not assessment or a score."},
+    {"id": "K4b", "from": "This is not formal assessment, a score or a release gate; workload remains unvalidated.", "to": "This is not formal assessment or a score."},
+    {"id": "K5", "from": "This is not a formal assessment, score, progression gate or learner-release approval.", "to": "This is not a formal assessment or score."},
+    {"id": "K6", "from": "This activity is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated.", "to": "This activity is not formal assessment or a score."},
+    {"id": "K7", "from": "Use is limited to suitable formative activities after checking fit; learner release remains separate.", "to": "Use is limited to suitable formative activities after checking fit."},
+    {"id": "K8", "from": "This lesson does not authorise real learner access or certify anyone.", "to": "This lesson does not certify anyone."},
+    {"id": "K9", "from": "This is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated.", "to": "This is not formal assessment, a score."}
+  ],
+  "rewrite_pattern": [
+    {"id": "K3", "pattern": "; F\\d+(?:\u2013F\\d+)? practice is (?:now )?approved as authored(?=\\.)", "replace": ""}
+  ],
+  "remove_sentence": [
+    {"id": "R1", "pattern": "^Approval applies to the content and intended scope as written\\.$"},
+    {"id": "R2", "pattern": "^It does not itself authorise learner release\\b.*$"},
+    {"id": "R3", "pattern": "^Approval does not authorise learner release or implementation\\.$"},
+    {"id": "R4", "pattern": "^[^.]*\\bapproved as authored\\.$"},
+    {"id": "R5", "pattern": "^Earlier references to draft review describe the pre-approval stage\\b.*$"},
+    {"id": "R6", "pattern": "retained in the FDE archive"},
+    {"id": "R7", "pattern": "^Content approval is not learner release or operational approval\\.$"},
+    {"id": "R8", "pattern": "^Content approval does not authorise learner release or operational use\\.$"}
+  ],
+  "stop_patterns": {
+    "founder_status": ["Founder[- ](approved|reviewed)", "Draft for Founder", "awaiting Founder review", "Founder review"],
+    "approval_status": ["approved as authored", "approval (applies|does not|is not)", "Content approval", "pre-approval stage", "draft review"],
+    "release_or_access_status": ["(does not|not) authori[sz]e (real )?learner", "authori[sz]e learner release", "learner release (remains|or operational)", "learner-release approval", "operational (release|approval|use)", "release gate"],
+    "review_state": ["workload remains unvalidated"],
+    "provenance": ["retained in the FDE archive", "legacy archive", "retain appropriate attribution", "verify .{0,80} before learner release"],
+    "labels": ["\\*\\*Status:\\*\\*", "locked (document|written lesson|F1 content)"],
+    "machinery": ["\\[\\[", "quintt-mindfleet", "github\\.com/quintt"],
+    "case": "case-insensitive"
+  },
+  "not_in_stop_list": ["approve", "approves", "approved in teaching use", "authorise and authorised in teaching use", "release in teaching use", "Founder in a teaching example kept under option A"],
+  "publish_gate": "Not release-ready until: 117 source checks pass; stop-scan hits are zero or each explained; residual flags zero in all 117 rows; link checks pass; tests pass. Publish needs a separate Founder approval listing changed rows and wording changes."
+}

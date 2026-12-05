@@ -321,3 +321,21 @@ Not in the stop list: the plain words "approve", "approves", "approved" (in ordi
 **Residuals.** The prototype left residual flags on 14 rows. Arena 2 must give the exact matched phrase and the sentence for each. No row is cleared until its residuals are explained.
 
 **Status.** Not release-ready. No publish. No Mac step.
+
+## 19. Verification moved to Arena 2 against the Drive copy (Founder proposal, 2026-12-05)
+
+**Founder proposal.** The whole programme was uploaded to Drive (folder `1zyu9m0CEO4e2p_0OoBo4QRixmB6gGjiw`). Arena 2 cross-verifies the 117 load files against that copy and completes the full check. Arena 1 supplies the logic, not the content.
+
+**Adopted.** Arena 2 runs the check from the rules file `academy-tech-pmo-gate-1-learner-text-rules-v0.2.json`. The file is the complete machine-readable form of §§16–18. The rule decisions do not change.
+
+**What Arena 1 checked (read-only, Drive connector, 2026-12-05).**
+- Root folder lists `12_Programmes`, `academy-content-seed-manifest-v0.1.tsv`, `academy-content-seed-manifest-v0.2.tsv`, the seed instructions v0.2 and `Approved`.
+- Manifest v0.2 in Drive (`1jUKpV1bBtzfMdR9zewN6QjtWPz-VFwMT`) reports md5 `e13ebedd8f2f273fa673335c4b8664f2`, the same as the vault manifest.
+- `12_Programmes` contains `01_AI-Governance-Programme`, `02_Forward-Deployed-Engineer-Programme` and `Supporting-Evidence`.
+- Not done by Arena 1: the per-file md5 pass over the 117 rows. The tree is nested and too large to list in this session. Arena 2 performs it (step 1 of the rules file).
+
+**Rules for the check.** Source checksum first (Drive md5 must equal manifest md5), then extraction, then rules, then stop scan, residuals, links, names, tests. The Drive md5 covers the original files only; extracted bodies differ and are not compared with Drive checksums (rows 1.87 and 1.88).
+
+**Status.** Not release-ready. No publish. No Mac step. Arena 2 reports counts, the stop-scan hits in batches, and any row that fails the source check.
+
+**Process note.** Earlier relays asked Arena 2 to apply rules it could not read. This relay carries the full logic inline, with the vault file as the record.
