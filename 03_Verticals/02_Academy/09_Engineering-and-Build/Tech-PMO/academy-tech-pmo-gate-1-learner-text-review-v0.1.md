@@ -339,3 +339,29 @@ Not in the stop list: the plain words "approve", "approves", "approved" (in ordi
 **Status.** Not release-ready. No publish. No Mac step. Arena 2 reports counts, the stop-scan hits in batches, and any row that fails the source check.
 
 **Process note.** Earlier relays asked Arena 2 to apply rules it could not read. This relay carries the full logic inline, with the vault file as the record.
+
+## 20. Decisions on the 14 prototype residuals and the restarted check (Arena 2 reports, 2026-12-05)
+
+**What the residuals were.** The prototype held whole sentences that contained approval-related words before link processing. That shielded the link constructs. Once the sentences were released, six rows carried private repository URLs and eight rows carried wiki-links. Link processing at `5607814` already handles these constructs. Deleting the teaching sentences is not required. The question is which sentences are provenance or internal review text, which are teaching text, and which become dangling.
+
+**Decisions (Arena 1).**
+
+| ID | Rows | Sentence (raw) | Decision | Learner text after decision |
+|---|---|---|---|---|
+| R9 | d1f49624, e8a422df, 3fdd64c0, 8026cac2, 331a4d7d, e5c8809e (6) | "Adapted from [the existing lesson](https://github.com/quintt-mindfleet/…); source remains in place." (five rows); "This adapts [the existing F1.1.1 chapter](…), retaining its core technical ideas …" (d1f49624) | Remove the whole sentence. It is provenance that points to an internal archive. Same class as the provenance-link line removed in the F-3 ledger (§9). The teaching content of d1f49624 is kept in other sentences. | Sentence removed. |
+| X1 | 739f2f92, 6378572d, 3f8a9d56, 07b70ff1, f1e0b72f, 192c725d (6) | "Reuse the same notes and fictional project for the approved [[…\|F1 application]] rather than creating a second project." | Delete the status adjective "approved". The sentence describes an internal activity as approved; the learner needs only the instruction. | "Reuse the same notes and fictional project for the F1 application rather than creating a second project." |
+| R11 | ae5a853f, be2b691b (2) | "Formative companion to [[fde-m03-u01-l03-identity-and-authorization-v0.1]] after F3 teaching and tutor explanations." (and the F4 equivalent) | Remove the whole sentence. A bare wiki-link renders as an internal file name (F-2). The remainder would be a dangling connector. | Sentence removed. |
+| K10 | a02022e1 (line 28) | "F4 evaluation practice is approved as authored; carry its actual evidence or labelled plan as appropriate without assuming execution." | Delete the approval clause and capitalise the next letter. The instruction to carry evidence or a labelled plan is teaching content and is kept. | "Carry its actual evidence or labelled plan as appropriate without assuming execution." |
+| R10 | 16 rows (including a02022e1 line 21) | "Duration and beginner workload are unvalidated." / "Workload remains unvalidated." | Remove the whole sentence. It states an internal review state. It is not a learner limit, and no new wording is allowed. | Sentence removed. |
+
+**Teaching text retained.** Code, TypeScript examples, the Founder in teaching examples (option A), and the word "approve" in ordinary teaching sentences are unchanged.
+
+**Literal scanner (21 matches, 18 rows, earlier run).** The earlier literal scan ran on raw text. Raw Markdown contains URLs and link syntax, which match the stop patterns. Stop scanning now runs on rendered text only (plan row 2.07). Any remaining match must be reported with its row, line, matched phrase and full sentence. Nothing is cleared on the raw result.
+
+**Drive check.** The restarted run covered only 16 of 117 rows. The bulk listing was truncated, so its result was not used. Completing the check must not depend on any single large listing. The check continues folder by folder, with minimal fields and paginated results, and any truncated output is discarded.
+
+**Uncommitted working edits.** Arena 2's uncommitted edits were not validated against the rules file. They are to be saved as a labelled work-in-progress commit on the sandbox branch so they are not lost. They are not accepted as a result.
+
+**Approval step (CTO rule R4).** Before any publish, each repaired paragraph for the rows above is shown in full to the Founder. No publish request is made before that.
+
+**Status.** Not release-ready. The Drive check is incomplete (16/117). No publish. No Mac step.

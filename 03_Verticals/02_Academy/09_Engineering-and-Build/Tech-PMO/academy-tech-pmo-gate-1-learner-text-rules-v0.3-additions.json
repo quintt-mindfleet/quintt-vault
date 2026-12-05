@@ -1,0 +1,25 @@
+{
+  "version": "gate1-learner-text-rules-v0.3-additions",
+  "base": "gate1-learner-text-rules-v0.2 (academy-tech-pmo-gate-1-learner-text-rules-v0.2.json), unchanged except as stated",
+  "recorded": "2026-12-05",
+  "decisions_source": "review section 20; plan row 2.07",
+  "ordering": [
+    "P1. Pre-link rules on RAW Markdown (R9 raw, R11): apply before link rendering.",
+    "P2. Link rendering (existing extractor, commit 5607814): labelled links render as label text; bare wiki-links handled per F-2.",
+    "P3. Rendered-text rules, in v0.2 order: L1, rewrite_exact (v0.2 plus X1), rewrite_pattern (v0.2 plus K10), remove_sentence (v0.2 plus R9 rendered, R10).",
+    "P4. Stop scan on RENDERED text only. Raw Markdown, URLs and link syntax are never scanned."
+  ],
+  "rewrite_exact_added": [
+    {"id": "X1", "from": "Reuse the same notes and fictional project for the approved F1 application rather than creating a second project.", "to": "Reuse the same notes and fictional project for the F1 application rather than creating a second project.", "rows": 6, "note": "delete the status adjective 'approved'; applies to the six rows with the F1 application link"}
+  ],
+  "rewrite_pattern_added": [
+    {"id": "K10", "pattern": "^F\\d+ (?:evaluation )?practice is approved as authored; (.)", "replace": "<capitalised first letter of the remaining clause>", "rows": 1, "note": "delete the approval clause at the start of the sentence and capitalise the next letter; no words added. Row a02022e1 line 28 gives: 'Carry its actual evidence or labelled plan as appropriate without assuming execution.'"}
+  ],
+  "remove_sentence_added": [
+    {"id": "R9", "level": "RAW (before link rendering)", "pattern": "^(?:Adapted from|This adapts) \\[the existing [^\\]]*\\]\\(https://github\\.com/quintt-mindfleet/[^)]*\\)[^.]*\\.$", "note": "provenance-link sentence: remove the whole sentence. Covers the six URL rows: d1f49624, e8a422df, 3fdd64c0, 8026cac2, 331a4d7d, e5c8809e. Same class as the provenance-link line already removed in the F-3 ledger (review section 9)."},
+    {"id": "R9r", "level": "RENDERED", "pattern": "^Adapted from the existing [^;]*; source remains in place\\.$", "note": "backstop on rendered text, if any remains"},
+    {"id": "R10", "level": "RENDERED", "pattern": "^(?:Duration and beginner workload|Workload|Duration and workload|Beginner workload) (?:are|is|remains|remain) unvalidated\\.$", "note": "internal review state, not a learner limit; remove the whole sentence. Covers 16 rows, including a02022e1 line 21."},
+    {"id": "R11", "level": "RAW (before link rendering)", "pattern": "^Formative companion to \\[\\[[^\\]]*\\]\\] after [^.]*\\.$", "note": "bare wiki-link sentence: remove the whole sentence. Covers ae5a853f and be2b691b."}
+  ],
+  "stop_scan_note": "Literal scanner results from the earlier prototype (21 matches, 18 rows) were produced on raw text. Re-run on rendered text only. Report any remaining match with row, line, matched phrase and full sentence."
+}
