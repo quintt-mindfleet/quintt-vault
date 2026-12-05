@@ -177,3 +177,20 @@ Notes:
 - Arena 2's "review flags after removal" simulation (94 rows still flagged) reflects the broad Founder rule, not the content. It is superseded by the rule change.
 - The `locked` usage in 3 rows (accepted in §3) is not a status label and is not on the gate list.
 - Index 147 and 19 are the only Founder sentences that remain.
+
+## 13. Preview residuals and Arena 1 decisions (Arena 2 report on `a822b5e`, 2026-12-05)
+
+Arena 2 applied decisions A1 to A6 (§12) in a rolled-back sandbox preview. Result: 101 changed rows; all 117 temporary bodies match extraction from checksum-verified mirror bytes; no name fragments; targeted tests 105 passed; root suite 226 passed; typecheck passed. Published rows unchanged. **Not release-ready.**
+
+Residuals (59 hits in 55 rows) and decisions:
+
+| # | Residual | Cause | Decision |
+|---|---|---|---|
+| R1 | 48 labelled-link hits: raw `[[slug\|label]]` left in learner text | My instruction "Labelled [[slug\|label]] stays unchanged" was ambiguous. The published extraction already renders the label as plain text. Arena 2 kept the brackets. | **Correction (CTO):** a labelled link renders as its label text only. No brackets reach learners. |
+| R2 | 10 "does not authorise learner" hits, plus approval scope sentences that follow a removed label (for example "Approval applies to the content and intended scope as written.") | The label was removed, but the following internal-status sentences were kept. | **Decision:** in any paragraph where an approval label was removed, remove every following sentence that states approval scope, authorisation, or learner release. Whole sentences only. |
+| R3 | 1 `Status:` hit | A status segment outside the exact string handled in A5. | **Decision:** remove the status segment only. Arena 2 lists the row and the exact text before and after. |
+| R4 | 9 rows with a dangling "see and the" | F-2 removed a bare link to an unpublished target and left the connecting words. | **Decision:** Arena 2 lists each of the 9 sentences (before and after). Arena 1 approves the wording of each. Default for an unpublished target: no reference to the unpublished lesson. The sentence is reworded to keep only the teaching content. |
+
+Arena 2 must not add new wording beyond R4 without listing it for approval.
+
+Gate: no publish. The residual gate must show zero residuals, and this preview must be re-run after R1 to R4 are applied. The Founder publish request follows that.
