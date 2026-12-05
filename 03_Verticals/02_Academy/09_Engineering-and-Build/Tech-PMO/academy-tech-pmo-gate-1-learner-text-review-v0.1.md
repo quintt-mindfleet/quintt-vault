@@ -450,3 +450,26 @@ It is an internal provenance pointer to a Git snapshot and an index file. Learne
 **Technical rule 2: matching key (Arena 1 decision).** Lesson IDs are generated at insertion and differ between databases. The republish script keys each row by its manifest `relative_path` plus the expected body hash. It resolves each path to exactly one row in the target database. Zero or more than one match is a STOP. Sandbox UUIDs are used for the sandbox only and are not sent to the Mac. The vault record lists the 96 paths, not only UUIDs.
 
 **Status.** Nothing is published. The Mac run needs a separate Founder go after the dry-run plan.
+
+## 25. Version rule revised; option B confirmed; expected-body record (Arena 2 report, sandbox commit `3432f09`, 2026-12-05)
+
+**What Arena 2 found.** The 14 rows tagged `v1.0` take their tag from the source filename (`…-v1.0.md`), parsed by the seed loader. The publish function changes the published flag, not the tag. So the tag is the source document's version, not a publish counter.
+
+**Rule 1 revised.** My §24 rule ("next minor version above the current tag") is withdrawn. Bumping would misreport source versions: for example `ag-fqp-m04-l01-v0.2.md` would show `v0.3` while the source file is still `v0.2`.
+- Version tags stay unchanged for all 96 rows.
+- The revision is recorded by the audit trail: each row is unpublished, its body is replaced and checked by hash, and it is published again. The audit reason names the Gate 1 learner-text revision, the approval reference and the new body hash.
+- Arena 2 confirms first that no uniqueness constraint on (row, version) blocks a second publish of the same version. If one exists, STOP and report. No schema change without a separate approval.
+
+**Rule 2 (keying by path and hash) confirmed.** Arena 2 supplied 96 relative paths with expected body MD5s in three batches. Arena 1 cross-checked the option B path against the vault: `ag-fqp-m04-l02-v0.1.md` under `05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Lessons/`. Matches.
+
+**Option B confirmed.** The sentence is restored in `ag-fqp-m04-l02` (sandbox row `ba04f21c`) exactly as approved. The row is in the 96-row set; the set remains 96.
+
+**New item for the Founder (not yet approved).** The restored lesson's top paragraph still reads "The approved AG written lessons remain the source for subject content." This is a status word in learner text. Arena 1 recommends deleting "approved " (deletion only): "The AG written lessons remain the source for subject content." Under option A (no internal approval status reaches learners), this is consistent with the X1 decision (review §20). It is a new learner-text change, so it needs the Founder's approval before it is applied.
+
+**Required before any write.**
+- Commit the expected-body table (96 rows: relative path, manifest relative_path, pre-change body hash, expected post-change body hash, sandbox ID prefix) to the Platform repo as `content-seed/gate-1-republish-expected.tsv`. Report its commit and SHA-256. Arena 1 records the SHA-256 here, not the table itself.
+- The dry run checks the current stored body hash of every row against the expected pre-change hash before it writes anything. Unchanged rows must match their expected unchanged hash. A mismatch on any row is a STOP.
+- Arena 2 confirms that stored bodies carry no emphasis or other Markdown characters. Arena 2's report wrapped some paragraphs in `***`, which may only be formatting in the report.
+- Arena 2 reports the rendered learner text sentences containing the bare word "approved" (count and sentences, in batches of 40 lines). Nothing is changed on this list without the Founder's decision.
+
+**Status.** Nothing published. No Mac step. The Mac run needs a separate Founder go after the dry run.
