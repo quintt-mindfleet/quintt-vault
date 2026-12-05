@@ -1027,3 +1027,20 @@ Arena 1 has not read the repository; the condition rests on Arena 2's line refer
 **Release.** The Founder's go (§39, final go §57) applies to the reviewed command in §56 at `8d4a85b8`, and is now released. The write is run once. Its output is sent back in full.
 
 **Status.** Write released; not yet run at the time of this entry. No database change yet. No publish yet.
+
+## 59. Mac republish executed at `8d4a85b8`: PASS; verifier PASS (Founder run, 2026-12-05)
+
+**Write.** `PASS republish rows=96 version-tags-unchanged=96`. Exit 0. Each of the 96 changed rows printed `PASS changed` with `published=true`, its version tag unchanged, and both MD5 and SHA-256 body hashes. The changed-row hashes match the reviewed table (for example `ag-case-01…v1.0` post-MD5 `21d6887f…`; `fde-fqp-m03-l01…v0.1` post-MD5 `784afad4…`, the A6 row).
+
+**Verifier.** `PASS verification changed=96 unchanged=21 version-tags-unchanged=117 published=117 publish-events=192 publish-attempts=192 audit-rows=384`. Exit 0. The 21 unchanged rows printed `PASS unchanged`, `published=true`, with their pre-hashes.
+
+**Meaning.** The 96 approved learner-text changes are now published in `academy_test` on the Mac, with audit. No version tag changed. No schema change. No unpublish outside the 96 rows. Nothing was published to production; there is no production environment in this step.
+
+**Not yet established.** The verifier checks hashes, publication state and audit counts. It does not re-scan the published text for learner-facing stop phrases or dangling connectors. That is the next step, below.
+
+**Next.**
+1. Arena 2: read-only post-publish text check on the 117 published bodies (stop-phrase scan, dangling connectors, bare wiki-links, name fragments, case-identity lines), reported in text.
+2. Gate 1 cannot close while R-1 (per-network rate limiting, Founder approval) remains open. That is a Founder decision, to be asked as a business question with options.
+3. Gate 1 closure check after 1 and 2.
+
+**Status.** Republish done on `academy_test` (local). Verifier PASS. No production change. Gate 1 open.
