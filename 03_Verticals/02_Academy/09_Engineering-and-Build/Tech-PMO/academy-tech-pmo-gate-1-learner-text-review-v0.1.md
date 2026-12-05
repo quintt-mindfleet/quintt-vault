@@ -918,3 +918,24 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Purpose.** To decide whether the expected owner ID is wrong or absent. No owner is substituted unless a listed email is `anand.ganesan@quintt.co.in`, and the choice is recorded here before any write.
 
 **Status.** Listing not yet run. Write not authorised. No database change. No publish.
+
+## 51. Owner listing result; assignment ID corrected for the same owner (Founder run, 2026-12-05)
+
+**Listing output (Mac, `ce46662a`).** Exit 0. One assignment:
+- `assignment_id` `46100ee5-5863-4aa2-9163-d0ef6a109c15`
+- `email` `anand.ganesan@quintt.co.in`
+- `role` `simulated-content-owner`; `active` `true`
+- `created_at` `2026-12-05T12:01:27.319815Z`
+- `PASS owner-list count=1`
+
+**Decision.** The expected assignment ID in the owner check is corrected from `c7fee5f7-0682-4e31-b941-4322758ac760` to `46100ee5-5863-4aa2-9163-d0ef6a109c15`. Basis: the listing shows exactly one active simulated content-owner assignment; its email is the Founder's owner email; it was created on the run date. The owner is unchanged. Only the assignment record identifier differs. The §49 rule (no owner substituted without an email match) is met.
+
+**Withdrawn.** §41 and §42 treated `c7fee5f7…` as the owner-assignment ID. That was unfounded (§42). It is not an assignment in `academy_test` on the Mac.
+
+**Conditions before the write.**
+1. Arena 2 changes only the expected assignment ID in the owner check to `46100ee5…`, with a test, and reports the new commit SHA.
+2. The owner check then runs and must show all its checks passing: exact ID and email, active simulated content-owner assignment, verified direct account, zero entitlements, no enrolment or membership relation.
+3. The write command is reviewed again against the new HEAD. Founder go (§39) applies to that reviewed command only.
+4. Arena 2 checks whether `c7fee5f7…` appears anywhere in code, audit or fixtures, and reports it. If it appears in a committed script, the report says where.
+
+**Status.** Owner check not yet passed on the corrected ID. Write not authorised. No database change in this step. No publish.
