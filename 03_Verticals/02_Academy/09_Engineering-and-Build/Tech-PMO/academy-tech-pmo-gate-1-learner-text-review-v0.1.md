@@ -647,7 +647,7 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 
 ## 32. Paragraph review complete; inventory of removed bare links required before the publish request (Arena 2 report on candidate `d6c7e99`, 2026-12-05)
 
-**Result.** Changed set 96; unchanged 21; read-only dry run PASS (117 matched; zero pre-hash mismatches; no write mode run). Gate: preflight 117/117; residuals, stop hits, dangling connectors and name fragments 0; extraction clean 117/117; Node 26.14.0 targeted 121, root 242; typecheck passed. Tables committed as `d6c7e99`: changed SHA-256 `5aceb4f0…b80`; unchanged SHA-256 `025fd220…5b8`? (see the table commit; Arena 1 records the full hashes in the publish request).
+**Result.** Changed set 96; unchanged 21; read-only dry run PASS (117 matched; zero pre-hash mismatches; no write mode run). Gate: preflight 117/117; residuals, stop hits, dangling connectors and name fragments 0; extraction clean 117/117; Node 26.14.0 targeted 121, root 242; typecheck passed. Tables committed as (Arena 2 commit `d6c7e991373d2be531437e871dde501b3d75e5b3`): changed (96 rows) SHA-256 `5aceb4f02dd4ca4eb0d00902800809892d2f3a293d7202a3eb237c0a4baf5b80`; unchanged (21 rows) SHA-256 `025fd2206cbaa242692ccde1c2f1a8637a144fe76307c813243df376a4c8745e`.
 
 **Accepted.**
 - All 34 F-2 title rows and `ae5a853f` and `be2b691b` (targets published; titles equal the text after " — ").
