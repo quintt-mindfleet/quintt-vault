@@ -546,3 +546,22 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 5. A new publish approval from the Founder is needed for the new set. The earlier option A approval covered the 96-row set and does not cover these rewrites. Mac run needs a separate go.
 
 **Status.** Nothing published. No Mac step. No database write.
+
+## 28. Correction of the rewrite base; two further rewrites (Arena 2 stop report, 2026-12-05)
+
+**What Arena 2 found.** Arena 2 stopped before generating the new set. Applying the §27 rewrites to the published 405cf79 bodies gives 96 residual hits in 75 rows, 419 stop hits in 93 rows, 9 pending-link rows and one name-fragment row. The published bodies predate the reviewed repairs (F-1, F-2, F-3, the class rules, R15 and option B). Arena 2 also reported that the option B sentence is absent from 405cf79. Arena 2 confirmed that all 117 stored published bodies match extraction at 405cf79.
+
+**Arena 1 error.** My §27 instruction named the published 405cf79 bodies as the base. That was wrong. The rewrites must apply to the reviewed candidate body set, which is the set that passed the full gate in §23 and was accepted in §25. The residuals and stop hits in the diagnostic are expected for the published text and do not indicate a fault in the candidate.
+
+**Corrected rule.**
+- **Candidate base:** the reviewed body set at sandbox commit `3432f09` (option B applied). If commit `62284031` changed any body, Arena 2 reports which.
+- **Rewrite source:** the §27 table is applied to the candidate base, plus the two rewrites below.
+- **Pre-change hash:** the MD5 of the published body (405cf79), as confirmed by Arena 2 for all 117 rows.
+- **Expected post-change hash:** the MD5 of the candidate after the rewrites.
+- **Changed set:** rows where expected post-change differs from pre-change. Arena 2 reports the count and IDs. The 96-row set and the earlier tables are provisional until this check is rerun.
+
+**Two further rewrites (Arena 1 decisions).**
+- **g1, `79431bdc` line 16.** "Before real use, reconcile the locked authorisation architecture and approve candidate access, learner notice and any required choice, lawful processing, supervision, conflict handling, suitable cases, timely fallback and record minimisation." becomes "Before real use, approve candidate access, learner notice and any required choice, lawful processing, supervision, conflict handling, suitable cases, timely fallback and record minimisation." (Founder Q2: remove internal architecture references.)
+- **g2, `7513a2f2` line 15.** "If the record is missing or unclear, study remains locked pending resolution; the verification evidence and process remain to be defined." becomes "If the record is missing or unclear, study remains locked pending resolution." The second clause is pending-status wording (group e2 type). The learner-facing limit is kept. Arena 2 shows the full paragraph before and after for review before any publish request.
+
+**Status.** Nothing published. No Mac step. No database write. The §27 expected counts are void until the rerun on the corrected base.
