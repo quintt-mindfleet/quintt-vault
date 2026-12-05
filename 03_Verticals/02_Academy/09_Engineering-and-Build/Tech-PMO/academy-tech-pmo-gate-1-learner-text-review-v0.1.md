@@ -589,3 +589,30 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 4. Show the 52 remaining changed rows in full, in batches of 10, with row ID and line.
 
 **Status.** Nothing published. No database write. No Mac step. Founder publish approval is required after the paragraph review.
+
+## 30. Review of the 98 changed paragraphs; three corrections before any publish request (Arena 2 report on candidate `6deb955`, 2026-12-05)
+
+**Coverage.** Arena 2 has now shown all 98 changed rows (48 in the earlier batches, 50 in this batch). The earlier count of 46 in §29 was an Arena 1 miscount. Composition confirmed: 96 plus `99069147` and `79431bdc`.
+
+**Accepted without change.**
+- The §27 rewrites (groups a–f) and g1–g4 as applied.
+- The R15 pointer blockquote removals and the "Source and release notes" and "Source and review notes" removals (F-1, R15, R-rules).
+- The "This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment." → "This is not a tutor script, a provided coding agent or an implemented practice environment." rewrite (K2 and M1 class).
+- The removal of "Content approval does not authorise learner release or operational use." and the "approved as authored" sentences (R8, §21).
+- The F-type removals of "Content approval is not learner release…" sentences and the "F1–F5 practice is approved as authored" clauses.
+- `99069147` and `79431bdc` as in §27.
+
+**Correction 1: unapproved sentence added (`52bccaea`, line 12).** The candidate adds "A reviewable record of at least one relevant actual application run or test, not a live demonstration, was selected." No decision in the vault approves this sentence. It is also not a rewrite from the §27 table. **Reject.** The paragraph returns to the published wording, with no other change in that paragraph. If Arena 2 can cite the earlier decision that produced this sentence, it reports the citation; Arena 1 then decides.
+
+**Correction 2: whitespace-only differences (`cf8235ee` line 150, `30cbdba9` line 16).** The candidate differs from published only by trailing spaces. Trailing spaces are not learner-text changes. **Remove** them. If a row has no other difference after step 1, it leaves the changed set. Arena 2 reports the count of whitespace-only differences across all 117 rows and any row affected.
+
+**Correction 3: source of the restored lesson labels.** About 32 changed rows read "Formative companion to <label> after F<n> teaching…" where the published text reads "Formative companion to ; …" or "Formative companion to after F<n> teaching…". The label is a learner-facing name for the target lesson. It may appear only if it comes from the source wiki-link text (the label or the target lesson title in the source). It must not be generated. Arena 2 reports, for each such row, the exact source text of the link label and the target lesson title, in batches of 10. Any row without a source label is stopped and reported.
+
+**Correction 4: `ae5a853f` line 3.** The "Formative companion to …" sentence was removed completely. Sibling rows keep the sentence with a label. Arena 2 shows the source text of this sentence and the reason it differs. Arena 1 then decides: restore with a sourced label, or propose a wording for approval.
+
+**Required next steps (Arena 2).**
+1. Apply corrections 1 and 2; rerun the gate; report the new changed-row count and the IDs that left the set.
+2. Report the source label evidence for correction 3 and correction 4 (batches of 10).
+3. Regenerate tables and SHA-256 values after the corrections. Show again only the paragraphs changed by corrections 1–4.
+
+**Status.** Nothing published. No database write. No Mac step. Founder publish approval is required after the corrections are reviewed.
