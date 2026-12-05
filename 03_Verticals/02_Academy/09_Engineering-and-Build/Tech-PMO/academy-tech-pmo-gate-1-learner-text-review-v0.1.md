@@ -1277,3 +1277,21 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 - Items 2–4 from §72 (T13 unpublished-row denial on a disposable database; full root suite on a disposable database; fresh `git ls-remote` SHA).
 
 **Status.** R-5 open (scoped to paid writes and the paid gate). T13 open. T14 accepted on report with conditions (§72). No publish. No Mac. No migration.
+
+## 74. Arena 2 report on §73 items; disposable-database exception granted; remote tip `a96bb35` to verify (Arena 1 CTO decision, 2026-12-05)
+
+**Item 1 (paid gate query).** `apps/api/src/index.ts:269–272`: `kind='paid'`, `start_at<=now()`, `expires_at>now()`. No separate status column exists (`0007_learning_entitlement.sql`). Accepted: "active" for Gate-level purposes means within the paid time bounds. Consequence recorded: a paid entitlement cannot be revoked or cancelled in the schema. R-5 is extended: T23 must add a status or revocation field, and its refund and chargeback handling, before any real payment. No migration now.
+
+**Item 2 (preview does not unlock).** Mocked-SQL fixture at `t14-direct-discovery.test.ts:56–62`; 19/19 T14 tests and typecheck passed. Accepted as unit evidence only. Database evidence still needed (item 4 below).
+
+**Item 3 (no learner-reachable paid writes).** Grep cited; only the fixed `preview` insert (`entitlement-store.ts:20–29`) is reachable from learner routes. Accepted.
+
+**Item 4 and 5 (T13 and root suite) — conflict resolved.** The no-publish and no-seed restriction was written to protect `academy_test` and the Mac. It was not meant to block a disposable test database. Exception granted, narrowly:
+- A freshly created, randomly named disposable database may be seeded, published and tested by the T13 suite and the root suite. It is dropped after the run.
+- The name guard may accept only that disposable pattern (for example, `academy_disposable_<random>`). It must still refuse `academy_test`, any name not created in the run, and any Mac or shared database.
+- Before the run, Arena 2 shows the guard diff in text. Arena 1 reviews it. No run until the review is recorded.
+- Inside that database, publish and seed are allowed. Outside it, nothing changes.
+
+**Item 6 (remote).** Fresh `ls-remote` after the test push: `a96bb35998a71e54210e0b607a711ce39118a07a`. It is not `46abce1`. Accepted only once shown as a fast-forward child of `46abce1` with `git show --stat`. Scope of that commit: the test file only (per Arena 2). Verify on the next report.
+
+**Status.** R-5 open (paid revocation now added to scope; T23). T13 open. T14 accepted on report with conditions (§72) and the test commit to verify. Suites pending the guard review. No publish to `academy_test`. No Mac.
