@@ -1109,3 +1109,17 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 3. R-4 (missing 404 test for absent auth routes): low risk; recorded as open for Gate 1; Arena 2 adds the test in the next Platform batch.
 
 **Status.** R-1 accepted. Gate 1 close waits for item 1 and the Founder's confirmation on item 2. No database change. No publish.
+
+## 64. Dangling-connector exclusion accepted; Mac learner-text check clean (Arena 1 review, 2026-12-05)
+
+**Received.** Arena 2 commit `072ca11e` (fast-forward; reported). The exclusion is the `listIntro` condition in `gate-1-body-scan.mjs` (lines 21–23): a paragraph ending in a colon, followed by a numbered or bulleted list. Fixed in code. Three lines match, all "By the end of this lesson, you should be able to:" or "By the end, you should be able to:" objective introductions, each followed by a numbered list: `763afeda` (line 32), `2c53c98d` (line 26), `f334b078` (line 24). Zero matches in the 96 changed rows. A corpus fixture pins exactly these three across the 117 candidates. Fixture tests 43 passed; typecheck passed.
+
+**Review.** Accepted. Each line introduces a learning-objective list; none is a removed clause, so none is a dangling connector. The commit adds a test and exposes the exclusion list; the classification is the same as at `7ea67fff`, which is the commit the Mac scan ran on. No Mac re-run needed for the classification.
+
+**Mac learner-text check (7ea67fff): clean.** Stops 0; dangling 0 (with the exclusion above); bare links 0; name fragments 0 (heuristic); body hash mismatches 0; case-identity lines present in three rows.
+
+**Remaining before Gate 1 closes.**
+1. R-4: add the missing 404 test for absent auth routes (low risk; small test). Arena 2, next Platform commit, with fixture test counts.
+2. R-3: real provider flow awaits D11. Gate 1 closure needs the Founder's decision on how to record it (§65 to follow).
+
+**Status.** Learner-text checks on the Mac pass. Gate 1 open pending R-4 and R-3. No database change in this step. No publish.
