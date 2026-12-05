@@ -99,3 +99,37 @@ Any row whose learner body changes (F-1, F-2, or F-3 if it applies) is a new pub
 ### Status
 
 Review status: **not closed**. Gate 1 remains open. Open: F-1, F-2, F-3, and the Founder go for the changed rows.
+
+## 9. F-3 ledger and F-1/F-2 sandbox result (Arena 2, 2026-12-05)
+
+Commit `77ed29e` reported on the Platform branch (F-1/F-2 code; not yet verified by Arena 1, which cannot read the Platform repository). Sandbox only; the 117 published bodies are unchanged.
+
+### F-3 ledger (read-only, 117 published reads; paragraph counts, rules overlap)
+
+| Rule | Paragraphs | Rows |
+|---|---|---|
+| Sentence removal | 81 | 80 |
+| Status lead-in removal | 106 | 101 |
+| Bare wiki-link removal | 62 | 45 |
+| Provenance-link line removal | 7 | 6 |
+| Labelled wiki-link rendering | 48 | 44 |
+
+**F-3 is a content-loss defect, confirmed.** The sentence-removal rule cut part of learner paragraphs, and in the FQP example it split "Dr B. R. Ambedkar" at the initials, leaving a fragment. The cause is sentence segmentation, which treats each initial as the end of a sentence.
+
+### F-1 and F-2 (sandbox)
+
+- F-1 affects 36 rows; F-2 affects 81; the union is 81 changed bodies (the 36 F-1 rows are included in the 81).
+- All 117 regenerated bodies match extraction from checksum-verified mirror bytes (rolled-back transaction).
+- Node 26.14.0: root suite 219 passed, 0 failed, 0 skipped; targeted content-seed and guard tests 78 passed; typecheck passed.
+- Changed bodies were not persisted to the published rows. This was correct: revised text must not become learner-readable without the new publication approval and audited sequence.
+
+### Decisions (CTO)
+
+- **T-1 (technical, F-3):** sentence segmentation must not split on initials or abbreviations. Removal must be by whole sentence on an explicit list of internal phrases only, never by a generic sentence splitter. Acceptance: a fixture test for "Dr B. R. Ambedkar", a ledger re-run showing that no learner sentence outside the internal list is removed, and no published body containing a name fragment. Arena 2 implements.
+- **T-2 (technical):** the F-2 code needs a verified snapshot of the published targets. The old Mac runner's baseline guard rejects the changed extraction. Arena 2 must wire the snapshot into the new republish script, not into the old runner.
+- **T-3 (technical, republish):** a new committed script `tooling/local/scripts/mac-gate-1-republish.mjs` is approved in principle. It verifies the approved row set and source hashes before any change, processes one row at a time (audited unpublish, update, re-verify, audited republish, learner-read check), and on any failure or uncertain commit stops, reconciles read-only, and reports bounded state without automatic retry. No schema reset. Audit history retained.
+- **B-1 (business, content, awaiting Founder):** how learner text refers to the Founder. Options are set out in the plan change log row 1.93 and in the question put to the Founder. The sentence rule for T-1 depends on this decision, so it is not final until it is decided.
+
+### Gating
+
+No Mac step. The 81 changed rows need a new Founder publish approval after T-1 is fixed and the ledger re-run shows no content loss. Gate 1 remains open.
