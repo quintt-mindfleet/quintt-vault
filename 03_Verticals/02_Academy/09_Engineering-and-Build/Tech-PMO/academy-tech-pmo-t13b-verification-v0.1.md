@@ -92,4 +92,32 @@ Do not publish any row. Do not change review_flags. Do not reset or drop any dat
 
 | Revision | Change |
 |---|---|
+| v0.2 (2026-12-04) | Arena 1 verification of T13b-r1 (`e7a5463`): rule counts reproduced on the mirror; residual 0; flags held until a writable root suite and live Drive check. |
 | v0.1 (2026-12-04) | Founder decision recorded: strip for all 117; clear the 24 flags only after T13b-r1 verified. Arena 1 verification of T13b (`cb89613`): mirror checksums verified; "116 CLEAN" rejected; residual pattern widened; T13b-r1 relay issued; migration 0002 defect logged; flag clearance pending Founder decision. |
+
+## 6. T13b-r1 verification (Arena 1, 2026-12-04, after `e7a5463`)
+
+Arena 2 reports: 97 bodies changed; rule 4 lead-ins 106; rule 5 sentences 86 (45 with "Founder"); rule 6 links 7; residuals 0; 117 CLEAN; flags unchanged. Mixed paragraphs listed in `content-seed/extraction-review.json`; IDs and checksums in `content-seed/drive-ids-checksums.tsv`. Read-only root suite: 83 passed, 105 failed, 5 skipped. Extraction 12/12; selection 27/27; typecheck passed.
+
+Arena 1 checks (vault mirror, independent approximation of the same rules):
+
+| Measure | Arena 2 | Arena 1 approximation |
+|---|---|---|
+| Rule 4 lead-ins | 106 | 100 |
+| Rule 5 sentences | 86 | 86 |
+| Rule 5 sentences with "Founder" | 45 | 45 |
+| Rule 6 links | 7 | 7 |
+| Residual rows after rules | 0 | 0 |
+
+Differences in rule 4 are expected from paragraph splitting. Rules 5 and 6 agree exactly.
+
+Sentence review of the 45 "Founder" sentences: all are internal authorship, approval, or governance statements, with two exceptions. (a) `ag-fqp-m04-l02`: "Before a real demonstration, Quintuple must define and approve a narrowly scoped candidate-involvement mechanism…" is a teaching sentence removed because it carries a Founder reference later on. Accepted; the Founder may reinstate it. (b) `fde-fqp-m03-l01`: "The Founder selected a reviewable record…" is removed; the following sentences still teach what a useful record contains. Accepted.
+
+Not yet verified (flags stay blocked until both are done):
+
+1. **Writable root suite.** The read-only run cannot be accepted. Decision: Arena 2 runs the writable suite on `academy_test`, as T04 requires. Because the suite may truncate the seeded rows, Arena 2 then reloads the 117 files unpublished with the loader and reports 117 of 117 verified, both before and after the run. Failures under the read-only run are reported individually, with cause. No database is dropped.
+2. **Live Drive check.** Arena 1 checks the 117 IDs and MD5 values against live Drive metadata. The list is in `content-seed/drive-ids-checksums.tsv`, which the Founder relays.
+
+Once both are complete and reported, Arena 1 clears the 24 flags and records the result as a new plan row. Publishing remains a separate owner decision.
+
+Sentence-level note for the Founder: the rule 5 sentence removal is blunt, and it removes some teaching sentences as well as internal references (two cases above). The Founder may reinstate specific sentences, from the list in `extraction-review.json`, if a removed sentence is needed for the lesson.
