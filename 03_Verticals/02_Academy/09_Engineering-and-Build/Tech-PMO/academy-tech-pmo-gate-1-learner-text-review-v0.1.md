@@ -1123,3 +1123,18 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 2. R-3: real provider flow awaits D11. Gate 1 closure needs the Founder's decision on how to record it (§65 to follow).
 
 **Status.** Learner-text checks on the Mac pass. Gate 1 open pending R-4 and R-3. No database change in this step. No publish.
+
+## 65. Founder decision on R-3 (2026-12-05): option A
+
+**Decision.** Gate 1 closes with R-3 (real provider sign-up flow) recorded as open. The D11 provider decision is taken before any real learner sign-up. Until then, sign-up runs only on the simulated local route (local code helper, `academy_test`). That route is not production identity.
+
+**Conditions.**
+1. No real email provider is connected, enabled or called before the Founder records a D11 decision. The D11 shortlist in the proposal is SES Mumbai only; no provider is selected by this decision.
+2. The Gate 1 "complete auth" acceptance is met on the simulated route only. The real provider flow is a named gap, carried into the next gate that touches sign-up for real learners.
+3. R-3 stays on the residual register until built and tested against the chosen provider.
+
+**Still open for Gate 1 close.**
+- R-4: 404 test for absent auth routes; Arena 2 next Platform commit (request sent; not yet reported).
+- Review of the R-4 commit by Arena 1; then Gate 1 close recorded.
+
+**Status.** R-1 accepted (§63); R-3 accepted as open (this section). Gate 1 close waits only on R-4. No database change in this step. No publish.
