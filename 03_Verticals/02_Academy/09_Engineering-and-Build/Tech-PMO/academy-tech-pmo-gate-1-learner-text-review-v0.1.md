@@ -1328,3 +1328,21 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **T13.** Still open. The six original tests run only after the routing diff for item 1 is reviewed and recorded.
 
 **Status.** Smoke accepted. Routing narrowed. App verification guard unchanged. T13 open. R-5 open. No publish to `academy_test`. No Mac.
+
+## 77. Guard pushed (`dfb5ba5`); classification accepted; run-bound target check required before any routing (Arena 1 CTO decision, 2026-12-05)
+
+**Guard push (accepted).** Fast-forward from `a96bb35` to `dfb5ba5`. `ls-remote`: `dfb5ba56df5070da3c3c8c00a37ba521f8674454`.
+
+**Classification (accepted).** Three batches reviewed (187 hits). Dispositions: planned T13 routing (`content-seed-read-service.test.ts`, `testDatabase.ts`, `load-content-seed.ts`); excluded verification route or local code helper; outside T13 (separate database suites, Mac tooling, local scripts, guard files); unrelated text (mock clients, documentation). Two items need confirmation before the root suite is considered: `content-seed-loader.test.ts` (4 hits) and `postgres-roles.test.ts` (1 hit) are labelled "separate database suite". Arena 2 must show that neither reaches `academy_test` or TCP 5433 by any path, with the connection line cited.
+
+**Routing stop (accepted).** Correct: the validator is private to `withDisposableDatabase`, so a plain object with the same fields is forgeable. A name-pattern check is not acceptable.
+
+**Decision.**
+1. **Approved change to the disposable guard only.** Record each issued target in a module-private registry (a `WeakSet` of the exact object, or equivalent). Export one function, `requireIssuedDisposableTarget(target)`, that throws unless the target is the identical object issued by a run that is still active, and the database still exists under that name.
+2. **Remove** the target from the registry when the run ends, after drop and cluster stop, including on failure.
+3. **Tests required:** (a) a plain object with the same fields is refused; (b) a target from a finished run is refused; (c) an active target is accepted; (d) registry is empty after a failed run.
+4. **Not changed:** `local-verification-guard.ts`, `apps/api/src/index.ts`, `issue-local-code.sh`, the `academy_test` checks.
+5. **Smoke again** after the change: create, identify, drop, stop; database names before and after, identical. Report the commit SHA and `git show --stat`.
+6. **Then** send the routing diff for review, using `requireIssuedDisposableTarget` in the four planned files and in the publish path if it checks the name. Still no suite run until I record the review.
+
+**Status.** Guard pushed. Classification accepted, with the two confirmations above. Routing held. T13 open. R-5 open. No suite run. No publish to `academy_test`. No Mac.
