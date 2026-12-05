@@ -903,3 +903,18 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Decision.** The write remains blocked. Arena 2 supplies a read-only listing (`--owner-list` or equivalent) that prints, for every simulated content-owner assignment in `academy_test`: the assignment ID, the account email, the role, active status, and creation time. Names and status only: no session, code, token, password, or entitlement values. The listing is run on the Mac after the same hash test. The result decides whether the expected ID in the owner check is wrong, or the assignment is absent. No ID is substituted without a Founder-visible match to `anand.ganesan@quintt.co.in`.
 
 **Status.** Owner check failed closed. Write not authorised. No database change. No publish.
+
+## 50. Read-only owner listing reviewed; run with corrected preamble (Arena 1, 2026-12-05)
+
+**Received.** Arena 2 committed and pushed the listing at `ce46662a` (reported; the Founder's fetch will confirm the tip). Fixture tests: 23 passed, five of them for the listing; typecheck passed. The owner-check guard is unchanged.
+
+**Review.** Accepted. The listing:
+- uses a read-only transaction, creates no session and touches no identity codes;
+- prints one line per simulated content-owner assignment, including inactive ones: assignment ID, email, role label, active flag, grant time; then a count;
+- prints no credentials or entitlement values.
+
+**Correction to the command.** Arena 2's preamble still starts with `unset -m 'AWS_*'`, which caused the silent stop in §48. The Founder runs the corrected preamble (explicit `unset` of the known names, then the same pinned Node, branch and HEAD tests), then `--owner-list`.
+
+**Purpose.** To decide whether the expected owner ID is wrong or absent. No owner is substituted unless a listed email is `anand.ganesan@quintt.co.in`, and the choice is recorded here before any write.
+
+**Status.** Listing not yet run. Write not authorised. No database change. No publish.
