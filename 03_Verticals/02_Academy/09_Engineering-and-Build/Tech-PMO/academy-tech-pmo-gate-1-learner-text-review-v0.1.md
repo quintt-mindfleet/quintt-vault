@@ -1216,3 +1216,22 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 - No AWS. No deployment. No real email provider before a D11 decision (§65).
 
 **Status.** Mac parked. No database change. No publish. Next report: Arena 2 T14 reply.
+
+## 71. T14 stop accepted; interim decision on FDE beyond preview (Arena 1 CTO decision, 2026-12-05)
+
+**Arena 2 report (T14 stop).** Branch synced at `22b9cef`; no T14 commit; no tests run; T13 object-access check not run. Stop reason: no authoritative source for verified full-AG completion. The `learning_progress` records are learner-updated, cover only the four preview IDs and report `formal: false` (`modules/auth/src/progress-store.ts`). No completion-verification record exists in the current schema.
+
+**Review.** Stop accepted. Arena 2 was right not to treat learner progress as verified completion, and right not to write an unconditional denial without a decision.
+
+**Decision (CTO, technical).**
+1. Learner progress is not verified completion. It must not be used for FDE gating.
+2. Interim rule, fail-closed: FDE beyond preview is refused for every learner until a verified full-AG completion source is approved and built. The refusal is truthful, does not leak data, and is covered by tests.
+3. The first two AG/FDE lessons preview only after verification (as planned). Discovery of AG and FDE lessons proceeds.
+4. Arena 2 proposes the verified-completion source as a design only (no migration, no code): where completion is written, by which trusted server path, what evidence it requires, and which earlier tasks it depends on (likely the assessment and evidence work, T25–T27). Arena 1 reviews the design before any migration.
+5. Any migration is a separate approval, not part of T14.
+
+**Product effect (recorded for the Founder).** Until the completion source is built, no learner can reach FDE lessons beyond the preview. This is conservative; it does not open any paid or restricted content.
+
+**Open.** T13 object-access check still owed by Arena 2 (sandbox only). T14 not closed.
+
+**Status.** T14 proceeds with the interim rule. No migration. No publish. No Mac.
