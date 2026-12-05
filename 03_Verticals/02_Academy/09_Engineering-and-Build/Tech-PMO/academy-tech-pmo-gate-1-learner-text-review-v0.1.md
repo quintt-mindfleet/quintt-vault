@@ -863,3 +863,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Decision.** No command change and no forced pull. Read-only diagnostics first: current branch, `HEAD`, the remote branch tip, the last three commits, and working-tree status. The owner check runs only after `HEAD` equals `1f8f815…` and the owner check is run cleanly.
 
 **Status.** Owner check not passed. Write not authorised. No database change. No publish.
+
+## 46. Revised commit not on the remote branch (Founder diagnostics, 2026-12-05)
+
+**Diagnostic output.** Mac branch `arena/4250bc0b-quint-academy-platform`; `HEAD` = `4fd0131` (`Correct Gate 1 republish audit reason`); `origin/arena/4250bc0b-quint-academy-platform` = `4fd0131`. The owner-check chain fetched from `origin` before its hash test, so the remote branch tip is `4fd0131` on GitHub.
+
+**Finding.** Arena 2 reported the revision as committed and pushed at `1f8f815`. That commit is not on the remote branch. The owner check correctly stopped at its `HEAD` test. Nothing ran against the database.
+
+**Decision.** The owner check cannot run on a commit that is not on the remote. Arena 2 pushes `1f8f815` to the Platform branch as a fast-forward from `4fd0131`, and reports the output of `git ls-remote origin refs/heads/arena/4250bc0b-quint-academy-platform`. If the push is rejected, Arena 2 reports the exact rejection; no force.
+
+**Status.** Owner check not run. Write not authorised. No database change. No publish.
