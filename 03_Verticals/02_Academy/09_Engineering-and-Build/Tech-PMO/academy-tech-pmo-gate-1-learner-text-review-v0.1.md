@@ -431,3 +431,22 @@ It is an internal provenance pointer to a Git snapshot and an index file. Learne
 **Mac step.** Republishing the 96 rows is a new publish. Per the standing rule, a Mac run needs a separate Founder go after a dry-run plan. The republish script is not yet drafted. Arena 2 drafts it and a dry-run plan in the sandbox without running it on the Mac (plan row 2.10).
 
 **Status.** Gate checks pass. Publish awaits the Founder's content approval and the separate Mac go. Nothing is published. No Mac step has run.
+
+## 24. Founder decisions and technical rules for the republish step (2026-12-05)
+
+**Founder decisions.**
+1. Content approval for the 96 changed rows: **approved, option A** (publish after the dry run; Mac run only on a separate go).
+2. `ag-fqp-m04-l02` teaching sentence: **option B**, restore the sentence with the internal reference removed.
+
+**Option B, exact change (Arena 1, deletion only).** Source: Step 03, first paragraph of `ag-fqp-m04-l02-v0.1.md` (lesson file under `…/Module-04/Lessons/`).
+- Original sentence (removed by the earlier pass): "Before a real demonstration, Quintuple must define and approve a narrowly scoped candidate-involvement mechanism consistent with that locked architecture, including a scoped Founder-approved amendment or other explicit authorised reconciliation where required."
+- Restored sentence: "Before a real demonstration, Quintuple must define and approve a narrowly scoped candidate-involvement mechanism."
+- Removed: the Founder reference ("Founder-approved amendment …") and the internal status word ("locked architecture"). The sentence keeps its teaching content.
+- Source: T13b-r1 note in the T13b verification file, sentence review item (a), and review §20. The Founder's earlier note named this sentence.
+- Check: the restored text must pass the stop scan and residual check, and this row must be in the republish set. If it is not, add it and report.
+
+**Technical rule 1: publish version (Arena 1 decision).** The learner-facing version for each republished row is the next minor version above that row's current published version. Current versions: `v0.1`→`v0.2`, `v0.2`→`v0.3`, `v1.0`→`v1.1`. No row may receive a lower or equal tag. Arena 2 reports the origin of the 14 rows currently tagged `v1.0` before any write. If a row's tag came from a deliberate earlier publish, the report says so.
+
+**Technical rule 2: matching key (Arena 1 decision).** Lesson IDs are generated at insertion and differ between databases. The republish script keys each row by its manifest `relative_path` plus the expected body hash. It resolves each path to exactly one row in the target database. Zero or more than one match is a STOP. Sandbox UUIDs are used for the sandbox only and are not sent to the Mac. The vault record lists the 96 paths, not only UUIDs.
+
+**Status.** Nothing is published. The Mac run needs a separate Founder go after the dry-run plan.
