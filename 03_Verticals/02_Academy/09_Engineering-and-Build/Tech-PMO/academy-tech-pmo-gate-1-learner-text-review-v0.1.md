@@ -784,3 +784,16 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Stop conditions.** Any STOP line, nonzero exit, missing summary, or a fingerprint that differs from the dry run stops the run. No retries that change the set.
 
 **Status.** Go given. Write command not yet run. Arena 2 to supply the command and the rollback behaviour (§40 to be recorded).
+
+## 40. Write command received; not approved to run (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Write command: `mac-gate-1-republish.sh --execute --reviewed-plan-hash 2796bc88…c3 --approval-ref …`, reading the owner session from a private file via stdin. Fingerprint guard: yes (mismatch stops before any write). Transaction: one serializable transaction for all 96 rows, one final commit. Audit: 384 rows expected (192 publish-event, 192 attempt). Success line: `PASS republish rows=96 version-tags-unchanged=96`.
+
+**Decision: the write does not run yet.** Three gaps.
+1. **Owner session.** The command needs a live simulated-owner session in a private file. The repository has no committed helper to create it, and Arena 2 names no approved route for the Founder to produce it. The owner session is a credential; it cannot go through chat, the vault or terminal history. Required: committed tooling obtains the session in the same run, by the route already approved for `academy_test` (Option D local code helper, guarded to `academy_test`; owner bootstrap done, `c7fee5f7…`). No session file is handed to the Founder.
+2. **No post-commit verifier.** If the commit outcome is ambiguous, there is no committed recovery or read-only check. Required: a committed read-only verifier, run after any write attempt and before any retry, that reports: 96 changed rows at the expected post-body hash and published; 21 unchanged rows at their hashes; version tags unchanged; the 117 total with published status; the 384 audit rows, each carrying the §33 reason with its body hash. Its output is the only basis for deciding whether a rerun is safe.
+3. **Count not printed.** The script does not count its audit inserts or the 117 total after commit. The verifier in item 2 supplies those counts.
+
+**Not changed.** The 96-row set, the content, the version tags and the approval reference. The Founder's go (§39) still stands, but it applies only to a command that meets items 1–3. The fingerprint guard and single-transaction design are accepted.
+
+**Status.** Not run. No write, publish, unpublish or database-row change. Arena 2 to revise the command and add the verifier; Arena 1 reviews before the Founder runs anything.
