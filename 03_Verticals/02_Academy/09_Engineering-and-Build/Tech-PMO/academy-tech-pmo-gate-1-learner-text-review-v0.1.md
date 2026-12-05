@@ -68,3 +68,34 @@ Founder content decision: none required for this review. If a teaching sentence 
 ## 7. Status
 
 Source-level review: complete for all 117 rows. Publication-level verification (§5): **requested, not yet reported**. Gate 1 remains open.
+
+## 8. Published-text verification result (Arena 2, read-only, 2026-12-05)
+
+All 117 rows are published and read through the learner-read function. All 117 bodies match extraction recomputed from checksum-verified mirror bytes. No data changed.
+
+| Pattern | Rows | Lines | Result and decision |
+|---|---|---|---|
+| P1 `## CHANGELOG` | 0 | 0 | Pass. Extraction strips CHANGELOG and everything after it. |
+| P2 `## Source and` | **36** | 36 | **Fail (F-1).** Not stripped. Retained text includes internal instructions ("Retain appropriate attribution and verify current sources and rights before release", "legacy archive"). |
+| P3 `Founder` | 0 | 0 | Reported zero. **Unexplained:** the source body contains "Founder" in at least one learner paragraph (`ag-m03-l02` line 170, under Step 04; `ag-fqp-m01-l01` line 26, "The Founder's..."). Arena 2 to prove whether the extraction removed whole paragraphs (see §6 ledger request). |
+| P4 `locked` | 3 | 4 | Accepted. The four lines are ordinary usage about governance and access ("locked framework", "locked authorisation rules", "study remains locked pending resolution"), not status labels. Source lines: `ag-m03-l02:170`, `ag-fqp-m01-l02:40`, `ag-fqp-m04-l01:33` and `:57`. |
+| P5 `Status:` | 0 | 0 | Pass. |
+| P6 `[[` | 0 | 0 | Pass on the literal pattern, but **Fail (F-2)** in effect. Bare `[[slug]]` is removed without replacement, leaving broken learner sentences (e.g., "Explore the 40 named risks in ." and "**Connect to:** ."). Labelled `[[slug|label]]` keeps the label (correct). Affected: bare links in 81 rows; labelled in 44; 89 distinct rows in total. |
+| P7 `quintt-mindfleet` | 0 | 0 | Pass. |
+| P8 `github.com/quintt` | 0 | 0 | Pass. |
+| P9 `^| v` | 0 | 0 | Pass. |
+
+### Decisions
+
+- **F-1 (must fix):** strip every `## Source and release notes` and `## Source and review notes` section, from its heading to the next `## ` heading. 36 rows. Acceptance: no published body contains either heading, "verify ... before learner release", "legacy archive", or "retained for attribution".
+- **F-2 (must fix):** a bare `[[slug]]` is replaced by the target lesson's title when the target is one of the 117 published rows (title from the target's front matter, text after " — "). If the target is not published, remove the link and any clause or line it leaves empty. Acceptance: no published line ends with a dangling label ("in .", "to .", "**Connect to:** ."). The exact mechanism is Arena 2's to decide within this rule. Labelled links are unchanged.
+- **F-3 (verify):** the "Founder" zero count (P3) is not yet explained. Arena 2 to provide a removal ledger (§6 of the relay). If the extraction removes learner paragraphs, that is a content-loss defect and blocks release.
+- **Accepted:** P4 (ordinary usage); P6 labelled links; external public links (F6); company name in disclaimers (F7); conditional tutor wording (F8).
+
+### Re-publish rule (CTO)
+
+Any row whose learner body changes (F-1, F-2, or F-3 if it applies) is a new published version. It needs a **new Founder publish approval** (row 1.68 covered the earlier bodies only). No schema reset: the audit history is kept. The change is applied to the affected rows only, each re-verified against extraction from verified mirror bytes, then unpublished and republished one row at a time, with audit events. The Mac run needs a separate Founder go. The Founder go is requested only after Arena 2 reports the sandbox proof.
+
+### Status
+
+Review status: **not closed**. Gate 1 remains open. Open: F-1, F-2, F-3, and the Founder go for the changed rows.
