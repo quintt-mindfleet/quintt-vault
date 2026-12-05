@@ -565,3 +565,27 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 - **g2, `7513a2f2` line 15.** "If the record is missing or unclear, study remains locked pending resolution; the verification evidence and process remain to be defined." becomes "If the record is missing or unclear, study remains locked pending resolution." The second clause is pending-status wording (group e2 type). The learner-facing limit is kept. Arena 2 shows the full paragraph before and after for review before any publish request.
 
 **Status.** Nothing published. No Mac step. No database write. The §27 expected counts are void until the rerun on the corrected base.
+
+## 29. Gate on the corrected base; stop-list correction; two rewrites; remaining paragraph review (Arena 2 report on `3432f09` base, 2026-12-05)
+
+**Arena 2 result.** On the corrected base, 98 bodies differ from the published 405cf79 text and 19 are unchanged. 98 = the 96-row set plus `99069147` and `79431bdc`; Arena 2 is asked to confirm this composition. Pending-link 117/117; residuals 0; dangling 0; name fragments 0; extraction clean 117/117; no emphasis characters added. Two stop hits remain; the uncovered-sentence preflight refuses (115/117 matched). Arena 2 reviewed the remaining "approved" hits (161 lines) and the single whole-word "locked" hit.
+
+**Stop-list correction (Arena 1 error).** I added `reusable (Context )?Pack` to the stop list. It catches the e5 replacement, "An invented classroom example is not automatically a reusable pack.", which is a teaching caution and not status. **Remove** `reusable (Context )?Pack` from the stop list. Keep `review status`.
+
+**Two further rewrites.**
+- **g3, `7513a2f2` line 51.** "What remains to be approved before real evidence is used?" becomes "What must be in place before real evidence is used?" The original is pending-status wording in a learner question.
+- **g4, `ba04f21c` line 51.** "What is the candidate allowed to do before a scoped process is approved?" becomes "What is the candidate allowed to do before a scoped process is in place?" The original describes internal process approval status. This is kept as a scenario question.
+
+**Decisions on the remaining "approved" list.**
+- Kept as teaching or learner limits: "approved environment / procedure / process / route / channel / access / safeguards / fallback / design / thresholds / lesson sequence / standard"; "Quintuple-approved human assessor"; "future approved process" and "future approved rules" (`453393db` line 47, `96dd29ab` line 33), which state the limit that the process does not yet exist and are learner-facing limits, not internal status; fictional dialogue and case sentences; "It has not approved or implemented this change."
+- Kept: "locked" in `7513a2f2` line 15, "study remains locked pending resolution." This is a learner-facing access limit, not an architecture reference (Founder Q2 covers architecture references only).
+
+**Remaining paragraph review (R4).** Arena 2 showed 74 paragraphs (46 rows). 52 changed rows have not yet been shown in full. Before any publish request, Arena 2 must show every remaining changed paragraph in full, before and after, in batches of 10, including the earlier round's repairs (F-1, F-2, F-3, class rules, R5w, R13, R14, R15).
+
+**Required next steps (Arena 2).**
+1. Apply g3 and g4; remove the `reusable (Context )?Pack` stop phrase; rerun the gate. Expected stop hits 0.
+2. Update the uncovered-sentence review ledger so the preflight matches 117/117 on the final set.
+3. Regenerate the changed and unchanged tables and report SHA-256 values. The changed set is 98 unless the rerun shows otherwise.
+4. Show the 52 remaining changed rows in full, in batches of 10, with row ID and line.
+
+**Status.** Nothing published. No database write. No Mac step. Founder publish approval is required after the paragraph review.
