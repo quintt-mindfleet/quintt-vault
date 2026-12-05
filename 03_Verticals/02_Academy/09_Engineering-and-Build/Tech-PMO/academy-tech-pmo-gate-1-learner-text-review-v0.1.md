@@ -756,3 +756,19 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Next.** The Founder runs the dry run and reports the final summary line and the fingerprint. Arena 1 records both in §38. The Mac publish needs a separate Founder go; this dry run does not authorise it.
 
 **Status.** No Mac run yet. No publish. No database write. Content set approved (§34). Audit reason fixed (`4fd0131`).
+
+## 38. Mac read-only dry run: PASS (Founder run, 2026-12-05)
+
+**Run.** Founder ran the §37 command in zsh on the Mac. The repository fast-forwarded from `405cf79` to `4fd0131` (17 files; committed content-seed tables, rules, decisions and the republish script). Node 26.14.0 confirmed (`v26.14.0`). The committed dry-run script ran with the approval reference.
+
+**Result.** The script printed 96 PLAN lines (one per changed row; each lists unpublish+audit, replace, verify, publish+audit) and this summary:
+
+`PASS dry-run rows=117 changed=96 unchanged=21 pre-hash-mismatches=0 planned-unpublish=96 planned-replace=96 planned-verify=96 planned-publish=96 fingerprint=2796bc8815fbf8e1408a799f919a1d406c50010ab6e9b33e25c8c66d9ace08c3`
+
+**Checks against expectation.** 117 rows; 96 changed; 21 unchanged; zero pre-hash mismatches; each planned action count is 96. No STOP line. No container-check failure was reported. The fingerprint is 64 hex characters.
+
+**What the PASS does not show.** It does not prove name fragments or every dangling-connector pattern is zero. Those were checked in the sandbox (zero) under Arena 2's read-only run, not on the Mac.
+
+**Spot check (Arena 1).** Two rows from the PLAN output agree with earlier records: `fde-fqp-m03-l01-v0.1` pre-hash `25b308b1…` and post-hash `784afad4…`, the `52bccaea` A6 row (§31, §33). The changed-row count matches §34.
+
+**Status.** Dry run passed. No publish, unpublish or database write has occurred. The Mac publish needs a separate Founder go. Its exact command will be shown for review before any run.
