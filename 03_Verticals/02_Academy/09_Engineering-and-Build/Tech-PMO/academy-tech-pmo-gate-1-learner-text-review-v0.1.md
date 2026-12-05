@@ -772,3 +772,15 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Spot check (Arena 1).** Two rows from the PLAN output agree with earlier records: `fde-fqp-m03-l01-v0.1` pre-hash `25b308b1…` and post-hash `784afad4…`, the `52bccaea` A6 row (§31, §33). The changed-row count matches §34.
 
 **Status.** Dry run passed. No publish, unpublish or database write has occurred. The Mac publish needs a separate Founder go. Its exact command will be shown for review before any run.
+
+## 39. Founder go for the Mac republish (2026-12-05)
+
+**Decision: option A (go).** The Founder approved the Mac republish of the 96 changed lessons on `academy_test`: unpublish, replace body, verify, republish, with audit. Audit reason as fixed in `4fd0131`: "Gate 1 learner-text revision; approval ref: Founder approval 2026-12-05, review §33 option A; new body hash per row. SHA-256: …".
+
+**Condition.** Before the write run, Arena 2 supplies the exact non-dry-run command, and the Founder reviews it. The Founder then runs the dry run again immediately before the write and confirms its fingerprint equals `2796bc8815fbf8e1408a799f919a1d406c50010ab6e9b33e25c8c66d9ace08c3`. If it differs, the write does not run; the difference is reported to Arena 1.
+
+**Scope.** Only the 96 changed rows (§34). The 21 unchanged rows are not touched. No version-tag change. No schema reset. No other database change. The run is on `academy_test` on the Mac only.
+
+**Stop conditions.** Any STOP line, nonzero exit, missing summary, or a fingerprint that differs from the dry run stops the run. No retries that change the set.
+
+**Status.** Go given. Write command not yet run. Arena 2 to supply the command and the rollback behaviour (§40 to be recorded).
