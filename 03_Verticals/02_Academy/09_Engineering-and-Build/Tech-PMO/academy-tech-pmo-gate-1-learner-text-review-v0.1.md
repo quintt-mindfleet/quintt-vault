@@ -710,3 +710,17 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Audit reason for the Mac run (once the go is given).** "Gate 1 learner-text revision; approval ref: Founder approval 2026-12-05, review §33 option A; new body hash per row." Version tags unchanged.
 
 **Status.** Approved for the content set. Nothing published. No database write. Mac run not yet authorised.
+
+## 35. Pre-conditions before the Mac dry run (Arena 2 report, 2026-12-05)
+
+**Met.**
+1. Asterisks: the four single-asterisk rows (`d1f49624`, `acc13fbf`, `e5e2c038`, `0d2bdf42`) are intended italics (`*fictional exercise contract*`, `*before*`, `*how to perform a task*`, `*text-only*`). No correction.
+2. Expected-body table regenerated; byte-identical to `d6c7e99`. Changed-table SHA-256 `5aceb4f0…5b80`, matching §33.
+
+**Not met (STOP, expected in sandbox).** The republish wrapper `mac-gate-1-republish.sh --dry-run` stopped at `container not running`. The Docker CLI is not available in the sandbox. Arena 2 correctly did not bypass the container checks. The wrapper is a Mac script; its dry run belongs on the Mac, read-only, and needs no publish approval. The sandbox read-only dry run (117 matched, zero pre-hash mismatches) was already reported at `d6c7e99`.
+
+**Defect to fix before any dry run.** The committed script builds an audit reason that differs from §33/§34. It prefixes "Founder approval" and labels the hash "body md5". Required audit reason, exact text: "Gate 1 learner-text revision; approval ref: Founder approval 2026-12-05, review §33 option A; new body hash per row." The hash is the same algorithm as the expected-body table (SHA-256). Arena 1 decides this (technical, CTO); the fix is a change to the audit string only.
+
+**Next.** Arena 2 corrects the audit string, runs tests, pushes on the Platform branch (fast-forward only), and reports. Then the Founder runs the read-only Mac dry run from the committed script. The Mac publish needs a separate Founder go after that.
+
+**Status.** No publish. No database write. No Mac run. Content set approved (§34).
