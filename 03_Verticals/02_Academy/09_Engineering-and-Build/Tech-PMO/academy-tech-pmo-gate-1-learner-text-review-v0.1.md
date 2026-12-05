@@ -939,3 +939,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 4. Arena 2 checks whether `c7fee5f7…` appears anywhere in code, audit or fixtures, and reports it. If it appears in a committed script, the report says where.
 
 **Status.** Owner check not yet passed on the corrected ID. Write not authorised. No database change in this step. No publish.
+
+## 52. Corrected owner ID pinned; PASS line must show the database value (Arena 1 review, 2026-12-05)
+
+**Received.** Arena 2 commit `7e63531` (fast-forward from `ce46662`, reported; remote confirmed by Arena 2's `ls-remote`). The expected assignment ID in `mac-gate-1-republish-checks.mjs` and the owner-check PASS line in `mac-gate-1-republish.mjs` now read `46100ee5-5863-4aa2-9163-d0ef6a109c15`. Fixture tests 31 passed; typecheck passed. Old ID occurrences in the code: two, both changed. Vault records of the old ID (§40–§42, rows 2.28, 2.29) stay as history.
+
+**Condition before the owner check runs.** The owner-check PASS line must print the assignment ID returned by the database, after it has been compared with the expected constant. A literal printed on PASS would show the expected value whether or not the database returned it. Arena 2 changes the PASS line to print the database value, and confirms that PASS is printed only after the equality check and every other check pass. Test added.
+
+**Pin.** The owner check and the write command pin HEAD to the new commit after that change. The write command is re-reviewed before any run.
+
+**Status.** Owner check not yet run at the new commit. Write not authorised. No database change. No publish.
