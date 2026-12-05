@@ -812,3 +812,13 @@ Teaching uses of "approved" (approved environment, procedure, process, route, ch
 **Not changed.** The 96-row set, content, version tags, approval reference, and the Founder's go (§39), which still applies only to a command meeting these conditions.
 
 **Status.** Revision in progress with Arena 2. Nothing run. No database change.
+
+## 42. Correction to §41: owner ID is not yet confirmed (Arena 1, 2026-12-05)
+
+**Correction.** §41 said the vault records `c7fee5f7…` as the Mac owner-bootstrap output (rows 1.73–1.75). That is wrong. A search of the vault finds the ID only in §40, §41 and plan row 2.28. The ID was reported in the Founder's earlier Mac run notes, not recorded in those rows. §41's acceptance is withdrawn.
+
+**Status of the ID.** Unconfirmed. It is not accepted as the Mac owner-assignment ID until checked on the Mac.
+
+**Required before the write.** A read-only Mac check, run by the Founder from a committed script or a committed read-only query, which shows for `c7fee5f7-0682-4e31-b941-4322758ac760`: the owner-assignment record exists in `academy_test`; its account email is `anand.ganesan@quintt.co.in`; its platform-owner role is active; and it is not an enrolment or organisation membership. Arena 2 supplies the query. If the check fails or the ID is absent, STOP; no substitution.
+
+**Unchanged.** Conditions 1–5 in §41 still apply. The Founder's go (§39) applies only to a command that meets them and passes this check.
