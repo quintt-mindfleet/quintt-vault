@@ -1082,3 +1082,17 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Decision.** The Founder runs the read-only Mac scan at `7ea67fff…`. Its output is the Mac-state check. Gate 1 learner text is cleared on the Mac only if that output matches the expected final line, with the exclusion condition met.
 
 **Status.** Mac scan pending. Gate 1 open. No database change. No publish.
+
+## 62. Mac body scan PASS at `7ea67fff`; dangling count pending the exclusion disclosure (Founder run, 2026-12-05)
+
+**Received.** Fast-forward `8d4a85b..7ea67ff`. Scan exit 0. Final line: `PASS body-scan published=117 changed=96 unchanged=21 stops=0 dangling=0 wiki-links=0 name-fragments=0 case-identities=3 body-mismatches=0`. Audit lines: mismatch 0; stops 0; dangling 0; links 0; fragments 0; caseIdentity 0 (non-case rows); three case-identity rows, each with 12 asterisks on the line and 76 in the body.
+
+**Result on the Mac.**
+- Stop phrases: 0 (narrowed operational rules).
+- Body hash mismatches: 0 (stored bodies equal the reviewed candidates).
+- Bare wiki-links: 0. Name fragments: 0 (heuristic).
+- Case-identity lines: present in the three expected rows.
+
+**Open.** Dangling connectors report 0 only if the three "able to:" exclusions are a named, fixed rule. Arena 2 has not yet shown the three lines in full, or the rule name. Until then the dangling count is not accepted as clean. Required from Arena 2: the rule name and its location in `gate-1-body-scan.mjs`; the three lines in full with row ID and line number; a fixture test that asserts the exclusion is exactly those patterns.
+
+**Status.** Gate 1 learner-text check on the Mac: passed except the dangling count, which is pending the disclosure. Gate 1 open. No database change by this step (read-only scan). No publish.
