@@ -146,3 +146,15 @@ Implementation rules (CTO, for Arena 2):
 4. **Bare wiki-links (F-2)** are replaced by the target lesson title when the target is one of the 117 published rows. Otherwise the clause is removed. Labelled links are unchanged.
 5. **Ledger re-run.** After the change, the ledger shows only the listed internal sentences removed. No learner sentence outside the list is removed. No name fragments.
 6. **Sandbox only.** Regenerate in a rolled-back transaction and report counts. Do not persist changes to the published rows.
+
+## 11. Preview hold (Arena 2, 2026-12-05)
+
+Arena 2 regenerated the preview at `2d32f5f` (Platform, sandbox only). Published rows are unchanged.
+
+- Founder-sentence ledger: 151 sentences in 102 rows. Proposed: remove 111, keep 40. None removed yet, pending decision.
+- Changed rows: 102 (IDs reported; the earlier 81 count changed because Founder-sentence handling is now included).
+- All 117 preview bodies match extraction from checksum-verified mirror bytes (rolled-back transaction). No dangling labels. Ambedkar name intact (targeted check only).
+- Node 26.14.0: typecheck passed; root suite 220 passed, 2 failed; targeted tests 99 passed, 2 failed. The two failures are the clean-content gate, which refuses flagged rows. They stay in place until review is complete.
+- Status: **not ready to publish.** 102 rows are flagged by design while Founder sentences are undecided.
+
+Arena 1 cannot open the ledger link from the report (fetch failed). Arena 1 needs the ledger in the report text, in batches, to decide each sentence against option A. Decisions will be recorded here.
