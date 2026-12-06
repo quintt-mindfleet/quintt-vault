@@ -2024,3 +2024,22 @@ Scratch replay of the three pairs reproduces `d10f9258999a4720a09d0e8a2dc418ba20
 **Position.** The Agriculture candidate is now a committed learner-text artefact, cleared by §109 and §115. Its load is a separate step: a supported disposable path for `seed-scenario` rows. That path is part of T16 and needs its own text proposal and Arena 1 approval (loader and guard changes are not approved by this entry). The 12-pack load and publish remain held.
 
 **Held.** Agriculture load; loader change for `seed-scenario`; scenario read path and title change (T16); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 117. Disposable load path for one Agriculture scenario row: scope approved with conditions; implementation held for diff review (Arena 1 decision, 2026-12-05)
+
+**Consolidation.** Platform tip `2c1e5559cafd268ff44eeaf40fbc2e9f76b82ae8` confirmed by Arena 2 `ls-remote` (matches local HEAD).
+
+**Approved in principle (scope).** The proposed sites: `tests/support/disposable-schema.ts` (inventory 0001–0021 to 0001–0022); `tooling/content-seed/selection.ts` and `load-content-seed.ts` (a distinct `seed-scenario` type, scenario-only mode, exact Agriculture path policy); new test `tests/integration/content-seed-scenario-disposable.test.ts`. The guard (`disposable-guard.ts`) is unchanged.
+
+**Conditions.**
+1. The scenario mode is off by default. It is reachable only by an explicit flag and only with a guard-issued target object, never a database name or string. The `--db` path and the normal 117-row gate are unchanged. Test: the default and `--db` paths still refuse `seed-scenario`.
+2. Inventory is exactly 0001–0022, sorted, with checksums reported. No 0023 in the inventory.
+3. The scenario policy accepts exactly one row: the Agriculture path, `seed-scenario`, the candidate hash `d10f9258…f328`. Any other scenario path or count is refused.
+4. No write to the canonical manifest, no Drive mirror write, no `--write-files`. Any synthetic Drive ID is labelled test-only and used only in the disposable database.
+5. No publish function is called. Assertions: `published=false`, `review_flags=0`, extraction clean, no publish events, exactly one row.
+6. Run only the new test (plus the inventory check if one exists). Do not run `content-seed-loader.test.ts` or `postgres-roles.test.ts` (they reach `academy_test`, §78).
+7. Cleanup: database dropped, cluster stopped, temp directory removed; report all three.
+8. **Review before commit.** Send the complete `diff -u` of each changed file in text. I approve the diff, then it is committed and pushed fast-forward. Loader and selection changes are not test-only; they are held until approved.
+9. PostgreSQL binaries: if `ACADEMY_DISPOSABLE_PG_BIN` is not available in this environment, stop and report. Any installation needs its own approval; do not install.
+
+**Held.** Implementation until diff approval; Agriculture load; scenario read path and title change (T16); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
