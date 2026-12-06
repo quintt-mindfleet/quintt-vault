@@ -1912,3 +1912,17 @@ Until then, no manifest, no repair script run and no load.
 Nothing is approved beyond the decision to approve with named changes. No change is inferred from the option. Arena 1 will ask the Founder for each item before any rebuild.
 
 **Held.** Candidate rebuild; manifest; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 109. Agriculture named changes decided by Founder; candidate rebuild instructed (Founder, ask_user, 2026-12-05)
+
+**Decisions (Founder).**
+1. F1 working handoff: change "repository" to "repository or equivalent local work", matching the F1 learner action.
+2. Section 6: keep the sentence naming the Technology scenario as the capability-spine comparison.
+
+**Approved set.** The diff in `academy-agriculture-candidate-diff-for-founder-v0.1.md` (commit `07bcfd6`), with change 1 added. Nothing else is approved by this entry. The removed front matter, changelog and Founder-review paragraph stand as in the diff.
+
+**Still open.**
+- Loader title source (§94): Arena 2 to confirm the loader still gets the title when front matter is removed. Not learner-facing.
+- Extraction reproducibility (§102): the candidate must be reproducible from the source by the repair manifest; the manifest and pairs are still to be agreed in text before any manifest is written.
+
+**Held.** Manifest; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
