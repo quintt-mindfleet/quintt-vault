@@ -1445,3 +1445,11 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Open product question (Founder).** The spec also says "prepared audio is required for learner release". It is not clear whether a lesson may reach learners before its audio is approved. The build is the same either way (a per-lesson audio flag), so T15 may proceed; the release policy decides what learners see.
 
 **Status.** T15 unblocked with the definitions above. Audio release question open for the Founder. R-5 open. No Mac. No publish to `academy_test`.
+
+## 84. Founder decision on audio release: option A (2026-12-05)
+
+**Decision.** Written lessons are released to learners now. Prepared audio is added to each lesson only when it is approved and QC-passed. Until then the lesson shows the written reading with a clear note that audio is not yet available. No audio reference is served without an approved, QC-passed entry.
+
+**Consequence for T15.** The per-lesson audio flag and the written fallback are both required. The interface must not invent playback or show an audio control for an unapproved lesson. The audio dictionary keys and the S3 base URL remain as previously set; no bucket access is built in T15.
+
+**Status.** T15 unblocked with the S05/S06 definitions (§83) and this decision. Dispatch sent to Arena 2. R-5 open. No Mac. No publish to `academy_test`.
