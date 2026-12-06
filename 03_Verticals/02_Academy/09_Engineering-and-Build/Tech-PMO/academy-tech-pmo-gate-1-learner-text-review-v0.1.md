@@ -2722,3 +2722,39 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Plan.** Row 3.32 records this. No Mac command, no approval block, no Founder question yet.
 
 **Held.** Mac commands and checkout change; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
+
+## 150. Scanner diff `04f4904..0954c9c` and wrapper `102268be` reviewed; state probe conditioned; T16 `0023` dispatch issued (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Follow-up `0954c9c`: revision-event counts moved out of PASS and printed as `REVISION_EVENT_FACTS`. Scanner SHA-256 `c535def3…a69311`.
+- Wrapper `tooling/local/scripts/mac-gate-1-body-scan.sh` at `102268be`: SHA-256 `af6962e0…b2f42`. Pinned: scanner SHA, both TSV SHA-256 values, reviewed base `0954c9c` (ancestor check), branch name, clean worktree, Node `v26.14.0`, container state (`quint-academy-postgres` running, port `5433`, project `quint-academy-local`, service `postgres`, volume `quint-academy-pg-data`), no arguments. `2>/dev/null` removed; `ERR` trap prints a STOP line.
+- Not run. No Mac command. Pushed on the Platform branch only.
+
+**Arena 1 review.**
+1. **Scanner diff accepted.** The only change is that the event count no longer enters PASS. Pattern set, sentence splitter, exceptions and body comparison are unchanged. Counts remain printed as facts (§148 item 5).
+2. **Wrapper accepted in text, conditionally.** Conditions below. The wrapper's own SHA is not pinned inside the script; the Founder must confirm `af6962e0…b2f42` against the file on the Mac before running. Ancestor-only pinning of `0954c9c` is acceptable because the scanner bytes are pinned.
+3. **Clean-worktree check.** `git status --porcelain` includes untracked files. Any untracked file on the Mac will STOP the run. The Founder runs `git status --porcelain` first (read-only) and reports the output before the fast-forward.
+4. **Publish-function citation still missing.** Only the `publish-lesson.ts` excerpt was given. Arena 2 must show `git show 8d4a85b8:<migration path>` for `content_publish_simulated` with line numbers, and `git show 8d4a85b8:tooling/local/scripts/mac-gate-1-republish-checks.mjs | sed -n 7p` for the `APPROVAL` constant. The reason prefix in the scan must match that string exactly, or the event facts will read zero. This is informational only, not PASS.
+5. **Error output.** Visible stderr is acceptable only if every failure path prints a fixed STOP code and the output cannot contain the password or a connection string. Arena 2 confirms this in text.
+6. **Expected outcome (Founder must be told).** While the database is pre-change (§139), the run STOPs on the planned-96 body comparison. That is evidence of state. It does not close Gate 1. §142's closure claim stays withdrawn (§148 item 3).
+7. **Mac change.** The fast-forward `7ea67ff` → `102268be` and the run need a fresh Founder go, because the purpose changed from closure to state probe. Mac work is otherwise held (§144).
+
+**Conditions for the state probe (all required).**
+- Founder runs `git status --porcelain` and reports the output.
+- Founder confirms the wrapper SHA `af6962e0…b2f42` on the Mac.
+- Arena 2 supplies items 4 and 5 in text before the run.
+- Run order: fast-forward, then `bash tooling/local/scripts/mac-gate-1-body-scan.sh`. Full output pasted back to Arena 1.
+
+**T16 `0023` dispatch (issued now; requirements, not SQL).** Arena 2 writes the literal `0023` text under these requirements and sends it as text with its SHA-256 and a full `diff -u` against each base migration (0016–0022). Nothing is committed or applied to `academy_test` before Arena 1 approves the text.
+1. `scenario_read` depends only on verified identity and the catalogue mapping; no active-journey row dependency (§131 item 1).
+2. Exactly one matching published `content_lesson_version` row; zero or two refuse, fail closed (§131 item 2).
+3. Show the migrator RLS policy on `content_lesson_version` at the base migration, with lines (§131 item 3).
+4. No `academy_app` SELECT on the catalogue or `relative_path`; `relative_path` is never returned (§129, §131).
+5. `RETURNS jsonb`; `v_` locals; table-qualified columns; `NO_DATA_FOUND` handled in `scenario_read`; stored-path equality checked (§138).
+6. Response `{scenarioId, programme, preview, body}`. Error codes map to HTTP status and are tested; beyond-preview returns `403 verified_ag_completion_unavailable`; unverified and unauthenticated are refused (§130).
+7. Disposable checks on PostgreSQL 16.16 in a freshly created random database, dropped after the run. Include a PL/pgSQL ambiguity check for each function. Never `academy_test`, the Mac or a shared database (§81).
+8. Gate 1 and T16 run on separate tracks. The `0023` text is not approved here; this section records only the requirements.
+
+**Plan.** Row 3.33 records the wrapper review and state-probe conditions; row 3.34 records the `0023` dispatch.
+
+**Held.** Mac fast-forward and run until the Founder go; Gate 1 repairs (R8 and blank renderings) until the probe result; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; 11-pack batch; 12-pack publish; R-5.
