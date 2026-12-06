@@ -1865,3 +1865,28 @@ Until then, no manifest, no repair script run and no load.
 **Arena 1 action on receipt.** Check each pair against the §92 proposal text. Any pair not shown in full in that proposal goes to the Founder in full before any manifest is written.
 
 **Held.** Manifest; repair script; load; `0023` (corrected SQL pending in text); other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 106. Agriculture nine edits received in summary: not cleared; full diff and §92 mapping requested (Arena 1 review, 2026-12-05)
+
+**Received.** Arena 2 reported nine source-to-candidate edits (summary, not a full diff). Source SHA-256 `ab423dbf443422aa3c404eae3aee18be0d9a653ab9397b3e44512547049c0a56`; candidate SHA-256 `67f0af4a…8668e` (matches §92). Arena 2 reports no remaining Founder sentence, no extraction run, no files, no database, no push.
+
+**Mapping against §91/§92 (what the vault records).** §91 describes repairs 1, 3, 5 and 6 in outline and does not give the full text of repairs 2, 4, 7, 8 or 9. Arena 2 states that it could not locate the §92 proposal, so no edit can be verified as Founder-approved verbatim.
+- Edit 3 (F1 learner action; repository step replaced) matches §91 repair 3 in substance.
+- Edit 5 (tutor patterns removed; "not decided here" wording removed) matches §91 repairs 5 and 6 in substance.
+- Edit 1 removes "draft for Founder review" and the blueprint wiki-link; the status-line removal is in §90 class 1 and the wiki-link removal is required by F-2/R11. The rest of the sentence is new wording.
+- Edits 2, 4, 6, 7, 8 and 9 are not in the §91 outline. Edit 7 rewrites the industry-selection paragraph; edit 8 removes the Founder-review paragraph; edit 9 removes the changelog. Each needs a §92 match or Founder approval.
+- Edit 6 changes only a heading. The body of section 6 is not shown, so it cannot be checked.
+
+**Items not verified.** (a) Front matter: the removed front matter is excluded from the count and has not been shown; it must be checked against the barred-field list (§94). (b) Sections not listed, including the body of section 6, are not shown. (c) Extraction on the candidate was not run; the reproducibility gap in §102 is open.
+
+**Decision.** Not cleared. No manifest. Next steps are below.
+
+**Dispatch to Arena 2 (text only).**
+1. Send the original repair text the Founder saw for the 2026-12-05 approval (the nine proposed repairs, verbatim). If you cannot locate it, say so; do not reconstruct it.
+2. Map each of the nine edits to its item in that text. Mark any edit not in it as "not in proposal".
+3. Send a full `diff -u` of the unmodified source against the candidate, including front matter and every section. Summary is not accepted (§98).
+4. Send the full text of section 6 and the front matter of the candidate.
+
+**Founder route.** If any edit is "not in proposal", or the proposal cannot be produced, the complete pairs go to the Founder for a fresh decision, shown in full, before any manifest is written.
+
+**Held.** Manifest; repair script; load; `0023`; the other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
