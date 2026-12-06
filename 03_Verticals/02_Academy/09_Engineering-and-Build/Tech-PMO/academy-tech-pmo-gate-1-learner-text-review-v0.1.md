@@ -4080,3 +4080,47 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; the forced-row test run; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 191. Line 54 hash reproduced and brackets balance (§190 item 7 withdrawn); 0023 identity contradiction (`fb8394a8…` recorded earlier for lines 1–92 only, now the 274-line file); 0023 lines 93–274 unreviewed; publish-function SECURITY DEFINER status needed; grep chunk byte total consistent; chunk hashes not reproduced (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** 0023 file SHA-256 `fb8394a8…00bb`, 13,345 bytes, 274 lines (untracked draft; no separate part 2); 0023 lines 142–158 with `cat -A`; claimed privilege statements in 0016, 0017, 0018, 0019, 0020; a `git grep` of `relativePath|md5Checksum` in six chunks (133 lines, 21,586 bytes); line 54 `sha256sum` `b8ddf2aa…021f`; T14 preview order at `read-service.ts:221–222`.
+
+**Checks made by Arena 1.**
+1. **Line 54 of `gate-1-republish-reconciliation.test.ts`: VERIFIED as displayed text.** 836 bytes with LF, SHA-256 `b8ddf2aa8f22239bdc3cf75859aa12309b6e6e820c3cf2cb33fe27cb27bd021f`, matching Arena 2. The brackets balance (checked by script). **§190 item 7 is withdrawn**: my earlier copy was a truncated fragment. Line 76 is still not given in full (the relay ends with trailing whitespace only).
+2. **0023 identity: CONTRADICTION.** §§ earlier recorded `fb8394a8…00bb` as the hash of **part 1 (lines 1–92)**. Arena 2 now gives the same hash for the **whole 274-line file**. A single hash cannot be both. Either the earlier label was wrong, or the earlier review covered text that does not match the file. Until reconciled, the earlier 0023 review (lines 1–92) cannot be tied to the present file. Required: `sed -n '1,92p' | sha256sum` and `sha256sum` of the whole file, and the earlier record's source explained.
+3. **0023 lines 93–274: UNREVIEWED.** This includes `published_lesson_path_allowed` (142–158, as displayed) and the body of `published_programme_lessons`. Nothing in these lines is approved.
+4. **0023 lines 142–158: displayed, not hashed.** The displayed block is 17 lines, matching 142–158. No hash given. Its design is as stated in §190 item 2 (boolean only, `SECURITY DEFINER`, `search_path = ''`, reviewed path check). Not accepted until hashed and the whole file is reviewed.
+5. **Privilege claim: accepted as claim, grep scope limited.** Arena 2 found no explicit `GRANT` of INSERT, UPDATE or TRIGGER on `content_lesson_version`. The search was for explicit statements on that table only. It did not cover `GRANT ... ON ALL TABLES`, `GRANT ALL`, or `ALTER DEFAULT PRIVILEGES`. Required: those three searches over migrations 0001–0023, with output.
+6. **0019 guard does not cover the path.** Arena 2 says 0019 is `BEFORE INSERT OR UPDATE` (extraction guard). It checks extraction status, not the path. So an INSERT of a published protected row would pass 0019 if its extraction is clean. The INSERT finding (§190 item 4) therefore depends on who holds INSERT. If only `academy_migrator` does, the risk is the owner role, not the learner API.
+7. **Decisive question for §188: is `content_publish_simulated` `SECURITY DEFINER`?** If it is, `academy_app` (granted EXECUTE in 0020 line 155) can publish even though 0020 revokes table UPDATE from it. The security mode is not in the text received. Required: the `CREATE OR REPLACE FUNCTION` header of `content_publish_simulated` (0020 lines 92–93 or wherever it starts), with `cat -A`, and its `sha256sum`.
+8. **`git grep` output (133 lines, 21,586 bytes).** Chunk byte counts sum to 21,586, and the line counts (25+25+25+25+25+8) match. Chunk SHA-256 values are **not reproduced** here (about 21 KB of text). The byte total is consistent; the chunk hashes are Arena 2's claims until reproduced.
+9. **T14 preview order (`read-service.ts:221–222`): claim; not verified.** The implementation gives AG `[1,1]`, `[1,2]` and FDE `[1,1,1]`, `[1,1,2]`, which is the first two lessons of AG module 1, and of FDE module 1 unit 1. The plan row says "first two AG/FDE lessons." Accept only once the loader or migration that writes `position` is cited (claimed lines 215–218 are not in the vault).
+10. **`t14-direct-discovery.test.ts:67` expects 3 lessons per programme with preview `[true, true, false]`.** Consistent with the rule above; not run.
+
+**Decisions.**
+- Line 54: **verified**; §190 item 7 withdrawn.
+- 0023 (whole): **not approved; identity unreconciled; lines 93–274 unreviewed.**
+- `published_lesson_path_allowed` (lines 142–158): **not accepted** until hashed and the whole file reviewed.
+- Privilege claim: **accepted as a claim** pending the wider search (item 5).
+- §190 INSERT finding: **narrowed**; depends on INSERT holders (item 6).
+- §188 publish grant: **still open**; the `SECURITY DEFINER` question decides how serious it is (item 7). Option A/B/C remains with you.
+- T14 preview: **not accepted** until the position source is cited.
+- Read-service diff (§189): still not accepted.
+- Parity test change or commit: still held. 0022, 0023 review or commit: held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.92.
+
+**Outstanding.**
+1. Arena 2: `sed -n '1,92p' database/migrations/0023_t16_scenario_read.sql | sha256sum` and `sha256sum` of the whole file; explain where `fb8394a8…00bb` was recorded as the part-1 hash.
+2. Arena 2: `sed -n '142,158p' … | sha256sum` and `wc -c`.
+3. Arena 2: `grep -n -i -E "ALL TABLES|GRANT ALL|DEFAULT PRIVILEGES|content_lesson_version" database/migrations/*.sql`, pasted as text.
+4. Arena 2: the `CREATE OR REPLACE FUNCTION` header of `content_publish_simulated` with `cat -A` and its `sha256sum`, and whether it is `SECURITY DEFINER`.
+5. Arena 2: the source of the `position` value (line numbers in the loader or migration), with `sha256sum`.
+6. Arena 2: one chunk hash reproduction is not needed; Arena 1 will request a chunk on demand.
+7. Founder: A, B or C on the `academy_app` publish grant (§188).
+8. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; the forced-row test run; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
