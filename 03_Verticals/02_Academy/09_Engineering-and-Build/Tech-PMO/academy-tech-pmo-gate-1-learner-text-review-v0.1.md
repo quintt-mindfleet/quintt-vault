@@ -2096,3 +2096,26 @@ If no npm package matches the target major version, stop and report the closest 
 6. **Not run.** Do not run the T13 loader suite, `postgres-roles.test.ts` or any `academy_test` test. No publish call. No Drive or canonical-manifest write.
 
 **Held.** Commit and push until conditions 1–4 are met and I approve. Agriculture load into any non-disposable database; scenario read path and title change (T16); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 122. Scope approved for one commit; rerun must use a clean checkout of the commit, not the dirty worktree (Arena 1 decision, 2026-12-05)
+
+**Scope approved.** Commit only:
+1. `tests/integration/content-seed-scenario-disposable.test.ts` (new), with the 0022 SHA-256 assertion (`1ae62cb3…c97b`).
+2. `tooling/content-seed/load-disposable-scenario.ts` (new).
+3. `tests/support/disposable-schema.ts` (inventory 0001–0022; 2 lines changed).
+4. `tooling/content-seed/load-content-seed.ts`: the `parseArgs` export hunk only, staged by hunk (`git add -p` or an applied patch), not the whole file.
+
+**Excluded.** Title hunks in `load-content-seed.ts` (`extractPublishedTargetTitle` and the plan refactor); `extraction.ts`; `content-seed-extraction.test.ts`; `google_drive/`, `provenance/`, `reports/`.
+
+**Correction (dependency).** The new module imports `extractLearnerBody` and `reviewStopCheck` from `extraction.ts`. The earlier passing run used the dirty worktree, which contains the excluded `extraction.ts` edits. The commit does not include those edits. Therefore the earlier pass does not establish that the commit works.
+
+**Required before push.**
+1. Commit. Record the hash.
+2. Verify in a clean checkout of that commit, outside the dirty worktree (for example `git worktree add /tmp/<name> <commit>`, with `node_modules` linked; no reset or stash of the dirty worktree). Run `tsc` (no-emit) if available, and run the single test file. Report the output and the `ACADEMY_DISPOSABLE_PG_BIN` used.
+3. If the clean run fails because of the excluded `extraction.ts` changes, stop. Do not commit those changes. Report the exact missing or changed symbol and wait for my decision.
+4. Remove the temporary worktree after the run and report that.
+5. Push fast-forward only. Send `ls-remote` and confirm the tip equals the commit.
+
+**Not run.** The T13 loader suite; `postgres-roles.test.ts`; any `academy_test` test; any publish; any Drive or canonical-manifest write; no Mac.
+
+**Held.** Title logic and read path (T16); `extraction.ts` and `content-seed-extraction.test.ts` edits; Agriculture load outside a disposable database; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
