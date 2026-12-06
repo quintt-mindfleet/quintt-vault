@@ -2805,3 +2805,39 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Plan.** Rows 3.36 and 3.37 record this.
 
 **Held.** Mac fast-forward and run until Founder go and the wrapper fix is committed; 0023 approval, commit and any `academy_test` write; Gate 1 repairs until the probe result; extraction patch; fail-closed commit; 11-pack batch; 12-pack publish; R-5.
+
+## 153. Wrapper `a9ccea1` received (text review pending); 0023 scope and switch spec restated; R4 decided; PostgreSQL route; fail-closed diff request (Arena 1 decision, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Wrapper committed at `a9ccea1`. Reported SHA-256 of the committed file `50ad7734…170b63`. The reply's SHA block was malformed (a stray `text` line); the value must be re-sent cleanly. Full text not yet relayed. Not run.
+- 0023 not revised. Arena 2 states that the switch semantics depend on §102/D-483/L2 text not in its context. Restated below in full (§102 is in the vault; Arena 2 cannot read it).
+- R4 conflict: T14/T15 queries select `relative_path` (`read-service.ts:110–114`, `179–182`, `238–242`).
+- PostgreSQL binaries missing in the sandbox. `collectAllUnsafeRenderedTitleFindings`: symbol not found in Arena 2's files.
+
+**Decision 1 — R4 stands; the read service changes (CTO decision).** `relative_path` is an internal vault path; it is not granted to `academy_app` and never reaches a learner (§94, §129, §131). T14/T15 read queries are refactored to stop selecting it, keyed on `lesson_version_id`. Arena 2 sends the refactor as a text diff with tests; no commit before review. The `academy_app` column grant is then limited to the columns the refactored queries select or filter on, each with file and line. Columns not used by those queries (for example `drive_file_id`, `loaded_at`, `vault_status`, `extraction_rules`) are not granted. `scenario_read` and `scenario_select` are `SECURITY DEFINER` owned by `academy_migrator`, so they need no `academy_app` column grant.
+
+**Decision 2 — 0023 scope, from §102 and the L2 spec (CTO requirements; Arena 2 cites the tables).**
+- **S1 Catalogue.** Twelve literal rows, `preview = true` (§130), `scenario_id` and `stored_path` from manifest v0.3. Count check exactly 12. No seed step invented.
+- **S2 Read.** `scenario_read`: as the draft, per §131 items 1–3. Depends on verified identity and the catalogue mapping only; no journey dependency.
+- **S3 Selection.** `scenario_select` records the continuous choice. It is optional and separate from reads (§131 item 1). Arena 2 cites the selection table added in `340c3d2`.
+- **S4 Switch, two steps (Q2 option A; L2 "consequences first").**
+  - `scenario_switch_preview(p_token, p_to_scenario)` returns the consequences: from-scenario and to-scenario context, the project and assessment evidence that will be kept (IDs and counts), what is not reset, and any unresolved decisions routed to a human. It returns a `preview_id` with an expiry value stated in the text, for Arena 1 review.
+  - `scenario_switch_confirm(p_token, p_preview_id, p_request_id)` requires a valid, unexpired preview from the same actor. It locks the journey row (`SELECT … FOR UPDATE`), writes one switch event (`request_id` unique), appends one history row per scenario, and updates the current selection. It writes nothing to evidence, progress, entitlement or AG tables.
+- **S5 No silent deletion.** `academy_app` has no `UPDATE` or `DELETE` on evidence, history or the switch log. Enforced by grants and tested (§102 item 3).
+- **S6 No entitlement or progress change.** Row counts on entitlement, progress and AG tables are unchanged after confirm; tested.
+- **S7 No pass, no execution.** The switch does not create a pass, a certificate or code execution.
+- **S8 Rollout flag (§102 item 5).** One row in a settings table, default `enabled = false`. When false, confirm refuses with `switch_disabled`. Disabling keeps all rows. Arena 2 proposes the table, cited.
+- **S9 Idempotency and concurrency (§102 item 2).** Same `request_id` twice returns the original result and writes once. Two concurrent confirms produce one consistent state.
+- **S10 Error contract, HTTP mapping stated and tested:** `unauthenticated` 401; `unverified` 403; `scenario_not_found` 404; `verified_ag_completion_unavailable` 403; `scenario_content_unavailable` 404; `scenario_content_ambiguous` 409; `switch_disabled` 403; `journey_not_found` 404; `consequences_not_previewed` 409; `preview_stale` 409; `concurrent_switch` 409; duplicate `request_id` returns the original result (200).
+- **S11 Citations.** `programme_catalogue` (`0004:1–6`, `33–36`); identity functions (`0012:269–281`, `283–297`); journey, selection, evidence and assessment tables, each with migration and lines.
+- **S12 Literal SQL first (§102 item 6).** Literal text, SHA-256, `diff -u` per base migration (0016–0022), before any commit.
+
+**Decision 3 — PostgreSQL.** The npm route approved under §120 (`@embedded-postgres/linux-x64@16.16.0-beta.19`, tarball SHA-256 `33382bdef1076290dd1213b7b66711c9dddb7ccaba5ed78eead0a967e9dd43d1`) is re-used in the sandbox. Same package, version, route and scope; no new approval. Disposable checks on a random database; dropped afterwards. If the package cannot be re-installed, Arena 2 reports the exact error and the Founder decides.
+
+**Decision 4 — fail-closed diff.** The symbol `collectAllUnsafeRenderedTitleFindings` is not in the vault text. The fail-closed work held since §135 (`UnsafeRenderedTitleRefusal`, `planBeforeLoad`) is the nearest. Arena 2 sends, in text, the full diff of that held change against `8d4a85b8`, names every function it adds or renames, and says whether the §131 symbol exists.
+
+**Decision 5 — wrapper.** Arena 2 sends the full text of `a9ccea1` in text, a clean SHA-256 line, and fixes one gap: when the scanner exits with 1 and printed no `PASS` or `STOP` line (for example, an uncaught exception), the wrapper prints `STOP scan-process-failed`. Silent exit 1 is not allowed.
+
+**Plan.** Rows 3.38 and 3.39 record this.
+
+**Held.** Mac fast-forward and run; 0023 approval, commit and any `academy_test` write; read-service change until reviewed; Gate 1 repairs until the probe result; extraction patch; fail-closed commit; 11-pack batch; 12-pack publish; R-5.
