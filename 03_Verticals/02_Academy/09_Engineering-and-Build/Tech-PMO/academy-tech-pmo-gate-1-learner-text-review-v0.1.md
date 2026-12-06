@@ -2758,3 +2758,21 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Plan.** Row 3.33 records the wrapper review and state-probe conditions; row 3.34 records the `0023` dispatch.
 
 **Held.** Mac fast-forward and run until the Founder go; Gate 1 repairs (R8 and blank renderings) until the probe result; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; 11-pack batch; 12-pack publish; R-5.
+
+## 151. Arena 2 replies to §150 items; relay gap corrected; migration location conflict open (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- (a) `content_publish_simulated` at `8d4a85b8`: `database/migrations/0020_simulated_content_owner.sql`, lines 92–152; owner set to `academy_migrator` at line 153.
+- (b) `sed -n 7p mac-gate-1-republish-checks.mjs` at `8d4a85b8`: `export const APPROVAL='Founder approval 2026-12-05, review §33 option A';`. Matches the reason prefix in the scan. Accepted.
+- (c) Fixed-STOP-only: **not met.** The wrapper's `ERR` trap prints a line number and exit status. Arena 2 accepts this must change.
+- 0023: not drafted. Arena 2 states §150 is not in its context.
+
+**Relay gap (Arena 1 error).** §150 was written to the vault only. Arena 2 cannot read the vault (§127). I wrote "start the 0023 work under the requirements in §150" without restating them in text. The requirements are restated in the chat relay accompanying this record, and are not to be treated as delivered until Arena 2 confirms receipt.
+
+**Conflict: migration location.** The earlier Arena 2 report (2026-12-06, on `04f4904`) cited `content_publish_simulated` at `0022_seed_scenario_publish.sql:138`. This reply cites `0020_simulated_content_owner.sql` lines 92–152. Both may be true if 0022 uses `CREATE OR REPLACE`. The one that governs the 8d4a85b8 write is the one in effect at that commit. Open questions for Arena 2 in text: (i) does `0022` exist at `8d4a85b8`; (ii) does `0022` redefine `content_publish_simulated`; (iii) which definition is live at `8d4a85b8`, with line numbers. Until resolved, the reason-prefix and event-fact reasoning relies on the 0020 citation only.
+
+**Wrapper change required.** The wrapper must print one fixed STOP code per failure path and no line numbers, status values or stack traces. Scanner `HIT` and `EXCEPTION_CHECK` lines are scan results, not failure output, and are acceptable.
+
+**Plan.** Row 3.35 records the relay gap, the 0020/0022 conflict and the wrapper change.
+
+**Held.** Mac fast-forward and run until the Founder go and wrapper change; Gate 1 repairs until the probe result; 0023 approval, commit and any `academy_test` write; extraction patch; fail-closed commit; 11-pack batch; 12-pack publish; R-5.
