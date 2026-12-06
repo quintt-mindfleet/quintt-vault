@@ -1473,3 +1473,18 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 5. **Saving progress.** States: saving, durably saved, not confirmed. Retry is idempotent. No double counting. No offline success claim.
 
 **Status.** T15 proceeds under 1–5. Schema approval still needed if item 2 triggers. R-5 open. No Mac. No publish to `academy_test`.
+
+## 86. Founder direction: 3D and frontend design parked; B2C completed first (Founder, 2026-12-05)
+
+**Founder decision.** For now, set aside the 3D logo and QUINT mark, and set aside frontend design. Complete the full B2C product first. The Founder does not consider 3D a better option, particularly for a solo founder building it. Product development comes first. 3D and frontend design are discussed again after B2C is complete.
+
+**Effect on earlier records.**
+- Row 1.49 (3D decisions D-A to D-F) is parked. It is not withdrawn and not re-approved. The approvals in that row do not authorise any 3D work now. No `three` install, no GLB, no OBJ use, no 3D renders.
+- The `three@0.187.0` approval is parked. It is not installed. Any future 3D decision needs a fresh Founder decision.
+- Frontend design (approved studies as the target look, persona workspaces, backdrops, palettes) is held until B2C is complete, as already recorded (§ on the 2026-12-04 design direction). No frontend design or motion work now.
+- The T23 frontend scaffold and the T09 Part B reopening are held with the same rule. Any frontend work needed by B2C tasks (T14 to T32) stays minimal and functional; no design choices are made in it.
+- Arena 2 3D work (`68d4a00`, software rasteriser still and GLB writer) is stopped. Not continued. Not merged.
+
+**Scope now.** B2C tasks in plan order: T15 (in progress), then T16 to T32. Founder reviews the B2C product at checkpoint G1 (T32). Gate 2 (B2B) and Gate 3 (owner module) follow B2C, as already decided.
+
+**Status.** 3D and frontend design parked. B2C continues. No Mac. No publish to `academy_test`.
