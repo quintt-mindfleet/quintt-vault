@@ -4376,3 +4376,57 @@ A disposable run in a freshly created random database is not a shared change and
 **Held.** Shared-cluster role creation; `academy_test` queries and changes; the publish-command commit; the 0022 commit; the 0023 commit or review; read-service and API commits; the fail-closed commit; the parity-test change; the 96-row TSV; the Mac check and fast-forward; any commit of untracked files; the disposable test run. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 198. Arena 2 migration state, grant table, sequence and policy analysis, 0023 gate proposal, fixture paths and reset diff received; HEAD already holds 0022 (conflicts with the held status); reset artifact NOT reproduced; rows 146–206 mapping exists in verified chunk files (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** `git ls-tree`/`git status` output; `CREATE TABLE` grep; a per-table `academy_app` and `academy_inspect` privilege table; a sequence grep; a policy summary; a 0023 `WHERE` proposal (two gate filters); fixture file paths; a reset-script diff (one file); a statement on rows 146–206.
+
+**Checks made by Arena 1.**
+1. **HEAD migration count: ACCEPTED as Arena 2 text.** `git ls-tree -r --name-only HEAD -- database/migrations | grep …sql$ | wc -l` = 22 (0001–0022). 0023 is untracked and not counted. The earlier §196 statement that HEAD holds only 0001–0021 is withdrawn (§197 item 6 resolved).
+2. **0022 IS COMMITTED AT HEAD: NOT RECONCILED WITH THE RECORD.** Arena 2 reports `git log -1 -- database/migrations/0022_seed_scenario_publish.sql` = `9fb0ac7995471b03d8c3875946f885c4d0b66928`. The vault records 0022 as an unapproved draft, with its commit held (§195: "a separate explicit go"; §187: line 122 `GRANT EXECUTE … TO academy_app` refused). Arena 1 has no record of approving any 0022 commit. Until Arena 2 shows otherwise, the committed 0022 is treated as **unapproved and possibly carrying the refused grant**. Required facts (text): the HEAD hash; the commit that added 0022 (author, date, subject, parent); whether it is on `origin` (`git branch -r --contains 9fb0ac79`); `git show HEAD:database/migrations/0022_seed_scenario_publish.sql | sha256sum`; and `grep -n "TO academy_app" ` on that committed text (line 122 or equivalent).
+3. **Disposable harness and B1–B3 draft conflict.** `disposable-schema.ts` loads the 22 committed migrations from HEAD, so it applies the committed 0022. A B1–B3 test that applies the draft 0022 on top of, or instead of, the committed one must state exactly which SQL is applied. Required: `diff -u` between the committed 0022 and `review-copies/0022_seed_scenario_publish_b1-b3.draft.sql`, as text with `sha256sum` and `wc -c`.
+4. **Grant table: ACCEPTED IN PART.** The table is consistent with the earlier grep, with two gaps. (a) The earlier grep pattern matched only `TO academy_app` and missed `REVOKE … FROM academy_app`; the table relies on revokes the reply does not quote (0012 column grants; 0020 revoke on `content_lesson_version`; inspect table-level revokes on `identity_account` and `identity_session`). (b) The reply says "three additional committed migrations" add no tables. Arithmetic: 13 migrations contain `CREATE TABLE` (19 tables); the other 9 do not. Wording only.
+   **Required:** `git grep -n -E "REVOKE .*(academy_app|academy_inspect)" -- database/migrations`, as text.
+5. **Expected ACL differences from the proposed removal (Arena 1 derivation).** Default DML would be removed only where no later revoke applies. From the table: `identity_account`, `identity_session` (app INSERT/UPDATE/DELETE; inspect table-level SELECT if not revoked); `programme_catalogue`, `lesson_preview` (app INSERT/UPDATE/DELETE); `account_privacy_notice`, `account_optional_memory` (app DELETE); `support_request`, `learning_entitlement` (app UPDATE/DELETE); `learning_progress`, `account_profile` (app DELETE). The "ALL revoked" tables (`internal_*`, `platform_control`, `identity_request_counter`, `content_*`) show no effective change, and `content_lesson_version` shows none if the 0020 revoke exists. **The disposable parity check must show exactly this set of differences and no others.**
+6. **Application code depends on removed DELETE/UPDATE?** Not yet checked. Required: `git grep -n -i -E "delete from|update " -- apps packages tooling` restricted to those tables, with each hit's role, so no app path relies on the removed privilege.
+7. **Sequences: ACCEPTED IN PART.** The two identity columns are in `internal_role_assignment` and `internal_action_trace`, both revoked from app and inspect at 0013:143–144 (verified text as displayed). The claim that no other app-inserted table has a sequence-backed column is not yet shown. Required: `git grep -n -E "SERIAL|GENERATED (ALWAYS|BY DEFAULT) AS IDENTITY" -- database/migrations`.
+8. **Policies: ACCEPTED AS SUMMARY.** Six app policies without an explicit `FOR` default to `ALL`; effective writes are limited by the table ACLs, so the removal changes effective writes only as in item 5. Final policy text is not shown and is not needed for the removal decision, but item 6 is required.
+9. **0023 gate proposal: ACCEPTED IN PRINCIPLE, text pending.** Adds `AND v.review_flags = 0` and `AND v.extraction_status = 'clean'` after the `seed_decision` filter (§197 recommendation). Not yet a `diff -u`. Before approval: (a) a `diff -u` with line numbers against 0023 and whole-file hashes before and after; (b) the column type of `review_flags` and the allowed values of `extraction_status` (CHECK constraint), from `git grep -n "extraction_status\|review_flags" -- database/migrations`; (c) the claim that "the later scenario_read body path in 0023 already checks those two conditions" is **unverified**: 0023 lines 133 onward are not in the record, and the function ends at line 132 (§197). Show the lines or drop the claim.
+10. **"0022 replaces the 0020 path function": CLAIM ACCEPTED AS TEXT, verification pending.** Confirm with `git show HEAD:database/migrations/0022_seed_scenario_publish.sql | grep -n "CREATE OR REPLACE FUNCTION public.content_publish_path_allowed"`. The 0020 definition (lines 71–88) was verified §183.
+11. **Fixtures: PATHS NAMED; CONTENTS NOT RECEIVED.** `tests/support/disposable-guard.ts` and `tests/support/simulated-content-owner.ts` are not in `git status` as untracked, so they are tracked (committed). Their text has not been reviewed. Required: full text as `cat -A` with `sha256sum`, and the lines where `simulatedIdentity` obtains the verification code. If the code is returned by `identity_request_code`, identify the function and any test-only branch in it. A test-only return path in a database function is a defect unless approved.
+12. **Reset-script diff: NOT ACCEPTED; NOT REPRODUCED.** The displayed artifact reconstructs to **469 bytes, SHA-256 prefix `c8736207…`**, not the claimed 689 bytes and `9213e4ba…`. The hunk header is a bare `@@`, which is not a valid unified diff and cannot be applied. Substance matches the init diff (table and sequence revokes), which is accepted in principle. Required: a full `diff -u` with line numbers, `wc -c` and `sha256sum`, one file per message.
+13. **Working-tree status: NEW ITEMS RECORDED.** `git status --short` shows tracked modifications not previously recorded: `tests/integration/t14-direct-discovery.test.ts`, `content-seed-read-service.test.ts`, `content-seed-extraction.test.ts`. Also untracked `tests/support/t14-position-fixture.ts` (row 206). None is approved; the freeze applies.
+14. **Rows 146–206: MAPPING EXISTS; reply's statement is wrong.** The verified chunk files in the Arena 1 scratch area (`chunk126-150.txt`, `chunk151-175.txt`, `chunk176-200.txt`, `chunk201-206.txt`) give a row-to-path mapping. Their digests reproduce the recorded values when the file's final LF is excluded: 101–125 `cff4bdfb…` (2708 bytes); 126–150 `d6a2a093…` (2461); 151–175 `a7870f7b…` (1945); 176–200 `7c4ca432…` (2094); 201–206 `9110fc85…` (668). Row ranges: 141–145 `provenance/0022/` (five files); 146–197 `reports/` (52 files); 198–204 `review-copies/2026-12-04/` (seven files; 198–200 after-fail-closed, 201–203 before-fail-closed, 204 `read-service.ts`); 205 `tests/integration/t14-published-programme-lessons.test.ts`; 206 `tests/support/t14-position-fixture.ts`. All rows show `same-name-in-drive-index=no`. What is still missing is the per-file reason. No cleanup until each row is approved.
+
+**Decisions.**
+- HEAD count (22): **accepted**.
+- 0022 at HEAD: **escalated**; no further 0022 work until the facts in item 2 are received. Arena 1 has no record of approving a 0022 commit.
+- Reset diff: **not accepted**; substance accepted in principle (item 12).
+- Init diff: unchanged (accepted as text, not for commit; §197 conditions).
+- Grant table: accepted in part; revoke quotes required (item 4).
+- Expected-difference set for the parity check: item 5, **accepted as the criterion**.
+- 0023 gate filters: **accepted in principle**; `diff -u` pending (item 9).
+- Test plan: **not accepted**; depends on items 2, 3, 11.
+- Disposable test run: **not approved**.
+- Rows 146–206 per-file reasons: **outstanding**; mapping confirmed.
+- Shared-cluster role creation, `academy_test` changes, publish-command commit, 0022 commit, 0023 commit, read-service/API commits, fail-closed commit, parity-test change, 96-row TSV, Mac check, commits of untracked files: **held**.
+- Option A (§181): approved in principle with conditions; no migration written; 0024 deferred.
+
+**Plan.** Row 3.99.
+
+**Outstanding (Arena 2, text only).**
+1. HEAD facts for 0022 (item 2).
+2. `diff -u` committed 0022 vs B1–B3 draft (item 3).
+3. Revoke grep (item 4).
+4. App DELETE/UPDATE grep on the tables in item 5 (item 6).
+5. Serial/identity grep (item 7).
+6. 0023 `diff -u`, column types and CHECK values, and the "scenario_read" claim (item 9).
+7. Path-function replacement grep on committed 0022 (item 10).
+8. Fixture full text and the verification-code lines (item 11).
+9. Reset diff as a full `diff -u`, one file per message (item 12).
+10. Per-file reasons for rows 146–206, in chunks of at most 25 lines with `wc -c` and `sha256sum` (item 14). Only the chunks Arena 1 cannot match from its record need to be resent.
+11. Clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** As listed in Decisions above.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked or modified and uncommitted.
