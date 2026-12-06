@@ -1993,3 +1993,24 @@ Nothing is approved beyond the decision to approve with named changes. No change
 **Approval reference for pairs.** §109 (Founder option B, named changes: F1 handoff wording). Nothing beyond the §109 diff is approved.
 
 **Held.** Title implementation; scenario read path; manifest write; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 115. Agriculture three-hunk pair set approved in text, with conditions; title rule checked on 12 bodies (Arena 1 decision, 2026-12-05)
+
+**Title rule check (Arena 2, read).** All 12 scenario bodies (Drive copies) have exactly one H1 outside fenced code blocks. Titles listed in Arena 2's report. The Agriculture title is the approved heading (§109). The other 11 titles are each pack's own text and are not approved by this entry; their packs need their own review and approval (§92 scope). No code change made.
+
+**Agriculture pair set (Arena 2 report, derived from the files by `diff -U3`).** Three hunks, each occurring once in the unmodified source:
+- Hunk 1 (front matter removal, H1 retained, edit 1): §109 option B.
+- Hunk 2 (edits 2 and 3, plus the F1 handoff change): §109 option B, including the approved F1 change.
+- Hunk 3 (edits 4 to 9): §109 option B.
+Scratch replay of the three pairs reproduces `d10f9258999a4720a09d0e8a2dc418ba2044d8b1c1b951b47c82215e8255f328` byte for byte.
+
+**Approval, with conditions.** The three hunks are approved as the §109 diff. Conditions before any write:
+1. The manifest file under `content-seed/` holds the three pairs with before and after SHA-256 and the expected count (1 each). The before and after bytes are taken from the files, not retyped.
+2. At the write step the deterministic apply runs again against the unmodified source (SHA-256 `ab423dbf…c0a56`). The output must equal `d10f9258…f328`. Any mismatch stops.
+3. Extraction and stop scan run only on that output. Report the extraction hash and scan results separately from the candidate hash.
+4. The candidate may be committed under `content-seed/` only after 1–3 pass. Push fast-forward only.
+5. Load only into a fresh disposable database. No load into `academy_test`. Publish is a separate Founder approval.
+
+**Noted, not a learner issue.** The candidate has two blank lines before section 6 (the approved text does not show that spacing). Accepted as Markdown whitespace with no learner-visible effect.
+
+**Held.** Title implementation and scenario read path (T16, separate approval); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
