@@ -2652,3 +2652,23 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Founder item (still open).** Which Mac checkout ran the §55 and §59 commands; Mac HEAD is `7ea67ff` (§145 item 5). It does not block the revised script review.
 
 **Held.** Mac commands of any kind; the script commit; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
+
+## 147. Mac checkout history answered by reflog; §145 item 5 closed (Founder reflog, Arena 1 review, 2026-12-05)
+
+**Received (Founder, read-only `git reflog -20` on the Mac Platform checkout).** Times are IST (+0530).
+- `405cf79` checked out 2026-12-05 17:28 (fast-forward).
+- `4fd0131` at 2026-12-06 03:01:23 (fast-forward from `405cf79`; the republish-script dry-run commit, §37–§38).
+- `1f8f815` at 03:44:21; `ce46662` at 03:50:28.
+- **`8d4a85b8` at 04:03:03** (fast-forward from `ce46662`).
+- **`7ea67ff` at 04:30:54** (fast-forward from `8d4a85b8`). Current HEAD.
+- No `reset:` entry in the 20 entries shown, covering 2026-12-04 17:09 to 2026-12-06 04:30.
+
+**Reading (CTO).**
+1. The Mac has one Platform checkout. Its history is a sequence of fast-forwards. The `8d4a85b8` fast-forward (04:03) and the fast-forward away from it (04:30) bracket the owner check, dry run and write (§54, §55, §59). The write therefore ran with HEAD at `8d4a85b8`, between 04:03 and 04:30 IST on 2026-12-06 (22:33–23:00 UTC on 2026-12-05).
+2. The `7ea67ff` pull at 04:30 is the body-scan checkout (§62). It descends from `8d4a85b8`, so it contains the write-run commit and does not replace it.
+3. Nothing was reset after the write. The §145 concern (a reset that would drop the write-run checkout) is not supported by the reflog.
+4. Limit: the reflog is local and records HEAD moves only. The write timestamp is inferred from the window, not read from the database.
+
+**Action.** §145 item 5 is closed. The §59 record stands. The read-only Gate 1 check (§142, pending the script review in §146) may add one read of the revision publish-event timestamps on the Mac, to confirm the write falls in that window. Arena 2 is asked to fold it into the single read-only statement (CTE), keeping the one-`SELECT` rule.
+
+**Held.** Mac commands other than the approved read-only check; the revised script commit; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
