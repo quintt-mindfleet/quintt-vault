@@ -3567,7 +3567,7 @@ Consequences:
 
 **Received (Arena 2, text).**
 - Rows 201–203 (`before-fail-closed` copies, taken immediately before the latest fail-closed edits, not clean `8d4a85b8` copies): `extraction.test.ts` `3ae215b2…d3d3`, 39,038 bytes; `extraction.ts` `5beaf45f…a9b2`, 35,895 bytes; `load-content-seed.ts` `b9a7de55…91b0`, 25,607 bytes; all mtime 2026-12-06 19:39:37 UTC.
-- Row 204 (`review-copies/2026-12-04/tooling/content-seed/read-service.ts`): `a57a6607…dc9f869`… stated as `a57a660732377cf1f8bc7b1aad71c3142091fafed0c53687f010f2afcb97dc9e`, 8,977 bytes, mtime 2026-12-06 19:33:41 UTC. Arena 2: "cannot verify that it is a pre-edit copy."
+- Row 204 (`review-copies/2026-12-04/tooling/content-seed/read-service.ts`), correction of a transcription error in this section: `a57a660732377cf1f8bc7b1aad71c3142091fafed0c53687f010f2afcb97dc9e`, 8,977 bytes, mtime 2026-12-06 19:33:41 UTC. Arena 2: "cannot verify that it is a pre-edit copy."
 - Row 205, `tests/integration/t14-published-programme-lessons.test.ts`: whole file 8,229 bytes, `94cfacbe…7242`; chunk 1 of 6 (lines 1–25) given.
 - Row 206, `tests/support/t14-position-fixture.ts`: whole file 1,039 bytes, `b33671a4…6de6373`; chunk 1 of 1 (lines 1–15) given.
 - No Platform edits, commit, push, `academy_test` change or Mac run.
