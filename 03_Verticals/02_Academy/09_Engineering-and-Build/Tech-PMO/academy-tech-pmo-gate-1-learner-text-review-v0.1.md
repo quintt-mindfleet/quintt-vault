@@ -2236,3 +2236,19 @@ Nothing is written before approval.
 **5. 11-pack hunks: not produced.** The staged candidates were deleted, so the exact hunk evidence cannot be produced from the current state. The prior hashes are not evidence of a reproducible candidate. Required: regenerate the 11 candidates from the verified sources (MD5 against the manifest and Drive, as before) by applying exact hunks derived from `diff -U3`; retain the staged candidates in a non-committed directory until the Founder batch is decided; report the directory path and each candidate SHA-256. Do not delete them after the check.
 
 **Held.** Selection implementation; `0023`; fail-closed code; 11-pack batch; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 130. Founder decides scenario access: all 12 FDE scenario packs readable in FDE preview by verified accounts (Founder, ask_user, 2026-12-05)
+
+**Decision.** Option A: any verified account in FDE preview may read the scenario it selects; because any of the 12 packs can be selected, all 12 are readable in preview. Beyond FDE preview remains refused (`403 verified_ag_completion_unavailable`). No entitlement, progress, AG or grant change from this decision. Unverified and unauthenticated access stays refused.
+
+**Scope (record).** This widens preview from two lessons per programme to the 12 scenario bodies. It is a Founder access decision, not a technical one. Any further change (for example, one active scenario only) needs a new Founder decision.
+
+**Next (Arena 1).** Arena 2 proceeds with the corrections in §129:
+1. Remove the `academy_app` SELECT grant and policy on the scenario catalogue. The API never returns `relative_path`.
+2. Provide provenance for `identity_account.verified`, and show from the loader the stored `relative_path` form for scenario rows.
+3. Run the 0023 disposable checks, including the PL/pgSQL ambiguity check, and send the corrected SQL in text for approval. Nothing is written before approval.
+4. Send the read-path spec with the preview rule as decided here.
+5. Regenerate the 11 candidates by exact hunks (§129 item 5), retain the staging directory, and report its path and hashes.
+6. Send the fail-closed diff in text before commit.
+
+**Held.** Scenario selection and read-path code; `0023` until approval; fail-closed code; 11-pack batch; 12-pack publish; R-5; Mac; `academy_test`.
