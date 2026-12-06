@@ -2587,3 +2587,20 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 6. **Output.** The Founder pastes the complete output, and nothing else, back to Arena 1.
 
 **Held.** Mac commands (until the Founder block is approved); row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
+
+## 144. Mac access confirmed by Founder; Mac dependency register is stale; M1 sheet held (Arena 1 review, 2026-12-05)
+
+**Founder message.** Mac access is available now. The Founder asks to clear the Mac dependencies while Arena 2 works the read-only check prompt.
+
+**Register status (`academy-tech-pmo-mac-dependency-register-v0.1.md`, dated 2026-12-03).**
+- **M1 Platform checkpoint: held, not run.** The sheet pins head `226af76`, which is well behind the current Platform work. It also runs `pnpm db:reset:local` and `pnpm test:local`. Their database targets are not verified in the vault. The Gate 1 revision is now on the Mac `academy_test` (§59). A schema reset or any suite that inserts or publishes rows on that database would destroy or change it. §72, §78 and §81 already refuse this. The M1 sheet is withdrawn until Arena 2 confirms the targets and the current head (below).
+- **M2 lesson seeding: held.** Blocked by the T13 Founder decision and Mac consolidation. Not a dependency to clear now.
+- **M3 QUINT source inspection and M4 T11 masters: closed as superseded** (register §2). No action.
+- **M5 `main` fast-forward: held.** Once, at the Gate 1 merge (row 1.29).
+- **Read-only Gate 1 check (§142): approved; script not yet approved** (§143). The Founder runs it only after Arena 1 approves the committed script and the Mac fast-forward is in the Founder block.
+
+**What the Founder can do now (read-only, optional).** A state probe that changes nothing: current branch, HEAD, dirty state, and whether `8d4a85b8` exists in the Mac checkout. Arena 1 needs it to plan the fast-forward. The block is in the relay. The path is taken from the register; check it before pasting.
+
+**Decision.** Do not run the register's M1 sheet. Arena 1 will issue a revised M1 once Arena 2 reports (a) the current accepted Platform head, (b) the database targets of `pnpm db:reset:local` and `pnpm test:local`, and (c) whether `reset-test-db.sh` covers migrations 0001–0023 (the open item in the register). M1 must not reset or test against `academy_test`; a disposable database is required for any suite that writes.
+
+**Held.** Mac commands other than the read-only state probe and the approved read-only check; M1; M2; M5; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
