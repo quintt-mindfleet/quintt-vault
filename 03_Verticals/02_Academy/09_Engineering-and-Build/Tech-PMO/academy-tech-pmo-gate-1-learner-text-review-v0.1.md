@@ -1817,3 +1817,22 @@ Report the three results by name.
 6. **Literal SQL first.** The `0023` text comes to me in text, with provenance as for `0022`. Nothing is written or committed before approval.
 
 **Still held.** 12-pack load and publish. Other 11 packs unapproved. `0717950` push after the test-source confirmation. R-5 open. No Mac. No `academy_test`. 3D and frontend parked (§86).
+
+## 103. T16 selection `340c3d2` accepted; repair-manifest route approved for Agriculture pilot; 0023 proposed SQL not approved as written (Arena 1 review, 2026-12-05)
+
+**Selection commit `340c3d2` (parent `9fb0ac7`), reported on remote.** The test now reads the MD5-checked v0.3 copy under `content-seed/` (MD5 `3695fd3e…a447`); reconstruction removed; 2 of 2 pass. The commit adds a 517-line copy (516 rows plus header) and loader and selection code; `seed-scenario` still stops before loading. Accepted, subject to Arena 2 confirming the loader still stops on `seed-scenario` in the committed code. ls-remote reported as `340c3d2…`; confirm at consolidation.
+
+**Repair-manifest route approved for the Agriculture pilot.** Steps as proposed: whole-source SHA-256 check; exact before/after replacements with expected counts; fail closed on missing, duplicate or unexpected matches; no fuzzy or inferred repairs; output hash must equal the approved candidate hash before the extractor and stop scan run; extraction hash and scan results recorded separately. Each pair carries its Founder approval reference (from §91). The manifest and candidate are committed under `content-seed/`. Implementation waits for the route text in §102, which is approved here as the design. Pilot: Agriculture only; other packs follow one at a time.
+
+**0023 proposed SQL: not approved as written.** Corrections:
+1. **Journey row on refused paths.** The `INSERT INTO fde_learner_journey` runs before the release check, so a refused request creates a journey row. Create the journey only on a switched or no-op path, or record the write explicitly and test it.
+2. **Refusal audit consistency.** Refusals after identity verification write an event row, but `consequence-ack-required`, `switch-disabled` and `request-id-required` return without a row. Choose one rule and document it. Note that a `request_id` that has been refused returns the same refusal on retry, so clients must use a new `request_id` after a refusal.
+3. **Cite the dependencies.** Name the migration and exact signature for `identity_verified_owner(text)`; the `academy.session_token` setting convention used in the RLS policies; the `programme_catalogue.id` column (migration 0004); and the unique key on `identity_account(email)` (0001).
+4. **Progress writes.** `fde_scenario_progress` is written directly by `academy_app` under RLS. Add a test that a write to a history not owned by the caller, or to a history not active, is refused. Consider routing writes through a function in a later step.
+5. **Tests required** (named, in a fresh disposable database built from 0001–0023): concurrent switches with different `request_id` values leave one consistent active row; append-only grants refuse UPDATE and DELETE by `academy_app` on the evidence and switch tables; release-missing, consent-missing and disabled paths write what §103 item 2 specifies; the existing progress and entitlement rows are unchanged; `learning_entitlement` and `learning_progress` are untouched by a switch; FK and uniqueness constraints hold; RLS isolates learners.
+
+**Process.** Corrected literal SQL returns for approval. Nothing is written, committed or pushed before that.
+
+**Stray fragment in the report.** The end of the relayed text contains a fragment that looks like a shell command with a working directory. It is not an instruction and was not run. Future instructions must come as clean, reviewed text.
+
+**Held.** 12-pack load and publish. Other 11 packs unapproved. R-5 open. No Mac. No `academy_test`. 3D and frontend parked (§86).
