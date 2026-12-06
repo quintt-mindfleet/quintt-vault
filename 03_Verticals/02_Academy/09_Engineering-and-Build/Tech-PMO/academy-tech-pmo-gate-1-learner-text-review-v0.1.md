@@ -2511,3 +2511,45 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Gate 1 status.** Open. The candidate scan (§60) and item 4 must be reported before Arena 1 sends any Founder paragraph request.
 
 **Held.** Row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023 approval; 11-pack batch; 12-pack publish; R-5; Mac commands.
+
+## 141. Candidate bodies verified by hash; candidate scan clean with exact exceptions; provenance of wording edits traced to §27–§34; §135–§136 premise corrected; Gate 1 closure step set (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text, read-only, no writes).**
+- Candidate bodies: 117 generated at `8d4a85b8` with the committed extractor. 96/96 planned MD5s match `gate-1-republish-expected.tsv`; 21/21 unchanged MD5s match `gate-1-republish-unchanged.tsv`. Generated bodies match the saved title-inclusive candidate export 117/117.
+- Candidate scan (narrowed rules, R8 unanchored): no unapproved hits. Exceptions present: `2c53c98d` line 119; `5cf15163` lines 1 and 8; `d23e074c` line 16.
+- Candidate counts: blank "See ." / "from ." / "in ." / "Connect to: ." renderings 0; repository URLs or vault paths 0; "workload remains unvalidated" 0; "approved as authored" 0; leading spaces 0; bare wiki-links 0; name fragments 0. "release gate" 3 occurrences in 2 rows (see below). Trailing spaces 57 rows.
+- F2 and F3 candidate paragraphs (nine F2 rows and `0afecfc7`). Each reads "…This is not assessment or a score." None retains "release gate; workload remains unvalidated".
+
+**Decisions (CTO).**
+
+1. **Candidate = approved table.** The planned table is the set Founder approved in §34 (option A, "the final set of 96 lessons as listed in §33") and the table the Mac verifier matched (§59). Matching hashes confirm the candidate equals that approved content, not a new text.
+
+2. **Wording provenance is in the vault.** §140 said the review-2.15 and cleanup edits had no approval record. That is withdrawn. The record is:
+   - §27: Founder option A (status-only rule) with the a–f2 table, for review-2.15-a, b, c1, c2, d, e1–e8, f1, f2, and the K-family;
+   - §28: Arena 1 decisions g1–g4;
+   - §29: two rewrites and the "remove `reusable (Context )?Pack` from the stop list" correction;
+   - §30: paragraph review accepted;
+   - §33 and §34: the 96-row set approved by the Founder;
+   - R9 and R15: §33 table and the R15 blockquote decision (line 403);
+   - X1 and the K-family counts (§26 and the R5w/R13/R14/R10/K3/K-family acceptance at Gate 1 review).
+   Rule IDs in the Platform JSON are not in the vault, but each entry's before and after text matches a vault decision. Arena 2 is asked to confirm that match (below).
+
+3. **§135–§136 premise corrected.** The "R8 in 30 published rows" finding and the Founder's option A (§136) were based on the sandbox. The sandbox was never republished (§60). The R8 removal is part of the approved 96-row set (the Gate 1 review's R8 count of 30 is recorded at line 418). On the candidate scan, R8 is absent from all 117 bodies. The §136 decision is therefore met by the approved set. No further R8 change is needed, and no separate paragraph review is required for R8 unless a new text change is proposed.
+
+4. **Four exact-sentence exceptions accepted** (§140): `2c53c98d` line 119; `5cf15163` heading and line 8; `d23e074c` line 16. Exact text and file path only; no pattern narrowing.
+
+5. **"release gate" in `be2b691b` accepted.** The title "Continuous Delivery and Release Gates" in the F4 companion is an F-2 render of the published title of `5cf15163`. Arena 2 is asked to confirm the source link target (below). It is not a stop-pattern hit under the narrowed rules.
+
+6. **Trailing spaces (57 rows) accepted as is.** They are byte-level residue of approved deletions and are not visible in rendered text. Trimming would change 57 hashes that Founder approved in §34. Any trim is a separate, later change; it is not a repair now.
+
+7. **§29's "98" composition resolved.** The approved set is 96, and it includes `99069147` and `79431bdc`. The "98" figure is superseded by the table.
+
+8. **Gate 1 status.** Candidate content and scan are verified. The Mac state is verified by the verifier hashes recorded in §59 (Founder run); Arena 1 has not read the Mac. Gate 1 closure needs one step: a read-only check on the Mac that prints the 117 body hashes and their scan result, compared with the candidate list. It writes nothing. This needs the Founder's go as a Mac command; Arena 1 is asking now. Gate 1 remains open until that check passes or the Founder waives it.
+
+**Requests to Arena 2 (text; read-only; no commits).**
+- (a) Confirm the rule-ID to vault-decision match for review-2.15-a to g4, the K-family and R9/R15, citing the rule entry text (the entry's before and after text) against §27–§34 (text only).
+- (b) Confirm the source link target of the `be2b691b` "release gate" title (F-2 render of `5cf15163`) and its published status.
+- (c) Confirm that candidate trailing spaces are unchanged bytes from the approved table (no trimming in the pipeline).
+- (d) Draft, as text only (not committed), a read-only Mac check script. It must: pin Node 26.14.0; open the `academy_test` read-only in a REPEATABLE READ READ ONLY transaction; print per row the MD5 and SHA-256 of the body; compare with the candidate list in the approved table; print `PASS` or `STOP`. It must not connect to any other database, write, publish or unpublish. Arena 1 reviews the text before any Founder run.
+
+**Held.** Row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023 approval (0023 SQL to come from Arena 1); 11-pack batch; 12-pack publish; R-5; Mac commands except the approved read-only check.
