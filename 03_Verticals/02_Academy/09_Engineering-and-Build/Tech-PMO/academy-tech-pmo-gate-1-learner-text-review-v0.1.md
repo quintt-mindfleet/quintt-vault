@@ -2368,3 +2368,18 @@ Required, in text, read-only: (i) which pattern set `gate-1-body-scan.mjs` at `7
 5. **0023: Arena 2 must write the corrected SQL text** (its own proposal, with §134.5 corrections) to `/tmp/0023-review/0023_scenario_selection.sql` and send the full text and SHA-256 in reply. "Not reconstructing unapproved SQL" does not apply: the proposal is Arena 2's own text, and the corrections are fixed in §134.
 
 **Held.** Fail-closed commit; read-path and 0023 approval; the 11-pack batch; any R8 repair; 12-pack publish; R-5; Mac; `academy_test` writes; any push.
+
+## 136. Founder chooses option A for the 30 R8 rows; repair scope is the whole paragraph, shown in full before any row changes (Founder, ask_user; Arena 1 review, 2026-12-05)
+
+**Decision.** Founder option A: the internal sentence "Content approval does not authorise learner release or operational use." is removed from the 30 published F2–F5 practice rows. Each changed paragraph is shown in full for approval before any row changes. Then: unpublish row, replace body, verify hash, republish, audit. No row changes until that approval.
+
+**Finding from the F2 source (Drive `fde-f2-u01-l01-task-specification-practice-v0.1.md`, file ID `1BwF914MsMgw3_b5SUZvxcwyL-2qQ6t1Y`).** The R8 sentence sits in a paragraph that also contains:
+- "**Founder-approved and locked.** Earlier draft references record the prior review state." (opening label and a status sentence);
+- "This is not assessment, a score or a release gate; workload remains unvalidated." (contains `release gate`, which is in the v0.2 stop set).
+Arena 1 cannot tell from the source alone which of these the published body contains, because the Gate 1 extraction removed some labels. The paragraph repair therefore covers every sentence in the paragraph that matches the full v0.2 stop set or Gate 1 rule R2 (approval scope, authorisation or learner release), as whole sentences, with no dangling connector. Each candidate removal is shown separately so the Founder can approve or reject it.
+
+**Extraction gap.** If the published body was produced by extraction, the extraction rules did not remove R8, so the same text will return on any reseed. The fix is an extraction rule (reviewed exact diff) plus the 30-row repair, not a row edit alone. The parity test in §135.3(a) will change for these rows only after that approved repair.
+
+**Publish route.** Publishing repaired rows is a publish run. It needs its own Founder go and a route; Mac access is parked (§70). No publish in this step. Arena 1 will raise the route when the repair is approved.
+
+**Held.** Any row edit, unpublish, republish or `academy_test` write; fail-closed commit; 0023 approval; the 11-pack batch; 12-pack publish; R-5.
