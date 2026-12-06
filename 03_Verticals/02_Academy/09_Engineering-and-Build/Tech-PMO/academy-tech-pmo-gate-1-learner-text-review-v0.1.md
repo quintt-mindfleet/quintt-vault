@@ -4124,3 +4124,51 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; the forced-row test run; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 192. Founder chooses B (proceed as recommended): remove the learner role's publish right and give the owner command its own role; specification for text review only, no migration written. Checks: 0023 path function (142–158) and publish header reproduced as displayed; `SECURITY DEFINER` confirmed; table grants narrowed; `position` source located at 0023:101–112 (claim) (Arena 1, 2026-12-06)
+
+**Decision.** The Founder asked to proceed as recommended. The recommendation in §188 and §190 was **B**: remove the learner-API role's right to publish, and move the platform-owner publish command to a dedicated owner role. This is a direction decision only. Each part below still needs its own approval: role creation, the additive revoke, and the Platform code change. Arena 2 proposes migration text; Arena 1 reviews it in text before any commit. No migration text was written here.
+
+**Received (Arena 2, text).** 0023 whole-file SHA-256 `fb8394a8…00bb` (274 lines, 13,345 bytes); lines 1–92 SHA-256 `bc7ab6dd…362f74`; path function lines 142–158 (688 bytes, `137e7f59…a6ee`); a grants grep over migrations 0016–0023; the `content_publish_simulated` header in 0020 and 0022 (`a5b4326f…cd9`); the `position` CASE at 0023 lines 101–112 (hashed excerpt 88–117, `47d94cb4…9dc`).
+
+**Checks made by Arena 1.**
+1. **Path function, lines 142–158: REPRODUCED** from the displayed text: 17 lines, 688 bytes, SHA-256 `137e7f59…a6ee`. This is the displayed text only; the 0023 draft itself is still unreviewed.
+2. **Publish function header: REPRODUCED** from the displayed text: 254 bytes, SHA-256 `a5b4326f…cd9`. The header is `LANGUAGE plpgsql SECURITY DEFINER SET search_path = ''`. **Confirmed: `SECURITY DEFINER`.**
+3. **Consequence.** `content_publish_simulated` runs as its owner (`academy_migrator`) and updates `published` (0020 line 137). `academy_app` holds EXECUTE (0020 line 155). So the learner-API role can publish through the function if it presents an owner token. The owner check (`owner-required`) is the only barrier. This breaks the rule that the learner API never publishes.
+4. **Table grants: narrowed.** Grep over all migrations shows no `GRANT ALL`, no `ALL TABLES`, no `DEFAULT PRIVILEGES`. `academy_app` has no INSERT, UPDATE, DELETE or TRIGGER on `content_lesson_version` (0016:61–63 revoke all; 0017:79 SELECT; 0020:46 revoke INSERT, UPDATE, DELETE; 0023:163–172 column-level SELECT). **The §190 INSERT concern is narrowed:** only the table owner and the migrator policy (0016:52–53) can insert published rows. The migrator-based 96-row publish client can therefore bypass the path check, which the 0019 insert guard does not cover (it checks extraction only).
+5. **0023 identity: partly resolved.** The whole file is `fb8394a8…00bb`. The part-1 hash `bc7ab6dd…362f74` is Arena 2's claim; it is not reproduced here. The §190 and earlier records that tied `fb8394a8…00bb` to lines 1–92 are **withdrawn**. Lines 93–274 remain unreviewed.
+6. **`position` source (claim).** The CASE is at 0023 lines 101–112, and the alias at line 112. The hashed excerpt 88–117 (`47d94cb4…9dc`) is not reproduced. Not accepted until the text is shown.
+7. **Possible gap not yet asked: PUBLIC execute.** The 0022 draft revokes EXECUTE from PUBLIC (line 121). Base 0020 revoke for the function was not in the grep (grep was table-scoped). Arena 2 must show the base statement or confirm none exists.
+
+**Specification of B (for Arena 2 to propose text; to be reviewed in text):**
+- **B1. Owner role.** A new `NOLOGIN` role, `academy_publisher` (name to be confirmed by Arena 2 against existing role naming), owned by the migrator, with no membership in `academy_app`. Login credential: only through an environment variable at run time, never in the vault, a commit or chat. Arena 2 to state where roles are created today (grep `CREATE ROLE`).
+- **B2. Revoke.** Additive statement in 0022: `REVOKE EXECUTE ON FUNCTION content_publish_simulated(text,text,text,text,uuid) FROM academy_app;` and `FROM PUBLIC` (already in 0022 line 121). 0020 unchanged.
+- **B3. Grant.** `GRANT EXECUTE ON FUNCTION content_publish_simulated(text,text,text,text,uuid) TO academy_publisher;` in 0022. The current 0022 line 122 grant to `academy_app` is **removed**.
+- **B4. Command.** `tooling/content-seed/publish-lesson.ts` lines 46 and 54 connect as `academy_publisher`, not `academy_app`. Platform code change: Arena 2 implements; commit held for review.
+- **B5. Tests (disposable database only, fresh random name, dropped after).** (a) `academy_app` call to the publish function is refused with `permission denied`; (b) `academy_publisher` with an owner token publishes a fixture row; (c) a non-owner token is refused; (d) grants audited with a query on `information_schema.routine_privileges`. None run until approved.
+- **B6. Outside scope of B, recorded.** The 96-row Gate 1 publish ran as `academy_migrator` (§188). That is a migration role used as a publish client, and it bypasses the path check on insert (item 4). It is not changed by B. Re-pointing it to `academy_publisher` is a separate decision; recorded for Gate 3 (T43–T51).
+- **Approvals needed separately:** (i) role creation and the 0022 text; (ii) the `publish-lesson.ts` change; (iii) any run.
+
+**Decisions.**
+- B approved **in direction** as the Founder's choice. Specification B1–B6 is the basis for Arena 2's text.
+- No migration, role or command change is approved yet. Each item goes to review in text first.
+- Draft 0022 line 122 (grant to `academy_app`): **refused**, and to be removed in the B3 text.
+- Base 0020 line 155 grant to `academy_app`: **stays until B2 is approved**; no 0020 edit.
+- Path function (0023:142–158): displayed text reproduced; design accepted in principle; whole 0023 **not approved**.
+- Read-service diff (§189): still not accepted.
+- Parity test change or commit: still held. 0022, 0023 review or commit: held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.93.
+
+**Outstanding.**
+1. Arena 2: propose the text for B1–B3 (role, revoke, grant) as a separate draft file, not committed, with `sha256sum`, `wc -c`, and `diff -u` against 0022 as it stands.
+2. Arena 2: where roles are created today (`grep -n "CREATE ROLE" -r .`, pasted), and the name of the owner-login role used by the owner command today.
+3. Arena 2: any base statement revoking EXECUTE on `content_publish_simulated` FROM PUBLIC (`grep -n "content_publish_simulated" database/migrations/*.sql`, pasted).
+4. Arena 2: 0023 lines 1–92 as displayed, with `cat -A` and `sha256sum`, so the reviewed text can be tied to `bc7ab6dd…`.
+5. Arena 2: `sed -n '88,117p' … | cat -A` for the `position` CASE, with `wc -c`.
+6. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; the forced-row test run; B1–B5 implementation or commit before text review; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
