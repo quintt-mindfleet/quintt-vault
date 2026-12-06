@@ -1379,3 +1379,13 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Unchanged and correct.** No-argument `testDatabase()` and `openSeedPool()` keep the `academy_test` path. Explicit `undefined` throws (`arguments.length`). Verification guard, API, local code helper and existing migrations untouched.
 
 **Status.** Schema accepted. Routing diff returned for correction. No suite run. T13 open. R-5 open. No publish to `academy_test`. No Mac.
+
+## 80. Workspace reset incident; no content lost; branch re-synced without force (Arena 1, 2026-12-05)
+
+**What happened.** The first push of §79 was rejected as non-fast-forward. The local branch had been rebuilt from `main` (`b59153f`), so its history did not contain the vault commits already on the remote (`e83de78`…`256d075`). The working files did contain all sections (1–79), so the content was complete; only the local ancestry differed.
+
+**Action.** No force push. Uncommitted files were copied to `/home/user/arena-keep-20261206-080506/` before any reset: four Build-Design files (`START-HERE.md`, `academy-tech-choice-frontend-runtime-v0.1.md`, `academy-technical-options-frontend-v0.1.md`, `academy-tech-dependency-candidate-register-v0.1.md`), `AGENTS.md`, and a status listing. The branch was moved to the remote tip `256d075` with a fast-forward reset; the two changed files (§79, plan row 2.66) were reapplied and committed as `762f19d` on top, pushed as `256d075..762f19d`.
+
+**Open for the Founder.** The four Build-Design files and `AGENTS.md` had uncommitted edits (noted as unverified in earlier sections). They are not in the branch; their copies are in the keep folder. Arena 1 has not compared them with the remote. They must be reviewed before any further commit touches those paths. The persona-crop folder (untracked) was not affected.
+
+**Status.** Vault branch consistent with the remote. No content lost. Keep folder retained. No publish. No Mac.
