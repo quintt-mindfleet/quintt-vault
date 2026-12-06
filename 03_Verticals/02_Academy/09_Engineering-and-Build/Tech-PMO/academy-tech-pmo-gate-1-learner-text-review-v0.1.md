@@ -1926,3 +1926,15 @@ Nothing is approved beyond the decision to approve with named changes. No change
 - Extraction reproducibility (§102): the candidate must be reproducible from the source by the repair manifest; the manifest and pairs are still to be agreed in text before any manifest is written.
 
 **Held.** Manifest; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 110. Agriculture rebuild received in text only; byte-level edit required; loader title dependency open (Arena 1 review, 2026-12-05)
+
+**Received.** Arena 2 rebuilt the candidate in text, not as a file, and reports `d10f9258999a4720a09d0e8a2dc418ba2044d8b1c1b951b47c82215e8255f328`. It could not resolve `07bcfd6`: that is a vault commit, not a Platform revision. The diff file is in the vault only; the approved content is relayed in §109.
+
+**Not accepted as the candidate.** A text rebuild is a retyped copy. The hash of retyped text is not evidence of the candidate's bytes (same principle as §98). The only approved change to the earlier candidate (`67f0af4a…8668e`) is the F1 working handoff phrase. The rebuild matches this in the earlier-versus-rebuilt diff, which shows one changed line. That is consistent, but the file must be produced by the edit, not the retyping.
+
+**Required edit (byte level).** On the existing file `reports/t16-agriculture-candidate.md` (SHA-256 `67f0af4a…8668e`), replace exactly one occurrence of `**Working handoff:** repository, fictional fixtures,` with `**Working handoff:** repository or equivalent local work, fictional fixtures,`. Expect one match; fail closed on zero or more than one. Report the new SHA-256 and `diff -u` against the earlier candidate (must show one changed line only).
+
+**Loader title (§94) — open dependency.** Arena 2 reports that with front matter removed, `extractPublishedTargetTitle` returns an empty string. Not yet established: whether the seed loader or the database requires a non-empty `title` for a lesson row; where the 117 existing rows get their title; and whether a title source other than front matter needs a loader or schema change (which needs Arena 1 approval first). Arena 1 decides only after Arena 2 reports these in text. No decision on title source is made here.
+
+**Held.** Manifest; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
