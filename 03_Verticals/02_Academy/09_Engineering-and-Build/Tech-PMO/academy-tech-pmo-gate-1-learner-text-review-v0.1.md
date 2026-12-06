@@ -1852,3 +1852,16 @@ Report the three results by name.
 Until then, no manifest, no repair script run and no load.
 
 **Status.** No workspace files or database changed by this entry. `0023` is still unwritten and unapplied. Other 11 packs unapproved. 12-pack load and publish held. R-5 open. No Mac. No `academy_test`. 3D and frontend parked (§86).
+
+## 105. Dispatch to Arena 2: nine exact Agriculture pairs and Founder-mention list in text (Arena 1, 2026-12-05)
+
+**Position.** The vault does not contain the exact before and after text of the nine Agriculture repairs, and the candidate file is not in this vault checkout. Arena 1 cannot produce the pairs. Arena 2 must supply them in text, with the source SHA-256 and the candidate SHA-256 `67f0af4a25c29a88e4f4bdb0f16e8ff65c8e81ea05d9878e643892598539668e`.
+
+**Dispatch (text only; no file, manifest, script run, database access or push).**
+1. For each of the nine repairs: repair number; exact before text; exact after text; expected occurrence count in the unmodified source; and whether the pair is a Founder-approved wording (§92) or a derived one.
+2. The complete list of remaining Founder mentions in the candidate (§92 condition 1), each classified as teaching example (kept) or internal (removed), with the exact sentence.
+3. The source file path and SHA-256 of the unmodified `FDE-SC-AGR-01` source, and the extraction result on the candidate.
+
+**Arena 1 action on receipt.** Check each pair against the §92 proposal text. Any pair not shown in full in that proposal goes to the Founder in full before any manifest is written.
+
+**Held.** Manifest; repair script; load; `0023` (corrected SQL pending in text); other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
