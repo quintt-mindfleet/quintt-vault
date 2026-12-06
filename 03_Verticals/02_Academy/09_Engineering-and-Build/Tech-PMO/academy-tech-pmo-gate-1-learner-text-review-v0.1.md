@@ -3502,3 +3502,30 @@ Consequences:
 **Plan.** Row 3.75.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of `reports/` or `provenance/` files. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 175. Provenance correction accepted in part (range diffs empty; `base-definitions.sql` origin unknown, byte-size label unclear); inventory chunk 176–200 verified by file hash (2094 bytes, `7c4ca432…be36`); 25 more untracked files, none indexed (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Correction of §174: the earlier "minor text differences" for `0022/01` and `0022/03` came from wrong range boundaries. Corrected ranges: 0018 lines 40–44 and 0020 lines 71–90. Two `diff -u` runs with process substitution; both empty, exit 0.
+- `base-definitions.sql`: origin not recorded. Current bytes equal the concatenation of the four fragments, and equal the selected ranges 0018 lines 40–44 and 49–75 plus 0020 lines 71–90 and 92–155. Reconstruction command given.
+- "`cmp` returned 0 … The compared files were each 9,171 bytes."
+- Inventory chunk 176–200: exact file `/tmp/arena-inventory-176-200.txt`, `wc -c` 2094, `sha256sum` `7c4ca432524c37a6d47fae823b742af62a5fe078444fc80483440b06b024be36`.
+- No Platform edits, commit, push, `academy_test` change or Mac run; 0024 deferred.
+
+**Checks made by Arena 1.**
+1. Chunk 176–200 written to `/tmp/arena-check/chunk176-200.txt`; canonical framing: 2094 bytes, SHA-256 `7c4ca432524c37a6d47fae823b742af62a5fe078444fc80483440b06b024be36`. **Match.**
+2. Rows 176–197 are `reports/` files (gate1 previews, dry-runs, stop-checks, `held-extraction-review.md`, the diffs `load-content-seed.diff` and `read-service.diff`, the R8 patch and audit, `t14-117-row-parity.txt`, `t16-agriculture-candidate.md`). Rows 198–200 are three source copies under `review-copies/2026-12-04/after-fail-closed/`. None is in the Drive index.
+3. The `review-copies/2026-12-04` label is not evidence of when the copy was taken (§164 precedent). The `after-fail-closed` copies are post-edit copies of the Platform files. Their hashes must be matched to the §162 values before they are used as the state of record.
+4. `reports/read-service.diff`, `reports/load-content-seed.diff`, `reports/api-index.diff` and `reports/extraction.diff` are working-tree diffs. Per §156 B they are not the clean `git diff -U3 8d4a85b8` diffs required for review. They may be used as inputs, but the clean diffs are still required.
+5. Range check: Arena 1 cannot read the Platform migrations, so the empty diffs are Arena 2's report. The 9,171-byte figure cannot be matched to a file from the text: 0018 lines 40–44 and 0020 lines 71–90 are short ranges, so the figure must belong to a different file (probably `base-definitions.sql` against the assembled ranges). Arena 2 must say which file each size belongs to.
+
+**Decisions.**
+- A. Correction accepted: the §174 concern about `0022/01` and `0022/03` is withdrawn on Arena 2's `diff -u` output (empty). Arena 1 does not verify the diffs.
+- B. `base-definitions.sql`: accepted as an assembled artifact of unknown origin. It is not used as provenance for any 0022 claim until its assembly is re-run and its output shown in full in text.
+- C. Chunk 176–200: verified.
+- D. Freeze stays. No commit, move or deletion of any `reports/` or `review-copies/` file.
+- E. Rows 201–206 (6 rows) remain, with the 117 matched and 15 unmatched lists.
+
+**Plan.** Row 3.76.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of `reports/`, `provenance/` or `review-copies/` files. 0024 deferred. No database reads by Arena 1 under this entry.
