@@ -1389,3 +1389,25 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Open for the Founder.** The four Build-Design files and `AGENTS.md` had uncommitted edits (noted as unverified in earlier sections). They are not in the branch; their copies are in the keep folder. Arena 1 has not compared them with the remote. They must be reviewed before any further commit touches those paths. The persona-crop folder (untracked) was not affected.
 
 **Status.** Vault branch consistent with the remote. No content lost. Keep folder retained. No publish. No Mac.
+
+## 81. Revised routing diff: approved to commit with conditions; T13 run approved after guard tests (Arena 1 review, 2026-12-05)
+
+**Corrections (checked against the revised description).**
+1. Setup failure: `runCompletion.catch(error => failed(error))` rejects `targetReady`; setup errors run `cleanupRun()` before rethrow. Accepted.
+2. Binary input: `ACADEMY_DISPOSABLE_PG_BIN`, no default; absolute path, directory, executable `initdb` and `pg_ctl` checked before any cluster. Accepted. Missing-input guard test added (not yet run).
+3. Fixture columns: static inspection of migrations `0016`–`0019` (defaults, CHECK constraints, extraction trigger) is accepted as the basis for the INSERT. Lengths checked: `drive_file_id` 30 characters within 20–50; md5 32 zeroes; `programme` `ag`; `seed_decision` `seed`; `vault_status` `locked`; `review_flags` `0`; `extraction_status` `clean`. The insert itself is proven only by the T13 run.
+4. Vitest teardown: `afterAll` runs in `finally` under Vitest 5.1.2; explicit cleanup kept. Accepted.
+5. Publish path: the T13 test passes the disposable migrator pool explicitly; the simulated publish requires a verified session and active owner (migration `0020`); bootstrap requires the verified operator token (`0021`). Accepted. The no-argument `openPublishPool()` still targets `academy_test`, unchanged as required. This is pre-existing and not called by T13. Flag for Mac consolidation: review every caller of `openPublishPool()` with no argument.
+6. Schema helper committed with the routing change, as stated.
+
+**Conditions before commit.**
+- (a) `cleanupRun` must not hide the original setup error. If cleanup also fails, surface both (for example, an `AggregateError`). Make this change before commit.
+- (b) One commit containing the routing files, the schema helper and the guard test change. Base must be `227430d` (verified immediately before push). Fast-forward only.
+
+**Run approval (conditional).**
+1. After the push, run only the guard test file, with `ACADEMY_DISPOSABLE_PG_BIN` set at run time to the PostgreSQL 18.6 bin directory. Report all results, including the missing-input test.
+2. If the guard tests pass, run the T13 test file only (the six original tests), inside its disposable database. Report each test by name with pass, fail or skip, and the reason for any skip. Report the database-name list before and after (names only), and confirm `academy_test` unchanged by name.
+3. Stop conditions: any failure; any skip without a known reason; any connection to `academy_test` or TCP 5433; any cleanup failure. On a stop, do not retry; report the output.
+4. The root suite is not run in this step.
+
+**Status.** Routing diff approved for commit with condition (a). T13 run approved only after the guard tests pass and the report is sent. T13 open until the unpublished-row denial passes. R-5 open. No publish to `academy_test`. No Mac.
