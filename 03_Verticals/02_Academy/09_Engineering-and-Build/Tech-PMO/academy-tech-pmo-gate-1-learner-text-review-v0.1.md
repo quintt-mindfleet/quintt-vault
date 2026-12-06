@@ -3618,3 +3618,32 @@ Consequences:
 **Plan.** Row 3.79.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change and commit; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 179. Mirror comparison 001–025 verified by file hash and against the vault manifest (25 of 25 MD5 match); parity test trigger statement corrected by Arena 2 and conflicts with the session record; direct publish path is a finding; chunks 3–6 still outstanding (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Tracked mirror count: `git ls-files content-seed/from-drive | wc -l` = 117.
+- All 117 tracked mirror MD5s match the corresponding selected rows in manifest v0.2 (stated).
+- Mirror comparison 001–025: `/tmp/mirror-md5-01-25.txt`, `wc -c` 6848, `sha256sum` `0b66013150c3adb9eb31221ff9d21c11ada5979ab813e14f3810b69330d62c05`.
+- Parity test: the migration-loading line is not removed. After 0023 is approved and committed, the test applies it in its disposable database before the read function is exercised. Target: private PostgreSQL cluster under `/tmp`, generated `academy_disposable_<random>` database, Unix socket only, no TCP listener; not `academy_test`.
+- Direct `UPDATE … SET published = true`: does not call the 0020 publication function. Arena 2 states there is no 0020 trigger for this update. The `BEFORE UPDATE OF published` trigger is in migration 0018; it checks review flags, allowed seed decisions and path shapes. It does not check extraction status. The test therefore proves inclusion and position parity, not publication through the publication path.
+- The reply also contains a stray fragment ("Chunk test parity 3 lines") and a closing line asking for clean diffs. Neither is a chunk or an instruction; both are disregarded. Chunk 3 of 6 has not been sent.
+
+**Checks made by Arena 1.**
+1. Chunk 001–025 written to `/tmp/arena-check/mirror01-25.txt`: 25 records, one blank line between records, trailing LF. 6848 bytes; SHA-256 `0b660131…2c05`. **Match.**
+2. Against the vault copy of manifest v0.2 (`relative_path` and `md5` columns, with the `content-seed/from-drive/` prefix removed): 25 of 25 found; 0 missing; 0 mismatches; `actual-md5` equals `manifest-md5` in every row. This is an independent check against the manifest in the vault.
+3. **Trigger statement conflicts with the session record.** Earlier records (§ "publish gate" in the session record, and migration citations `0020:129` and `0020:92–155`) state that migration 0020 has a trigger refusing `published = true` except on the simulated-owner path. Arena 2 now states that 0020 has no trigger for this update and that the trigger is in 0018. Both cannot be right. Arena 1 cannot read the migrations. Required: the full `CREATE TRIGGER` and function text from 0018 and 0020, pasted in text, with line numbers.
+4. **Finding (requires decision after item 3).** If the database trigger does not check `extraction_status`, then the rule "publish refused while extraction not clean" is enforced only in the application function. Any session with the owner role can set `published = true` on a non-clean row directly. That is a control gap in Gate 1 and must be closed in the database before any learner-facing publish, unless Arena 1 decides otherwise after reading the trigger text. This is a technical control; it is not a Founder decision.
+5. The test is disposable-only, so the direct update does not touch `academy_test`. The gap is in the production schema, not the test.
+
+**Decisions.**
+- A. Mirror 001–025: verified. The mirror files match the vault manifest (25 of 25).
+- B. Byte-source claim for the parity test (117 tracked files): accepted as the `git ls-files` count. The MD5 comparison now covers chunk 1 of 117 only. Chunks 2–5 of the mirror list are required (rows 026–117, 25 per chunk), each with `wc -c` and `sha256sum`.
+- C. Trigger statement: not accepted until item 3 text is received. Arena 1 treats the database publish gate as unverified.
+- D. Finding item 4: recorded; not yet a remediation decision. Blocking any learner-facing publish until resolved.
+- E. Parity test (205): not accepted for commit. Blocked by the 0023 dependency (§178) and by item 3. Chunks 3–6 of 6 required.
+- F. Freeze stays.
+
+**Plan.** Row 3.80.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change and commit; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
