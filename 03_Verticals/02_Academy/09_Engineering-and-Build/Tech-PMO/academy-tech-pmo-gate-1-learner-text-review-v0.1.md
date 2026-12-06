@@ -2146,3 +2146,19 @@ If no npm package matches the target major version, stop and report the closest 
 5. **No pack load or publish** until the Founder approves that pack. Each pack's approval is recorded in the review file.
 
 **Held.** Scenario read path and title (T16) until approval; `0023` until approval; extraction edits; other 11 pack loads and publishes; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 125. T16 read path direction approved; H1 suffix routed to Founder; held extraction diff not approved (fail closed instead of sentence removal); 0023 corrections restated in text; 11-pack hashing permitted in temporary staging (Arena 1 review, 2026-12-05)
+
+**1. Read path.** Direction approved: a distinct scenario read route; authenticated verified accounts; request-scoped `academy_app`; published rows only; exact scenario-path allowlist; clean extraction and zero review flags; no grant, RLS or entitlement change; FDE beyond preview refused with the existing response; unmapped scenarios unavailable. Implementation waits for a written spec (route, request and response shapes, failure codes, test list). No code yet.
+
+**2. H1 title.** Changing the Agriculture H1 changes Founder-approved learner text (§109, §113). Routed to the Founder by ask_user (options: keep approved H1; change Agriculture H1 to the proposed suffix; decide one title pattern across all 12 scenario packs in one batch). Arena 1 recommends keeping the approved H1 until the 12-pack title pattern is decided. No change to the candidate without a new hunk, a new manifest and a new hash.
+
+**3. Held extraction diff: not approved.** The proposal removes any sentence whose rendered title fails the stop rules. Removing learner text by rule is silent deletion in effect, which the T16 acceptance forbids. Replace with fail-closed: a row with an unsafe rendered title is refused and reported, not edited. Arena 2 proposes that in text, with tests, for review. The `extraction.ts` and test edits stay in the working tree, uncommitted.
+
+**4. 0023 corrections (restated; the vault cannot be read from Platform).** The corrections are: (a) no journey row on refused paths; (b) one consistent refusal-audit rule, with a client that must use a new `request_id` after refusal; (c) cite the `identity_verified_owner` signature, the `academy.session_token` convention, `programme_catalogue.id` (0004) and the unique key on `identity_account(email)` (0001); (d) tests that a write to an unowned or inactive history is refused; (e) named disposable tests: concurrent switches leave one active row; `academy_app` cannot UPDATE or DELETE evidence or switch rows; each refusal path writes the rule in (b); existing entitlement and progress rows are unchanged; FK and uniqueness hold; RLS isolates learners. **Clarification:** 0023 does not touch the publish allowlist. The twelve-path allowlist in 0022 is separate and stays. The `0023` concern about the twelve paths is therefore moot.
+
+**5. Eleven packs, hashing.** Permitted: temporary local staging in `/tmp`, outside the repository, for SHA-256 and extraction checks only. No writes to the repo, Drive, manifest, database or source; copies removed afterward; report each path and hash. No load, no publish, no commit.
+
+**6. Founder-facing wording.** Any replacement sentence (the neutral scope statement; the two article corrections) is learner text. It goes to the Founder in the batch with exact before and after text. Nothing is applied before approval.
+
+**Held.** T16 read-path code; `0023`; the extraction diff; any title change; the 11-pack batch approval; 12-pack publish; R-5; Mac; `academy_test`.
