@@ -1429,3 +1429,19 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **T15 dispatched (next in B2C order).** Plan row T15: lessons, prepared-audio interface, progress and recovery; S05/S06 sequence and same-account resume; authorised file access and written fallback; actual approved English audio and QC required for learner release. Dispatch sent to Arena 2 in the relay text for this step. Progress is not verified completion and must not gate access (§71).
 
 **Status.** T13 closed (disposable evidence; caveats above). T14 accepted on report. T15 open. R-5 open. Root suite deferred. No Mac. No publish to `academy_test`.
+
+## 83. S05 and S06 definitions located in the vault; T15 unblocked; audio-release reading for Founder (Arena 1, 2026-12-05)
+
+**Arena 2 stop (T15).** No S05 or S06 scenario definitions in the Platform repo. Accepted: the S05 manifest lines are design-reference images, not definitions.
+
+**Source of the definitions (vault, read by Arena 1).**
+- S05 "My programmes / learning path": `09_Engineering-and-Build/Build-Design/Platform/Apps/Frontend/academy-frontend-major-pages-and-persona-navigation-v0.1.md`, row S05. Content: authorised programme, next eligible lesson, progress, current access and expiry; distinguish preview, paid, blocked and unknown states; learner home; no cross-account transfer.
+- S06 "Lesson and prepared audio": same file, row S06. Content: authorised written lesson, prepared English audio and progress; free-preview and unavailable states; first two AG and FDE lessons free under the approved rules, without teaching Tutor.
+- Lesson rules: `02_Product-and-Experience/Interaction-Specifications/academy-experience-lesson-delivery-v1.0.md`, lines 24–31. Eligible lesson; free lesson; saving progress (show saving, durably saved or not confirmed, safe retry, recheck account and version, no offline claim, no transfer of records, save frequency open); audio or Tutor unavailable (explain, keep the authorised written reading where possible, offer support, no availability promise); candidate checks (metadata without entitlement cannot fetch content; free FDE preview allowed, lesson three blocked absent verified AG; missing audio does not invent playback).
+- Scenario choice and change (lesson-delivery line 29) belongs to T16, not T15. Excluded from T15.
+
+**Working reading for T15.** A lesson's written text is served when authorised. Prepared audio is served only when an approved, QC-passed entry exists; otherwise the written reading is served with an explanation. This is the spec's "preserve authorised written reading where technically possible".
+
+**Open product question (Founder).** The spec also says "prepared audio is required for learner release". It is not clear whether a lesson may reach learners before its audio is approved. The build is the same either way (a per-lesson audio flag), so T15 may proceed; the release policy decides what learners see.
+
+**Status.** T15 unblocked with the definitions above. Audio release question open for the Founder. R-5 open. No Mac. No publish to `academy_test`.
