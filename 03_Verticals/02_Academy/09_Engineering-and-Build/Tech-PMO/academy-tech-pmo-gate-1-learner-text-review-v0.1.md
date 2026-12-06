@@ -3885,3 +3885,41 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 186. Line 138 verified; the §183 defects 6(a) and 6(b) are withdrawn (our transcription dropped `,v_action`); simulated publish lines 117–141 and draft lines 84–108 now match stated sizes and hashes; new concern: GRANT EXECUTE to `academy_app` in draft 0022 lines 120–122 (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Line 138 verbatim with `cat -A` and SHA-256; parity whole-file SHA `94cfacbe…7242`; draft 0022 lines 120–122; `grep -n TRIGGER` returns no matches; draft file SHA-256 `1ae62cb3…97b`; archive listing treated as unverified.
+
+**Checks made by Arena 1.**
+1. **Line 138 verified.** The relayed line with its LF is 132 bytes; SHA-256 `ba3f4f28199505705f28397d6ad29f8af75ae910a857dad963ff3995bed7f6ae`, matching Arena 2's value. It names four columns and supplies four values: `VALUES(v_id,v_action,v_actor,v_reason)`.
+2. **Cause of the 9-byte gap.** Our copy of line 138 was `VALUES(v_id,v_actor,v_reason)`, which lacks `,v_action` (nine characters). The gap came from our transcription, not the source.
+3. **§183 defect 6(a) withdrawn.** The event insert is four columns and four values.
+4. **§183 defect 6(b) withdrawn.** The `v_verified` test is at line 115 (`IF v_verified IS DISTINCT FROM true THEN`), and the `ELSE` at line 117 closes it. The earlier "unused" reading came from the display that omitted lines 115–117.
+5. **Simulated publish lines 117–141: VERIFIED.** With `,v_action` restored in our copy: 25 lines, 2,088 bytes, SHA-256 prefix `8e03e26a`, matching the stated values. Lines 92–116 remain verified (1,957 bytes, `d1aad526`).
+6. **Draft 0022 lines 84–108: VERIFIED** with the same correction: 2,104 bytes, prefix `7527b429`, matching the stated values.
+7. **Draft 0022 lines 120–122: received; layout not yet confirmed.** The relayed block has a blank line between each statement. A three-line range shows no blank lines, so either the display added them or the range is five lines. Arena 2 must send `sed -n '120,122p' … | cat -A`.
+8. **Concern: `GRANT EXECUTE ON FUNCTION content_publish_simulated(...) TO academy_app`.** The Founder rule is that the learner API never publishes. `academy_app` is the runtime role, so this grant would let the learner-facing API call the publish function. The owner check inside the function (`owner-required`) limits the risk but does not remove the grant. This is a decision for Arena 1; **not approved.** Recommended: refuse the grant and have the owner command use a separate role. Arena 2 must also say whether base 0020 already grants `EXECUTE` to `academy_app` (0020 is not in the vault), since 0022 would then repeat it.
+9. **Parity whole file:** `94cfacbe…7242`, matching the §185 assembled file (8,229 bytes, t14 path). The reply does not state which path it hashes. `content-seed-extraction.test.ts` exists and is modified. **Path identity is still open.**
+10. **Draft file hash and TRIGGER check:** claimed, not verifiable here (full draft not held).
+11. **Archive listing:** unverified; accepted as unverified.
+
+**Decisions.**
+- Simulated publish function (`content_publish_simulated`, base lines 92–141): **verified as text** on lines 92–141. Accepted as candidate text only; the 0020 base file is not in the vault.
+- §183 defect list: 6(a) and 6(b) withdrawn; the simulated-publish function has no remaining defect in the copies held.
+- Draft 0022: **not approved.** Open: the grant to `academy_app`, lines 120–122 layout, and lines 1–5 constraint name (not checkable against 0016).
+- Parity test change or commit: still held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.87.
+
+**Outstanding.**
+1. Arena 2: `sed -n '120,122p' database/migrations/0022_seed_scenario_publish.sql | cat -A` and `sha256sum` of that range.
+2. Arena 2: does base 0020 (or any migration) already `GRANT EXECUTE` on `content_publish_simulated` to `academy_app`? Send the grep line numbers and the grant statement.
+3. Arena 2: state the path for the parity hash `94cfacbe…7242`, with `sha256sum <path>` and `wc -c <path>`.
+4. Arena 2: draft 0022 lines 1–5 with `cat -A`, so the constraint name and CHECK list can be read exactly.
+5. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message.
+6. Archive listing: unverified; no further action unless Arena 2 can send batches of 25 with `wc -c` and `sha256sum`.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
