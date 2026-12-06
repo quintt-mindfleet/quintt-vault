@@ -2569,3 +2569,21 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Arena 2 to report before Arena 1 sends the script to the Founder.** The SHA-256 of both expected TSVs; the commit hash the script pins; the text of the script. Arena 1 reviews it in text.
 
 **Held.** Row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5; Mac commands other than the approved read-only check.
+
+## 143. Read-only Mac check: draft script received; not approved to run; conditions set (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, draft text, not saved or committed, not run).**
+- Pinned expected tables at `8d4a85b8`: `gate-1-republish-expected.tsv` SHA-256 `5aceb4f02dd4ca4eb0d00902800809892d2f3a293d7202a3eb237c0a4baf5b80` (matches the value cited in §60); `gate-1-republish-unchanged.tsv` SHA-256 `025fd2206cbaa242692ccde1c2f1a8637a144fe76307c813243df376a4c8745e`.
+- Draft script: pins Node 26.14.0; extracts only the rules JSON, `extraction.ts`, `founder-decisions.ts` and `r15-paths.ts` from `8d4a85b8` with `git archive`; connects to `127.0.0.1:5433`, database `academy_test`, role `academy_migrator`; reads `content_lesson_version` in a REPEATABLE READ READ ONLY transaction; compares MD5 with both TSVs; runs the pinned stop patterns with R8 unanchored; checks the four exceptions exactly once; prints PASS or STOP; does not print learner text or credentials.
+- §141 answers: (a) Arena 2 cannot verify the rule-ID crosswalk because §§27–34 are not in its repository; Arena 1 has done that crosswalk in §141 item 2, so (a) is closed on Arena 1's side. (b) `be2b691b` "release gate" is an F-2 title render of `fde-m04-u02-l02-continuous-delivery-and-release-gates-v0.1`; accepted. (c) Trailing spaces are unchanged bytes in the approved MD5s; accepted.
+
+**Decision: not approved to run yet.** The draft is the right shape: read-only guard, pinned sources, MD5 comparison against the approved tables, STOP on any mismatch, and no output of learner text. Before the Founder runs it, these conditions must be met.
+
+1. **Dry run on the sandbox (test copy only, read-only).** Run the same logic against the sandbox `academy_test` with the sandbox connection settings in a test copy, not the Mac script. Expected: `PUBLISHED_ROWS observed=117`; `unchanged21 matched=21`; `planned96 mismatched=96` (the sandbox is pre-revision, §60); exit `STOP`. Report the full output. This proves the imports, the TSV headers, the column names and the scan run end to end.
+2. **Schema and role on the Mac.** Confirm `content_lesson_version` has `lesson_version_id`, `relative_path`, `learner_body`, `published`; that `academy_migrator` exists on the Mac database and that its password source is `tooling/local/.env` (the vault does not record that file or the role); and that port 5433 on the Mac is `quint-academy-postgres` and not the sandbox.
+3. **Import chain.** Confirm in a clean worktree at `8d4a85b8` that the extracted files import with only those four files, and that `extraction.ts` reads no other file (for example the rules JSON by relative path).
+4. **Least privilege.** If a read-only role exists on the Mac for this read, use it instead of the migrator role. If none exists, keep the migrator role; the read-only transaction is the control, and the script must still abort if `transaction_read_only` is not `on`.
+5. **Commit.** After conditions 1–4 and Arena 1's review of the revised text, Arena 2 commits the script to Platform branch `arena/4250bc0b-quint-academy-platform`, pushes it, and reports the commit hash. The Mac checkout is at `8d4a85b8`. Reaching the committed script needs a Mac fast-forward; Arena 1 will put that step in the Founder block for explicit approval, not assume it.
+6. **Output.** The Founder pastes the complete output, and nothing else, back to Arena 1.
+
+**Held.** Mac commands (until the Founder block is approved); row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
