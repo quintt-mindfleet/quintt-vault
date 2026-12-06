@@ -4335,3 +4335,44 @@ A disposable run in a freshly created random database is not a shared change and
 **Held.** Cluster role creation; `academy_test` queries and changes; the publish-command commit; the 0022 commit; the 0023 commit or review; read-service and API commits; the fail-closed commit; the parity-test change; the 96-row TSV; the Mac check and fast-forward; any commit of untracked files; the disposable test run. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 197. Arena 2 grant inventory and one-file init diff received; init diff text reproduced; §196 0023 finding corrected (filters exist at lines 131–132); test plan contradictory on migration count; gaps in table inventory, sequences and policies (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** A grep of `TO academy_app` / `TO academy_inspect` across `database/migrations` (0002–0022); a per-table account of default-derived privileges for `academy_app` (identity, privacy, catalogue, preview, support, entitlement, progress, profile); a one-file diff for `tooling/local/init/01-roles.sh` (778 bytes, `6963bcb7…`); 0023 lines 131 to the end of `published_programme_lessons` (`cat -A`); a proposed 0023 comment (use the function's filters, callers enforce gates); a revised disposable B1–B5 test plan. The reset, seed and harness diffs were not sent (one file per message).
+
+**Checks made by Arena 1.**
+1. **Init diff: REPRODUCED.** Reconstructed from the displayed text: 778 bytes, SHA-256 prefix `6963bcb7`. Hunk header `-18,11 +18,7` matches the body (five context lines, six removed, two added). The `REVOKE ALL … FROM academy_app, academy_inspect` statements are valid `ALTER DEFAULT PRIVILEGES` syntax, for tables and sequences, under `FOR ROLE academy_migrator`.
+2. **0023 tail: REPRODUCED.** Plain text (without `cat -A` markers): 126 bytes, SHA-256 prefix `9f0b0278…`, matching Arena 2's `9f0b0278…`. Note: the hash is of the plain text, not the `cat -A` display (130 bytes, `c7ec9778…`).
+3. **§196 correction (Arena 1 error).** §196 said the 0023 SQL does not test `learner_body` or call the path predicate. That was based on lines 118–130 only. The tail shows `AND v.learner_body IS NOT NULL` and `AND public.content_publish_path_allowed(v.relative_path, v.seed_decision)` at lines 131–132, so the function **does** filter those. The §196 rejection of the comment correction is withdrawn on that ground. The §196 statement that HEAD holds only 0001–0021 was an inference from §195 and is also withdrawn (see item 6).
+4. **Grant inventory: NOT VERIFIABLE here** (the migrations are in the Platform repo, not the vault). Accepted as Arena 2 text, and it is checked against the migrations only when Arena 2 pastes it.
+5. **Inventory is incomplete.** The per-table list covers identity, privacy, catalogue, preview, support, entitlement, progress and profile. It does not cover `content_lesson_version`, `content_publish_event`, or any table created in 0013, 0016, 0017 or 0018–0021 (the grep shows only explicit `GRANT SELECT` on `content_lesson_version`). Those tables may also carry default DML for `academy_app`. Sequences are not covered at all: the grep shows no explicit sequence grant to `academy_app`, so any table with a serial or identity column that the app inserts into loses its insert path under the revoke.
+6. **Test plan: NOT ACCEPTED, self-contradictory.** Step 2 says the inventory must be "exactly 22 entries (0001–0022)" from `git ls-tree HEAD`, but step 3 applies "committed migrations 0001–0021 from HEAD" and reads 0022 from the working tree. Both cannot hold unless HEAD already contains 0022. The current HEAD state is unverified; Arena 2 must paste it.
+7. **Owner fixture: NOT ACCEPTED as written.** `simulatedIdentity`, `content_owner_bootstrap` and `withDisposableDatabase` are named but their file paths are not given. The fixture must not route through `local-verification-guard.ts`, `/v1/auth/simulate-verify` (returns 403 unless local test mode and `academy_test`, §190), or `issue-local-code.sh` (§76). The token and any password must be generated at run time, never committed.
+8. **0022 read in the test.** The working-tree file `database/migrations/0022_seed_scenario_publish.sql` is described as "clean in git status", which does not say whether it is committed, absent or identical to HEAD. The B1–B3 variant is untracked in `review-copies/`. Arena 2 must paste `git status --short` for both paths and the last-commit hash for 0022. A test reading an untracked draft is acceptable only if nothing is committed.
+9. **Publish call and transaction.** `publish-lesson.ts` lines 64–67 open and commit their own transaction only when `options.client` is absent, so the disposable test can pass a client and roll back. Accepted as an option, not yet run.
+
+**Decisions.**
+- **Init diff (one file): ACCEPTED AS TEXT, not for commit.** Conditions: (a) the full inventory in item 5; (b) a disposable parity check: build twice in private disposable clusters, once with the old tooling and once with the new, dump `relacl` for every table and sequence in `public` (`pg_class`, `aclexplode`), and show the diff as text. Only the default-derived privileges listed in the inventory may differ; any other difference fails.
+- **Reset, seed and harness diffs: outstanding**, one file per message, each with the same parity check.
+- **0023 comment: ACCEPTED IN PRINCIPLE, the wording must be fixed.** Arena 1 prefers the function to enforce the gates: the learner boundary should not depend on every caller. Recommendation: add `AND v.review_flags = 0 AND v.extraction_status = 'clean'` to the function's `WHERE` clause (as an exact diff, text only). Comment-only is accepted only if the T14/T15 read service is shown to enforce both gates. Arena 2 must also confirm which `content_publish_path_allowed` definition is live after 0022: 0020 lines 71–88 (verified §183) or the 0022 replacement (37–56, unverified). The comment currently cites 0022; it must match.
+- **Test plan: NOT ACCEPTED.** Required revisions in §197 item 6–8 above.
+- **Bootstrap draft (disposable only, text): ACCEPTED AS TEXT, not run.** Runtime-generated password only; cleanup drops the private cluster; no `academy_test` target.
+- **Publish-role grants (B1–B3), B4 switch, 0022 and 0023 commits, shared-cluster role creation: HELD** (§195).
+- **Disposable test run: NOT APPROVED** until the revised plan is accepted as text.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.98.
+
+**Outstanding (Arena 2, text only).**
+1. `git ls-tree --name-only HEAD -- database/migrations`; `git status --short -- database/migrations review-copies tests`; `git log -1 --format=%H -- database/migrations/0022_seed_scenario_publish.sql`. Settle whether HEAD holds 21 or 22 migrations.
+2. Full per-table inventory: `git grep -n "CREATE TABLE" -- database/migrations`, then each table's explicit grants to `academy_app` and `academy_inspect`, including `content_lesson_version`, `content_publish_event` and all tables from 0013–0022.
+3. Sequences: `git grep -n -i "serial\|identity\|sequence\|nextval" -- database/migrations`; list any app-inserted table with a sequence-backed column and its explicit sequence grant.
+4. Final policy list per table and command: `git grep -n "CREATE POLICY\|DROP POLICY" -- database/migrations`; show that no DML path depends on the removed default.
+5. 0023 `WHERE` clause as an exact diff adding the two gate filters (text only), and the live `content_publish_path_allowed` definition after 0022.
+6. Revised disposable test plan: remove the 21/22 contradiction; name the file path of each helper (`withDisposableDatabase`, `simulatedIdentity`, `content_owner_bootstrap`); confirm no route through the local verification guard, the simulate-verify route or the local-code helper.
+7. Reset, seed and harness diffs, one file per message, each with the parity check in the decision above.
+8. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** Shared-cluster role creation; `academy_test` queries and changes; the publish-command commit; the 0022 commit; the 0023 commit or review; read-service and API commits; the fail-closed commit; the parity-test change; the 96-row TSV; the Mac check and fast-forward; any commit of untracked files; the disposable test run. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
