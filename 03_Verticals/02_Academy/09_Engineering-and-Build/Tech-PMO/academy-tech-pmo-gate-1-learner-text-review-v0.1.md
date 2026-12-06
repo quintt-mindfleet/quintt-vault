@@ -3453,3 +3453,26 @@ Consequences:
 **Plan.** Row 3.73.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 173. Inventory chunk 126–150 verified by file hash (2461 bytes, `d6a2a093…3c04`); all five remaining scenario packs unmatched; the 66 untracked rows outside `google_drive/` begin at row 141; index tally reconciles to 117 matched and 15 unmatched (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Exact file `/tmp/arena-inventory-126-150.txt`: `wc -c` 2461; `sha256sum` `d6a2a0939556625888554035b8e3713da9c2a6ea3a93c888dc4e4fcf7cdf3c04`. Records 126–150 with status, plain path and same-name-in-drive-index yes or no. No Platform edits or destructive Git operations.
+
+**Checks made by Arena 1.**
+1. Records 126–150 written to `/tmp/arena-check/chunk126-150.txt`; canonical framing (one blank line between records, trailing LF, plain paths): 2461 bytes, SHA-256 `d6a2a0939556625888554035b8e3713da9c2a6ea3a93c888dc4e4fcf7cdf3c04`. **Match.**
+2. Rows 126–135 (FDE module 4 and 5 lesson files) `yes`. Rows 136–140 (manufacturing; professional and business services; public and community services; retail and e-commerce; technology support scenario packs) `no`. All 12 scenario packs are now accounted for, all `no`.
+3. Rows 141–150 are untracked files outside `google_drive/`: `provenance/0022/` (5 SQL files) and `reports/` (5 files). They fall under the 66 non-`google_drive/` untracked rows.
+4. Reconciliation (rows 001–140): code/SQL 8; `google_drive/` 132 = 117 matched + 15 unmatched. The 15 unmatched are: manifests 009–011; scenario packs 049–051 and 096–099 and 136–140. Total 8 + 132 = 140. Rows 141–206 (66 rows) therefore are exactly the untracked rows outside `google_drive/`, consistent with the count in §168.
+5. Items not verified by Arena 1: the Drive-index matches themselves (the index is in the Platform repository); the content of the `provenance/` and `reports/` files.
+
+**Concern.** Files under `reports/` include names that suggest learner-text evidence (`fde-11-source-candidate-evidence.md`, `fde-11-stop-rule-comparison.md`, `f3-six-stored-bodies.txt`). They are uncommitted and remain so. No review or commit of them is authorised until Arena 1 reads each in text under the review rules.
+
+**Decisions.**
+- A. Chunk 126–150: verified.
+- B. The 15 unmatched and 117 matched are now consistent with the row list. Final confirmation awaits the index lists.
+- C. Rows 151–206 (56 rows) remain; rows 141–206 are the 66 non-`google_drive/` rows, of which 141–150 are now received.
+- D. Freeze stays; the `reports/` and `provenance/` files are not to be committed, moved or deleted.
+
+**Plan.** Row 3.74.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of `reports/` or `provenance/` files. 0024 deferred. No database reads by Arena 1 under this entry.
