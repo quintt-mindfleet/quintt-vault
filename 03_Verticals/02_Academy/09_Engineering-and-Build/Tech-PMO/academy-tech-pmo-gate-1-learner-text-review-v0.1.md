@@ -3289,3 +3289,36 @@ Consequences:
 **Plan.** Rows 3.62 and 3.63.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 166. Arena 2 reply to §165: 206-line inventory received in text but corrupted (truncated and altered hashes, incomplete final line); not accepted; chunked resend with per-chunk SHA-256 proposed; archive listing and Drive-index list still outstanding (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- A 206-line inventory with porcelain status, path, SHA-256 and classification. NUL separators rendered as line breaks. Paths still rendered as Markdown links for most `google_drive/` entries.
+- Arena 2 says it cannot certify the transcription and does not present the lines as a complete inventory.
+- Archive full listing (13,741 paths) not included. Persisted backup not available.
+- Drive-index comparison: 117 matched and 15 unmatched, computed read-only; the 117 list and line numbers not reproduced.
+- No repository edits, reset, checkout, clean, stash, deletion, commit, `academy_test` change or Mac run. 0024 deferred.
+
+**Checks made by Arena 1 (against the earlier inventory in §163, which Arena 2 sent as text).**
+1. `ag-fqp-m03-l02-v0.1.md`: §163 value `bfd0cd6a56bad2b4436a5e1053fd7b36a00f1c6f46616c2f9b5d489a82ee1965`; §166 value `bfd0cd6a56bad2b4436a5e1057dfb36a00f1c6f46616c2f9b5d489a82ee1965`. Differs. (Hex positions 26–32 altered.)
+2. `ag-m02-lesson-practice-activities-v1.0.md`: §163 `3938e8a21f0cc94aa61e1a6964f20a8f2d3830a0c3a079249663cb8a60c56da4`; §166 `3938e8a21f0cc94aa61e1a6964f20a8f2d3830a0c3a079663cb8a60c56da4`. Differs; §166 value is shorter (62 hex characters, not 64).
+3. `ag-fqp-m04-l01-v0.2.md`: §163 value is 64 hex characters; §166 value `27fa43a86ca683d1544714d8be42bcf9293e5f3298d86f55` is truncated (48 characters).
+4. `fde-f2-u02-l02-embeddings-and-retrieval-practice-v0.1.md`: §166 value is truncated and followed by spaces.
+5. The last line (`fde-f4-u02-l03-incident-response-practice-v0.1.md`) is truncated mid-hash.
+6. `fde-f1-u01-l03` now matches the authoritative value (§164–§165).
+7. Overall: the message has 206 lines but several hashes are altered or truncated; it cannot be used as the inventory. Its line count is not a verification.
+
+**Conclusion.** Hashes typed out from memory in long replies are not reliable here. Two of the rows checked in items 1–3 differ from the earlier values in the same session, so at least some of the inventory was transcribed, not copied from command output. The inventory must be delivered in a form that can be checked.
+
+**Decisions.**
+- A. §166 inventory: rejected. Not to be used for cleanup, classification or the Founder pack.
+- B. Chunked resend: 206 lines in chunks of no more than 25 lines per message. For each chunk, Arena 2 gives the SHA-256 of the exact chunk text as pasted (lines joined with LF, trailing LF). Arena 1 writes the received chunk to a file and checks its hash against Arena 2's value; a mismatch returns the chunk for resend. Each chunk must cover exact line numbers (1–25, 26–50, …).
+- C. Every SHA-256 in the inventory must be produced from `sha256sum` output in the same session and copied exactly. Arena 2 states, for each chunk, the command used.
+- D. Paths: plain text, no Markdown link rendering. Where a file name contains special characters, quote it as a shell-escaped string or give the NUL-free raw name.
+- E. Archive listing: Arena 2 writes the listing to a file and reports its SHA-256, and sends the listing in chunks under the same rule (B). If the file is not persisted, Arena 2 states that the listing cannot be delivered and proposes an alternative (for example, a sorted list of the 206 entries plus the archive's root directory list).
+- F. Drive-index: the 117-row list (path, MD5, index line number) is required in chunks under rule B. The 15 unmatched paths are required in the same form.
+- G. Freeze stays. No cleanup or Platform edit until items A–F are approved.
+
+**Plan.** Rows 3.64 and 3.65.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
