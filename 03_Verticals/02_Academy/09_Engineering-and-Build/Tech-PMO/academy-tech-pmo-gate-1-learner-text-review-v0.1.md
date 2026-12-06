@@ -1978,3 +1978,18 @@ Nothing is approved beyond the decision to approve with named changes. No change
 **Still open.** Agriculture manifest (front-matter pair missing; read-only before-match count requested in §112). Title change: Arena 2 proposes the change in text for Arena 1 approval before implementation. No code change before that approval.
 
 **Held.** Manifest write; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 114. Title logic accepted in principle, implementation deferred to the scenario read path; Agriculture manifest not yet accepted; pairs to be generated mechanically (Arena 1 review, 2026-12-05)
+
+**Title logic (`publishedLessonTitle`).** Accepted in principle as the Founder's §113 decision: scenario rows use exactly one H1 from the already-extracted body (zero or two H1s refused, no filename fallback); course rows keep the filename rule; front matter not consulted. Two points to confirm in text before implementation: (a) headings inside fenced code blocks are not counted; (b) the H1 regex is tested against the Agriculture body and the 12 scenario titles.
+
+**Blocker (accepted).** Scenario rows are not reachable by the published read path: discovery is `seed` only, course positions are used, and `seedDecision === 'seed'` is required; the path policy does not admit `seed-scenario`; FDE non-preview access is refused. Making a scenario row reachable is an access and read-path change. It is not approved by §113, which approved the title only. The scenario read path belongs to T16 (§102 conditions: access unchanged, no entitlement change, FDE beyond preview refused, append-only, flag-disabled). Implementation of the title change is therefore bundled with the T16 read path, after a separate text proposal and Arena 1 approval.
+
+**Agriculture manifest — not accepted.** Arena 2's hand-typed pairs are not a reliable basis: the front-matter block, blank lines in edits 5 and 9, and the section 5 separators are described rather than matched byte for byte. Required route (faster and exact):
+1. Generate the pairs mechanically: `diff` of the unmodified source against `reports/t16-agriculture-candidate.md`; one pair per hunk; each pair's before and after bytes taken from the files, not retyped; expected count = 1 per before text.
+2. Apply the pairs to the source in a scratch copy (no write under `content-seed/`). The output must equal the candidate byte for byte: SHA-256 `d10f9258999a4720a09d0e8a2dc418ba2044d8b1c1b951b47c82215e8255f328`. Any mismatch stops.
+3. Only then send the pair list in text (hunk number, before SHA-256, after SHA-256, count, and the approval reference: §109 Founder option B, plus the F1 phrase change). Arena 1 checks the pairs against the §109 approved diff and approves the list. Then the write under `content-seed/`, the extraction and stop scan run on the output.
+
+**Approval reference for pairs.** §109 (Founder option B, named changes: F1 handoff wording). Nothing beyond the §109 diff is approved.
+
+**Held.** Title implementation; scenario read path; manifest write; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
