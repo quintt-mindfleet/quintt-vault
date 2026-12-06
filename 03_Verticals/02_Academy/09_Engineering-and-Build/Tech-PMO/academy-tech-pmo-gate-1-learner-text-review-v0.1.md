@@ -2626,3 +2626,29 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Mac run stays on hold.** No Mac command is approved beyond the earlier read-only state probe. The read-only check needs: the scanner self-test (item 2); the breakdown (item 3); the committed script after Arena 1 review; the Mac fast-forward or checkout step in the Founder block; and the Mac checkout question (item 5) answered.
 
 **Held.** Mac commands; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
+
+## 146. Scanner self-test passes on candidate bodies; hit breakdown consistent; revised script not approved; required changes (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text, no database, no Mac, no commit).**
+- **Self-test on the 117 candidate bodies:** `unexpected_hits=0`; `exceptions_exactly_once=4/4`; `SELFTEST result=PASS`. The scanner gives the candidate result. This is the test §145 required.
+- **Breakdown of the 455 sandbox hits.** Rule counts: `release_or_access_status` 223, `provenance` 86, `approval_status` 58, `review_state` 30, `R8-unanchored` 30, `v0.4 status` 19, `internal-status-2.15` 9. Total 455, consistent. Row counts: 95 distinct rows summing to 455, consistent. Arena 1 checked both sums. All hits fall on the changed set; no hit on the 21 unchanged rows except the `2c53c98d` exception (line 119).
+- **Structure.** The Mac scan path (`mac-gate-1-body-scan.mjs`) calls seed-source logic that invokes `extractLearnerBody`, and `extraction.ts` reads the rules JSON at import. Arena 2's answer to §145 item 3 is therefore "not true of the current Mac scan path". The §145 structure statement was wrong; the revised script must be written from the pinned patterns, not from the Mac scan path.
+- **Revised script text** (Arena 2, proposed, not run, not committed): inlines the 34 patterns and its own `sentenceSpans`; reads one `SELECT` in `BEGIN … READ ONLY`; `ROLLBACK`.
+
+**Decisions (CTO).**
+1. **Self-test accepted.** The scanner is proven on the candidate bodies. The "scanner not yet proven" item in §145 is closed.
+2. **Breakdown accepted.** One item to confirm (below): the 96th planned row, which has zero hits.
+3. **Revised script not approved.** Required changes before any Founder block:
+   - (a) **Target and role hard-coded:** host `127.0.0.1`, port `5433`, database `academy_test`, role `academy_migrator`. Remove the `academy_inspect` branch: §145 records it is revoked from `content_lesson_version` (migration 0016). Remove the environment-variable target selection.
+   - (b) **Remove `NODE_ENV === 'test'`.** It is not a safety check, and it would confuse the Founder run. Keep the Node version check (`v26.14.0`) and the argument-count check.
+   - (c) **Inlined patterns and sentence splitter must match the pinned code.** The inlined `sentenceSpans`, the 34 patterns and the rendering step are hand-typed in the proposal. Arena 2 must show a diff of each against the pinned `extraction.ts` at `8d4a85b8`, and run both versions over (i) the 117 candidate bodies and (ii) the 117 sandbox bodies. Adopt only if the hit lists are identical (JSON comparison).
+   - (d) **Column names.** Cite the migration file and line for each column the SQL reads: `lesson_version_id`, `relative_path`, `version`, `published`, `review_flags`, `extraction_status`, `learner_body`. The script must stop if any is missing; the Mac database must match the migration history. Arena 1 cannot verify the Mac schema.
+   - (e) **Password source.** Name the environment variable and the `tooling/local/.env` key (names only, never values). The script must never print the value.
+   - (f) **Publish-gate fields.** Confirm that `review_flags` and `extraction_status` are on the version row (not a separate table) and their meaning, so the guard `review_flags = 0` and `extraction_status = 'clean'` is correct.
+4. **Open items for Arena 2 (text).**
+   - The 96th planned row with zero sandbox hits: its ID, and why it has no hit.
+   - Membership check: all 96 planned IDs and all 21 unchanged IDs against the TSVs at `8d4a85b8`.
+
+**Founder item (still open).** Which Mac checkout ran the §55 and §59 commands; Mac HEAD is `7ea67ff` (§145 item 5). It does not block the revised script review.
+
+**Held.** Mac commands of any kind; the script commit; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
