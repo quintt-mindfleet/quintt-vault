@@ -2471,3 +2471,43 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 - (h) The four exception candidates, byte-exact (item 4 of report (e) was malformed).
 
 **Held.** Row edits, unpublish, republish, `academy_test` writes; extraction patch; fail-closed commit; read path and 0023 approval; the 11-pack batch; 12-pack publish; R-5; Mac.
+
+## 140. Sandbox read is pre-revision by design; §139 premise corrected; candidate-body scan (§60) is the test; R8 scanner gap confirmed; provenance and batch-1 rejected (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, read-only, sandbox).** Stored sandbox bodies match `405cf79` 117/117. TSV planned post-MD5s match the title-aware `8d4a85b8` output 96/96. Sandbox `content_publish_event` has 117 initial-seed events and no revision events. Full-body anchored R8 regex: 0 matches at `405cf79` and `8d4a85b8`; the 30 R8 rows contain the sentence mid-paragraph. Unchanged 21 are outside the TSV and contain no blank patterns. Source bytes and target statuses for the 51 blank rows, the 14 R15/R9/R5/R13/R14/M2/K2/R6 cleanup rows, and the review-2.15 pair list are reported. Batch 1 of 9 F2 pairs and one F3 pair.
+
+**Correction of §139.** §139 Finding 1 treated the sandbox read as the published state. It is not. §59 records the republish on the Mac `academy_test` at `8d4a85b8` (verifier PASS; expected MD5 for ag-case-01 `21d6887f…`, which matches Arena 2's TSV). §60 records that the sandbox was never republished and that sandbox results do not measure the Mac. Arena 2's read therefore confirms the expected state. It does not show that the Mac is wrong. §139 Finding 1 is withdrawn.
+
+**Consequence for the R8 finding (§135) and §136.** The R8 and blank-rendering counts were taken from the sandbox. They describe pre-revision text. Whether the Mac's 96 rows still contain R8 is answered by the `8d4a85b8` candidate scan, not by the sandbox. On Arena 2's own account, the `8d4a85b8` output for the 30 R8 rows has no R8 sentence. The Mac may therefore already have the sentence removed, through the 96-row write rather than through the paragraph review §136 requires. §136's paragraph-review rule still applies to any further change.
+
+**Scope (§139 "81 rows" superseded).** The repair question is now: what does the `8d4a85b8` candidate body contain, and does it have any residual defect? Scope = the 96 candidate rows already on the Mac, plus any defect the candidate scan finds. Each residual defect is a repair with its own full paragraph.
+
+**Scanner gap (confirmed).** The R8 entry is anchored (`^…$`). It matches only a line equal to the sentence, and cannot find a sentence inside a paragraph. The Mac scan at `7ea67fff` used that anchored form, so its PASS is not evidence that R8 is absent. The post-publish check uses an unanchored sentence match.
+
+**Provenance of review-2.15 and cleanup edits.** The rule definitions are in Platform files (`content-seed/gate-1-r4-decisions.json`; `gate-1-learner-text-rules-v0.2.json`; `tooling/content-seed/extraction.ts`, `r15-paths.ts`), readable only by Arena 2. The vault does not define `review-2.15-*`. The Founder approved the 96-row set by reviewed table and hash (§33–34, §57–58). That approval does not show the wording of each edit. Arena 1 therefore lists every wording edit in the 96 rows as unverified provenance. Wording edits (not deletions) are: review-2.15-a, b, c2, d, e5, e6, e7, f1, f2, g2, g3, g4; and cleanup rewrites M2 and K2. Each goes to the Founder paragraph review (R4) before any further change.
+
+**Repository URL in learner text.** The stored (sandbox) bodies of five AG/FDE rows contain a GitHub URL to the vault (R9). Founder rule: no repository path reaches a learner. The candidate scan must show zero repository URLs on the Mac candidate.
+
+**Batch 1 of 9 F2 pairs: rejected as a repair draft.**
+1. It keeps "This is not assessment, a score or a release gate; workload remains unvalidated." The removal list in Arena 2's previous reply covers "release gate" and "workload remains unvalidated". The sentence cannot be kept without a decision.
+2. Each "after" begins with two spaces (the R8 removal leaves a leading space). Paragraphs are trimmed.
+3. The "after" texts were not taken from the candidate body. The candidate paragraph for each row must come from the candidate file bytes at `8d4a85b8`.
+
+**Exception candidates (CTO decision).** The four stop-pattern hits are teaching sentences. The approval is for the exact sentence, in the exact file, not for the pattern. Accepted as exact-sentence exceptions, subject to the candidate scan confirming no other hits:
+- `2c53c98d-56a1-40ce-b9d6-7f456f6ed400` (unchanged row): "Likewise, a policy describing an approval does not by itself prove that approval happened in practice."
+- `5cf15163-91a6-493a-b158-d2817bf16847`: heading "# Continuous Delivery and Release Gates"; sentence "This lesson develops your understanding of continuous delivery and release gates in the FDE pathway."
+- `d23e074c-414b-4df0-abb0-01cb39291a9f` line 16: the middle sentence "Mark the decision `not authorised / pending review` and explain that a verbal request, agent suggestion or proposed approval does not permit implementation."
+
+**Required next (Arena 2, read-only; §60 items (a)–(d) on the candidate).**
+1. Generate the 117 candidate bodies from committed sources at `8d4a85b8` with the committed extraction code. Report SHA-256 and MD5 per row, and check the 96 against the planned table and the 21 unchanged rows.
+2. Scan the candidates with the narrowed rules, with R8 as an unanchored sentence. For each hit: row ID, line, phrase. Expected zero hits in the 96 candidate rows apart from the exact exceptions above.
+3. Candidate counts for: blank renderings ("See .", "from .", "in .", "Connect to: ."); repository URLs or vault paths; "release gate"; "workload remains unvalidated"; "approved as authored"; leading or trailing whitespace in any paragraph.
+4. For the 9 F2 rows and `0afecfc7`: exact candidate paragraph text, and whether it contains the "release gate; workload remains unvalidated" sentence.
+5. Text of the rule entries for the review-2.15 and cleanup edits (ID, before, after, and any approval reference inside the JSON).
+6. Sandbox state is reported as "pre-revision, not the Mac". Sandbox results are not pass or fail.
+
+**Mac read-only check.** Not requested now. It is needed only if item 1 shows a mismatch with the Mac verifier's expected hashes. The Mac command would then go to the Founder under the Mac gate.
+
+**Gate 1 status.** Open. The candidate scan (§60) and item 4 must be reported before Arena 1 sends any Founder paragraph request.
+
+**Held.** Row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023 approval; 11-pack batch; 12-pack publish; R-5; Mac commands.
