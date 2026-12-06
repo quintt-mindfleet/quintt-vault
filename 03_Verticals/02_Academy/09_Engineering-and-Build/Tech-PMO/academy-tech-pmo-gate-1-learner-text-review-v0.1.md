@@ -3054,3 +3054,56 @@ Arena 1 cannot open Platform files. Files in a workspace are not delivered to th
 **Plan.** Rows 3.50 and 3.51.
 
 **Held.** 0023 commit; read-service and API commit; title change; R4 relabel; fail-closed commit; parity test change; F3 body changes; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; Mac run and fast-forward. No database reads by Arena 1 under this entry.
+
+## 160. Arena 2 reply: 0023 prior version unrecoverable, no diff possible; F3 comparison re-run without the title map (invalid); R5w is an Arena 1 widening, not an approved class; K4 output restored; caller grep too narrow; original test database unresolved (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- 0023 is `fb8394a8…00bb`, unchanged since the §159 reply. The earlier `f679bcbe…2412a` bytes are not preserved in Git or the workspace, so no trustworthy diff exists.
+- F3 intros re-compared. The comparison ran `loadSeedPlan` without `publishedTargetPaths`, so `publishedTitles` was empty. The bodies in §159 therefore do not represent production output.
+- Six target titles and manifest statuses (all `seed`).
+- `readLessonMetadata` grep (`*.ts` only): no production caller. Two comments corrected.
+- `instructionalPosition` moved to test support.
+- Original `content-seed-read-service.test.ts` targeted `academy_test` through `loadLocalEnv`, `openSeedPool` and `testDatabase` (no disposable target). Whether any earlier run wrote to `academy_test` is not established.
+- No commit; no `academy_test` change; no Mac run.
+
+**Checks made by Arena 1 (vault only).**
+1. Manifest v0.2: all six link targets are `seed`. Confirmed.
+2. Vault front-matter titles of the six targets, after ` — `: Integration Patterns; Reliability and Contracts; Identity and Authorization; Boundaries and Deployment Shape; Cloud Landing Zones and Containers; Infrastructure as Code and Resilience. These match Arena 2's F-2 titles. Confirmed.
+3. §16 (complete class rules, line 245) defines R5 only as the sentence starting "Earlier references to draft review describe the pre-approval stage". The F3 wording "Earlier draft references record the prior review state." is not that sentence.
+4. The K4 class in §16 (line 266): "This is not formal assessment, a score or a release gate; workload remains unvalidated." → "This is not formal assessment or a score." Arena 2's label "K4b" is not a rule ID in the vault; the rule is K4. The output must be restored, not deleted.
+
+**Corrections to §158 and §159 (Arena 1).**
+1. R5w is not an approved class in §16. The widened wording at line 384 ("Earlier draft references describe/record the prior review state") is Arena 1's own widening. It falls under the Founder's option A (plan row 1.94: internal notes and approval labels removed), but the Founder has not approved this wording. It goes into the Founder approval pack as an Arena 1 widening. §158 and §159 said "approved"; that was wrong.
+2. §159 said the F3 bold lead-in basis was the §12 row. That remains correct. Arena 2's "proposed; held" label is not approval.
+
+**Decisions.**
+
+**A. 0023 (`fb8394a8…00bb`): not approved; no review until full text is in the vault.**
+1. The `f679bcbe…2412a` file no longer exists. The "disposable evidence" acceptance in §156 applied to that file and is withdrawn. It is not carried forward to any file.
+2. Required before review: the full text of `fb8394a8…00bb`, in parts, pasted in text.
+3. Going forward: every uncommitted file reviewed here is kept as a dated copy with its SHA-256 reported before any further edit. Any edit to a reviewed uncommitted file is reported as a before/after hash pair.
+
+**B. F3 six bodies: not approved; the comparison is invalid.**
+1. Re-run the six rows with `publishedTargetPaths` populated for the six seed targets, through the production path at `8d4a85b8`. Report the full intro lines, source to output, per row.
+2. Confirm in text that the production loader fills `publishedTitles` from the seed set, not from an argument that can be empty.
+
+**C. Fail-closed link rule (new requirement).** A bare wiki-link to a target in the seed set whose title is missing must STOP the extraction. It must not remove the clause. The R11 clause-removal fallback applies only to unpublished targets (§12). The identity row losing its companion sentence through R11 is a defect caused by the empty map; it is not an approved removal.
+
+**D. Expected intro outputs (for Arena 2 to propose exact pairs; not approved).**
+1. Companion sentence: "Formative companion to [[target]] after F3 teaching and tutor explanations." → "Formative companion to <title> after F3 teaching and tutor explanations.", with the six titles in A-2.
+2. K4 sentence: "This is not formal assessment, a score or a release gate; workload remains unvalidated." → "This is not formal assessment or a score." Restored, not deleted.
+3. Held-target clauses (R11): the clause carrying `[[fde-f3-mock-integration-project-activity-v0.1|F3 project application]]` is removed, in the intro and in Step 4. The clause is not rendered as plain text. Arena 2 proposes the exact pair; no expected output is assumed here.
+4. Bold lead-in: removed (§12 row). R8 sentence: removed (approved R8 class). R4 sentence: removed (§16 R4). CHANGELOG: removed from heading to end (P1).
+5. R5w sentence: removal goes into the Founder pack, labelled as Arena 1's widening under option A (see correction 1). Not treated as approved until the Founder sees it.
+
+**E. Caller check.** The grep covered `*.ts` only. Rerun with no file-type filter, excluding only `node_modules`, `.git`, `.cache`. Include `.mjs`, `.js`, `.cjs`, `.sh`, and `tooling/local/scripts/` (the Mac republish script is `.mjs`). Send the exact command and full output.
+
+**F. Original test database: unresolved.** The original configuration targeted `academy_test`. Whether any earlier execution wrote to it is not established. This links to the open write-state question (§142, §146). Arena 2 proposes, in text, a read-only query set for `academy_test`: test-fixture identities created by the read-service test; `content_lesson_version` rows outside the 117 seed rows; `content_publish_event` rows outside the known seed and 8d4a85b8 windows. Arena 1 approves the text before any run. No query runs now.
+
+**G. `instructionalPosition`.** Accepted as moved to test support, subject to E showing no production import.
+
+**H. Title test and commits.** Held (§158 B). Arena 2 may send the test source as text for review.
+
+**Plan.** Rows 3.52 and 3.53.
+
+**Held.** 0023 review and commit; read-service and API commit; title change; R4 relabel; fail-closed commit; parity test change; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; `academy_test` queries; Mac run and fast-forward. No database reads by Arena 1 under this entry.
