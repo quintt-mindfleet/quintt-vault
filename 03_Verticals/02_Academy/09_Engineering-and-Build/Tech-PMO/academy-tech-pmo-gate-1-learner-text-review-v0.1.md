@@ -3152,3 +3152,53 @@ Consequences:
 **Plan.** Rows 3.54 and 3.55.
 
 **Held.** 0023 review and commit; read-service and API commit; title change; R4 relabel; fail-closed commit; parity test change; F3 body changes and pairs; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 162. Arena 2 fail-closed missing-title change received as a hunk, not a diff; two extraction tests fail (R8 90 vs 91; R4 6 vs 0); 96-row TSV provenance unverified; 206-path working tree; no commit (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- One hunk each for `extraction.ts`, with a seed-target throw when a link target has no title. Load and test files described; incremental before/after copies with SHA-256 for three files.
+- Focused test and TypeScript check passed. Full extraction integration file: two failures, R8 expected 90 got 91; R4 expected 6 got 0; cause not established.
+- `gate-1-republish-expected.tsv`: 97 lines (header plus 96 rows), SHA-256 `5aceb4f0…5b80`. Historical call that produced the "title-aware 96/96" result not established.
+- The Mac republish script calls `gate1Sources({publishedTargetPaths: new Set(plan.map(p => p.path))})`: the map is built from the plan rows, not from the seed set.
+- `instructionalPosition` search: no production import. `reports/` untracked.
+- Migration citations for identity columns: `0001_identity.sql:1–11`, `0011_identity_lifecycle.sql:6–14`; fixture email at `tests/support/simulated-content-owner.ts:5–6`.
+- Working tree: 206 modified or untracked paths. Full list and inventory not sent.
+- No commit; no database query; no Mac run; no 0024.
+
+**Checks made by Arena 1 (vault only).**
+1. Manifest v0.2 has 52 `seed` rows. The full set of seed link targets is therefore 52 paths, not the 96-row plan.
+2. Nothing in the vault can establish whether the 96-row plan includes all 52 seed targets; that needs the Platform file.
+
+**Decisions.**
+
+**A. Fail-closed missing-title change: direction accepted; not approved as a patch.** A seed-set link with no title must stop extraction. The change is in principle the right rule. Conditions before any commit:
+1. A complete clean diff for each file, `git diff -U3 8d4a85b8 -- <file>`, pasted in text. A single hunk is not a diff. The copies sent are not evidence: they are not clean copies of `8d4a85b8`, and I cannot establish that the before-copies were captured before the edit.
+2. `publishedTargetPaths` becomes a required argument with no default empty map. Any call that omits it fails.
+3. The map must be the full seed-target set (all manifest `seed` rows, 52), not `plan.map(p => p.path)` over the changed-row plan. The Mac script's current construction, if it uses the plan rows, would leave seed targets outside the 96 without titles. Send the file and line where the map is built and confirm the set.
+4. The unpublished-target path (`return unresolved`) must not leave plain text. The R11 clause removal for held targets is implemented as an exact rule, with its own test.
+5. The two failing tests must be explained before commit: R8 90 vs 91 (what the extra R8 edit is, and its source sentence and row); R4 6 vs 0 (the known F3 issue). No expectation may be changed to make them pass.
+6. A regression test covers a seed target with no title, an empty title, and an unset map.
+
+**B. Commit: held.** The fail-closed change is not committed. The test failures (A5) must be explained first.
+
+**C. 96-row TSV: withdrawn as planning input.** Its provenance is unverified and its post-MD5 values were computed by a run whose map is unknown. Do not use it for any Mac check, publish plan, or Founder approval pack. It is regenerated only after A1–A6 are approved, with the full seed map, and the new file's SHA-256 and row count are reported before the Founder sees it. The earlier "title-aware 96/96" claim (§139, §141) is withdrawn.
+
+**D. Working tree: freeze and inventory (priority).** The working tree has 206 modified or untracked paths. Earlier replies reported that no other files changed; this is inconsistent with that. Required before any further edit to the Platform repository:
+1. Full `git status --porcelain` output, all 206 paths.
+2. For each path: SHA-256, and a classification (intended code, test, generated report, review copy, scratch).
+3. A backup archive of the entire working tree, stored outside Git, with its SHA-256 reported.
+4. No `git reset`, `git checkout`, `git clean`, or stash without my approval. Any such step copies modified files aside first and reports them (§ Git rules).
+
+**E. Extraction, loader and API diffs.** Still outstanding. Each as a clean `git diff -U3 8d4a85b8` against the file, one per message.
+
+**F. Query proposal.** Not approved. The runnable form (checksummed 117-path input, initial-window derivation in the same statement, counts by action and date, outside-window rows, `ROLLBACK`) has not been delivered. Arena 1 approves text before any run.
+
+**G. F3 intro and Step 4.** Proposals only. Step 4 proposal accepted as a pair candidate: "Write a short contract outline and data-flow diagram. If execution is unavailable, label the mock and all results as proposed." Not applied.
+
+**H. Caller and `instructionalPosition` searches.** Accepted as reported. `reports/` untracked is accepted; no file under it is committed.
+
+**I. Still outstanding.** R4 complete six-path diff with unchanged body hashes; label-link reconciliation (48 in test vs 42 edits across 39 rows); the 0023 parts 2 and 3.
+
+**Plan.** Rows 3.56 and 3.57.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5. 0024 deferred. No database reads by Arena 1 under this entry.
