@@ -4638,3 +4638,77 @@ A disposable run in a freshly created random database is not a shared change and
 7. Clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
 
 **Freeze.** No commit or push of any file in this section. Working-copy 0023 is the only Platform edit approved. `reports/`, `provenance/`, `review-copies/`, `tests/`, `google_drive/` and the untracked 0023 remain uncommitted.
+
+## 203. Corrective scanner text, committed-0022 draft, harness diff and first API diff received; three short diffs reproduced; wrapper exit logic tested (one tightening required); API diff rejected as one commit; 0022 route needs Founder choice (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Four diffs plus one API diff, each with a size and hash from Arena 2's shell: MJS scanner, wrapper, committed-0022 vs B1–B3 draft, harness default-privilege removal, and `apps/api/src/index.ts` against `8d4a85b8`. Arena 2 also states that the helper is held and lists six refusal tests as text.
+
+**Reproduction (this session, sandbox, read-only, no commit).**
+
+| Item | Reported | Reproduced |
+|---|---|---|
+| Committed 0022 vs B1–B3 draft | 1,207 bytes, `41214c9f…65eb` | 1,207 bytes, `41214c9f…65eb` (exact) |
+| Harness `disposable-schema.ts` | 858 bytes, `18588674…77b4` | 858 bytes, `18588674…77b4` (exact) |
+| Wrapper `mac-gate-1-body-scan.sh` | 1,300 bytes, `ed8f77b6…50bb` | 1,300 bytes, `ed8f77b6…50bb` (exact) |
+| MJS scanner | 5,218 bytes, `4807eb3c…2793` | not reproduced (large text; retyping is not reliable evidence) |
+| `apps/api/src/index.ts` vs `8d4a85b8` | 13,702 bytes, `74f6be32…a6108f` | not reproduced (same reason) |
+
+Hunk counts in all three reproduced diffs match their bodies (0022: `-1,3 +1,9`, `-119,4 +125,5`; harness: `-26,10 +26,6`).
+
+**1. Wrapper `mac-gate-1-body-scan.sh`: accepted as text with one tightening required.** I tested the tail logic with a stub, not the Mac and not the database. Results:
+- Clean PASS with `exit_code=0`, scanner rc 0: exit 0. Correct.
+- PASS claiming `exit_code=1`: exit 1 with `STOP scan-result-invalid`. Correct.
+- Scanner rc 1 with PASS line: exit 1. Correct.
+- Silent exit 0 (`dc9f869` case), empty output with rc 0: exit 1 with `STOP scan-result-invalid`. Correct.
+- Two PASS lines, PASS plus STOP, `PASS_EXTRA` prefix, STOP with rc 0, rc 2 without marker: all exit 1. Correct.
+- **Defect:** `PASS rows=117 exit_code=0 extra exit_code=1` exits 0. The regex accepts any `exit_code=0` token. Required tightening: the PASS line must end in `exit_code=0` and contain exactly one `exit_code=` token. Arena 2 to send the revised wrapper as a full diff with `wc -c` and `sha256sum`; the pins are not recomputed in the same step.
+
+**2. MJS scanner: accepted in principle; not runnable.**
+- Restores the event gate (`revisionEventTotal === 192 && eventsValid`) in PASS and adds `revision_events=` to the PASS line. Consistent with §201.
+- `eventsValid` depends on membership of the 96-row planned set and the 21-row unchanged set. Both come from the planning inputs that are withdrawn (§161–162). The scanner cannot run against them, so the gate's meaning is undefined until the planning input is regenerated. The MJS diff itself says so.
+- Minor: `unchangedRowsWithEvents` is incremented on the same condition as `eventsValid` failure; it is a counter only and does not affect PASS.
+- Not reproduced; full diff text reviewed as relayed.
+
+**3. Committed 0022 vs B1–B3 draft: REVIEWED AS TEXT; commit route NOT accepted.**
+- B1 comment: accepted as text. `academy_content_publisher` is provisioned outside the migration by privileged bootstrap; the migrator lacks `CREATEROLE`.
+- Lines 122–123: `REVOKE EXECUTE … FROM academy_app` and `GRANT EXECUTE … TO academy_content_publisher`. Accepted as text. Both depend on B1 existing first; otherwise the `GRANT` fails.
+- **Route conflict.** This draft edits `0022` in place, but `9fb0ac79` (0022) is already on origin (§199 incident). The route recorded in §199 is a **forward additive migration** that revokes `academy_app` EXECUTE, applied after B4 and the publisher role exist. An in-place edit of a pushed migration is not that route. It is acceptable only if no environment has applied the pushed 0022; that has not been verified.
+- Ordering (recorded): B1 role → B4 `publish-lesson.ts` switch → B5 disposable test → migration. Revoking `academy_app` before B4 breaks `publish-lesson.ts` as written (lines 46 and 54).
+- Still needed: `git grep content_publish_simulated` across the Platform repo, to find any other caller that runs as `academy_app`.
+
+**4. Harness default-privilege removal: REVIEWED AS TEXT; parity still required.** Four `ALTER DEFAULT PRIVILEGES` lines removed (`disposable-schema.ts:29–32`). Removal also drops the default `SELECT` for `academy_inspect` on future tables. Before any commit: a fresh build compared against `academy_test` grants, for every table `academy_app` and `academy_inspect` touch. Not committed.
+
+**5. `apps/api/src/index.ts` diff against `8d4a85b8`: REJECTED as one commit.** The diff bundles several separate changes, each needing separate review:
+- **a. Direct routes** (`/v1/direct/programmes/:programme/lessons` and `…/:id`): additive, within the approved T15 scope, but they use `readPool` as a shim object with only `.query`. Arena 2 to confirm that `read-service.ts` calls only `pool.query` and never `pool.connect` or other members.
+- **b. Audio:** imports `audioForLesson` from `tooling/content-seed/prepared-audio.ts`. That file is not in the vault record. Audio is a separate team's work and reaches learners only when approved and QC-passed. Its filter must be shown. `audio:{available: result.body.audioAvailable}` reads a property the response object does not set (`audioAvailable` is not in the spread shape shown). Arena 2 to confirm or remove it.
+- **c. FDE scenario access is not reachable.** Discovery filters `seed_decision = 'seed'` only (record, read-path text), and the lesson route returns 404 unless `seedDecision === 'seed'`. The FDE scenario packs are `seed-scenario`, so they 404 even for preview. This contradicts Founder option A (any verified FDE-preview account reads the scenario it selects) and belongs to T16, which is held. Either the FDE branch is removed from this commit or T16 is approved and its read path is shown.
+- **d. Title from body.** The GET lesson response uses `publishedTitleFromLearnerBody`. The record requires an F-2 published-title source to be cited before this is accepted; the approved H1 rule covers `seed-scenario` rows only. Not accepted for AG `seed` rows until the source is cited.
+- **e. Progress save (`PUT`/`POST` progress route):** the transaction is now committed inside the handler and `req.pg` is cleared. The request-transaction hook (not in the vault) must be shown, to confirm no double `COMMIT` or release. `saveState` values (`durably_saved`, `not_confirmed`) need a text description. The change is only partly covered by the approval "progress never gates access"; it changes an existing route, so it is a separate review.
+- **f. Non-UUID progress save:** `authorisedVersion` is undefined for code IDs, so progress is saved with no entitlement or publication check. Whether `progress.save` validates the lesson is not shown. Question to Arena 2; not a blocker to the other review items.
+- **g. Home `learningPath`:** additive. `progressVerified:false` is kept. Progress is used for resume and status only, never for `allowed`. Accepted as text for review.
+- **h. Failure paths:** 503 `store_unavailable` and 404 `not_found` only; no progress write on refusal. Accepted as text.
+
+**Decisions.**
+- Wrapper tightening: required before acceptance; revised full diff to come.
+- MJS scanner: accepted in principle; not runnable until the planning input is regenerated and the event baseline is set. No pin recomputation until then.
+- Committed-0022 draft: text reviewed, with conditions above. Commit route: **Founder decision** (see questions).
+- Harness removal: accepted as text; parity required before commit.
+- API diff: **rejected as one commit**. Split into items a–h for separate review.
+- Still held (unchanged): shared-cluster role creation; `academy_test` query or change; `publish-lesson.ts` commit; 0022 and 0023 commits; read-service and API commits; fail-closed commit; parity-test change; 96-row TSV; Mac check; scanner chain; untracked-file commits; disposable test run; helper implementation.
+
+**Questions for the Founder.**
+1. **0022 route (business/risk):** (A) forward additive migration revoking `academy_app` EXECUTE, after B1, B4 and the publisher role exist (**recommended**, §199; keeps the pushed `9fb0ac79` unchanged); (B) edit the pushed 0022 in place, as the Arena 2 draft does (only if no environment has applied 0022; not verified); (C) hold both and leave `academy_app` EXECUTE in place until B4 is done.
+2. **Write state:** has 0020 or 0022 been applied to `academy_test` or the Mac? Needed for option A or B. No query is made here (held).
+3. **Event baseline:** the read-only event-count go from §201 is still open.
+
+**Arena 2 requests (text only).**
+1. Revised wrapper as a full `diff -u` against `HEAD`, with `wc -c` and `sha256sum`, implementing the single-`exit_code` tightening.
+2. Full MJS `diff -u` as text with `wc -c` and `sha256sum` (for reproduction in a later check).
+3. `git grep -n content_publish_simulated` output across the Platform repo (text).
+4. Parity evidence for the harness removal: list of tables and grants a fresh build provides vs `academy_test`, as text. No `academy_test` query until approved.
+5. API: split into separate diffs, one per item a–h, one file per message. Start with item (a) and item (g) (additive); items (c), (d), (e), (f) need answers first.
+6. Answers in text: read-service `pool` members used (a); `audioForLesson` source and filter (b); transaction hook text (e); `progress.save` validation for code IDs (f).
+
+**Plan.** Row 3.104.
+
+**Freeze.** No commit of any Platform file in this section. `reports/`, `provenance/`, `review-copies/`, `tests/`, `google_drive/` and the untracked 0023 remain uncommitted. No `academy_test` access, no Mac command, no scanner run, no shared-cluster change.
