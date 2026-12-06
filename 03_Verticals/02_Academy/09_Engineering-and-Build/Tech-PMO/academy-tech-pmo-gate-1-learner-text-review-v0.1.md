@@ -4040,3 +4040,43 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 190. Path function, forced-row test and greps received as text; not verified or accepted; INSERT path bypasses the publish guard (test comment); grep output incomplete and one line unbalanced as displayed (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** (1) An excerpt of `database/migrations/0023_t16_scenario_read.sql` lines 142–158 defining `published_lesson_path_allowed(uuid)`, owner `academy_migrator`, revoke from PUBLIC and `academy_inspect`, grant to `academy_app`. (2) The forced-row test text in `tests/integration/content-seed-read-service.test.ts`, its disposable-database command (not run; needs `ACADEMY_DISPOSABLE_PG_BIN`). (3) `git grep -n readLessonMetadata` (four lines) and `git grep -n -e relativePath -e md5Checksum` (long output, ending in `...`).
+
+**Checks made by Arena 1.**
+1. **0023 lines 142–158: NOT VERIFIED.** No text of 0023 beyond part 1 (lines 1–92, earlier review) is in the vault; `published_lesson_path_allowed` appears in no vault file. The definition is an Arena 2 claim. 0023 remains not approved.
+2. **Design of the function, as stated: acceptable in principle.** It returns only a boolean, is `SECURITY DEFINER` with `search_path = ''`, is revoked from PUBLIC and `academy_inspect`, and is granted to `academy_app` only. It calls the reviewed `content_publish_path_allowed(relative_path, seed_decision)` (base 0020, lines 71–88). It returns false for unpublished rows. **Condition:** the full 0023 part 2 text, with `sha256sum`, is reviewed before any approval.
+3. **Forced-row test: candidate text only; not run.** The fixture inserts a `published = true` row with a protected path (`01_AI-Governance-Programme/protected-fixture.md`, `seed`), then asserts the boolean is false and `readPublishedLesson` rejects with `protected-path`. This is a valid check of the refusal, subject to the disposable-database rule (fresh, randomly named database, dropped after the run; not `academy_test`).
+4. **INSERT bypass of the publish guard: a finding.** The test comment states that the legacy guard is `UPDATE OF published`, so an INSERT can create a published row that bypasses it. This contradicts the earlier premise that the database refuses non-compliant `published = true`. **Required before any read-path approval:** (a) whether `academy_app` (or any role the learner API uses) holds INSERT on `content_lesson_version`; (b) a decision on an INSERT trigger or a revoke. This is a decision for Arena 1 and may need a new migration.
+5. **`readLessonMetadata` grep: supports the claim within tracked files.** The output shows the definition (`read-service.ts:163`) and one test file (`content-seed-read-service.test.ts:5, 74`). No production caller appears in the grep output.
+6. **`relativePath` / `md5Checksum` grep: INCOMPLETE.** The output ends in `...`, so the relevant lines are not all shown. The lines shown are manifest-row or test-fixture uses, not `PublishedLesson` fields. The claim that no caller depends on the removed fields is **not established** until the full output is pasted.
+7. **`tests/integration/gate-1-republish-reconciliation.test.ts:54` as displayed: brackets unbalanced.** The line `gate1Sources({publishedTargetPaths:new Set(b.map(x=>x.manifest_relative_path)});` closes the `{` with `}` where the `(` of `new Set(` should close, and leaves `gate1Sources(` unclosed. Line 76 is cut off in the output. This may be a display artefact, but the line is in a tracked test file. **Required:** `sed -n '54p' <file> | cat -A` and `sha256sum`, and the TypeScript check output (`./node_modules/.bin/tsc --noEmit` on that file, not run here).
+8. **T14 preview rule.** The vault plan row (T14) reads "First two AG/FDE lessons preview only after verification." The code gives AG preview `[1,1]`, `[1,2]` and FDE `[1,1,1]`, `[1,1,2]`. That matches the wording only if FDE unit 1 is the first FDE unit. **Required:** Arena 2 to show that order from the 0023 path or the loader, not from the test fixture.
+
+**Decisions.**
+- `published_lesson_path_allowed` (0023 lines 142–158): **not verified; not approved.** Design accepted in principle, subject to review of the full 0023 part 2.
+- Forced-row test: **candidate; not run; not committed.** The disposable-database command requires separate approval.
+- INSERT path (item 4): **open finding**, blocks the read-path approval until resolved.
+- `readLessonMetadata`: no-production-caller claim **supported** within tracked files.
+- `relativePath` / `md5Checksum` removal: **not established** (grep truncated).
+- `gate-1-republish-reconciliation.test.ts:54`: **open**; syntax check required.
+- Read-service diff: still not accepted (§189).
+- Publish grant decision (§188 A/B/C): still open with you.
+- Parity test change or commit: still held. 0022, 0023 review or commit: held.
+
+**Plan.** Row 3.91.
+
+**Outstanding.**
+1. Arena 2: `sha256sum` and `wc -c` of 0023; the full text of lines 142–158 with `cat -A`; and whether 0023 part 2 has been written, with its line count.
+2. Arena 2: `psql`-free check described as text only: which roles hold INSERT, UPDATE and TRIGGER on `content_lesson_version` (from the migration `GRANT` statements, with line numbers), and whether any INSERT trigger exists.
+3. Arena 2: the full `git grep -n -e relativePath -e md5Checksum` output, pasted without truncation, or split into chunks of 25 lines with `wc -c` and `sha256sum`.
+4. Arena 2: `sed -n '54p' tests/integration/gate-1-republish-reconciliation.test.ts | cat -A` and its `sha256sum`; and line 76 in full.
+5. Arena 2: the source of the T14 preview order (the migration or loader line).
+6. Founder: A, B or C on the `academy_app` publish grant (§188).
+7. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; the forced-row test run; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
