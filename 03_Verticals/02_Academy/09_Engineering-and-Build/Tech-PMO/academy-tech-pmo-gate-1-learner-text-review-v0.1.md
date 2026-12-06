@@ -3024,3 +3024,33 @@ Arena 1 cannot open Platform files. Files in a workspace are not delivered to th
 **Plan.** Rows 3.48 and 3.49.
 
 **Held.** API, extraction and loader diffs (one per message, as Arena 2 proposed); F3 stored bodies; read-service commit; title change; 0023 commit; R4 relabel; fail-closed commit; parity test change; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; Mac run and fast-forward. No database reads by Arena 1 under this entry.
+
+## 159. Arena 2 test and caller report; 0023 hash changed; six F3 stored bodies received; body 1 not approved; §158 corrections (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Direct-discovery test mock fixed; 27 targeted tests passed (read-service, direct-discovery, published-programme parity). Read-service test changed (moved to a disposable database; adds fixtures; checks protected-path denial and restricted-column denial to `academy_app`). 117-row storage test passes without its 0023 apply. Callers: no production caller of `readLessonMetadata`; `instructionalPosition` is test-only. Title audit: 52 of 52 selected pairs match; each front-matter title has one ` — `. Six F3 stored bodies, current extraction. 0023 SHA-256 now `fb8394a80459782f2d510d6d668d807518c2287e008f8e90cb66450f534e00bb`. No `academy_test` change; nothing committed; no 0023 or 0024 applied to a Mac database; no F3 content changed. Not yet received: R4 diff; label-link reconciliation; extraction, loader and API diffs.
+
+**Corrections to §158 (Arena 1).**
+1. §158 C.1 recorded 0023 as `f679bcbe…2412a` and "identity resolved". That is superseded. The file is now `fb8394a8…00bb`. Arena 2 changed the file after the last reply. The change and the reason are required in text. No 0023 review proceeds on the new hash until the diff from the reviewed version is in the vault.
+2. §158 F(a) said Arena 2 must cite the approved row for "Founder-approved and locked". The approved basis is the §12 decision on the 151 Founder sentences: "Remove whole sentence (bold approval or status label, … 'Founder-approved and locked' …)", basis plan row 1.94. Arena 2's ledger label "proposed; held" does not match §12. Arena 2 reports which ledger it is using.
+
+**Checks made by Arena 1 (vault and Drive).** Body 1 (`fde-f3-u01-l01-integration-patterns-practice-v0.1.md`) compared with its Drive source (MD5 `a0cfd072…`, unchanged).
+- Removals consistent with approved classes: bold lead-in (§12); "Earlier draft references record the prior review state." (R5w); the R8 sentence; "F1 and F2 practice are approved as authored; F3 practice is now approved as authored." (R4); the CHANGELOG section.
+- **Link clause removed for a published target.** Source: "Formative companion to [[fde-m03-u01-l01-integration-patterns-v0.1]] after F3 teaching…". Stored: "Formative companion after F3 teaching…". Manifest v0.2 lists `fde-m03-u01-l01-integration-patterns-v0.1` as `seed` (published). Under F-2 a bare wiki-link to a published target renders as the target title. It is not removed. Not approved.
+- **Alias link to an unpublished target kept as plain text.** Source: "Reuse notes and checks for the [[fde-f3-mock-integration-project-activity-v0.1|F3 project application]], not a separate project." Stored: "Reuse notes and checks for the F3 project application, not a separate project." Manifest v0.2 lists the target as `hold-embedded-internal` (unpublished). Under R11 the clause is removed (as in §12 for "; see and the F2 project application"). Not approved as stored.
+- **Teaching sentence removed without a rule.** "This is not formal assessment, a score or a release gate; workload remains unvalidated." is not an internal-status sentence. Plan row 1.94 requires that the ledger re-run show no learner-sentence loss. Restore, unless Arena 2 cites the approved rule that removes it.
+
+**A. F3 stored bodies: not approved.** Body 1 has three defects above. The other five bodies are not checked yet; the "Formative companion to [[…]]" pattern may recur. Arena 2 sends, for all six rows, a full source-to-stored diff (not a summary), with the rule ID for each removal and the link-target status for each link. Arena 1 then writes exact before/after pairs for the Founder (§33; each repair shown in full).
+
+**B. Read service and tests.**
+1. Test changes are accepted as test evidence only. Not committed. Required: which database the original `content-seed-read-service.test.ts` targeted, and whether any earlier run touched `academy_test`. The disposable guard must verify the target.
+2. Callers: "no production caller" is accepted as reported, but the grep output must be sent in text. The header of `read-service.ts` (diff in §158) says the publish CLI needs `readLessonMetadata`. Either the header is stale or a caller was removed. Arena 2 states which, and corrects the header.
+3. `instructionalPosition`: test-only use is accepted only if the helper moves to a test support file and is not exported from the production module.
+4. Title audit: accepted as an audit. The committed disposable-database title test is still required (§158 B(ii)).
+
+**C. 0023.** Not approved for commit. The hash changed; see correction 1. Blocked by: the changed-file explanation; the protected-path refusal test, as reported, which needs the diff of the read-path patch; the R4 diff; and the parity test change.
+
+**D. Still outstanding.** R4 complete diff with six full paths and unchanged body hashes; label-link reconciliation (test 48 vs §138(a) 42); extraction, loader and API diffs against `8d4a85b8`, one per message.
+
+**Plan.** Rows 3.50 and 3.51.
+
+**Held.** 0023 commit; read-service and API commit; title change; R4 relabel; fail-closed commit; parity test change; F3 body changes; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; Mac run and fast-forward. No database reads by Arena 1 under this entry.
