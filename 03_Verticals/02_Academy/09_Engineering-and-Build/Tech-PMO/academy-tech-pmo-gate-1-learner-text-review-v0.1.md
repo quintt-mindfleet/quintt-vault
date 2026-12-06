@@ -1644,3 +1644,23 @@ Each repair is shown in full for Founder approval before the candidate body is b
 **Selection test.** Re-run against the 12 v0.3 rows: `seed-scenario`, `locked`, the source paths and MD5s from Arena 2's Drive table. Show that near-match tags are excluded.
 
 **Held.** `0717950` stays local until the selection test passes on v0.3 rows and the `0022` SQL is reviewed. No loading or publish of the 12 packs. The other 11 packs remain pending. No Mac. No publish to `academy_test`. R-5 open. 3D and frontend parked (§86).
+
+## 94. Front-matter rule for learner output (Arena 1 decision, 2026-12-05)
+
+**Question from Arena 2.** The link resolver reads a published target's front-matter `title` and can insert it into another learner body (F-2). The owner field is not exposed on the reviewed read path, but the broader condition was not confirmed. Scope: prohibit all front-matter text, or only internal fields?
+
+**Decision.** Only the `title` field may reach learner output, and only in one case: a bare wiki-link to a published target, rendered as that target's title under F-2. Every other front-matter field is barred from learner output.
+
+**Barred fields (all scenario and lesson packs):** `status`, `owner`, `classification`, `agent_scope`, `vault_path`, `related`, `tags`, `version`, `type`, `last_updated`, and any other key not named above. Owner or author names, and vault or repository paths, never reach a learner in any form.
+
+**Conditions:**
+1. **Title only.** The resolver reads `title` and nothing else. Any other field access is a stop. Arena 2 shows the resolver code path and a test that a barred field placed in a fixture never appears in output.
+2. **Stop scan on rendered output.** A title that is inserted is scanned with the same stop rules as body text, after insertion. A title containing an internal status phrase fails closed: the link clause is removed, and the failure is reported.
+3. **Scenario bodies.** The Agriculture candidate has no wiki-links, so no title can enter it. For the other 11 packs, any wiki-link to a published target is shown in the candidate, with the rendered title, for review. Unpublished targets are removed (R11).
+4. **Test on the real titles.** Arena 2 runs the stop scan on the 12 scenario titles as rendered. Current titles: "FDE … Scenario — Request Review Companion" (11) and "FDE Technology Scenario — Support Request Companion". Arena 1's check: no stop phrase. The Arena 2 run is the evidence.
+
+**Effect.** The owner question is answered: `owner` ("Founder & MD") is barred from output, and the Agriculture candidate remains accepted under this rule. Nothing is loaded or published by this decision.
+
+**Schema work.** Not affected by this decision. Arena 2 may draft the `0022` SQL and send it in text for review. It must not be committed before Arena 1 reviews it. `0717950` stays held until the selection rerun on v0.3 rows is reported and the `0022` SQL is reviewed.
+
+**Status.** Front-matter rule set. Agriculture candidate accepted. Schema SQL drafting allowed for review only. Other 11 packs pending. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
