@@ -2553,3 +2553,19 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 - (d) Draft, as text only (not committed), a read-only Mac check script. It must: pin Node 26.14.0; open the `academy_test` read-only in a REPEATABLE READ READ ONLY transaction; print per row the MD5 and SHA-256 of the body; compare with the candidate list in the approved table; print `PASS` or `STOP`. It must not connect to any other database, write, publish or unpublish. Arena 1 reviews the text before any Founder run.
 
 **Held.** Row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023 approval (0023 SQL to come from Arena 1); 11-pack batch; 12-pack publish; R-5; Mac commands except the approved read-only check.
+
+## 142. Founder approves read-only Mac check (option A) (Founder ask_user, 2026-12-05)
+
+**Decision.** Option A: one read-only check on the Mac `academy_test`, to close Gate 1 (§141 item 8). The Founder runs a committed script once, after Arena 1 reviews its text. The check writes nothing, publishes nothing and unpublishes nothing.
+
+**Spec for the script (Arena 2 drafts text; Arena 1 reviews; not committed before review).**
+1. Pin Node 26.14.0 (`$NVM_DIR/versions/node/v26.14.0/bin`); re-export PATH after `cd`; run as `bash <path>`.
+2. Open `academy_test` only, in a REPEATABLE READ READ ONLY transaction. No other database. No write, publish or unpublish.
+3. Read the 117 published bodies and, per row: row ID, MD5 and SHA-256 of the body.
+4. Compare with the expected table at the pinned commit `8d4a85b8` (`content-seed/gate-1-republish-expected.tsv`, 96 rows; `content-seed/gate-1-republish-unchanged.tsv`, 21 rows). Report counts: matched, mismatched, missing.
+5. Run the narrowed scan with R8 as an unanchored sentence match. Report hits per row with line and phrase. Expect only the four exact exceptions in §141.
+6. Print `PASS` or `STOP`, with the exit code. Any mismatch is `STOP`.
+
+**Arena 2 to report before Arena 1 sends the script to the Founder.** The SHA-256 of both expected TSVs; the commit hash the script pins; the text of the script. Arena 1 reviews it in text.
+
+**Held.** Row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5; Mac commands other than the approved read-only check.
