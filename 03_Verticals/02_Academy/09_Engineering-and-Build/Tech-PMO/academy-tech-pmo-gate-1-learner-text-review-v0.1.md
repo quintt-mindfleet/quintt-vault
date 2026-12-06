@@ -1890,3 +1890,13 @@ Until then, no manifest, no repair script run and no load.
 **Founder route.** If any edit is "not in proposal", or the proposal cannot be produced, the complete pairs go to the Founder for a fresh decision, shown in full, before any manifest is written.
 
 **Held.** Manifest; repair script; load; `0023`; the other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 107. Agriculture: original proposal not found; full diff filed for Founder decision (Arena 1 review, 2026-12-05)
+
+**Finding.** Arena 2 reports that the 2026-12-05 repair proposal cannot be located in the workspace or Drive. None of the nine edits can be mapped to an approved proposal, so none is treated as approved. The complete source-to-candidate diff is filed at `academy-agriculture-candidate-diff-for-founder-v0.1.md` (same folder) for a fresh Founder decision.
+
+**Items raised for the Founder** (in that file): F1 handoff still says "repository"; section 6 names the Technology scenario; front matter removed entirely (loader title source to be confirmed by Arena 2; §94); changelog and Founder-review paragraph removed; extraction not reproducible (§102).
+
+**Decision requested.** Founder options: (A) approve the candidate as shown; (B) approve with named changes; (C) hold Agriculture and return to Arena 2 for a fresh candidate built from an agreed, numbered repair list. Arena 1 recommends (B), with the F1 handoff and section 6 wording decided explicitly.
+
+**Held.** Manifest; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
