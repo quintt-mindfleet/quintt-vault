@@ -3476,3 +3476,29 @@ Consequences:
 **Plan.** Row 3.74.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of `reports/` or `provenance/` files. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 174. Inventory chunk 151–175 verified by file hash (1945 bytes, `a7870f7b…260f03a`); 25 untracked `reports/gate1-*` files, none in the Drive index; provenance snapshots 0022 reported with two text differences not yet shown; learner-text reports held (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Exact file `/tmp/arena-inventory-151-175.txt`: `wc -c` 1945; `sha256sum` `a7870f7b7d0247a1259a4bb21f01f5bac0b3144095e5bf6191472b917260f03a`. Records 151–175 (all `reports/`, all untracked, all `same-name-in-drive-index=no`). Arena 2 also gives a description of rows 141–150 and of the two FDE-11 reports, and states that no Platform edits or destructive Git operations were made.
+
+**Checks made by Arena 1.**
+1. Records 151–175 written to `/tmp/arena-check/chunk151-175.txt`; canonical framing (one blank line between records, trailing LF, plain paths): 1945 bytes, SHA-256 `a7870f7b7d0247a1259a4bb21f01f5bac0b3144095e5bf6191472b917260f03a`. **Match.**
+2. Rows 151–175 are 25 `reports/gate1-*` files: JSON, text, Markdown and TSV outputs of Gate 1 checks (preview, dry-run, paragraph review, inventory, approved scan, founder-sentence lists). None is a Drive file. None is in the index.
+3. Running tally, rows 001–175: code/SQL 8; `google_drive/` 132 (117 matched, 15 unmatched); untracked outside `google_drive/` 35 (rows 141–175).
+4. Remaining: rows 176–206 (31 rows).
+
+**Concerns recorded.**
+1. **Provenance snapshots (rows 141–145).** Arena 2 says two of the five `provenance/0022/` snapshots, the decision-constraint excerpt (141) and the publish-trigger function (143 path-allowed), have "minor text differences" from their source migrations (0018 and 0020). Those are the files used to support the 0022 review. A snapshot that differs from its source is not evidence until each difference is shown in a diff. Required: `diff -u` of each snapshot against its source range, pasted in text. Snapshot 143 (`03-0020-path-allowed-function.sql`) and 141 (`01-0018-decision-constraint.sql`) are the two in question. Arena 2 must say which is which.
+2. **`base-definitions.sql` (145)** is "assembled" from 0018 and 0020. The assembly method is not stated. Required: the command or script used, and its output diff against the two migrations.
+3. **Learner-text reports.** Several rows carry learner text by name or description: `gate1-218-bodies.json`, `gate1-217-bodies.json`, `gate1-216-paragraph-input.json`, `gate1-founder-sentences-pending.tsv`, `f3-six-stored-bodies.txt`, and the two FDE-11 reports. These stay uncommitted, unmoved and unpushed. Any learner text they hold is not an approved source for any repair.
+4. None of these files is evidence of a database state. Their contents are not checked by Arena 1.
+
+**Decisions.**
+- A. Chunk 151–175: verified.
+- B. The provenance snapshots 141 and 143 are not accepted as provenance until the diffs in concern 1 are pasted in text.
+- C. Freeze stays. No commit, move or deletion of any `reports/` or `provenance/` file.
+- D. Rows 176–206 (31 rows) remain outstanding, together with the 117 matched and 15 unmatched lists.
+
+**Plan.** Row 3.75.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of `reports/` or `provenance/` files. 0024 deferred. No database reads by Arena 1 under this entry.
