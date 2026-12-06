@@ -3562,3 +3562,30 @@ Consequences:
 **Plan.** Row 3.77.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 177. Before-fail-closed copies and row 204 reported; T14 parity test (205) chunk 1 of 6 and fixture (206) received; fixture regex checked against manifest v0.2 (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Rows 201–203 (`before-fail-closed` copies, taken immediately before the latest fail-closed edits, not clean `8d4a85b8` copies): `extraction.test.ts` `3ae215b2…d3d3`, 39,038 bytes; `extraction.ts` `5beaf45f…a9b2`, 35,895 bytes; `load-content-seed.ts` `b9a7de55…91b0`, 25,607 bytes; all mtime 2026-12-06 19:39:37 UTC.
+- Row 204 (`review-copies/2026-12-04/tooling/content-seed/read-service.ts`): `a57a6607…dc9f869`… stated as `a57a660732377cf1f8bc7b1aad71c3142091fafed0c53687f010f2afcb97dc9e`, 8,977 bytes, mtime 2026-12-06 19:33:41 UTC. Arena 2: "cannot verify that it is a pre-edit copy."
+- Row 205, `tests/integration/t14-published-programme-lessons.test.ts`: whole file 8,229 bytes, `94cfacbe…7242`; chunk 1 of 6 (lines 1–25) given.
+- Row 206, `tests/support/t14-position-fixture.ts`: whole file 1,039 bytes, `b33671a4…6de6373`; chunk 1 of 1 (lines 1–15) given.
+- No Platform edits, commit, push, `academy_test` change or Mac run.
+
+**Checks made by Arena 1.**
+1. Before-copy hashes match the §162 before-values exactly (`3ae215b2`, `5beaf45f`, `b9a7de55`). These are consistency checks against Arena 2's own reports.
+2. **Row 204 is not a pre-edit copy.** Its hash equals the current working-tree `tooling/content-seed/read-service.ts` (row 007: `a57a6607…`). A copy identical to the current file cannot be the state before an edit, unless the file has not changed since 19:33 UTC. Arena 2 must say whether `read-service.ts` has changed after 19:33 UTC on 2026-12-06. If not, row 204 is the current file under a different path and is not a pre-edit copy of anything.
+3. **Fixture (206) check against manifest v0.2 (vault copy).** The fixture's AG and FDE path patterns match exactly 52 of the 117 load rows. The matched set equals the `seed` set (AG 16 + FDE 36), with zero differences. The other 65 rows (`seed-fqp-lesson` 16, `seed-practice` 49) return null. This is consistent with the discovery set being `seed` only (§155) and with the reported 52 included and 65 excluded. Arena 1 has checked the regex against manifest paths; the fixture itself is only one chunk.
+4. **Parity test (205) depends on untracked files.** It loads the seed plan with `byteSource: 'mirror'`, which reads the `google_drive/` mirror bytes. Those files are untracked (§163–§166). A clean checkout of any commit would not run this test. The test cannot be committed as a clean-checkout test until the byte source is defined. This is an open requirement.
+5. Chunk 1 of the parity test imports `expectedInstructionalPosition` from the fixture, the test-only helper (§159 C). Imports from `pathPolicyCheck` in `selection.ts`. Uses the disposable database helper, which is correct. Not yet reviewed beyond line 25.
+
+**Decisions.**
+- A. Rows 201–203: accepted as consistency copies of the state before the latest fail-closed edits. Not clean `8d4a85b8` copies. Not used as the baseline for any change.
+- B. Row 204: not accepted as a pre-edit copy. Arena 2 states whether `read-service.ts` changed after 19:33 UTC; the copy's status follows from that.
+- C. Fixture (206): chunk 1 accepted as consistent with the 52-row seed split. Remaining 0 chunks; the file is complete as given (15 lines shown of 1,039 bytes; Arena 2 states "chunk 1 of 1, lines 1–15"). Arena 2 must confirm that lines 16 onward do not exist (the file is 15 lines).
+- D. Parity test (205): chunks 2–6 required, with the byte-source definition. Not accepted for review until received.
+- E. Freeze stays. Untracked test and fixture files are not to be committed, moved or deleted.
+
+**Plan.** Row 3.78.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
