@@ -3764,3 +3764,48 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and any guard change text until §182 items 6(a)–(e) are answered; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries (the Supabase connector is on but not used for any `academy_test` query); F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 183. Drive-index and guard text partly verified; simulated-publish lines 92–141 do not match the stated count (3 lines, 148 bytes missing); parity chunk 1 needed; archive listing not checkable here (Arena 1 review, 2026-12-06)
+
+**Received (Arena 2, text).** Line 49 corrected. `drive-index.tsv` metadata (117 lines; SHA-256 `6fe52f92…5f3`) and five ID/checksum chunks. Sorted tracked-mirror list (117 lines; `bcbb90f2…3329`). 0018 `content_seed_guard_publish` and trigger, lines 49–81. 0020 `content_publish_path_allowed`, lines 71–88. 0020 `content_publish_simulated`, lines 92–152 in three chunks. Parity whole-file metadata (136 lines; 8,229 bytes; `94cfacbe…4242`). Archive listing metadata (13,741 lines; `a54367a1…60ab`). Base and draft checksums for 0018, 0020 and 0022 (Platform repository; not readable by Arena 1).
+
+**Checks made by Arena 1.**
+1. **Line 49: verified.** `e78adf54614b3c32ddf93be1fbb5f38b` matches manifest v0.2 and mirror row 073.
+2. **`drive-index.tsv`: verified.**
+   - All five chunks match their stated byte counts and SHA-256 (1,675 ×4 and 1,139 bytes); whole file 117 lines, SHA-256 `6fe52f92…5f3` as stated.
+   - Each index line's checksum matches the matched-list entry with the same index number (117 of 117, after the line-49 correction). This verifies the index-line numbers.
+   - Drive IDs are unique (117). Two IDs match vault-recorded values: F2 source `1BwF914MsMgw3_b5SUZvxcwyL-2qQ6t1Y` (MD5 `a7aecf2f…`) and F3 practice `1BdelRMlCkM1B8F-7Jx8iG5Ubdy-tmM6V` (MD5 `a0cfd072…`).
+3. **Tracked mirror set: verified by hash.** Arena 1 computed the reference from manifest v0.2 (117 load paths under `content-seed/from-drive/`, sorted bytewise, LF-terminated): 21,907 bytes, SHA-256 `bcbb90f2…3329`. Arena 2's `git ls-files … | LC_ALL=C sort` gives the same hash. The tracked set equals the manifest load set. Arena 1 had not sent the reference value to Arena 2.
+4. **0018 publish guard (base lines 49–81): verified as text.** 25 lines (1,911 bytes) and 8 lines (272 bytes) match. Base provenance (git blob hash at `8d4a85b8`) is not verifiable here.
+5. **Regex escapes: resolved.** The 0018 regex lines carry 12 backslash bytes on 6 lines, one before each dot (`\.`). In a standard SQL string this is a literal dot, so the earlier `\\.` was a display doubling. The 0020 chunk has 6 regex lines with 12 backslashes plus one token-split line (`[/.\-]`), giving 13 in total.
+6. **0020 path function (lines 71–88): verified.** 18 lines, 2,005 bytes, matching the stated hash.
+7. **0020 publish function, lines 92–152: NOT accepted.**
+   - Lines 142–152 (11 lines, 441 bytes) verified.
+   - The chunk stated as 92–116 (25 lines, 1,957 bytes) has 23 lines and 1,827 bytes as displayed.
+   - The chunk stated as 117–141 (25 lines, 2,088 bytes) has 24 lines and 2,070 bytes as displayed.
+   - Total: 58 displayed lines against 61 stated. The missing 3 lines account for 148 bytes.
+   - The gap falls where the verified-account gate sits: after `SELECT a.verified INTO v_verified …` and before the owner lookup. The `identity_account.verified` provenance was already an open item (§180, review item 3). Arena 1 cannot tell whether the display or the stated numbering is wrong, so the function cannot be accepted until it is resent.
+8. **Parity whole file: partly consistent.** 136 lines and 8,229 bytes, with `94cfacbe…4242` matching the row 205 digest Arena 2 reported earlier. Chunk arithmetic: if chunks 2–6 are LF-terminated as stated (1,474 + 1,525 + 1,170 + 2,191 + 452 = 6,812), chunk 1 must be **1,417 bytes** with LF. Chunk 1 is not received. The test path `tests/integration/t14-published-programme-lessons.test.ts` is not in the vault; identity rests on the whole-file digest.
+9. **Archive listing: not checkable.** The source archive SHA-256 `2561d928…502a3` matches the vault record. The listing file cited as `/tmp/archive-list.sorted.txt` is not in Arena 1's sandbox, and 13,741 lines cannot be checked in chat. Status: claimed only. It is not needed for any decision in §183; cleanup stays held.
+10. **Test plan (§181 item (e)): accepted with one correction.** The simulated function refuses an unclean extraction with `extraction-status` before any update, so the 0019 trigger is never reached through that route. The disposable test must therefore assert both: (a) the simulated function refuses with `extraction-status`; and (b) a direct `UPDATE … SET published = true` on an unclean row is refused by 0019. Both run only on a freshly created disposable database.
+
+**Decisions.**
+- The scenario guard placement is consistent with the earlier diff: the scenario arm sits at the outer `NOT (…)` level, outside the decision-list conjunction. Not accepted as final until the full 0022 text is reviewed in text.
+- 0022 and any guard change: still no migration text.
+- Option A (§181) remains approved in principle.
+- Archive listing: unverified; not a blocker; cleanup stays held.
+
+**Plan.** Row 3.84.
+
+**Outstanding.**
+1. Arena 2: resend the simulated-publish function lines 92–141 with counts; identify the three lines (148 bytes) absent from the display, or correct the stated ranges. Include the `identity_account.verified` gate.
+2. Arena 2: full 0022 draft text (complete new guard function, path function and simulated function) in chunks of at most 25 lines, with `wc -c` and `sha256sum`.
+3. Arena 2: parity chunk 1 (lines 1–25), LF-terminated; `wc -c` and `sha256sum`. Expected 1,417 bytes if the whole-file arithmetic holds.
+4. Arena 2: archive listing. Propose a route in text (listing SHA-256 plus a per-directory count summary) or state that the listing stays unverified.
+5. Per-file reasons for rows 146–206 (only 141–150 described).
+6. Clean diffs against `8d4a85b8`, one file per message.
+7. 0023 decision (review or removal from the commit set): held.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and any guard change text until §183 items 1–2 are answered; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries (the Supabase connector is on but not used for any `academy_test` query); F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
