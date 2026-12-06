@@ -2400,3 +2400,32 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 7. **0023:** still blocked. The corrected SQL must be restated in text from Arena 2's own proposal, with the two §134.5 corrections. Arena 1 does not retype SQL for hashing; Arena 2 writes the file and reports its SHA-256. Without that, the read path remains held.
 
 **Held.** Any row edit, unpublish, republish or `academy_test` write; the extraction patch commit; fail-closed commit; read path and 0023 approval; the 11-pack batch; 12-pack publish; R-5; Mac.
+
+## 138. Parity by commit received: stored bodies equal 405cf79 output; the 96 changed rows differ from 8d4a85b8 onward; the published text has blank link fragments; nine rewrite proposals rejected; 0023 route changed (Arena 1 issues the text) (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Parity: 405cf79 reproduces 117/117 stored bodies. 8d4a85b8 and 7ea67fff each reproduce 21/117; the same 96 rows mismatch at both. The mismatch starts between 405cf79 and 8d4a85b8.
+- Four stop-set hits in current extraction: `2c53c98d` line 119 ("a policy describing an approval does not by itself prove…"); `d23e074c` line 16 ("…proposed approval does not permit implementation"); `5cf15163` line 1 (heading "Continuous Delivery and Release Gates") and line 8 (lesson sentence with "release gate").
+- Nine F2 rows (`a1646f0f`, `c6cedafc`, `4b0be6a1`, `1fa38926`, `6be3a5e1`, `47180061`, `1a8b435d`, `234cd56f`, `21e438f6`): the published paragraph reads "Formative companion to  after F2 teaching…" and "see  and the F2 project application", with **empty link renderings**.
+- Arena 2's proposed replacement for those nine: "This is a formative companion to F2 teaching and tutor explanations. Continue the same fictional scenario and project from F1. Reuse the existing notes and checks for the F2 project application rather than starting a separate project."
+- 0023: Arena 2 says it has no access to its own earlier reply and cannot restate the SQL.
+
+**Findings (CTO).**
+1. **The 405cf79 publish reproduces the stored text exactly.** The Gate 1 review (§§56–59) recorded R8 as applied 30/30 (line 418). Those rows still contain the R8 sentence, so the publish did not apply the approved rule. Stored text is the 405cf79 output, and that output carries R8 and blank link renderings.
+2. **Hypothesis to verify.** The R8 entry in the removal list is anchored (`^…$`), so it matches only a sentence alone on a line. It cannot match a mid-paragraph sentence. That may explain why the Gate 1 scan did not stop the 30 rows. Arena 2 must confirm this with the 405cf79 scanner.
+3. **Blank link renderings are a learner-visible defect.** They are not a Founder-approved rewrite. Under the approved rules, a link to an unpublished target is handled by removing the clause (R11, lines 353–354); a published target renders its title (F-2). The nine rows' targets must be checked: `fde-m02-u01-l01-specifying-the-task-v0.1` appears in the 117-row set (row 28), so it should render a title, not blank.
+4. **Arena 2's nine replacements are rejected.** They are new wording outside the approved rules (line 194: "Arena 2 must not add new wording beyond R4 without listing it for approval"), and they assert "formative companion to F2 teaching" without a target. Replace them with rule-based removals or title renders, each listed with its rule.
+5. **The four hits are teaching sentences** (the Gate 1 review at line 396 already recorded them as teaching text under the narrowed list). Handle them by exact-sentence exception, one per sentence, with exact text and path, for review. No pattern narrowing.
+6. **Repair scope may grow from 30 rows to up to 96.** The scope is set by the classification in §138 request (a) below, not assumed. The Founder will be asked for the route once the classification is in text.
+7. **0023 route changed.** Arena 2 holds no history of its own output, so the corrected SQL text will come from Arena 1 in a separate dispatch, with its SHA-256. Arena 2 must write it exactly and report the hash match. This is a change from §134.5 and is recorded here.
+
+**Requests to Arena 2 (text, read-only).**
+- (a) For the 96 rows: classify each difference between the 405cf79 output (stored) and the 8d4a85b8 output. Categories with counts: R8 sentence present; blank link rendering; title render; R-rule removals; other. Give three examples per category, in text.
+- (b) Across the 117 published bodies: count the R8 sentence (mid-paragraph and whole-line), the blank link patterns, and any other empty rendering. Give row IDs.
+- (c) For `fde-m02-u01-l01-specifying-the-task-v0.1`: its published status and title value, and why the nine F2 rows render blank.
+- (d) Run the 405cf79 scanner on the R8 sentence mid-paragraph. Report whether the anchored pattern explains the miss.
+- (e) The four hits: the exact sentence text for each exception proposal, with path and count.
+- (f) Replace the nine proposals with rule-based before/after pairs, each sentence listed with its rule (R8, R11, title render). No new wording.
+- (g) No Founder-facing paragraph until (a)–(c) are answered.
+
+**Held.** Row edits, unpublish, republish, `academy_test` writes; extraction patch commit; fail-closed commit; read path and 0023 approval; the 11-pack batch; 12-pack publish; R-5; Mac.
