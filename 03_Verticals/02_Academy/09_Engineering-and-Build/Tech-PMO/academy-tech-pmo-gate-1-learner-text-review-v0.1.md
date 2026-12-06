@@ -1612,3 +1612,18 @@ Each repair is shown in full for Founder approval before the candidate body is b
 **Decision routed to the Founder** (ask_user): approve the Agriculture candidate repairs as proposed, approve with changes, or hold.
 
 **Status.** T15 accepted for push. T16 selection commit held pending conditions 1–3. Agriculture repairs awaiting Founder approval. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 92. Founder approval: Agriculture pack learner-text repairs (FDE-SC-AGR-01), all nine as proposed (Founder, ask_user, 2026-12-05)
+
+**Decision.** The Founder approved all nine Agriculture repairs in §91 as proposed (option A). Candidate body `67f0af4a25c29a88e4f4bdb0f16e8ff65c8e81ea05d9878e643892598539668e` is the approved candidate, subject to the remaining conditions below.
+
+**Conditions still open for Agriculture.**
+1. Arena 2 lists every remaining Founder mention in the candidate and classifies each as teaching example (kept, option A) or internal (removed). Arena 1 reviews the list before the candidate is cleared for load. If any internal mention remains, return it to the Founder with the wording.
+2. The candidate is built and extracted at the reviewed commit; no hand edit outside the approved repairs.
+3. The T16 selection commit `0717950` stays held until the three conditions in §91 are met.
+
+**Scope.** Approval covers the Agriculture pack only. The other 11 packs need their own review and their own Founder approval. The Technology pack has additional authoring sections (§90 item 5).
+
+**Publish.** Still needs a separate Founder run approval for `academy_test`; the simulated owner check runs first in the disposable database. The Mac is parked.
+
+**Status.** Agriculture repairs approved; Founder-mention list pending. Other 11 packs pending. T15 fixes accepted for push. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
