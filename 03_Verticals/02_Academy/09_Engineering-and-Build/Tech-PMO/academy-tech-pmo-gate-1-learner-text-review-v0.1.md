@@ -2014,3 +2014,13 @@ Scratch replay of the three pairs reproduces `d10f9258999a4720a09d0e8a2dc418ba20
 **Noted, not a learner issue.** The candidate has two blank lines before section 6 (the approved text does not show that spacing). Accepted as Markdown whitespace with no learner-visible effect.
 
 **Held.** Title implementation and scenario read path (T16, separate approval); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 116. Agriculture candidate and manifest committed to Platform (`2c1e555`); extraction clean; stop scan 0; no load (Arena 1 review, 2026-12-05)
+
+**Reported (Arena 2).** Manifest `content-seed/t16-agriculture-hunk-manifest-v1.json` (SHA-256 `ca143964fe4b4308df4114e21e044a76cf9719ad15746e360d67f6d195097b4f`) with three pairs, each count 1; reapply on the verified source reproduces candidate `content-seed/fde-agriculture-and-food-project-scenario-v0.1.md` (SHA-256 `d10f9258…f328`). Extraction on the committed output: clean, 0 residuals, 0 review edits, no byte changes. Stop scan: 0 findings. Committed `2c1e5559cafd268ff44eeaf40fbc2e9f76b82ae8`, fast-forward to `arena/4250bc0b-quint-academy-platform`; post-push `ls-remote` reported as the same commit (confirm at consolidation).
+
+**Not done.** No load into `academy_test` or any database: no PostgreSQL `initdb`/`pg_ctl` or Docker in this checkout, and the seed planner refuses `seed-scenario`. No code or schema change to bypass the refusal. Nothing published. Other uncommitted changes in the Platform checkout untouched.
+
+**Position.** The Agriculture candidate is now a committed learner-text artefact, cleared by §109 and §115. Its load is a separate step: a supported disposable path for `seed-scenario` rows. That path is part of T16 and needs its own text proposal and Arena 1 approval (loader and guard changes are not approved by this entry). The 12-pack load and publish remain held.
+
+**Held.** Agriculture load; loader change for `seed-scenario`; scenario read path and title change (T16); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
