@@ -1703,3 +1703,18 @@ Each repair is shown in full for Founder approval before the candidate body is b
 3. Report the result of each test by name, and the database names before and after.
 
 **Still held.** `0717950` remains local. No loading or publish of the 12 packs. Other 11 packs unapproved. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 97. 0022 proposed text (Arena 2, relayed) reviewed: not approved as written; five corrections (Arena 1 review, 2026-12-05)
+
+**Direction accepted.** Additive `seed-scenario` decision; existing predicates kept; scenario branch matches only the exact 12 paths; simulated publish changes only its decision allowlist; owner and grants unchanged.
+
+**Not approved as written.** Corrections required, then the corrected literal text comes back for approval:
+1. **No placeholders in diffs.** The diff blocks contain summaries ("Existing six path expressions: unchanged", "the exact 12 slugs"). Each diff must be generated mechanically from the migration files (0018 trigger; 0020 path function; 0020 publish body) and shown literally. The final SQL is checked against the same base files by a line diff.
+2. **Regex escaping.** The draft text shows `\\.` in regex literals and `'[/.\\-]'` in the splitter. Under standard string settings, `\\` is a literal backslash, so `\\.` and `[/.\\-]` would not match what is intended. Either the relay doubled the backslashes, or the base file has a real defect. Report the exact bytes in the base migration files. Test, in the disposable database: a path with a hyphen-separated denylisted token (for example `…-review-…`) is refused; a valid scenario path is accepted; an existing lesson path is unchanged.
+3. **Trigger structure.** Confirm how 0018 pairs decisions with paths. If 0018 accepts `seed-practice` with lesson paths (the trigger is looser than the path function), keep that behaviour verbatim and say so. Do not tighten or loosen it silently in 0022.
+4. **Base labels.** The publish-function base file is `0020_simulated_content_owner.sql`. Use the exact migration name in all comments. Confirm `academy_migrator` and `academy_app`/`academy_inspect` exist in migration history, as the `OWNER` and `REVOKE` statements assume.
+5. **Learner-side reads.** List every filter on `seed_decision` in code, views and RLS (for example `read-service.ts:237–245` filters `seed_decision = 'seed'`). Confirm that scenario rows stay invisible to learner discovery under 0022 alone. The scenario read path is a T16 code item and is reviewed separately.
+
+**Then.** Corrected literal SQL returned for approval. Condition 9 (disposable database 0001–0022, named tests, database names before and after) runs only after approval. No `academy_test`. No `migrate.sh`. No commit of the migration file before approval.
+
+**Held.** `0717950` local. No load or publish of the 12 packs. Other 11 packs unapproved. R-5 open. No Mac. 3D and frontend parked (§86).
