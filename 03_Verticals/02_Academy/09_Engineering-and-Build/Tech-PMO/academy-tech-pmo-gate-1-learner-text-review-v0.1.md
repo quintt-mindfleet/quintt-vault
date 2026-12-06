@@ -3322,3 +3322,27 @@ Consequences:
 **Plan.** Rows 3.64 and 3.65.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 167. Arena 2 inventory chunk 1–25 received: chunk SHA-256 not reproduced under any tested framing; row 021 hash malformed (55 characters, repeats the §166 truncation); scope of the inventory reduced for scratch mirrors (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Chunk 1–25 of 206, records 001–025. Stated chunk SHA-256 `83c41f1904b03db538b039cbdb166d0dcd22d3fdb4c48177974d5a34e3d68c5b`, command `sha256sum /tmp/arena-inventory-01.txt`. LF line endings, trailing LF. Arena 2 states "No Platform edits or destructive Git operations were made."
+
+**Checks made by Arena 1.**
+1. Chunk text written to `/tmp/arena-check/chunk01.txt` (Arena 1 scratch, outside the vault). Records 001–025 present (25 records).
+2. Hash of the file as written: `b69b5622…ae2ea`. Stated value `83c41f19…8c5b`. Not reproduced.
+3. Framings tested (records only, LF joined, blank lines between records, with and without trailing blank line, each record followed by a blank line): none reproduces `83c41f19…`. The mismatch is therefore either a framing difference Arena 2 has not stated, or a transcription difference in my copy. I cannot tell which from the text alone.
+4. Row 021 (`ag-fqp-m04-l01-v0.2.md`): hash field is `27fa43a86ca683d1544714d8be42bcf9293ee2b1daee5c4f08c5a0a`, 55 characters (not 64). The §163 value is `27fa43a86ca683d1544714d8be42bcf9293ee2a54a7caa1116f45af298e89a0a`, 64 characters. Row 021 is therefore wrong in §166 and §167 alike.
+5. Rows 001–020 and 022–025 match the §163 values where checked by eye: 020 (`bfd0cd6a…1053fd7b…`) matches §163 and not §166. Full character-by-character comparison was not run.
+
+**Conclusion.** The chunk is not verified. The chunk hash cannot be used as a check until its framing is stated exactly. Row 021 is wrong.
+
+**Decisions.**
+- A. Chunk 1–25: not accepted. Arena 2 states the exact bytes hashed: the file path, `wc -c` byte count, and a `sha256sum` result for that file, with the framing (blank lines, trailing newline). If the framing is as written, the stated hash is an error and must be corrected in the next message.
+- B. Row 021: the full 64-character hash must be recomputed from the file and re-sent with its own `sha256sum` line. The §166 and §167 values are withdrawn.
+- C. Scope reduction (accepted, Arena 1 decision). Full SHA-256 is required for the code, test and SQL rows (001–008) and no others: these are the only files that could be committed. For the 200 scratch rows under `google_drive/` and the manifest copies, the required fields are status, path (plain text) and whether a same-name file exists in `content-seed/drive-index.tsv`. Their full digests are not needed for any decision in this review, and transcribing them has produced errors twice. The 117 Drive-index matches (MD5, index line) remain required in plain text, in chunks of no more than 25 lines.
+- D. Rule on transcribed hashes: a hash that is not 64 characters is rejected automatically, without further review.
+- E. Freeze stays. No cleanup, Platform edit, commit or push until these items are approved.
+
+**Plan.** Rows 3.66 and 3.67.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
