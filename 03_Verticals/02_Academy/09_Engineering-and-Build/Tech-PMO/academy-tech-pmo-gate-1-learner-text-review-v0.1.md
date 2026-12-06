@@ -4486,3 +4486,46 @@ A disposable run in a freshly created random database is not a shared change and
 **Held.** As listed in Decisions.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/`, `google_drive/` and the untracked 0023 remain untracked or modified and uncommitted.
+
+## 200. Pause confirmed; HEAD is `dc9f869` with unreviewed scanner commits (title "Add silent scanner failure fallback"); modules writes accepted (explicit grants cover ON CONFLICT UPDATE; no DELETE); 0023 comment and reset artifact not reproduced; identity-code route accepted, local helper hardening required; rows 146–206 regenerated from Arena 2's own inventory (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Pause confirmed (no push touching 0022, 0023 or publish). `git rev-parse HEAD` = `dc9f86961848c180b0d4acea2a1997d94c97182e`; last five commits; 0022 adding commit `9fb0ac79…`; 0020 latest commit `6009906…`; applied state not established. The committed-0022 diff (repeated; same stated hash `41214c9f…`). `modules/` ON CONFLICT grep. 0023 comment lines (`cat -A`). Whole-file 0023 SHA `fb8394a8…00bb`. CHECK lines from 0018 and 0019. Identity-code route account. Reset diff (third version). Rows 146–206: not produced.
+
+**Checks made by Arena 1.**
+1. **Pause: CONFIRMED.**
+2. **HEAD and scanner commits: NEW, UNREVIEWED.** HEAD chain: `dc9f869` "Add silent scanner failure fallback"; `a9ccea1` "Filter Gate 1 scan output and preserve exit status"; `102268b` "Pin and checksum Gate 1 scan wrapper"; `0954c9c` "Keep revision event counts informational"; `04f4904` "Include event validation in Gate 1 scan result". §194–195 record `dc9f869` as the wrapper "not run", and these commits as received text only. **A "silent … fallback" in a scan wrapper contradicts the fail-closed rule** (§161–162, §151 family; zero-count and scan results must fail closed). Also "0954c9c: Keep revision event counts informational" needs review against the rule that a failed revision check blocks. Required: `git branch -r --contains dc9f869`; `git show --stat` and the full diff of `dc9f869` and `0954c9c`, as text. Nothing from this chain is run; the Mac check stays held.
+3. **Applied state: NOT ESTABLISHED** (Arena 2 cannot query the Mac or `academy_test`). Founder question stands (§199).
+4. **Committed 0022 versus draft: DESCRIPTION ONLY; hash repeated, not new evidence.** Still needs the full diff with line numbers, not the display.
+5. **`modules/` writes: ACCEPTED.** Four `ON CONFLICT … DO UPDATE` hits: `account-store.ts:114` (`account_profile`), `:139` (`account_privacy_notice`), `:165` (`account_optional_memory`), `progress-store.ts:43` (`learning_progress`). Each needs UPDATE (and SELECT on the conflict target), which the explicit grants supply (0015:62, 0003:90–91, 0010:58). **No DELETE hit anywhere** in `modules/`, `apps/`, `packages/` or `tooling/`. The removal of default DELETE, UPDATE and INSERT on the tables in §198 item 5 therefore has no app consumer. The default-privilege removal can proceed to the parity check.
+6. **0023 comment block: NOT REPRODUCED.** The seven displayed lines (five comment lines, `CREATE OR REPLACE FUNCTION public.published_programme_lessons`, `RETURNS TABLE (`) reconstruct to **485 bytes, SHA-256 prefix `f7776e86…`**, not 483 bytes and `fbc73f28…`. The display may differ from the file. Line numbers are not given. Whole-file SHA `fb8394a8…00bb` matches the record. **The comment pair must be taken from `grep -n` line numbers and `sed -n` output of the file, with its own `sha256sum`.** Current text confirms the stale claim ("callers retain flags/extraction gates"), which the approved SQL change makes false.
+7. **CHECK constraints (0018, 0019): ACCEPTED AS TEXT; not verified against the migration files** (not in the vault). `review_flags integer NOT NULL DEFAULT 0` with `CHECK (review_flags >= 0)`; `extraction_status text NOT NULL DEFAULT 'not-run'` with `CHECK IN ('clean','residual','not-run')`. Sufficient for the approved 0023 literal SQL.
+8. **Identity codes: ACCEPTED for the API route, with a hardening condition.** `/v1/auth/register` returns `{ verification: "pending" }`; recovery returns a generic response; `identity_request_code`'s returned value goes to `channel.deliver`, not to the response. `simulate-verify` returns a session token, not a code. **Residual:** `tooling/local/scripts/issue-local-code.sh` prints the six-digit code to stdout, guarded to `academy_test` by name, and does not require an explicit local-test environment marker. This is the L-02 helper approved as option D (§? L-02, `6918398`). It is accepted for the local test flow only. **Hardening required before any other use:** refuse unless the database is `academy_test` *and* an explicit local-test marker is set; no fallback. The name check alone is not proof (§76).
+9. **Reset artifact: REJECTED; NOT REPRODUCED.** The displayed text without `a/` `b/` prefixes reconstructs to **611 bytes, `e1946a09…`**; with prefixes, 606 bytes (`c03a9262…`, §199). Neither matches the claimed 689 bytes (`9213e4ba…`). The header is `@@ -32,9 +32,9 @@`; the body has seven old and seven new lines. The artifact has now been stated in four different sizes for the same change. Required: one full `diff -u` file, pasted whole, with `wc -c` and `sha256sum`, one file per message.
+10. **Rows 146–206: REQUEST RESTATED.** Arena 2's statement that no mapping exists is incorrect as a description of its own inventory. Arena 2 sent these rows itself, in chunks 126–150, 151–175, 176–200 and 201–206; Arena 1 holds the path list and the digests of those chunks (§198 item 14; digests reproduce with the final LF excluded). The row-175 path `reports/gate1-founder-sentences-pending.tsv` is a path, and its file length is not a row count. Arena 2 must regenerate the per-row path, status and reason from its own listing, in chunks 146–170, 171–195, 196–206, each ≤25 lines, each with `wc -c` and `sha256sum`.
+11. **Clean diffs against `8d4a85b8`:** outstanding, one file per message. Archive listing unverified.
+
+**Decisions.**
+- Pause: **confirmed**.
+- HEAD scanner chain (`04f4904`–`dc9f869`): **held; not run; review required**. `dc9f869` ("silent … fallback") is **not accepted** pending its diff.
+- App writes in `modules/`: **accepted**; app DELETE path: none found.
+- Default-privilege removal (init, reset, seed, harness): **parity check is now the only remaining gate**; reset diff rejected until a full diff is supplied.
+- 0023 comment pair: **pending** (item 6).
+- 0023 literal SQL (§199 item 6): **still approved as text**; not written until the comment pair is approved.
+- Identity-code route: **accepted**; local helper hardening **required** (item 8).
+- Rows 146–206: **outstanding** (item 10).
+- Option A (§181): approved in principle with conditions; no migration written; 0024 deferred.
+- Test plan: **not accepted**; disposable run **not approved**.
+- Shared-cluster role creation, `academy_test` queries or changes, publish-command commit, 0022 commit (already pushed: incident, §199), 0023 commit, read-service/API commits, fail-closed commit, parity-test change, 96-row TSV, Mac check, scanner chain, any commit of untracked files: **held**.
+
+**Plan.** Row 3.101.
+
+**Outstanding (Arena 2, text only).**
+1. `git branch -r --contains dc9f869` and `git branch -r --contains 04f4904`; full `git show --stat` and diffs of `dc9f869` and `0954c9c`, as text.
+2. Full committed-0022 versus draft `diff -u`, with `wc -c` and `sha256sum`.
+3. 0023 comment pair: `grep -n` line numbers and `sed -n` output with `sha256sum`, for the five comment lines.
+4. Full reset-script `diff -u`, one file per message.
+5. Hardening proposal for `issue-local-code.sh`: refusal conditions in text.
+6. Rows 146–206 per-file reasons, in chunks, as in item 10.
+7. Clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. Untracked and modified files remain uncommitted, including the untracked 0023.
