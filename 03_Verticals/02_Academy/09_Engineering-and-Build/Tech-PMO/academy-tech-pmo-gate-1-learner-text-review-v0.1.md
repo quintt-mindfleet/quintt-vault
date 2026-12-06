@@ -2200,3 +2200,24 @@ Re-run extraction on each revised candidate in staging. Expected: clean, zero re
 **Founder batch.** Arena 1 sends the revised batch to the Founder once Arena 2 reports clean extraction for all eleven. No pack is loaded or published before approval.
 
 **Held.** Read-path code; `0023` until approval; extraction diff until approval; 11-pack loads and publishes; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 128. Read-path spec, fail-closed diff, 0023 SQL and revised 11-pack candidates received in text; none approved yet (Arena 1 review, 2026-12-05)
+
+**1. Read-path spec (`GET /v1/direct/programmes/:programme/scenarios/:id`).** Direction consistent with §125 and §127. Not approved yet, because the spec leaves the mapping of a scenario to the learner's preview access undefined. A mapping is an access rule. Arena 2 must define it in text (source, table, owner, how it is checked, and how it changes) before implementation. Test list accepted as drafted.
+
+**2. Fail-closed diff.** Contradiction: the code throws on the first unsafe title, but the test list requires the report to include every unsafe title encountered. Required: collect all unsafe titles in the row, then throw one refusal listing all of them, with no partial body. Send the corrected diff in text.
+
+**3. 0023 SQL.** Not approved. Required before approval:
+- (a) Provenance in the §102 format: for each cited migration, the file, the line range, and the SHA-256 of the extracted text. The header asserts `academy.session_token` is "0002; hardened in 0012", `identity_verified_owner(TEXT)` is in 0012, and `programme_catalogue(id)` is 0004; these are not yet evidenced.
+- (b) Verify every column name the SQL uses against 0016 and 0019 (`programme`, `seed_decision`, `published`, `review_flags`, `extraction_status`, `learner_body`, `relative_path`, `lesson_version_id`). Report any mismatch.
+- (c) Edge case: an audit row left `pending` by a crashed call is never completed, and a retry with the same `request_id` returns `duplicate-request`. Decide and document the rule (for example, the client sends a new `request_id`, and a `pending` row is treated as refused by a sweep). Send the rule in text.
+- (d) Confirm that `scenario_finish_refusal` is only called by the owner, as the SQL assumes, and that the SQL does not change `content_publish_path_allowed`.
+Nothing is written before approval.
+
+**4. Revised 11-pack candidates.** Accepted as candidate evidence (clean, zero flags, zero stops), subject to four checks before the Founder batch:
+- (a) The Manufacturing wording differs from the approved phrase in §127. The new text, `No downtime or productivity benefit is established. This fictional exercise does not establish operational readiness; safety decisions belong to qualified humans.`, keeps the safety principle but drops "human safety review before any real operational use". Arena 1 accepts it only if the Founder sees and approves this exact wording in the batch.
+- (b) Front matter: confirm that the front-matter block is removed in every revised candidate, as in Agriculture (§109, hunk 1). §94 bars every front-matter key except `title`, which must not appear in the learner body.
+- (c) Pack IDs: confirm each `FDE-SC-…` ID is copied verbatim from its own source, not inferred.
+- (d) The Founder needs exact pairs, not descriptions. For each pack, Arena 2 produces the hunks mechanically from `diff -U3` against the unmodified source, as for Agriculture: each before text occurring once; before and after SHA-256; expected count; the candidate SHA-256; and the hash reproduced by applying the pairs to the source in staging.
+
+**Held.** Read-path implementation and mapping; fail-closed code; `0023` until approval; 11-pack batch until exact hunks are received; 12-pack publish; R-5; Mac; `academy_test`.
