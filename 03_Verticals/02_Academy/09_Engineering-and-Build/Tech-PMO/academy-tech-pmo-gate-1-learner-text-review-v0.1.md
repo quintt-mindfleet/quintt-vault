@@ -4589,3 +4589,52 @@ A disposable run in a freshly created random database is not a shared change and
 8. Clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
 
 **Freeze.** No commit or push of any file in this section. No Platform edits beyond the approved 0023 working-copy edits. `reports/`, `provenance/`, `review-copies/`, `tests/`, `google_drive/` and the untracked 0023 remain uncommitted.
+
+## 202. Scanner diffs received: wrapper pins the weakened scanner and the withdrawn 96-row TSV (rejected as pinned); corrective scanner and wrapper text accepted in principle, full diffs required; 0023 working-copy edits reported (277 lines, `c57dcaeb…`); helper port 5433 and guard variables confirmed; rows 146–206 reproduced to the byte; seed diff reproduced; 0022 full diff not received (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Remote containment for `04f4904`, `102268b`, `a9ccea1` (all on `origin/arena/4250bc0b-quint-academy-platform`); full diffs of `04f4904`, `102268b`, `a9ccea1`; corrective scanner text (proposal); a helper refusal proposal and the guard's variable list; a report that the 0023 working-copy edits were applied (277 lines, `c57dcaeb…`, `cat -A` shown); the per-file reasons for rows 146–206 in three chunks; a seed-script default-privilege diff (1,321 bytes, `66c90e0c…`). Not received: the committed-0022 diff as text (see item 5).
+
+**Checks made by Arena 1.**
+1. **Scanner chain: REPORTED DIFFS CONSISTENT WITH §200–201.** `04f4904` restores the event gate in the PASS condition (`revisionEventTotal === 192 && eventsValid`) and the event STOP, so the gate existed there and `0954c9c` removed it. `dc9f869` is the silent path described in §201: exit 0 with no PASS or STOP line passes silently. Confirmed.
+2. **Wrapper `102268b`: REJECTED AS PINNED.** It declares `REVIEWED_BASE='0954c9c…'` and checks out only the SHA pins below:
+   - `SCRIPT_SHA256 c535def3…` pins the scanner **as weakened by `0954c9c`**. Calling `0954c9c` "reviewed" is wrong; it was rejected (§201).
+   - `EXPECTED_TSV_SHA256 5aceb4f0…` pins `content-seed/gate-1-republish-expected.tsv`, which the Founder-relayed record withdraws as planning input (§161–162; the 96-row set is withdrawn pending regeneration with the full seed map).
+   - `UNCHANGED_TSV_SHA256 025fd220…` pins the 21-row unchanged file, which has not been reviewed in this session.
+   None of these pins may be used as authority. They are recomputed after the corrective text is approved, and the expected-TSV pin needs a Founder decision first.
+3. **Corrective scanner text: ACCEPTED IN PRINCIPLE; full diffs required.** The MJS text restores exactly the `04f4904` event gate and STOP (matches item 1). The wrapper text makes exit 0 conditional on: child exit 0; exactly one `PASS` line; no `STOP` line; `exit_code=0` on the PASS line. Every other case prints a STOP and exits 1, and a zero-exit run with no marker prints `STOP scan-result-invalid`. This meets the §201 requirement. Two conditions:
+   - The MJS text is a snippet, not a file. A full `diff -u` against `HEAD` (`0954c9c`) is required, with `wc -c` and `sha256sum`.
+   - The wrapper text is also a snippet. Its full `diff -u` against `HEAD` is required in the same way.
+   Neither is committed. Neither is run. The Mac check remains held and needs the Founder's go.
+4. **Helper port and guard variables: CONFIRMED.** The guard checks `NODE_ENV=test`, `ACADEMY_SIMULATED_VERIFICATION=local-test`, `ACADEMY_TEST_PGDATABASE=academy_test`, `ACADEMY_PGDATABASE=academy_test`, no connection string, database `academy_test`, host `127.0.0.1` or `localhost`, port 5433, user `academy_app`. The proposal's variable names match. The refusal tests (six listed) are accepted as text. Implementation is held until its diff is sent for review.
+5. **Committed 0022 diff: NOT RECEIVED.** Arena 2 says the diff "is in the file viewer as `0022-head-vs-b1-b3.diff`". That file is not in Arena 1's workspace (searched). A file viewer on Arena 2's side is not a channel to Arena 1. The full text must come as relay text (§201 item 5, outstanding).
+6. **0023 working-copy edits: REPORTED; NOT REPRODUCED from here** (the Platform file is not in the vault). The reported `cat -A` text matches the approved comment pair and SQL pair in §201 item 2–3 exactly: six comment lines, then the two SQL predicates with five leading spaces. Reported 277 lines and SHA `c57dcaeb…`. Accepted as Arena 2's report; no commit.
+7. **Rows 146–206 per-file reasons: REPRODUCED to the byte; paths IDENTICAL to Arena 1's record (61 rows).** Chunk 146–170: 25 lines, 2,014 bytes, SHA-256 `4ad82efd…`. Chunk 171–195: 25 lines, 2,154 bytes, `1a2080e3…`. Chunk 196–206: 11 lines, 1,580 bytes, `17a6ed56…`. **These hashes include the trailing LF**: the chunk hash convention for this section is `sha256sum` of the file with its final LF. Status is `untracked` for all 61 rows. The reasons are Arena 2's descriptions; Arena 1 cannot read the files and does not verify the reasons. Accepted as the per-file record. No cleanup approved; no removal candidate listed.
+8. **Seed default-privilege diff: REPRODUCED to the byte** (1,321 bytes, `66c90e0c…`); hunk header `-55,10 +55,8` matches its body (three leading context, four removed, two added, three trailing). Accepted as text; not run; not committed. The seed script resets `academy_test`'s public schema and is held until the Founder's run. Harness diff (`tests/support/disposable-schema.ts`) still outstanding.
+
+**Decisions.**
+- Wrapper `102268b` as pinned: **rejected**. Pins to be recomputed after review; expected-TSV pin needs a Founder decision.
+- `dc9f869`, `a9ccea1`, `102268b`, `0954c9c`, `04f4904` as committed: **held**; not run; no reliance.
+- Corrective MJS and wrapper: **accepted in principle**; full diffs required before approval.
+- 0023 working-copy edits: **accepted as reported**; no commit.
+- Helper port and guard variables: **confirmed**; refusal tests accepted as text; implementation held.
+- Committed 0022 full diff: **required** (not received).
+- Rows 146–206 per-file reasons: **accepted as Arena 2's record** (paths and bytes reproduced).
+- Seed default-privilege diff: **accepted as text**; not run.
+- Init and reset diffs: **accepted as text** (§197, §201). Harness diff: outstanding.
+- Event-count baseline: Founder go still pending (§201).
+- Option A (§181): approved in principle with conditions; no migration written; 0024 deferred.
+- Test plan: not accepted; disposable run not approved.
+- Shared-cluster role creation, `academy_test` queries or changes, publish-command commit, 0022 commit (already pushed: §199 incident), 0023 commit, read-service/API commits, fail-closed commit, parity-test change, 96-row TSV, Mac check, scanner chain, commits of untracked files: **held**.
+
+**Plan.** Row 3.103.
+
+**Outstanding (Arena 2, text only).**
+1. Full `diff -u` of the corrective MJS against `HEAD` (`0954c9c`), with `wc -c` and `sha256sum`.
+2. Full `diff -u` of the corrective wrapper against `HEAD`, with `wc -c` and `sha256sum`.
+3. Full committed-0022 `diff -u` as relay text, not a file-viewer reference.
+4. Harness default-privilege diff (`tests/support/disposable-schema.ts`), one file per message.
+5. Helper refusal implementation diff, after the text review.
+6. Explanation, in text, of why the wrapper pins `gate-1-republish-expected.tsv`, given that the file is withdrawn planning input.
+7. Clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Freeze.** No commit or push of any file in this section. Working-copy 0023 is the only Platform edit approved. `reports/`, `provenance/`, `review-copies/`, `tests/`, `google_drive/` and the untracked 0023 remain uncommitted.
