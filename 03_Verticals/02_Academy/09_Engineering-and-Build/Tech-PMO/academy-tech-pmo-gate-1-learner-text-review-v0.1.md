@@ -2252,3 +2252,23 @@ Nothing is written before approval.
 6. Send the fail-closed diff in text before commit.
 
 **Held.** Scenario selection and read-path code; `0023` until approval; fail-closed code; 11-pack batch; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 131. Read-path and 0023 revision: corrections required before approval; 11-pack candidates not reproducible; Manufacturing stop rule may flag an ordinary sentence (Arena 1 review, 2026-12-05)
+
+**1. Read path — CTO decision.** The Founder's decision (§130) is "select and read any scenario". Read depends on verified identity and the catalogue mapping only; it does not depend on the learner's active journey. Selection is a separate, optional, continuity record. The current `scenario_read` requires an active journey for the same ID; that is removed, because it would make a read depend on a prior write. Arena 2 revises `scenario_read` accordingly.
+
+**2. Read path — uniqueness.** `scenario_read` and `scenario_select` use `SELECT ... INTO`, which takes an arbitrary row if more than one content row matches a path. Required: exactly one matching published row, checked and refused otherwise (`not_found` to the learner, with the duplicate recorded internally). Confirm that `relative_path` is unique among published rows, with evidence.
+
+**3. Read path — migrator access.** `scenario_read` and `scenario_select` read `content_lesson_version`, and `academy_migrator` owns the functions. Required: show the existing `academy_migrator` policy on `content_lesson_version` (0016 or 0020); if none, the functions return nothing under FORCE RLS.
+
+**4. Error mapping.** The SQL returns error codes (`unverified`, `not_found`). The API layer maps them to the existing HTTP failures in the spec. Stated so the mapping is tested, not assumed.
+
+**5. Fail-closed diff.** The `collectAllUnsafeRenderedTitleFindings` function is not shown. The full diff of that function and its call site is needed in text before commit.
+
+**6. 0023 checks.** No check has been run (no PostgreSQL binary here). The approval waits for the disposable run (§129 checks), with the ambiguity test on each function.
+
+**7. 11-pack candidates — not reproducible.** The revised candidates were produced by hand edits, not by the approved mechanical process (§109, §115). They cannot be used for the Founder batch. Required, in text, per pack: (a) the source fetched from Drive, MD5 checked against the manifest/Drive list; (b) the exact before block for each change (opening paragraph; selection paragraph; reviewer paragraph; changelog; grammar sentences; Manufacturing sentence), each occurring once; (c) the exact after block; (d) the front-matter block removal as a pair, as in Agriculture. Only then is the candidate built by applying the pairs, with SHA-256 reported.
+
+**8. Manufacturing stop rule — possible false positive.** The stop rule flagged "before any real operational use", an ordinary teaching sentence. The constraint is that the stop rule covers explicit internal-status phrases only and must not flag ordinary teaching sentences. Required: Arena 2 names the exact pattern that matched, and whether it is an explicit internal-status phrase. If not, the stop rule is corrected (reviewed), and the original Manufacturing sentence is kept. The Founder decides the wording (see the question below).
+
+**Held.** Read-path and 0023 code; fail-closed code; 11-pack batch; 12-pack publish; R-5; Mac; `academy_test`.
