@@ -4214,3 +4214,50 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries and role creation; the forced-row test run; B4 and B5 implementation or commit before text review; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 194. Default-privilege finding confirmed in tooling (academy_app gets INSERT, UPDATE, DELETE by default in the Mac seed script, the local init script and the test harness); migration-count assertion requires 0022 committed (conflicts with hold); scenario join reproduced (13 lines, 639 bytes, `9677c1ea…`); B4 and bootstrap drafts received, not verified; bootstrap role creation is cluster-wide (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** `grep -n -i "DEFAULT PRIVILEGES"` over `tooling` and `tests`; the migration-count assertion (`paths.length !== 22`); 0023 lines 118–130 (`9677c1ea…`); the B4 `publish-lesson.ts` diff (draft `review-copies/publish-lesson-b4.draft.ts`, `7d0b40ba…`, 5,941 bytes); the B5 bootstrap draft (`review-copies/academy-content-publisher-bootstrap.draft.sh`, `1a2f3c6c…`, 1,026 bytes). Not run, not created.
+
+**Checks made by Arena 1.**
+1. **Default privileges: CONFIRMED in four places.** `academy_app` is granted `SELECT, INSERT, UPDATE, DELETE` on tables created by `academy_migrator` in:
+   - `tests/support/disposable-schema.ts:29` (test harness);
+   - `tooling/local/scripts/mac-gate-1-seed.sh:58` (the Founder's Mac seed script, which was run against `academy_test` on 2026-12-05);
+   - `tooling/local/init/01-roles.sh:20–26` (lines 20–26 are the local init; full text not shown);
+   - `tooling/local/scripts/reset-test-db.sh:34–36` (the `academy_test` bootstrap; only the header lines are shown).
+   So the §193 finding is real in the tooling that builds `academy_test`, not only in the harness. **Effect:** any future table created by the migration role gives `academy_app` writes unless a later statement revokes them. Existing tables are covered: `content_lesson_version` by 0016:61–63, `scenario_catalogue` by 0023's own revoke. The risk is for future tables, and for any table whose migration does not revoke.
+2. **Migration-count assertion (22): conflicts with the hold.** The assertion reads the **committed** migrations at `HEAD` (`git ls-tree … HEAD`). 0022 is uncommitted, so the harness can pass only after 0022 is committed. Committing 0022 before approval is held (§191–193). The harness and the 0022 commit must be sequenced with approval.
+3. **Scenario join (0023 lines 118–130): REPRODUCED**: 13 lines, 639 bytes, SHA-256 prefix `9677c1ea`. The regexes and the `WHERE` clause (`published IS TRUE`, `programme`, `seed_decision = 'seed'`) match the text.
+4. **Scenario join: comment mismatch.** The 0023 comment (lines 88–92 area) says the `content_publish_path_allowed()` predicate is the shared policy for this function. The join and `WHERE` do not call that predicate. The function relies on the lesson-shaped regexes to return a `position`; a seed row with a non-lesson path returns NULL position and is skipped by the TypeScript layer. The comment must be corrected, or the predicate added, before approval.
+5. **B4 draft: NOT VERIFIED.** The claimed diff changes two connection points (lines 46 and 54) and checks `ACADEMY_CONTENT_PUBLISHER_PASSWORD`. Not reproduced here. Two questions for Arena 2: (a) whether `publish-lesson.ts` runs any direct SQL against `content_lesson_version` (the publisher role has no SELECT on that table in the planned grants); (b) whether the command's password variable is listed in the environment documentation.
+6. **B5 bootstrap draft: NOT VERIFIED, and the guard is misleading.** The script refuses only when `POSTGRES_DB` is `academy_test`. PostgreSQL roles are **cluster-wide**: `CREATE ROLE` run while connected to any database in the cluster creates the role for the whole cluster, including `academy_test` on `quint-academy-postgres`. The refusal therefore does not keep the change away from the shared cluster. The Founder rule is no change to `quint-academy-postgres` or `academy_test` without explicit approval.
+7. **Syntax notes (claim, not run):** `\getenv` requires PostgreSQL 15 or later (baseline is 16.16); `:'publisher_password'` interpolation in a heredoc is valid psql. The `ON_ERROR_STOP` flag is set.
+
+**Approval scope.** The message reads "All approved", but it does not say which items. Three items change shared state and need separate, explicit approval:
+- creating `academy_content_publisher` in the shared cluster (B5);
+- switching `publish-lesson.ts` (B4), which is a code commit;
+- committing 0022 (needed for the 22-count assertion).
+A disposable run in a freshly created random database is not a shared change and can proceed once the drafts are approved for testing.
+
+**Decisions.**
+- Default-privilege finding: **confirmed**; §193 item 7 and the §192 INSERT note stand as open. Fix requires separate approval (see questions).
+- B4 and B5 drafts: **not verified; not approved for commit or execution**.
+- Role creation in any shared cluster: **not approved** pending the Founder's explicit scope.
+- 0022 commit: **held**.
+- Scenario join: **reproduced**; comment correction required.
+- Read-service diff (§189): still not accepted. Path function (0023:142–158): design accepted in principle; not approved.
+- Parity test change or commit: still held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.95.
+
+**Outstanding.**
+1. Arena 2: full text of `tooling/local/init/01-roles.sh` lines 18–30 and `tooling/local/scripts/reset-test-db.sh` lines 30–38, with `cat -A` and `sha256sum`.
+2. Arena 2: whether `publish-lesson.ts` runs direct SQL (`grep -n "query\|SELECT\|FROM" tooling/content-seed/publish-lesson.ts`), pasted.
+3. Arena 2: the B5 bootstrap redesigned as a cluster-scoped step, with the cluster named, and a disposable-cluster test description (no run).
+4. Arena 2: the 0023 comment correction (text, `diff -u`).
+5. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 commit or review; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries and role creation; the forced-row test run; B4 commit; B5 execution; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
