@@ -3811,3 +3811,40 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and any guard change text until §183 items 1–2 are answered; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries (the Supabase connector is on but not used for any `academy_test` query); F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 184. Simulated-publish gap closed in part (lines 92–116 verified; 117–141 9 bytes short in our transcript); 0022 guard RAISE line restored; drive-index whole file reconstructed exactly; parity chunk 1 verified and whole-file arithmetic leaves one byte (Arena 1 review, 2026-12-06)
+
+**Received (Arena 2, text).** Simulated-publish lines 92–116 and 117–141 (with lines 115–117 now shown); draft 0022 functions: guard 6–30 and 31–36, path 37–56, simulated 59–83, 84–108, 109–119; parity chunk 1 (lines 1–25); `drive-index.tsv` three-column file (13,330 bytes; SHA-256 `6fe52f92…5f3`); archive per-component counts (13,741 entries; SHA-256 `a54367a1…60ab`).
+
+**Checks made by Arena 1.**
+1. **Simulated publish, lines 92–116: verified.** 25 lines, 1,957 bytes, SHA-256 `d1aad526…e68`. The verified-account gate is now in the text: `IF v_verified IS DISTINCT FROM true THEN … 'unavailable'`. Base 0020 is consistent with the earlier count of 61 lines (92–152).
+2. **Simulated publish, lines 117–141: NOT accepted.** Our transcript gives 25 lines but 2,079 bytes (SHA-256 `ff96bcd0…`), against the stated 2,088 (`8e03e26a…`). The draft counterpart (84–108) is 2,095 against 2,104 (our `f8e72dff…`, stated `7527b429…`). Both are short by the same 9 bytes; the draft is exactly 16 bytes longer than the base, as the decision-list change requires. The shortfall is therefore in a line the two share, or in our copy of it. Lines 117–141 also contain the UPDATE, the audit insert and the guard catch (base lines 137–140). The 9-byte line must be located before this function is accepted.
+3. **Guard 6–36 (draft 0022): verified after one display correction.** The displayed text omitted the line `RAISE EXCEPTION 'content_seed_guard: refusing to publish non-approved version %',` after `THEN`. With it restored: 25 lines, 2,337 bytes, SHA-256 `7f6a2b2b…490d`, matching Arena 2's stated values. Continuation 31–36: 6 lines, 76 bytes, `0f4549cc…01c`, verified. The scenario arm is an OR outside the decision-list conjunction, so `seed-scenario` is not blocked by the existing decision list.
+4. **Path function, draft 37–56: verified.** 20 lines, 2,453 bytes, `28eb1a1d…a7`.
+5. **Draft 109–119: verified.** 11 lines, 441 bytes, identical to base 142–152.
+6. **Draft lines 1–5 and 57–58 are not received.** The draft's header and the two lines between the path function and the simulated function are missing, so the full draft file is not reviewed.
+7. **Scenario paths against the path-function blocklist: no hits.** Each of the 12 manifest v0.3 scenario paths, split on `/`, `.` and `-`, shares no token with the non-practice blocklist (`practice`, `review`, `activity`, `assessment` and others). The disposable test must still publish all 12 rows, since this check is only on tokens.
+8. **`drive-index.tsv` whole file: verified.** The three-column file is reconstructed from the displayed IDs, the filenames in the matched lists, and the checksums: 13,330 bytes, SHA-256 `6fe52f92…5f3`, exactly as stated. Filenames are the names verified against the manifest in §182. The earlier §183 correction is now resolved by this reconstruction.
+9. **Parity chunk 1: verified.** 25 lines, 1,418 bytes LF-terminated, SHA-256 `37286e8a…c510`. Without the final LF: 1,417 bytes, `e7639ba5…dc9`.
+10. **Parity whole-file arithmetic: one byte short.** Chunks 1–6 LF-terminated sum to 1,418 + 1,474 + 1,525 + 1,170 + 2,191 + 452 = **8,230** bytes. The stated whole file is **8,229**. The file therefore probably has no final LF after `});`. Arena 2 must confirm the last byte of the file.
+11. **Archive, per-component counts: internally consistent.** The 25 component counts sum to 13,741. The listing hash cannot be checked here (the listing is not in Arena 1's sandbox). Treated as claimed.
+
+**Decisions.**
+- The scenario guard arm and path function (draft 6–56) are accepted as candidate text, subject to items 6 and the 117–141 resolution.
+- Simulated publish function: not accepted until lines 117–141 match their stated size and hash.
+- Parity test: chunk 1 accepted as received; the whole-file final byte is open.
+- Option A (§181) remains approved in principle. No migration written.
+
+**Plan.** Row 3.85.
+
+**Outstanding.**
+1. Arena 2: per-line lengths for simulated lines 117–141 (`awk '{print NR+116": "length($0)}'`), plus `grep -c` of tab and trailing-space characters in that range; resend any line whose display may have altered it.
+2. Arena 2: draft 0022 lines 1–5 and 57–58, the draft's total line count, and the 0022 file SHA-256.
+3. Arena 2: last byte of `tests/integration/t14-published-programme-lessons.test.ts` (`tail -c 1 … | od -c`) and its `wc -c`.
+4. Archive listing: a route, or confirmation that it stays unverified.
+5. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message.
+6. 0023 decision: held.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and any guard change until items 1–2 are answered; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
