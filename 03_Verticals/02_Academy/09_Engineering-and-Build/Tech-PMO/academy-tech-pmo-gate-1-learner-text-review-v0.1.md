@@ -2043,3 +2043,11 @@ Scratch replay of the three pairs reproduces `d10f9258999a4720a09d0e8a2dc418ba20
 9. PostgreSQL binaries: if `ACADEMY_DISPOSABLE_PG_BIN` is not available in this environment, stop and report. Any installation needs its own approval; do not install.
 
 **Held.** Implementation until diff approval; Agriculture load; scenario read path and title change (T16); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 118. Disposable scenario load stopped: PostgreSQL bin directory unavailable; no changes made (Arena 2 report, 2026-12-05)
+
+**Reported.** `ACADEMY_DISPOSABLE_PG_BIN` is unavailable: no directory with executable `initdb` and `pg_ctl` in the Platform environment. No implementation, no tests, no database touched, no diff. The Agriculture load stays held.
+
+**Decision needed (Founder).** Installing PostgreSQL binaries is an installation and needs approval. Options: (A) approve installing PostgreSQL in the Platform sandbox, so the disposable guard can run the one-row test and the T16 disposable tests; (B) defer the disposable run to the Mac consolidation pass (Mac parked; Founder access needed); (C) keep the Agriculture load held and proceed with other B2C tasks until a binary is available. Arena 1 recommends (A): it unblocks the disposable tests for T16 and does not touch shared or `academy_test` databases.
+
+**Held.** Implementation of the scenario load; Agriculture load; scenario read path and title change (T16); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
