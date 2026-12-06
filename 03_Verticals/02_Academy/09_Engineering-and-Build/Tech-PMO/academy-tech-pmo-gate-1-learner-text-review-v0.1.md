@@ -1529,3 +1529,28 @@ Findings:
 **Technical recommendation (Arena 1, subject to Q2).** Option 1 from Arena 2: separate history per scenario. It preserves existing project and assessment evidence, and relates the old and new contexts as the L2 specification requires. Any schema change needs my approval before Arena 2 writes it.
 
 **Status.** T15 accepted on report with follow-ups 1–3 (4 accepted). T16 held. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 89. Founder decisions on T16: load all 12 approved FDE scenario packs; self-serve switch with separate history per scenario (Founder, ask_user, 2026-12-05)
+
+**Decision 1: content (option A).** Load all 12 approved FDE industry scenario packs for the first release. The packs are `02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-*-project-scenario-v0.1.md`. Their manifest rows in `academy-content-seed-manifest-v0.2.tsv` (rows 225–236) move from `draft / hold-draft` to a load decision. Basis: Founder approval in the FDE scenario review index, and D-030 (all approved packs in the first release). This supersedes the 117-row seed scope for these 12 files only. The seed scope becomes 117 plus 12 pending verification; the Mac consolidation must include them.
+
+**Conditions before any load or publish:**
+1. **Manifest version.** Create a new manifest, v0.3, with the 12 rows changed and an approval reference. Do not edit v0.2 in place. Arena 1 will supply the row content; Arena 2 checks the counts and MD5s against the vault.
+2. **Drive cross-check.** Arena 2 locates the 12 Drive files under the `12_Programmes` folder (`1yrFzCQqNNBR8ehv-9JmlEmsobGu8Et2m`), checks each MD5 against the vault, and reports Drive file IDs and folder ID. Arena 1 does not guess IDs. Do not create any Drive folder.
+3. **Learner-text rules.** The index says the linked documents keep their earlier draft metadata and review language. Each pack body goes through the same learner-text rules as the 117: remove approval labels, change logs, internal notes and status labels, and keep Founder mentions in teaching examples. Candidate bodies are checked at the reviewed commit. Each repair is shown in full for approval. No learner paragraph publishes with a dangling connector.
+4. **Load and publish.** Loading and extraction may run in a disposable database. Publishing to `academy_test` needs a separate Founder approval run, owner-only, refused while `review_flags > 0` or extraction is not clean. The Mac is parked (§70).
+5. **Format.** Keep the packs' existing format and the publish path. No new content model without approval.
+
+**Decision 2: change policy (option A).** A learner may switch FDE scenario at any time, self-serve, after seeing the consequences. Each scenario keeps its own history, so no work is lost. Rules:
+- Show the consequences before the switch is confirmed.
+- Preserve all existing progress and evidence. No silent deletion.
+- Relate the old and new scenario and version, per the L2 specification.
+- Switching does not change the defined programme order and is not a new assessment standard.
+- Access and entitlement are checked at each protected handoff (CMP-03).
+- Work handoff stays external or local. No Academy-hosted coding agent; no automatic code execution; practice is never a formal pass.
+
+**Schema.** The per-scenario history model probably needs schema change. Arena 2 must send the design (tables, keys, migration numbering, rollback and tests) for my approval before any migration. No migration without approval. Do not edit existing migrations.
+
+**Effect on T16.** T16 is no longer held on content or policy. Next: (a) manifest v0.3 and Drive cross-check of the 12 files; (b) learner-text review of the 12 bodies; (c) T16 design for approval (schema and endpoints); (d) implementation and tests on a disposable database after design approval.
+
+**Status.** R-5 open. No Mac. No publish to `academy_test` without a separate Founder run approval. 3D and frontend parked (§86).
