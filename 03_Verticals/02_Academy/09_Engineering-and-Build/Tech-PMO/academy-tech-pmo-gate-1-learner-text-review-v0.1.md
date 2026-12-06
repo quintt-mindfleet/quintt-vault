@@ -4529,3 +4529,63 @@ A disposable run in a freshly created random database is not a shared change and
 7. Clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. Untracked and modified files remain uncommitted, including the untracked 0023.
+
+## 201. Scanner chain on origin: REJECTED (`0954c9c` weakens the PASS gate; `dc9f869` exits 0 silently with no PASS/STOP line); corrections to §199–200 (reset artifact and 0023 comment reproduce to the byte); 0023 comment and SQL pairs approved as text for the working copy; local helper refusal proposal accepted with two confirmations; rows 146–206 answer rejected as the wrong source (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Branch containment for `dc9f869` and `04f4904` (both on `origin/arena/4250bc0b-quint-academy-platform`); `git show` and full diffs for `dc9f869` (wrapper) and `0954c9c` (scanner); the committed-0022 diff (repeated, same stated hash); `grep -n` and `cat -A` for the 0023 comment; the reset diff (same stated hash); a text-only refusal proposal for `issue-local-code.sh`; manifest lines 146–206 offered as the "rows".
+
+**Corrections to earlier Arena 1 records.**
+- **Reset artifact (§199, §200).** I wrote that the reset diff could not be reproduced and could not be applied. That was wrong about the artifact. The displayed text omits its two trailing context lines (line 39, blank, and line 40, the `# T06-C F1: …` comment, both from the reset script's verified text in §196). With those two lines the artifact reconstructs exactly: **689 bytes, SHA-256 `9213e4ba…`**, matching Arena 2's claim. The hunk header `@@ -32,9 +32,9 @@` is consistent with the full text. The display was incomplete; the artifact is not defective on this point.
+- **0023 comment (§200).** I wrote that the seven displayed lines were 485 bytes against a claimed 483. The seven-line block is 485 bytes. The claimed 483 is an arithmetic error on Arena 2's side. The five **comment** lines (71–75) reproduce exactly: **389 bytes, SHA-256 `abd12561…`**. That is the before-text for the comment pair below.
+
+**Checks made by Arena 1.**
+1. **Scanner chain: REJECTED; held; not run.** All five commits (`04f4904`, `0954c9c`, `102268b`, `a9ccea1`, `dc9f869`) are on origin. The earlier note that the wrapper was "not run" does not mean it was not pushed.
+   - **`0954c9c` weakens a gate.** The PASS condition previously required total revision events = 192, exactly two events for each planned row, zero for each unchanged row, and a STOP on any mismatch. The commit removes all of these from PASS and makes them informational. The stated reason ("Keep revision event counts informational") is that the database holds older test publish events (four rows, 2026-12-04, §199 facts). That is a reason to measure the baseline, not to drop the invariant. **Not accepted.** A PASS that ignores event counts can hide unexpected audit events.
+   - **`dc9f869` is the silent fallback.** Its new logic prints a STOP only when the exit code is 1 with no PASS or STOP line, or when it is above 1. A process that exits 0 with no PASS or STOP line passes silently. That is the defect the commit title describes. **Not accepted.**
+   - `04f4904`, `102268b` and `a9ccea1`: titles only. Their diffs are required before any judgement.
+   - **Required corrective text (not yet written):** (a) exit 0 only when the process exits 0, exactly one `PASS` line is present, no `STOP` line is present, and the PASS line carries `exit_code=0`; (b) every other case prints `STOP` and exits nonzero; (c) the event gate is restored as it stood in `04f4904` (192 total; two per planned row; zero per unchanged row). Any change to the expected event counts needs a measured baseline from a read-only check, and that check needs the Founder's go.
+2. **0023 comment pair: APPROVED as text.** Before (lines 71–75; 389 bytes; `abd12561…`): the five lines exactly as in item 3 of the Arena 2 reply. After (six lines, replacing line 75 only; the first four lines are unchanged):
+   ```
+   -- the function returns only published seed rows for p_programme with
+   -- review_flags = 0, extraction_status = 'clean', non-null learner_body and an admitted path.
+   ```
+   The original fifth line is `-- the function filters seed rows only and callers retain flags/extraction gates.`, which becomes false once the SQL below is in place.
+3. **0023 SQL pair: APPROVED as text** (§199 item 6, restated). Insert two lines in `published_programme_lessons` after the `AND v.seed_decision = 'seed'` predicate, with five leading spaces:
+   ```
+        AND v.review_flags = 0
+        AND v.extraction_status = 'clean'
+   ```
+   **Order:** comment pair first, then SQL pair, each applied by content anchor, not by line number. Expected result: **277 lines** (274 + 1 + 2). Arena 2 reports `wc -l`, the whole-file SHA-256, and `cat -A` of the changed ranges.
+   **Permission:** these two edits may be written to the **untracked working copy** only. No commit, no push, no disposable run.
+4. **Local helper refusal proposal: ACCEPTED as proposal; not implemented.** The logic is right: explicit environment values only, no `.env` fallback, validated host and port, a fixed refusal before `psql` is invoked. Two confirmations are required before implementation: (a) the port: the proposal says 5433, and Arena 1 has not seen the local Postgres port configuration in this record; (b) the variable names: `ACADEMY_SIMULATED_VERIFICATION` and `ACADEMY_TEST_PGDATABASE` are new names. The guard used by `/v1/auth/simulate-verify` must be cited, and both guards must agree. Refusal tests in text are also required (not run).
+5. **Committed 0022 versus draft: NOT REPRODUCED; repeated.** The same display and hash `41214c9f…` are repeated for the third time. Repetition is not evidence. The full `diff -u` file is required (outstanding).
+6. **Reset diff: ACCEPTED as text** (reproduced to the byte, item 1 above). Not run; not committed. This closes the reset item for the reset file only; the default-privilege removal still needs the parity check, which has not run. The seed script and the disposable-schema helper diffs remain outstanding.
+7. **Rows 146–206: REJECTED as wrong source.** Arena 2 read the rows as physical lines of manifest v0.2. Rows 146–206 are rows of the working-tree inventory (the Arena 2 listing sent in chunks 126–150, 151–175, 176–200 and 201–206; digests recorded in §198 item 14). The manifest lines reported are manifest facts, and they are not evidence about the working tree. Arena 2 must not reinterpret the request. The inventory rows are restated to it in the relay.
+
+**Decisions.**
+- Scanner chain: **rejected**; held; corrective text required (item 1). Diffs of `04f4904`, `102268b`, `a9ccea1` required.
+- Event-count baseline: **requires a Founder go** for a read-only check (see question below).
+- 0023 comment pair and SQL pair: **approved as text**; working-copy write permitted; no commit.
+- Reset diff: **accepted as text**; not run; not committed. Init diff: **accepted as text** (§197). Seed and harness diffs: outstanding.
+- Local helper refusal: **accepted as proposal**; two confirmations (item 4).
+- Committed 0022 full diff: **required**.
+- Rows 146–206 per-file reasons: **outstanding**, in chunks (relay).
+- Test plan: **not accepted**; disposable run **not approved**.
+- Option A (§181): approved in principle with conditions; no migration written; 0024 deferred.
+- Shared-cluster role creation, `academy_test` queries or changes, publish-command commit, 0022 commit (already pushed: incident, §199), 0023 commit, read-service/API commits, fail-closed commit, parity-test change, 96-row TSV, Mac check, scanner chain, commits of untracked files: **held**.
+
+**Founder question (gate decision, not a business question).** The event-count gate cannot be restored or changed without knowing what the database currently holds. Approve, or decline, a read-only check of revision events per planned and unchanged row against `academy_test`, run once by the Founder from the script text Arena 1 approves. Arena 1 will not query `academy_test` without that go.
+
+**Plan.** Row 3.102.
+
+**Outstanding (Arena 2, text only).**
+1. Diffs of `04f4904`, `102268b` and `a9ccea1` (`git show`, full).
+2. Corrective scanner text per item 1, as text, not committed.
+3. Working-copy 0023 edits per items 2–3, with `wc -l`, SHA-256 and `cat -A` of the changed ranges.
+4. Local helper: the local Postgres port and the existing simulate-verify guard variables; refusal tests in text.
+5. Full committed-0022 `diff -u` file.
+6. Per-file reasons for working-tree rows 146–206 in chunks (relay).
+7. Seed and harness default-privilege diffs, one file per message.
+8. Clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Freeze.** No commit or push of any file in this section. No Platform edits beyond the approved 0023 working-copy edits. `reports/`, `provenance/`, `review-copies/`, `tests/`, `google_drive/` and the untracked 0023 remain uncommitted.
