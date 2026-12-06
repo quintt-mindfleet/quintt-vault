@@ -2272,3 +2272,13 @@ Nothing is written before approval.
 **8. Manufacturing stop rule — possible false positive.** The stop rule flagged "before any real operational use", an ordinary teaching sentence. The constraint is that the stop rule covers explicit internal-status phrases only and must not flag ordinary teaching sentences. Required: Arena 2 names the exact pattern that matched, and whether it is an explicit internal-status phrase. If not, the stop rule is corrected (reviewed), and the original Manufacturing sentence is kept. The Founder decides the wording (see the question below).
 
 **Held.** Read-path and 0023 code; fail-closed code; 11-pack batch; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 132. Manufacturing wording decided: keep the original sentence; stop rule corrected only if false positive (Founder, ask_user, 2026-12-05)
+
+**Decision.** Option A. The Manufacturing pack keeps the original sentence "...include a human safety review before any real operational use." No replacement wording is approved. The approved H1 and Agriculture candidate are unchanged.
+
+**Stop rule.** Arena 2 names the exact pattern that matched and shows whether it is an explicit internal-status phrase. If it is an ordinary teaching sentence, the stop rule is corrected (pattern narrowed, reviewed in text before use), and the sentence is not edited. The stop rule must not flag ordinary teaching sentences (§18, §31).
+
+**Consequence.** The Manufacturing candidate's wording change from the earlier 11-pack proposal is withdrawn. The Manufacturing candidate must keep the original caution line as an exact unchanged line in its before/after pairs (the pair set may not alter it).
+
+**Still held.** §131 items 1–8 (read path, 0023, fail-closed diff, 11-pack pair batch); 12-pack publish; R-5; Mac; `academy_test`.
