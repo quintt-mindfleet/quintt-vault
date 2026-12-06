@@ -1948,3 +1948,17 @@ Nothing is approved beyond the decision to approve with named changes. No change
 **Manifest route.** Next step is the manifest in text, before any file is written under `content-seed/`. It must contain the approved pairs from §109 (edits 1–9 and the F1 phrase), each with exact before text, exact after text and expected count, against source SHA-256 `ab423dbf…c0a56`, and must reproduce `d10f9258…f328` by deterministic apply. Arena 1 checks the pairs against the §109 diff before any write.
 
 **Held.** Manifest write; repair script run; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 112. Title output evidence received; manifest incomplete (front-matter pair missing); title decision routed to Founder (Arena 1 review, 2026-12-05)
+
+**Title evidence (Arena 2, from code).** The published-lesson route takes the basename of `relativePath`, strips the lesson prefix only when it matches `ag-mNN-lNN-` or `fde-mNN-uNN-lNN-`, strips `-vN.N.md`, and replaces hyphens with spaces. Results: Agriculture path → `fde agriculture and food project scenario` (lower case; the approved H1 is "FDE Agriculture and Food Scenario — Request Review Companion" in §109); existing course path `ag-m01-l01-beyond-the-model-v1.0.md` → `beyond the model`. The 117 content rows store no title; published rows get the filename-derived title. No database was queried; no row is confirmed published.
+
+**Decision needed (Founder).** Learner-facing title for scenario packs. Routed to the Founder by ask_user with a recommendation (§112 decision record below). No change to code or loader before the answer.
+
+**Manifest — incomplete.** The ten pairs in Arena 2's text do not include the removal of the front matter block (source lines 1–23 and the blank line after it, as shown in the §109 diff). A candidate built from the ten pairs would keep the front matter, so the manifest cannot reproduce `d10f9258…f328`. Also to be checked against bytes, not the rendered text: edit 5 (blank lines between bullets) and edit 9 (blank lines between changelog table rows). The §109 diff shows neither, so the before text may not match the source.
+
+**Action (read-only, no writes).** Arena 2 runs an exact-match count of each before text (including the front-matter block) against the unmodified source, and reports counts and any mismatch. Then a corrected manifest in text, with the front-matter pair included. No file under `content-seed/`, no script run, no load.
+
+**Decision record.** Founder answer (see ask_user reply) recorded here once given.
+
+**Held.** Manifest write; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
