@@ -1900,3 +1900,15 @@ Until then, no manifest, no repair script run and no load.
 **Decision requested.** Founder options: (A) approve the candidate as shown; (B) approve with named changes; (C) hold Agriculture and return to Arena 2 for a fresh candidate built from an agreed, numbered repair list. Arena 1 recommends (B), with the F1 handoff and section 6 wording decided explicitly.
 
 **Held.** Manifest; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 108. Founder selects option B for Agriculture candidate; named changes pending (Founder, ask_user, 2026-12-05)
+
+**Decision.** The Founder selected option B (approve with named changes) for the `FDE-SC-AGR-01` candidate in the diff at `academy-agriculture-candidate-diff-for-founder-v0.1.md` (commit `07bcfd6`).
+
+**Open.** Option B requires the Founder to name the changes. Two items are open and have not been decided:
+1. F1 working handoff: whether "repository" is dropped to match the external or local wording.
+2. Section 6: whether the reference to the Technology scenario stays.
+
+Nothing is approved beyond the decision to approve with named changes. No change is inferred from the option. Arena 1 will ask the Founder for each item before any rebuild.
+
+**Held.** Candidate rebuild; manifest; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
