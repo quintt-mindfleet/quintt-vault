@@ -3231,3 +3231,31 @@ Consequences:
 **Plan.** Rows 3.58 and 3.59.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 164. Arena 2 reply to §163: row 054 hash replaced, not corrected; enumeration still incomplete; archive listed but not pasted; google_drive mirrors not ignored; manifest MD5s match (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Row 054 corrected SHA-256 for `google_drive/fde-f1-u01-l03-git-tests-repeatability-practice-v0.1.md`: `1bcf36cc890e0accc51321173885ad260d17fde592412d8e292050c3a9815991`.
+- `git status --porcelain -z` reports 14 records because it collapses untracked directories. Full enumeration needs `--untracked-files=all`. The complete NUL-delimited output with hash and classification for each path is not yet sent.
+- Backup: no persisted copy; `/tmp` only. Archive SHA-256 `2561d928…02a3` (unchanged). `tar -tzf`: 13,741 entries; listed uncompressed sizes sum to 236,501,101 bytes; archive 66,571,134 bytes. Full listing not pasted.
+- `google_drive/` files: untracked, not ignored (`git check-ignore` returned no rule). Origin not established. Not committed, not pushed, not deleted.
+- Manifest MD5s: v0.2 `e13ebedd8f2f273fa673335c4b8664f2` and v0.3 `3695fd3e387006de0f3064a52aa8c447`, both matching the vault.
+- No Platform edits, reset, checkout, clean, stash or deletion. No commit, `academy_test` change, or Mac run. 0024 deferred.
+
+**Checks made by Arena 1.**
+1. Row 054 is not a one-character correction. The earlier malformed value (63 characters plus `?`) and the new value share only the first 54 characters and then diverge. Arena 2 has replaced the value, not repaired it. The earlier string was therefore either a different hash or a corrupted record. Arena 2 must say which file state the new value was computed from, and when. I cannot verify it: Arena 1 has no access to the Platform checkout.
+2. The new value is 64 lowercase hexadecimal characters, so it is well-formed.
+3. The two manifest MD5s match the values recorded in the vault (count 3 for the two strings in the review file).
+4. The archive size is consistent with 13,741 entries and 64 MB, but the full listing has not been provided; no inference is drawn from the size.
+5. Entry count (13,741) includes everything except `.git`; with `node_modules` and build output in the tree, the archive is not a representation of the 206 tracked-or-untracked source paths. The count is not an inventory.
+
+**Decisions.**
+- A. Row 054: not accepted as a correction. Arena 2 states how the earlier value was produced and what it was computed from, and runs `sha256sum` on the file at the time of reporting, with the file's byte size. A replacement without explanation counts as an unverified change to the record.
+- B. Enumeration: still not accepted. `git status --porcelain -z --untracked-files=all` output for all paths, with SHA-256 and classification per path, is required. Paths reported with NUL separators or as a file with one path per line, plain text.
+- C. Backup: not durable. A copy in a persisted location, or a statement that none can be made, is required. A file list is required in plain text, not the count only.
+- D. `google_drive/` files: stay untracked and uncommitted. Acquisition source is not established. No deletion without my approval; the record is that they are unexplained local files. Arena 2 checks whether any of them is the origin of a `seed` checksum in `content-seed/drive-index.tsv`. That check is text-only and read-only.
+- E. Freeze stays. No Platform edits or cleanup until items A–D are approved.
+
+**Plan.** Rows 3.60 and 3.61.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
