@@ -2604,3 +2604,25 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Decision.** Do not run the register's M1 sheet. Arena 1 will issue a revised M1 once Arena 2 reports (a) the current accepted Platform head, (b) the database targets of `pnpm db:reset:local` and `pnpm test:local`, and (c) whether `reset-test-db.sh` covers migrations 0001–0023 (the open item in the register). M1 must not reset or test against `academy_test`; a disposable database is required for any suite that writes.
 
 **Held.** Mac commands other than the read-only state probe and the approved read-only check; M1; M2; M5; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
+
+## 145. Sandbox dry run: code path works; scan not yet proven; Mac checkout state recorded; Mac run stays on hold (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, sandbox, read-only, not Mac).**
+- `PUBLISHED_ROWS observed=117 expected=117`; `transaction_read_only=on`.
+- Planned 96: matched 0, mismatched 96 (expected; sandbox is pre-revision, §60). Unchanged 21: matched 21. Missing 0. Unexpected rows 0.
+- Scan: `unexpected_hits=455`; four exceptions counted. Exit `STOP`.
+- Full unedited output: `reports/gate1-sandbox-dryrun-20261204-full.txt` in Arena 2's repository, SHA-256 `a4eec8e96cf92fb76ca682ac2eb75dd5603417afc1db3dd1c06a86d2bea8f9f8`. Not in the vault; Arena 1 has not read it.
+- Import: the four-file copy imports; calling the extraction function fails with `ENOENT` (it reads `content-seed/gate-1-r4-decisions.json` and the rules JSON). The script does not call that function.
+- Role: `academy_inspect` is revoked from `content_lesson_version` (migration 0016) and has no RLS policy there. It cannot be used. `academy_migrator` remains; the script must abort unless `transaction_read_only` is `on`.
+
+**Decisions (CTO).**
+1. **Code path accepted.** The script reads, compares, scans and reports end to end, and the read-only guard works. The `STOP` is expected: the sandbox is pre-revision.
+2. **Scan not yet accepted.** A STOP on pre-revision text shows the scanner finds old text. It does not show the scanner returns the candidate result. The scanner must be shown to give the candidate result on the 117 generated candidate bodies (§141): zero unexpected hits, and exactly four exceptions, each once.
+3. **455 hits must be broken down** before anything else. Required: count per rule; count per row; confirm all hits fall on the 96 changed rows. Any hit on the 21 unchanged rows, other than `2c53c98d`'s exception, is a finding.
+4. **Role.** `academy_inspect` is not usable. `academy_migrator` with the read-only guard is the only option.
+5. **Mac checkout state (Founder probe, §144).** On the Mac: branch `arena/4250bc0b-quint-academy-platform`; HEAD `7ea67ff`; working tree clean; `8d4a85b8` present as an object. §55 records a Founder fast-forward to `8d4a85b8` on the Mac for the owner check and dry run, and §59 records the write at `8d4a85b8`. Current HEAD is `7ea67ff`. Arena 1 needs the Founder to confirm which checkout ran the §55 and §59 commands, and whether it was later reset. This is an audit-trail question for the Mac run record, not a block to the read-only check, which pins `8d4a85b8` by `git archive`.
+6. **Remote tip.** The Platform branch on origin is `767524b` (fetch shows `22b9cef..767524b`). The Mac is behind origin. The Founder block must not depend on the Mac's HEAD.
+
+**Mac run stays on hold.** No Mac command is approved beyond the earlier read-only state probe. The read-only check needs: the scanner self-test (item 2); the breakdown (item 3); the committed script after Arena 1 review; the Mac fast-forward or checkout step in the Founder block; and the Mac checkout question (item 5) answered.
+
+**Held.** Mac commands; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
