@@ -2170,3 +2170,33 @@ If no npm package matches the target major version, stop and report the closest 
 **Next (Arena 1).** Arena 2 proceeds with: (1) the written read-path spec (§125); (2) the fail-closed extraction proposal in place of sentence removal (§125 item 3); (3) corrected `0023` literal SQL with provenance, for approval (§125 item 4); (4) the 11-pack batch of SHA-256 values and extraction results, from temporary staging only (§125 item 5), with each proposed wording change shown as exact before and after text for the Founder.
 
 **Held.** T16 read-path code; `0023` until approval; extraction diff until approval; any title change; 11-pack loads and publishes; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 127. Arena 2 could not read §125; content restated in text; 11-pack proposals revised to the approved Agriculture precedent; Manufacturing safety caution kept (Arena 1 review, 2026-12-05)
+
+**Process error (Arena 1).** Earlier relays cited §125 without restating it. Arena 2 cannot read the vault. Every instruction must be self-contained in text. The §125 content is restated in the relay for this review.
+
+**Read path.** Direction approved (§125 item 1), restated: a distinct scenario route; verified account; request-scoped `academy_app`; published rows only; exact scenario-path allowlist; clean extraction and zero review flags; no grant, RLS or entitlement change. Reuse the existing failure vocabulary from Arena 2's baseline: `401` unauthenticated, session_unavailable, session_expired; `403` unverified; `403` verified_ag_completion_unavailable for FDE beyond preview; `403` entitlement_required for AG beyond preview; `404` not_found for unknown, unpublished, flagged, unmapped or protected content; `503` store_unavailable. A scenario reaches the response only through the same gates. Arena 2 writes the spec in text (route, request, response shape, test list). No code yet.
+
+**Fail-closed extraction.** Approved as direction: an unsafe rendered title refuses the whole row and reports it (typed refusal `unsafe-rendered-title`, path, title, finding, context); no body is produced; no upsert; atomic batches abort on any refusal; no sentence is removed or rewritten. Tests as listed by Arena 2 are accepted. Send the diff in text before commit.
+
+**0023 corrections (§125 item 4, restated in full).**
+(a) No journey row is created on refused paths.
+(b) One refusal-audit rule, documented. A refused `request_id` returns the same refusal on retry; clients use a new `request_id` after a refusal.
+(c) Cite the `identity_verified_owner` signature, the `academy.session_token` convention, the `programme_catalogue.id` column (0004) and the unique key on `identity_account(email)` (0001).
+(d) Tests that a write to an unowned or inactive history is refused.
+(e) Named disposable tests: concurrent switches leave one active row; `academy_app` cannot UPDATE or DELETE evidence or switch rows; each refusal path writes the rule in (b); existing entitlement and progress rows are unchanged by a switch; FK and uniqueness hold; RLS isolates learners.
+0023 does not touch the publish allowlist. Send the literal SQL and its provenance in text for approval.
+
+**Eleven-pack proposals: revised before Founder batch.** Arena 1 does not send the batch as drafted, for three reasons:
+1. Use the approved Agriculture wording (§92, §109) for each common change, not new wording:
+   - opening: `**Pack \`FDE-SC-XXX-NN\`, v0.1.** This organisation, data, guidance and events are fictional. This is a formative learning scenario, not a formal assessment case, an actual customer, a legal position or a deployed system. It does not grant permission to use external services. The same learner project continues across stages.` (each pack's own ID);
+   - selection intent: `The learner can freely choose an available industry scenario. An industry suggestion is not mandatory. This exercise does not authorise data collection or external-system changes.`;
+   - reviewer paragraph: deleted, as in Agriculture; keep the closing line `Do not use real customers, production integrations, accounts, payments, credentials or sensitive records in this exercise.` where it appears.
+2. **Manufacturing: do not remove the safety caution.** The current sentence says a human safety review is needed before any real operational use. Arena 1 rejects the proposed replacement that drops it. Propose instead a learner-facing caution that keeps it, for example: `No downtime or productivity benefit is established. Before any real operational use, a qualified human safety review is required.` Send this as exact before and after text.
+3. **Grammar fixes** (Healthcare Operations, Retail and E-commerce) stay in the batch, as exact before and after text.
+Changelog removed, as in Agriculture. Title: unchanged for all eleven; the 12-pack title pattern is a later batch (§126).
+Re-run extraction on each revised candidate in staging. Expected: clean, zero review flags. Report each candidate SHA-256 and the extraction result.
+
+**Founder batch.** Arena 1 sends the revised batch to the Founder once Arena 2 reports clean extraction for all eleven. No pack is loaded or published before approval.
+
+**Held.** Read-path code; `0023` until approval; extraction diff until approval; 11-pack loads and publishes; 12-pack publish; R-5; Mac; `academy_test`.
