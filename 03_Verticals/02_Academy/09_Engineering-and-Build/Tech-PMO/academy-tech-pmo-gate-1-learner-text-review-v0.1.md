@@ -1411,3 +1411,21 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 4. The root suite is not run in this step.
 
 **Status.** Routing diff approved for commit with condition (a). T13 run approved only after the guard tests pass and the report is sent. T13 open until the unpublished-row denial passes. R-5 open. No publish to `academy_test`. No Mac.
+
+## 82. T13 closed on disposable-database evidence; T15 dispatched; root suite deferred to Mac (Arena 1 decision, 2026-12-05)
+
+**Evidence (reported; remote verified by Arena 2 `ls-remote`).** Commit `2612519` fast-forward from `227430d`; remote `26125196a44b86853b93d717b0cee76a8d8eda8c`. Guard tests 5/5 (missing binary directory refused; exact active target accepted; same-fields object refused; finished-run target refused; registry empty after failure). T13 suite 6/6 on a fresh disposable database built from committed migrations `0001`–`0021`, including the unpublished-row denial via real app RLS. Database names identical before and after; `academy_test` unchanged by name; no connection to `academy_test` or TCP 5433.
+
+**T13 closed.** The plan requires "authorised publish/read; object access independently checked; no unapproved source ingestion". Met on disposable evidence: publish and read through the authorised path, RLS denial of unpublished and flagged or protected rows, read-only app role, no audit-table access. Earlier read-only check of 117 published objects (sandbox, §Arena 2 report) stands as partial evidence.
+
+**Caveats carried forward.**
+1. Disposable evidence, not Mac evidence. Re-run the T13 suite on the Mac at consolidation (parked, §70).
+2. The no-argument `openPublishPool()` still targets `academy_test` (pre-existing). Review every caller at Mac consolidation.
+3. Root suite not run. Deferred to Mac consolidation, because the verification-route and local code helper tests need the protected guard.
+4. R-5 open (paid entitlement issuance and revocation; T23).
+
+**T14 status.** Accepted on report (§72). Conditions 1 (R-5, open), 3 (remote check at consolidation) and 4 (root suite, deferred) remain.
+
+**T15 dispatched (next in B2C order).** Plan row T15: lessons, prepared-audio interface, progress and recovery; S05/S06 sequence and same-account resume; authorised file access and written fallback; actual approved English audio and QC required for learner release. Dispatch sent to Arena 2 in the relay text for this step. Progress is not verified completion and must not gate access (§71).
+
+**Status.** T13 closed (disposable evidence; caveats above). T14 accepted on report. T15 open. R-5 open. Root suite deferred. No Mac. No publish to `academy_test`.
