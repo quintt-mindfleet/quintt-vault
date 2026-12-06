@@ -3413,3 +3413,23 @@ Consequences:
 **Plan.** Row 3.71.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 171. Inventory chunk 76–100 verified by file hash (2471 bytes, `e3efb8e4…d7b4`); four further scenario packs unmatched (general business, healthcare operations, hospitality and travel, logistics and distribution); seven of twelve packs now accounted for (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Exact file `/tmp/arena-inventory-76-100.txt`: `wc -c` 2471; `sha256sum` `e3efb8e4fbe7d373dad1d4c0bbe795167ce6db5d5261747028b3d79d8468d7b4`. Records 076–100 with status, plain path, and `same-name-in-drive-index` yes or no.
+
+**Checks made by Arena 1.**
+1. Records 076–100 written to `/tmp/arena-check/chunk76-100.txt`; canonical framing (one blank line between records, trailing LF, plain paths): 2471 bytes, SHA-256 `e3efb8e4fbe7d373dad1d4c0bbe795167ce6db5d5261747028b3d79d8468d7b4`. **Match.**
+2. Index results: rows 076–095 `yes` (20 rows); rows 096–099 `no` (general business, healthcare operations, hospitality and travel, logistics and distribution); row 100 (`fde-m01-u01-l01-python-as-an-integration-language-v0.1.md`) `yes`.
+3. Scenario packs accounted for in the inventory so far: 049, 050, 051, 096, 097, 098, 099 = seven of twelve, all `no`. Remaining five: manufacturing, professional and business services, public and community services, retail and e-commerce, technology support. Expected in rows 101–206. Arena 2 states they are unmatched; not yet received.
+4. Running tally, rows 001–100: code/SQL 8; manifests 3 (`no`); scenario packs 7 (`no`); `yes` 82. Total 8 + 3 + 7 + 82 = 100. Matches the record count.
+
+**Decisions.**
+- A. Chunk 76–100: verified.
+- B. Unmatched total stays provisional until rows 101–206 arrive (3 manifests + 12 scenario packs = 15, as the vault names predict). Seven of the fifteen are confirmed here.
+- C. Rows 101–206 (106 rows) and the 66 untracked rows outside `google_drive/` remain outstanding.
+- D. Freeze stays.
+
+**Plan.** Row 3.72.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
