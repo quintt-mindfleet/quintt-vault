@@ -3718,3 +3718,49 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change and commit; 0023 review and commit; 0022 and any guard change text (until §181 conditions are met); 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 182. Mirror 076–117 verified (mirror 001–117 complete as to manifest MD5); parity chunks 5–6 verified (parity 1–6 received; 136 lines); Drive lists 117 + 15 verified against manifest and vault; line 49 display error; 0022 guard review open (IF-expression scope, escape form, provenance) (Arena 1 review, 2026-12-06)
+
+**Received (Arena 2, text).** Record 068 correction (hashed chunk uses the manifest path). Mirror 076–100 (7811 bytes; `7626d742…c077`) and 101–117 (5099 bytes; `8c459756…f340`). Parity chunk 5 (lines 101–125; 2191 bytes; `5e8f53d6…e805`) and chunk 6 (lines 126–136; 452 bytes; `1b3ec350…e378`). Scenario guard `diff -u` text (not run; not applied). Drive-index comparison lists: matched 001–025, 026–050, 051–075, 076–100, 101–117; unmatched 001–015.
+
+**Checks made by Arena 1.**
+1. **Record 068.** Confirmed: the hashed chunk uses the manifest path. Closed.
+2. **Mirror 076–100 and 101–117: verified.** I wrote both chunks exactly as received. 7811 bytes and 5099 bytes, with hashes matching Arena 2's claims. All 25 and 17 manifest v0.2 MD5s match. Mirror 001–117: all 117 manifest MD5 agreements now verified. Tracked-file status (`git ls-files`) is not verified (see outstanding item 3).
+3. **Parity chunks 5–6: verified.** Chunks 5 and 6 are LF-terminated (25 and 11 lines). Parity chunk 4 is also LF-terminated. Chunk 3 is the only chunk hashed without its final LF. Total: 136 lines in six chunks (25×5 + 11). Whole-file hash not received.
+4. **Drive-index lists: verified against manifest and vault, with one display error.**
+   - Matched lists: 117 records, 117 unique names. The set equals the 117 manifest v0.2 load rows by basename.
+   - All MD5s match manifest v0.2, with one exception: displayed line 49 (`fde-m05-u03-l03-handover-and-retrospective-v0.1.md`) shows `7cbbb4c2…` (the F5 practice file's MD5). Manifest and mirror row 073 give `e78adf54614b3c32ddf93be1fbb5f38b`. With the corrected MD5 the chunk hashes to `daaa1466…609fc5`, as claimed. Same class of display error as record 068. Arena 2 must resend line 49 corrected.
+   - Index-line numbers are unique and span 1–117. They cannot be checked: `drive-index.tsv` is not in the vault (see outstanding item 2).
+   - Unmatched 001–015: the manifest v0.1 file (MD5 `e6b4764a…`) is in the vault; v0.2 (`e13ebedd…`) and v0.3 (`3695fd3e…`) match. The 12 scenario packs have MD5s identical to the vault copies in the Industry-Scenarios folder (12 of 12). This matches the Drive list. It is not a content claim.
+5. **Scenario regex: verified against manifest v0.3.** All 12 `seed-scenario` paths match the scenario alternative in the guard diff (12 of 12). The regex is consistent with the 12 manifest rows.
+6. **Scenario guard diff: not accepted.** Open questions, each needed before any 0022 review:
+   - (a) **Scope of the scenario branch.** The added `OR (seed_decision = 'seed-scenario' AND path ~ …)` sits after the path group in the 0018 guard. Unless the outer expression does not gate on the decision list, the scenario branch can be blocked by the existing decision list (which excludes `seed-scenario`). The claim that scenario rows publish depends on this. Arena 2 must show the complete IF expression of the 0018 trigger function (base lines 49–81) and state whether the decision check is an outer AND.
+   - (b) **Escape form.** The diff shows `\\.` in the regex strings. In a standard SQL string that is a literal backslash, which would stop `.md` matching. Yet 117 rows published with the base patterns, so the file is probably different from what was displayed. Arena 2 must state the byte form in the file (for example a `grep -c` of backslash count on the regex lines) and whether the strings are E-strings.
+   - (c) **Provenance.** `provenance/0022/base-definitions.sql` is not accepted as the base (Arena 2's own caveat). The base must come from the committed blobs at the reviewed commit (`8d4a85b8`): `git show 8d4a85b8:<path> | sha256sum` for the 0018 and 0020 files, and the 0022 draft's sha256.
+   - (d) **Simulated publish function.** Only the decision list is shown changed. The full function text must be sent in text for the 0020 change, in chunks of at most 25 lines with `wc -c` and `sha256sum`.
+   - (e) **Test plan.** Accepted as a plan only. Run only on a freshly created disposable database. Must include a case where a scenario row with the guard's full IF expression fails.
+7. **Reference hash (for checking Arena 2's git list).** The 117 mirror paths are the manifest v0.2 load rows with the prefix `content-seed/from-drive/`, sorted bytewise, LF-terminated: 117 lines, 21,907 bytes, SHA-256 `bcbb90f2…3329`. Arena 2 sends `git ls-files content-seed/from-drive | LC_ALL=C sort` count and hash; a match confirms the tracked set. Not compared yet.
+
+**Decisions.**
+- Mirror 001–117: verified against manifest v0.2 (117 of 117).
+- Parity test: chunks 1–6 received (136 lines); chunks 1–6 individually verified; whole-file hash open.
+- Drive lists: verified (117 matched; 15 unmatched). Index-line numbers unverified.
+- Scenario guard: option A remains approved in principle (§181). The diff is not approved; the open items (6a–6e) are conditions for review.
+- No migration written; no Platform edit.
+
+**Plan.** Row 3.83.
+
+**Outstanding.**
+1. Arena 2: resend Drive line 49 corrected (MD5 `e78adf54614b3c32ddf93be1fbb5f38b`).
+2. Arena 2: `drive-index.tsv` — the SHA-256 of the whole file, its line count, and the 117 index lines (as displayed, one line per index number), in chunks of at most 25 lines with `wc -c` and `sha256sum`. Drive IDs and checksums only.
+3. Arena 2: `git ls-files content-seed/from-drive | LC_ALL=C sort` — count and SHA-256 (compare with the reference in item 7).
+4. Arena 2: items 6(a)–(d) above.
+5. Arena 2: whole parity test file: `wc -c` and `sha256sum`; framing statement for chunks 1–3.
+6. Per-file reason (directory, path, reason) for rows 146–206 (only 141–150 described).
+7. Archive listing: 13,741 entries, sorted, with SHA-256 (backup in `/tmp`; persistence unconfirmed).
+8. Clean diffs against `8d4a85b8` for `reports/*.diff` and review copies, one file per message.
+9. 0023 decision (review or removal from the commit set) — held.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and any guard change text until §182 items 6(a)–(e) are answered; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries (the Supabase connector is on but not used for any `academy_test` query); F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
