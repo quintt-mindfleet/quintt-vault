@@ -2672,3 +2672,28 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Action.** §145 item 5 is closed. The §59 record stands. The read-only Gate 1 check (§142, pending the script review in §146) may add one read of the revision publish-event timestamps on the Mac, to confirm the write falls in that window. Arena 2 is asked to fold it into the single read-only statement (CTE), keeping the one-`SELECT` rule.
 
 **Held.** Mac commands other than the approved read-only check; the revised script commit; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
+
+## 148. Revised read-only scan reported pushed at `04f4904` (Platform); not verified; not approved; PASS criterion corrected (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Revised scan and wrapper pushed to `arena/4250bc0b-quint-academy-platform` at `04f490401e75b2a74fab80fb49a1c71faa686bac`, described as push for review, not approval. No Mac command; no database write; scan not executed on the Mac. Arena 1 cannot read the Platform repository. The MJS text was relayed in text. The wrapper text, file paths and file SHA-256 values were not relayed.
+
+**Reported by Arena 2 (not verified by Arena 1).**
+- Pinned and inlined `REVIEW_STOP_PATTERNS`: 34 and 34 entries; ordered JSON identical. `sentenceSpans` identical apart from TypeScript annotations and export.
+- Candidate bodies (117): 0 hits in both pinned and inline; JSON identical. Four exceptions each found once.
+- Sandbox bodies (117, read-only snapshot): 455 hits in both; JSON identical. Identical scanner output does not make the 455 a pass.
+- Zero-hit planned row in the sandbox scan: `52bccaea-f266-4013-b760-5ab00c5a3ed3`, path `…/FDE-Faculty-Qualification-Programme/Module-03/Lessons/fde-fqp-m03-l01-v0.1.md`. The other 95 planned rows have hits.
+- Membership: 96 of 96 planned IDs and 21 of 21 unchanged IDs map by path to the TSVs; path sets disjoint; candidate body MD5s match 96/96 and 21/21.
+- Column provenance cited: `0016_content_lesson_version.sql` lines 36–46; `0018_content_review_flags.sql` lines 30–31; `0019_learner_extraction.sql` lines 8–10; `0017_content_publish_event.sql` lines 45–53.
+- Password variable `ACADEMY_MIGRATOR_PASSWORD`, same key name in `tooling/local/.env`. Target hard-coded `127.0.0.1:5433`, `academy_test`, `academy_migrator`. `NODE_ENV` check removed.
+- Arena 2 claims three `client.query` calls: `BEGIN … READ ONLY`, one `SELECT` (with CTEs), `ROLLBACK`.
+
+**Arena 1 findings.**
+1. **Not approved.** Review is incomplete: the wrapper text, the commit's file list and the SHA-256 of both files are not yet visible to Arena 1. Required from Arena 2 in text: `git show --stat 04f4904`; the full wrapper text; the script path; SHA-256 of both files; confirmation that `pg` is a declared dependency at that commit.
+2. **PASS criterion conflicts with the recorded database state.** The script requires `revision_event_count = 2` for each of the 96 changed rows and a total of 192. §139 recorded 0 revision events and pre-change stored bodies. On the current state the script will STOP. A PASS would need the republish write, which is held.
+3. **Correction to §142.** §142 approved the read-only check on the basis that it closes Gate 1 on its PASS. That is withdrawn for the current state. A STOP is the expected result while the database is pre-change; it is evidence of state, not closure. The Founder must be told this before the run.
+4. **Unsourced constants.** The reason filter `'Gate 1 learner-text revision; approval ref: Founder approval 2026-12-05, review §33 option A; new body hash per row.%'` and the expected total 192 have no source cited. Arena 2 must cite the code path and the exact reason string written by the §58 publish, or drop the reason filter.
+5. **Event check is not a pass condition.** Until the write state is resolved, the revision-event timestamps and counts must be reported as facts, not included in PASS. PASS should depend on the body comparison and scan only.
+
+**Plan.** Row 3.31 records this report. No approval block is issued. Next: Arena 2 answers items 1 and 4 in text; Arena 1 reviews the wrapper and the revised event handling; the Founder is told the expected outcome before any run.
+
+**Held.** Mac commands; the Platform script commit as approved; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
