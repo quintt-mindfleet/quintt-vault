@@ -1734,3 +1734,24 @@ Four columns, three values. The earlier version had `v_action` in the values lis
 **Not approved.** Return the corrected 0022 file as a generated diff for approval. Condition 9 remains the test step after approval.
 
 **Held.** No 0022 file committed. `0717950` local. No load or publish of the 12 packs. Other 11 packs unapproved. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 99. 0022 corrected text reviewed: approved for disposable-database testing only, with conditions (Arena 1 decision, 2026-12-05)
+
+**Checked.** The audit insert is restored (`VALUES(v_id,v_action,v_actor,v_reason)`). The full diff covers `content_publish_simulated`. The trigger parentheses balance (A: `IF NOT (`; B: six-path group; C: scenario group). The scenario path branch uses the lesson denylist; both existing branches are unchanged. The FDE `[0-9]` vs `[0-9]+` difference is kept and reported. Approved as the text under test.
+
+**Conditions.**
+1. **Provenance.** The base side of the diff must be extracted from the migration files by a recorded command (file, line ranges, SHA-256 of each extract and of the proposed file). Arena 2 reports those hashes. An in-memory base is not enough.
+2. **Writing and committing.** The `0022` file may be written to the working tree and applied to a fresh guarded disposable database built from `0001` to `0022`. Commit only after every test below passes and the report is sent. Push only after I confirm the report.
+3. **Required tests (named, pass or fail).**
+   - Constraint accepts `seed-scenario`; the old check is absent in `pg_constraint`.
+   - Publish succeeds for each of the 12 scenario paths on a clean extraction fixture, and writes a `content_publish_event` row with action `publish`.
+   - Unpublish succeeds and writes an event row with action `unpublish`.
+   - Refusals: `review_flags > 0`; extraction not clean; non-owner (`owner-required`).
+   - Cross-decision refusals: a scenario path with `seed`; a lesson path with `seed-scenario`; a scenario path with `seed-practice`; a thirteenth scenario name.
+   - Hyphen-token denylist: a scenario-shaped path containing `-review-` is refused.
+   - Equivalence for `seed`, `seed-fqp-lesson` and `seed-practice` on the 117-path fixture: same results before and after.
+   - Extraction trigger still fires: a published update with extraction not clean is refused.
+4. **Database names** before and after, reported. Only the disposable database may be created, and it is dropped after the run. No `academy_test`. No `migrate.sh`. No Mac.
+5. **Report.** Each test by name with its result, the file SHA-256, the commit SHA if committed, `git show --stat`, and `git ls-remote` after any push.
+
+**Still held.** Loading and publishing of the 12 packs remain held. `0717950` stays local until the 0022 report is reviewed. The other 11 packs stay unapproved. R-5 open. No Mac. 3D and frontend parked (§86).
