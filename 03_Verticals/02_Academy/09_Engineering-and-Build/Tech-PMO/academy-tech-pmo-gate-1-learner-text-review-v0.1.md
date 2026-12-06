@@ -3998,3 +3998,45 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 189. Hashes reproduced (0020 line 155 `2df8b420…`; 0022 lines 1–5 `ebdcc76d…`); publish-command run unknown; `read-service.ts` diff NOT accepted: calls `published_lesson_path_allowed`, which is in no reviewed text; forced-row test absent; `readLessonMetadata` claim unverified (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** `sha256sum` results for 0020 line 155 and 0022 lines 1–5; a statement that the `publish-lesson` run cannot be verified from the commit history or Platform log; the diff of `tooling/content-seed/read-service.ts` against `8d4a85b8` (uncommitted; new title helper, read-path changes, a new listing function); per-file reasons 146–206 and archive still outstanding.
+
+**Checks made by Arena 1.**
+1. **0020 line 155: VERIFIED as displayed text.** `GRANT EXECUTE ON FUNCTION content_publish_simulated(text,text,text,text,uuid) TO academy_app;` with LF is 94 bytes, SHA-256 `2df8b420b777aa8ecb65c62f01f0fd52bcb2c896dbbe023bbb283cc16a2224eb`. Matches. The stated `1f484082…` (§188) is withdrawn.
+2. **0022 lines 1–5: VERIFIED as displayed text.** The five lines with LF (292 bytes) give SHA-256 `ebdcc76d5624424c11f48ca503e0e2b3e506314443ffbc83dd2bae13675a223f`. Matches. The stated `7c9f2a1e…` (§188) is withdrawn.
+3. **Publish-command run: unknown.** Arena 2 cannot establish from the repository whether `publish-lesson.ts` has ever run against a database. Treated as **not evidenced**. No database query was made.
+4. **`read-service.ts` (uncommitted): NOT ACCEPTED.** Reasons:
+   a. **Unreviewed database function.** `readPublishedLesson` now calls `public.published_lesson_path_allowed($1)` (one argument). A vault-wide search finds this name in no reviewed text. The reviewed path function is `content_publish_path_allowed(text,text)`, with two arguments (base 0020 lines 71–88; draft 0022 lines 37–56). The read path therefore depends on a definition nobody has reviewed: it may be in unreviewed 0023 part 2 or may not exist. Required: its full text, signature, owner, grants (`academy_app`) and where it is defined.
+   b. **Refusal moved, no forced-row test.** The TypeScript path check (`pathPolicyCheck`) and its import are removed; the path refusal now lives only in the database. The earlier review required a forced-row test: a row with `published = true` and a protected path must be refused by the read service. No such test is in this diff. Required: that test, in a freshly created disposable database.
+   c. **Two statements, not one.** The published gate and the body read are separate queries. This is not a transaction, so a change between them is possible. State whether a single statement or a transaction is intended.
+   d. **Interface change.** `PublishedLesson` no longer returns `relativePath` or `md5Checksum`; `LessonMetadata` no longer returns `relativePath`. Callers and tests must be shown to match. Required: a repository-wide `grep` for both names, output as text.
+   e. **`readLessonMetadata` "no production caller" claim: unverified.** The old comment said the publish CLI needs this function; the new comment says no caller was found. This needs `git grep -n readLessonMetadata` output across the working tree, pasted as text, not a summary.
+   f. **Title helper (accepted in principle, §?? earlier review, conditions i–iii).** The regex `^#(?!#)\s+(.+?)\s*$` uses `\s+` after `#`, which can match a newline. A line `#` followed by a blank line and then text would be read as a heading. Required: change `\s+` to `[ \t]+` and show the exact before/after pair as text, with the expected count.
+   g. **Listing function (`listPublishedProgrammeLessons`).** Checks the caller role, the pool role, `seed` only, `review_flags = 0`, `clean`, and duplicate positions, which is consistent with the earlier design. Not yet checked against the T14 spec on which lessons are preview (`order` rules: AG `[1,1]`, `[1,2]`; FDE `[1,1,1]`, `[1,1,2]`). Required: the spec line used.
+5. **Title source (F-2).** The helper takes text after the first ` — `. The source of the title is the front-matter `title` (F-2), not the heading. Needs a citation to the front-matter field, per the earlier condition.
+
+**Decisions.**
+- `read-service.ts` diff: **not accepted.** No commit or push of read-service or API work (held, §180–181 stands).
+- `published_lesson_path_allowed`: **not approved; no text reviewed.**
+- Publish-command run: **not evidenced.** Treated as not run for Gate 1 purposes.
+- Hashes in §188 (`1f484082…`, `7c9f2a1e…`): withdrawn.
+- Draft 0022 (whole): **not approved.** Option A/B/C decision on the `academy_app` publish grant is still open (§188).
+- Parity test change or commit: still held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.90.
+
+**Outstanding.**
+1. Arena 2: the definition of `public.published_lesson_path_allowed` (text, signature, owner, grants) and the file and line where it is defined. If it is not defined in any migration, say so.
+2. Arena 2: the forced-row test for a protected path with `published = true`, as text, and the disposable-database test command. Not to be run until approved.
+3. Arena 2: `git grep -n readLessonMetadata` and `git grep -n -e relativePath -e md5Checksum` across the working tree, output as text.
+4. Arena 2: `\s+` → `[ \t]+` before/after pair for the title regex, with expected count of changed lines.
+5. Founder: choose A, B or C on the `academy_app` publish grant (§188).
+6. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message.
+7. Archive listing: unverified.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
