@@ -3529,3 +3529,36 @@ Consequences:
 **Plan.** Row 3.76.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of `reports/`, `provenance/` or `review-copies/` files. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 176. Inventory complete as to rows (206 of 206 received in nine chunks); chunk 201–206 verified by file hash (668 bytes, `9110fc85…352a`); `base-definitions.sql` byte size resolved; three `after-fail-closed` copies match §162; 117 matched and 15 unmatched index lists still outstanding (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- `provenance/0022/base-definitions.sql` is the 9,171-byte file. Both temporary reconstructions were also 9,171 bytes; the figure belongs to the whole file, not to either source range. Reconstruction from the four fragments and the migration ranges both `cmp` equal to the file; `diff -u` empty.
+- Historical assembly command for `base-definitions.sql`: not recorded. Arena 2 does not claim it as a provenance source for any 0022 claim.
+- `review-copies/2026-12-04/after-fail-closed/` hashes: `extraction.test.ts` `f57940db…97fc` (39,505 bytes); `extraction.ts` `c8f74f67…f553` (36,106 bytes); `load-content-seed.ts` `57a49955…6f36` (25,840 bytes). All three mtimes 2026-12-06 19:40:39 UTC.
+- Inventory chunk 201–206: exact file `/tmp/arena-inventory-201-206.txt`, `wc -c` 668, `sha256sum` `9110fc8583968cc6f89cac589a33f113d559fff4428ebbfcb20ee0720f37352a`.
+- No Platform edits, commit, push, `academy_test` change or Mac run; 0024 deferred.
+
+**Checks made by Arena 1.**
+1. Chunk 201–206 written to `/tmp/arena-check/chunk201-206.txt`; canonical framing: 6 records, 668 bytes, SHA-256 `9110fc8583968cc6f89cac589a33f113d559fff4428ebbfcb20ee0720f37352a`. **Match.**
+2. The three `after-fail-closed` hashes equal the §162 post-copy values. Consistency only; Arena 1 cannot read the files.
+3. Row count across all nine chunks: 25 × 8 + 6 = 206. Chunk 1–25 was verified in §168; chunks 26–50 through 176–200 in §169–§175.
+4. Composition of rows 141–206 (the 66 non-`google_drive/` rows): `provenance/0022/` 5 (141–145); `reports/` 52 (146–197); `review-copies/` 7 (198–204); `tests/` 2 (205–206). 5 + 52 + 7 + 2 = 66.
+5. Rows 201–203 are the `before-fail-closed` copies; their hashes are not reported. The §162 before-values were `extraction.ts` `5beaf45f…a9b2`, `load-content-seed.ts` `b9a7de55…91b0`, `extraction.test.ts` `3ae215b2…d3d3`. Row 204 is a `review-copies/2026-12-04/tooling/content-seed/read-service.ts` copy; its hash `a57a6607…cfafed0c…` was already reported in §161 as not established as the pre-edit file.
+6. Rows 205–206 are the untracked T14 parity test (`t14-published-programme-lessons.test.ts`) and `t14-position-fixture.ts`. Earlier replies said the parity test was not yet supplied in full. Both are untracked, so they are not in any commit. They must be supplied in full in text before any review.
+
+**Outstanding.**
+- The 117 matched and 15 unmatched lists (MD5 and index line number, and the 15 names).
+- Hashes for `before-fail-closed` copies (201–203).
+- Full text of the T14 parity test and fixture (205–206).
+- Clean diffs against `8d4a85b8` (one per message).
+- Full `git status --porcelain --untracked-files=all` count reconciled to 206: complete.
+
+**Decisions.**
+- A. Inventory (rows 001–206): accepted as complete in row count, with chunk-level hash checks for 1–25, 26–50, 51–75, 76–100, 101–125, 126–150, 151–175, 176–200 and 201–206. Rows 009 onward are accepted with index status only, per §167 C.
+- B. The `reports/`, `review-copies/`, `provenance/` and test rows are not to be committed, moved, pushed or deleted without a separate decision.
+- C. Freeze stays until the outstanding list is answered.
+
+**Plan.** Row 3.77.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
