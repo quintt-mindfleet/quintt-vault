@@ -2904,3 +2904,31 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Plan.** Rows 3.42 and 3.43.
 
 **Held.** Mac fast-forward and run; 0023 approval and commit; any `academy_test` write; read-service and API commit; fail-closed commit; extraction patch; Gate 1 repairs until the probe; 11-pack batch; 12-pack publish; R-5.
+
+## 156. Arena 2 §154 reply: wrapper `dc9f869` accepted for the Founder run; T14 parity accepted; read-service and fail-closed diffs still not approved; UUID title held (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Full committed wrapper `dc9f869` with checksum `19569ce3…4fe8`. Read-service and API described by line ranges, with working copies in the Arena 2 workspace. 0023 draft `f679bcbe…2412a` with disposable PostgreSQL 16.16 results. 117-row T14 parity: 52 included, 65 excluded, no mismatches. Fail-closed diff described by line ranges. R4 extraction test still 6 expected, 0 observed. No commit; no `academy_test` change.
+
+**A. Wrapper `dc9f869`: accepted for the Founder run.** Full text reviewed. Logic checked: the here-string grep is correct; `PASS`/`STOP` detection, the silent exit-1 fallback and the exit-code preservation are correct; checksums pinned; clean-worktree check present. The run still needs the Founder's go and the Mac fast-forward (§144 held).
+
+**B. Read service and API: not approved as a patch.** The reply gives line ranges and says "complete working copies", not a diff. Required: `git diff -U3 8d4a85b8 -- <file>` text for `tooling/content-seed/read-service.ts` and `apps/api/src/index.ts`, with pre-existing title edits excluded (a patch built from a clean worktree at `8d4a85b8` with only the approved hunks applied).
+
+**C. T14 parity: accepted.** The counts agree with the sources: manifest v0.2 has 52 `seed` rows (AG 16, FDE 36), 16 `seed-fqp-lesson` and 49 `seed-practice`, which is 65. Excluded rows must be exactly those 65. Required: the AG/FDE split of the 52 included, the SHA-256 of `reports/t14-117-row-parity.txt`, and the sorted list of the 52 included IDs.
+
+**D. Learner-visible title: held; not approved as a literal.** The UUID route `GET /v1/lessons/:id` currently returns `title = "ag-m01-l01"` (`apps/api/src/index.ts:465–473`). That is a code, not a title. Fix in principle: the title comes from the same published-title source as the F-2 bare wiki-link render, not from the code and not from a hard-coded string. Arena 2 identifies that source and cites it. Do not use "Beyond the Model" as a literal for this route, because it is taken from the preview table (`0005:36`), not from the lesson's published title. The change goes in the read-service patch in B and is reviewed then.
+
+**E. 0023 draft `f679bcbe…2412a`: accepted as disposable evidence; not approved for commit yet.** The published-programme function is `seed`-only, which is correct. The 12 literal rows, count check and grants are as specified in §153 and §155. Conditions before commit:
+1. Quote in text the `0022` lines 37–56 and 96 that admit `seed-scenario`.
+2. Cite the base-migration line for the `relative_path` uniqueness constraint that the disposable run relaxed (§131 item 2 requires confirmation that `relative_path` is unique among published rows, with evidence).
+3. The read-service patch in B is reviewed with it; the function and the grants depend on it.
+
+**F. Fail-closed refusal: still not approved.**
+1. The reply gives the diff as line ranges, not text. Required: the same clean-worktree patch as in B, for `extraction.ts` and `load-content-seed.ts`.
+2. **R4 blocker.** The file `gate-1-r4-decisions.json` exists and is read. The rule applies exact from/to decisions, and a path-scoped rule requires exactly one occurrence. A count of zero with that rule is therefore suspicious: either the rule is not reached, or the zero is silent. Arena 2 must state, in text: which six edits are expected, which source paths they belong to, and where the count is taken. Do not change the expectation.
+3. The 117-row stored-body parity test with its full assertions is not in this reply. Required.
+
+**G. 0024.** Deferred until 0023 passes.
+
+**Plan.** Rows 3.44 and 3.45.
+
+**Held.** Mac run and fast-forward; 0023 commit; read-service and API commit; UUID title change; fail-closed commit; extraction patch; Gate 1 repairs until the probe; 11-pack batch; 12-pack publish; R-5.
