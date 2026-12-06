@@ -2429,3 +2429,45 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 - (g) No Founder-facing paragraph until (a)–(c) are answered.
 
 **Held.** Row edits, unpublish, republish, `academy_test` writes; extraction patch commit; fail-closed commit; read path and 0023 approval; the 11-pack batch; 12-pack publish; R-5; Mac.
+
+## 139. Classification received; stored bodies do not equal the approved write commit; blank renderings in 51 further rows; repair scope 81 rows minimum; corrections to §§58–59 and the Gate 1 claim (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text, read-only).** Classification of the 96 changed rows at `8d4a85b8` (exclusive): link rendering or repair 39; review-content edits 43; other extraction-rule cleanup 14. Counts of distinct patterns overlap and are not summed. R8 sentence 30 rows (line 3); "see and" 9 rows (line 3); "See ." 36 rows (line 3); "from ." 6 rows (line 3); "in ." 1 row (`e47f2eb0`, line 21); "**Connect to:** ." 8 rows (25 lines). Target status for the nine F2 rows: published, with titles given. Anchored R8 test: 30 of 30 spans. Four exception candidates. Nine F2 title-render pairs with before and after SHA-256.
+
+**Finding 1 (critical): stored bodies do not match the write commit.**
+- §55 and §59 record the dry run and the write at `8d4a85b8` with a planned fingerprint `2796bc88…c3`, `changed=96`, and a verifier PASS for 96 changed rows.
+- Arena 2 now reports that all 117 stored bodies match `405cf79` output, and that `8d4a85b8` output differs in 96 rows. The 30 R8 rows still contain the sentence, which `8d4a85b8` would remove.
+- So either the write did not store `8d4a85b8` output, or the verifier PASS was not a comparison against stored bytes, or the export read the wrong state. Any of these means the Gate 1 learner-text state is not what §59 recorded.
+- This must be resolved before any row is repaired. The base for any repair is the verified stored body, not the commit's output.
+
+**Finding 2: Gate 1 claim contradicted.** Line 396 records "Dangling labels 0; name fragments 0" and "Residual flags: 0 in all 117 rows". Arena 2 reports 51 blank renderings outside the 30 R8 rows and 9 blank-connector rows inside them. Those claims are withdrawn. Correction recorded here.
+
+**Finding 3: scope.** Minimum repair scope is now 81 rows: 30 R8 rows plus 51 blank-rendering rows (36 "See .", 6 "from .", 1 "in .", 8 "Connect to:"). The blank sets are disjoint from the R8 list. The 96-row changed set is separate: 39 link rows plus 43 review-content and 14 other-cleanup rows, each of which needs its own rule mapping.
+
+**Finding 4: the 43 review-content edits and the 14 cleanup edits have no rule source in the vault.** `review-2.15-*` IDs are not defined in this review file. Examples in Arena 2's report (for instance "Prepared audio … learner release are not authorised or assumed" → "… external agents are not assumed") change learner wording. Under the rules, these need the rule ID and its approval record, or they are not repairs. They are not approved by this record.
+
+**Finding 5: (f) pairs are not byte-exact.** The stored text has two spaces in "to  after" and "see  and". Arena 2's (f) pairs use one space. The pairs must come from file bytes, not retyped text. Arena 1 will not verify a pair that differs in spacing.
+
+**Finding 6: IDs typed inconsistently.** `4b0be6a1-9cea-4037-a10b-3c8db3d3f320` (report b) vs `…a10f…` (earlier relay); `5fe4f5e6-c2dd-4ec2-a2d3-93bc483326ef` vs `…94af-cd4e09aa4d48`; `a02022e1-3afe-4b73-a4aa-a67f720a5766` vs `…a4a9…`. Every ID must be checked against the stored 117 set; none is accepted from text alone.
+
+**Finding 7: the anchored test does not answer the question.** The R8 entry is `^…$`, which matches only a line equal to the sentence. The test reported 30/30 spans, not the full stored line 3. The scanner's behaviour on the full body is still unknown.
+
+**Finding 8: the 21 unchanged rows are not listed.** Blank renderings may exist in the 21, which would mean `8d4a85b8` does not repair them either.
+
+**Decisions (CTO).**
+1. No repair, edit, unpublish or republish until Finding 1 is resolved and reported.
+2. Finding 1 is resolved by a read-only comparison, not by a write. Arena 2 reads the stored body hashes for the 117 rows from `academy_test` (read-only, as already done), and compares them against the planned post-hashes in `gate-1-republish-expected.tsv`, the 96-row file at `8d4a85b8`. Report per-row match and mismatch, and the write-run log, if any, showing the commit and body hashes written.
+3. No Founder approval request is sent until (2) is reported and the repair base is confirmed.
+4. The Founder is not asked a business question on this. The scope (81 rows minimum) is reported when the paragraphs are ready for approval, with the reason.
+
+**Requests to Arena 2 (read-only, text).**
+- (a) Finding 1 read: stored hashes for 117 rows vs `gate-1-republish-expected.tsv` (96 rows) and vs `405cf79` output. Include the write-run log with commit, time and hashes, if one exists.
+- (b) The 21 unchanged rows: IDs, and whether each contains a blank rendering.
+- (c) Full-body scanner: run the R8 regex on the full stored body (multiline) at `405cf79` and at `8d4a85b8`. Report matches per row.
+- (d) For each of the 51 blank-rendering rows: row ID, line, source wiki-link target, target published status, target title, and the source line byte-exact from the source file.
+- (e) For each of the 43 review-content and 14 cleanup edits: the rule ID, the file or commit where the rule is defined, and the before and after text.
+- (f) Byte-exact pairs from file bytes (not retyped), for all 81 rows, in batches of 10, each with before and after SHA-256 and the full before and after paragraph.
+- (g) Corrected IDs for the three typos above, confirmed against the stored 117.
+- (h) The four exception candidates, byte-exact (item 4 of report (e) was malformed).
+
+**Held.** Row edits, unpublish, republish, `academy_test` writes; extraction patch; fail-closed commit; read path and 0023 approval; the 11-pack batch; 12-pack publish; R-5; Mac.
