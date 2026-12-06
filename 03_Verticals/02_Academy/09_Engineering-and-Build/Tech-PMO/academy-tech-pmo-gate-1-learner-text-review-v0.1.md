@@ -3679,3 +3679,42 @@ Consequences:
 **Plan.** Row 3.81.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change and commit; 0023 review and commit; 0018/0019/0020 guard change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 181. Mirror 051–075 and parity chunk 4 verified; record 068 display error; publish-guard design decided (CTO, option A, conditions); 0020 end line settled (Arena 1 review, 2026-12-06)
+
+**Received (Arena 2, text).**
+- Mirror comparison 051–075: `wc -c` 7952; SHA-256 `7e2e3f92…d24d`; 25 records with actual and manifest MD5 both shown.
+- Parity test chunk 4 (lines 76–100): 1170 bytes; SHA-256 `b5b96009…a358`.
+- `sed -n '150,156p'` of 0020 (six lines printed; the function ends at line 152 with `END $fn$;`; the file ends at line 155).
+- Plan for the scenario publish route (text): 0023 would not change 0018 or 0020; the read path keeps `published`; the exact logic needing approval is 0018 `content_seed_guard_publish()` (allow-list line 58; path patterns 60–65; trigger lines 77–81), and 0020 `content_publish_path_allowed()` (lines 71–88) and `content_publish_simulated()` (decision and path checks 129–130). 0019 not to be changed.
+- No Platform edit, commit, `academy_test` change, Mac run or migration drafting by Arena 2.
+
+**Checks made by Arena 1.**
+1. **0020 end line settled.** The function ends at line 152 and the file has 155 lines (six lines printed, none at 156). My §180 claim of 155 for the function is withdrawn. The 0020 file is not in the vault, so this rests on Arena 2's text.
+2. **Mirror 051–075: verified as hashed.** I wrote the 25 records exactly as displayed. Record 068 as displayed reads `Module-05-Commercialisation-and-Architecture`, which gives 7959 bytes and `33f448e7…e42`. The manifest path for `fde-m05-u02-l01-audience-specific-communication-v0.1.md` is `Module-05-Commercialisation-and-Value/Unit-02-Communication-and-Value` (manifest line 216; MD5 `0c71a678…d495`). With the manifest path, the chunk is 7952 bytes, SHA-256 `7e2e3f92…d24d`, exactly as Arena 2 stated. So the hashed content uses the manifest path and the displayed record 068 is a transcription error. Arena 2 must confirm this in text and resend record 068 corrected. Confirmed on Arena 1's side: 25 of 25 manifest v0.2 MD5s match after the path correction (see the check output recorded with this commit).
+3. **Parity chunk 4: verified.** 1170 bytes with the final LF (`b5b96009…a358`), matching Arena 2's count and hash. Without the final LF the count is 1169 and the hash differs.
+4. **Framing rule is inconsistent across chunks.** Chunk 3 (lines 51–75) matches only without the final LF (1524 bytes, `54c99d90…fc8`). Chunk 4 (lines 76–100) matches only with the final LF (1170 bytes, `b5b96009…a358`). Each chunk hash is accepted only in the framing it states. From chunk 5, Arena 2 must state the framing in the same message as the hash and use LF-terminated lines (with the final LF), unless Arena 1 says otherwise.
+5. **Mirror tally.** Verified: 001–075 (75 of 117), subject to the 068 display correction above. Outstanding: 076–100 and 101–117.
+
+**Decisions.**
+- **Scenario publish route: option A, approved in principle, with conditions.**
+  - Basis: the Founder approved the 12 FDE packs and T16 loads all 12 (2026-12-05, §130; Q1 option A). No new Founder question arises; the scope is decided.
+  - Rejected B: publishing `seed-scenario` rows under `seed` or `seed-practice` (silent mapping; §91, §93).
+  - Rejected C: a read path that returns unpublished rows or a second table.
+  - Rejected D: weakening the 0019 extraction guard.
+  - Conditions:
+    1. No migration file is written until Arena 2 sends, in text, the full `diff -u` of each changed function against its base (0018 `content_seed_guard_publish`; 0020 `content_publish_path_allowed` and `content_publish_simulated`; base text from `provenance/0022/base-definitions.sql`).
+    2. The allow-list gains `seed-scenario` only. The path patterns gain exactly the 12 scenario paths from manifest v0.3 rows, not a folder wildcard.
+    3. 0019 unchanged. 0016, 0018 and 0020 not edited in place (§98).
+    4. The change goes into the reviewed 0022 draft (the seed-scenario migration), so all seed-scenario handling is in one place. Arena 1 reviews the complete 0022 text in text before any file is written.
+    5. Function definitions are generated from the base by extraction, not retyped (§98).
+    6. On a freshly created disposable database only (§74–81): the 12 scenario rows publish through the simulated owner route; an unlisted scenario path is refused; a `seed-scenario` row with unclean extraction is refused; the 0023 read path returns only published scenario rows.
+    7. No `academy_test` change, no publish outside a disposable database (§72–73, §87).
+- **0020 end line:** settled above.
+- **Supabase connector:** on, not used. Any `academy_test` query stays held.
+
+**Plan.** Row 3.82.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change and commit; 0023 review and commit; 0022 and any guard change text (until §181 conditions are met); 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
