@@ -4291,3 +4291,47 @@ A disposable run in a freshly created random database is not a shared change and
 **Held.** Cluster role creation; `academy_test` queries and changes; `publish-lesson.ts` commit; 0022 commit; 0023 commit or review; read-service and API commit; fail-closed commit; title change; R4 relabel; parity test change or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 196. Default-privilege excerpts reproduced (init 18–28: 548 bytes, `7f0d2ed9…`; reset 30–38 with its `docker exec` line: 500 bytes, `6eb0823c…`); removal diffs NOT accepted: they remove defaults without explicit replacement grants, so fresh builds diverge from academy_test; bootstrap draft acceptable as disposable-only text; 0023 correction still inaccurate; test plan conflicts with the 22-migration inventory (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Default-privilege text of `tooling/local/init/01-roles.sh` (18–28) and `tooling/local/scripts/reset-test-db.sh` (30–38); four proposed removal diffs in temporary copies (combined 3,256 bytes, `836614c7…`); the revised disposable bootstrap draft (`review-copies/academy-content-publisher-bootstrap.draft.sh`); a proposed 0023 comment correction (733 bytes, `b87e0ac0…`); the `publish-lesson.ts` query grep; a disposable B1–B5 test plan (not run).
+
+**Checks made by Arena 1.**
+1. **Default-privilege excerpts: REPRODUCED** from the displayed text. Init 18–28: 11 lines, 548 bytes, SHA-256 prefix `7f0d2ed9`. Reset 30–38 with its `docker exec` line: 500 bytes, prefix `6eb0823c`. Both match.
+2. **Removal diffs: NOT ACCEPTED.** They delete the four `academy_app` and `academy_inspect` default grants from fresh-build paths (init, reset, seed, harness), and add nothing in their place. Consequences:
+   - a fresh build (disposable, seed, reset) gives `academy_app` no SELECT on new tables, and `academy_inspect` no SELECT, unless each migration grants them explicitly;
+   - `academy_test` keeps its existing grants, so a fresh build and `academy_test` diverge; the seed-to-test parity claim stops holding;
+   - the approved direction was removal **with explicit revokes where needed**; the diffs do neither the explicit grants nor an inventory.
+   **Required:** a per-table inventory of every `GRANT … TO academy_app` and `GRANT … TO academy_inspect` across migrations 0001–0022, pasted as text, and a list of tables whose app or inspect access currently depends on the default. Then each diff is re-proposed with the explicit grants in the same text.
+3. **Bootstrap draft (disposable only): ACCEPTED AS TEXT.** It refuses root, validates the generated database name, binds PostgreSQL to a private Unix socket with TCP off, pins `psql` to that socket, drops the cluster on exit, and contains no `academy_test` target. It is not run. Its role statements match the approved B1 text.
+4. **0023 correction: NOT ACCEPTED.** The proposed text says the function returns "published seed rows … with a non-null learner_body and an approved path." The displayed `RETURN QUERY` (0023 lines 118–130) filters on `published IS TRUE`, `programme` and `seed_decision = 'seed'`. It does not test `learner_body`, and it does not call the path predicate; the lesson-shaped regex returns NULL `position` otherwise. The correction would describe filters the SQL does not apply. **Required:** either add the filters to the SQL (text first), or describe the actual filters. Lines 131 onward are still unseen; they must be shown before the comment is fixed.
+5. **`publish-lesson.ts` query grep: CONFIRMED.** The only database statements are `BEGIN`, the call `SELECT * FROM public.content_publish_simulated(…)`, `COMMIT` and `ROLLBACK` (lines 64–69). No direct `content_lesson_version` access. The publisher therefore needs EXECUTE and schema USAGE only, which is what B3 and the bootstrap grant. This answers the earlier open question.
+6. **Test plan: NOT ACCEPTED, two defects.**
+   - **Migration count conflicts.** Step 2 reads `git ls-tree HEAD` and requires 22 committed migrations. 0022 is not committed (held), so only 0001–0021 are committed and the harness stops at inventory. §195 required the disposable run to use the working-tree 0022 **inside the test only**, without committing it. The plan does not do that. A text change to the inventory check, or an explicit working-tree application step, is required.
+   - **Owner fixture missing.** The simulated publish requires an owner assignment and a valid token (`owner-required`). The plan does not describe how the disposable database gets an owner assignment and token for the allowed-path check. Required in text.
+7. **Combined patch and individual diff sizes/hashes: NOT REPRODUCED** (the diffs were not reconstructed). Held with the removal diffs.
+
+**Decisions.**
+- Default-privilege removal: **not accepted**; re-propose with the inventory and explicit grants.
+- Init and reset excerpts: **verified as displayed text**.
+- Bootstrap draft: **accepted as disposable-only text**; not run.
+- 0023 comment correction: **not accepted**; the SQL and the comment must agree first.
+- Publish-command query: **confirmed**; publisher needs EXECUTE and schema USAGE only.
+- Test plan: **not accepted** until the migration-count handling and owner fixture are in text.
+- B4 commit, 0022 commit, cluster role creation: **held** (§195).
+- Read-service diff (§189): still not accepted. Path function (0023:142–158): design accepted in principle; not approved.
+- Parity test change or commit: still held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.97.
+
+**Outstanding.**
+1. Arena 2: per-table grant inventory for `academy_app` and `academy_inspect` across migrations 0001–0022 (`git grep -n "TO academy_app\|TO academy_inspect" -- database/migrations`), as text, with the tables that currently depend on defaults.
+2. Arena 2: revised removal diffs with explicit replacement grants or explicit revokes, one file per message, as text, with `sha256sum` and `wc -c`.
+3. Arena 2: 0023 lines 131 to the end of `published_programme_lessons`, with `cat -A`, and one choice: add the `learner_body` and path filters to the SQL, or correct the comment to match the SQL.
+4. Arena 2: a revised test plan in text: the working-tree 0022 handling inside the disposable test, and the owner assignment and token fixture.
+5. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** Cluster role creation; `academy_test` queries and changes; the publish-command commit; the 0022 commit; the 0023 commit or review; read-service and API commits; the fail-closed commit; the parity-test change; the 96-row TSV; the Mac check and fast-forward; any commit of untracked files; the disposable test run. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
