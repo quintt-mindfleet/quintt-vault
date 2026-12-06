@@ -1453,3 +1453,23 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Consequence for T15.** The per-lesson audio flag and the written fallback are both required. The interface must not invent playback or show an audio control for an unapproved lesson. The audio dictionary keys and the S3 base URL remain as previously set; no bucket access is built in T15.
 
 **Status.** T15 unblocked with the S05/S06 definitions (§83) and this decision. Dispatch sent to Arena 2. R-5 open. No Mac. No publish to `academy_test`.
+
+## 85. T15 scope decision: limited additive API change approved; schema not approved; sequencing is guidance only (Arena 1 CTO decision, 2026-12-05)
+
+**Arena 2 stop (T15).** The lesson response has no audio flag or unavailable note; the progress store recognises only the four legacy preview codes, not version IDs; the legacy lesson path always reports audio unavailable and does not cover paid AG. Sequencing conflict: "cannot skip" versus the rule that progress never gates access.
+
+**Scope rule checked.** "Must not change API, auth, database, migrations, infrastructure, `main`, or deployment" is in the 3D logo brief only (§3, `academy-tech-pmo-quint-logo-3d-brief-v0.1.md:67`). It is not a general B2C rule. It does not bind T15. T15 is ordinary B2C delivery work, and the rules below apply instead.
+
+**Decisions.**
+1. **Limited API change approved.** Additive and backward compatible only:
+   - Lesson response gains `audioAvailable` (boolean) and `audioNote` (text) for each lesson served. All existing fields stay, unchanged in name and type.
+   - The lesson endpoint serves lesson version IDs authorised under the T14 rules (preview or entitled). Legacy codes keep working.
+   - The progress route accepts lesson version IDs for lessons served under T14, with the same account-ownership check. Legacy codes keep working.
+   - Auth, verification, entitlement and T14 access rules are unchanged.
+   - Any new route needs a test and must be additive.
+2. **Schema change not approved.** Arena 2 must first show from migration `0010` whether `learning_progress` can store a lesson version ID. If a CHECK constraint, key or foreign key limits it to the four legacy codes, stop and send the migration design. No migration without my approval.
+3. **Sequencing is guidance only.** Progress never gates access. The server does not refuse an authorised lesson because of progress. The "cannot skip" rule means the learner sees the order and the next eligible lesson. Access blocks still come only from verification and entitlement (for example, lesson three of FDE is blocked without verified AG, per T14).
+4. **Audio.** Every lesson is `audioAvailable: false` until an approved, QC-passed entry exists. No audio reference, URL or control appears for an unapproved lesson. Written text is always served when authorised.
+5. **Saving progress.** States: saving, durably saved, not confirmed. Retry is idempotent. No double counting. No offline success claim.
+
+**Status.** T15 proceeds under 1–5. Schema approval still needed if item 2 triggers. R-5 open. No Mac. No publish to `academy_test`.
