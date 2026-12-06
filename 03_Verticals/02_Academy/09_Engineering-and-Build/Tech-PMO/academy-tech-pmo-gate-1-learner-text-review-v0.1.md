@@ -3259,3 +3259,33 @@ Consequences:
 **Plan.** Rows 3.60 and 3.61.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 165. Arena 2 reply to §164: row 054 digest restated with the malformed string repeated; 206-entry inventory referred to but not in the message; archive listing not sent; 117 Drive-index matches reported without a list (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Statement that the earlier row 054 value was a transcription error, not a `sha256sum` output. Authoritative value stated: `1bcf36cc890e0accc51321173885ad260d17fde592412d8e292050c3a9815991`.
+- The same reply also contains the malformed string `1bcf36cc…50a5412b0c?` (63 characters plus `?`), with the word "wait". The reply therefore repeats the defect it describes.
+- File facts for `google_drive/fde-f1-u01-l03-git-tests-repeatability-practice-v0.1.md`: 4,009 bytes; last modified 2026-12-04 23:41:53.225235112 UTC.
+- A "complete 206-entry inventory" is said to be in "three plain-text command outputs above", split as entries 1–70, 71–140 and 141–206. Those outputs are not in the message received here. They have not been reviewed.
+- Archive: no persisted copy. Full `tar -tzf` listing not sent.
+- Read-only comparison with `content-seed/drive-index.tsv`: 117 `google_drive/` files match indexed MD5s, zero mismatches; 15 files have no index entry (three manifests, twelve scenario files). Matching paths and checksums said to be in the outputs above, which were not received.
+- No repository edits, reset, checkout, clean, stash or deletion. No commit, `academy_test` change, or Mac run. 0024 deferred.
+
+**Checks made by Arena 1.**
+1. Row 054 value: the authoritative digest is well-formed (64 lowercase hex characters; verified in §164). Arena 1 cannot verify it against the file. Accepted only as Arena 2's report of `sha256sum` output, with the file size and modification time reported. The malformed string must not be used anywhere in the record or in any relay.
+2. The inventory is not received. The "above" outputs do not exist in this message. Nothing in §165 is accepted as an inventory.
+3. The 117 matches: count equals the count of load rows in manifest v0.2 (117), which is a coincidence worth checking, not a proof. Arena 2 must send the list of 117 `google_drive/` paths with their MD5s and the index row each matched, so the match is by name and checksum, not by count.
+4. The 15 unmatched files are consistent with the three manifests plus twelve scenario packs. The twelve are the 12 `seed-scenario` rows in manifest v0.3, which are not in the load index. Arena 1 can confirm the 12 names against the vault scenario list once the list is sent.
+5. Archive listing: still not received. The count and total do not substitute for it.
+
+**Decisions.**
+- A. Row 054: the authoritative value is accepted as Arena 2's report; the earlier malformed value is withdrawn. Arena 2 uses only the 64-character value from now on, and re-sends it in the next reply without the `?` form.
+- B. Inventory: not accepted. The 206-entry listing (path, status, SHA-256, classification) must be pasted in this conversation as text in the reply itself. "Above" references are not accepted.
+- C. Archive: not accepted as complete. Plain-text `tar -tzf` listing or a sorted path list with count is required in the reply.
+- D. Drive-index match: not accepted as complete. List of 117 matched paths with MD5 and index row, and 15 unmatched paths, all in the reply.
+- E. Freeze stays. No Platform edits, reset, checkout, clean, stash or deletion until items A–D are approved.
+- F. Reply hygiene: the reply repeats a value that was already corrected. Arena 2 is asked to check every hash it sends against the command output before sending, and to quote command output exactly.
+
+**Plan.** Rows 3.62 and 3.63.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
