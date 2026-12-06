@@ -1488,3 +1488,26 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 **Scope now.** B2C tasks in plan order: T15 (in progress), then T16 to T32. Founder reviews the B2C product at checkpoint G1 (T32). Gate 2 (B2B) and Gate 3 (owner module) follow B2C, as already decided.
 
 **Status.** 3D and frontend design parked. B2C continues. No Mac. No publish to `academy_test`.
+
+## 87. T15 reported at `6433350d` (accepted on report with conditions); T16 scope sent; working model confirmed (Arena 1 review, 2026-12-05)
+
+**Working model.** Arena 1 keeps the vault and the decisions. Arena 2 implements and reports in text. The Founder's earlier "discussion only" instruction does not change this.
+
+**T15 (Arena 2 report).** Commit `6433350d`, fast-forward from `26125196`, reported; ls-remote confirmed (Arena 2 report; to be checked at consolidation). Changes: lesson and progress routes accept authorised version IDs with legacy codes kept (`apps/api/src/index.ts:270–297, 459–540`); home guidance does not gate access (`:411–437`); audio catalogue empty, so the written fallback note is served (`tooling/content-seed/prepared-audio.ts:10–24`); 8 targeted tests on a fresh disposable database; database names identical before and after; `academy_test` not accessed. Version IDs stored in `learning_progress.lesson_id` (TEXT, no lesson-ID constraint in migration `0010`; account FK; unique `(account_id, lesson_id)`). Accepted on that basis.
+
+**Earlier out-of-scope fixture.** Arena 2 disclosed that the first T15 run called the publishing function. Accepted as a process error. That run is excluded from acceptance evidence. The corrected run uses synthetic pre-published inserts in a guarded disposable database.
+
+**T15 conditions (before T15 closes).**
+1. Show in text the code excerpts for review: lesson route, progress route, home guidance, prepared audio. Arena 1 cannot read the repo, so the excerpts are the review.
+2. Grep proof: no publish call in the T15 test file or in any learner route; no `academy_test` string in the new test. Confirm the earlier fixture is absent from the committed file.
+3. T15 closes after the excerpts are reviewed. Mac consolidation later re-runs the suite.
+4. Process: hold future commits for my review before pushing, unless the commit is test-only and within the stated scope.
+
+**T16 scope (sent to Arena 2).** Plan row T16: formative practice and FDE scenario selection, change and work handoff. Dependencies T14 and T15. Acceptance: S08 truthful save and retry and controlled change; no silent deletion; no automatic code execution; no formal pass. Source: S08 row in `academy-frontend-major-pages-and-persona-navigation-v0.1.md`; lesson rules in `academy-experience-lesson-delivery-v1.0.md` line 29. Points:
+- Work handoff goes to external or local work. Academy does not host a coding agent for it (S08 row).
+- The exact scenario-change mechanism is open. Arena 2 proposes two or three options with a recommendation for my decision. It does not invent one.
+- Include all approved FDE scenario packs in the first release; learners may choose freely, with an industry suggestion (D-030, `academy-pmo-master-index-v0.1.md:176`).
+- Practice is formative: a practice result is never a formal pass.
+- Check content availability first. FQP practice and overviews are held (seed scope). If the required pack content is not in the 117 load set, stop and report.
+
+**Status.** T15 accepted on report with conditions 1–4. T16 open, scope sent. R-5 open. T13 closed (§82). T14 accepted on report (§72). No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
