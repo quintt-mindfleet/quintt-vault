@@ -2051,3 +2051,15 @@ Scratch replay of the three pairs reproduces `d10f9258999a4720a09d0e8a2dc418ba20
 **Decision needed (Founder).** Installing PostgreSQL binaries is an installation and needs approval. Options: (A) approve installing PostgreSQL in the Platform sandbox, so the disposable guard can run the one-row test and the T16 disposable tests; (B) defer the disposable run to the Mac consolidation pass (Mac parked; Founder access needed); (C) keep the Agriculture load held and proceed with other B2C tasks until a binary is available. Arena 1 recommends (A): it unblocks the disposable tests for T16 and does not touch shared or `academy_test` databases.
 
 **Held.** Implementation of the scenario load; Agriculture load; scenario read path and title change (T16); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 119. Founder approves PostgreSQL binary install in the Platform sandbox (Founder, ask_user, 2026-12-05)
+
+**Decision.** Option A: install PostgreSQL binaries (`initdb`, `pg_ctl`) in the Platform sandbox so the disposable guard can run. Scope: binaries only.
+
+**Conditions.**
+1. No change to `academy_test`, any shared database, `quint-academy-postgres`, `quint-academy-pg-data`, or `quint-academy-infra`. No `docker compose down -v`.
+2. No Mac commands.
+3. Arena 2 reports the package, version and bin directory, and the value to set `ACADEMY_DISPOSABLE_PG_BIN` to.
+4. After the install, the approved §117 work resumes: the diff goes to Arena 1 in text before any commit.
+
+**Held.** Scenario load implementation until diff approval; Agriculture load; T16 read path and title change; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
