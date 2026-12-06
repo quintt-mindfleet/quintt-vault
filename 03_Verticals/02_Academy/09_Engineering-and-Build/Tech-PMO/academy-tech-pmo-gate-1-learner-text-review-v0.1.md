@@ -2383,3 +2383,20 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Publish route.** Publishing repaired rows is a publish run. It needs its own Founder go and a route; Mac access is parked (§70). No publish in this step. Arena 1 will raise the route when the repair is approved.
 
 **Held.** Any row edit, unpublish, republish or `academy_test` write; fail-closed commit; 0023 approval; the 11-pack batch; 12-pack publish; R-5.
+
+## 137. R8 paragraph review and scanner audit received by report only; text required before Founder approval; extraction patch held; parity gap is a Gate 1 reproducibility defect (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2 report).** Scanner: all 25 v0.2 stop patterns applied. Hits: 1,704 raw source; 501 published bodies before cleanup; 228 after the 30 proposed removals; 4 in current extraction output. Paragraph review: 30 rows, 90 candidate whole-sentence removals; published line 3 differs from its source paragraph in all 30 rows; 9 F2 proposals leave a dangling "Formative companion to …" connector. Parity: 21 of 117 bodies match current extraction exactly, before and after the simulated removals. Base comparison: `ag-case-01-community-service-requests-v1.0.md` gives the same extraction hash at base and current, while the stored body differs, so that failure predates the diff. The 0023 SQL was not restated. Reports are in the Platform repo, which Arena 1 cannot read.
+
+**Arena 1 cannot verify the reports.** Arena 1 does not open Platform files. The Founder cannot approve paragraphs that are not in the reply in text. Text is required (§133, §137).
+
+**Decisions (CTO).**
+1. **Route for the 30 rows: reviewed stored-body paragraph edits.** Not extraction regeneration. The current extraction does not reproduce 96 of 117 stored bodies, so regenerating from it would change learner text beyond the approved R8 removal.
+2. **Extraction patch: held, not committed.** Until the parity gap is explained, a rule change cannot be validated. It is not a fix for the gap.
+3. **Parity gap: Gate 1 reproducibility defect.** Arena 2 identifies, by read-only clean worktrees, which commit reproduces the stored 96 changed bodies: `405cf79`, `8d4a85b8` and `7ea67fff` at minimum. Report the parity count for each. If none reproduces them, the publish source for those bodies is not in Git, and Gate 1 learner-text closure stays reopened until that is explained. No new publish is authorised on that basis.
+4. **Dangling connectors (9 F2 rows).** Arena 1 will not accept a fragment. Each of the nine needs a complete replacement paragraph shown in full, for Founder approval with its paragraph.
+5. **The 4 remaining current-extraction hits:** list them in text with row ID, line and matched pattern.
+6. **Text batches:** the 30 before/after paragraphs in text, in batches of 10 per reply if the message is too long. Include the SHA-256 of each body before and after, and the match list per paragraph.
+7. **0023:** still blocked. The corrected SQL must be restated in text from Arena 2's own proposal, with the two §134.5 corrections. Arena 1 does not retype SQL for hashing; Arena 2 writes the file and reports its SHA-256. Without that, the read path remains held.
+
+**Held.** Any row edit, unpublish, republish or `academy_test` write; the extraction patch commit; fail-closed commit; read path and 0023 approval; the 11-pack batch; 12-pack publish; R-5; Mac.
