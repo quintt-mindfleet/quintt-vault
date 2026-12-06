@@ -4172,3 +4172,45 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; the forced-row test run; B1–B5 implementation or commit before text review; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 193. 0023 lines 1–92 reproduced (92 lines, 5,969 bytes, `bc7ab6dd…4f74`) and lines 88–117 reproduced (30 lines, 941 bytes, `47d94cb4…9dc`); earlier 0023 identity question resolved (whole file `fb8394a8…00bb`, part 1 `bc7ab6dd…`); B1–B3 draft text received and reviewed in principle, not approved; B1 role not created by any migration; default-privilege question raised (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Draft `review-copies/0022_seed_scenario_publish_b1-b3.draft.sql` (10,570 bytes, `aea8e5f1…6cc`; untracked; not committed) with a `diff -u` against 0022; `grep -rn "CREATE ROLE" .` output; `grep -n "content_publish_simulated"` output; 0023 lines 1–92 with `cat -A`; 0023 lines 88–117 with `cat -A`.
+
+**Checks made by Arena 1.**
+1. **0023 lines 1–92: REPRODUCED** from the displayed text: 92 lines, 5,969 bytes, SHA-256 `bc7ab6dd950ca4a54d64b1b81de8753e654a4c0288bed8b096a0a8b370362f74`. Matches. This is the part-1 hash. **The §190 and §191 identity question is resolved**: `fb8394a8…00bb` is the whole 274-line file; `bc7ab6dd…` is lines 1–92.
+2. **0023 lines 88–117: REPRODUCED**: 30 lines, 941 bytes, SHA-256 prefix `47d94cb4`. The "941" in the relay is the byte count of this excerpt. The `position` CASE is at 101–112 (confirmed by line count).
+3. **Lines 1–92 content (not approval).** Defines `scenario_catalogue` (12 rows, `preview` must be true, `stored_path` pattern for the 12 FDE scenario packs), with RLS forced, `REVOKE ALL … FROM PUBLIC, academy_app, academy_inspect`, and a `DO` check that the count is exactly 12. Then `published_programme_lessons(p_programme text)`, `SECURITY DEFINER`, `search_path = ''`, returning `position integer[]`. **Not reviewed:** the `FROM` join to `m` (the regex source of `ag_match`/`fde_match`) and the `WHERE` clause; these lie in lines 118 onward.
+4. **`position` source: partly located, not established.** The `CASE` reads `m.ag_match` and `m.fde_match`, which are defined outside the displayed excerpt. The preview order depends on those regexes. Required: the join and regex text.
+5. **B1–B3 draft: reviewed in principle; NOT approved.** The diff does what B2 and B3 specify: it revokes EXECUTE from `academy_app` and grants it to `academy_content_publisher`, after the base 0020 grant (line 155) and the existing revoke from PUBLIC (0022:121). The 0022 header lines are the same as before.
+   - **Problem 1: the role is not created.** B1 is a comment. A `GRANT … TO academy_content_publisher` in 0022 fails in any database where the role does not exist. That is fail-closed, but the bootstrap must create the role first. Creating a login role is a shared-database change; it needs your approval for `academy_test`, and the migrator cannot do it (`NOCREATEROLE`).
+   - **Problem 2: order of deployment.** Applying 0022 before the owner command is switched (B4) breaks the owner command, since it connects as `academy_app`. Required order: (a) role bootstrap, (b) owner command switched and tested, (c) 0022 applied. Each step is a separate approval.
+   - **Problem 3: name.** The draft uses `academy_content_publisher`. Accepted as the name; the earlier proposal name is withdrawn.
+6. **Role inventory (grep): claim accepted; partly incomplete.** `CREATE ROLE` appears in `tests/support/disposable-schema.ts:22–25` (migrator, app, inspect, admin), `tooling/local/init/01-roles.sh:6–14` (same four, with passwords from env), and `tooling/local/scripts/reset-test-db.sh:48` (admin only). No `academy_content_publisher` role exists yet anywhere. The vitest cache copies of `disposable-schema.ts` show a migration-count assertion of 21 in one copy and 22 in another. **Required:** the current file's count and whether it matches 0001–0022.
+7. **Default-privilege gap (new finding).** The `disposable-schema.ts` text in the vitest cache includes `ALTER DEFAULT PRIVILEGES FOR ROLE academy_migrator IN SCHEMA public GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO academy_app;`. Any table the migrator creates therefore gives `academy_app` INSERT, UPDATE and DELETE unless a later statement revokes it. The earlier conclusion ("academy_app has no INSERT") came from migration `GRANT` searches only. It does **not** cover default privileges set at bootstrap. `content_lesson_version` is covered by 0016:61–63 (revoke all), and `scenario_catalogue` by its own revoke. **Required:** the default-privilege statements in `tooling/local/init/01-roles.sh` and whatever bootstraps `academy_test`, pasted as text.
+8. **`content_publish_simulated` grants (grep): consistent** with §187 and §188. 0020:154 and 0022:121 revoke ALL from PUBLIC and academy_inspect; 0020:155 and 0022:122 grant EXECUTE to `academy_app`.
+
+**Decisions.**
+- 0023 lines 1–92: **reviewed as displayed text; not approved.** Identity resolved. Lines 93–274 unreviewed.
+- B1–B3 draft: **accepted in principle as the candidate text**; not committed; not applied. Conditions: (i) role bootstrap approved separately; (ii) B4 command change, tested, before 0022 is applied; (iii) the default-privilege statement reviewed (item 7); (iv) the test harness updated.
+- The §190 INSERT concern: **open again** pending the default-privilege answer (item 7). The §192 "narrowed" statement is withdrawn until then.
+- Path function (0023:142–158): displayed text reproduced; design accepted in principle; not approved.
+- `position`: not established; the regex join is required (item 4).
+- Read-service diff (§189): still not accepted.
+- Parity test change or commit: still held. 0022, 0023 review or commit: held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.94.
+
+**Outstanding.**
+1. Arena 2: the default-privilege statements from `tooling/local/init/01-roles.sh` and the bootstrap of `academy_test`, pasted as text (`grep -n -i "DEFAULT PRIVILEGES" -r tooling tests`).
+2. Arena 2: the `paths.length` assertion in the current `tests/support/disposable-schema.ts`, with line numbers.
+3. Arena 2: the join and regex definitions for `m` (`ag_match`, `fde_match`), 0023 lines 118–130 with `cat -A` and `sha256sum`, and the `WHERE` clause, with `published` filter.
+4. Arena 2: the B4 change as a draft (not committed): the `publish-lesson.ts` lines 46 and 54 with the new user name and the password variable, as `diff -u`.
+5. Arena 2: the role bootstrap draft for `academy_content_publisher` (a bootstrap script, not a migration), not committed.
+6. Founder: approve or refuse the role creation in `academy_test` (shared database; the bootstrap is a separate step) and the B4 change; then the disposable run (B5).
+7. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries and role creation; the forced-row test run; B4 and B5 implementation or commit before text review; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
