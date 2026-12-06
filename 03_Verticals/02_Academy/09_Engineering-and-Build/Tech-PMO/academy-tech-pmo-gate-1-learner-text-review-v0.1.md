@@ -3589,3 +3589,32 @@ Consequences:
 **Plan.** Row 3.78.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 178. Row 204 accepted as the current file (not pre-edit); byte source for the parity test stated as committed `content-seed/from-drive` (117 tracked files, to be shown); fixture confirmed at 15 lines; parity test chunk 2 of 6 verified (1474 bytes, `7794d9a2…2acf`); test applies an uncommitted migration and sets rows published directly (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Row 204 (`review-copies/2026-12-04/tooling/content-seed/read-service.ts`): byte-identical to the current working-tree file. Working-tree mtime 2026-12-06 19:25:50.562 UTC; copy mtime 19:33:41.331 UTC. Arena 2 states the file has not changed since the copy; the copy is the current file, not a pre-edit version.
+- `byteSource: 'mirror'`: `SEED_MIRROR_ROOT` = `content-seed/from-drive`, stated to contain 117 tracked files. The test does not use `google_drive/`.
+- Fixture `tests/support/t14-position-fixture.ts`: 15 lines; last line `}`.
+- Parity test `tests/integration/t14-published-programme-lessons.test.ts`: whole file 8,229 bytes, `94cfacbe…7242` (unchanged from §177). Chunk 2 of 6, lines 26–50: 1,474 bytes, SHA-256 `7794d9a26ab904593def929a23c81fe4fa709d86a826eff269961425780c2acf`.
+- Clean diffs against `8d4a85b8`: outstanding.
+
+**Checks made by Arena 1.**
+1. Chunk 2 written to `/tmp/arena-check/t14-chunk2.txt`: 25 lines (line 25 blank), LF endings. 1474 bytes; SHA-256 `7794d9a2…2acf`. **Match.** Chunk 1 (§177) ends at `await admin.connect();` on line 25; chunk 2 begins at line 26, consistent.
+2. Row 204: accepted as the current file. Its earlier label as a `2026-12-04` review copy is not evidence of a pre-edit state.
+3. Byte source: `content-seed/from-drive` with 117 tracked files is stated, not verified. Required evidence: `git ls-files content-seed/from-drive | wc -l` output, and the MD5 of each mirror file checked against manifest v0.2. Manifest v0.2 MD5s are in the vault copy, so the check can be compared line by line.
+4. **Migration 0023 applied inside the test (line 26).** The test reads `database/migrations/0023_t16_scenario_read.sql` and runs it. That file is untracked and unapproved (§161). A committed test that runs an unreviewed migration is not acceptable. Blocking until 0023 is reviewed and committed, or the test is removed from the commit set.
+5. **Publish shortcut (line 31).** `UPDATE public.content_lesson_version SET published = true` is run through the owner pool for all rows. §87 permits a synthetic pre-published insert only in a guarded disposable database. The 0020 trigger refuses `published = true` except on the simulated owner path. Arena 2 must state (a) the guard target for `withDisposableDatabase` and that it is not `academy_test`, (b) how the 0020 trigger accepts this UPDATE, and (c) that the shortcut skips the `review_flags` and `extraction_status` checks, so the test proves inclusion, not publication gating.
+6. The test reads the 117 rows back through `owner` and selects through `academy_app` via `published_programme_lessons($1)`. The role separation is correct.
+
+**Decisions.**
+- A. Row 204: accepted as the current `read-service.ts`, not a pre-edit copy.
+- B. Fixture (206): accepted as complete at 15 lines.
+- C. Chunk 2 of 6: verified.
+- D. Parity test (205): not accepted for commit. Blocked by items 4 and 5 above. Chunks 3–6 required.
+- E. Byte source: accepted as stated, pending the `git ls-files` output and MD5 check (item 3).
+- F. Freeze stays.
+
+**Plan.** Row 3.79.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change and commit; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
