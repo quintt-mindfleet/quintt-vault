@@ -2697,3 +2697,28 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Plan.** Row 3.31 records this report. No approval block is issued. Next: Arena 2 answers items 1 and 4 in text; Arena 1 reviews the wrapper and the revised event handling; the Founder is told the expected outcome before any run.
 
 **Held.** Mac commands; the Platform script commit as approved; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
+
+## 149. Script and wrapper text received at `04f4904`; follow-up at `0954c9c` not yet reviewed; not approved; controls required (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- `04f4904`: one file changed, `tooling/local/scripts/mac-gate-1-body-scan.mjs` (40 insertions, 40 deletions). Wrapper `tooling/local/scripts/mac-gate-1-body-scan.sh`, full text relayed.
+- SHA-256 at `04f4904`: MJS `22d4e768…d69115a`; wrapper `b69d68c8…b6d5e1`.
+- Follow-up `0954c9c` (revision-event counts removed from PASS, reported as `REVISION_EVENT_FACTS`): MJS `c535def3…a69311`; wrapper unchanged `b69d68c8…b6d5e1`. **Follow-up text not relayed; not reviewed.**
+- `pg` declared as devDependency `8.23.1`, `package.json` line 19 at `04f4904`.
+- Publish reason: built at `mac-gate-1-republish.mjs:101`; prefix `Gate 1 learner-text revision; approval ref: Founder approval 2026-12-05, review §33 option A; new body hash per row.` followed by ` SHA-256: <row body hash>`. Passed to `publish-lesson.ts:65` and recorded in `content_publish_event.reason` by `content_publish_simulated` at `0022_seed_scenario_publish.sql:138`.
+
+**Arena 1 findings.**
+1. **Not approved.** The follow-up's text is missing, so the scan that will run is not the one reviewed.
+2. **The wrapper accepts any descendant of `8d4a85b`.** It checks `merge-base --is-ancestor 8d4a85b HEAD` only. Any later commit passes. The run must be pinned to the reviewed commit (`git rev-parse HEAD` equal to the approved SHA) and to the SHA-256 of both files (`sha256sum -c`), with a STOP on mismatch.
+3. **Reason and function are cited at the wrong commit.** `0022_seed_scenario_publish.sql` was accepted on review (§101); whether it exists at `8d4a85b8`, the commit the write ran at, is not shown. Arena 2 must show `git show 8d4a85b8:<path>` for the function and for `mac-gate-1-republish.mjs:101` at that commit, and the reason string as written then.
+4. **Stderr suppressed.** `exec 2>/dev/null` hides every diagnostic, including database and missing-column errors. It is acceptable only if the MJS prints a fixed STOP code for each failure. Arena 2 must confirm that every failure path prints one, and that no password, connection string or stack trace can appear.
+5. **Mac checkout change.** Running this needs the Mac checkout to move from `7ea67ff` to the reviewed commit. That is a Mac change, parked since §144. It needs its own Founder go, given with the run.
+6. **Reason filter.** The `LIKE` prefix is correct for the string in item 3 and has no `_` wildcard. Accept only after item 3 is shown.
+7. **Event facts.** Reported as facts, outside PASS, as §148 required. Accepted in principle; the follow-up text is needed to confirm it.
+8. **Expected result.** While the database is pre-change (§139), the body comparison will STOP. This is the expected outcome and is what the Founder must be told before any run.
+
+**Required from Arena 2 (text).** (a) `git show 04f4904..0954c9c -- tooling/local/scripts/mac-gate-1-body-scan.mjs` in full; (b) the final SHA-256 values; (c) the item 3 `git show 8d4a85b8:` extracts; (d) the wrapper with the commit pin and checksum checks added (item 2), and the STOP codes for item 4; (e) the one-line Mac commands to fast-forward to the reviewed commit, run as `bash <path>`, with the path checked.
+
+**Plan.** Row 3.32 records this. No Mac command, no approval block, no Founder question yet.
+
+**Held.** Mac commands and checkout change; row edits, unpublish, republish and `academy_test` writes on any database; extraction patch; fail-closed commit; read path and 0023; 11-pack batch; 12-pack publish; R-5.
