@@ -2080,3 +2080,19 @@ Scratch replay of the three pairs reproduces `d10f9258999a4720a09d0e8a2dc418ba20
 If no npm package matches the target major version, stop and report the closest available versions. Do not substitute a different major version without my approval.
 
 **Held.** Scenario load implementation until diff approval (§117); Agriculture load; T16 read path and title change; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 121. Disposable one-row Agriculture load: implementation approved in scope, commit held for scope check (Arena 1 decision, 2026-12-05)
+
+**Reported (Arena 2).** PostgreSQL 16.16 installed under `/tmp` from `@embedded-postgres/linux-x64@16.16.0-beta.19` (target major 16 from `postgres:16-bookworm`); `initdb` and `pg_ctl` report 16.16; no repository dependency change. Test run passed (2 tests) on a fresh disposable database: migrations 0001–0022 applied in order; the 0022 checksum `1ae62cb3…c97b` equals the approved hash; one row loaded; `published=false`; `review_flags=0`; extraction clean; zero publish events; cleanup logged. No `academy_test`, shared or Mac database.
+
+**Design accepted.** Arena 2 implemented the one-row path in a separate module (`tooling/content-seed/load-disposable-scenario.ts`) rather than changing `selection.ts` and the normal loader. That keeps the regular loader untouched, which is the safer route. Accepted in place of the §117 site list.
+
+**Conditions before commit.**
+1. **Commit scope.** Only: `tests/integration/content-seed-scenario-disposable.test.ts` (new); `tooling/content-seed/load-disposable-scenario.ts` (new); `tests/support/disposable-schema.ts` (0001–0022 inventory); and the `export` on `parseArgs` in `load-content-seed.ts` if it is needed. Nothing else.
+2. **Working-tree title edits are excluded.** The worktree also contains earlier title-related edits (in `load-content-seed.ts`, `extraction.ts` and `content-seed-extraction.test.ts`). The title logic is held (§114). These must not be committed with this change. Arena 2 lists `git status` and `git diff --stat` for every modified file, and states which are excluded.
+3. **Full diffs in text.** Send the complete `diff -u` of `disposable-schema.ts` and of `load-content-seed.ts` against the committed base (not an excerpt). Send the full text of the new two files, which are new, so no diff is needed. Confirm the imports used by the new module (`countReviewFlags`, `parseManifest`, `SelectionError`, `extractLearnerBody`, `reviewStopCheck`, `md5OfBytes`, `openSeedPool`, `parseDriveIndex`, `UPSERT_SEED_ROW_SQL`) are exported and unchanged.
+4. **Add an assertion.** The test asserts that applied migration 0022's SHA-256 equals `1ae62cb3977e6f8743f59259e0c509e384d99fb8df691f8fdca6d4b86bf4c97`, not only that it is 64 hex characters.
+5. **Post-commit run.** After the commit, on a clean tree, rerun the single test file and report the output. Then push fast-forward only and send `ls-remote`.
+6. **Not run.** Do not run the T13 loader suite, `postgres-roles.test.ts` or any `academy_test` test. No publish call. No Drive or canonical-manifest write.
+
+**Held.** Commit and push until conditions 1–4 are met and I approve. Agriculture load into any non-disposable database; scenario read path and title change (T16); `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
