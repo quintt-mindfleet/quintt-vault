@@ -1962,3 +1962,19 @@ Nothing is approved beyond the decision to approve with named changes. No change
 **Decision record.** Founder answer (see ask_user reply) recorded here once given.
 
 **Held.** Manifest write; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 113. Founder decision: scenario lessons show the approved H1 title (Founder, ask_user, 2026-12-05)
+
+**Decision.** The Founder chose "use approved H1 for scenario rows" (recommended option). Scenario lessons (the FDE scenario packs) show their approved H1 title. Existing course titles are unchanged.
+
+**Scope (Arena 1 approval, text).** The change is limited to the title shown for published scenario lessons:
+1. Scenario rows only: rows whose `seed_decision` is `seed-scenario`. No other row changes.
+2. Source of title: the first level-1 heading (`# `) of the published body. The heading is the approved learner text, not a new string.
+3. Fail closed: if the body has no level-1 heading, or more than one, the title is refused, not guessed. No fallback to the filename.
+4. No schema change, no new column, no loader change, no edit to stored bodies, no version tag change.
+5. Tests: a disposable database; a scenario row shows the H1; a course row still shows the filename title; a body with no heading or two headings is refused. No publish outside the disposable database.
+6. Learner exposure: only the approved title, through the existing rendering. No front-matter field reaches learners.
+
+**Still open.** Agriculture manifest (front-matter pair missing; read-only before-match count requested in §112). Title change: Arena 2 proposes the change in text for Arena 1 approval before implementation. No code change before that approval.
+
+**Held.** Manifest write; repair script; load; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
