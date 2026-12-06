@@ -3202,3 +3202,32 @@ Consequences:
 **Plan.** Rows 3.56 and 3.57.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 163. Arena 2 working-tree snapshot: backup reported; inventory incomplete (54 of 206 rows); one malformed hash; Markdown-mangled paths; freeze stays (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Statement that no reset, checkout, clean or stash ran, and no further repository edits. Backup archive `/tmp/quint-academy-platform-working-tree-2026-12-04-full.tar.gz`, reported SHA-256 `2561d928…02a3`, 64 MB, excluding `.git`. Inventory rows 001–054 only, with porcelain status, path, SHA-256 and classification.
+
+**Checks made by Arena 1 (vault and session record).**
+1. Post-copy hashes for the four Platform code files and 0023 match the values Arena 2 reported in §162 and §161: `extraction.ts` `c8f74f67…`, `load-content-seed.ts` `57a49955…`, `content-seed-extraction.test.ts` `f57940db…`, `read-service.ts` `a57a6607…`, 0023 `fb8394a8…`. These are consistency checks against Arena 2's own reports, not independent evidence; the Platform files are not readable from here.
+2. Google Drive mirror hashes for the FDE agriculture scenario (`ab423dbf…`) match the vault copy recorded in the review file. The banking (`941cbd3b…`) and education (`1f2f5f7b…`) hashes match the 11-pack source SHA-256 values in the session record; they are not in the vault review file.
+3. Manifest v0.2 MD5 `e13ebedd…` and v0.3 MD5 `3695fd3e…` are recorded in the vault. Arena 2 reports SHA-256 only for `google_drive/academy-content-seed-manifest-v0.2.tsv` and `…-v0.3.tsv`; the MD5 values are needed to match them.
+
+**Defects in the inventory.**
+1. Only 54 of 206 rows. The remaining 152 are not in the message.
+2. Row 054 SHA-256 is malformed: 63 characters plus a `?`.
+3. Paths are Markdown-rendered (`[name](http://name)`), so they are not raw git paths. The inventory must come from `git status --porcelain -z` (or the equivalent raw listing), with no rendering.
+4. The "Google Drive mirror" entries under `google_drive/` are untracked copies of Drive content at repository root. Classifying them as "scratch" does not make them safe to commit. They must not be committed or pushed. Their location and purpose are Arena 2's to state; any deletion needs my approval.
+
+**Backup.** The archive is at `/tmp`, which the sandbox snapshot rules do not persist. Arena 2 states whether a copy exists in a persisted location, and reports the archive's file list (`tar -tzf`, count and total size) as well as its SHA-256.
+
+**Decisions.**
+- A. Freeze stays. No further Platform edits, resets, checkouts, cleans, stashes or deletions.
+- B. Inventory: not accepted. The complete raw `git status --porcelain -z` for all 206 paths, with per-file SHA-256 and classification, is required before any cleanup decision. Row 054 is re-reported with a valid hash.
+- C. `google_drive/` mirrors: not to be committed or pushed. Arena 2 states how they are ignored or kept outside Git.
+- D. Backup: accepted as reported, not verified. Durability and file list required (see above).
+- E. Manifest MD5 values required for the two `google_drive/` manifests.
+- F. Cleanup of any file: no decision yet. Each candidate removal goes to me as a list, with its classification and its reason, before action.
+
+**Plan.** Rows 3.58 and 3.59.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5. 0024 deferred. No database reads by Arena 1 under this entry.
