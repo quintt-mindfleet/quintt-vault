@@ -2162,3 +2162,11 @@ If no npm package matches the target major version, stop and report the closest 
 **6. Founder-facing wording.** Any replacement sentence (the neutral scope statement; the two article corrections) is learner text. It goes to the Founder in the batch with exact before and after text. Nothing is applied before approval.
 
 **Held.** T16 read-path code; `0023`; the extraction diff; any title change; the 11-pack batch approval; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 126. Founder keeps the approved Agriculture H1; 12-pack title pattern deferred to one batch (Founder, ask_user, 2026-12-05)
+
+**Decision.** Option A: keep the approved H1 `FDE Agriculture and Food Scenario — Request Review Companion`. No change to the candidate, the manifest or the hash (`d10f9258…f328`). A single title pattern for all 12 scenario packs is decided later, in one Founder batch.
+
+**Next (Arena 1).** Arena 2 proceeds with: (1) the written read-path spec (§125); (2) the fail-closed extraction proposal in place of sentence removal (§125 item 3); (3) corrected `0023` literal SQL with provenance, for approval (§125 item 4); (4) the 11-pack batch of SHA-256 values and extraction results, from temporary staging only (§125 item 5), with each proposed wording change shown as exact before and after text for the Founder.
+
+**Held.** T16 read-path code; `0023` until approval; extraction diff until approval; any title change; 11-pack loads and publishes; 12-pack publish; R-5; Mac; `academy_test`.
