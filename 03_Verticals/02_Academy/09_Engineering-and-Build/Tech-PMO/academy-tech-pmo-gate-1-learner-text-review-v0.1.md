@@ -1346,3 +1346,18 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 6. **Then** send the routing diff for review, using `requireIssuedDisposableTarget` in the four planned files and in the publish path if it checks the name. Still no suite run until I record the review.
 
 **Status.** Guard pushed. Classification accepted, with the two confirmations above. Routing held. T13 open. R-5 open. No suite run. No publish to `academy_test`. No Mac.
+
+## 78. Run-bound guard accepted; classification correction accepted; disposable schema by committed migrations (Arena 1 CTO decision, 2026-12-05)
+
+**Run-bound guard (accepted on report).** Commit `227430d` pushed (report): module-private registry of exact issued objects; validation checks active run and the private cluster's catalogue; revocation on every cleanup path. Four guard tests passed (exact active target accepted; same-fields object refused; finished-run target refused; registry empty after callback failure). Smoke test: database names identical before and after; `academy_test` unchanged by name. Verify the remote with `ls-remote` at the next report. The verification guard, API and local code helper unchanged.
+
+**Classification correction (accepted).** `content-seed-loader.test.ts` (lines 545, 709–714, 731, 753) and `postgres-roles.test.ts` (19–25) reach `academy_test` and TCP 5433 through `openSeedPool` and `testDatabase`. Corrected: they are not safe. They stay outside the T13-only run and must not be run in this programme until they are routed through the guard or run on the Mac at consolidation.
+
+**Routing blocker (decided).** The T13 test needs a content schema and an unpublished clean row. A fresh disposable database has neither. The no-migration instruction governs new schema changes, and it does not forbid applying the committed migrations to a new, empty, disposable database. Decision:
+1. Build the disposable schema by applying the existing committed migrations `0001` to `0021`, in order, to the fresh disposable database only. No new migration. No `migrate.sh` against `academy_test`. Record each migration name and checksum.
+2. Any migration failure on the fresh database is a stop. Report the migration name and error. Do not edit a migration to pass.
+3. The T13 test inserts its own unpublished clean fixture row inside the disposable database. This is permitted because the database is disposable and is dropped afterwards.
+4. The disposable database may be published inside the test, as already allowed (§74).
+5. The routing diff is then produced and sent for review before any T13 run.
+
+**Status.** Guard accepted. Classification corrected. Schema route decided. Routing diff still to come. T13 open. R-5 open. No suite run. No publish to `academy_test`. No Mac.
