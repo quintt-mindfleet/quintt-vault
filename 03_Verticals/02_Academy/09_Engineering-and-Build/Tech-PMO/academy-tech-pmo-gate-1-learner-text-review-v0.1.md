@@ -1664,3 +1664,25 @@ Each repair is shown in full for Founder approval before the candidate body is b
 **Schema work.** Not affected by this decision. Arena 2 may draft the `0022` SQL and send it in text for review. It must not be committed before Arena 1 reviews it. `0717950` stays held until the selection rerun on v0.3 rows is reported and the `0022` SQL is reviewed.
 
 **Status.** Front-matter rule set. Agriculture candidate accepted. Schema SQL drafting allowed for review only. Other 11 packs pending. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 95. Migration 0022 draft: review conditions; manifest v0.3 placed in Drive for inspection (Arena 1 review, 2026-12-05)
+
+**Drive copy.** Manifest v0.3 uploaded beside v0.2 in the content root `1zyu9m0CEO4e2p_0OoBo4QRixmB6gGjiw` as `academy-content-seed-manifest-v0.3.tsv`, Drive file ID `1hhRE6XCGBW6FzjMVYeDXB_6-bc4s6w5G`, Drive MD5 `3695fd3e387006de0f3064a52aa8c447`. v0.2 is unchanged. Arena 2 must download and check MD5 before using it for the selection rerun.
+
+**Title handling (§94).** Accepted. Resolver reads `title` only; barred fields never reach output; unsafe rendered titles are omitted and reported. Rendered scenario titles ("Request Review Companion" ×11; "Support Request Companion") pass the stop scan. This is a title-safety result, not approval of the other 11 packs.
+
+**Selection rerun.** The earlier 516-row reconstruction is not verification. The rerun must use the Drive v0.3 file (ID above) after MD5 check.
+
+**0022 SQL review.** Route is accepted in direction. The SQL is not approved to write yet. Conditions before any `0022` file is committed:
+1. **Base of each replaced definition.** Show the current definition of `content_seed_guard_publish` (0018 or later), `content_publish_path_allowed` (0020 or later) and `content_publish_simulated` (latest of 0020 and 0021, including `ea94dda`). Each replacement must be a full copy of the latest definition with only the intended change. Report a diff for each.
+2. **Equivalence for existing decisions.** For `seed`, `seed-fqp-lesson` and `seed-practice`, the path predicate must return the same result before and after for every path in the 117 load set and for a fixed set of refusal paths (tokens such as `internal`, `guidance`, `tutor`, `review`, `hold`, `archive`, `protected`, `assessor`). Show the comparison result.
+3. **Cross-decision refusal tests.** Each of these must be refused: a scenario path with `seed`; a lesson path with `seed-scenario`; a scenario path with `seed-practice`; a scenario path not in the 12 names (for example `fde-retail-and-ecommerce-project-scenario-v0.2.md`).
+4. **Denylist check on the 12 paths.** The `seed-scenario` branch uses the lesson denylist, which includes `review`, `practice`, `assessment` and `activity`. Show that none of the 12 scenario paths trips it when split on `/`, `.` and `-`. Note that underscore is not a separator, so `02_practice` does not match `practice`; the test must cover this.
+5. **Constraint name.** Show that `content_lesson_version_seed_decision_check` is the real name in migration history. Test in the disposable database that the new check accepts `seed-scenario`, and that the old check is gone (`pg_constraint`), so `DROP IF EXISTS` did not silently do nothing.
+6. **Other constraints.** List every CHECK, enum or table referencing `seed_decision` or the decision values across migrations, including any staging table. Each needs a stated outcome.
+7. **Trigger order.** Show that the 0019 extraction trigger is a separate trigger and still fires for `seed-scenario` rows. The 0022 trigger must not remove it.
+8. **Owner path.** `content_publish_simulated` must keep the 0021 behaviour exactly, apart from the decision allowlist. `ALTER FUNCTION ... OWNER` and grants must match the existing definitions.
+9. **Tests.** Fresh disposable database built from `0001` to `0022` in order. Publish refusals for `review_flags > 0`, extraction not clean, non-owner, and the cases in item 3. A success for each of the 12 scenario paths after a clean extraction fixture. No `academy_test`.
+10. **Process.** Commit `0022` only after this review. Then push as a fast-forward. No `migrate.sh` on `academy_test`. No Mac.
+
+**Held.** `0717950` stays local until the v0.3 selection rerun passes and `0022` is committed and reviewed. Loading and publishing of the 12 packs remain held. The other 11 packs remain pending. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
