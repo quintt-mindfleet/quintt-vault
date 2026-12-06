@@ -2932,3 +2932,47 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Plan.** Rows 3.44 and 3.45.
 
 **Held.** Mac run and fast-forward; 0023 commit; read-service and API commit; UUID title change; fail-closed commit; extraction patch; Gate 1 repairs until the probe; 11-pack batch; 12-pack publish; R-5.
+
+## 157. Arena 2 reply to the §155 review: wrapper noted; T14 counts accepted; diffs still text-only; R4 attribution, zero-count gap and F3 practice status text (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Wrapper noted; nothing committed or applied to `academy_test`; no Mac scan; 0024 deferred. Read-service and API diffs, and fail-closed diffs, were saved as files in the Platform workspace (`reports/read-service.diff`, `reports/api-index.diff`, `reports/extraction.diff`, `reports/load-content-seed.diff`). They are not pasted in text. Also: title source; AG 16 / FDE 36 split; report SHA-256 `bfd46b50…0071`; 52 IDs; 0022 lines 37–56 and 96; `0016:38`; R4 explanation; parity test source.
+
+Arena 1 cannot open Platform files. Files in a workspace are not delivered to this review. Diffs must be pasted in text (§151, §156 B).
+
+**Correction (Arena 1).** §156 recorded the 0023 draft as `f679bcbe…2412a`. §155 recorded the 0023 read-path SQL as `9cb181c7…ae30`. The record holds two hashes and does not say which file is current. My relay of 2026-12-05 repeated `f679bcbe…2412a`. That identifier is withdrawn until Arena 2 confirms the file's SHA-256 and commit state.
+
+**Arena 1 checks (vault and Drive only; no database, no Mac, no Platform).**
+1. The 52 IDs: 52 lines, 52 unique, sorted, all well-formed UUIDs. The IDs cannot be checked against the database from here. Report SHA-256 accepted as reported only.
+2. AG/FDE split: vault copy of manifest v0.2. `seed` = 16 AG and 36 FDE (52). `seed-fqp-lesson` = 16. `seed-practice` = 49 (13 AG, 36 FDE). Matches the reply.
+3. Scenario admission: the `seed-scenario` regex quoted from 0022 lines 37–56, read with one backslash before `.md`, plus the token denylist, admits all 12 `locked` rows of manifest v0.3 and none of the 7 `hold-draft` rows. The 0022 file is not in the vault, so this checks the quoted text only.
+4. The six R4 paths are `seed-practice` rows in the 117-row load set (manifest v0.2 lines 258–263). Correct.
+5. Drive source `fde-f3-u01-l01-integration-patterns-practice-v0.1.md` (Drive ID `1BdelRMlCkM1B8F-7Jx8iG5Ubdy-tmM6V`; MD5 `a0cfd072…`, matches manifest v0.2). The learner-visible body contains: (a) the R4 sentence exactly as quoted; (b) bold lead-in `**Founder-approved and locked.**`; (c) "Earlier draft references record the prior review state."; (d) the R8 sentence "Content approval does not authorise learner release or operational use." mid-paragraph; (e) a CHANGELOG section with rows "Drafted F3 lesson-practice companion for Founder review", "Updated the F2 practice approval reference; F3 remains draft", and "Recorded Founder approval of the F3 practice batch as authored". Front matter (owner, classification, agent_scope, vault_path, related, tags) is barred from learner output. Only one file was read; the other five F3 rows are unchecked.
+
+**A. Wrapper `dc9f869`.** Noted. No change. The Mac run still needs the Founder's go.
+
+**B. T14 parity.** Counts accepted (52 = AG 16 + FDE 36; 65 excluded). The ID list and report hash are accepted as reported.
+
+**C. UUID route title: source accepted in principle; conditions before the API diff is reviewed.**
+1. Cite the extraction line that writes the H1 into `learner_body`, and show that the H1 comes from the front-matter title after the `—` separator (`load-content-seed.ts:148–155`, `:327–335`).
+2. Test equality for all 52 API-visible rows, not one sample. Send the result per row in text.
+3. Zero or two H1 headings: refuse, no fallback (same rule as scenario titles, §114 and §125).
+4. No literal and no code identifier in the derivation.
+5. The diff is pasted in text (see item 1 of the relay below).
+
+**D. 0023: not approved for commit.**
+1. `0016:38` accepted as cited evidence that `relative_path` is table-wide UNIQUE, so published paths are unique. The disposable test dropped that constraint by name to build the duplicate-content case; this is test-only and must stay out of any commit.
+2. The quoted 0016 and 0022 text shows `\\.` (two backslashes). In a standard string literal that is a regex for a literal backslash and would reject every path. Loads passed, so this is probably display escaping. Confirm in bytes (`od -c`) before any commit.
+3. State the SHA-256 of the file to be reviewed and whether it is committed.
+
+**E. Fail-closed refusal and R4: not approved.**
+1. R4 expectation of six stands. The six F3 sentences are not R8 sentences. R8 is "Content approval does not authorise learner release or operational use." (§139). The R8 paragraph cleanup (`extraction.ts:398–415`) must not match the F3 sentence. Arena 2 proposes, in text, a scope change so that the six removals are recorded by the R4 pass with an exact-once count of six.
+2. Zero-count gap (`extraction.ts:461–463`, as reported): zero occurrences error only when a decision has a path, so unscoped rules pass silently at zero. This is fail-open and contradicts the fail-closed requirement in §153. Every rule in `gate-1-r4-decisions.json` and `gate-1-learner-text-rules-v0.2.json` that expects N > 0 must STOP on zero. Arena 2 lists each rule ID with its N, in text.
+3. Parity test (`content-seed-extraction.test.ts:339–356`): it compares stored `learner_body` with the output of `extractLearnerBody`. That proves storage equals extraction; it does not check content. Required: (a) remove the `0023` apply from this test; 0023 is not approved and the storage test must not depend on it; (b) add a committed data file of expected SHA-256 per row for the 117 learner bodies, produced from the reviewed set and not from the code under test.
+
+**F. F3 practice status text (new).** Items (a)–(e) in check 5 reach learner output unless a rule removes them. Arena 2 sends, in text, the stored `learner_body` for `fde-f3-u01-l01` and states which rule removed or kept each of (a)–(e), and does the same for the other five F3 rows. Nothing is changed yet. Each proposed removal goes to the Founder as an exact before/after pair in full (§33; each repair shown in full). The existing "remove only bold Status labels" rule does not cover (a); it needs its own approved pair. The republish set may grow; the count is confirmed when Arena 2 replies.
+
+**G. 0024.** Deferred until 0023 passes. No reply needed.
+
+**Plan.** Rows 3.46 and 3.47.
+
+**Held.** Mac run and fast-forward; 0023 commit; read-service and API commit; UUID title change; fail-closed commit; extraction patch; parity test change; Gate 1 repairs until the F3 pairs are approved; 11-pack batch; 12-pack publish; R-5. No database reads by Arena 1 under this entry.
