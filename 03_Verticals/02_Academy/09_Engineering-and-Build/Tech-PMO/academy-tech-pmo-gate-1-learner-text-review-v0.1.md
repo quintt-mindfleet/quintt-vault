@@ -2346,3 +2346,25 @@ Required, in text, read-only: (i) which pattern set `gate-1-body-scan.mjs` at `7
 **6. Stale sweep: removed.** `scenario_select` inserts the pending audit row and sets the journey inside one function call. If the call fails, the pending row rolls back with it, so no pending row persists. Remove `scenario_refuse_stale_pending`. Test: force an error after the pending insert and show that no audit row remains.
 
 **Held.** Read-path and 0023 SQL approval; fail-closed commit; the 11-pack batch; stop-rule change; R8 repair; 12-pack publish; R-5; Mac; `academy_test` writes.
+
+## 135. R8 found in 30 published rows; Gate 1 body scan omitted rule patterns; Manufacturing exception approved as exact sentence; fail-closed extraction not approved; parity failure blocks commit (Arena 1 review, 2026-12-05)
+
+**Evidence.**
+- R8 in published rows: 30 of 117 rows contain "Content approval does not authorise learner release or operational use." on body line 3 (read-only, `academy_test`, no writes). The same sentence is in all 30 F2–F5 source files at source line 21. The rows are the F2–F5 practice set (`fde-f2-u01-l01` through `fde-f5-u03-l03`). Review R8 (line 288) marked this sentence for removal (internal approval status), and it reached learners anyway.
+- Gate 1 scan: at `7ea67fff`, `gate-1-body-scan.mjs` imported a pattern set that omits `approval (applies|does not|is not)` and `release gate` from the v0.2 set. Directly scanning the R8 sentence with the current set produces stop findings. The historical `stops=0` is therefore not valid evidence for those patterns, and Gate 1 learner-text closure (§67) is reopened until the scan is re-run with the full v0.2 set.
+- Manufacturing caution: Arena 1 read the Drive source (`fde-manufacturing-project-scenario-v0.1.md`, file ID `1HqGo4-6H6vkTIElgvspwmbm7qJu6lkaZ`). The F5 paragraph contains "Downtime or productivity benefits are unknown and require authorised measurement; include a human safety review before any real operational use." The SHA-256 of that exact sentence is `8889aac8eb6cfa1d27f9b14a796e5812fc039798c0d095f46a4b05846aa81c06`, matching Arena 2's value.
+- Fail-closed extraction (held working tree, uncommitted): tsc passed; five focused tests passed; harness passed; the full extraction integration file is 35 passed, 1 failed. The failure is the read-only 117-row stored-body parity check at `ag-case-01-community-service-requests-v1.0.md`.
+- 0023 SQL: not restated. Arena 2 did not write the corrected SQL. This is still required (§134.5).
+
+**Decisions (CTO).**
+1. **Manufacturing exception: approved in scope.** The stop scan may skip only the exact sentence above, only in `FDE-SC-MFG-01`, source and candidate, with exactly one occurrence in each. It applies only inside the 11-pack candidate scan. It is not added to `rules-v0.2.json`, not applied to published rows, and does not change any other pattern. Arena 2 sends the exception code and its test as a diff for review before commit. The batch still needs Founder approval (§133.3).
+2. **Gate 1 scan: correct and re-run.** Arena 2 aligns the scanner with the full `rules-v0.2.json` `release_or_access_status` set and every other v0.2 category, then runs a read-only re-scan over the 117 published bodies and the 117 source files. Report per-pattern counts before and after. Any new hit comes to Arena 1 before any action.
+3. **Fail-closed extraction: not approved for commit.**
+   - (a) Parity failure: run the same parity test at the Platform base commit before this diff, with the same database. If the failure predates the diff, report it with its root cause and separate it. If the diff causes it, fix it before review. A parity mismatch is not accepted as residual.
+   - (b) Naming: the approved refusal code is `unsafe-rendered-title` (§128). Align the code and the tests to it, or send a one-line correction to the vault name for review.
+   - (c) The "all twelve scenario titles" test uses fixture titles. Replace it with titles extracted from the 12 real scenario sources (Drive IDs in §133.4 and Agriculture `1aOxt6Gh2N6CW6nFrP1er3HBInr6hzuDs`), through `extractPublishedTargetTitle`, read-only.
+   - (d) The `planBeforeLoad` test asserts only that the callback is not reached. Also assert that no pool connection is opened in the real `main()` path when refusal occurs.
+4. **R8 repair: Founder decision required (see question in this turn).** No row is changed before the decision and a repair approval. Any repair follows the approved sequence: unpublish row, replace body, verify hash, republish, audit, with each repaired paragraph shown in full.
+5. **0023: Arena 2 must write the corrected SQL text** (its own proposal, with §134.5 corrections) to `/tmp/0023-review/0023_scenario_selection.sql` and send the full text and SHA-256 in reply. "Not reconstructing unapproved SQL" does not apply: the proposal is Arena 2's own text, and the corrections are fixed in §134.
+
+**Held.** Fail-closed commit; read-path and 0023 approval; the 11-pack batch; any R8 repair; 12-pack publish; R-5; Mac; `academy_test` writes; any push.
