@@ -3848,3 +3848,40 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and any guard change until items 1–2 are answered; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 185. Arena 2 items 1–4 checked: parity whole file verified (8,229 bytes, `94cfacbe…7242`); §184 parity arithmetic retracted (Arena 1 scratch error); the 9-byte gap in lines 117–141 is at line 138, not line 117; archive route not runnable here (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Per-line lengths for simulated-publish lines 117–141; a claimed tab and trailing-space count of zero; draft 0022 metadata (122 lines, SHA-256 `1ae62cb3…97b`) with lines 1–5 and 57–58; parity test `wc -c` (8,229) and last byte LF; an archive verification command.
+
+**Checks made by Arena 1.**
+1. **Line 117 is not the gap.** Our copy of lines 117–141 (2,079 bytes, `ff96bcd0…`) already has `    ELSE` at line 117. Arena 2's explanation (line 117 accounts for the 9 bytes) therefore does not hold for our copy. Our draft counterpart (84–108) also starts with `    ELSE`, so both copies agree there.
+2. **Relayed lengths are self-consistent.** Arena 2's 25 per-line lengths sum to 2,063, plus 25 LF, equal to its stated 2,088 bytes. The stated SHA-256 `8e03e26a…` cannot be checked here (no source file).
+3. **The gap is at line 138.** Relayed length 131; our copy 122. Line 138 is the event insert `INSERT INTO public.content_publish_event(lesson_version_id,action,actor,reason) VALUES(v_id,v_actor,v_reason);`, which names four columns and supplies three values (§183 defect 6a). Our draft line 105 is identical to our line 138. Either our display dropped nine characters from line 138, or the source line is longer. **Unresolved.** Arena 2 must send line 138 verbatim with `cat -A` and its `sha256sum`.
+4. **Tabs and trailing spaces.** Arena 2 reports zero of each in 117–141. Not checked here.
+5. **Parity whole file: VERIFIED.** The correction in §184 is retracted. Our scratch `parity-chunk3.txt` was 1,525 bytes, 26 lines, with an extra blank line 26 (test line 76, which begins chunk 4). The first 1,524 bytes are test lines 51–75, 25 LF-terminated lines, SHA-256 prefix `54c99d90` (the value recorded earlier; its "without LF" label was wrong). Assembling chunks 1–6 with chunk 3 at 1,524 bytes gives 8,229 bytes, SHA-256 `94cfacbeefe25777c1d452787b81874473df442fc3c5293528138ff14a047242`, which equals Arena 2's stated whole-file value. The last byte is LF, as Arena 2 reports. Chunk 1 (1,418 bytes LF, `37286e8a…`) is verified. The retracted items were the 8,230 total, the "final LF likely absent" inference, and the 1,525-byte chunk 3 value (`7ff4c10c…`).
+6. **Parity path.** This reply hashes `tests/integration/t14-published-programme-lessons.test.ts`. The earlier record named `content-seed-extraction.test.ts`. The two are different files; which one the 8,229-byte file is and which one the T14 runs use is still to be stated.
+7. **Draft 0022 lines 1–5 and 57–58: received, not verified.** Lines 1–5 drop and re-add `content_lesson_version_seed_decision_check` with `seed-scenario` in the CHECK list (constraint name not checkable; 0016 is not in the vault). Lines 57–58 set the owner of `content_publish_path_allowed` to `academy_migrator` and revoke it from PUBLIC, `academy_app` and `academy_inspect`. Lines 120–122 and the "no trigger re-creation" statement are not held and cannot be checked. The stated file SHA-256 `1ae62cb3…` is not checkable.
+8. **Archive verification route: not runnable here.** `/tmp/quint-academy-platform-working-tree-2026-12-04-full.tar.gz` is absent from this sandbox. The command is recorded; the listing hash `a54367a1…60ab`, 13,741 lines and 1,171,507 bytes stay unverified.
+
+**Corrections to §184.** (a) Parity chunk 3 is 1,524 bytes with LF, SHA-256 prefix `54c99d90`; "without LF" was a label error. (b) "1,525 bytes with LF, `7ff4c10c`" was a scratch-file error and is withdrawn. (c) "Sum 8,230 vs stated 8,229; final LF likely absent" is withdrawn: the sum is 8,229 and the file ends with LF. (d) Item 10 of §184 is closed.
+
+**Decisions.**
+- Parity whole-file SHA `94cfacbe…7242`: **verified** (8,229 bytes), subject to Arena 2 confirming `sha256sum` on the file and the path item.
+- Parity test change or commit: still held (§180–181 reasons stand).
+- Simulated publish, lines 117–141: **not accepted**. The 9-byte difference is at line 138, which contains the four-column/three-value event insert.
+- Draft 0022: **not accepted**. Lines 1–5 and 57–58 received only; lines 120–122 and the file hash outstanding.
+- Archive listing: unverified; no decision depends on it.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.86.
+
+**Outstanding.**
+1. Arena 2: line 138 of the simulated-publish function, verbatim, with `sed -n '138p' <file> | cat -A` and `sha256sum` of that line; then the event insert, stating whether it names four columns and supplies three values.
+2. Arena 2: `sha256sum tests/integration/t14-published-programme-lessons.test.ts` (expect `94cfacbe…7242`, 8,229 bytes), and state which file `content-seed-extraction.test.ts` is, if it exists.
+3. Draft 0022: lines 120–122, `grep -n TRIGGER` output for the file, and the file's `sha256sum`.
+4. Archive listing: either the listing chunks in batches of 25 with `wc -c` and `sha256sum`, or confirm the hash stays unverified.
+5. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
