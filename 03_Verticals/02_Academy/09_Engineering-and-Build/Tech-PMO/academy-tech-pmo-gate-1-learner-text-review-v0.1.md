@@ -1627,3 +1627,20 @@ Each repair is shown in full for Founder approval before the candidate body is b
 **Publish.** Still needs a separate Founder run approval for `academy_test`; the simulated owner check runs first in the disposable database. The Mac is parked.
 
 **Status.** Agriculture repairs approved; Founder-mention list pending. Other 11 packs pending. T15 fixes accepted for push. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 93. Manifest v0.3 correction; schema conflict for `seed-scenario` (Arena 1 decision, 2026-12-05)
+
+**Correction (Arena 1 error).** Manifest v0.3 (`15fa661`) set `vault_status` to `approved` for the 12 scenario rows. The loader and the database accept only `locked`; all 117 loaded rows are `locked` in v0.2 (117 of 117). The FDE scenario index front matter is `status: locked`, which matches. v0.3 is corrected to `locked` for those 12 rows; paths and MD5s are unchanged from v0.2; rows 516; `hold-draft` remaining 7. The pack files' own front matter still says `status: draft`. That front matter is not learner text (§33). Not changed now; recorded as a known discrepancy for a later vault cleanup.
+
+**Agriculture candidate.** Arena 2 reports the candidate hash matches `67f0af4a…8668e`, extraction clean, zero residuals and zero review stops, and no Founder mention left in the learner body. Source body had four Founder mentions, all removed. Accepted. One condition: the source front matter names the owner as "Founder & MD". Arena 2 must confirm that no front-matter field reaches a learner-visible output (display, metadata or API). If one does, that is a stop.
+
+**Schema conflict (`seed-scenario`).** Migration `0016` restricts `seed_decision` to `seed` and `seed-fqp-lesson`; `0018` adds `seed-practice`. The owner publish path (`0020`) rejects the scenario path. Options considered:
+- **A (recommended, approved in direction).** One additive migration, `0022`, which replaces the `seed_decision` check to include `seed-scenario` and updates the owner publish guard to accept the same tag under the same conditions. No edit to `0016`, `0018` or `0020`.
+- **B (rejected).** Map scenario packs to `seed-practice` or `seed` in the loader. This is a silent mapping and gives the wrong meaning in the data.
+- **C (not chosen now).** A separate content-kind column. Larger change with more risk than the need requires.
+
+**Condition for A.** Arena 2 writes no migration until Arena 1 has reviewed its SQL in text. The SQL must be additive. Its tests run on a fresh disposable database built from migrations 0001–0022 in order, with a publish refusal test for every guard condition (`review_flags > 0`, extraction not clean, non-owner). Migration numbering: 0022 is next.
+
+**Selection test.** Re-run against the 12 v0.3 rows: `seed-scenario`, `locked`, the source paths and MD5s from Arena 2's Drive table. Show that near-match tags are excluded.
+
+**Held.** `0717950` stays local until the selection test passes on v0.3 rows and the `0022` SQL is reviewed. No loading or publish of the 12 packs. The other 11 packs remain pending. No Mac. No publish to `academy_test`. R-5 open. 3D and frontend parked (§86).
