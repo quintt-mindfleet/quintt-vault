@@ -4261,3 +4261,33 @@ A disposable run in a freshly created random database is not a shared change and
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 commit or review; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries and role creation; the forced-row test run; B4 commit; B5 execution; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 195. Approval scope recorded: (1) review sign-off of the B4, B5 and B1–B3 drafts plus a disposable test in a freshly created random database; cluster role creation, publish-command commit and 0022 commit held for a separate go. (2) Default privileges: remove the `academy_app` write defaults from the bootstrap and seed tooling, with reviewed text first (Arena 1, 2026-12-06)
+
+**Decision received (Founder, via question response).** Two answers:
+1. **Scope: "Review sign-off + disposable test only."** Approved:
+   - review sign-off of the drafts `review-copies/0022_seed_scenario_publish_b1-b3.draft.sql`, `review-copies/publish-lesson-b4.draft.ts` and `review-copies/academy-content-publisher-bootstrap.draft.sh`, as **text**, subject to the corrections below;
+   - a disposable test in a freshly created, randomly named database, dropped after the run (Arena 1's standing exception), covering the B1–B5 checks (§187 test list).
+   **Held until a separate, explicit go:** creating `academy_content_publisher` in any shared PostgreSQL cluster (including `quint-academy-postgres`); committing the `publish-lesson.ts` change; committing 0022; any `academy_test` change.
+2. **Default privileges: "Yes: remove from scripts, with reviewed text first."** Approved in principle: Arena 2 proposes a diff that removes the `academy_app` write defaults from `tooling/local/init/01-roles.sh`, `tooling/local/scripts/reset-test-db.sh`, `tooling/local/scripts/mac-gate-1-seed.sh` and `tests/support/disposable-schema.ts`, with explicit revokes where a table needs them. Each diff comes to Arena 1 as text before any commit. The Mac seed script is not run.
+
+**Corrections required before the disposable test starts.**
+- **Bootstrap (B5):** the refusal on `academy_test` does not limit a cluster-wide `CREATE ROLE`. The disposable test must create the role only in the disposable cluster or database it owns; a bootstrap that touches a shared cluster is not to be run. The draft must name the cluster it targets.
+- **0023 comment:** the claim that `content_publish_path_allowed()` is the shared policy for `published_programme_lessons` is not true of the join and `WHERE` (lines 118–130). Correct the comment, or add the predicate; text first.
+- **Migration count:** the harness counts committed migrations at `HEAD`. For the disposable run, the harness may use the working-tree 0022 **only inside the disposable test**, without committing it. Arena 2 must state how it does this.
+- **B4:** Arena 2 must confirm whether `publish-lesson.ts` runs direct SQL against `content_lesson_version`, and whether the publisher role then needs SELECT.
+
+**Plan.** Row 3.96.
+
+**Outstanding.**
+1. Arena 2: the default-privilege text of `01-roles.sh` lines 18–30 and `reset-test-db.sh` lines 30–38, with `cat -A` and `sha256sum`.
+2. Arena 2: the default-privilege removal diff for the four files, as text, `diff -u`, with `sha256sum` and `wc -c`. No commit.
+3. Arena 2: the cluster-scoped bootstrap redesign for the disposable cluster only, named, as text.
+4. Arena 2: the 0023 comment correction, `diff -u`.
+5. Arena 2: the direct-SQL grep for `publish-lesson.ts`, pasted.
+6. Arena 2: disposable test plan for B1–B5 in a freshly created random database, with the command, but do not run until the corrections above are in text and I confirm. Dropped after the run; report row counts and the grant audit.
+7. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message. Archive listing unverified.
+
+**Held.** Cluster role creation; `academy_test` queries and changes; `publish-lesson.ts` commit; 0022 commit; 0023 commit or review; read-service and API commit; fail-closed commit; title change; R4 relabel; parity test change or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
