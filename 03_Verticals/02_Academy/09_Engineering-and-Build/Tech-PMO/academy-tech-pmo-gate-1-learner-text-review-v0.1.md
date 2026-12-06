@@ -3957,3 +3957,44 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 188. Publish roles found: owner command `publish-lesson.ts` runs as `academy_app`; Gate 1 96-row republish ran as `academy_migrator`; revoke in 0022 would break the owner command as written; two Arena 2 hashes not reproduced (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Role statements with line references: `publish-lesson.ts` lines 46 and 54 (`academy_app`); `git grep` at `8d4a85b8` for `openSeedPool` (`academy_migrator`) and the `mac-gate-1-republish.mjs` publish and unpublish calls (lines 103, 106, 146); 0020 line 155 with SHA-256 `1f484082…10a4`; draft 0022 lines 1–5 with SHA-256 `7c9f2a1e…232b`; full draft 0022 SHA-256 `1ae62cb3…97b` (as before).
+
+**Checks made by Arena 1.**
+1. **0020 line 155: hash NOT reproduced.** The displayed line with LF is 94 bytes, SHA-256 `2df8b420b777aa8ecb65c62f01f0fd52bcb2c896dbbe023bbb283cc16a2224eb`. Arena 2 states `1f484082…`. The same statement text, as line 122 of draft 0022, reproduced its block hash exactly in §187, so the display is likely correct and the stated hash is wrong. **Not accepted** until Arena 2 sends `sed -n '155p' … | sha256sum` output as pasted text.
+2. **Draft 0022 lines 1–5: hash NOT reproduced.** Our reconstruction of the five displayed lines (with LF, two-space indentation as shown) is 292 bytes, SHA-256 `ebdcc76d…a223f`. Arena 2 states `7c9f2a1e…232b`. **Not accepted.** Arena 2 must send the `sha256sum` output as pasted text, or `od -c` on a short range if the difference is whitespace.
+3. **Owner command role: `academy_app`.** `publish-lesson.ts` lines 46 and 54 connect as `academy_app`, in both the disposable-target pool and the local pool. The owner command is therefore on the same role as the learner API.
+4. **Gate 1 republish role: `academy_migrator`.** At `8d4a85b8`, `openSeedPool()` connects as `academy_migrator` (`load-content-seed.ts:178`). `mac-gate-1-republish.mjs` takes that client and calls `publishLessonVersion` for 96 unpublish-then-publish pairs (lines 103, 106). So the 96-row publish did not run as `academy_app`. It ran under the migration role, which holds DDL rights; that is a separate concern.
+5. **Consequence for the revoke.** A revoke of `academy_app` EXECUTE in 0022 would not affect the 96-row run, which used `academy_migrator`. It would break the owner command `publish-lesson.ts` as written, since that command calls the publish function as `academy_app`.
+6. **Consequence for the rule.** No publish path is owned by a dedicated role. The learner API's role (`academy_app`) can publish via the owner command code path. The Gate 1 run's role (`academy_migrator`) is a migration role used as a publish client. Neither matches the rule that the learner API never publishes, and the owner module (Gate 3, T43–T51) has not been built.
+
+**Decisions.**
+- Draft 0022 line 122 (`GRANT … TO academy_app`): refused (§187 stands).
+- The revoke of `academy_app` EXECUTE: **not approved as written**, because it would break `publish-lesson.ts`. Two options follow (below), both need a Founder decision.
+- Hashes `1f484082…` and `7c9f2a1e…`: not accepted.
+- Draft 0022 (whole): **not approved.**
+- Parity test change or commit: still held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Options for the Founder (risk decision).**
+- **A. Accept for Gate 1.** Keep base 0020's `academy_app` grant, and do not change 0022 or `publish-lesson.ts`. Record the grant as a known residual; close it when the owner role is built at Gate 3. Risk: the learner API role can call the publish function; the owner check is the only barrier.
+- **B. Remove the learner-API publish right now.** Add an additive `REVOKE` in 0022 and move `publish-lesson.ts` to a dedicated owner role, which needs a schema change (role creation) and a Platform code change, each with separate approval. Risk: the change needs work and tests before Gate 1 closes.
+- **C. Hold 0022 until Gate 3.** Keep Gate 1 publish under the existing simulated check only; no scenario publish until the owner role exists. Risk: T16 stays blocked for longer.
+
+**Recommendation: B.** The rule is clear, and a known breach should not carry into Gate 1 close. The additive role and the command change are small, and I can specify them. This needs your decision because it adds a schema role and changes the owner command.
+
+**Plan.** Row 3.89.
+
+**Outstanding.**
+1. Arena 2: `sed -n '155p' database/migrations/0020_*.sql | sha256sum` (pasted output), and the 0020 file hash.
+2. Arena 2: `sed -n '1,5p' database/migrations/0022_seed_scenario_publish.sql | sha256sum` (pasted output).
+3. Arena 2: confirm whether `publish-lesson.ts` has been run against any database, and where, from the Platform log or commit history (no database query).
+4. Founder: choose A, B or C (above).
+5. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message.
+6. Archive listing: unverified.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
