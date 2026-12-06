@@ -1554,3 +1554,39 @@ Findings:
 **Effect on T16.** T16 is no longer held on content or policy. Next: (a) manifest v0.3 and Drive cross-check of the 12 files; (b) learner-text review of the 12 bodies; (c) T16 design for approval (schema and endpoints); (d) implementation and tests on a disposable database after design approval.
 
 **Status.** R-5 open. No Mac. No publish to `academy_test` without a separate Founder run approval. 3D and frontend parked (§86).
+
+## 90. T16 step (a) verified; manifest v0.3 issued; learner-text repairs required for the 12 packs; T15 follow-ups verdict (Arena 1 review, 2026-12-05)
+
+**Step (a) verified by Arena 1.** The 12 vault files under `02_Industry-Scenarios/fde-*-project-scenario-v0.1.md` have MD5s identical to the v0.2 manifest and to Arena 2's Drive MD5s (12/12 MATCH at `9ef6e3c`). Drive folder `17jl0qdDq3I09JuPEBKHZELF9uHhV_9n6` reported by Arena 2; file IDs held in Arena 2's report (not guessed in the vault).
+
+**Manifest v0.3 issued** (`academy-content-seed-manifest-v0.3.tsv`, next to v0.2; v0.2 not edited). 516 rows; paths unchanged; the 12 scenario rows changed from `draft` / `hold-draft` to `approved` / `seed-scenario` (Founder ask_user, §89). Remaining `hold-draft`: 7. Load set becomes 117 + 12 = 129 rows once the repairs below are approved and loaded. The MD5 column is the source-file MD5 (unchanged). Candidate-body hashes come after repair.
+
+**Load-tag implication (Arena 2, held for review).** The loader selects by exact tags. `seed-scenario` must be added to the loader's selection in the Platform repo, with a test that exactly 12 rows are selected and no other tag. This is a code change and is held.
+
+**Learner-text repairs required before any load or publish.** Arena 1 scan of the 12 vault bodies (`[[`, status labels, CHANGELOG, review wording). Front matter is not learner text (§33). Body findings, same in all 12 unless noted:
+1. **Opening draft-status line** ("Pack `FDE-SC-xxx-01`, v0.1 — draft for Founder review."). Remove the status; keep the pack code and version tag unchanged (version tags are not bumped).
+2. **Internal assessment-status sentence** ("it is not an approved formal assessment case, an actual customer, a legal position, a deployed system or permission to use external services"). The fictional-data disclosure is kept; the approval-status phrase is rewritten as a learner-facing limitation (for example, "This is a practice scenario, not a formal assessment"). Proposed wording shown in full for approval.
+3. **Wiki-links in body** (`[[fde-industry-scenario-and-project-blueprint-v0.1]]` and similar). Per F-2: remove the clause, or render the published target title. Published-target status to be checked; default is removal.
+4. **`## CHANGELOG` section** (table of versions and dates, "no live use or assessment approval"). Remove the whole section.
+5. **Technology pack only:** `## 8` ("Industry comparability and next decisions") contains an authoring note ("The remaining industries have not yet been selected. Validate this Technology pack first before authoring the others.") and `## 9` ("Review and release conditions"). Rewrite as learner-safe or remove; each repair shown in full.
+6. **"Founder intends" sentences** (Technology pack line 143 and the matching sentence in the other packs): Founder mentions are kept in teaching examples (Founder option A), but a sentence about the product's onboarding and deferred decisions is internal design. Remove unless Arena 2's extraction shows it is teaching content; show in full.
+
+Each repair is shown in full for Founder approval before the candidate body is built. No learner paragraph publishes with a dangling connector. The stop scan is applied to candidate bodies at the reviewed commit.
+
+**Publish.** Owner-only, simulated owner check in the disposable database first; a separate Founder run approval for `academy_test`; refused while `review_flags > 0` or extraction is not clean (§89).
+
+**T15 follow-ups verdict (`72af196`, held).** Approved to push after two fixes:
+- **Fix A (misreport).** The commit-acceptance clause treats COMMIT-as-ROLLBACK as success only for `store_unavailable`. For other refusals (403, 404, paused) a ROLLBACK throws and returns 503 `save_not_confirmed`. The refusal must return its own status. Non-200 outcomes must never report `durably_saved`, and refusals must not be relabelled as save failures.
+- **Fix B (audit scope).** The comment says COMMIT "preserves existing guard and audit behavior on refusals". Arena 2 must state which rows a refused request writes (audit only, or any progress write). A refused request must never write progress. Show the write list and a test.
+- **Confirm (tests).** State whether the database-error guard tests run on the disposable database or use mocks; mocked results are labelled as such.
+- **Accepted.** Paid existence checks (`directAccess`, home `isPaid`); FQP not served on the direct path (T28); the overlap limitation (the primary key on `(email, programme_id, kind)` in `0007`).
+
+**Future entitlement note (not now).** The `0007` primary key allows one row per account, programme and kind. Renewal or extension must update that row. Record for the entitlement task; no change now.
+
+**T16 design, next.** The L2 specification is required in text. Arena 2 must work to these inline rules (Arena 1 extract, `academy-l2-fde-scenario-choice-and-evidence-continuity-v1.0.md`):
+- **Offer approved choices:** approved packs and their programme/version; a learner remains free to choose; a recommendation is not a mandatory path or an eligibility criterion.
+- **Relate choice:** the selected scenario is associated with the learner's authorised FDE journey; programme order does not change; scenario choice is not a new assessment standard.
+- **Proposed controlled change:** present consequences before the change; relate old and new scenario and version; preserve existing project and assessment evidence; route unresolved consequences for human decision.
+- **Missing access:** check actor, account, purpose and entitlement at each protected handoff; block the affected interaction absent an approved safe alternative; communicate known status and support options.
+
+**Status.** Step (a) verified. Step (b) repairs required and listed. Design held for Arena 2's submission. `72af196` held pending Fixes A and B. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
