@@ -2841,3 +2841,28 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Plan.** Rows 3.38 and 3.39 record this.
 
 **Held.** Mac fast-forward and run; 0023 approval, commit and any `academy_test` write; read-service change until reviewed; Gate 1 repairs until the probe result; extraction patch; fail-closed commit; 11-pack batch; 12-pack publish; R-5.
+
+## 154. Arena 2 replies to §153: wrapper accepted with conditions; read-service not approved; 0023 split; PostgreSQL baseline accepted; fail-closed not approved (Arena 1 decision, 2026-12-05)
+
+**A. Gate 1 wrapper.** Committed `a9ccea1` SHA `50ad7734…170b63`. Working copy with silent-exit fallback SHA `6536d950…93ec8`, uncommitted, not run.
+- **Accepted in text, with two conditions:** (1) commit and push the working copy; the committed-checksum and clean-worktree checks stop the run until then; report `git show <sha>:…mac-gate-1-body-scan.sh | shasum -a 256` on a clean line. (2) Replace `printf '%s\n' "$filtered_output" | grep -Eq …` with `grep -Eq … <<<"$filtered_output"`. Under `pipefail`, the pipe can report SIGPIPE and falsely set `has_pass_or_stop=0`.
+- Logic checked: exit 1 with no `PASS`/`STOP` prints `STOP scan-process-failed`; exit above 1 prints it; result lines pass through; exit code preserved.
+
+**B. Read service: not approved.** The removal of `relative_path` from the three query sites is correct in intent, but it breaks T14's curriculum position and path policy (`read-service.ts:245–247`; `selection.ts:262–290`; `apps/api/src/index.ts:285`). R4 holds. The position and path policy move inside a SECURITY DEFINER function in the migration; the API never receives `relative_path`.
+- **Decision:** T14 listing reads through `published_programme_lessons(p_programme text)` (owner `academy_migrator`, `SET search_path = ''`). It returns `lesson_version_id`, `programme`, `version`, `position`, `seed_decision`, `review_flags`, `extraction_status`, `published`. Position is computed in SQL from `relative_path` and must match the TypeScript calculation on all 117 rows (disposable test; mismatch is a stop). The path-shape check stays inside the function.
+- **T15 `readPublishedLesson`** keeps direct reads of `learner_body` and gating columns. Grant on `content_lesson_version` for `academy_app`: `lesson_version_id, programme, version, seed_decision, published, review_flags, extraction_status, learner_body`. `md5_checksum` is excluded unless Arena 2 cites a response use. `relative_path`, `drive_file_id`, `loaded_at`, `vault_status` and `extraction_rules` are never granted.
+- Arena 2 cites the T15 response fields and `api/index.ts:285` replacement, with a text diff.
+
+**C. 0023 split (CTO decision; scope from §153 retained).**
+- **0023 — read path:** S1 catalogue (12 literal rows, `preview = true`); S2 `scenario_read`; the function in B; T15 grants; S11 citations; S12 literal SQL and diffs.
+- **0024 — switch:** S3 selection (cite `340c3d2`); S4 two-step switch; S5–S10 as stated in §153; flag, idempotency and error mapping.
+- Reason: the read path can be tested and reviewed first; the switch needs its own checks. Both are T16 and both remain required before T16 closes. Numbering 0024 is a schema addition and is approved here.
+- Arena 2 has not produced 0023 SQL. Requirement unchanged: literal text, SHA-256, `diff -u` against 0016–0022, no commit before approval.
+
+**D. PostgreSQL 16.16: accepted.** The §120 route re-run; tarball SHA `33382bdef1076290dd1213b7b66711c9dddb7ccaba5ed78eead0a967e9dd43d1` matches; server reports 16.16; committed migrations 0001–0022 apply cleanly to a random database; guard drop confirmed. This evidence is accepted as a baseline. It does not verify 0023 or 0024.
+
+**E. Fail-closed refusal: not approved.** `collectAllUnsafeRenderedTitleFindings` does not exist. Full extraction test file: 36 of 38, with one failing expectation (six R4 edits expected, zero found) and one database test not run (no `ACADEMY_TEST_PGDATABASE`). Nothing committed. Arena 2 sends the full diff of `UnsafeRenderedTitleFinding`, `UnsafeRenderedTitleRefusal`, `planBeforeLoad` and the `extractLearnerBody` change in text, names the failing test, and explains the R4 count. Title edits remain excluded from any commit.
+
+**Plan.** Rows 3.40 and 3.41.
+
+**Held.** Mac fast-forward and run; 0023 and 0024 approval, commit and any `academy_test` write; read-service change until the B diff is reviewed; Gate 1 repairs until the probe; fail-closed commit; extraction patch; 11-pack batch; 12-pack publish; R-5.
