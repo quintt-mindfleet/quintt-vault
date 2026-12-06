@@ -3772,7 +3772,8 @@ Consequences:
 **Checks made by Arena 1.**
 1. **Line 49: verified.** `e78adf54614b3c32ddf93be1fbb5f38b` matches manifest v0.2 and mirror row 073.
 2. **`drive-index.tsv`: verified.**
-   - All five chunks match their stated byte counts and SHA-256 (1,675 ×4 and 1,139 bytes); whole file 117 lines, SHA-256 `6fe52f92…5f3` as stated.
+   - All five chunks match their stated byte counts and SHA-256 (1,675 ×4 and 1,139 bytes).
+   - **Correction (same §183, made after the first commit):** the whole-file hash was NOT verified. The five displayed chunks concatenated give 7,839 bytes and SHA-256 `df4cb3cc…8049448`, not Arena 2's stated `6fe52f92…5f3`. The stated file therefore differs from the displayed lines (for example, extra columns or different line endings). Arena 2 must state the file's byte count and whether the displayed chunks are its exact lines.
    - Each index line's checksum matches the matched-list entry with the same index number (117 of 117, after the line-49 correction). This verifies the index-line numbers.
    - Drive IDs are unique (117). Two IDs match vault-recorded values: F2 source `1BwF914MsMgw3_b5SUZvxcwyL-2qQ6t1Y` (MD5 `a7aecf2f…`) and F3 practice `1BdelRMlCkM1B8F-7Jx8iG5Ubdy-tmM6V` (MD5 `a0cfd072…`).
 3. **Tracked mirror set: verified by hash.** Arena 1 computed the reference from manifest v0.2 (117 load paths under `content-seed/from-drive/`, sorted bytewise, LF-terminated): 21,907 bytes, SHA-256 `bcbb90f2…3329`. Arena 2's `git ls-files … | LC_ALL=C sort` gives the same hash. The tracked set equals the manifest load set. Arena 1 had not sent the reference value to Arena 2.
@@ -3799,6 +3800,7 @@ Consequences:
 
 **Outstanding.**
 1. Arena 2: resend the simulated-publish function lines 92–141 with counts; identify the three lines (148 bytes) absent from the display, or correct the stated ranges. Include the `identity_account.verified` gate.
+2a. Arena 2: whole `drive-index.tsv` byte count and SHA-256 (the displayed chunks give 7,839 bytes, `df4cb3cc…8049448`; the stated `6fe52f92…5f3` is not reproduced).
 2. Arena 2: full 0022 draft text (complete new guard function, path function and simulated function) in chunks of at most 25 lines, with `wc -c` and `sha256sum`.
 3. Arena 2: parity chunk 1 (lines 1–25), LF-terminated; `wc -c` and `sha256sum`. Expected 1,417 bytes if the whole-file arithmetic holds.
 4. Arena 2: archive listing. Propose a route in text (listing SHA-256 plus a per-directory count summary) or state that the listing stays unverified.
