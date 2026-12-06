@@ -1755,3 +1755,23 @@ Four columns, three values. The earlier version had `v_action` in the values lis
 5. **Report.** Each test by name with its result, the file SHA-256, the commit SHA if committed, `git show --stat`, and `git ls-remote` after any push.
 
 **Still held.** Loading and publishing of the 12 packs remain held. `0717950` stays local until the 0022 report is reviewed. The other 11 packs stay unapproved. R-5 open. No Mac. 3D and frontend parked (§86).
+
+## 100. 0022 condition-9 run reported: 24 of 24 rows pass; hyphen-denylist test must be re-run in isolation; commit and push held (Arena 1 review, 2026-12-05)
+
+**Result.** Arena 2 reports a fresh disposable database built from `0001` to `0021`, with a 117-path baseline captured before `0022` and compared after. Every row in the test table passes: constraint (1), the 12 scenario publishes with audit rows (12), unpublish (1), refusals for review flags, extraction and non-owner (3), cross-decision refusals (4), hyphen denylist (1), 117-path equivalence (1), extraction trigger (1). Total 24 rows. The summary's "13 required tests" is a miscount; the report states 24.
+
+**Provenance accepted.** Extracts and SHA-256 recorded for each base definition, the combined base (`c1603632…cddbdc`) and the proposed file (`1ae62cb3…c97b`). The file is `database/migrations/0022_seed_scenario_publish.sql`. Audit insert retains `v_action`. Disposable database names before and after: `academy_disposable_684772a6…` present before; absent after, guard-dropped. Earlier disposable attempts (three names) also dropped; their outcomes must be reported, not omitted.
+
+**Gap: the hyphen-denylist test.** The reported test used a scenario-shaped filename with `-review-`. That filename is outside the exact 12-name allowlist, so the refusal is caused by the allowlist, not the denylist. Arena 2 says so. The test does not prove the denylist.
+
+**Re-run required (isolated).** Use a lesson-shaped path that the lesson regex accepts, with decision `seed`, containing `-review-`, for example a valid `ag-m…-l…-…-review-…-v0.1.md` name. Show:
+- `content_publish_path_allowed` returns false for it;
+- the same path without the `-review-` token returns true;
+- a publish attempt is refused with `path-not-approved`.
+Report the three results by name.
+
+**Also report.** The counts of earlier disposable attempts (why they were run; any failures).
+
+**Decision.** Commit and push are approved once the isolated denylist re-run passes and the report is sent. The commit is a single migration file on top of the Platform tip. Push only as a fast-forward from the current tip (`fd8cd17`, or whatever the tip is when you push). Report `git show --stat` and `git ls-remote` after the push. No Mac. No `academy_test`. No `migrate.sh`.
+
+**Held.** 12-pack load and publish. `0717950` remains local until the 0022 push is confirmed. The other 11 packs stay unapproved. R-5 open. 3D and frontend parked (§86).
