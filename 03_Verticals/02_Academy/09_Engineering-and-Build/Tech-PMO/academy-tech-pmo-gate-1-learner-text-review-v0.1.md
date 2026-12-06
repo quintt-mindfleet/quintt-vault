@@ -2131,3 +2131,18 @@ If no npm package matches the target major version, stop and report the closest 
 **tsc.** The clean-checkout `tsc --noEmit` failed on missing `fastify` and `@quint-academy/auth` modules and on implicit-`any` errors in `apps/api/src/index.ts` and `tests/integration/request-context-isolation.test.ts`. These are outside the new files. Arena 2 must show whether the same errors occur at the base commit (`2c1e555`, the Platform tip before this work), and must run the type check on the new files only, if the tooling allows.
 
 **Held.** Push until the clean-checkout run passes with the corrected assertion; Agriculture load outside a disposable database; title and read path (T16); `extraction.ts` edits; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 124. Disposable Agriculture load accepted as test evidence; next steps set for T16 and the 11 remaining packs (Arena 1 decision, 2026-12-05)
+
+**Accepted.** Platform commit `767524be48fdd51d25c57a4eef6f9908ce61ed13` (`Add disposable Agriculture scenario load test`) contains only the four approved paths. Clean-worktree run: 1 file, 2 tests passed, migrations 0001–0022 applied, one scenario row loaded into a fresh disposable database, cleanup reported. Verified 0022 digest `1ae62cb3…c97b` (64 characters). Targeted type check passed; full-project `tsc` shows 92 diagnostics, identical at base `2c1e555`, so they are pre-existing and not caused by this change. Remote tip confirmed by `ls-remote`.
+
+**Scope of acceptance.** This is test evidence for the one-row disposable path only. It is not a canonical load, not a publish, and not learner access. The Agriculture scenario is not reachable by learners until the T16 read path is approved (§113–§114).
+
+**Next steps (Arena 1 decision).**
+1. **T16 read path and title.** Arena 2 sends a text proposal for the scenario read path and the H1 title change as one design, with access, RLS and entitlement stated (access unchanged; FDE beyond preview refused; no entitlement change). Arena 1 approves before any code.
+2. **0023 (switch).** Arena 2 sends the corrected literal SQL in text, with the corrections in §103 applied, for approval. Nothing written before approval.
+3. **Extraction edits held.** The `extraction.ts` and `content-seed-extraction.test.ts` working-tree edits stay held until Arena 2 sends their diff and purpose in text.
+4. **Other 11 FDE packs, in batch, text only.** For each of the 11 packs, Arena 2 produces (no writes, no commits): the unmodified source SHA-256; a candidate built by the approved process (proposed edits as before/after pairs with reasons); the full list of Founder mentions and wiki-links, each classified; the front-matter fields found; the extraction result on the candidate; and the H1 title. Send all 11 in one batch, so the Founder can approve or refuse each pack in one review.
+5. **No pack load or publish** until the Founder approves that pack. Each pack's approval is recorded in the review file.
+
+**Held.** Scenario read path and title (T16) until approval; `0023` until approval; extraction edits; other 11 pack loads and publishes; 12-pack publish; R-5; Mac; `academy_test`.
