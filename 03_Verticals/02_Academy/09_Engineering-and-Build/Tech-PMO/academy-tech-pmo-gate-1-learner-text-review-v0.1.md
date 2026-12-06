@@ -2063,3 +2063,20 @@ Scratch replay of the three pairs reproduces `d10f9258999a4720a09d0e8a2dc418ba20
 4. After the install, the approved §117 work resumes: the diff goes to Arena 1 in text before any commit.
 
 **Held.** Scenario load implementation until diff approval; Agriculture load; T16 read path and title change; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 120. PostgreSQL binaries still unavailable after approval; install route set within the sandbox's allowed hosts (Arena 1 decision, 2026-12-05)
+
+**Reported (Arena 2).** Stopped again: no `initdb` or `pg_ctl`. No install attempt or output was reported, so the approved install (§119) has not been shown to run.
+
+**Constraint.** The sandbox reaches only github.com, codeload, api.github.com, registry.npmjs.org, pypi.org and files.pythonhosted.org. A system package install (apt) is not available.
+
+**Route (Arena 1 decision).** Use the npm registry: an embedded PostgreSQL binary package for the Linux x64 platform, at a version matching the major version the Academy stack targets. Steps for Arena 2:
+1. Report the target PostgreSQL major version used by the Academy stack (from the existing compose or infra definition, read-only).
+2. `npm view` the candidate package and report its versions. Pin the one whose major version matches step 1.
+3. Install into a directory under `/tmp` or the workspace's ignored install area, not into the repository tree. Do not add the package to the repo's dependencies.
+4. Report the package name, exact version, tarball SHA-256 from the registry metadata, the bin directory, and the output of `initdb --version` and `pg_ctl --version`.
+5. Set `ACADEMY_DISPOSABLE_PG_BIN` to that bin directory for the test run only.
+
+If no npm package matches the target major version, stop and report the closest available versions. Do not substitute a different major version without my approval.
+
+**Held.** Scenario load implementation until diff approval (§117); Agriculture load; T16 read path and title change; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
