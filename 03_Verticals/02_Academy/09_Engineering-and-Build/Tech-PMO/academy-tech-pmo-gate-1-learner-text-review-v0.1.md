@@ -3647,3 +3647,35 @@ Consequences:
 **Plan.** Row 3.80.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change and commit; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 180. Publish guards read in text: correction of §179 item 4 (database extraction guard exists in 0019); T16 blocker found (scenario rows refused by the 0018 guard and by 0020 line 129); mirror 026–050 verified; parity test chunk 3 verified (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- Grep over 0018, 0019 and 0020 for functions, triggers and `published` updates.
+- 0018 lines 49–81: function `content_seed_guard_publish()` and trigger `content_lesson_version_publish_guard`, `BEFORE UPDATE OF published`. Refuses publish when `review_flags > 0`, and refuses when `seed_decision` is not `seed`, `seed-fqp-lesson` or `seed-practice`, or when the path matches none of six approved path patterns.
+- 0019 lines 18–26: function `content_seed_guard_extraction()` and trigger `content_lesson_version_extraction_guard`, `BEFORE INSERT OR UPDATE`. Refuses `published = true` unless `extraction_status = 'clean'`, `learner_body` is not null and `review_flags = 0`.
+- 0020 lines 92–152: function `content_publish_simulated`, `SECURITY DEFINER`; prechecks (lines 129–132); `UPDATE … SET published` at line 137; audit insert at line 138; guard exceptions caught at 140–143. No trigger in 0020.
+- Parity test chunk 3 of 6 (lines 51–75): 1,524 bytes, SHA-256 `54c99d90…fc8`, as stated.
+- Mirror comparison 026–050: `wc -c` 7413; SHA-256 `042a5d15…10ac`.
+- No Platform edits, commit, push, `academy_test` change or Mac run.
+
+**Checks made by Arena 1.**
+1. **Correction of §179 item 4 (withdrawn).** I said the database had no check on `extraction_status`. That is wrong. Migration 0019 has the trigger `content_lesson_version_extraction_guard`, which refuses `published = true` unless extraction is clean, `learner_body` is set and `review_flags = 0`. The database enforces the extraction gate. The §179 finding is withdrawn.
+2. The two publish triggers both refuse their own violations, so firing order (alphabetical, extraction guard first) does not change the outcome.
+3. **New blocker for T16 (requires decision).** Under the 0018 guard, a row with `seed_decision = 'seed-scenario'` (the 12 FDE scenario rows, §93) is refused on two counts: `seed-scenario` is not in the allowed decision list, and the scenario path (`02_Practice-and-Application/02_Industry-Scenarios/…`) matches none of the six approved patterns. The 0020 function also refuses it at line 129 (`decision-not-approved`). The 0023 read path (`published_programme_lessons`, which filters on `published`) cannot return scenario rows unless they are published, and they cannot be published under the current guards. Either the scenario path has no published route, or 0023 must amend the guard. Any change to 0018, 0019 or 0020 behaviour is a schema change requiring Arena 1 approval before drafting (§93, §102). Arena 2 must state the plan in text before any migration text is drafted.
+4. **Line-range discrepancy.** The session record gives the 0020 publish function as lines 92–155. Arena 2 now gives 92–152. One of them is wrong. Arena 2 must confirm the end line with `sed -n '150,156p'` output in text.
+5. Mirror 026–050: verified. Canonical framing: 25 records, one blank line between records, trailing LF; 7413 bytes; SHA-256 `042a5d15…10ac`. **Match.** All 25 MD5s equal the vault copy of manifest v0.2 (25 of 25; 0 missing; 0 mismatches). Running mirror tally: 001–050 verified (50 of 117).
+6. Parity test chunk 3: verified. Lines 51–75 are 25 content lines, with the final line `expect(...)` followed by LF and no trailing blank line (the chunk-2 framing ended on a blank line 50; chunk 3 does not). Arena 1 matched 1,524 bytes and SHA-256 `54c99d90…fc8` with that framing; a copy with an extra trailing blank line gives `7ff4c10c…7bd` and is not the stated chunk. Framing to be stated per chunk in future.
+7. The parity test asserts the SQL result against TypeScript `pathPolicyCheck` and the fixture for `seed` rows only, and against `listPublishedProgrammeLessons` (the TypeScript service). The expected map is built from the test's own fixture and the planned version, not from the SQL output. This is the intended independence.
+
+**Decisions.**
+- A. §179 item 4 withdrawn; database extraction gate confirmed (0019).
+- B. Trigger text (0018, 0019, 0020 excerpts): accepted as Arena 2's report pending the 0020 end-line confirmation (item 4). Arena 1 has not verified the migrations.
+- C. T16 scenario publish route: open blocker. No migration text, no guard change and no 0023 drafting until Arena 2's plan is reviewed in text and Arena 1 approves the design.
+- D. Mirror 001–050: verified (50 of 117). Chunks 051–075, 076–100 and 101–117 required.
+- E. Parity test chunks 1–3 of 6 verified. Chunks 4–6 required. The test remains uncommitted (§178, §179 E).
+- F. Freeze stays.
+
+**Plan.** Row 3.81.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change and commit; 0023 review and commit; 0018/0019/0020 guard change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred. No database reads by Arena 1 under this entry.
