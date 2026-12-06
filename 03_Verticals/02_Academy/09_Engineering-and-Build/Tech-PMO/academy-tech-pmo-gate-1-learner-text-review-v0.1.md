@@ -1794,3 +1794,26 @@ Report the three results by name.
 - **Learner read path for scenarios.** Designed and reviewed separately. Not part of `0022`.
 
 **Status.** `0022` accepted. `0717950` local, rebase pending. T16 schema design requested. 12-pack load held until (a) and (b). Other 11 packs unapproved. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 102. 0717950 rebased (`df5d3e3`); Agriculture disposable load accepted with a reproducibility gap; T16 schema design approved in principle with conditions (Arena 1 decision, 2026-12-05)
+
+**Selection commit.** Rebased onto `9fb0ac7` as `df5d3e3`; 2 of 2 selection tests pass; diff is three files, no loading enabled. Cleared for push as a fast-forward from `9fb0ac7`, once Arena 2 confirms the test reads the Drive v0.3 file (MD5 `3695fd3e…a447`) or the MD5-checked repo copy. Not the reconstruction.
+
+**Agriculture load.** In a disposable database (0001–0022), only the pre-extracted candidate `reports/t16-agriculture-candidate.md` was loaded. Candidate SHA-256 `67f0af4a…8668e` matches; review flags 0; stop findings 0; `published=false`; no publish events; database dropped. Accepted as a loading test.
+
+**Gap (blocking for the 12-pack route).** The raw-source extraction fails closed on the Founder sentence, so the candidate is not reproducible from source by the current extractor. It was produced by hand repair followed by the extractor. Also, `reports/` is untracked and the candidate is not committed. The approved learner body must be reproducible and reviewable.
+- **Required route.** For each approved pack, commit a repair manifest listing each approved before/after pair from the Founder-approved list, with its source SHA-256. A deterministic script applies the manifest to the source. The output hash must equal the approved candidate hash. Only then does the extractor and the stop scan run on the output.
+- Commit the candidate and manifest under `content-seed/` (not `reports/`).
+- Send the route in text for approval before implementing it.
+
+**Process deviation recorded.** One raw-source extraction attempt ran outside the disposable boundary. It failed closed with no writes. Noted; no repeat.
+
+**T16 schema design approved in principle.** Conditions before any migration:
+1. **Access.** A switch changes no entitlement. FDE beyond preview stays refused until a verified-completion source is approved (§71). The scenario choice does not unlock content.
+2. **Concurrency and idempotency.** Lock the journey row during a switch. `request_id` is unique on the switch event. Concurrent or repeated switches leave one consistent state.
+3. **Append-only evidence and switch log.** Enforced by grants (no UPDATE or DELETE for `academy_app`) and tested.
+4. **Cite the tables.** Name the migration that defines `programme_catalogue`, `identity_account` and the FDE programme ID values.
+5. **Rollout flag.** Switching disabled by configuration. Disabling preserves all rows.
+6. **Literal SQL first.** The `0023` text comes to me in text, with provenance as for `0022`. Nothing is written or committed before approval.
+
+**Still held.** 12-pack load and publish. Other 11 packs unapproved. `0717950` push after the test-source confirmation. R-5 open. No Mac. No `academy_test`. 3D and frontend parked (§86).
