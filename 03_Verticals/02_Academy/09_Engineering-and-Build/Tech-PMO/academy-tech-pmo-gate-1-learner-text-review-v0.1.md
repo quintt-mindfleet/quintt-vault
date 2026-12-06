@@ -1511,3 +1511,21 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 - Check content availability first. FQP practice and overviews are held (seed scope). If the required pack content is not in the 117 load set, stop and report.
 
 **Status.** T15 accepted on report with conditions 1–4. T16 open, scope sent. R-5 open. T13 closed (§82). T14 accepted on report (§72). No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 88. T15 code review (follow-ups required); T16 held on two Founder decisions (Arena 1 review, 2026-12-05)
+
+**T15 excerpts received and reviewed.** Commit `6433350d`; grep proof: no publish call in the API routes, the auth stores or the T15 test; no `academy_test` string in the T15 test. Accepted, with follow-ups below.
+
+Findings:
+1. **Transaction cleanup on early returns (follow-up).** `POST /v1/lessons/:id/progress` returns before `COMMIT` on several paths (account refusal, not-found, access denial, store refusal) without an explicit rollback or release in the route. Arena 2 must show the cleanup that covers these paths (for example an `onResponse` hook that rolls back and releases any open `req.pg`), or add it, with a test that no transaction remains open.
+2. **Paid entitlement count (follow-up).** The home route uses `paid.rowCount===1`. Two overlapping paid rows would be treated as no paid access. This fails closed but is wrong. Use an existence check, and add a test with two overlapping paid rows.
+3. **FQP lessons not served on the direct path (confirm).** `publishedLesson` requires `seedDecision==='seed'`, so the 16 `seed-fqp-lesson` rows are not served. Likely intended, since FQP placement is T28. Arena 2 must state this in the report.
+4. **Audio and progress.** Accepted: `prepared-audio.ts` is empty, so every lesson returns `audioAvailable:false` and the written-fallback note; progress is guidance only (`progressVerified:false`); access uses `directAccess`.
+
+**T16 held.** Two Founder decisions are needed before implementation:
+- **Content (Q1).** The 12 FDE scenario packs are Founder-approved per the scenario review index (`fde-industry-scenario-review-index-v0.1.md`, approval record). The Platform seed manifest still marks them `draft / hold-draft`, and the seed scope excludes them. D-030 intends all approved packs in the first release. Whether to load them requires a manifest status change and a Drive cross-check. Founder decides (see question).
+- **Change policy (Q2).** The L2 specification (`academy-l2-fde-scenario-choice-and-evidence-continuity-v1.0.md`, Founder-approved D-483) leaves "whether, when and by whom a change can be made" open. Founder decides.
+
+**Technical recommendation (Arena 1, subject to Q2).** Option 1 from Arena 2: separate history per scenario. It preserves existing project and assessment evidence, and relates the old and new contexts as the L2 specification requires. Any schema change needs my approval before Arena 2 writes it.
+
+**Status.** T15 accepted on report with follow-ups 1–3 (4 accepted). T16 held. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
