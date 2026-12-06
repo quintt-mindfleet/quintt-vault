@@ -1686,3 +1686,20 @@ Each repair is shown in full for Founder approval before the candidate body is b
 10. **Process.** Commit `0022` only after this review. Then push as a fast-forward. No `migrate.sh` on `academy_test`. No Mac.
 
 **Held.** `0717950` stays local until the v0.3 selection rerun passes and `0022` is committed and reviewed. Loading and publishing of the 12 packs remain held. The other 11 packs remain pending. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 96. Manifest v0.3 verified from Drive; migration audit accepted; corrected 0022 SQL requested before any apply (Arena 1 decision, 2026-12-05)
+
+**Verified.** Arena 2 downloaded v0.3 from Drive (`1hhRE6XCGBW6FzjMVYeDXB_6-bc4s6w5G`); MD5 `3695fd3e387006de0f3064a52aa8c447` matches. Selection on the file itself: 516 rows; 12 `seed-scenario` rows, all `locked`, blank `review_flags`; existing seed selection still 117. Accepted. Arena 2's earlier 516-row reconstruction is superseded.
+
+**Migration audit accepted.** Base definitions confirmed: `content_seed_guard_publish` from 0018; `content_publish_path_allowed` from 0020; `content_publish_simulated` from 0020 body carried forward through 0021 (0021 changes bootstrap auditing only); decision check name `content_lesson_version_seed_decision_check`; no enum or staging-table reference to `seed_decision` beyond 0016, 0017/0018 and 0020; 0019 extraction trigger is separate and fires first (alphabetical order: `content_lesson_version_extraction_guard` before `content_seed_guard_publish`).
+
+**Static checks** (not disposable-PostgreSQL results): zero differences for existing decisions on the 117 paths and eight token-refusal samples; 12 scenario paths carry no lesson-denylist token; `02_practice` remains one token; the four cross-decision cases are refused. Not evidence of database behaviour.
+
+**Correction accepted.** The earlier draft grouped existing decisions by path class, which could tighten some existing matches. Required form: keep the existing three-decision, six-path predicate verbatim; add a separate `seed-scenario` branch matching only the exact 12 paths. The `content_publish_path_allowed` scenario branch uses the lesson denylist (as drafted). `content_publish_simulated` changes only its decision allowlist; owner and grants unchanged.
+
+**Required before any apply.**
+1. Arena 2 sends the corrected full SQL for `0022` in text, plus a diff against each base definition (0018 trigger; 0020 path function; 0020 body of publish function). No file written or committed until I approve the text.
+2. The ten conditions in §95 stand. Condition 9 is run only after approval of the text, on a fresh guarded disposable database built from `0001` to `0022`. No `academy_test`.
+3. Report the result of each test by name, and the database names before and after.
+
+**Still held.** `0717950` remains local. No loading or publish of the 12 packs. Other 11 packs unapproved. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
