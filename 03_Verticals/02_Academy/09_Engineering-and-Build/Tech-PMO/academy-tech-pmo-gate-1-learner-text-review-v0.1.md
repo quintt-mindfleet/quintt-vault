@@ -2119,3 +2119,15 @@ If no npm package matches the target major version, stop and report the closest 
 **Not run.** The T13 loader suite; `postgres-roles.test.ts`; any `academy_test` test; any publish; any Drive or canonical-manifest write; no Mac.
 
 **Held.** Title logic and read path (T16); `extraction.ts` and `content-seed-extraction.test.ts` edits; Agriculture load outside a disposable database; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 123. Correction: 0022 SHA-256 in §121 and §122 was truncated; the full digest is 64 characters (Arena 1 correction, 2026-12-05)
+
+**Error.** §121 and the relay for §122 gave the 0022 checksum as `1ae62cb3977e6f8743f59259e0c509e384d99fb8df691f8fdca6d4b86bf4c97` (63 characters). That is an error in the vault and in my relay. The migration digest is 64 characters.
+
+**Correct value.** `1ae62cb3977e6f8743f59259e0c509e384d99fb8df691f8fdca6d4b86bf4c97b`, as computed by Arena 2 from the committed `0022_seed_scenario_publish.sql`. The assertion in the test must use this 64-character value. Arena 2 confirms it by `sha256sum` on the committed file before the rerun.
+
+**Commit `93511d3`.** It is local and unpushed. Arena 2 may amend it or add a new commit on top. No force push. The commit must contain only the four approved paths, with the corrected assertion.
+
+**tsc.** The clean-checkout `tsc --noEmit` failed on missing `fastify` and `@quint-academy/auth` modules and on implicit-`any` errors in `apps/api/src/index.ts` and `tests/integration/request-context-isolation.test.ts`. These are outside the new files. Arena 2 must show whether the same errors occur at the base commit (`2c1e555`, the Platform tip before this work), and must run the type check on the new files only, if the tooling allows.
+
+**Held.** Push until the clean-checkout run passes with the corrected assertion; Agriculture load outside a disposable database; title and read path (T16); `extraction.ts` edits; `0023`; other 11 packs; 12-pack publish; R-5; Mac; `academy_test`.
