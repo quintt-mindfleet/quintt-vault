@@ -3923,3 +3923,37 @@ Consequences:
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
 
 **Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
+
+## 187. Draft 0022 lines 120–122 verified (SHA-256 `b33aa0bc…aba9`); base 0020 already grants EXECUTE on `content_publish_simulated` to `academy_app` (claim; 0020 not in vault); conflict with the learner-API rule; revoke required, conditional on the publish caller role (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Draft 0022 lines 120–122 with `cat -A` (three consecutive lines, no blanks) and SHA-256 `b33aa0bc…aba9`; statement that base 0020 line 155 grants `EXECUTE` to `academy_app`; parity path `tests/integration/t14-published-programme-lessons.test.ts` with SHA-256 `94cfacbe…7242` and 8,229 bytes; draft lines 1–5 with `cat -A`; archive listing still unverified; per-file reasons 146–206 and clean diffs outstanding.
+
+**Checks made by Arena 1.**
+1. **Lines 120–122: VERIFIED as text.** The three statements, with LF, are 293 bytes, SHA-256 `b33aa0bc26b917f9c4eb0df7ff9707ba3529cf7fd614664178febf7fbf53aba9`, matching Arena 2. The §186 blank-line question is closed: the range is three lines.
+2. **Lines 1–5 received.** They drop and re-add `content_lesson_version_seed_decision_check` with `'seed-scenario'` in the CHECK list. No hash was stated for this range. The constraint name is still not checkable against 0016 (not in the vault).
+3. **Parity test: path and hash now stated.** The 8,229-byte file is `tests/integration/t14-published-programme-lessons.test.ts`, SHA-256 `94cfacbe…7242`, matching §185. `content-seed-extraction.test.ts` is a different file and is not the parity fixture for this hash.
+4. **Base grant (claim, unverified here).** Arena 2 says migration 0020 line 155 contains `GRANT EXECUTE ON FUNCTION content_publish_simulated(text,text,text,text,uuid) TO academy_app;`. 0020 is not in the vault, so I cannot verify this line. Draft 0022 line 122 repeats the same grant.
+5. **Conflict with the rule.** Founder rule: the learner API never publishes. `academy_app` is the runtime role behind the learner API. Its `EXECUTE` right on the publish function is therefore a breach of that rule, even though the function refuses callers without an owner assignment (`owner-required`). The owner check reduces the risk but does not satisfy the rule.
+6. **Correction to §186 item 8.** I said the 0022 grant was new exposure. Arena 2 shows the exposure already exists in base 0020. The 0022 line adds nothing new and should not be kept.
+
+**Decisions.**
+- **Draft 0022 line 122 (`GRANT ... TO academy_app`): refused.** A grant must not be repeated in 0022.
+- **Revoke required.** I do not accept the base grant as final. Remedy: an additive `REVOKE EXECUTE ON FUNCTION content_publish_simulated(text,text,text,text,uuid) FROM academy_app;` in 0022. No edit to 0020. Not approved yet; it depends on the answer below.
+- **Caller-role condition.** The revoke is safe only if the owner publish path does not connect as `academy_app`. Arena 2 must state which database role the platform-owner publish command uses, and whether the 96-row Gate 1 publish at `8d4a85b8` ran under `academy_app`. If it did, the revoke breaks that path and a separate owner role is needed first, which is a decision for me to take in review.
+- Lines 120–122 with `OWNER TO academy_migrator` and `REVOKE ALL … FROM PUBLIC, academy_inspect`: accepted as text, subject to the revoke decision.
+- Draft 0022 (whole): **not approved.** Still open: lines 1–5 hash, the revoke, the caller role, file SHA-256, lines 1–5 constraint name.
+- Parity test change or commit: still held.
+- Option A (§181) remains approved in principle with conditions. No migration written; 0024 deferred.
+
+**Plan.** Row 3.88.
+
+**Outstanding.**
+1. Arena 2: the database role used by the platform-owner publish command (name, the file and line that sets it), and the role used for the 96-row publish at `8d4a85b8` (`sed`/`grep` output, not summary).
+2. Arena 2: `sed -n '155p' database/migrations/0020_*.sql | cat -A` and `sha256sum` of that line, and the 0020 file's `sha256sum` if it is still `e34ceeca…7a1a`.
+3. Arena 2: `sed -n '1,5p' … | sha256sum` for lines 1–5 (to confirm the relayed block), and the 0022 file's `sha256sum`.
+4. Per-file reasons for rows 146–206; clean diffs against `8d4a85b8`, one file per message.
+5. Archive listing: unverified; no further action unless batches of 25 with `wc -c` and `sha256sum` are sent.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change or commit; 0022 and 0023 review or commit; 0018/0019/0020 change; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file; any commit of untracked files. 0024 deferred.
+
+**Freeze.** No Platform edits, reset, checkout, clean, stash or deletion. `reports/`, `provenance/`, `review-copies/`, `tests/` and `google_drive/` remain untracked and uncommitted.
