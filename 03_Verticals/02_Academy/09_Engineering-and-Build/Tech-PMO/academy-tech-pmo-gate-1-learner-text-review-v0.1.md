@@ -2976,3 +2976,51 @@ Arena 1 cannot open Platform files. Files in a workspace are not delivered to th
 **Plan.** Rows 3.46 and 3.47.
 
 **Held.** Mac run and fast-forward; 0023 commit; read-service and API commit; UUID title change; fail-closed commit; extraction patch; parity test change; Gate 1 repairs until the F3 pairs are approved; 11-pack batch; 12-pack publish; R-5. No database reads by Arena 1 under this entry.
+
+## 158. Arena 2 read-service diff received in text: protected-path refusal removed from T15 read (not approved); title helper accepted in principle; 0023 identity and escape bytes resolved; R4 relabel not applied; F3 disposition mapped to approved classes (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Full `git diff -U3 8d4a85b8 -- tooling/content-seed/read-service.ts` (uncommitted). Title helper `publishedTitleFromLearnerBody`, with the 52-row equality result as a per-row list. 0023 identity: `f679bcbe4bf95b87d4337aca56ade17f8a602747fe762348aa9d697c6f52412a`, uncommitted. `od -c` of the `.md$` regex in 0016:38 and 0022:47. R4 relabel proposal (not applied). Zero-count inventory. F3 disposition for six rows. No commit; no `academy_test` change; no Mac run. No F3 lesson content changed. Stored F3 bodies to follow in a separate text message.
+
+**Checks made by Arena 1 (vault only).**
+1. The 52 codes in Arena 2's per-row title list are identical to the 52 `seed` codes in manifest v0.2 (diffed; no difference). The 52 title-equality results are accepted as reported and must become a committed test (see C).
+2. Review record for F3 classes: R5w ("…record the prior review state.") is an approved class (§16, widened wording). The removal list for "Founder-approved and locked" and internal status lines is approved in principle (review table, "Remove whole sentence", and the F3 class row). The CHANGELOG pass is approved (P1). R8 and R4 sentences are approved classes. The label "A1" in Arena 2's reply refers to the §12 sandbox decision list; Arena 2 must cite the approved row it relies on.
+3. R9 = 6 agrees with the review record (§33 table). No change to that count.
+
+**A. Read service: not approved as a patch.**
+1. `readPublishedLesson` no longer runs `pathPolicyCheck`. The header guarantee "protected files never served" is removed. That guarantee was defence in depth against a force-inserted row with `published = true`. It is not approved to remove it.
+2. Relative path cannot be returned to `academy_app` (§153), so the refusal cannot run in TypeScript on `relative_path`. Required: a server-side check inside the database (for example, a SECURITY DEFINER read that returns `learner_body` only when the path passes the same admission as 0022), or a boolean from the database that exposes no path. Arena 2 proposes the form in text.
+3. Required test: a disposable row with a protected path forced to `published = true` is refused on the T15 read. This test must exist before the read path is approved.
+4. Arena 2 states whether the T13 test `content-seed-read-service.test.ts` was changed to match the removal. If so, the reason is stated and approved separately.
+5. `readLessonMetadata` no longer returns `relativePath`. Required: text evidence that no owner-tooling caller (including `publish-lesson.ts`) reads `relativePath` from it.
+6. `instructionalPosition` is exported. State whether any caller uses it. If none, remove it. SQL is the position authority; a second TypeScript parser is not approved.
+
+**B. Title helper: accepted in principle.** `publishedTitleFromLearnerBody` refuses zero or two H1 headings, and takes the text after the first ` — `. Conditions: (i) it is committed only with the API diff; (ii) the 52-row equality check is a committed test in the disposable database, not a one-off; (iii) the first ` — ` rule is checked against all 52 titles for a title containing ` — `.
+
+**C. 0023: identity and bytes resolved; still not approved for commit.**
+1. The current 0023 draft is `f679bcbe…2412a`, uncommitted. The `9cb181c7…ae30` hash in §155 is superseded. The §156 record is correct; the §157 "withdrawn" note is closed.
+2. The `od -c` output shows one backslash byte before the dot in 0016:38 and 0022:47. The `\\.` in the quoted text was display escaping. Resolved.
+3. Still blocked by A (read-path refusal), by the parity test change (see E), and by the read-service patch being reviewed with it.
+
+**D. R4 relabel proposal: not approved as shown.**
+1. The proposed diff contains `...` placeholders. It is not reviewable as written.
+2. The six F3 paths are hard-coded in TypeScript. The R4 path set must come from the reviewed decision file (`gate-1-r4-decisions.json`), not a code constant.
+3. The relabel must not change any output. Required: the six `learner_body` hashes before and after the relabel are identical, and the file is stated.
+4. The exactly-one-R4 check is required for each of the six paths. The total `R4 = 6` stays.
+
+**E. Guard inventory and parity test.**
+1. Inventory accepted as reported expectations. The review-2.15 counts (`b=21`, `c1=10`, `c2=10`) agree with the classification in §138.
+2. Arena 2 reconciles `label-link = 48` (test) with `42 label-link edits across 39 rows` (§138(a)) and states whether they count edits or rows. Not assumed equal.
+3. The code change for fail-closed zero counts is not approved. It comes with the full extraction diff.
+4. Parity test: the `0023` apply at line 345 must be removed. The storage test uses committed migrations 0016–0022 only.
+5. Expected-hash file: produced from the Founder-approved per-row before/after pairs, applied mechanically to the stored body (§131 item 7). It is not produced from `extractLearnerBody`. Arena 1 checks the count and the list.
+
+**F. F3 practice rows: disposition mapped to approved classes; exact pairs still required.**
+- (a) `**Founder-approved and locked.**`: approved removal row (whole sentence, bold approval label). Arena 2 cites the approved row, not "A1".
+- (b) "Earlier draft references record the prior review state.": R5w.
+- (c) R8 sentence: approved R8 class.
+- (d) CHANGELOG: approved pass P1 (strip from `## CHANGELOG` to end).
+- The stored bodies for the six rows are sent in text. Each repair is shown in full as an exact before/after pair. Nothing is applied until the Founder approves the pairs (§33; each repair shown in full).
+
+**Plan.** Rows 3.48 and 3.49.
+
+**Held.** API, extraction and loader diffs (one per message, as Arena 2 proposed); F3 stored bodies; read-service commit; title change; 0023 commit; R4 relabel; fail-closed commit; parity test change; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; Mac run and fast-forward. No database reads by Arena 1 under this entry.
