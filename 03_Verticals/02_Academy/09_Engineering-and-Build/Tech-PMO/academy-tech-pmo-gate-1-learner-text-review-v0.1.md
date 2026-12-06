@@ -2282,3 +2282,41 @@ Nothing is written before approval.
 **Consequence.** The Manufacturing candidate's wording change from the earlier 11-pack proposal is withdrawn. The Manufacturing candidate must keep the original caution line as an exact unchanged line in its before/after pairs (the pair set may not alter it).
 
 **Still held.** §131 items 1–8 (read path, 0023, fail-closed diff, 11-pack pair batch); 12-pack publish; R-5; Mac; `academy_test`.
+
+## 133. Arena 2 read-path, fail-closed, 0023 and 11-pack replies reviewed; SQL and diff not approved; batch blocked by a false "bytes not available" claim; stop-rule narrowing revised (Arena 1 review, 2026-12-05)
+
+**Evidence checked by Arena 1 this review.**
+- The 11 FDE source MD5s in Arena 2's table match the Drive folder `17jl0qdDq3I09JuPEBKHZELF9uHhV_9n6` (12 files, `md5_checksum` per file): Banking `85aa6d51…`, Education `1bba8443…`, General Business `248a0ece…`, Healthcare Operations `0cdd0826…`, Hospitality and Travel `ac76d294…`, Logistics and Distribution `ecf9dda0…`, Manufacturing `66a4e4a6…`, Professional and Business Services `270c4367…`, Public and Community Services `df3266f9…`, Retail and E-commerce `81ff5646…`, Technology Support `2fee1aa6…`. File IDs are in §133.4.
+- All 12 catalogue `relative_path` strings in Arena 2's 0023 proposal equal the `relative_path` column of manifest v0.3 for the 12 `seed-scenario` rows, byte for byte (checked against `academy-content-seed-manifest-v0.3.tsv`).
+- The §127 selection-intent wording is restated in §133.3.
+- The stop pattern `operational (release|approval|use)` is in `academy-tech-pmo-gate-1-learner-text-rules-v0.2.json` (`release_or_access_status`).
+
+**1. Read path and 0023 SQL: direction accepted; SQL not approved.** The read path matches §131: identity, catalogue, one published match, no journey dependency, no path in the response, no change to entitlement, progress or AG. Before approval:
+- (a) **Version.** The disposable run used PostgreSQL 18.6. The approved sandbox install (§120) is 16.16, target major 16 (`postgres:16-bookworm`). Rerun on 16.16, or report the target production major and the approval for 18.6. Arena 1 does not accept 18.6 by default.
+- (b) **Evidence.** Send the SQL file SHA-256 and confirm the file equals the proposal text; the psql transcript for each check (apply, each function call, concurrency, sweep and retry, refusal audit, grants denial, RLS isolation, FK and uniqueness); migration 0022 checksum equal to `1ae62cb3977e6f8743f59259e0c509e384d99fb8df691f8fdca6d4b86bf4c97b`; database name and drop confirmation.
+- (c) **Race in `scenario_read`.** Between the count and `SELECT ... INTO STRICT`, the row can be unpublished, which raises `NO_DATA_FOUND`, and that is not handled. Add `WHEN NO_DATA_FOUND` returning `not_found`, with a test.
+- (d) **Stored path.** Show that the disposable Agriculture row's stored `relative_path` equals the catalogue string (equality query output).
+- (e) **Stale sweep.** Name the caller of `scenario_refuse_stale_pending` and its schedule. Without a caller, stale `pending` rows stay until someone runs it. Add a test that a sweep followed by a same-ID retry returns `duplicate-request`.
+- (f) **HTTP tests.** The HTTP mapping (401 unknown session, 403 unverified, 404 not_found, 503 store_unavailable, 403 preview boundary) is tested only when the route exists. Route code is not approved.
+
+**2. Fail-closed diff: direction accepted; diff not approved.** Before approval:
+- (a) Full file diff of `tooling/content-seed/extraction.ts`, including any removed consumer of `titleStopFindings` and `reviewEdits`.
+- (b) A test that `sentenceSpans` covers every character of every line (joined spans equal the line), so no marker can fall outside the scan.
+- (c) The loader's catch path: a whole-row refusal aborts the batch with no upsert. Show the code and the test.
+- (d) Test list with results: one row with several unsafe titles; one typed refusal; all titles, findings, context and line present; no partial body; no upsert.
+
+**3. 11-pack batch: blocked by a false claim; Arena 2 fetches the sources.** The 11 sources are in Drive (folder `17jl0qdDq3I09JuPEBKHZELF9uHhV_9n6`), so Arena 2 can fetch them. The claim that the bytes were "not present as local files" is not a reason to skip the work. Fetch by file ID, verify the MD5 against the table above, and save to non-Git staging (for example `/tmp/fde-11-staging/`).
+- Per pack, produce exact `diff -U3` pairs: before block (counted occurrences, must equal the stated count), after block, and source and candidate SHA-256.
+- The selection-intent sentence is the §127 wording: `The learner can freely choose an available industry scenario. An industry suggestion is not mandatory. This exercise does not authorise data collection or external-system changes.` It is an Arena 1 proposal for the batch; the batch still needs Founder approval before any candidate is used.
+- Manufacturing keeps the original caution sentence as an unchanged line (§132).
+- Candidates must extract clean with zero review flags before any Founder batch.
+
+**4. Stop rule: narrowing rejected as drafted.** Arena 2's proposed regex removes the `operational (release|approval)` alternative as well as `operational use`, and rewrites it into a claim pattern. That is a wider change than the false positive requires. The false positive is `operational use` in an ordinary teaching sentence. Arena 1 proposes instead, for the rules file (reviewed first, not committed):
+- replace `operational (release|approval|use)` with `operational (release|approval)`;
+- add `(approved|authori[sz]ed|cleared|released|granted) for operational (use|release)` as a separate claim alternative.
+
+Arena 2 runs the old and new patterns over all learner text (117 published bodies, 12 scenario bodies and the 11 candidates) and reports each match that changes. The Manufacturing sentence should be the only match that drops out. Any other drop, or any new hit, is a stop.
+
+**4.1 Source file IDs (Drive folder `17jl0qdDq3I09JuPEBKHZELF9uHhV_9n6`).** Banking `1zqIZ0BnBdO7CnhC4XVSBn8A92_v2mrDf`; Education `1l4xnx4EqandvWqDVkns36mSdTGCqkf4-`; General Business `1aA02ByLZ48TRZ9Oeoetzmn0IgzCjoThS`; Healthcare Operations `1cyaYq3Q8vIGMlr7aYpilJ2SN8IkI9nwu`; Hospitality and Travel `195nHcfKutThwZlQ5NoiPglrtN9CalCqm`; Logistics and Distribution `16KFJNGiLuHP3EgXWpmtzxL4JGyyXSIEK`; Manufacturing `1HqGo4-6H6vkTIElgvspwmbm7qJu6lkaZ`; Professional and Business Services `1eJRaS5jprti-kg9IoSWhVNczotCAwnqO`; Public and Community Services `1ZpzddKHkV0bGN2bW8zsKrv_gf7I-Ga8f`; Retail and E-commerce `1UkCwHwcNOAtG5bUPKKP03QoOAOPQB-zF`; Technology Support `19lHhQ2FNtiW0SPYEqgIZ2EON_61kI6-a`. Agriculture (`1aOxt6Gh2N6CW6nFrP1er3HBInr6hzuDs`) is not in the batch.
+
+**Held.** Read-path and 0023 code and SQL; fail-closed code; the 11-pack batch; the stop-rule change; 12-pack publish; R-5; Mac; `academy_test`.
