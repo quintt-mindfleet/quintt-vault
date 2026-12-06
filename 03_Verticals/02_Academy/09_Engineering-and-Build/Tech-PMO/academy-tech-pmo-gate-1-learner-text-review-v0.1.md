@@ -1590,3 +1590,25 @@ Each repair is shown in full for Founder approval before the candidate body is b
 - **Missing access:** check actor, account, purpose and entitlement at each protected handoff; block the affected interaction absent an approved safe alternative; communicate known status and support options.
 
 **Status.** Step (a) verified. Step (b) repairs required and listed. Design held for Arena 2's submission. `72af196` held pending Fixes A and B. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
+
+## 91. T15 fixes accepted for push; T16 exact-tag commit held; Agriculture pack repairs routed for Founder approval (Arena 1 review, 2026-12-05)
+
+**T15 (`72af196` + `fd8cd17`).** Accepted for push as a fast-forward from `6433350d`, with Arena 2 to report `ls-remote` after push (a push report is not evidence until confirmed). Fix A: a refusal keeps its own status; a rolled-back success returns `not_confirmed`; no non-200 is `durably_saved`. Fix B: refused paths write no rows (test compares `learning_progress` and `internal_action_trace` before and after). Tests: 13 of 13 on a fresh disposable database; the guard-outage test is mocked and labelled. Database names identical before and after; `academy_test` not accessed. Accepted.
+
+**T16 exact-tag selection (`0717950`).** Held, not pushed. Conditions before push:
+1. Re-run the 12-row selection test against the issued v0.3 rows (`seed-scenario`, 12 rows; same paths and MD5s as Arena 2's Drive table), not only the synthetic v0.2-based fixture.
+2. Show the schema constraints on the seed-decision and tag columns (migration history). If a CHECK or enum excludes `seed-scenario`, loading needs a migration, which needs Arena 1 approval first. Do not map `seed-scenario` to `seed` silently.
+3. Confirm whether the loader reads `vault_status`; if it does, report the exact value it expects.
+
+**Agriculture pack repairs (`FDE-SC-AGR-01`, candidate `67f0af4a…8668e`).** Technically sound. Nine repairs reviewed against §90. Accepted as candidates, subject to Founder approval (learner-text rule: each repair approved in full). Conditions:
+- **Remaining Founder mentions.** The extractor stopped on an unreviewed Founder sentence in the unmodified source. Arena 2 must list every remaining Founder mention in the candidate and classify each as a teaching example (kept under option A) or internal (removed). The candidate is not cleared until that list is reviewed.
+- **Repair 5** removes "not decided here" limit wording. Accepted: it is an internal open-decision note, and learners need the scenario, not the open items.
+- **Repair 6** removes the internal tutor response patterns. Accepted: internal guidance, not learner text.
+- **Repair 3** replaces the GitHub-repository step with external or local work and states that Academy does not run code automatically. Matches S08 and the no-automatic-execution rule.
+- **Repair 1** keeps the fictional-data disclosure and the assessment limit in learner terms.
+
+**Status of the other 11 packs.** Pending. Each one needs the same review and the same Founder approval. The Technology pack has the extra authoring sections (§90 item 5).
+
+**Decision routed to the Founder** (ask_user): approve the Agriculture candidate repairs as proposed, approve with changes, or hold.
+
+**Status.** T15 accepted for push. T16 selection commit held pending conditions 1–3. Agriculture repairs awaiting Founder approval. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
