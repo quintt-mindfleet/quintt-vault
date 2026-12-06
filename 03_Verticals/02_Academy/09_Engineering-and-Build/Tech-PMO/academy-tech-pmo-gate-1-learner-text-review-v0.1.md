@@ -2776,3 +2776,32 @@ Arena 1 cannot tell from the source alone which of these the published body cont
 **Plan.** Row 3.35 records the relay gap, the 0020/0022 conflict and the wrapper change.
 
 **Held.** Mac fast-forward and run until the Founder go and wrapper change; Gate 1 repairs until the probe result; 0023 approval, commit and any `academy_test` write; extraction patch; fail-closed commit; 11-pack batch; 12-pack publish; R-5.
+
+## 152. Migration conflict resolved; wrapper defect found; 0023 draft not approved (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text; R1–R8 receipt confirmed).**
+- At `8d4a85b8`, `0022_seed_scenario_publish.sql` does not exist. The live `content_publish_simulated` is `0020_simulated_content_owner.sql:92–155`. The earlier `0022:138` citation came from the current branch, not from the write commit. **Resolved.** The 0020 function is the one that governs the write. Its reason insertion is at line 138; the reason is `btrim(p_reason)`, length-limited to 500; the token-in-reason check is at line 101. The reason in the republish script is about 150 characters, so it is within the limit.
+- Read against the write path: each changed row produces an unpublish and a publish call (§58), so two `content_publish_event` rows per changed row. Consistent with the 192 expectation, which is informational only.
+- `0016:49–63`: RLS enabled and forced; migrator-only `FOR ALL` policy; table grants revoked from PUBLIC, `academy_app` and `academy_inspect`. **Accepted** (R3).
+
+**Wrapper `3474d5bd…d6d127`: defect; not approved.**
+1. **Evidence discarded on the expected STOP.** `node … >file 2>&1`: success path prints everything; failure path (exit 1) prints only `HIT` and `EXCEPTION_CHECK`, then `STOP scan-process-failed`. The expected pre-change run exits 1 on the body comparison, so `PIN`, `PUBLISHED_ROWS`, `COMPARE` and `REVISION_EVENT_FACTS` are lost. Required fix: pass through an allowlist of result lines (`PIN`, `PUBLISHED_ROWS`, `COMPARE`, `REVISION_EVENT_FACTS`, `REVISION_EVENT_TIMESTAMPS`, `HIT`, `EXCEPTION_CHECK`, `PASS`, `STOP`), keep the node exit code, and print `STOP scan-process-failed` only when node exits with a code other than 0 or 1.
+2. **Not committed.** The new wrapper is uncommitted, so the committed-wrapper checksum check will STOP on the Mac. Commit and push it after item 1, and report the commit SHA with `git show <sha>:tooling/local/scripts/mac-gate-1-body-scan.sh | shasum -a 256`.
+3. Otherwise accepted: fixed STOP codes, clean-worktree check, checksum pins, container checks.
+
+**0023 draft `d21d7b06…4de259`: not approved.** It is also not a complete T16 migration.
+1. **Scope incomplete.** The approved 0023 is "scenario history and switch" (§102, §89). The draft contains only the catalogue and `scenario_read`. Missing: a per-scenario history table, the switch function with consequences shown first (L2 spec, D-483), and preservation of project and assessment evidence. The read-path spec's `scenario_select` and `scenario_finish_refusal` are also absent.
+2. **Preview flag contradicts the Founder decision.** The header says the migration "does not invent preview assignments". §130 (option A) decided all 12 packs are readable in preview. Arena 1 decides `preview = true` for the 12 `seed-scenario` rows, with `scenario_id` and `stored_path` taken from manifest v0.3 (not from the draft's regex). No catalogue row is inserted until that is verified against the v0.3 Drive copy.
+3. **Empty catalogue.** With no rows, every request returns `scenario_not_found`. The 12 rows must be inserted in this migration as literal data, or by a separate approved seed step. Arena 1 prefers literal inserts with a count check of exactly 12.
+4. **Least-privilege column grant.** The `GRANT SELECT (…)` to `academy_app` includes `drive_file_id`, `md5_checksum`, `vault_status`, `version`, `loaded_at`, `seed_decision` and `extraction_rules`. None of these is needed by a learner read. Arena 2 must cite the columns the existing T14/T15 read code selects (file and line), and grant only those. `extraction_rules` must not be granted to `academy_app` unless the cited code needs it.
+5. **Existing grants changed without citation.** The draft revokes and regrants `content_lesson_version` privileges for `academy_app` and says "0017 granted table-wide SELECT". `0016` revoked them. Arena 2 must cite `0017` lines and show that the restored columns do not change any T14/T15 query result. The draft also assumes an `academy_app` RLS policy exists; `0016` says none does. Cite it or remove the assumption.
+6. **Unverified references.** `public.programme_catalogue`, `public.identity_session_owner`, `public.identity_verified_owner`: cite each at `8d4a85b8` (or the base migration), with line numbers.
+7. **Title logic not covered.** The H1 rule (§114/§125: one level-1 heading; zero or two refuse) belongs to the read path, not the migration. It is outside this approval; implementation is separate.
+8. **Checks not run.** R7 (disposable PostgreSQL 16.16, PL/pgSQL ambiguity, error-code mapping) is not done. `pg_config`, `initdb`, `postgres`, `psql` and Docker are unavailable in the sandbox. The 0023 text cannot be approved until these run on a binary Arena 2 can execute. Confirm which binary is available and how it was installed (§119–§120 limits apply).
+9. **§131 item not addressed.** `collectAllUnsafeRenderedTitleFindings` full diff (fail-closed) is still outstanding and is not part of this draft.
+
+**Decisions (Arena 1).** Accepted: §152 migration-conflict resolution; R3 RLS citation. Not approved: wrapper `3474d5bd` (item 1 and commit); 0023 draft (items 1–9). `preview = true` for the 12 rows follows §130 and needs no new Founder decision.
+
+**Plan.** Rows 3.36 and 3.37 record this.
+
+**Held.** Mac fast-forward and run until Founder go and the wrapper fix is committed; 0023 approval, commit and any `academy_test` write; Gate 1 repairs until the probe result; extraction patch; fail-closed commit; 11-pack batch; 12-pack publish; R-5.
