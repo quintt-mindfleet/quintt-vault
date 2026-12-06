@@ -3433,3 +3433,23 @@ Consequences:
 **Plan.** Row 3.72.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 172. Inventory chunk 101–125 verified by file hash (2708 bytes, `cff4bdfb…53f2`); all 25 rows index-matched; running tally 001–125 (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Exact file `/tmp/arena-inventory-101-125.txt`: `wc -c` 2708; `sha256sum` `cff4bdfbcea02c1c1c14cd2fc51c82c6a1f7ff0b39dfe19512f96471515753f2`. Records 101–125 with status, plain path and `same-name-in-drive-index=yes` for every row. No Platform edits or destructive Git operations.
+
+**Checks made by Arena 1.**
+1. Records 101–125 written to `/tmp/arena-check/chunk101-125.txt`; canonical framing (one blank line between records, trailing LF, plain paths): 2708 bytes, SHA-256 `cff4bdfbcea02c1c1c14cd2fc51c82c6a1f7ff0b39dfe19512f96471515753f2`. **Match.**
+2. All 25 rows are index-matched. Rows 101–114 are FDE module 1–2 lesson files; rows 115–120 are the FDE module 3 lesson files (integration patterns; reliability and contracts; identity and authorization; boundaries and deployment shape; cloud landing zones and containers; infrastructure as code and resilience). Rows 121–125 are FDE module 4 lesson files. These are the F3 link-target names checked in §159.
+3. Running tally, rows 001–125: code/SQL 8; manifests 3 (`no`); scenario packs 7 (`no`); matched 107. Total 8 + 3 + 7 + 107 = 125. Matches the record count.
+4. Scenario packs still outstanding: manufacturing, professional and business services, public and community services, retail and e-commerce, technology support. Expected in rows 126–206.
+
+**Decisions.**
+- A. Chunk 101–125: verified.
+- B. Rows 126–206 (81 rows) and the 66 untracked rows outside `google_drive/` remain outstanding.
+- C. The unmatched total stays provisional until the remaining five packs are shown.
+- D. Freeze stays.
+
+**Plan.** Row 3.73.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
