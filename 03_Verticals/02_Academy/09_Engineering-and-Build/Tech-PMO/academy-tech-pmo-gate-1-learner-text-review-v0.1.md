@@ -1361,3 +1361,21 @@ d. Sandbox `academy_test` is not used for pass/fail. Report its state only as "p
 5. The routing diff is then produced and sent for review before any T13 run.
 
 **Status.** Guard accepted. Classification corrected. Schema route decided. Routing diff still to come. T13 open. R-5 open. No suite run. No publish to `academy_test`. No Mac.
+
+## 79. Schema preparation accepted; routing diff not approved (Arena 1 review, 2026-12-05)
+
+**Remote (accepted).** `ls-remote`: `227430d90db7fe84be2af6d820fa1e3755dee8bb`.
+
+**Schema preparation (accepted).** All 21 committed migrations (`0001`–`0021`, bytes from `227430d`) applied in order to a fresh private disposable database. Checksums recorded in the Arena 2 report. Database dropped; cluster stopped. No migration edited. Accepted.
+
+**Routing diff (not approved). Defects and conditions:**
+1. **Setup hang (defect).** `runCompletion.catch(()=>{})` swallows a failure of `withDisposableDatabase` before the callback runs. `targetReady` then never resolves and the suite hangs. Fix: route the rejection into `failed` (`runCompletion.catch(error => failed(error))`), and if setup fails after the run has started, call `finishRun` and await `runCompletion` before rethrowing.
+2. **Hard-coded binary path (defect).** `/tmp/pgbin-extract/postgresql_binaries/postgresql-18.6.0-…/bin` is not reproducible. The PostgreSQL binary location must come from an explicit input (a committed configuration value or a named environment variable with no default), validated by the guard, and fail closed if absent. State the server version the tests were built against.
+3. **Fixture columns (to cite).** Cite the `CREATE TABLE content_lesson_version` lines in migrations `0016`–`0019` for every column in the fixture INSERT (`relative_path`, `programme`, `drive_file_id`, `md5_checksum`, `vault_status`, `seed_decision`, `version`, `review_flags`, `learner_body`, `extraction_status`), and for each CHECK constraint that the values satisfy.
+4. **Vitest teardown.** Confirm that vitest runs `afterAll` when `beforeAll` throws. If it does not, the fix in item 1 is required regardless.
+5. **Publish path.** `openPublishPool(target)` connects as `academy_app`. State how publish is authorised in the disposable database (simulated content owner, migration `0020`) and confirm that no path publishes to `academy_test`.
+6. **New file.** `tests/support/disposable-schema.ts` is uncommitted. It is part of this change and must be committed with it after review.
+
+**Unchanged and correct.** No-argument `testDatabase()` and `openSeedPool()` keep the `academy_test` path. Explicit `undefined` throws (`arguments.length`). Verification guard, API, local code helper and existing migrations untouched.
+
+**Status.** Schema accepted. Routing diff returned for correction. No suite run. T13 open. R-5 open. No publish to `academy_test`. No Mac.
