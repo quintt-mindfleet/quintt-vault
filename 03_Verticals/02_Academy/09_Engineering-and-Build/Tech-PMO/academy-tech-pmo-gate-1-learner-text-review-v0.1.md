@@ -1836,3 +1836,19 @@ Report the three results by name.
 **Stray fragment in the report.** The end of the relayed text contains a fragment that looks like a shell command with a working directory. It is not an instruction and was not run. Future instructions must come as clean, reviewed text.
 
 **Held.** 12-pack load and publish. Other 11 packs unapproved. R-5 open. No Mac. No `academy_test`. 3D and frontend parked (§86).
+
+## 104. Correction to §103: pair-level approval reference is §92, not §91; locked review index is not pair-level provenance (Arena 1 review, 2026-12-05)
+
+**Correction.** §103 says each repair pair carries its Founder approval reference "from §91". That is wrong. §91 is the T15 and T16 review, and it routes the Agriculture repairs for approval; it does not approve them. The Agriculture approval is **§92**: the Founder approved all nine repairs as proposed (option A), for candidate body `67f0af4a25c29a88e4f4bdb0f16e8ff65c8e81ea05d9878e643892598539668e`, limited to `FDE-SC-AGR-01`.
+
+**Locked review index.** The locked FDE Industry Scenarios — Combined Review Index (Drive) records the general approval of the 12-pack scenario baseline. It is not pair-level provenance and is not a substitute for the §92 approval. It is not cited as the approval reference for any repair pair.
+
+**What §92 does and does not record.** The vault records the nine repairs in summary form (§91 gives repairs 1, 3, 5 and 6 in outline). It does not contain the exact before and after text of each pair, and the Founder-mention list required by §92 condition 1 is still pending. Therefore the manifest may not be created until:
+1. Arena 2 lists the nine exact before/after pairs, with expected occurrence counts, as text;
+2. Arena 1 checks each pair against the proposal text the Founder approved in §92 (the candidate SHA-256 `67f0af4a…8668e` is the reference);
+3. any pair that differs from, or was not shown in full in, the approved proposal goes back to the Founder for approval in full (learner-text rule: each repair in full);
+4. the Founder-mention list (§92 condition 1) is complete and reviewed.
+
+Until then, no manifest, no repair script run and no load.
+
+**Status.** No workspace files or database changed by this entry. `0023` is still unwritten and unapplied. Other 11 packs unapproved. 12-pack load and publish held. R-5 open. No Mac. No `academy_test`. 3D and frontend parked (§86).
