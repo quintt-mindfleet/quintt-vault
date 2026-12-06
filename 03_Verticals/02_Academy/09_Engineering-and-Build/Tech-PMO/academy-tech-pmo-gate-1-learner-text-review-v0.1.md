@@ -2221,3 +2221,18 @@ Nothing is written before approval.
 - (d) The Founder needs exact pairs, not descriptions. For each pack, Arena 2 produces the hunks mechanically from `diff -U3` against the unmodified source, as for Agriculture: each before text occurring once; before and after SHA-256; expected count; the candidate SHA-256; and the hash reproduced by applying the pairs to the source in staging.
 
 **Held.** Read-path implementation and mapping; fail-closed code; `0023` until approval; 11-pack batch until exact hunks are received; 12-pack publish; R-5; Mac; `academy_test`.
+
+## 129. Scenario selection design: access decision routed to Founder; catalogue must not be readable by the app role; 11-pack hunks not produced (candidates deleted) (Arena 1 review, 2026-12-05)
+
+**1. Scenario access (decision needed, Founder).** The proposal lets any verified account in FDE preview read the scenario it selects. Because the learner can choose any of the 12 packs, that is in effect access to all 12 bodies in preview. This is an access decision, not a technical one. Routed to the Founder by ask_user (§129 decision record).
+
+**2. Catalogue exposure (required change).** `academy_scenario_catalogue` is readable by `academy_app` with `USING (true)`. That exposes internal repository paths to the learner role, which §94 forbids. Required: remove the `academy_app` SELECT grant and policy on the catalogue. Only the SECURITY DEFINER functions read it. The API must never return `relative_path`.
+
+**3. 0023 checks before approval.** (a) Provenance for `identity_account.verified` (the column is used in `scenario_select`; no evidence given). (b) The stored `content_lesson_version.relative_path` form for scenario rows must equal the catalogue's exact string; the catalogue uses a path without the leading repository segments, and this must be shown from the loader, not assumed. (c) The PL/pgSQL body uses unqualified OUT-parameter names (`outcome`, `reason_code`, `scenario_id`) next to table columns of the same name; confirm in a disposable run that no ambiguity error occurs. (d) The catalogue revocation in item 2. (e) Test list from §125 item 4 extended with: verified and unverified identity; cross-account isolation; unpublished, flagged, non-clean and wrong-path rows refused; unmapped IDs refused; no `relative_path` in any response.
+Nothing is written before approval.
+
+**4. Fail-closed preflight (approved in principle).** The design in the proposal (preflight; accumulate all unsafe titles; one typed refusal; no body; no sentence removal) is accepted. Send the full diff in text before commit.
+
+**5. 11-pack hunks: not produced.** The staged candidates were deleted, so the exact hunk evidence cannot be produced from the current state. The prior hashes are not evidence of a reproducible candidate. Required: regenerate the 11 candidates from the verified sources (MD5 against the manifest and Drive, as before) by applying exact hunks derived from `diff -U3`; retain the staged candidates in a non-committed directory until the Founder batch is decided; report the directory path and each candidate SHA-256. Do not delete them after the check.
+
+**Held.** Selection implementation; `0023`; fail-closed code; 11-pack batch; 12-pack publish; R-5; Mac; `academy_test`.
