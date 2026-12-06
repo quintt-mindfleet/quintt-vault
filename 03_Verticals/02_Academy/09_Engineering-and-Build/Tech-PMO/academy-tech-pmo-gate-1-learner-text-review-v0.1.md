@@ -3346,3 +3346,29 @@ Consequences:
 **Plan.** Rows 3.66 and 3.67.
 
 **Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
+
+## 168. Inventory chunk 1–25 verified by file hash; row 021 accepted as Arena 2 `sha256sum` report; path-rendering rule stated; reconciliation of 206 rows requested (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).** Exact file `/tmp/arena-inventory-01-25.txt`: `wc -c` 2630; `sha256sum` `cc69119c61a52d07246e718cbd72e52d2ef56268c6576527b2621af0b4c9c19d`. Stated framing: 25 records, one blank line between records, trailing LF. Row 021 `sha256sum` `27fa43a86ca683d1544714d8be42bcf9293ee2a54a7caa1116f45af298e89a0a`, 7,979 bytes, modified 2026-12-04 22:58:36.721122469 UTC. No Platform edits or destructive Git operations.
+
+**Checks made by Arena 1.**
+1. Records 001–025 copied into `/tmp/arena-check/chunk01-25.txt` (Arena 1 scratch, outside the vault) and hashed with the stated framing.
+2. Result: 2630 bytes; SHA-256 `cc69119c61a52d07246e718cbd72e52d2ef56268c6576527b2621af0b4c9c19d`. **Match.** The stated file is therefore reproduced byte for byte in its plain-text form.
+3. The first copy (`1487bd3d…`, 3215 bytes) was not the hashed file. It kept the Markdown link rendering `[name](http://name)` that the chat shows for 14 records. The hashed file contains plain path names. The link form is a display artifact of the chat, not part of the file. Arena 2 must say so, and hash the plain form in every future chunk.
+4. Row 021 is 64 hex characters and equals the §163 value (`27fa43a86ca683d1544714d8be42bcf9293ee2a54a7caa1116f45af298e89a0a`). Accepted as Arena 2's `sha256sum` report; Arena 1 cannot read the file.
+5. Rows 001–008 match the §163 hashes character for character by inspection; the byte check above covers them as part of the chunk.
+6. Rows 009–025 use the scope reduction in §167 C: `same-name-in-drive-index` yes or no. The Drive-index check itself is not verified by Arena 1; the index is in the Platform repository, which Arena 1 cannot read.
+
+**Reconciliation request.** The inventory has 206 rows. Rows 001–008 are the code, test and SQL files. Rows 009–206 (198 rows) are untracked. Earlier replies give 117 Drive-index matches and 15 unmatched under `google_drive/`, a total of 132. That leaves 66 untracked rows (198 − 132) unaccounted for. They may be in other directories or be duplicates. Arena 2 must list them and say where they sit.
+
+**Decisions.**
+- A. Chunk 1–25: verified. The chunk hash is accepted for the file in the stated framing.
+- B. Row 021: accepted as reported; the §166 and §167 values are withdrawn.
+- C. Rendering rule: hashes and path lists are computed on the plain-text file. Links, bold or other display markup must not appear inside any hashed chunk.
+- D. Chunks 26–50 onward, in the same framing (25 records, one blank line between records, trailing LF, plain paths): rows 001–008 with full SHA-256, and rows 009 onward with status, plain path and index result. Each chunk carries its `wc -c` and `sha256sum`.
+- E. Reconciliation: the 66 untracked rows not under `google_drive/` must be listed with their directory and reason before any cleanup list is made.
+- F. Freeze stays. No cleanup, Platform edit, commit or push.
+
+**Plan.** Rows 3.68 and 3.69.
+
+**Held.** Fail-closed commit; read-service and API commit; title change; R4 relabel; parity test change; 0023 review and commit; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; cleanup of any working-tree file. 0024 deferred. No database reads by Arena 1 under this entry.
