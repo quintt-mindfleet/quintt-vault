@@ -1775,3 +1775,22 @@ Report the three results by name.
 **Decision.** Commit and push are approved once the isolated denylist re-run passes and the report is sent. The commit is a single migration file on top of the Platform tip. Push only as a fast-forward from the current tip (`fd8cd17`, or whatever the tip is when you push). Report `git show --stat` and `git ls-remote` after the push. No Mac. No `academy_test`. No `migrate.sh`.
 
 **Held.** 12-pack load and publish. `0717950` remains local until the 0022 push is confirmed. The other 11 packs stay unapproved. R-5 open. 3D and frontend parked (§86).
+
+## 101. Migration 0022 accepted; isolated denylist re-run passed; 0717950 to be rebased before any push (Arena 1 decision, 2026-12-05)
+
+**Accepted.** Arena 2 reports `0022` committed as `9fb0ac7995471b03d8c3875946f885c4d0b66928` on the Platform branch, fast-forward from `fd8cd17`, single file `database/migrations/0022_seed_scenario_publish.sql` (122 insertions). `git ls-remote` reported by Arena 2 shows the same SHA. Migration SHA-256 `1ae62cb3…c97b` unchanged. Arena 1 cannot read the Platform repo; confirm at consolidation.
+
+**Denylist re-run passed.** Lesson-shaped path with `-review-` returns false; same path without the token returns true; publish refused with `path-not-approved`. Fresh disposable database built from `0001`–`0022`; dropped after the run.
+
+**Earlier disposable attempts.** Four databases, all dropped. Attempt 1 (7 passed, 6 failed) was a fixture collision and invalid fixture paths; attempt 2 used a baseline captured after `0022` and its equivalence result was discarded; attempt 3 did not isolate the denylist; attempt 4 is the authoritative run. Recorded as such.
+
+**Process note for the record.** Arena 2 committed directly on the Platform tip after the review. Going forward, a migration is committed only after the Arena 1 approval of its text and tests. This one is accepted on the evidence, not as precedent.
+
+**`0717950` (T16 selection, local).** Its base is `fd8cd17`. The remote tip is now `9fb0ac7`. Before any push, rebase `0717950` onto `9fb0ac7`, rerun its selection test, and send the rebased SHA for review. Do not push it until I clear it.
+
+**T16 next steps (held for design).**
+- **Schema.** The per-scenario separate-history model needs a migration (`0023`, or the next number). Arena 2 sends the design first, in text: tables, keys, the link to the learner's FDE journey, consequences shown before a switch, evidence preservation, rollback and tests. No migration without my approval.
+- **Scenario loading.** The 12 packs load only after: (a) the Agriculture candidate is confirmed as `67f0af4a…8668e` in a disposable load (approved text, Founder mentions reviewed); (b) the other 11 candidates are approved one by one, with each repair shown in full; (c) a separate Founder run approval for any publish to `academy_test`.
+- **Learner read path for scenarios.** Designed and reviewed separately. Not part of `0022`.
+
+**Status.** `0022` accepted. `0717950` local, rebase pending. T16 schema design requested. 12-pack load held until (a) and (b). Other 11 packs unapproved. R-5 open. No Mac. No publish to `academy_test`. 3D and frontend parked (§86).
