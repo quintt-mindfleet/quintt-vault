@@ -3107,3 +3107,48 @@ Arena 1 cannot open Platform files. Files in a workspace are not delivered to th
 **Plan.** Rows 3.52 and 3.53.
 
 **Held.** 0023 review and commit; read-service and API commit; title change; R4 relabel; fail-closed commit; parity test change; F3 body changes and pairs; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5; `academy_test` queries; Mac run and fast-forward. No database reads by Arena 1 under this entry.
+
+## 161. Arena 2 0023 part 1 of 3 received; F3 base loader defect found (title map optional, missing title strips the link); caller search accepted; original-database query set returned, not approved; comment-edit hashes not accepted (Arena 1 review, 2026-12-05)
+
+**Received (Arena 2, text).**
+- 0023 lines 1–92, SHA-256 `fb8394a8…00bb`, unchanged. Parts 2 and 3 to follow.
+- F3 run at `8d4a85b8` with six target paths supplied: six titles rendered. The loader's `publishedTargetPaths` is optional; omitted or empty leaves the title map empty; a bare link to an unknown target becomes an unresolved marker that is later stripped.
+- Caller search (no file-type filter): no production caller of `readLessonMetadata`.
+- `instructionalPosition`: test-only helper, `expectedInstructionalPosition` in `tests/support/t14-position-fixture.ts`.
+- Original test configuration: fixture wrapped in a transaction and rolled back; not run.
+- Proposed read-only query set for `academy_test`, not run.
+- Comment edit to `read-service.ts` with hashes; dated copy at `review-copies/2026-12-04/…`.
+
+**Checks made by Arena 1 (vault only).**
+1. The 12 `stored_path` values in the 0023 catalogue are identical to the 12 `seed-scenario` paths in manifest v0.3 (set comparison; identical).
+2. The 0023 catalogue CHECK `preview IS TRUE` matches the §130 option A preview scope.
+3. Lines 1–92 do not yet show the function body, the grants, or the discovery filter; these are in parts 2 and 3.
+4. The seed-event window (`11:28:54` on 2026-12-05) that Arena 2 cited in an earlier reply is not recorded in the vault review file. It cannot be used as a filter until Arena 2 states it from the database.
+
+**A. F3 loader defect (new, serious).** At `8d4a85b8`, the loader's title map is optional and defaults to empty; a bare link to an unknown target is replaced by an unresolved marker and then stripped. This is the fail-open behaviour §160 C asked to close. The fail-closed rule is not implemented at the base commit.
+
+Consequences:
+1. The 96-row planned set and its post-MD5 TSV (`gate-1-republish-expected.tsv`) were described in §139 and §141 as "title-aware 8d4a85b8 output 96/96". Arena 2 must now state the exact call that generated that TSV, including whether `publishedTargetPaths` was supplied and what its title map contained. Until that is answered, the 96-row set and its post-MD5s are not valid.
+2. The expected-TSV hash used by the Mac wrapper (§148–§156) is therefore not reliable. No Mac check runs against it. The Mac check stays held.
+3. Stored bodies in `academy_test` are pre-change (405cf79), so this defect does not change what learners currently see. It affects the planned republish body.
+
+**B. F3 pairs: the base-run output is still wrong for the held target.** Arena 2 says the held link is rendered as plain words in the base output and must not be. Agreed. The intro proposal "Reuse notes and checks, not a separate project." is rejected: it leaves a fragment with no referent and is not the R11 clause removal (§160 D3). Required form: remove the whole sentence that carries the held link ("Reuse notes and checks for the [[fde-f3-mock-integration-project-activity-v0.1|F3 project application]], not a separate project."). The Step 4 proposal ("Write a short contract outline and data-flow diagram. If execution is unavailable, label the mock and all results as proposed.") is the R11 clause removal and is accepted as a proposal for the exact pair set, not yet approved.
+
+**C. Caller search and `instructionalPosition`.** Caller search accepted as reported. Also required: the grep output for `instructionalPosition` (command and output), since the earlier request asked for output, not a summary. `reports/` appears inside the Platform checkout; Arena 2 states whether that directory is untracked and confirms no file under it is committed.
+
+**D. Comment-edit hashes: not accepted.** The "before" hash is described as "reconstructed from the prior text"; a reconstructed hash is not evidence. Required: the actual before-file if it exists, or a statement that it does not. The dated copy is labelled `2026-12-04`, but the edit was made after the 2026-12-05 requests; Arena 2 explains the label. Required also: `git status --porcelain` for the Platform working tree and the SHA-256 of every modified or untracked file, as a baseline for all uncommitted work.
+
+**E. Original-database query set: not approved.** Required revisions before any run:
+1. End the transaction with `ROLLBACK;`. The text currently has no end statement.
+2. Cite the column names used against `identity_account` and `identity_session` (migration file and line). `identity_session` may not have `email`; the `USING (email)` join is unverified.
+3. State the fixture email pattern used by the original test, with the test source line. The `gate1-%@example.test` pattern is not accepted until cited.
+4. The `$1` bound array is not runnable in plain psql. State how the 117 paths are supplied (for example, a temp table loaded from a checksummed copy of manifest v0.2).
+5. The audit-event query returns the whole ledger. Replace with a filter Arena 2 derives from the database itself: the time range of the 117 initial seed events, computed in the same read-only statement, and then all events outside it. Return counts by action and date, plus the rows outside the range.
+
+**F. Fixture-identity inventory and rollback.** The original test rolled back its fixture transaction. This is evidence against a persisted fixture write, not proof of none: a crash or a non-transactional path would leave rows. The inventory in item E is therefore still needed.
+
+**G. 0023 part 1 status.** Not approved. Parts 2 and 3 are needed before any review of the function body, grants and discovery filter. The header's source references (0012, 0016, 0017, 0018, 0019) are cited by Arena 2; not verified here.
+
+**Plan.** Rows 3.54 and 3.55.
+
+**Held.** 0023 review and commit; read-service and API commit; title change; R4 relabel; fail-closed commit; parity test change; F3 body changes and pairs; 96-row TSV use; Mac check and fast-forward; `academy_test` queries; Gate 1 repairs; 11-pack batch; 12-pack publish; R-5. 0024 deferred. No database reads by Arena 1 under this entry.
