@@ -66,3 +66,14 @@ The Founder is not a technical decision-maker for the Academy build. This is a s
 - **Existing Founder approval gates stay unchanged.** These include individual dependency installs, publish runs, deployment and AWS authority, and production data or DNS. Each is a yes or no on business or risk terms, with no technical detail to decide.
 - **Vault authority first.** If the vault answers a technical question, follow it. If it does not, make the most conservative technical choice that meets the approved intent, record it, and report it in plain language. If the choice would change business strategy, escalate it as a business question.
 - **Plain language to the Founder.** Explain the outcome, the risk and the next step. Do not require the Founder to understand the implementation.
+
+## Arena account separation (Founder standing instruction, 2026-12-07)
+
+Arena 1 (this account) and Arena 2 are separate accounts with separate access. This applies to every session.
+
+- **Arena 1 can access only the complete vault.** It cannot read Arena 2's development repositories, working trees, staging folders, shell or file viewer, and it cannot read the Academy repositories.
+- **Arena 2 cannot read the vault.** Vault-only instructions are not delivered to Arena 2. Every dispatch to Arena 2 is restated in full text in the reply to the Founder.
+- **Do not say "I can't access those files" as a blocker.** Instead, name exactly what is needed and ask Arena 2 for it explicitly, in text. Name the format: plain text, chunked as required, with `wc -c` and `sha256sum` where a hash is needed, and whether each hash includes the trailing LF.
+- **Arena 2 reports are evidence only when the content itself is relayed as text.** A file path, a file-viewer link, or a hash alone is not evidence. Reproduce hashes from the relayed text before accepting them.
+- **Do not give Arena 2 work the vault can answer.** Check the vault first. Ask Arena 2 only for what the vault cannot provide.
+- **Batch requests.** One dispatch per round, listing every item needed, so that Arena 2 is not asked to repeat work.

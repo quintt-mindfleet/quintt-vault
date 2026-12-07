@@ -4807,3 +4807,40 @@ Hunk counts in all three reproduced diffs match their bodies (0022: `-1,3 +1,9`,
 **Plan.** Row 3.106.
 
 **Freeze.** No commit of any Platform file in this section. Working-copy 0023 and untracked files unchanged. No `academy_test` access, no Mac command, no scanner run, no shared-cluster change.
+
+## 206. Account-separation rule added to AGENTS.md; technical decisions for seeding recorded; approved curriculum scope stated; Arena 2 dispatch (text) for the approved scope (Arena 1, 2026-12-07)
+
+**Founder instruction (2026-12-07, text).** Arena 1 and Arena 2 are separate accounts. Arena 1 cannot access Arena 2's repositories or files; Arena 2 cannot read the vault. Any information needed from Arena 2 must be requested explicitly, in text. The rule is recorded in `AGENTS.md` under "Arena account separation". Lesson-part Mac consolidation is confirmed to wait until all lesson content is in the platform (§205).
+
+**Technical decisions (Arena 1, per `AGENTS.md` CTO section; recorded, not asked).**
+- **Seed target: a fresh PostgreSQL database in Arena 2's sandbox, built from committed migrations, created and dropped per run (random name).** Not `academy_test`, not the Mac. This is the most conservative choice that meets the approved intent. Each seed run still needs the Founder's yes or no under the existing publish-run gate.
+- **Order:** lesson seeding first, then Mac consolidation, then the Mac checks in §205 items 1–4.
+- **Migration numbering:** the forward 0022 migration is numbered when its text is reviewed. 0023 is taken by the untracked read-path file; 0024 is deferred.
+
+**Approved curriculum scope now (what can be seeded once the gates below pass).**
+1. **68 structured lessons** (52 `seed`, 16 `seed-fqp-lesson`), under the approved template rules T1–T5 (§205). Gate: Arena 1 approves the staging dry-run counts and three samples as text.
+2. **FQP lessons:** the 16 `seed-fqp-lesson` files are in the 68 above.
+3. **FDE Agriculture scenario** (`FDE-SC-AGR-01`, repaired and committed at `2c1e555`): `seed-scenario`, loaded only after the 0022 forward migration text is approved and the publish-path gate is met.
+
+**Not approved, and not in this seed:**
+- The other 11 FDE scenario packs (no repair approved beyond Agriculture).
+- The 49 teaching cases (`seed-practice`): they need their own structure rule, approved separately.
+- The F3 practice bodies (exact pairs not yet approved).
+- FQP practice, overviews and faculty guidance (held).
+- The 96-row set (withdrawn).
+
+**Business question (Founder).** "All curriculum" is wider than the approved scope above. Options: (A) seed the approved scope now and bring the rest to decision as separate approvals; (B) approve the 11 FDE repairs and the teaching-case rule as one batch now; (C) hold until every item is approved. Arena 1 recommendation: (A).
+
+**Arena 2 dispatch (text, one batch).** Arena 2 cannot read the vault; these requests are relayed in full:
+1. Relay the staging dry-run report as text, in chunks of at most 25 lines: the 68-file table with path, `wc -c` and `sha256sum` before and after (state whether the hash includes the trailing LF); the per-rule counts; the full T3 sentence list (21 forms) with flags; the full T5 target list with treatment; the flags list; the three full before-and-after samples (one AG `seed`, one FDE `seed`, one FQP `seed-fqp-lesson`); and residual counts.
+2. Explain the 160 T3 removals and the 268 T5 removals, including the 215 in YAML front matter: confirm the `title` key is unchanged and that front matter never reaches a learner.
+3. List the 9 files with draft or status labels and state how each was treated.
+4. State how external Markdown URLs were handled, with the list of distinct URLs.
+5. Relay the forward 0022 migration text: base file names, full `diff -u`, `wc -c`, `sha256sum`.
+6. Run the T14 AG `seed` path on a fresh disposable database and relay the report as text. The existing parity artifact does not count. Also relay the T15 AG `seed` path test result, with the database name pattern and cleanup result.
+7. Relay the read-only frontend route inventory requested in §204 (paths, component files, API calls, placeholder or real).
+8. No commit, no push, no Mac command, no `academy_test` access.
+
+**Plan.** Row 3.107.
+
+**Freeze.** No commit of any Platform file in this section. Untracked files unchanged. No `academy_test` access, no Mac command, no scanner run.
