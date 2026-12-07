@@ -4895,3 +4895,22 @@ Hunk counts in all three reproduced diffs match their bodies (0022: `-1,3 +1,9`,
 6. No commit or push yet. No Mac command. No `academy_test`.
 
 **Plan.** Row 3.109.
+
+## 209. Technical path for the local seed: `academy_dev` target; loader and migration guards widened to that name only; T1–T5 as extraction rules after the unchanged source MD5 gate; byte-match proof against the staged outputs (Arena 1, 2026-12-07)
+
+**Blocker (Arena 2 report, 2026-12-07, text).** The loader accepts only `academy_test`. `migrate.sh` refuses anything else. Staged template edits change file bytes, so the source-MD5 gate rejects them. Arena 2 stopped and wrote nothing.
+
+**Founder constraints that stay.** `academy_test` is not written. Manifest v0.2 is not edited. The source-MD5 gate stays. No commit before Arena 1 review of the diffs as text.
+
+**Arena 1 decisions (technical, per `AGENTS.md`).**
+1. **Target:** a local development database named exactly `academy_dev` on Arena 2's local PostgreSQL (port 5433). Created by the standard local setup. Not `academy_test`. Not a random name.
+2. **Seed-path guard:** the only permitted database is `academy_dev`. `academy_test` is refused by name in the seed path. The change is a minimal diff, reviewed as text before commit.
+3. **Migration runner:** accepts only `academy_dev` as its target. Same minimal-diff rule. Migrations applied in filename order.
+4. **T1–T5 template rules:** implemented as deterministic extraction rules that run AFTER the source-MD5 check against manifest v0.2. The source gate is unchanged, and manifest v0.2 is not edited.
+5. **Proof:** the rules must reproduce the staged outputs byte for byte. Compare the per-file SHA-256 lists, as text. Target: 68 of 68 match. Any mismatch is listed and stops the load.
+6. **Load:** the 117 rows into `academy_dev`. No publish. Publish is a separate step with the Founder's yes, and it is refused for rows with flags.
+7. **Reproducibility:** the committed commands and rules are repeatable on the Mac.
+
+**Arena 2 instruction (text, to relay).** Send the following as text, for Arena 1 review before any commit: (a) the guard diff; (b) the migration-runner diff; (c) the extraction-rule diff for T1–T5. Each diff with base file, full `diff -u`, `wc -c` and `sha256sum`. Then the byte-match lists (68 files, path plus SHA-256, before and after). Then, after approval, the load report. No commit, push, Mac command, or `academy_test` access until approved.
+
+**Plan.** Row 3.110.
