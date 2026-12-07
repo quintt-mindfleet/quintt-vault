@@ -4773,3 +4773,37 @@ Hunk counts in all three reproduced diffs match their bodies (0022: `-1,3 +1,9`,
 **Plan.** Row 3.105.
 
 **Freeze.** No commit of any Platform file in this section. Working-tree 0023 and untracked files unchanged. No `academy_test` access, no Mac command, no scanner run.
+
+## 205. Founder decisions recorded: template rules approved for the 68 structured lessons; FQP 16 in B2C scope; 0022 forward migration route approved; Mac consolidation deferred until lesson content is in the platform; long-pole decisions (T21, T17) deferred (Arena 1, 2026-12-06)
+
+**Founder decisions (2026-12-06, text).**
+1. **Template rules for the 68 structured lessons: APPROVED.** Scope: the 52 `seed` and 16 `seed-fqp-lesson` files in the 117-row load set. Rules are below. Teaching sentences are not changed.
+2. **FQP scope: the 16 `seed-fqp-lesson` lessons are IN B2C scope.** Scope boundary: this covers the 16 FQP lesson files only. FQP practice, overviews and faculty guidance remain HELD unless the Founder changes scope separately.
+3. **0022 route: forward additive migration APPROVED** (route only). Arena 2 writes the forward migration text from the base files and sends it as relay text for Arena 1 review. Commit, shared-cluster role creation and the `publish-lesson.ts` commit each still need a separate explicit go (§195). The migration number is set by Arena 1 at text review: 0023 is taken by the untracked read-path file, and 0024 is deferred.
+4. **Mac consolidation: DEFERRED** until all lesson-related content is in the platform. T04 and T05 close at consolidation, so they wait too.
+5. **Long-pole decisions (T21 offer, provider and terms; T17 persona audience and charter): DEFERRED.** Lesson part first.
+
+**Approved template rules (apply to the 68 structured lessons only; staging copy, not committed).**
+- **T1 metadata line:** delete the single line beginning `**Working identity:**` directly under the H1. If this leaves two consecutive blank lines, collapse them to one.
+- **T2 delivery-note block:** delete the blockquote paragraph beginning `> **Review and delivery note:**` or `> **Internal delivery note:**`, with any following `>` continuation lines and one following blank line. Keep the `---` rule.
+- **T3 approval wording:** delete only sentences that state the approval status of the lesson document itself (for example "The Founder has approved this…", "Founder-approved written lesson; approval does not authorise…"). Founder mentions inside teaching examples are kept. Each distinct matched sentence is listed before deletion. Any sentence that is not clearly a document-approval statement is flagged and not deleted.
+- **T4 draft and status labels:** delete a bold `**Draft**` or `**Status:**` label only when it stands alone on its line. Where it sits inside a paragraph with other text, flag it; do not delete.
+- **T5 wiki-links:** the link-target set is the approved 117-row load set that the seed run publishes in this pass. A link to a target inside that set is replaced by the target's bare title. A link to any target outside it is removed with its clause (R11). If removal leaves a dangling connector or a blank link, flag the paragraph. Every distinct link target is listed with its treatment before the rules are applied.
+- **Not in this pass:** the H1 title (for example `# AG M1 L1 — Beyond the Model`) is NOT changed. A title change needs the F-2 published-title source cited and approved first.
+
+**Conditions.**
+- Arena 2 applies the rules to a non-committed staging copy built from the Drive copies. The Drive copies match the vault (117/117 MD5, §157).
+- Output required (relay text): per-file path, `wc -c` and `sha256sum` before and after (state whether each hash includes the trailing LF); per-rule counts; the full list of distinct T3 sentences and T5 targets with treatment; the full before-and-after text of three samples (one AG `seed`, one FDE `seed`, one FQP `seed-fqp-lesson`); every flagged item; residual counts of `Founder`, `approv`, `draft`, `[[`, `CHANGELOG`, `**Status`, `Working identity`, `delivery note` in the output.
+- No commit, no push, no database access, no Mac commands.
+- Arena 1 approves the dry-run counts and the three samples. Full line-by-line review is not required for template items.
+
+**Open items (not decided in this section).**
+- **Seed target:** the lesson seed must write to a database. Options: (A) Arena 2's sandbox PostgreSQL, a freshly built database from committed migrations, with a Founder go per run; (B) `academy_test` on the Mac, held until the Founder's go and the write-state answer; (C) other. Arena 1 recommendation: (A). Founder decision needed.
+- **Disposable T14/T15 reports:** Arena 2 reports the disposable runs for the AG `seed` path (§204 item 5). This is needed for the lesson read path.
+- **Frontend inventory:** the route inventory requested in §204 (read-only) is still needed to confirm which lesson pages exist.
+- **FQP practice, overviews and faculty guidance:** still held.
+- **49 teaching cases:** second pass, with their own structure rule.
+
+**Plan.** Row 3.106.
+
+**Freeze.** No commit of any Platform file in this section. Working-copy 0023 and untracked files unchanged. No `academy_test` access, no Mac command, no scanner run, no shared-cluster change.
