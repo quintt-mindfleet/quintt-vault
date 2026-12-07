@@ -4844,3 +4844,31 @@ Hunk counts in all three reproduced diffs match their bodies (0022: `-1,3 +1,9`,
 **Plan.** Row 3.107.
 
 **Freeze.** No commit of any Platform file in this section. Untracked files unchanged. No `academy_test` access, no Mac command, no scanner run.
+
+## 207. Seeding decision: load the approved 117-row curriculum into a fresh sandbox database now; publishing stays a separate gated step (Arena 1, 2026-12-07)
+
+**Founder direction (text).** Seed all curriculum into the database. The vault content is the same content that is in Google Drive and in the Arena 2 repository (`content-seed/from-drive`, 117 files). Arena 1 must not re-verify lesson content line by line. Arena 1 reads the content pattern and instructs Arena 2 to seed.
+
+**Arena 1 decision (technical; recorded per `AGENTS.md`).**
+- **Scope of this step: LOAD only.** The 117 rows of manifest v0.2: 52 `seed`, 49 `seed-practice`, 16 `seed-fqp-lesson`.
+- **Publishing is NOT part of this step.** The platform's publish command is separate, audited and owner-only. It is refused while extraction is not clean or `review_flags > 0`. Rows loaded with flags stay unpublished by design. This is why loading the full set now is safe for learners.
+- **Template rules T1–T5 (§205)** apply to the 68 structured lessons before load, using Arena 2's staged output.
+- **Not in this step:** the other 11 FDE packs, FQP practice, overviews and guidance, the F3 body changes, the 0022 forward migration commit, the 96-row set, and any `seed-scenario` row.
+- **Target:** a fresh PostgreSQL 16.16 database in the Arena 2 sandbox, random name, built from committed migrations. Retained, with its name recorded. Not `academy_test`, not the Mac.
+- **Founder go:** the Founder's direction above is treated as the go for LOAD into this sandbox database. Any publish run needs a separate yes.
+
+**Arena 2 instruction (text, to relay).**
+1. Confirm the sandbox PostgreSQL 16.16 binary path and set `ACADEMY_DISPOSABLE_PG_BIN` to it explicitly. Do not use the default. Install the approved sandbox PostgreSQL if it is missing.
+2. Create the fresh database and apply the committed migrations.
+3. Load the 117 rows from `content-seed/from-drive` using the existing loader. Apply the approved T1–T5 template rules to the 68 structured lessons first.
+4. Do NOT publish. Do NOT run `publish-lesson`. Do NOT run learner read paths.
+5. Report as text: database name; rows loaded per decision (expected 52 / 49 / 16); load errors; extraction status counts (clean, residual, not-run); `review_flags` distribution; and the commands used.
+6. No commit, no push, no Mac command, no `academy_test`.
+
+**Blockers and follow-ups.**
+- The T14/T15 disposable runs were blocked on the unset PostgreSQL binary path (Arena 2 report). Resolved by item 1 above. They run separately, after the load.
+- The earlier "fresh database for T14/T15" requirement is unchanged. The existing parity artifact does not count as evidence.
+
+**Plan.** Row 3.108.
+
+**Freeze.** No commit of any Platform file. No `academy_test` access. No Mac command. No publish.
