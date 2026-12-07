@@ -4914,3 +4914,27 @@ Hunk counts in all three reproduced diffs match their bodies (0022: `-1,3 +1,9`,
 **Arena 2 instruction (text, to relay).** Send the following as text, for Arena 1 review before any commit: (a) the guard diff; (b) the migration-runner diff; (c) the extraction-rule diff for T1–T5. Each diff with base file, full `diff -u`, `wc -c` and `sha256sum`. Then the byte-match lists (68 files, path plus SHA-256, before and after). Then, after approval, the load report. No commit, push, Mac command, or `academy_test` access until approved.
 
 **Plan.** Row 3.110.
+
+## 210. Review item 1 (seed-loader guard diff): NOT ACCEPTED as sent; hunk headers do not match bodies; regenerate and resend (Arena 1, 2026-12-07)
+
+**Received (Arena 2, text).** Base `tooling/content-seed/load-content-seed.ts`: 25,840 bytes, `57a49955…`. Proposed file: 25,933 bytes, `4aa01b75…`. Full `diff -u`: 1,560 bytes, `0596eaed…`. Proposed refusal and allow tests (text only).
+
+**Reproduction (Arena 1, from the relayed diff text).**
+- Relayed diff reproduced as 1,581 bytes, `73a75981…`. Claimed 1,560 bytes, `0596eaed…`. Not reproduced. The difference may be in the relay copy; Arena 2 must regenerate the file rather than retype it.
+- Hunk `-169,9 +169,9`: header says 9 old and 9 new lines; body has 10 and 10.
+- Hunk `-181,10 +181,13`: header says 10 old and 13 new lines; body has 9 and 12.
+- Hunk headers do not match bodies. The diff cannot be applied as sent.
+- The base and proposed files were not reproduced (base content is not in the vault, and the summary does not contain the full file text).
+
+**Code review of the change (independent of the diff integrity).**
+1. **Guard logic.** The change reads `ACADEMY_PGDATABASE`, refuses `academy_test` by name, and allows only `academy_dev`, with loopback host and port 5433 retained. Accepted in principle.
+2. **Environment contract.** `tooling/local/.env` must set `ACADEMY_PGDATABASE=academy_dev` for the loader. No fallback to `ACADEMY_TEST_PGDATABASE`. Arena 2 states the `.env` change explicitly.
+3. **Stale header.** The file header (lines 1–20) still describes loading into `academy_test.public.content_lesson_version`. The header must be updated in the same change.
+4. **Tests.** Any test that asserts the old message (`ACADEMY_TEST_PGDATABASE must be academy_test`) must be listed and updated in the same change. Arena 2 lists the affected tests.
+5. **Refusal tests.** Accepted as text. Test 5 (instrumented spy, no connection on refusal) is required.
+
+**Decision.** Item 1 is NOT accepted. Arena 2 regenerates the diff from the repository (`git diff` output) and resends it as full text with `wc -c` and `sha256sum`, the updated header, and the list of affected tests. Hunk headers must match bodies. No commit or push.
+
+**Plan.** Row 3.111.
+
+**Freeze.** No commit of any Platform file in this section. No `academy_test` access. No Mac command. No database created. No loader change applied.
