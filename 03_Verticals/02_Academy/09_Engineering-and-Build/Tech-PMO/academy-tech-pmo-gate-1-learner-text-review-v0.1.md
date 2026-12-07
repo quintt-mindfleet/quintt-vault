@@ -4712,3 +4712,64 @@ Hunk counts in all three reproduced diffs match their bodies (0022: `-1,3 +1,9`,
 **Plan.** Row 3.104.
 
 **Freeze.** No commit of any Platform file in this section. `reports/`, `provenance/`, `review-copies/`, `tests/`, `google_drive/` and the untracked 0023 remain uncommitted. No `academy_test` access, no Mac command, no scanner run, no shared-cluster change.
+
+## 204. Revised wrapper reproduced and passes exit-logic tests; MJS unchanged from §203 (not reproduced); grep reviewed; hook, progress-validation and read-service answers received; API items a and g reviewed as text with conditions (Arena 1, 2026-12-06)
+
+**Received (Arena 2, text).** Revised wrapper diff (1,423 bytes); MJS diff again (same SHA as §203, so unchanged); `git grep -n content_publish_simulated`; harness parity as static evidence; API items a and g; text answers on read-service pool use (a), audio (b), transaction hooks (e), and progress validation (f).
+
+**1. Revised wrapper `mac-gate-1-body-scan.sh`: REPRODUCED; logic ACCEPTED as text; not applied.**
+- Reproduced: 1,423 bytes, `5b042f09…c72d2` (exact).
+- Adds `exit_token_count` (awk count of every `exit_code=` in the scanner output, taken before the `rm`) and requires it to equal 1, plus the PASS line ending in `exit_code=0$`.
+- Tested with a stub, 12 cases. Clean PASS: exit 0. The §203 defect (`PASS … exit_code=0 extra exit_code=1`): now exit 1. PASS claiming 1: exit 1. A HIT line containing `exit_code=0`: exit 1. Silent or empty output with rc 0: exit 1 with `scan-result-invalid`. Two PASS lines, PASS plus STOP, PASS with rc 1, STOP with rc 1 or 2: all exit 1. A trailing space after `exit_code=0` fails closed (stricter than needed; acceptable).
+- Not applied to the working tree and not run. Its pins are still those of `102268b` (see below).
+
+**2. MJS scanner: UNCHANGED from §203; still NOT RUNNABLE.** Same SHA (`4807eb3c…2793`, 5,218 bytes); not reproduced. It keeps the planned-96 and unchanged-21 TSV inputs, which are withdrawn planning input (§161–162). The gate remains undefined until the planning input is regenerated and the event baseline is set.
+
+**3. `git grep -n content_publish_simulated` (tracked files only): REVIEWED.**
+- `0020:155` and `0022:122` both `GRANT EXECUTE … TO academy_app`, matching the vault record. Confirms HEAD still grants `academy_app` (the §199 incident).
+- `publish-lesson.ts:65` calls the function (connects as `academy_app`, §188).
+- **New:** `tests/integration/content-seed-owner.test.ts:24` asserts `has_function_privilege(current_user, …, 'EXECUTE')`, and `:46` calls `content_publish_simulated(NULL,'publish',…)`. This tracked test is not in the vault record. It depends on the privilege state the B-series changes; it must be in the B5 disposable test list and checked before any 0022 commit.
+- Scope limit: `git grep` covers tracked files only, so untracked `review-copies/`, `reports/` and `google_drive/` are not searched.
+
+**4. Harness-removal parity: STATIC EVIDENCE ONLY; NOT VERIFIED.**
+- Arena 2 lists 19 migration-created tables that receive the harness defaults. This could not be checked from the vault, which has no migrations.
+- The reset script (`reset-test-db.sh`) has table defaults but no sequence defaults; the harness has both. So the two provisioning sources already differ. This is recorded as a known divergence, not a resolved one.
+- Parity against live `academy_test` ACLs still needs an approved read-only check (held).
+- Harness removal stays accepted as text only; not committed.
+
+**5. API items a and g: REVIEWED AS TEXT; accepted for AG `seed` only, with conditions.**
+- **a (direct routes and helpers): ACCEPTED as text, AG `seed` path.** Auth runs first; the entitlement check is `kind='paid'` with time bounds and never reads progress; preview is decided from read-service order; the body is returned only after the seed/published checks. Conditions:
+  - (i) The FDE branch is a refusal, not a route: FDE beyond preview returns `verified_ag_completion_unavailable`. FDE preview cannot be read until T16 is approved, because the `seed`-only filter 404s `seed-scenario`. This must be stated, not hidden.
+  - (ii) The `audioForLesson` spread must match the shape Arena 2 describes (see item 6b); until then it is text only.
+  - (iii) Commit only after Arena 2 reports the existing T14/T15 tests passing on a disposable database. Not `academy_test`.
+- **g (UUID branch in `/v1/lessons/:id`): NOT ACCEPTED yet.** Blockers:
+  - (i) The title comes from `publishedTitleFromLearnerBody`. The F-2 source must be cited and approved before any AG title is used; the approved H1 rule covers `seed-scenario` only.
+  - (ii) `audio:{available: result.body.audioAvailable}` reads a property the spread may not set; confirm or remove.
+  - (iii) The `sequence` value (`selected.order.at(-1)`) must be shown to match the T14 order definition.
+
+**6. Text answers.**
+- **a — read-service pool:** Uses `pool.options.user` to check the claimed role and calls `pool.query` only (no `connect`, `end`, host, port or database inspection). Accepted in principle. Arena 2 to confirm the `user` check does not reject the configured production role.
+- **b — audio:** `audioForLesson` reads `tooling/content-seed/prepared-audio.ts`. It requires a safe filename key, a matching lesson-version ID, English, `approved === true` and `qcPassed === true`. `PREPARED_AUDIO` is empty, so audio is unavailable. Open: the function's return shape when unavailable (does it set `audioAvailable: false`?), and the approval flags' source. Not accepted until the shape is shown.
+- **e — transaction hooks:** `preHandler` begins a transaction, `onSend` commits and releases, `onError` rolls back and releases, and each clears `req.pg`. The progress route clears `req.pg` before replying, so no hook acts on a released client. **Resolved: no double commit or release.**
+- **f — progress validation:** Without `authorisedVersion`, `progress.save` accepts only the fixed preview-code list and checks that the `lesson_preview` row is published. With `authorisedVersion` it checks only equality, so the publication and entitlement check happens in the route before the save, inside the same transaction. **Resolved: code-ID saves are limited to preview codes; no bypass found.** The UUID path depends on the route's checks, which the review above covers.
+
+**Decisions.**
+- Revised wrapper: logic accepted as text; apply and run held. Pins not recomputed.
+- MJS scanner: unchanged; not runnable until planning input is regenerated and the event baseline is set.
+- Grep: accepted; `content-seed-owner.test.ts` added to the B5 test list.
+- Parity: static only; live check held.
+- API a: accepted as text, AG `seed` path, with conditions. API g: not accepted yet. API b, c, d, e, f: a and g's conditions cover the blocking parts; e and f resolved.
+- Still held: shared-cluster role creation; `academy_test` query or change; `publish-lesson.ts` commit; 0022 and 0023 commits; read-service commit; fail-closed commit; parity-test change; 96-row TSV; Mac check; scanner-chain run; untracked-file commits; disposable test run; helper implementation; 0022 route (Founder decision, §203).
+
+**Arena 2 requests (text only).**
+1. Confirm the production `pool.options.user` check (a).
+2. Show `audioForLesson`'s return shape when unavailable, and the source of its approval flags (b).
+3. Show `publishedTitleFromLearnerBody` and cite the F-2 title source (g).
+4. Confirm the `sequence` source against the T14 order definition (g).
+5. Report the T14/T15 test run on a disposable database for the AG `seed` path (a), with the database name pattern and cleanup result.
+6. Add `content-seed-owner.test.ts` lines 24 and 46 to the B5 test list; give the current privilege expectation for each.
+7. Still outstanding: the Founder-approved 0022 route; the 19-table live parity check (held).
+
+**Plan.** Row 3.105.
+
+**Freeze.** No commit of any Platform file in this section. Working-tree 0023 and untracked files unchanged. No `academy_test` access, no Mac command, no scanner run.
