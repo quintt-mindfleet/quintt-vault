@@ -77,3 +77,10 @@ Arena 1 (this account) and Arena 2 are separate accounts with separate access. T
 - **Arena 2 reports are evidence only when the content itself is relayed as text.** A file path, a file-viewer link, or a hash alone is not evidence. Reproduce hashes from the relayed text before accepting them.
 - **Do not give Arena 2 work the vault can answer.** Check the vault first. Ask Arena 2 only for what the vault cannot provide.
 - **Batch requests.** One dispatch per round, listing every item needed, so that Arena 2 is not asked to repeat work.
+
+## Working model (Founder, 2026-12-07)
+
+- **Develop the full Academy locally.** Arena 2 does the development in its local environment and tests it there.
+- **Consolidate on the Mac after local tests pass.** The Mac PostgreSQL receives the same committed migrations and the same seed data, applied in the same order.
+- **Deploy to AWS only after local tests pass.** AWS work needs its own explicit authority.
+- **Seeding is reproducible.** Every seed run must be a committed, repeatable command that can be re-run on the Mac. Use the existing local development database, not a new randomly named one, and not any database a test resets.

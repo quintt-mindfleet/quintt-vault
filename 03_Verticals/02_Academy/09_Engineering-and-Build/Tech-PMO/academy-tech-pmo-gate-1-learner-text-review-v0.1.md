@@ -4872,3 +4872,26 @@ Hunk counts in all three reproduced diffs match their bodies (0022: `-1,3 +1,9`,
 **Plan.** Row 3.108.
 
 **Freeze.** No commit of any Platform file. No `academy_test` access. No Mac command. No publish.
+
+## 208. Correction to §207: seed into the existing local development database, not a new one (Arena 1, 2026-12-07)
+
+**Founder direction (text).** The working model is: develop the full Academy locally in Arena 2; test locally; consolidate on the Mac, where PostgreSQL receives the same migrations and seeds; deploy to AWS only after local tests pass. Fresh or randomly named databases are not part of this model.
+
+**Correction.** §207 introduced a fresh, randomly named, retained sandbox database as the seed target, plus extra conditions (explicit binary path, a Founder go per load). That was a complication without a basis in the working model. The database-target part of §207 is withdrawn. The load-only scope, the publish gate, and the 117-row set stand.
+
+**Decision (Arena 1).**
+- **Seed target:** the existing local development PostgreSQL that Arena 2 already uses for the platform, with the committed migrations applied in order. No new database is created for seeding. Arena 2 names the database it uses in its report.
+- **Scope:** load the 117 rows of manifest v0.2 from `content-seed/from-drive`, with T1–T5 applied to the 68 structured lessons before load.
+- **Publish:** a separate step, after the load report and the `review_flags` count. Publish is audited and owner-only, and it is refused for rows with flags. The Founder gives a yes before any publish run.
+- **Reproducibility:** Arena 2 reports the exact commands used. They are committed after Arena 1 review, so the Mac can apply the same migrations and seeds.
+- **Test databases:** the disposable-database rule applies to tests only. It does not apply to seeding.
+
+**Arena 2 instruction (text, to relay).**
+1. Use the local development database you already use. Do not create a new one.
+2. Apply the committed migrations in order.
+3. Load the 117 rows from `content-seed/from-drive` using the existing loader. Apply T1–T5 to the 68 structured lessons first.
+4. Do not publish.
+5. Report as text: the database name; rows loaded per decision (52, 49, 16); load errors; extraction status counts; the `review_flags` distribution; and the exact commands run.
+6. No commit or push yet. No Mac command. No `academy_test`.
+
+**Plan.** Row 3.109.
