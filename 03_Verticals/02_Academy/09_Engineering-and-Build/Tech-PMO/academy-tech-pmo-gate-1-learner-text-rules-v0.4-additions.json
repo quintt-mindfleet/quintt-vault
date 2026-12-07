@@ -1,0 +1,27 @@
+{
+  "version": "gate1-learner-text-rules-v0.4-additions",
+  "base": "v0.2 rules, plus v0.3 additions (academy-tech-pmo-gate-1-learner-text-rules-v0.3-additions.json). Where they differ, this file wins.",
+  "recorded": "2026-12-05",
+  "decisions_source": "review section 21; plan row 2.08",
+  "corrections": [
+    "R10 matched 15 rows, not 16. The earlier figure of 16 was an Arena 1 counting error. The 15 rows are 739f2f92, 6378572d, 3f8a9d56, 07b70ff1, f1e0b72f, 192c725d, 39aa4106, 50c4cd70, 20d5bb5d, fdc1c076, d23e074c, 591067aa, a02022e1, 869a1f7b, 8ecad398."
+  ],
+  "stop_scan_narrowed": {
+    "remove_from_stop_list": ["approval (applies|does not|is not)", "release gate (standalone)"],
+    "replace_with": ["^Approval (applies to the content|does not authorise|is not)  (sentence-initial only)", "operational release gate"],
+    "add_to_stop_list": ["prior review state", "pre-approval stage", "draft references", "review state"],
+    "reason": "the four retained hits are teaching text: a governance sentence about approval evidence (2c53c98d line 140), a course title and lesson line on release gates (5cf15163 lines 18 and 27), and a scenario instruction about a decision status (d23e074c line 34). Keep them unchanged."
+  },
+  "remove_sentence_added": [
+    {"id": "R5w", "note": "widens the approved class R5 (review section 16). Observed wording is not covered by the v0.2 pattern.", "pattern": "^Earlier (?:draft )?references (?:to draft review )?(?:describe|record) the (?:pre-approval|prior review) (?:stage|state)\\.$", "action": "remove the sentence"},
+    {"id": "R13", "note": "internal review state about duration; same class as R10", "pattern": "^Duration (?:must be tested|requires validation)\\.$", "action": "remove the sentence"},
+    {"id": "R14", "note": "builder note about authoring units and schema; not a learner limit. The approved learner limit 'This is not a tutor script or an implemented coding environment.' (M1) is kept.", "pattern": "working content identities|ordered authoring units|database or frontend schema", "action": "remove the whole sentence that contains the match"}
+  ],
+  "pending_decision": {
+    "id": "R15",
+    "rows": 36,
+    "issue": "pending-link-wording 81/117: each of 36 FDE bodies keeps an orphaned 'See.' in a historical-reference blockquote after its archive link is rendered",
+    "status": "NOT DECIDED. Arena 2 must send the raw text of each blockquote (one line per row). Arena 1 then decides the exact result. Expected: the blockquote is a provenance pointer and is removed whole. Do not remove only the 'See.' connector."
+  },
+  "publish_gate_addition": "Repaired paragraphs must be re-issued after v0.4. Each one is shown to the Founder in full before any publish request."
+}

@@ -24,6 +24,8 @@ The [[academy-s16-onboarding-batch-review-v0.1|S16 onboarding batch review]] pre
 
 The draft [[academy-experience-coverage-and-handoff-review-v0.1|end-to-end experience coverage and handoff review]] maps representative visuals to destination groups and prioritises unresolved cross-context work. The draft [[academy-experience-epic-map-and-validation-plan-v0.1|experience epic map and Founder-validation plan]] proposes their placement and dependencies across the Founder’s four epics. Neither is journey completion, authority to build or a release gate.
 
+**Frontend runtime:** the Founder selected React + Vite with TypeScript, Vitest and Testing Library for the first API-backed Academy client application, with SSR deferred, as recorded in [[academy-tech-choice-frontend-runtime-v0.1|the frontend runtime decision]]. Exact package versions, component library, design-token system, authentication/session method, 3D/motion tooling and release remain open. The stack selection does not approve screens, API integration, infrastructure, deployment or release.
+
 Use [[academy-tech-pmo-authoring-and-delivery-register-v0.1|the Tech PMO register]] for the current authoring item, dependencies and status. Follow approved Academy requirements and existing applicable safeguards; document responsibilities, interfaces, data, security, dependencies, test evidence and handoff before seeking approval.
 
 ## Change log
@@ -32,3 +34,4 @@ Use [[academy-tech-pmo-authoring-and-delivery-register-v0.1|the Tech PMO registe
 |---|---|---|
 | Coverage handoff route | Added a route to the cross-experience coverage and handoff review. | The review is draft; existing static approvals do not approve implementation or release. |
 | Epic map route | Linked the draft destination-level epic map and Founder-validation plan. | Detailed epic scope and acceptance are proposals; no implementation or release approval. |
+| Frontend runtime selection | Recorded the Founder's React + Vite, TypeScript, Vitest and Testing Library selection, with SSR deferred. | Selected at stated scope only; no screen, API, infrastructure, deployment or release approval. |

@@ -1,0 +1,17 @@
+{
+  "version": "gate1-learner-text-rules-v0.5-additions",
+  "base": "v0.2, plus v0.3 and v0.4 additions. Where they differ, this file wins.",
+  "recorded": "2026-12-05",
+  "decisions_source": "review section 22; plan row 2.09",
+  "R15_decided": {
+    "rows": 36,
+    "raw_block": "> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].",
+    "pattern": "^> Historical FDE source references in this document now link to the pre-removal Git snapshot\\. This pointer update does not amend the substantive content\\. See \\[\\[fde-legacy-removal-and-history-index-v0.1\\]\\]\\.$",
+    "action": "remove the whole blockquote line. Leave no extra blank lines.",
+    "reason": "internal provenance pointer to a pre-removal Git snapshot and an index file. Learners must not see repository history or internal index names (option A; F-1 class). Not a learner limit, so no replacement wording."
+  },
+  "labels": {
+    "R12": "no rule R12 exists in this set. Arena 2's count line 'R12 not specified' needs no action."
+  },
+  "publish_gate_addition": "After R15 is applied, the gate checks in review section 22 must all pass before any approval request is prepared."
+}
