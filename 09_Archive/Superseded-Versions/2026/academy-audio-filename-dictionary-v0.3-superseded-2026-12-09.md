@@ -1,18 +1,19 @@
 ---
 title: "Academy Voice Tutor — Audio Filename Dictionary"
 type: vertical-kb
-status: locked
+status: superseded
+superseded_by: "[[academy-audio-filename-dictionary-v0.4]]"
 version: v0.3
 supersedes:
   - "[[academy-audio-filename-dictionary-v0.2-superseded-2026-11-23]]"
-last_updated: 2026-11-23
+last_updated: 2026-12-09
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[ag-english-voice-script-blueprint-v0.1]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/academy-audio-filename-dictionary-v0.3.md"
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/academy-audio-filename-dictionary-v0.3-superseded-2026-12-09.md"
 tags: [academy, tutor, audio-naming, locked]
 ---
 

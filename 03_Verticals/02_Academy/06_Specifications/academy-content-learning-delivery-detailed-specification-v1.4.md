@@ -9,12 +9,14 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, chropod, ctopod, designpod, ethicspod, legalpod, pmopod]
-related: ["[[academy-programme-and-content-architecture-v1.3]]", "[[academy-learning-experience-architecture-v1.2]]", "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]", "[[academy-sys-05-content-delivery-architecture-v1.0]]", "[[academy-audio-filename-dictionary-v0.3]]", "[[academy-pmo-master-index-v0.1]]"]
+related: ["[[academy-programme-and-content-architecture-v1.3]]", "[[academy-learning-experience-architecture-v1.2]]", "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]", "[[academy-sys-05-content-delivery-architecture-v1.0]]", "[[academy-audio-filename-dictionary-v0.4]]", "[[academy-pmo-master-index-v0.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Specifications/academy-content-learning-delivery-detailed-specification-v1.4.md"
 tags: [academy, specification, learning, content, audio, traceability, locked]
 ---
 
 # Academy — Content and Learning Delivery Detailed Specification
+
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
 
 > **Founder-approved initial detailed specification, not build-ready.** Covers SYS-05/CMP-09–10 and the delivery aspects of CMP-26, with SYS-01/04 access, SYS-06 Tutor, SYS-07 assessment and SYS-11 storage dependencies. Approved [[academy-programme-and-content-architecture-v1.3|Programme and Content Architecture]], [[academy-learning-experience-architecture-v1.2|Learning Experience]], [[academy-authorization-architecture-v1.2|Authorization]] and current programme authorities govern if this draft conflicts. It neither changes approved lessons nor authorises production, audio generation, S3 access or release. Selected decision trace is not an exhaustive audit; candidate checks are unexecuted.
 

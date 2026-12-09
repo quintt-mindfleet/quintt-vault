@@ -28,6 +28,8 @@ tags: [academy, learning-experience, lesson-blueprint, content-as-code]
 
 # Academy Lesson Experience and Content Blueprint
 
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
+
 ## 1. Purpose, scope and status
 
 This Founder-approved blueprint specifies the intended **learner experience first**, and a proposed way to author that experience as ordered, structured content for future delivery. It applies across Quintuple Academy programmes, including AI Governance (AG) and Forward Deployed Engineer (FDE), without requiring identical subjects, activities, timings or assessments.

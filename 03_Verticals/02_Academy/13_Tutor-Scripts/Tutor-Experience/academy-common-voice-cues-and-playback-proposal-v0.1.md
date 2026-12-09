@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[academy-tutor-scripts-index-v0.1]]"
-  - "[[academy-audio-filename-dictionary-v0.3]]"
+  - "[[academy-audio-filename-dictionary-v0.4]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
   - "[[academy-learning-experience-architecture-v1.2]]"
   - "[[academy-tutor-architecture-v1.2]]"
@@ -18,6 +18,8 @@ tags: [academy, voice-tutor, common-cues, playback, founder-review, draft]
 ---
 
 # Academy Voice Tutor — Common Cues and Playback Strategy
+
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
 
 > **Founder-approved cue and playback direction.** The Founder approved these suggestions and authorised cue-script drafting, including text-first return and opt-in playful nicknames. Historical proposal and recommendation wording below records the earlier state. The Founder subsequently approved the authored cue script and register. Operational safeguards, time bands, mapping implementation and audio production remain separate. See [[academy-common-cues-english-master-script-v0.1]] and [[academy-common-cues-register-v0.1]].
 
