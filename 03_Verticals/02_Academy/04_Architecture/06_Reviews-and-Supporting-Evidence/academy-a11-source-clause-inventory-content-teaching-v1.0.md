@@ -15,6 +15,8 @@ tags: [academy, a11, source-inventory, authoring, locked]
 
 # A11 selected source clause inventory — Content and AI teaching
 
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
+
 > **Founder-approved selected source inventory (D-457), not a semantic audit or closure.** These rows reproduce the numbered requirement table in the named current source version, including its stated component/check references and open design notes. Read each row in its original document and context; a stated component reference is not proof that the component fully satisfies it. Some notes refer to earlier conditions and must be interpreted against later decisions including [[academy-fresh-build-legacy-applicability-decision-v1.0|D-435]]. The crosswalk and this transcription are evidence aids, not new authority or executed checks.
 
 **Review focus:** Trace approved written content and prepared audio separately from Tutor access, model permissions and optional memory. Metadata is not lesson access; evaluation examples are not executed tests.

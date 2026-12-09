@@ -15,6 +15,8 @@ tags: [academy, decisions, dependencies, authoring, locked]
 
 # Academy — Open Decision Brief: Audio Rights and Human Operating Capacity
 
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
+
 > **Founder-approved decision-preparation brief (D-450), not a new technical decision or operating authority.** Approved sources and applicable non-legacy canon prevail. Relative timing identifies the affected downstream action, not a deadline, appointment or immediate blocker on A12 authoring.
 
 ## Selected decisions and evidence
