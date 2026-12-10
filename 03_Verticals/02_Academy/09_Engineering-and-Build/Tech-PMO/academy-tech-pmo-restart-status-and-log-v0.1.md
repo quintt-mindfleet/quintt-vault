@@ -20,8 +20,8 @@ Companion to [[academy-tech-pmo-restart-phase-plan-v1.1]]. Status is recorded he
 | Phase | Name | Status | Evidence accepted | Note |
 |---|---|---|---|---|
 | 0 | Restart foundation | Not accepted | None | Gate not run on the consolidation branch. Toolchain pin change pending (D-04). |
-| 1 | Content in the local database | Not started on the consolidation branch | None | Learner source inputs exist on the candidate branch. No seed command run. |
-| 2 | Identity and access | Not accepted | None | Identity code exists on main. Frozen until Phase 1 is accepted. |
+| 1 | Content in the local database | Open. Data accepted by the founder; phase exit not recorded (D-26) | Founder acceptance of data (D-23, D-25). Arena 1 phase acceptance: none. | 129 rows in `academy_dev`, clean, unpublished (D-25). Exit items in D-26. |
+| 2 | Identity and access | Frozen. Entry blocked: Phase 1 exit (D-26), D-05, O-3 | None | Identity code exists on main. Do not start until the entry conditions in D-26 are recorded. |
 | 3 | Learner experience | Frozen | None | Shell and persona code exists on the candidate branch. Frozen. |
 | 4 | Commercial and assessment | Frozen (scaffold only) | None | Scaffold folders on main. |
 | 5 | AI and support | Frozen (scaffold only) | None | Support code exists on main. |
@@ -35,7 +35,7 @@ Companion to [[academy-tech-pmo-restart-phase-plan-v1.1]]. Status is recorded he
 
 | Date | Phase | Item | Accepted by | Evidence |
 |---|---|---|---|---|
-| — | — | No acceptances recorded yet | — | — |
+| 2026-12-10 | 1 (data part only) | 129 rows in `academy_dev`: clean, unpublished, `lesson_preview` published 4 | Founder (D-23) | Dispatches 34, 44, 45; commit `fbcae77` (local, pushed with runbook commit `2905ced`). Not an Arena 1 phase acceptance. |
 
 ## 3. Decision register
 
@@ -68,6 +68,9 @@ Decisions below are recorded as approved in this session's chat unless marked ot
 | D-23 | Founder accepted Phase 1 for the 129 rows loaded in `academy_dev` (117 seed + 12 seed-scenario), unpublished. The 40 held rows stay unpublished until fixed; Arena 1 owns the fixes in the vault source (the founder's approval of the content is the content sign-off, so no second content sign-off is required). The 360-file stat on `ac37db9` (unpushed, retired session) is closed as not blocking: the load used `55da08d` with manifest hashes verified. Reloading fixed rows into `academy_dev` needs the founder's go (D-17). Recorded 2026-12-10 (chat: "i accept it"; "go"). | Founder accepted; Arena 1 decided the technical items | Founder; Arena 1 |
 | D-24 | Held-row fixes: 39 of 40 done in vault batches 1 and 2 (PRs #1008, #1009). Scratch rehearsal on `academy_rehearsal_mac3` passed: 129 rows, clean 128, held 1, published 0, second write inserted 0. `academy_dev` rebuilt from the committed repo (commit `ba9f55c`, local; founder go "academy_dev rebuild go"): 129 rows, clean 128, held 1, published 0, `lesson_preview` published 4. Remaining held row: `ag-fqp-m04-l02-v0.1.md` (a sentence about a Founder-approved amendment, matched by the extractor's residual rule). It stays unpublished; the publish guard blocks it until the extractor check is done. The runbook's Part A and Part B expected counts (117 / 77 / 40) are stale and must be corrected in the repo. | Decided by Arena 1; executed under the founder's go | Arena 1 / founder |
 | D-25 | Phase 1 data complete. All 40 held rows fixed in the vault (batches 1 and 2, PRs #1008, #1009, #1011). `academy_dev` rebuilt from the committed repo (commit `fbcae77`, local; founder go "academy_dev rebuild 2 go"): 129 rows, clean 129, residual 0, published 0, `lesson_preview` published 4. This supersedes the 40-row and 1-row holds in D-18, D-23 and D-24. The Phase 1 acceptance in D-23 stands on the same 129 rows, now with the fixed text. Still open: the runbook's expected counts are being corrected in the repo; the local commits `ba9f55c` and `fbcae77` need a push. | Decided by Arena 1; executed under the founder's go | Arena 1 / founder |
+| D-26 | Phase 1 is not closed. The founder accepted the data (D-23, D-25); the phase exit is not yet recorded. Before Arena 1 records Phase 1 accepted: (a) the T14 read layer is built and reviewed, or moved to Phase 3 by a recorded decision (the plan lists T14 under both phases); (b) the done-when test is run on the pinned toolchain (D-04: Node 26.14.0, pnpm 12.27.0, PostgreSQL 16.16) with saved logs and the commit hash; (c) the loader test pin moves from the v0.2 manifest hash (`e13ebedd…`) to v0.3; (d) the blockquote count (24 vs 15) is reconciled against `extraction.ts` line 155; (e) `ag-integrated-application-activity-v1.0.md` line 13 is checked. Phase 2 stays frozen until Phase 1 is accepted here, D-05 is decided and O-3 is answered. | Decided by Arena 1 | Arena 1 |
+| D-27 | Founder (chat, 2026-12-10): publish in Phase 3, not Phase 1, consistent with D-08. Publishing starts text first; prepared audio is added later from the team's uploads to S3 (bucket and base URL not yet given). A text-first release differs from scope v0.8 §2 and §4.1, which list audio in the first release, so a scope amendment must be recorded before launch. | Founder, chat 2026-12-10 | Founder |
+| D-28 | Open, founder decision: the 16 FQP rows. Scope v0.8 §2 lists candidate access, reviewer capacity and role-specific assignment as separate release gates for faculty qualification, and §4.2 says AG FQP study unlocks only after verified AG completion. Not decided. Recommendation: keep FQP unpublished until those gates and the verification process are defined. | Open | Founder |
 | O1–O7 | Earlier open items (palette, audio, FQP placement, T17 charter, offer terms, 77-script seed version, etc.). | Unverified. Not in the vault. Open. | Founder |
 
 ## 4. Area ledger (what exists, by branch and status)
