@@ -21,7 +21,7 @@ Companion to [[academy-tech-pmo-restart-phase-plan-v1.1]]. Status is recorded he
 |---|---|---|---|---|
 | 0 | Restart foundation | Not accepted | None | Gate not run on the consolidation branch. Toolchain pin change pending (D-04). |
 | 1 | Content in the local database | Open. Data accepted by the founder; phase exit not recorded (D-26) | Founder acceptance of data (D-23, D-25). Arena 1 phase acceptance: none. | 129 rows in `academy_dev`, clean, unpublished (D-25). Exit items in D-26. |
-| 2 | Identity and access | Frozen. Entry blocked: Phase 1 exit (D-26), D-05, O-3 | None | Identity code exists on main. Do not start until the entry conditions in D-26 are recorded. |
+| 2 | Identity and access | Frozen. Entry: Phase 1 exit (D-26) and T05 re-verification on the baseline (D-05). O-3 answered: authorised. | None | Identity code exists on main. Do not start until the entry conditions in D-26 are recorded. |
 | 3 | Learner experience | Frozen | None | Shell and persona code exists on the candidate branch. Frozen. |
 | 4 | Commercial and assessment | Frozen (scaffold only) | None | Scaffold folders on main. |
 | 5 | AI and support | Frozen (scaffold only) | None | Support code exists on main. |
@@ -47,7 +47,7 @@ Decisions below are recorded as approved in this session's chat unless marked ot
 | D-02 | `arena/phase0-restart` is retired as a build line. Reference only. Not merged. Deletion needs Founder approval. | Approved (chat) | Founder |
 | D-03 | Test database rule: disposable clusters only, through the T04 guard. No test or script may reach `academy_test`, `academy_dev` or port 5433. | Rule existed; enforcement decided by Arena 1 | Arena 1 |
 | D-04 | Toolchain pin: Node 26.14.0, pnpm 12.27.0, PostgreSQL 16.16 outside the repo. Main's `package.json` pins pnpm 11.5.2, so a reviewed commit changes it with a regenerated lockfile. The 11.5.2 figure in the Platform handoff is stale. | Decided by Arena 1; pin change not yet made | Arena 1 |
-| D-05 | T05 status conflict. Phase 2 requires it resolved first. | Open | Founder |
+| D-05 | T05 status conflict. Phase 2 requires it resolved first. | Answered 2026-12-10: re-verify T05 on the restart baseline before counting it in Phase 2. | Founder |
 | D-06 | Migrations `0001`–`0022` kept as they are. No renumbering. Restart's `0001_b2c_own_scope` is superseded. | Decided by Arena 1 | Arena 1 |
 | D-07 | 3D asset (`quint-mark-3d`, commit `68d4a00`) removed from the baseline by revert. Plan T10/T11 stay unassigned. | Approved (chat) | Founder |
 | D-08 | Publish is not part of Phase 1. Publish entry points removed from the baseline by revert. | Approved (chat) | Founder |
@@ -71,6 +71,8 @@ Decisions below are recorded as approved in this session's chat unless marked ot
 | D-26 | Phase 1 is not closed. The founder accepted the data (D-23, D-25); the phase exit is not yet recorded. Before Arena 1 records Phase 1 accepted: (a) the T14 read layer is built and reviewed, or moved to Phase 3 by a recorded decision (the plan lists T14 under both phases); (b) the done-when test is run on the pinned toolchain (D-04: Node 26.14.0, pnpm 12.27.0, PostgreSQL 16.16) with saved logs and the commit hash; (c) the loader test pin moves from the v0.2 manifest hash (`e13ebedd…`) to v0.3; (d) the blockquote count (24 vs 15) is reconciled against `extraction.ts` line 155; (e) `ag-integrated-application-activity-v1.0.md` line 13 is checked. Phase 2 stays frozen until Phase 1 is accepted here, D-05 is decided and O-3 is answered. | Decided by Arena 1 | Arena 1 |
 | D-27 | Founder (chat, 2026-12-10): publish in Phase 3, not Phase 1, consistent with D-08. Publishing starts text first; prepared audio is added later from the team's uploads to S3 (bucket and base URL not yet given). A text-first release differs from scope v0.8 §2 and §4.1, which list audio in the first release, so a scope amendment must be recorded before launch. | Founder, chat 2026-12-10 | Founder |
 | D-28 | Open, founder decision: the 16 FQP rows. Scope v0.8 §2 lists candidate access, reviewer capacity and role-specific assignment as separate release gates for faculty qualification, and §4.2 says AG FQP study unlocks only after verified AG completion. Not decided. Recommendation: keep FQP unpublished until those gates and the verification process are defined. | Open | Founder |
+| D-29 | T14 read layer moves from Phase 1 to Phase 3. Publishing is Phase 3 (D-27) and the read layer serves learner screens, so Phase 1 exit does not need it. Technical decision; the plan's Phase 1 and Phase 3 task lists are updated by this row. | Decided by Arena 1 | Arena 1 |
+| D-30 | Phase 1 closes on the toolchain pinned in `package.json` (pnpm 11.5.2, Node 26.14.0, PostgreSQL 16.16). The plan's pnpm 12.27.0 (D-04) needs a lockfile change and is separate work. | Decided by Arena 1 | Arena 1 |
 | O1–O7 | Earlier open items (palette, audio, FQP placement, T17 charter, offer terms, 77-script seed version, etc.). | Unverified. Not in the vault. Open. | Founder |
 
 ## 4. Area ledger (what exists, by branch and status)
@@ -138,7 +140,7 @@ The branches label work with task IDs from other plans. The same ID can mean som
 |---|---|---|
 | O-1 | Has any content been published anywhere (local or other)? | Phase 1 rule: nothing published. Publish code is being removed. |
 | O-2 | Did a Mac seed run or Mac publication actually happen? Commit titles say yes; Phase 6 says parked. | Phase 6 entry and the Phase 1 rule. |
-| O-3 | Was the work from T05 onward authorised? The vault records approval for Sprint 1 (T01–T04) only. | If not authorised, it stays frozen until accepted. |
+| O-3 | Was the work from T05 onward authorised? The vault records approval for Sprint 1 (T01–T04) only. | Answered 2026-12-10 (founder): yes, authorised from T05 onward. |
 
 ## 8. Known defects in earlier documents (corrected in v1.1)
 
