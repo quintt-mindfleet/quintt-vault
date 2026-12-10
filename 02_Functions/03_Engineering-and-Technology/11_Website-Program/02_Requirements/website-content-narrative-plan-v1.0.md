@@ -1,0 +1,162 @@
+---
+title: "Website Content Narrative Plan — Core Pages"
+type: content-specification
+status: draft
+version: v1.0
+last_updated: 2026-12-10
+owner: "Anand Ganesan (Founder & MD)"
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing: [designpod, ctopod, cmopod]
+related:
+  - "[[website-narrative-strategy-v0.1]]"
+  - "[[home-page-narrative-v1.0]]"
+  - "[[website-site-architecture-and-page-specs-v1.1]]"
+  - "[[website-content-and-claim-register-v1.0]]"
+  - "[[website-copy-standard-hv1-conformance-v1.0]]"
+vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-content-narrative-plan-v1.0.md"
+tags: [website, content, narrative, home, about, academy, programme, draft]
+---
+
+# Website Content Narrative Plan — Core Pages
+
+**Status: draft.** Page-by-page content plan for the rebuild (deliverable ③ of the program plan). Content is written through the approved application model only: foundation sentences, register claims, status labels, honesty sections. Governing thoughts and headlines are **drafts for Founder approval** — none is an approved line. Every page follows the contract: governing thought ≤60 words → three MECE supports → register evidence → limit → one action.
+
+**What this document supersedes, and what it does not:** `home-page-narrative-v1.0.md` stays authoritative for evidence rail mechanics, honesty section, pricing presentation and citation chips — this plan writes the new spine around it. `website-site-architecture-and-page-specs-v1.1.md` remains the execution spec (CTA hierarchy, citation rules, page templates); where they conflict on section order, the approved home spine (vision → why now → method → products as proof → evidence and limits → one action) wins.
+
+**Standing content rules (from the claim register, D-W… series):** no claim without a register row; status labels mandatory; every page ends in the limit→action pair; category terms (IaaGS, AI-native) are architecture descriptions until the fresh Academy build evidences them — never "first"; QUINT register row never adjacent to persona imagery; screenshots must be real captures from the live platform, never mockups.
+
+---
+
+## 1. Home — `/`
+
+**Purpose and reader:** one-stop story. A reader who has never heard Quintuple must understand the company, the offer and the honesty in one scroll. Reader = first-time visitor (institution decision-maker or learner, mixed).
+
+**Governing thought (draft — open on W-2):**
+> Quintuple builds AI infrastructure institutions can govern from outside the model, and the Academy proves that infrastructure with real learners every week.
+
+**Approved sources:** vision v1.0 (roof); perspective v0.1 (five meaning sections, tone); W-2 answer (hero H1, pending); D-W11 pattern narrative; D-W12 (method paragraph only); brand hierarchy + D-554 (architecture mention); claim register C5, C9, C10, C15; `home-page-narrative-v1.0` §2–5 mechanics.
+
+| # | Section | Headline (status) | Content | Claims / sources | Status |
+|---|---|---|---|---|---|
+| 1 | Hero + evidence rail | H1 = Answer line (PENDING W-2 approval); dek = live dek (approved); status line = live (pending C5 refresh) | Vision line above H1 (foundation v1.0, not a mission claim). Dek: live "Quintuple Technology builds AI infrastructure and learning systems that institutions can govern and defend, backed by our flagship academy." Evidence rail: 180+ hours, 25 guided sessions, 5 modules, ₹10,000 (register-verified). CTAs: Enrol → /academy/programme; See the proof → /proof | Roof: vision v1.0; C10, C15; live copy | Draft (H1 pending) |
+| 2 | Why now | "One model will not do everything." (draft) | The pattern from the live story (an institution bought software nobody would own; demos convinced, decisions didn't — D-W11); trust asked as a promise; DPDP Act obligations landing 13 May 2027 (statute — register row required); why governance now, not later | D-W11 narrative; DPDP date (NEW register row needed); H-1 role postings **not** used here (moved to /programme per prior decision) | Draft |
+| 3 | Method | "Governance built outside the model." (draft) | Inside/outside argument (governance inside a model is a suggestion; outside, where data lives, it is an obligation — W-2 rung 1/2); identity-with-roles one-liner at method level (D-W12 — no superlative, no IaaGS as architecture claim); the refusal (C2) deferred to /proof | W-2 ladder rungs 1–2; D-W12; C2 (not here) | Draft |
+| 4 | Products as proof | "Where it runs today." (draft — live headline counts three without Academy) | Four cards, Academy as flagship band (live platform, C5): Academy long-form card; then three equal cards with status chips (Distribution "production-ready, no tenant", Campus "pilot with faculty", Studio "engaging with prospective teams"). Each card: what it does → status chip → one CTA | C5 (refresh pending W-1), C7, C8, C9, campus/studio rows | Draft; C5 refresh pending |
+| 5 | Evidence and limits | "What we cannot show you yet." (keep — live, approved) | Refresh per W-1 facts when Founder provides them; keep structure: honest limits section | Live; W-1 pending | Keep; refresh pending |
+| 6 | One action | "Start with the work that fits." (keep — live, approved) | Two actions: Join the programme (→ /academy/programme); Talk to us (→ /contact). One action per screen, hierarchy per old spec §5 | Live | Keep |
+
+**Open on home:** W-2 approval gates H1; C5/W-1 facts gate sections 4–5; DPDP register row; section-2 headline and section-4 headline are drafts.
+
+---
+
+## 2. About — `/about`
+
+**Purpose and reader:** who we are, how we're organised, why the name — for a reader evaluating legitimacy (institution or partner). Not a second home page.
+
+**Governing thought (draft):**
+> Quintuple Technology is a Chennai-founded enterprise AI company organised around a governed five-part architecture — and it shows the architecture, not adjectives.
+
+**Approved sources:** perspective v0.1 (origin + purpose, first person — approved for publication); vision v1.0; positioning v0.1 (category sentences, candidate descriptions only); brand hierarchy v0.1 (set-of-five origin, diagram); D-554 (Q.U.I.N.T = MindFleet naming); D-W12 (method-level AI-native); live /about team content.
+
+| # | Section | Headline (status) | Content | Claims / sources | Status |
+|---|---|---|---|---|---|
+| 1 | Who we are | "The set of five." (draft) | Company answer (positioning open question → use live formulation, register-checked); perspective quote from the Founder's approved first-person text ("How do we ensure that intelligence serves the purpose…"); founding facts | Live /about; perspective v0.1; C3 | Draft (wording of quote placement for Founder eye) |
+| 2 | Why the name | "Why we named it Quintuple." (draft) | Set-of-five origin per brand hierarchy v0.1; five meanings from the perspective (human purpose, autonomy with boundaries, accountability by evidence, learning & continuity, quality from considered decisions) — the five sections ARE the name's meaning, stated as foundation, not claim | brand hierarchy v0.1; perspective v0.1 five sections | Draft |
+| 3 | What we are | "One company, five parts." (draft) | Brand hierarchy diagram (official, from approved doc): IaaGS / Q.U.I.N.T (MindFleet) / Academy / offerings / MindFleet Studio; D-554 naming facts; company status labels (production-ready vs pilot vs engaging — no inflated adjectives) | brand hierarchy v0.1; D-554; register rows for status | Draft |
+| 4 | #architecture | "Governance is a system property." (draft) | The stack, method-level: IaaGS thesis (D-554), QUINT powers the platform, MindFleet the name (D-W12/D-554 — never "AI-native operating system" as an unearned claim, never "first"); five-loop diagram anchor; identity-with-governance as one sentence, not a lecture | D-554; D-W12; **no auth-arch v1.6 internal-exclude quotes** | Draft |
+| 5 | Team and method | keep live structure | Founders (Anand Ganesan — MC² thesis C4; A. Vimal Christopher), engineers; MC² explained in one line; method = "build the system that lets intelligence work inside an organisation" (live, register-checked) | C3, C4; live /about | Carry |
+| 6 | Limit + action | "How we can help you." (live) | Contact CTA; optional careers pointer | Live | Carry |
+
+**Open on about:** mission and values are **not published** (mission unratified, values undefined — foundation open questions); perspective quotes placement for Founder eye; diagram source = brand hierarchy doc (diagram itself to be produced at design layer).
+
+---
+
+## 3. Academy — `/academy`
+
+**Purpose and reader:** the flagship, now a live platform. Reader = learner or institution. Must feel alive (real screenshots, real product), per D-W11.
+
+**Governing thought (draft):**
+> The Academy is Quintuple's governance-first learning and qualification platform — running with real learners, real tutors and a real assessor escalation, every week.
+
+**Approved sources:** academy-product-definition-and-vision v0.2 (§1 definition sentence, §3 four layers); persona charter + approved persona study (Nex/Lumi/Orbi/Pris); live /academy content (learner experience, voice tutor, governed-learning boundaries); D-W9 decision notes (real screenshots over mockups).
+
+| # | Section | Headline (status) | Content | Claims / sources | Status |
+|---|---|---|---|---|---|
+| 1 | Hero | "The platform is live. The programme is enrolling." (draft — live headline, approved register status) | Definition sentence from locked definition §1 ("governance-first, AI-native learning and qualification platform" — wording owned by the locked doc, not rewritten here); live status line (pending C5 refresh); CTA: Enrol → /academy/programme; For institutions → /contact | Definition v0.2 §1; C5 | Draft; C5 refresh pending |
+| 2 | Learner experience | "Learning that shows its work." (draft) | Learner dashboard, voice/text interaction, progress visibility — **real screenshots from the live build only** (no mockups); Voice Tutor: English/தமிழ்/हिन्दी, Voice Mentor 4:30–6:30 PM Mon–Sat (register-verify before publish); assessor escalation: learner → assessor → faculty, never hidden | Live /academy; definition v0.2 §2 (assessor escalation); W-9 | Draft; screenshots gated on Academy launch |
+| 3 | Personas | "AI-native partners. Different strengths. One purpose." (approved — from the persona study) | Nex (Clarity in decisions), Lumi (Insight in complexity), Orbi (Support at every step), Pris (Precision in execution) — per persona study; **QUINT row rendered separately, never adjacent to persona imagery**; persona imagery shared with Academy (asset pipeline) | persona study (approved image); persona charter boundaries; D-554 row separation rule | Headline approved; imagery needs approved-palette re-render after K-1 |
+| 4 | Governed learning | keep live three points | Boundaries: humans make the final call; escalation is built in; progress is visible — carry live wording, register-check | Live /academy; definition v0.2 §3 | Carry |
+| 5 | Platform vs programme | keep live split | Platform (the learning system) vs Programme (the structured course) — keep the live distinction; link programme CTA | Live; programme section below | Carry |
+| 6 | Institution view | "What your learners actually get." (draft) | Institution-facing: cohorts, dashboard, faculty visibility, escalation; CTA for institutions → /contact | definition v0.2 §2 (institution view) | Draft |
+| 7 | Limit + action | "What this is — and isn't." (draft) | Honest limits: capacity and stage of the live platform (W-1 facts); the academy is evidence of the infrastructure, not a claim of scale; CTA Enrol | W-1 pending | Draft |
+
+**Open on academy:** C5/W-1 refresh; screenshots gated on launch (2–3 days per Founder); palette-dependent persona re-render after K-1; Voice Tutor details verify against live product before publish.
+
+---
+
+## 4. Academy Programme — `/academy/programme`
+
+**Purpose and reader:** the enrolment page. Reader = learner deciding to pay ₹10,000, or an institution sending cohorts. Carries pricing, FDE evidence and the two-stage structure.
+
+**Governing thought (draft):**
+> A two-stage programme that trains foundation first and FDE practice second — with the hours, the prices and the outcome evidence stated up front.
+
+**Approved sources:** old programme spec §4.2b (spine still valid per S1: outcome hero → two stages → assessment → framework → institutional CTA); C10–C15; H-1…H-6 (H-2/H-3 pending primary sources); home narrative v1.0 pricing mechanics; live pricing (three rows — see reconciliation note).
+
+| # | Section | Headline (status) | Content | Claims / sources | Status |
+|---|---|---|---|---|---|
+| 1 | Outcome hero | "From foundation to FDE practice." (draft) | Outcome-first: what a learner can do after each stage; FDE role defined from primary sources only (H-1 live; **H-2/H-3 need primary sources before use — W-4**); live CTA: Join the next batch | H-1, H-2 (pending), H-6; W-4 | Draft; H-2/H-3 blocked |
+| 2 | Two stages | keep structure | Stage 1 AG foundation → Stage 2 FDE practice; why stage 2 requires stage 1 (old spec: argument, not sequence) | C10, C11, C12 | Carry structure |
+| 3 | Stage 1 detail | "180+ hours, ₹10,000." (draft) | Hours, sessions, modules, price (register-verified rail, same as home); what is covered | C10, C15 | Draft |
+| 4 | Stage 2 detail | "₹15,000 as FDE practice." (draft — see pricing reconciliation) | FDE practice content: live deployments (H-1:4–8 orgs, India + overseas); credential | H-1, C11 | Draft |
+| 5 | Assessment & credential | "Credential from assessment, not attendance." (draft) | Assessment design: stages, assessor escalation, what the credential certifies | C14; definition v0.2 §2 | Draft |
+| 6 | Framework coverage | keep live line | "Built on proven open-source frameworks" — register-check each named framework at refresh | C13 | Carry; verify at refresh |
+| 7 | Limit + action | "What we cannot show you yet." | Cohort outcomes to date (W-1: enrolment counts, completion); institutional CTA → /contact; learner CTA → enrol | W-1 pending | Draft |
+
+**Pricing reconciliation (NEW open item W-11):** register row C15 states "Stage 1 ₹10,000; full programme ₹17,500" (two prices). The live site and `home-page-narrative-v1.0` pricing table show three rows (AG ₹10,000 / FDE ₹15,000 / bundle ₹17,500). Founder must confirm the canonical public presentation; the narrative follows the register once confirmed.
+
+---
+
+## 5. Secondary pages (carry-forward, restyle only — content plan condensed)
+
+| Page | Content carried (headline direction) | Claims | Notes |
+|---|---|---|---|
+| /campus | "Pilot, and a place to work together" (live) + faculty quote (C17 requires state-government reference check per register) | C16–C19 | Restyle only; C17 conditional |
+| /distribution | story of the distribution build (live structure) + "Production-ready, no tenant" chip + one action | C7, C8, C9 | Restyle only; status chip mandatory |
+| /studio | "Building for teams with real AI problems." (live) + engaging status | live (studio) | Restyle only |
+| /proof (RESTORED) | "What we can show — and what we can't." (draft). Contents: (a) the C2 refusal story as the flagship honest artifact, (b) distribution deployment coverage evidence, (c) academy live evidence (C5), (d) explicit "not yet proven" list | C2, C9, C5 | Closes W-3; flagship of S4 honesty |
+| /security | keep live structure; QUINT named here per quint-surface decision; zero-trust positioning | C20 (conditional — register), C21 | Refresh against live truth; C20 not used as headline until condition met |
+| /careers | keep live; refresh team-growth claim against W-1 facts | C6, C26 | Restyle + refresh |
+| /contact | keep live paths | — | Restyle only |
+| /kaniyan | static scope page (live content carried); interactive demo = P1 (later) | — | Decision: static first |
+| Legal ×6 | carry content forward; refresh DPDP/privacy facts | statute rows | S5 legal pack |
+| /platform/mindfleet, /platform/architecture | RETIRE → 301 → /about#architecture | — | Per S5 redirects |
+| /status | defer decision (S5) | — | Open |
+
+---
+
+## 6. Cross-page content rules
+
+1. **CTA hierarchy** (old spec §5): max two CTAs visible at a time; primary = enrol/contact actions, secondary = proof/method deep-links.
+2. **Citation chips** (home narrative §5): one claim + its status label per chip; never two status labels stacked; never a status label without a claim.
+3. **Limits everywhere:** every page ends with a limit section and one action (Minto contract).
+4. **Status refresh:** all live numbers refresh together when W-1 answers arrive (single refresh pass, not per-page edits).
+5. **Screenshots:** real captures from the live build only; if a screen is not live, the section ships without a screenshot rather than with a mockup.
+6. **Copy pass:** every draft in this plan runs avoid-ai-writing (structure mode first, rewrite second) then impeccable `critique` before Founder review — per the skills adoption doc.
+
+## 7. Open items carried
+
+| ID | Item | Gates | Owner |
+|---|---|---|---|
+| W-2 | Answer v2 + hero H1 approval | Home §1 | Founder |
+| W-1 | Changed-facts list (pricing, counts, dates, pilots, DPDP confirmation) | Home §4–5, Academy §1/7, Programme §7, careers | Founder |
+| W-4 | H-2/H-3 primary sources for FDE role | Programme §1 | Founder |
+| W-11 | Pricing presentation: two-price register vs three-row live table | Programme §3–4, home rail | Founder |
+| K-1/K-2 | Palette selection + blue hex confirmation | Persona/asset re-render, design layer | Founder |
+
+## Change log
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-12-10 | Initial issue. Page narratives for the four core pages (home, about, academy, academy/programme) with governing-thought drafts, section tables, claims/sources/status per section; secondary-page carry-forward table; cross-page content rules; open items W-1, W-2, W-4, W-11, K-1/K-2. Records Founder decisions: immersive/funnel build direction, AWS deployment, Academy-live launch gate, shared asset pipeline, skills + palette approvals (2026-12-10). |

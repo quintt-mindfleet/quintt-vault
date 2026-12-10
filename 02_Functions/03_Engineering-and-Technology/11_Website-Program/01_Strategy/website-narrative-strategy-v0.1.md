@@ -2,7 +2,7 @@
 title: "Website Narrative Strategy"
 type: framework
 status: draft
-version: v0.3
+version: v0.4
 last_updated: 2026-12-10
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -54,6 +54,9 @@ The strategy layer deliverables, in order: this narrative strategy; the IA restr
 | D-W10 | **Facts:** some 7 November 2026 status facts have changed; the Founder will supply which. All proof copy waits on that list (W-1). |
 | D-W11 | **Narrative angle (2026-12-10):** Quintuple is **not an AI model company** — the vision is greater than the model race. The site argues from pattern history: general-purpose technology never delivers one-machine-does-everything; tools multiplied inside human systems, and laws — governance external to the person, with power to refuse — is what let societies scale. Inside a model, governance is a suggestion; built **outside** it, as an external system, it is an obligation. MindFleet / IaaGS / QUINT *are* that external system. "Governance first" is what the Founder means by AI-native. The Founder's ENIAC-era story is an **analogy for reasoning, not published fact**; any historical detail that reaches copy must be independently dated and sourced (W-4 discipline). How the words "governance first" / "AI-native" are stated or only felt remains open (W-9; D-W5 stands until then). |
 | D-W12 | **AI-native defined (2026-12-10):** the Founder's meaning is architectural, not a feel alone: AI is given an **identity carrying governance** — roles, scope, skills, relationship, context, attributes, conditions — which bounds what personas (Nex / Lumi / Pris / Orbi and future personas) may do; every protected request is checked against that identity, deny by default, and a handoff does not transfer authority. Source: locked [[academy-authorization-architecture-v1.6]] §1–§2. **Quintuple is not building a SaaS, LMS, ERP or SAP** — it is building governance-first AI-native infrastructure: **IaaGS** is the system, **QUINT** the technology that powers it, **MindFleet** what it is named in Quintuple (D-554 remains the locked naming authority). Usable in copy as a sourced mechanism summary; the `internal-exclude` source is never quoted verbatim. Resolves W-9; "world's first" stays unstated (D-W5). The Founder's "Lex" vs the vault's "Nex" — W-10. |
+| D-W13 | **Deployment = AWS (2026-12-10):** all deployment happens on AWS — the current quintt.co.in site is already hosted on AWS; **all infrastructure discussion is deferred until development is completed.** Supersedes the Vercel deployment plan in S3 (the repo/domain stay quintt.co.in; hosting is an implementation detail resolved at build completion). |
+| D-W14 | **Launch gate (2026-12-10):** the website ships **only when the Academy is live** — the redesign launches alongside the Academy, never before it. Academy development is expected complete in 2–3 days (Founder). Narrative consequence: home/academy copy can speak in present tense about a live platform only after that gate passes; before it, status labels stay honest. |
+| D-W15 | **Design assets are shared and persona-led (2026-12-10):** design-stage visual assets follow the approved persona-led direction (study: `academy-persona-home-study.png` — Nex/Lumi/Orbi/Pris, QUINT loop backdrop) and must be usable by **both the website and Academy** — one palette-parameterised asset pipeline, not two. Palettes: four trial studies generated for Founder selection (D-W8 execution, files in `04_Design/Concepts/`), QUINT element re-rendered after the palette locks. Design craft: seven-skill shortlist adopted (apple-design, impeccable, hallmark, unslop, redesign, avoid-ai-writing, unslop-seo) with sources, roles and craft requirements recorded in [[website-design-craft-and-skills-v1.0]]. |
 
 ## 3. The governing thought
 
@@ -172,7 +175,7 @@ Per-audience problem/claim/proof tables and "never say" lists remain as recorded
 | [[website-content-and-claim-register-v1.0]] | living | Governs every claim without change; refreshed under §12. |
 | Vision v1.0 / Academy definition v0.2 / D-554 | locked | The roof, the flagship product definition and the QUINT naming authority respectively. Nothing here amends them. |
 
-On approval of this strategy, the decisions D-W1…D-W10 mirror into [[website-decision-register-v1.0]] (W-6); this document stays the narrative record.
+On approval of this strategy, the decisions D-W1…D-W15 mirror into [[website-decision-register-v1.0]] (W-6); this document stays the narrative record.
 
 ## 11. Page contract (carried forward, formalised as Minto)
 
@@ -207,7 +210,8 @@ Binding copy rules carried forward: [[website-copy-standard-hv1-conformance-v1.0
 | W-7 | Palette selection trial, then QUINT element re-render (D-W8) | Design layer |
 | W-8 | Design-layer skills list (D-W9) | Founder, design layer |
 | W-9 | **Resolved (v0.3):** AI-native carries a stated, source-backed definition (D-W12); method-level phrasing only until implementation evidences it; "world's first" stays out (D-W5) | — |
-| W-10 | Persona name: the Founder referenced "Lex"; the vault records **Nex** (857 occurrences; auth-arch v1.6 §6 routes denials through Nex/Masterpod) — rename or typo? | Founder |
+| W-10 | Persona name: the Founder referenced "Lex"; the vault records **Nex** (857 occurrences; auth-arch v1.6 §6 routes denials through Nex/Masterpod) — rename or typo? | Founder | **Resolved 2026-12-10** — approved persona study `academy-persona-home-study.png` labels the persona **Nex** ("Clarity in decisions"); no rename. |
+| W-11 | Pricing presentation: register row C15 states two prices (Stage 1 ₹10,000; bundle ₹17,500) but the live site and home-page-narrative v1.0 show three rows (AG ₹10,000 / FDE ₹15,000 / bundle ₹17,500) — canonical public presentation? | Founder |
 
 ## Change log
 
@@ -216,3 +220,4 @@ Binding copy rules carried forward: [[website-copy-standard-hv1-conformance-v1.0
 | v0.1 | 2026-12-10 | Initial draft. Records the 2026-12-10 Founder strategy decisions (D-W1…D-W10), the two-tier governing thought, SCQA, site pyramid, home spine, QUINT two-capacity treatment, AI-native feel mechanisms, audience journeys, page contract, conflicts named against locked sources, claim-register refresh scope and open items. Status: draft for Founder review; no copy, build, deployment or claim approved. |
 | v0.2 | 2026-12-10 | Records the Founder's narrative angle (D-W11): not an AI model company; pattern history; governance inside vs outside the model; MindFleet/IaaGS/QUINT as the external system; "governance first" as the meaning of AI-native. Rewrites the Answer (v2) and SCQA from that angle, adds the story ladder with publication discipline, extends the register scope (X4 retired descriptor) and opens W-9. |
 | v0.3 | 2026-12-10 | Records D-W12: the Founder's AI-native definition (identity carrying governance — roles, scope, skills, relationship, context, attributes, conditions — sourced to locked auth-arch v1.6), the not-SaaS/LMS/ERP/SAP category negation and the IaaGS/QUINT/MindFleet phrasing. Rewrites §8 as defined-meaning + feel with the method-vs-capability copy constraint, updates the home method section, ladder rung 3 and register scope, resolves W-9, opens W-10 (Lex vs Nex). |
+| v0.4 | 2026-12-10 | Records D-W13 (deployment = AWS, infra discussion deferred to post-development), D-W14 (hard launch gate: site ships only when Academy is live), D-W15 (persona-led shared asset pipeline website↔Academy; four palette trial studies generated for Founder selection; seven-skill design shortlist adopted and recorded in website-design-craft-and-skills-v1.0). Resolves W-10 (persona is Nex, per approved study); opens W-11 (pricing presentation: two-price register vs three-row live table). |
