@@ -95,7 +95,7 @@ These sign-offs are separate from the classification work. None of them is done 
 
 1. **Eight-form status paragraph.** The extractor removes the first paragraph of 31 bodies when it contains only one of eight internal authoring sentences (for example "This is not learner-release approval"). The content owner must confirm those eight forms are internal and may be removed from learner bodies. The list is held by Arena 1 in the extractor and the Arena 3 session records.
 2. **Clean rows.** The 77 clean rows pass pattern checks. A content owner must still read them before publish. Pattern checks are not a content review.
-3. **Scope.** The 12 `seed-scenario` rows are not in the repo and are excluded from Phase 1. The Founder must confirm that exclusion, since it is not yet recorded in the restart plan.
+3. **Scope.** The 12 `seed-scenario` rows (FDE scenario packs) are now loaded in `academy_dev` (129 rows in total, 2026-12-10, founder go recorded as D-19). They are unpublished. Their sign-off is still needed before publish, as for other rows.
 
 ## 5. Process for fixes
 
