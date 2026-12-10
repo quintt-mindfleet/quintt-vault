@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.0
+version: v1.1
 last_updated: 2026-12-10
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -153,10 +153,11 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 | W-1 | Changed-facts list (pricing, counts, dates, pilots, DPDP confirmation) | Home §4–5, Academy §1/7, Programme §7, careers | Founder |
 | W-4 | H-2/H-3 primary sources for FDE role | Programme §1 | Founder |
 | W-11 | Pricing presentation: two-price register vs three-row live table | Programme §3–4, home rail | Founder |
-| K-1/K-2 | Palette selection + blue hex confirmation | Persona/asset re-render, design layer | Founder |
+| K-1/K-2 | Palette selection + blue hex confirmation — **RESOLVED 2026-12-10: K-1 = Trial 4 (deep plum / rice white / matcha green), K-2 moot (strategy D-W16)** | Persona/asset re-render, design layer | Founder |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-10 | Initial issue. Page narratives for the four core pages (home, about, academy, academy/programme) with governing-thought drafts, section tables, claims/sources/status per section; secondary-page carry-forward table; cross-page content rules; open items W-1, W-2, W-4, W-11, K-1/K-2. Records Founder decisions: immersive/funnel build direction, AWS deployment, Academy-live launch gate, shared asset pipeline, skills + palette approvals (2026-12-10). |
+| v1.1 | 2026-12-10 | Open items K-1/K-2 resolved: palette = Trial 4 (deep plum `#3D1219` / rice white `#F7E9D7` / matcha green `#95CA41`) per strategy D-W16 — asset re-renders key off plum tokens; persona wardrobe identity-locked. No narrative section text changes; W-1, W-2, W-4, W-11 remain open. |

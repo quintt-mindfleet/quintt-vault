@@ -2,7 +2,7 @@
 title: "Website Narrative Strategy"
 type: framework
 status: draft
-version: v0.4
+version: v0.5
 last_updated: 2026-12-10
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -57,6 +57,8 @@ The strategy layer deliverables, in order: this narrative strategy; the IA restr
 | D-W13 | **Deployment = AWS (2026-12-10):** all deployment happens on AWS — the current quintt.co.in site is already hosted on AWS; **all infrastructure discussion is deferred until development is completed.** Supersedes the Vercel deployment plan in S3 (the repo/domain stay quintt.co.in; hosting is an implementation detail resolved at build completion). |
 | D-W14 | **Launch gate (2026-12-10):** the website ships **only when the Academy is live** — the redesign launches alongside the Academy, never before it. Academy development is expected complete in 2–3 days (Founder). Narrative consequence: home/academy copy can speak in present tense about a live platform only after that gate passes; before it, status labels stay honest. |
 | D-W15 | **Design assets are shared and persona-led (2026-12-10):** design-stage visual assets follow the approved persona-led direction (study: `academy-persona-home-study.png` — Nex/Lumi/Orbi/Pris, QUINT loop backdrop) and must be usable by **both the website and Academy** — one palette-parameterised asset pipeline, not two. Palettes: four trial studies generated for Founder selection (D-W8 execution, files in `04_Design/Concepts/`), QUINT element re-rendered after the palette locks. Design craft: seven-skill shortlist adopted (apple-design, impeccable, hallmark, unslop, redesign, avoid-ai-writing, unslop-seo) with sources, roles and craft requirements recorded in [[website-design-craft-and-skills-v1.0]]. |
+| D-W16 | **K-1 resolved — palette = Trial 4 (2026-12-10):** deep plum `#3D1219` / rice white `#F7E9D7` / matcha green `#95CA41` governs the website, the logo's per-band colours (parametric build) and all shared website↔Academy asset tokens. The plum-matcha logo study (`logo-weave-study-plum-matcha-v0.2.png`) is the interim mark tint; the green-cream study remains as reference only. Persona wardrobe stays identity-locked as generated (green/cream garments) unless the Founder directs a re-render — only code-drawn layers follow the page palette. Note: Trial 4 was recorded as "secondary" in [[quintuple-brand-identity-start-v0.1]]; that document's primary/secondary hierarchy is untouched — the website adopts Trial 4 as its governing palette (Founder may promote it in the brand doc separately). K-2 (blue hex confirmation) moot — Trial 2 not selected. |
+| D-W17 | **Handoff model (2026-12-10):** development runs two-account — this vault session = the brain (strategy, design direction, work orders, verification); Arena 2 = coding agent configured on `quintt-ai/quintt` (implements, returns results). Channel = **relay mode**: self-contained work orders under `11_Website-Program/05_Build/`, Founder pastes them into Arena 2, results relayed back for verification before the next unit issues. Direct GitHub-app access to the repo was offered and not taken (relay chosen for now; the grant remains available). Build constraint: **rework the live repo, not a fresh build**; deployment stays AWS (D-W13); launch gate Academy-live (D-W14). |
 
 ## 3. The governing thought
 
@@ -175,7 +177,7 @@ Per-audience problem/claim/proof tables and "never say" lists remain as recorded
 | [[website-content-and-claim-register-v1.0]] | living | Governs every claim without change; refreshed under §12. |
 | Vision v1.0 / Academy definition v0.2 / D-554 | locked | The roof, the flagship product definition and the QUINT naming authority respectively. Nothing here amends them. |
 
-On approval of this strategy, the decisions D-W1…D-W15 mirror into [[website-decision-register-v1.0]] (W-6); this document stays the narrative record.
+On approval of this strategy, the decisions D-W1…D-W17 mirror into [[website-decision-register-v1.0]] (W-6); this document stays the narrative record.
 
 ## 11. Page contract (carried forward, formalised as Minto)
 
@@ -221,3 +223,4 @@ Binding copy rules carried forward: [[website-copy-standard-hv1-conformance-v1.0
 | v0.2 | 2026-12-10 | Records the Founder's narrative angle (D-W11): not an AI model company; pattern history; governance inside vs outside the model; MindFleet/IaaGS/QUINT as the external system; "governance first" as the meaning of AI-native. Rewrites the Answer (v2) and SCQA from that angle, adds the story ladder with publication discipline, extends the register scope (X4 retired descriptor) and opens W-9. |
 | v0.3 | 2026-12-10 | Records D-W12: the Founder's AI-native definition (identity carrying governance — roles, scope, skills, relationship, context, attributes, conditions — sourced to locked auth-arch v1.6), the not-SaaS/LMS/ERP/SAP category negation and the IaaGS/QUINT/MindFleet phrasing. Rewrites §8 as defined-meaning + feel with the method-vs-capability copy constraint, updates the home method section, ladder rung 3 and register scope, resolves W-9, opens W-10 (Lex vs Nex). |
 | v0.4 | 2026-12-10 | Records D-W13 (deployment = AWS, infra discussion deferred to post-development), D-W14 (hard launch gate: site ships only when Academy is live), D-W15 (persona-led shared asset pipeline website↔Academy; four palette trial studies generated for Founder selection; seven-skill design shortlist adopted and recorded in website-design-craft-and-skills-v1.0). Resolves W-10 (persona is Nex, per approved study); opens W-11 (pricing presentation: two-price register vs three-row live table). |
+| v0.5 | 2026-12-10 | Records D-W16 (K-1 resolved: palette Trial 4 plum/rice/matcha governs website + shared asset tokens + logo per-band; persona wardrobe identity-locked; K-2 moot) and D-W17 (two-account handoff: relay mode, work orders in 05_Build, live-repo rework constraint). Companion deliverables issued same day: IA restructure and navigation spec v1.0 (deliverable ②) and Work Order #0 (read-only repo audit for Arena 2). |

@@ -2,7 +2,7 @@
 title: "Website Design Craft and Skills"
 type: system-document
 status: draft
-version: v1.0
+version: v1.1
 last_updated: 2026-12-10
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -94,8 +94,8 @@ AI-generated comparison studies, not palette specifications — the hex values a
 
 | ID | Item | Owner |
 |---|---|---|
-| K-1 | Founder picks one palette from the four trials | Founder |
-| K-2 | Bioluminescent blue hex confirmation (`#1AACEA` vs `#1AAACEA`) | Founder |
+| K-1 | Founder picks one palette from the four trials — **RESOLVED 2026-12-10: Trial 4 (deep plum `#3D1219` / rice white `#F7E9D7` / matcha green `#95CA41`); strategy D-W16; plum-matcha logo study = interim mark tint** | Founder |
+| K-2 | Bioluminescent blue hex confirmation (`#1AACEA` vs `#1AAACEA`) — **MOOT: Trial 2 not selected (D-W16)** | Founder |
 | K-3 | Full craft-constitution document at design kickoff (§4 elaboration) | Design layer |
 | K-4 | redesign skill: install full UX/UI kit for gate mode, or accept guidance-only with honest labelling | Design layer (technical call) |
 
@@ -104,3 +104,4 @@ AI-generated comparison studies, not palette specifications — the hex values a
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-10 | Initial issue. Records the Founder-approved seven-skill shortlist with sources and roles, cut list and rationale, the condensed craft constitution, the four palette trial files with hex references, precedence rule (brand identity and claim register over skill guidance) and open items K-1…K-4. |
+| v1.1 | 2026-12-10 | Closes K-1 (palette = Trial 4 plum/rice/matcha, strategy D-W16 — plum-matcha logo study is the interim mark tint; logo per-band colours derive from this palette in the parametric build) and K-2 (moot — Trial 2 not selected). K-3 (craft constitution elaboration) and K-4 (redesign kit mode) remain open at design kickoff. |
