@@ -57,7 +57,8 @@ An **overlap** repeats some content between adjacent chunks. It can keep boundar
 
 Imagine a fictional procedure:
 
-> **Create a case.** A case ID is required. If the ID is missing, ask for the ID; do not create a case.\n> **Response time.** A human reviewer checks the request when available.
+> **Create a case.** A case ID is required. If the ID is missing, ask for the ID; do not create a case.
+> **Response time.** A human reviewer checks the request when available.
 
 A fixed-length splitter might put “A case ID is required” at the end of one chunk and “If the ID is missing…” at the start of another without its heading. A structural splitter may keep the complete “Create a case” section together. If that section becomes too long, a hybrid could split at a paragraph while retaining the heading or another traceable context indicator. These are candidate designs, not a claim that one strategy always wins.
 
