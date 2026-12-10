@@ -29,7 +29,7 @@ You will trace the proposed pathway from controlled routing through supervision,
 
 ## Step 03 — The prerequisite is an authorised process
 
-The current Academy authorisation architecture limits learner evidence to appropriately authorised, assigned roles. It does not yet specify access for an unqualified candidate. Before a real demonstration, Quintuple must define and approve a narrowly scoped candidate-involvement mechanism consistent with that locked architecture, including a scoped Founder-approved amendment or other explicit authorised reconciliation where required.
+The current Academy authorisation architecture limits learner evidence to appropriately authorised, assigned roles. It does not yet specify access for an unqualified candidate. Before a real demonstration, Quintuple must define and approve a narrowly scoped candidate-involvement mechanism.
 
 The design must address the person and task, evidence needed, purpose and duration of access, supervision, revocation or stop, fallback, disclosure to the learner and any required choice or consent. Privacy and legal review must address applicable conditions rather than assume a universal basis. This lesson is not permission to create a database role, process data or involve a learner.
 
