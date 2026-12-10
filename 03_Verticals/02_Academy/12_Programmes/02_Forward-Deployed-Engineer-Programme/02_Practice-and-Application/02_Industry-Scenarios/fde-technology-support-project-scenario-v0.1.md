@@ -1,9 +1,9 @@
 ---
 title: "FDE Technology Scenario — Support Request Companion"
 type: vertical-kb
-status: draft
-version: v0.1
-last_updated: 2026-11-23
+status: locked
+version: v0.2
+last_updated: 2026-12-10
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -17,12 +17,12 @@ related:
   - "[[fde-m04-module-overview-v0.1]]"
   - "[[fde-m05-module-overview-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/12_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-technology-support-project-scenario-v0.1.md"
-tags: [academy, fde, practice, technology, fictional-scenario, draft]
+tags: [academy, fde, practice, technology, fictional-scenario, locked]
 ---
 
 # FDE Technology Scenario — Support Request Companion
 
-**Technology pack `FDE-SC-TECH-01`, v0.1 — draft for Founder review.** Everything in this pack is fictional. It is a complete *scenario proposal* for reviewing the F1–F5 progression, not an approved set of activities, an existing application, actual customer data, an assessment case or a permission to build or deploy. Its examples are intentionally small enough for a beginner while leaving room for later technical and business reasoning.
+Everything in this pack is fictional. It is a complete *scenario proposal* for reviewing the F1–F5 progression, not an approved set of activities, an existing application, actual customer data, an assessment case or a permission to build or deploy. Its examples are intentionally small enough for a beginner while leaving room for later technical and business reasoning.
 
 ## 1. The organisation and its problem
 
@@ -161,14 +161,11 @@ Tutor support is not a formal result. A later assessment design must decide what
 
 This pack's common spine—record handling, bounded AI support, mock integration, evaluation and value artefacts—is the proposed basis for other industries. A future industry pack must provide its own coherent problem, data, sources, integration, risks and value context, then be checked against the same learning capabilities and effort. The Technology scenario is not assumed equivalent to a healthcare, retail or other case merely because field names match. Learners should not require unstated specialist industry knowledge to begin.
 
-The Founder intends an onboarding-selected industry to provide a default, with the learner able to choose a closer available industry freely. Onboarding, identity, learner data, choice timing, switching, fallback, privacy and implementation remain deferred; see [[fde-industry-scenario-and-project-blueprint-v0.1]]. The remaining industries have not yet been selected. Validate this Technology pack first before authoring the others.
-
 ## 9. Review and release conditions
-
-Founder review should consider the fictional problem, dataset and permitted source answers, technical progression, ability to learn before practising, suitability for beginners, realistic learner workload, future assessment comparability and F5 commercial value. Technical/source correctness, accessibility, code execution safety, GitHub access and confidentiality, rights, tutor content, actual activity definitions, environment and learner release require separate review. No real integrations, repository creation, external AI calls, cloud resources or data collection are authorised by this draft.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial Technology industry scenario and F1–F5 progressive project draft for Founder review; no live use or assessment approval. |
+| v0.2 | 2026-12-10 | Amended in place after Founder approval (plan entry 2.76, 2026-12-05). Status set to locked; internal review sentences removed from the learner body. No other learner text changed. |
