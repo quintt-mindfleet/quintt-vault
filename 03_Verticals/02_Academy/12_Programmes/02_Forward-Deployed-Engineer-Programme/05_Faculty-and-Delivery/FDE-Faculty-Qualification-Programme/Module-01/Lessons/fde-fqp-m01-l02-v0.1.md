@@ -17,10 +17,9 @@ tags: [academy, faculty-development, fde, draft]
 
 # FDE FQP M01 L02 — Role authority, evidence and safe escalation
 
-> **Founder-approved FDE FQP authoring content (PR #412).** This approval covers the package as authored, including role pathways, lessons, practice, qualification content and the eight English script drafts. Earlier draft and review wording below is historical. PR #411 assessment content has since been approved as recorded in [[fde-assessment-and-certification-combined-review-v0.1]]; the unchanged Professional Review AI conversation guide remains draft. Stated operational, safety, access, provider, calibration, candidate and learner release gates remain open. Script normalization and audio listening require separate checks; no audio production or live use is authorised.
 
 
-**Draft for Founder review.** Pathway: Shared foundation. Fictional teaching and practice; no learner access or qualification is granted.
+Pathway: Shared foundation. Fictional teaching and practice; no learner access or qualification is granted.
 
 ## Step 01 — Purpose
 
@@ -40,7 +39,7 @@ A tutor summary says a learner cannot explain validation. The underlying respons
 
 ## Step 04 — Guided practice
 
-Classify a fictional support question, a suspected exposed credential and a formal assessment challenge; name the responsible role, minimal information and escalation or deferral. See [[fde-fqp-m01-l02-practice-v0.1|the practice companion]] for output, review prompts and the illustrative response boundary. Practice is formative.
+Classify a fictional support question, a suspected exposed credential and a formal assessment challenge; name the responsible role, minimal information and escalation or deferral. See the practice companion for output, review prompts and the illustrative response boundary. Practice is formative.
 
 ## Step 05 — Check and carry forward
 

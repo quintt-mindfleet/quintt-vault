@@ -19,7 +19,6 @@ tags: [academy, ai-governance, governance-architecture, lesson, locked]
 
 **Working identity:** `ag-m05-l03` · **Order:** 3 of 4 · **Master language:** English · **Capabilities:** GC6, GC2, GC4 · **Duration:** to be tested.
 
-> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Founder-approved written lesson; approval does not authorise learner release, tutor script or audio. Guidance is separate in [[ag-m05-l03-internal-guidance-v1.0]]; file separation does not enforce access. Step labels are not a database specification.
 
 ## Step 01 — A policy is not a result
 

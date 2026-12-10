@@ -18,9 +18,8 @@ tags: [academy, ai-governance, teaching-case, learner-case, locked]
 
 # AG Teaching Case 01 — Community Service Requests
 
-**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
 
-**Case identity:** `AG-CASE-01` · **Context:** General service operations · **Status:** Founder-approved · **Suggested use:** formative AG practice and integrated application.
+**Case identity:** `AG-CASE-01` · **Context:** General service operations · **Suggested use:** formative AG practice and integrated application.
 
 > This is an approved fictional teaching case, not a real organisation, a formal assessment, legal advice or evidence of a deployed system. Each stage introduces only the stated facts. Later facts and hypothetical events must not be assumed earlier. Learners must not submit real personal, student, customer or confidential employer information. Working notes are practice; no score, completion gate or certification is established.
 

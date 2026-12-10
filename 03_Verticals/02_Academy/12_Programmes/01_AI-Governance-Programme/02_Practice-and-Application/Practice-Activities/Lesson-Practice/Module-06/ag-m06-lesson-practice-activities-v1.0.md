@@ -19,13 +19,13 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 # AG Module 6 — Lesson Practice Activities
 
-**Founder-approved practice content.** Approval does not authorise learner release or implementation. These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this document is a structured practice companion. Time and support requirements are unvalidated.
+These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data.
 
 **Common fictional context:** A tool suggests the order in which staff review support requests; staff decide what to review. The inputs, provider, exception route, any actual incident and outcomes are not stated. Do not infer them. Where an activity explicitly introduces a hypothetical fact, use it only for that activity. An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack.
 
 ## AG-M06-L01-P1 — Distinguish source authority and applicability.
 
-**Connect to:** [[ag-m06-l01-law-regulation-guidance-and-standards-v1.0]].
+**Connect to:** AG M6 L01 — Law, Regulation, Guidance and Standards.
 
 **Your challenge:** A fictional supplier says “a standard requires certification,” but provides no source. List facts and source details needed, distinguish a law from a standard or contractual term, and identify a specialist question.
 
@@ -33,7 +33,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 ## AG-M06-L02-P1 — Frame Indian data-protection and sector questions.
 
-**Connect to:** [[ag-m06-l02-indian-context-v1.0]].
+**Connect to:** AG M6 L02 — Indian Context: Data Protection and Sector Governance.
 
 **Your challenge:** In a fictional Indian lending scenario staff use an AI suggestion in application review. The entity type, data and supplier are unknown. List two facts for a DPDP review, two facts for sector review, and distinguish the RBI FREE-AI committee report from a binding direction.
 
@@ -41,7 +41,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 ## AG-M06-L03-P1 — Distinguish NIST, ISO/IEC 42001 and the EU AI Act.
 
-**Connect to:** [[ag-m06-l03-selected-global-frameworks-v1.0]].
+**Connect to:** AG M6 L03 — Selected Global Frameworks and Laws.
 
 **Your challenge:** A supplier claims “we use NIST, so our customer is ISO certified and EU compliant.” Explain what evidence and applicability questions each part requires, and name the four NIST functions.
 

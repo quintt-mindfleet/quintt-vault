@@ -19,13 +19,13 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 # AG Module 8 — Lesson Practice Activities
 
-**Founder-approved practice content.** Approval does not authorise learner release or implementation. These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this document is a structured practice companion. Time and support requirements are unvalidated.
+These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data.
 
 **Common fictional context:** A tool suggests the order in which staff review support requests; staff decide what to review. The inputs, provider, exception route, any actual incident and outcomes are not stated. Do not infer them. Where an activity explicitly introduces a hypothetical fact, use it only for that activity. An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack.
 
 ## AG-M08-S01-P1 — Frame an integrated governance project.
 
-**Connect to:** [[ag-m08-s01-project-framing-v1.0]].
+**Connect to:** AG M8 Stage 1 — Project Framing.
 
 **Your challenge:** Write a use-case boundary, purpose, decision, two risks, people affected and three unknowns. Identify evidence needed and one exclusion, without presenting the note as a formal submission.
 
@@ -33,7 +33,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 ## AG-M08-S02-P1 — Integrate risks, controls, evidence and a recommendation.
 
-**Connect to:** [[ag-m08-s02-integrated-governance-design-v1.0]].
+**Connect to:** AG M8 Stage 2 — Integrated Governance Design.
 
 **Your challenge:** Build two risk-to-control chains, showing authority to confirm, evidence and limitation. Recommend an option with a trade-off; then explain what must change if automatic notification is proposed.
 
@@ -41,7 +41,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 ## AG-M08-S03-P1 — Explain, challenge and revise a governance recommendation.
 
-**Connect to:** [[ag-m08-s03-professional-review-and-reflection-v1.0]].
+**Connect to:** AG M8 Stage 3 — Professional Review and Reflection.
 
 **Your challenge:** Explain your fictional design to a non-specialist. Respond to the challenge “what if urgency information is unavailable?” Revise one point, say why and identify an authorised human decision still needed.
 

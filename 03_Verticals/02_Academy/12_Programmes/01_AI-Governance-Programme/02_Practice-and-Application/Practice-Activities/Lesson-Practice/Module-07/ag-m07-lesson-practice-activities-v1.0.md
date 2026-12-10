@@ -19,13 +19,13 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 # AG Module 7 — Lesson Practice Activities
 
-**Founder-approved practice content.** Approval does not authorise learner release or implementation. These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this document is a structured practice companion. Time and support requirements are unvalidated.
+These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data.
 
 **Common fictional context:** A tool suggests the order in which staff review support requests; staff decide what to review. The inputs, provider, exception route, any actual incident and outcomes are not stated. Do not infer them. Where an activity explicitly introduces a hypothetical fact, use it only for that activity. An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack.
 
 ## AG-M07-L01-P1 — Design a meaningful monitoring note.
 
-**Connect to:** [[ag-m07-l01-monitoring-controls-and-evidence-v1.0]].
+**Connect to:** AG M7 L01 — Monitoring Controls and Evidence.
 
 **Your challenge:** Propose a monitoring question for urgent request review, a signal, source, reviewer, trigger, action and one privacy safeguard. Explain one reason the signal might mislead.
 
@@ -33,7 +33,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 ## AG-M07-L02-P1 — Separate signal from cause and propose escalation.
 
-**Connect to:** [[ag-m07-l02-incidents-and-escalation-v1.0]].
+**Connect to:** AG M7 L02 — Incidents and Escalation.
 
 **Your challenge:** Suppose a staff member reports an urgent request may be low in the suggested order; no outcome is known. Write the observation, two hypotheses, a proposed immediate action, recipient, fallback and evidence to preserve.
 
@@ -41,7 +41,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 ## AG-M07-L03-P1 — Apply the five-stage Quintuple Governance Cycle.
 
-**Connect to:** [[ag-m07-l03-change-and-improvement-v1.0]].
+**Connect to:** AG M7 L03 — Change and Improvement: The Governance Cycle.
 
 **Your challenge:** Propose a warning for potentially urgent requests and describe Draft, Approve, Execute & Monitor, Audit and Learn. Include one condition, an in-flight signal, a possible side effect and a question for the next Draft.
 

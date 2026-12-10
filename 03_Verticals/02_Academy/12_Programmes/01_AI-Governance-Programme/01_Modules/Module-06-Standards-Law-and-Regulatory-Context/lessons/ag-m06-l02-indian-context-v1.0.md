@@ -19,7 +19,6 @@ tags: [academy, ai-governance, legal-context, lesson, locked]
 
 **Working identity:** `ag-m06-l02` · **Order:** 2 of 3 · **Master language:** English · **Capabilities:** GC7, GC5 · **Duration:** to be tested.
 
-> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Founder-approved written lesson; approval does not authorise learner release, tutor script or audio. Internal guidance is separate in [[ag-m06-l02-internal-guidance-v1.0]]; file placement does not enforce access. This is not legal advice.
 
 ## Step 01 — A customer list and an AI tool
 
