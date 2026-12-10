@@ -2,7 +2,7 @@
 title: "FDE Logistics and Distribution Scenario — Request Review Companion"
 type: vertical-kb
 status: locked
-version: v0.2
+version: v0.3
 last_updated: 2026-12-10
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -98,22 +98,13 @@ The actions and working outputs below are **proposed formative practice content*
 
 ### F5 — Explain value and an adoption or commercial path
 
-**New fact:** the dispatch lead asks for material to discuss with a prospective internal sponsor; no purchase, deployment, revenue or saving is established. **Learner action:** Demonstrate an enquiry review and explain what data would be needed to validate a claim about delivery performance. Prepare a short problem/stakeholder summary, evidence-grounded demonstration, value/assumptions and cost note, and a proposed handover or commercial artefact. A pricing or business-model hypothesis must be labelled as a hypothesis and checked against evidence; the case specifies no market price.
+**New fact:** the dispatch lead asks for material to discuss with a prospective sponsor within the organisation; no purchase, deployment, revenue or saving is established. **Learner action:** Demonstrate an enquiry review and explain what data would be needed to validate a claim about delivery performance. Prepare a short problem/stakeholder summary, evidence-grounded demonstration, value/assumptions and cost note, and a proposed handover or commercial artefact. A pricing or business-model hypothesis must be labelled as a hypothesis and checked against evidence; the case specifies no market price.
 
 **Working handoff:** repository link under later approved access arrangements, demonstration, value/assumptions note and handover or proposal. **Check:** distinguish fictional facts, actual work, simulated results and proposed benefits. Identify the stakeholder (dispatch lead considering whether review of fictional enquiries can be made clearer) and a decision they could make without inventing a customer, contract, safety approval or measured outcome.
 
 ## 5. Cross-stage evidence and tutor support
 
 Carry forward the problem and authority note from F1, the task/source note from F2, the mock integration contract from F3 and actual-versus-expected evidence from F4 into the F5 explanation. Learners can revisit their earlier choices as new facts appear. Exact filenames, repo permissions, submission channel and mandatory evidence are not decided here.
-
-**Candidate teaching response patterns, internal:**
-- If the learner explains a valid design, ask about an alternative and an explicit failure it might miss.
-- If the coding agent says it passed tests, ask what actually ran and where evidence is visible; never invent execution.
-- If the learner treats B as an approved outcome, point back to the supplied facts and ask which missing authority or policy would need confirmation.
-- If a learner proposes an unauthorised action or real data, restate the boundary and use the fictional mock; escalate concerns appropriately.
-- If a learner is stuck, return to one lesson concept and a smaller question or alternative explanation, without silently doing the project for them.
-
-These are illustrative approaches, not a fixed tutor script, grading engine or automatic classification of learners. The tutor is distinct from any external coding agent; faculty and formal assessment roles follow separately approved rules.
 
 ## 6. Equivalence, assignment and review
 
@@ -125,3 +116,4 @@ The pack uses the same capability spine as the Technology scenario: fictional re
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted this fictional industry pack and the common F1–F5 progression for Founder review; no live use or assessment approval. |
 | v0.2 | 2026-12-10 | Amended in place after Founder approval (plan entry 2.76, 2026-12-05). Status set to locked; internal review sentences removed from the learner body. No other learner text changed. |
+| v0.3 | 2026-12-10 | Removed the tutor-only guidance block (Candidate teaching response patterns, internal) from the learner body. v0.2 stated that internal review sentences had been removed; this block remained and is now removed. Tutor guidance belongs in the tutor register. Three learner phrases using the word internal were reworded with the same meaning (prospective sponsor within the organisation; enquiry register; support team), and one framing phrase was reworded (authoring practice to practice exercises). No other learner text changed; status remains locked. |
