@@ -21,7 +21,7 @@ relative_path	md5	vault_status	decision	review_flags
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/ag-m03-module-overview-v1.0.md	f584f16f8599daffc926764cf442c503	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l01-internal-guidance-v1.0.md	7cb6f505e820b7795b3a0c052bc385d9	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l01-understanding-ai-risk-v1.0.md	8bbe9ff1200d2e6e7119ef6f07d9cec3	locked	seed	
-01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0.md	92e585e1f0204d1e7988094dce882f03	locked	seed	
+01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0.md	ea2b96c6ad7f2a307f355bdb9b8a573d	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l02-internal-guidance-v1.0.md	863bb78ef0c78f9a16e5d6ecfb773867	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l03-internal-guidance-v1.0.md	0d72259d56ddc98df6dda5ee73b14d58	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l03-risk-treatment-and-residual-risk-v1.0.md	1bb1ed2ae267106fcba758d89a64f248	locked	seed	
@@ -234,7 +234,7 @@ relative_path	md5	vault_status	decision	review_flags
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-public-and-community-services-project-scenario-v0.1.md	6bbc797d34892d5dd0aac8be7e75fefb	locked	seed-scenario	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-retail-and-ecommerce-project-scenario-v0.1.md	1d76ea1cfa33d6711c641bee581fb06a	locked	seed-scenario	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-technology-support-project-scenario-v0.1.md	f44322976e0b2fd61b87e702eebde461	locked	seed-scenario	
-02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-01/fde-f1-u01-l01-python-record-validation-practice-v0.1.md	3ceb44ca3b87aa6799cc9bfc452d3c3a	locked	seed-practice	
+02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-01/fde-f1-u01-l01-python-record-validation-practice-v0.1.md	dadfb87d082160a140a0c7a841df1b24	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-01/fde-f1-u01-l02-typescript-json-contracts-practice-v0.1.md	4c716356591b9696c6031469bee72954	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-01/fde-f1-u01-l03-git-tests-repeatability-practice-v0.1.md	a966176fe074e1a3c748b438e0dc47df	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-02/fde-f1-u02-l01-http-service-contract-practice-v0.1.md	065453e849eb7c0a99dd462ffa5f61cb	locked	seed-practice	
@@ -255,7 +255,7 @@ relative_path	md5	vault_status	decision	review_flags
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/02_Project-Application/fde-f2-guidance-feature-project-activity-v0.1.md	e6bd6a8a838dc4c4a4eea83c61c465e7	locked	hold-embedded-internal	embedded-internal-tutor-section
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/03_Tutor-Guidance/fde-f2-lesson-practice-tutor-guidance-v0.1.md	c8ed474a2ce147cb957d41f11d9b78db	locked	hold-non-lesson-review	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/fde-f2-practice-review-index-v0.1.md	2419114741225b1617f470c0610c4b14	locked	hold-non-lesson-review	
-02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-01/fde-f3-u01-l01-integration-patterns-practice-v0.1.md	f65cde8612753f1ec4277a58fcf5d94e	locked	seed-practice	
+02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-01/fde-f3-u01-l01-integration-patterns-practice-v0.1.md	82f51afe6b23a4c5dbcbbfc3716ac609	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-01/fde-f3-u01-l02-reliability-and-contracts-practice-v0.1.md	d40a724ebd83bfcc610f63e6f8638346	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-01/fde-f3-u01-l03-identity-and-authorization-practice-v0.1.md	4bbd14fc19792be007318b1bc7f724b7	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-02/fde-f3-u02-l01-boundaries-and-deployment-practice-v0.1.md	f0c24ee75f717fb774fada0f66a8f305	locked	seed-practice	
@@ -264,7 +264,7 @@ relative_path	md5	vault_status	decision	review_flags
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/02_Project-Application/fde-f3-mock-integration-project-activity-v0.1.md	0a9c5ee94eb395c71a7664ad9f43f950	locked	hold-embedded-internal	embedded-internal-tutor-section
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/03_Tutor-Guidance/fde-f3-lesson-practice-tutor-guidance-v0.1.md	e263a084e70bb9511b538344977e7db6	locked	hold-non-lesson-review	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/fde-f3-practice-review-index-v0.1.md	f17b1646713fca59a9a985ddeb98db78	locked	hold-non-lesson-review	
-02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l01-intended-use-evaluation-practice-v0.1.md	e4cdbbf2619e426b883ee3592a3e2756	locked	seed-practice	
+02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l01-intended-use-evaluation-practice-v0.1.md	b0b4096e54553e711c1fd6e0c16b7e63	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l02-rag-agent-evaluation-practice-v0.1.md	ec16991d439a677fb9618a2feb5ef062	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l03-security-and-privacy-practice-v0.1.md	63a1f883ff2783a34fbc7b382cbc6fa2	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-02/fde-f4-u02-l01-logs-metrics-traces-practice-v0.1.md	75855e0070a55633bd2d040e918a9a06	locked	seed-practice	
@@ -354,7 +354,7 @@ relative_path	md5	vault_status	decision	review_flags
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Guidance/fde-fqp-faculty-tutor-audit-packet-practice-v0.1.md	69903a08109eabd685639eef867bddea	locked	faculty-internal-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Guidance/fde-fqp-fictional-practice-cases-v0.1.md	0af3af6947dacc968a34959c7f366396	locked	faculty-internal-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Guidance/fde-fqp-practice-and-tutor-guidance-v0.1.md	15be385923df29583026570c8ebefad3	locked	faculty-internal-hold	
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Lessons/fde-fqp-m01-l01-v0.1.md	93c45346b2742179fd2b76ecfe42fb5d	locked	seed-fqp-lesson	
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Lessons/fde-fqp-m01-l01-v0.1.md	ed8823eb2c9cc86b8b510937b2c03e8c	locked	seed-fqp-lesson	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Lessons/fde-fqp-m01-l02-v0.1.md	adbb3c00f0987184b8ff2f65e0c4766d	locked	seed-fqp-lesson	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Practice/fde-fqp-m01-l01-practice-v0.1.md	0c25ea40c20dd2f192ec9808e7428334	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Practice/fde-fqp-m01-l02-practice-v0.1.md	0649a120d53b6084005c3d2eee81eee4	locked	fqp-hold	
