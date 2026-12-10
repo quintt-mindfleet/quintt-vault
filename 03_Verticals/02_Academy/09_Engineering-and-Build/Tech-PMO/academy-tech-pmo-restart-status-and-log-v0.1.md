@@ -20,8 +20,8 @@ Companion to [[academy-tech-pmo-restart-phase-plan-v1.1]]. Status is recorded he
 | Phase | Name | Status | Evidence accepted | Note |
 |---|---|---|---|---|
 | 0 | Restart foundation | Not accepted | None | Gate not run on the consolidation branch. Toolchain pin change pending (D-04). |
-| 1 | Content in the local database | Open. Data accepted by the founder; phase exit not recorded (D-26) | Founder acceptance of data (D-23, D-25). Arena 1 phase acceptance: none. | 129 rows in `academy_dev`, clean, unpublished (D-25). Exit items in D-26. |
-| 2 | Identity and access | Frozen. Entry: Phase 1 exit (D-26) and T05 re-verification on the baseline (D-05). O-3 answered: authorised. | None | Identity code exists on main. Do not start until the entry conditions in D-26 are recorded. |
+| 1 | Content in the local database | Accepted by Arena 1 on `f9abf43` (D-31). Founder accepted the data (D-23, D-25). | Founder (data, D-23); Arena 1 (exit, D-31). | 129 rows in `academy_dev`, clean, unpublished. Rehearsal and rebuild evidence in D-31. |
+| 2 | Identity and access | Ready to start. Entry conditions met: Phase 1 accepted (D-31); O-3 authorised (founder). First step: T05 re-verification on the baseline (D-05). | None | Identity code exists on main. Start with the T05 re-verification. |
 | 3 | Learner experience | Frozen | None | Shell and persona code exists on the candidate branch. Frozen. |
 | 4 | Commercial and assessment | Frozen (scaffold only) | None | Scaffold folders on main. |
 | 5 | AI and support | Frozen (scaffold only) | None | Support code exists on main. |
@@ -36,6 +36,7 @@ Companion to [[academy-tech-pmo-restart-phase-plan-v1.1]]. Status is recorded he
 | Date | Phase | Item | Accepted by | Evidence |
 |---|---|---|---|---|
 | 2026-12-10 | 1 (data part only) | 129 rows in `academy_dev`: clean, unpublished, `lesson_preview` published 4 | Founder (D-23) | Dispatches 34, 44, 45; commit `fbcae77` (local, pushed with runbook commit `2905ced`). Not an Arena 1 phase acceptance. |
+| 2026-12-11 | 1 (phase exit) | 129 rows clean, unpublished; quote lines 12 across 6 files; 23 migrations; 28 of 28 tests on the package.json toolchain | Arena 1 (exit); founder (data, D-23) | Dispatches 53 and 54; commits `647c911`, `f9abf43`; PRs #1013 to #1015. |
 
 ## 3. Decision register
 
@@ -73,6 +74,8 @@ Decisions below are recorded as approved in this session's chat unless marked ot
 | D-28 | Open, founder decision: the 16 FQP rows. Scope v0.8 §2 lists candidate access, reviewer capacity and role-specific assignment as separate release gates for faculty qualification, and §4.2 says AG FQP study unlocks only after verified AG completion. Not decided. Recommendation: keep FQP unpublished until those gates and the verification process are defined. | Open | Founder |
 | D-29 | T14 read layer moves from Phase 1 to Phase 3. Publishing is Phase 3 (D-27) and the read layer serves learner screens, so Phase 1 exit does not need it. Technical decision; the plan's Phase 1 and Phase 3 task lists are updated by this row. | Decided by Arena 1 | Arena 1 |
 | D-30 | Phase 1 closes on the toolchain pinned in `package.json` (pnpm 11.5.2, Node 26.14.0, PostgreSQL 16.16). The plan's pnpm 12.27.0 (D-04) needs a lockfile change and is separate work. | Decided by Arena 1 | Arena 1 |
+| D-31 | Phase 1 accepted by Arena 1 on commit `f9abf43`. Evidence: rehearsal `academy_rehearsal_mac4` (dispatch 53) and `academy_dev` rebuild from `f9abf43` (dispatch 54): 23 migrations; 129 rows (seed 52, seed-fqp-lesson 16, seed-practice 49, seed-scenario 12); clean 129; residual 0; published 0; unpublished 129; `lesson_preview` published 4. The dispatch 54 seed write was retried; the preflight after the writes shows 129 rows, so no duplicates. Quote lines in learner text: 12 across 6 files. Tests: 28 of 28 pass on the package.json toolchain (D-30). Blockquote reconciliation: 47 source lines; 12 kept as teaching content (founder decision: keep the chunking example and fix only the literal line break); 35 removed by the extraction rule. Line 13 of `ag-integrated-application-activity-v1.0.md` is frontmatter, not learner text. Not blocking: vault `main` includes PR #1016 (three logo concept PNGs from branch `arena/554aeb64`). It is not part of the seed and was not reviewed here. Publishing stays in Phase 3 (D-27). | Decided by Arena 1; founder accepted the data (D-23) | Arena 1 |
+| D-32 | Founder decisions recorded: D-05 re-verify T05 on the restart baseline before Phase 2 counts it; O-3 work from T05 onward is authorised; D-17 go for the `academy_dev` rebuild from `f9abf43`; FDE m02 u02 l01 chunking example kept, with only the literal line break fixed. | Founder | Founder |
 | O1–O7 | Earlier open items (palette, audio, FQP placement, T17 charter, offer terms, 77-script seed version, etc.). | Unverified. Not in the vault. Open. | Founder |
 
 ## 4. Area ledger (what exists, by branch and status)
