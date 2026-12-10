@@ -17,7 +17,7 @@ tags: [academy, faculty-development, learner-lesson, locked]
 
 # AG FQP M04 L02 — Supervised Demonstration and Quintuple Quality Control
 
-**Founder-approved and locked written lesson.** Pathway: Supervised qualification. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
+Pathway: Supervised qualification. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
 ## Step 01 — Two decisions, one learner to protect
 

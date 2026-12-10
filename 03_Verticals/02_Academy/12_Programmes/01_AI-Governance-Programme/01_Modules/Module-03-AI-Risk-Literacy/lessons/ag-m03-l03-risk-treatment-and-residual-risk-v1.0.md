@@ -20,7 +20,6 @@ tags: [academy, ai-governance, lesson, risk-literacy, locked]
 
 **Working identity:** `ag-m03-l03` · **Order:** 3 of 3 · **Master language:** English · **Primary capabilities:** GC3 and GC4 · **Duration:** to be tested.
 
-> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. The Founder has approved this written lesson. Approval does not authorise learner release or a voice-generation script. Internal guidance is in [[ag-m03-l03-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio package. Step identities are working labels, not a validated frontend or database schema.
 
 ---
 

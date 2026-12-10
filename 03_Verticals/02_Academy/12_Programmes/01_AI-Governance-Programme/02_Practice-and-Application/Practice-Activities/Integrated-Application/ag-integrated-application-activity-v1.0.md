@@ -18,7 +18,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 # AG Integrated Application Activity — Review Order
 
-**Founder-approved practice content.** Approval does not authorise learner release or implementation. These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this document is a structured practice companion. Time and support requirements are unvalidated.
+These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data.
 
 **Common fictional context:** A tool suggests the order in which staff review support requests; staff decide what to review. The inputs, provider, exception route, any actual incident and outcomes are not stated. Do not infer them. Where an activity explicitly introduces a hypothetical fact, use it only for that activity. An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack.
 
@@ -36,7 +36,7 @@ Identify who is known to decide review order. List three other decisions—appro
 
 ### M3 — Investigate risks
 
-Explore the 40 named risks in [[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]]. Select at least two relevant risks and explain why they might apply. Write two cause–event–consequence hypotheses and name affected parties. Compare potential impacts and uncertainty, without inventing incident rates or treating a legacy table position as the actual severity of this case. Which evidence or escalation would help you decide what deserves attention first?
+Explore the 40 named risks in AG M3 L2 — Identifying and Prioritising AI Risks. Select at least two relevant risks and explain why they might apply. Write two cause–event–consequence hypotheses and name affected parties. Compare potential impacts and uncertainty, without inventing incident rates or treating a legacy table position as the actual severity of this case. Which evidence or escalation would help you decide what deserves attention first?
 
 ### M4 — Follow the information
 

@@ -5,55 +5,55 @@ relative_path	md5	vault_status	decision	review_flags
 01_AI-Governance-Programme/00_Programme-Definition/ag-programme-structure-and-learning-path-v1.0.md	6da347b7d530b021f1034853653f9538	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/00_Programme-Definition/ag-redesign-and-archive-quality-check-v0.1.md	00a039b09596cb933e9ea70dc19281b7	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/ag-m01-module-overview-v1.0.md	c1f2a92cc231b8cd6da20a1cf89151cf	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l01-beyond-the-model-v1.0.md	d2b217fcfb342169cadf01d65ea7b027	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l01-beyond-the-model-v1.0.md	aafcf77e11ea7ea27e16ffe4f5a19bdf	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l01-internal-guidance-v1.0.md	d177a67c1f5c6e2a847f56e9f79514a0	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l02-ai-in-organisational-workflows-v1.0.md	60a5f110e66184177785bd839e7a6c30	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l02-ai-in-organisational-workflows-v1.0.md	75af1ff6973e364f56093d85ec49eba6	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l02-internal-guidance-v1.0.md	3360d7a1885158c5f2f788f88fdceceb	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l03-internal-guidance-v1.0.md	e8d2e19224660f57a84e1bb3d0a7d7c2	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l03-understanding-an-ai-use-case-v1.0.md	c9f0ae3ce69e6b56496d42adf1664f8b	locked	hold-lesson-internal-note	blockquote-internal-note:1
 01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/ag-m02-module-overview-v1.0.md	db22d1b27ae6e21617b80715307325d8	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l01-internal-guidance-v1.0.md	331855cf982d7e26bab925f46808fc51	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l01-what-ai-governance-is-v1.0.md	74c0f96d1e7514886f25b59a8d36a914	locked	seed	blockquote-internal-note:1
-01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l02-accountability-and-authority-v1.0.md	8abb1ea6bd916e24e1d7a7661696d68d	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l01-what-ai-governance-is-v1.0.md	ab17475aeadbf0732560e5bbf288568b	locked	seed	
+01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l02-accountability-and-authority-v1.0.md	89c75378b4805de8e5937241e4506ef2	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l02-internal-guidance-v1.0.md	633a4433ba27ca03618a05d74789a6b8	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l03-governance-across-the-lifecycle-v1.0.md	1002e15870d51355f261f4fe93fc957d	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l03-governance-across-the-lifecycle-v1.0.md	cf7fb6c390ee1740890247b705f79bbb	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l03-internal-guidance-v1.0.md	8b4ba64d8e1878becd4f02ebe6774287	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/ag-m03-module-overview-v1.0.md	f584f16f8599daffc926764cf442c503	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l01-internal-guidance-v1.0.md	7cb6f505e820b7795b3a0c052bc385d9	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l01-understanding-ai-risk-v1.0.md	09190c8e090e534acc956ad3bfe4d52a	locked	seed	blockquote-internal-note:1
-01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0.md	ba82d68485a3a6abc3c4cd5c500b21e8	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l01-understanding-ai-risk-v1.0.md	8bbe9ff1200d2e6e7119ef6f07d9cec3	locked	seed	
+01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0.md	92e585e1f0204d1e7988094dce882f03	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l02-internal-guidance-v1.0.md	863bb78ef0c78f9a16e5d6ecfb773867	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l03-internal-guidance-v1.0.md	0d72259d56ddc98df6dda5ee73b14d58	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l03-risk-treatment-and-residual-risk-v1.0.md	c753712c92ace75f274d3aa881372a54	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l03-risk-treatment-and-residual-risk-v1.0.md	1bb1ed2ae267106fcba758d89a64f248	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/ag-m04-module-overview-v1.0.md	7d1ea88b8b835d46e6b443fcecc348fd	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l01-data-foundations-v1.0.md	291662388995a66652300238c43a44bb	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l01-data-foundations-v1.0.md	967c914e317bc380f90a12a74ff43fbd	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l01-internal-guidance-v1.0.md	70b8e71ee0dba7cb8916f5c0106e4261	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l02-data-quality-access-and-appropriate-use-v1.0.md	6e8d1edc57754d4c4486ab9f3722e57e	locked	hold-lesson-internal-note	blockquote-internal-note:1
 01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l02-internal-guidance-v1.0.md	163fdf94e4a085ed14386af6d03b48be	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l03-internal-guidance-v1.0.md	04d85374f7dbe024048482ea206c315a	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l03-privacy-and-data-responsibilities-v1.0.md	5edb86629622b13896d95076b1f798ca	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l03-privacy-and-data-responsibilities-v1.0.md	94bfdb025d436d0d1caefe4dbc60744a	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/ag-m05-module-overview-v1.0.md	8479e966257ebea4026ca325430e7cdb	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l01-designing-governance-architecture-v1.0.md	8d390f40faa636729e8bdd62b17fa1cf	locked	hold-lesson-internal-note	blockquote-internal-note:1
 01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l01-internal-guidance-v1.0.md	16ed28836fd5a8fba78bcd7b5b297f2c	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l02-designing-and-selecting-controls-v1.0.md	8af5c1c113464af5dedc8d963e7612d7	locked	hold-lesson-internal-note	blockquote-internal-note:1
 01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l02-internal-guidance-v1.0.md	ea4e9186f6b8ecf9dc8017a04125a6ca	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l03-evidence-assurance-and-change-v1.0.md	be589e682a5a49854c5d0855a2ba5710	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l03-evidence-assurance-and-change-v1.0.md	48a0d7ad4d98f1148ee8f8142adecfdc	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l03-internal-guidance-v1.0.md	e2088cd9a8d3533afdf3afecb3387c93	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l04-integrating-and-defending-a-governance-design-v1.0.md	887889f29b77ca6a3ef4d3b5b9036621	locked	hold-lesson-internal-note	blockquote-internal-note:1
 01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l04-internal-guidance-v1.0.md	1fb1d41ed184d566bb5d1fa35045d79b	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/ag-m06-module-overview-v1.0.md	760f96185ef8abcde444ac15f73aad98	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l01-internal-guidance-v1.0.md	d90268fc6e8081bb8224796bc55fd4ec	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l01-law-regulation-guidance-and-standards-v1.0.md	979c03ae89f02d278125c06afc493d4d	locked	hold-lesson-internal-note	blockquote-internal-note:1
-01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l02-indian-context-v1.0.md	973feffbb493eccbfc465432d55cd1a9	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l02-indian-context-v1.0.md	ff7f27caf7589d78a5de38c4049feea0	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l02-internal-guidance-v1.0.md	a4a91698206bffce774b68468dc9a0c6	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l03-internal-guidance-v1.0.md	199459a38dd756fdcf0883978d7aa8c9	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l03-selected-global-frameworks-v1.0.md	a6acfbd9a475a34011288a81c2684ae1	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l03-selected-global-frameworks-v1.0.md	b0f85b587ba3f02b935cc6b70f2e5fd3	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/ag-m07-module-overview-v1.0.md	78edf381354f8b77ffac60281adce2bc	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l01-internal-guidance-v1.0.md	babed6296f3d11b0e833ddba67a5e325	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l01-monitoring-controls-and-evidence-v1.0.md	c9d927d456cb698d41685b4995699457	locked	seed	blockquote-internal-note:1
-01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l02-incidents-and-escalation-v1.0.md	b73cc11f976f09758586490d0422d221	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l01-monitoring-controls-and-evidence-v1.0.md	2e6dc3ba70e9ad48baceb3fe52f19b83	locked	seed	
+01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l02-incidents-and-escalation-v1.0.md	48ac1b09aef0f64a0df587052a6e6667	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l02-internal-guidance-v1.0.md	fe97ba44732de53d0e4a81b9180b206e	locked	faculty-internal-hold	
-01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l03-change-and-improvement-v1.0.md	fece457bf4370a4ed599aa359d7fed31	locked	seed	blockquote-internal-note:1
+01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l03-change-and-improvement-v1.0.md	1b737c6ce9bba50dd7ce79f9b11b38df	locked	seed	
 01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l03-internal-guidance-v1.0.md	cea4c24c011c9b5673b0bb10c12b6085	locked	faculty-internal-hold	
 01_AI-Governance-Programme/01_Modules/Module-08-Applied-Project-and-Professional-Review/ag-m08-module-overview-v1.0.md	c64cbe573d491ec735613e72972a6b22	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/01_Modules/Module-08-Applied-Project-and-Professional-Review/lessons/ag-m08-s01-internal-guidance-v1.0.md	be0caa6b060e8858d656d9e2636cc461	locked	faculty-internal-hold	
@@ -65,30 +65,30 @@ relative_path	md5	vault_status	decision	review_flags
 01_AI-Governance-Programme/02_Practice-and-Application/Activity-Blueprints/ag-integrated-application-blueprint-v1.0.md	8b97f31a39129b5f08e57dc7d7cec6ce	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/02_Practice-and-Application/Activity-Blueprints/ag-lesson-practice-blueprint-v1.0.md	3a6391f30098c78b06d0d19f802176c5	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/02_Practice-and-Application/Activity-Blueprints/ag-module-application-blueprint-v1.0.md	7717024b61cdedc3b87df91db7113b94	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-01-community-service-requests/ag-case-01-community-service-requests-v1.0.md	5d63ad2b02e5b28c162ac8ae5eeab94b	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-01-community-service-requests/ag-case-01-community-service-requests-v1.0.md	bf6e1ff1ad044582dd6270cf83df13cd	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-01-community-service-requests/ag-case-01-internal-guidance-v1.0.md	32a31a5f89a44585a37890ba1e503073	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-02-college-support-review/ag-case-02-college-support-review-v1.0.md	ec24a2cbb433a9357c0111f0cc78bb84	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-02-college-support-review/ag-case-02-college-support-review-v1.0.md	7968de180297eb973533b6f5bf43beac	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-02-college-support-review/ag-case-02-internal-guidance-v1.0.md	e709632a1e373781213706aaa5d4ecb2	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-03-retail-delivery-routing/ag-case-03-internal-guidance-v1.0.md	5de1a70ed7b4f2c1f0fc9c8c57b528a4	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-03-retail-delivery-routing/ag-case-03-retail-delivery-routing-v1.0.md	d2b249f5c6fad7bc36e6e7f852190628	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/Case-03-retail-delivery-routing/ag-case-03-retail-delivery-routing-v1.0.md	b9ccc645c683aeaa6da900c592299792	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Approved-Teaching-Cases/ag-teaching-case-index-v1.0.md	32a40d52852430000b52d8679a6dcccd	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Integrated-Application/ag-integrated-application-activity-v1.0.md	d2d581872a6b847fdc0b2b2cedab8206	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Integrated-Application/ag-integrated-application-activity-v1.0.md	ceba370c08f72f3b08a4411b09ab1bf0	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Integrated-Application/ag-integrated-application-tutor-guidance-v1.0.md	cf09088c67a5b2251e85de71e9c5cc14	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-01/ag-m01-lesson-practice-activities-v1.0.md	6297e711e44431286e5b478ec1e16697	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-01/ag-m01-lesson-practice-activities-v1.0.md	5e4562e3a563c34334b33ac44ac39869	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-01/ag-m01-lesson-practice-tutor-guidance-v1.0.md	c0be8494a408b6cb21743901aa955bae	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-02/ag-m02-lesson-practice-activities-v1.0.md	d2ee383f1bd3ca164d80f62ce5d633dc	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-02/ag-m02-lesson-practice-activities-v1.0.md	364f7f68eb92e7160f18207a2a32aea4	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-02/ag-m02-lesson-practice-tutor-guidance-v1.0.md	198a67d86cc2c0428e2a9fba344fe446	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-03/ag-m03-lesson-practice-activities-v1.0.md	db94827a7a85fa49d2ae38710fc56bc1	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-03/ag-m03-lesson-practice-activities-v1.0.md	7a62532f6b10874e5ef368b380eb453d	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-03/ag-m03-lesson-practice-tutor-guidance-v1.0.md	b603e3feb42678c9aff83a98f6662816	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-04/ag-m04-lesson-practice-activities-v1.0.md	a480f94526ccd038597445d537bb694e	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-04/ag-m04-lesson-practice-activities-v1.0.md	2105846ec00019e9fbbe7382119dcdd8	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-04/ag-m04-lesson-practice-tutor-guidance-v1.0.md	5406da6428a4ddd769f2caf69f0f915b	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-05/ag-m05-lesson-practice-activities-v1.0.md	2bff6e64eaf46f1f28fb860fb8c063a8	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-05/ag-m05-lesson-practice-activities-v1.0.md	38223f675dd7189caa593207e84d056b	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-05/ag-m05-lesson-practice-tutor-guidance-v1.0.md	5f3e250b0e56a25baedf993d21168e6a	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-06/ag-m06-lesson-practice-activities-v1.0.md	9517fdebeba5708799b94a70f81fc0ae	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-06/ag-m06-lesson-practice-activities-v1.0.md	625e41a7ef13aa55059c2a570ce34995	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-06/ag-m06-lesson-practice-tutor-guidance-v1.0.md	4bb92b4d5363f8ba8385cf0b250608a3	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-07/ag-m07-lesson-practice-activities-v1.0.md	fa296fb9c0b5fd4132adc7a17f69f488	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-07/ag-m07-lesson-practice-activities-v1.0.md	62296e94574cb8d494524f3cfe829c50	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-07/ag-m07-lesson-practice-tutor-guidance-v1.0.md	c2f59ae21321403b39444bfae38d76fa	locked	hold-non-lesson-review	
-01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-08/ag-m08-lesson-practice-activities-v1.0.md	a9f7b26d81bcfb1033aaa4e3c4542a00	locked	seed-practice	
+01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-08/ag-m08-lesson-practice-activities-v1.0.md	270c1a375274a5f02b185f641f26eb83	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Lesson-Practice/Module-08/ag-m08-lesson-practice-tutor-guidance-v1.0.md	b0b3d216dab2c139dbb55ef63c0513c5	locked	hold-non-lesson-review	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Module-Application/ag-module-application-activities-v1.0.md	f007ce29d7ae45dd3b84ff9dfbd6af6d	locked	seed-practice	
 01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Module-Application/ag-module-application-tutor-guidance-v1.0.md	85a90945a3bfa25ff482386440832363	locked	hold-non-lesson-review	
@@ -160,7 +160,7 @@ relative_path	md5	vault_status	decision	review_flags
 01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-03/Practice/ag-fqp-m03-l02-practice-v0.1.md	3bd94bda7262331f568c8fb33177e774	locked	fqp-hold	
 01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-03/ag-fqp-m03-overview-v0.1.md	adf8a69dc3bd94a5b36ac2d8cb9fa066	locked	fqp-hold	
 01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Lessons/ag-fqp-m04-l01-v0.2.md	bb15d9b886a2bbd4d1c4d50f8bec9f45	locked	seed-fqp-lesson	
-01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Lessons/ag-fqp-m04-l02-v0.1.md	a3340730565eb3fa511e32a7b1ef99f7	locked	seed-fqp-lesson	
+01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Lessons/ag-fqp-m04-l02-v0.1.md	571c7c67765aeae5037d32cdd3ed96bf	locked	seed-fqp-lesson	
 01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Practice/ag-fqp-m04-application-v0.1.md	07e4fe82b5386d3d9fb3b556aef1919a	locked	fqp-hold	
 01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Practice/ag-fqp-m04-l01-practice-v0.1.md	3296bc2fbddc1a5fbbf47cebf84f4749	locked	fqp-hold	
 01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Practice/ag-fqp-m04-l02-practice-v0.1.md	0be909a33a1686be8c3a57c86b63e6e7	locked	fqp-hold	
@@ -234,7 +234,7 @@ relative_path	md5	vault_status	decision	review_flags
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-public-and-community-services-project-scenario-v0.1.md	6bbc797d34892d5dd0aac8be7e75fefb	locked	seed-scenario	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-retail-and-ecommerce-project-scenario-v0.1.md	1d76ea1cfa33d6711c641bee581fb06a	locked	seed-scenario	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/02_Industry-Scenarios/fde-technology-support-project-scenario-v0.1.md	f44322976e0b2fd61b87e702eebde461	locked	seed-scenario	
-02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-01/fde-f1-u01-l01-python-record-validation-practice-v0.1.md	9bff463e3a73491903548590de410c9f	locked	seed-practice	
+02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-01/fde-f1-u01-l01-python-record-validation-practice-v0.1.md	3ceb44ca3b87aa6799cc9bfc452d3c3a	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-01/fde-f1-u01-l02-typescript-json-contracts-practice-v0.1.md	4c716356591b9696c6031469bee72954	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-01/fde-f1-u01-l03-git-tests-repeatability-practice-v0.1.md	a966176fe074e1a3c748b438e0dc47df	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/01_Lesson-Activities/Unit-02/fde-f1-u02-l01-http-service-contract-practice-v0.1.md	065453e849eb7c0a99dd462ffa5f61cb	locked	seed-practice	
@@ -255,7 +255,7 @@ relative_path	md5	vault_status	decision	review_flags
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/02_Project-Application/fde-f2-guidance-feature-project-activity-v0.1.md	e6bd6a8a838dc4c4a4eea83c61c465e7	locked	hold-embedded-internal	embedded-internal-tutor-section
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/03_Tutor-Guidance/fde-f2-lesson-practice-tutor-guidance-v0.1.md	c8ed474a2ce147cb957d41f11d9b78db	locked	hold-non-lesson-review	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/fde-f2-practice-review-index-v0.1.md	2419114741225b1617f470c0610c4b14	locked	hold-non-lesson-review	
-02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-01/fde-f3-u01-l01-integration-patterns-practice-v0.1.md	a0cfd072b222fc6db3f2eea8d5bbf43e	locked	seed-practice	
+02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-01/fde-f3-u01-l01-integration-patterns-practice-v0.1.md	f65cde8612753f1ec4277a58fcf5d94e	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-01/fde-f3-u01-l02-reliability-and-contracts-practice-v0.1.md	d40a724ebd83bfcc610f63e6f8638346	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-01/fde-f3-u01-l03-identity-and-authorization-practice-v0.1.md	4bbd14fc19792be007318b1bc7f724b7	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/01_Lesson-Activities/Unit-02/fde-f3-u02-l01-boundaries-and-deployment-practice-v0.1.md	f0c24ee75f717fb774fada0f66a8f305	locked	seed-practice	
@@ -264,7 +264,7 @@ relative_path	md5	vault_status	decision	review_flags
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/02_Project-Application/fde-f3-mock-integration-project-activity-v0.1.md	0a9c5ee94eb395c71a7664ad9f43f950	locked	hold-embedded-internal	embedded-internal-tutor-section
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/03_Tutor-Guidance/fde-f3-lesson-practice-tutor-guidance-v0.1.md	e263a084e70bb9511b538344977e7db6	locked	hold-non-lesson-review	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/05_F3-Enterprise-Integration/fde-f3-practice-review-index-v0.1.md	f17b1646713fca59a9a985ddeb98db78	locked	hold-non-lesson-review	
-02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l01-intended-use-evaluation-practice-v0.1.md	c5f9f41011fcf04fc31354da9d4079c2	locked	seed-practice	
+02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l01-intended-use-evaluation-practice-v0.1.md	e4cdbbf2619e426b883ee3592a3e2756	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l02-rag-agent-evaluation-practice-v0.1.md	ec16991d439a677fb9618a2feb5ef062	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l03-security-and-privacy-practice-v0.1.md	63a1f883ff2783a34fbc7b382cbc6fa2	locked	seed-practice	
 02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-02/fde-f4-u02-l01-logs-metrics-traces-practice-v0.1.md	75855e0070a55633bd2d040e918a9a06	locked	seed-practice	
@@ -354,23 +354,23 @@ relative_path	md5	vault_status	decision	review_flags
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Guidance/fde-fqp-faculty-tutor-audit-packet-practice-v0.1.md	69903a08109eabd685639eef867bddea	locked	faculty-internal-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Guidance/fde-fqp-fictional-practice-cases-v0.1.md	0af3af6947dacc968a34959c7f366396	locked	faculty-internal-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Guidance/fde-fqp-practice-and-tutor-guidance-v0.1.md	15be385923df29583026570c8ebefad3	locked	faculty-internal-hold	
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Lessons/fde-fqp-m01-l01-v0.1.md	d4414a95f1ae7305ce45660ccced3152	locked	seed-fqp-lesson	blockquote-internal-note:1
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Lessons/fde-fqp-m01-l02-v0.1.md	e8b499dedcd9d1303ed41815772c4dec	locked	seed-fqp-lesson	blockquote-internal-note:1
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Lessons/fde-fqp-m01-l01-v0.1.md	93c45346b2742179fd2b76ecfe42fb5d	locked	seed-fqp-lesson	
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Lessons/fde-fqp-m01-l02-v0.1.md	adbb3c00f0987184b8ff2f65e0c4766d	locked	seed-fqp-lesson	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Practice/fde-fqp-m01-l01-practice-v0.1.md	0c25ea40c20dd2f192ec9808e7428334	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/Practice/fde-fqp-m01-l02-practice-v0.1.md	0649a120d53b6084005c3d2eee81eee4	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-01/fde-fqp-m01-overview-v0.1.md	d2ade6d64df65cfa42a83e0f7aff92d8	locked	fqp-hold	
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-02/Lessons/fde-fqp-m02-l01-v0.1.md	fbae8afc9d98651b62f59105551ea4d6	locked	seed-fqp-lesson	blockquote-internal-note:1
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-02/Lessons/fde-fqp-m02-l02-v0.1.md	ddc9c2a3fca5e4c5dd8378b8acd3b56a	locked	seed-fqp-lesson	blockquote-internal-note:1
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-02/Lessons/fde-fqp-m02-l01-v0.1.md	85b9a974a3e6fae67537ab550dd59c98	locked	seed-fqp-lesson	
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-02/Lessons/fde-fqp-m02-l02-v0.1.md	491e5c91a4a0e4ee84259ce8e70a6239	locked	seed-fqp-lesson	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-02/Practice/fde-fqp-m02-l01-practice-v0.1.md	c954c9a6b2afc7dfc230360953336c20	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-02/Practice/fde-fqp-m02-l02-practice-v0.1.md	6882c5784cac04fc9fd159e1b4cea71e	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-02/fde-fqp-m02-overview-v0.1.md	198143149986304ba35f0dc82392202f	locked	fqp-hold	
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-03/Lessons/fde-fqp-m03-l01-v0.1.md	5f7b6e990407f4d22ddf6b3f5ce52dc8	locked	seed-fqp-lesson	blockquote-internal-note:1
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-03/Lessons/fde-fqp-m03-l02-v0.1.md	c80f7a060f1c9bc216db19e24f9f18b9	locked	seed-fqp-lesson	blockquote-internal-note:1
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-03/Lessons/fde-fqp-m03-l01-v0.1.md	86dd3efa633c7a2b98d0e3ec6def9514	locked	seed-fqp-lesson	
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-03/Lessons/fde-fqp-m03-l02-v0.1.md	45a1062cd32f4a0a36a481866d604f48	locked	seed-fqp-lesson	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-03/Practice/fde-fqp-m03-l01-practice-v0.1.md	9539fcbd38d2aebf9961a6c9f0501f35	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-03/Practice/fde-fqp-m03-l02-practice-v0.1.md	3fadf84f305334c4e576f4917c8f06c7	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-03/fde-fqp-m03-overview-v0.1.md	0fc684db3c1ba3f31b067b1a8524dd13	locked	fqp-hold	
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-04/Lessons/fde-fqp-m04-l01-v0.1.md	0bda3be82f3f81d2e4a58f3bdb4280a9	locked	seed-fqp-lesson	blockquote-internal-note:1
-02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-04/Lessons/fde-fqp-m04-l02-v0.1.md	9ec2931ff1545c4868788b107e0b5930	locked	seed-fqp-lesson	blockquote-internal-note:1
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-04/Lessons/fde-fqp-m04-l01-v0.1.md	b2630c67c4c7548b1c95e7d175a28d44	locked	seed-fqp-lesson	
+02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-04/Lessons/fde-fqp-m04-l02-v0.1.md	89f91fc8f7d19373eacd9eeba438d340	locked	seed-fqp-lesson	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-04/Practice/fde-fqp-m04-l01-practice-v0.1.md	ddd8c6fc628e079e2d7e4ac800e6424b	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-04/Practice/fde-fqp-m04-l02-practice-v0.1.md	4f44d7d05cd72b76695f73c0eec820a9	locked	fqp-hold	
 02_Forward-Deployed-Engineer-Programme/05_Faculty-and-Delivery/FDE-Faculty-Qualification-Programme/Module-04/fde-fqp-m04-overview-v0.1.md	3ba9c1a826cc51cc119b3110b8c018a3	locked	fqp-hold	

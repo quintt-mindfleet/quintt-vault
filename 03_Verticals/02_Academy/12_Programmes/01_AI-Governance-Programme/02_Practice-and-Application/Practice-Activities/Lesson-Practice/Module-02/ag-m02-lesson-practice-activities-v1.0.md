@@ -19,13 +19,13 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 # AG Module 2 — Lesson Practice Activities
 
-**Founder-approved practice content.** Approval does not authorise learner release or implementation. These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this document is a structured practice companion. Time and support requirements are unvalidated.
+These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data.
 
 **Common fictional context:** A tool suggests the order in which staff review support requests; staff decide what to review. The inputs, provider, exception route, any actual incident and outcomes are not stated. Do not infer them. Where an activity explicitly introduces a hypothetical fact, use it only for that activity. An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack.
 
 ## AG-M02-L01-P1 — Distinguish governance, management and controls.
 
-**Connect to:** [[ag-m02-l01-what-ai-governance-is-v1.0]].
+**Connect to:** AG M2 L1 — What AI Governance Is.
 
 **Your challenge:** A manager proposes a rule for using the tool, staff organise the daily review, and the team proposes a check before a suggestion is used. Classify each as a governance, management or control question and explain how they connect.
 
@@ -33,7 +33,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 ## AG-M02-L02-P1 — Describe decision authority and oversight without inventing owners.
 
-**Connect to:** [[ag-m02-l02-accountability-and-authority-v1.0]].
+**Connect to:** AG M2 L2 — Accountability and Authority.
 
 **Your challenge:** Identify the known staff decision, two other decisions whose owners need confirmation and one way the reviewer would need to challenge a suggestion. Explain why being responsible for a task is not necessarily authority to approve the whole use.
 
@@ -41,7 +41,7 @@ tags: [academy, ai-governance, practice, learner-activities, locked]
 
 ## AG-M02-L03-P1 — Consider governance over the lifecycle.
 
-**Connect to:** [[ag-m02-l03-governance-across-the-lifecycle-v1.0]].
+**Connect to:** AG M2 L3 — Governance Across the AI Lifecycle.
 
 **Your challenge:** For plan, acquire or build, deploy, operate, change and retire, write one question about the tool. Choose a proposed change and explain why an earlier approval may not cover it.
 

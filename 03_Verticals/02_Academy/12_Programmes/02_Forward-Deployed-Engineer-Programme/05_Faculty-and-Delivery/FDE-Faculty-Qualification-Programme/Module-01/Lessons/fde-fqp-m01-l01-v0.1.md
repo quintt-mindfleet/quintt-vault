@@ -17,10 +17,9 @@ tags: [academy, faculty-development, fde, draft]
 
 # FDE FQP M01 L01 — FDE learner journey and technical boundaries
 
-> **Founder-approved FDE FQP authoring content (PR #412).** This approval covers the package as authored, including role pathways, lessons, practice, qualification content and the eight English script drafts. Earlier draft and review wording below is historical. PR #411 assessment content has since been approved as recorded in [[fde-assessment-and-certification-combined-review-v0.1]]; the unchanged Professional Review AI conversation guide remains draft. Stated operational, safety, access, provider, calibration, candidate and learner release gates remain open. Script normalization and audio listening require separate checks; no audio production or live use is authorised.
 
 
-**Draft for Founder review.** Pathway: Shared foundation. Fictional teaching and practice; no learner access or qualification is granted.
+Pathway: Shared foundation. Fictional teaching and practice; no learner access or qualification is granted.
 
 ## Step 01 — Purpose
 
@@ -28,7 +27,7 @@ FDE learner journey and technical boundaries is part of preparing experienced te
 
 ## Step 02 — Core teaching
 
-FDE prepares beginners to understand and build a bounded application with coding-agent assistance, not to reproduce the unaided performance of a senior engineer. F1 establishes Python, TypeScript, data, Git, HTTP, asynchronous work and model foundations; F2 develops an AI feature; F3 considers integration and authority; F4 evaluates safety and operation; F5 connects value and handover. The same fictional project develops across all five. The [[fde-graduate-capability-map-v0.1|FC1–FC8 map]] is the subject capability reference, not a substitute for a disclosed assessment standard.
+FDE prepares beginners to understand and build a bounded application with coding-agent assistance, not to reproduce the unaided performance of a senior engineer. F1 establishes Python, TypeScript, data, Git, HTTP, asynchronous work and model foundations; F2 develops an AI feature; F3 considers integration and authority; F4 evaluates safety and operation; F5 connects value and handover. The same fictional project develops across all five. The FC1–FC8 map is the subject capability reference, not a substitute for a disclosed assessment standard.
 
 Work from the relevant approved lesson and practice, not your preferred professional stack. Experienced candidates do not need to complete FDE as learners before entry, but must study enough of the actual F1–F5 materials during FQP to locate their learning aims, evidence and limits. If you discover a technical error, document and escalate it; do not silently alter the fixed learning path or teach a conflicting requirement as if approved.
 
@@ -40,7 +39,7 @@ A candidate sees a fictional help-request application using a fixture and mocked
 
 ## Step 04 — Guided practice
 
-Identify F1–F5 contributions to the continuing project; trace one feature and distinguish its mock from a real integration. Record the lesson or practice references and one question to escalate. See [[fde-fqp-m01-l01-practice-v0.1|the practice companion]] for output, review prompts and the illustrative response boundary. Practice is formative.
+Identify F1–F5 contributions to the continuing project; trace one feature and distinguish its mock from a real integration. Record the lesson or practice references and one question to escalate. See the practice companion for output, review prompts and the illustrative response boundary. Practice is formative.
 
 ## Step 05 — Check and carry forward
 

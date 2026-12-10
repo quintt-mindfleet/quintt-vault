@@ -20,7 +20,6 @@ tags: [academy, ai-governance, data-governance, lesson, locked]
 
 **Working identity:** `ag-m04-l03` · **Order:** 3 of 3 · **Master language:** English · **Primary capability:** GC5, with GC3 and GC7 foundations · **Duration:** to be tested.
 
-> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this notice are internal authoring information. The Founder has approved this written lesson. Approval does not authorise learner release or a voice-generation script. Internal guidance is in [[ag-m04-l03-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio package. Step IDs are working labels, not a validated frontend or database schema.
 
 ---
 

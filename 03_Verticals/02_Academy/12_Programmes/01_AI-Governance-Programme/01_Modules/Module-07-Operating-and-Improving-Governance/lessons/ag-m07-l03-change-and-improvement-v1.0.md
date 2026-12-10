@@ -20,7 +20,6 @@ tags: [academy, ai-governance, governance-operations, lesson, locked]
 
 **Working identity:** `ag-m07-l03` · **Order:** 3 of 3 · **Master language:** English · **Capabilities:** GC8, GC4, GC6 · **Duration:** to be tested.
 
-> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Founder-approved written lesson; approval does not authorise learner release, a tutor script or audio. Internal guidance is separate in [[ag-m07-l03-internal-guidance-v1.0]]; file location does not enforce access.
 
 ## Step 01 — The same warning appears again
 

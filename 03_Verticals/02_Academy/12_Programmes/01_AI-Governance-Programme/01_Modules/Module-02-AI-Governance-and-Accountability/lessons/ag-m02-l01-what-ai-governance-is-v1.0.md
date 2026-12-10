@@ -21,7 +21,6 @@ tags: [academy, ai-governance, lesson]
 
 **Working identity:** `ag-m02-l01` · **Order:** 1 of 3 · **Master language:** English · **Primary capability:** GC2 · **Duration:** to be measured.
 
-> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. The Founder has approved the written lesson; learner release, timing and implementation remain subject to separate review. A separate tutor script follows lesson approval. Internal guidance is in [[ag-m02-l01-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio-generation package. Step identifiers are working labels, not a validated frontend or database schema.
 
 ---
 

@@ -17,10 +17,9 @@ tags: [academy, faculty-development, fde, draft]
 
 # FDE FQP M03 L02 — Human decisions, fairness and feedback
 
-> **Founder-approved FDE FQP authoring content (PR #412).** This approval covers the package as authored, including role pathways, lessons, practice, qualification content and the eight English script drafts. Earlier draft and review wording below is historical. PR #411 assessment content has since been approved as recorded in [[fde-assessment-and-certification-combined-review-v0.1]]; the unchanged Professional Review AI conversation guide remains draft. Stated operational, safety, access, provider, calibration, candidate and learner release gates remain open. Script normalization and audio listening require separate checks; no audio production or live use is authorised.
 
 
-**Draft for Founder review.** Pathway: Assessor. Fictional teaching and practice; no learner access or qualification is granted.
+Pathway: Assessor. Fictional teaching and practice; no learner access or qualification is granted.
 
 ## Step 01 — Purpose
 
@@ -40,7 +39,7 @@ A learner says in the review that they used a mock role and that a real service 
 
 ## Step 04 — Guided practice
 
-Write a reasoned provisional assessment for the fictional case, identifying supported evidence, unresolved gaps, a clarification and fair feedback. Do not award a real certificate. See [[fde-fqp-m03-l02-practice-v0.1|the practice companion]] for output, review prompts and the illustrative response boundary. Practice is formative.
+Write a reasoned provisional assessment for the fictional case, identifying supported evidence, unresolved gaps, a clarification and fair feedback. Do not award a real certificate. See the practice companion for output, review prompts and the illustrative response boundary. Practice is formative.
 
 ## Step 05 — Check and carry forward
 

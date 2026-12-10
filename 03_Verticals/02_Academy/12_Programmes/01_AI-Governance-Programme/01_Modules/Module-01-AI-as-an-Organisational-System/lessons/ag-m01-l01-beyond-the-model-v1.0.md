@@ -21,7 +21,6 @@ tags: [academy, ai-governance, lesson]
 
 **Working identity:** `ag-m01-l01` · **Lesson order:** 1 of 3 · **Master language:** English · **Primary capability:** GC1 · **Duration:** to be measured with representative learners; the previous two-hour estimate is not validated.
 
-> **Review and delivery note:** The numbered steps below are the proposed complete written learner lesson, not a script for audio generation. Metadata and this notice are internal authoring information, not learner-facing content. The Founder has approved this written content; implementation, timing and learner release remain subject to separate review and approval. A separately approved tutor script will be prepared only after the lesson is approved. Internal feedback and tutor boundaries are in [[ag-m01-l01-internal-guidance-v1.0]] and must not be automatically included in the learner content or voice-generation package. The step labels are working authoring identifiers, not a proven frontend or database schema.
 
 ---
 

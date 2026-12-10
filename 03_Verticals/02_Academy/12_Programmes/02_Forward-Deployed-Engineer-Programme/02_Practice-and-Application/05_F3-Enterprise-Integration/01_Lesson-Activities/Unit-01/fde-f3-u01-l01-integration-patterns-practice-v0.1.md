@@ -18,7 +18,7 @@ tags: [academy, fde, f3, lesson-practice, locked]
 
 # Choose an Integration Pattern
 
-**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. Formative companion to [[fde-m03-u01-l01-integration-patterns-v0.1]] after F3 teaching and tutor explanations. Carry forward the same fictional scenario and project from F1–F2. F1 and F2 practice are approved as authored; F3 practice is now approved as authored. Reuse notes and checks for the [[fde-f3-mock-integration-project-activity-v0.1|F3 project application]], not a separate project. This is not formal assessment, a score or a release gate; workload remains unvalidated.
+Content approval does not authorise learner release or operational use. Formative companion to [[fde-m03-u01-l01-integration-patterns-v0.1]] after F3 teaching and tutor explanations. Carry forward the same fictional scenario and project from F1–F2. F1 and F2 practice are approved as authored; F3 practice is now approved as authored. Reuse notes and checks for the F3 project application, not a separate project. This is not formal assessment, a score or a release gate; workload remains unvalidated.
 
 **Safe working rule:** Use only supplied fictional data. No actual personal, patient, customer or employer data, credentials, live services, cloud resources, deployment or external calls. Coding-agent, repository and execution access require separate approval and safeguards. If unavailable, write a labelled design and predictions; do not claim unrun work as observed. Inspect agent suggestions and do not run unexplained commands.
 
@@ -34,7 +34,7 @@ Describe a request-response read, an event announcing a hypothetical change, and
 For a simple lookup, propose one pattern and explain why it fits, without claiming it is the only valid choice. Ask a coding agent to identify a failure and a different defensible design. Check that neither suggestion adds a write, real system or action outside the pack. If a queued change is discussed, keep it hypothetical and do not treat it as authorised.
 
 ### Step 4 — Carry forward
-Write a short contract outline and data-flow diagram for the [[fde-f3-mock-integration-project-activity-v0.1|F3 project application]]. If execution is unavailable, label the mock and all results as proposed.
+Write a short contract outline and data-flow diagram for the F3 project application. If execution is unavailable, label the mock and all results as proposed.
 
 **Self-check:** Can you distinguish asking for a response, announcing a fact and queueing work? Does the proposed pattern preserve the fictional human's decisions and the scenario boundary?
 

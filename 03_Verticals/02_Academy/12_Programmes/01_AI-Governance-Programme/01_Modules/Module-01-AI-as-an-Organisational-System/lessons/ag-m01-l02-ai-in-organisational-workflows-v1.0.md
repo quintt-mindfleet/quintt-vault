@@ -22,7 +22,6 @@ tags: [academy, ai-governance, lesson]
 
 **Working identity:** `ag-m01-l02` · **Lesson order:** 2 of 3 · **Master language:** English · **Primary capability:** GC1, introducing GC2 · **Duration:** to be measured with representative learners.
 
-> **Review and delivery note:** The numbered steps below are the proposed complete written learner lesson, not a voice-generation script. Metadata and this notice are internal authoring information, not learner-facing content. The Founder has approved this written content; implementation, timing and learner release remain subject to separate review and approval. A separate tutor script follows the lesson approval. Internal guidance is in [[ag-m01-l02-internal-guidance-v1.0]] and must not be automatically included in learner content or a voice-generation package. Step identifiers are working labels, not a tested frontend or database schema.
 
 ---
 
