@@ -2,7 +2,7 @@
 title: "FDE Technology Scenario — Support Request Companion"
 type: vertical-kb
 status: locked
-version: v0.3
+version: v0.4
 last_updated: 2026-12-10
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -155,3 +155,4 @@ This pack's common spine—record handling, bounded AI support, mock integration
 | v0.1 | 2026-11-23 | Initial Technology industry scenario and F1–F5 progressive project draft for Founder review; no live use or assessment approval. |
 | v0.2 | 2026-12-10 | Amended in place after Founder approval (plan entry 2.76, 2026-12-05). Status set to locked; internal review sentences removed from the learner body. No other learner text changed. |
 | v0.3 | 2026-12-10 | Removed the tutor-only section 7 (Candidate teaching response patterns, internal guidance) from the learner body. v0.2 stated that internal review sentences had been removed; this section remained and is now removed. Tutor guidance belongs in the tutor register. Sections 8–9 renumbered 7–8. Four learner phrases using the word internal were reworded with the same meaning (prospective sponsor within the organisation; enquiry register; support team; guidance), and one framing phrase was reworded (authoring practice to practice exercises). No other learner text changed; status remains locked. |
+| v0.4 | 2026-12-10 | Replaced the vault wiki link in the opening paragraph with the plain reference (FDE industry scenario and project blueprint v0.1), so learners do not see link markup. No other learner text changed; status remains locked. |
