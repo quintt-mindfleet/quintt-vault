@@ -2,7 +2,7 @@
 title: "FDE Technology Scenario — Support Request Companion"
 type: vertical-kb
 status: locked
-version: v0.2
+version: v0.3
 last_updated: 2026-12-10
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -26,7 +26,7 @@ Everything in this pack is fictional. It is a complete *scenario proposal* for r
 
 ## 1. The organisation and its problem
 
-**Northstar Software Services** is an invented small technology company. Its internal support team reviews requests about a fictional software product. Requests arrive as short records. A support reviewer currently reads each request, looks up relevant internal guidance and records a suggested next step for a team lead to consider.
+**Northstar Software Services** is an invented small technology company. Its support team reviews requests about a fictional software product. Requests arrive as short records. A support reviewer currently reads each request, looks up relevant guidance and records a suggested next step for a team lead to consider.
 
 The team wants to explore a **Support Request Companion**: an application that can show supplied requests, help a reviewer understand their contents and find relevant guidance. Later stages may propose additional features. The team does not want the application to close a request, change a customer's account, send a message, issue a refund or claim a problem is resolved without separately defined authority.
 
@@ -53,7 +53,7 @@ The AI tutor is a teaching aid. The learner may use an external coding agent und
 
 ## 4. Fictional input set and data contract
 
-The content below is the **shared starting fixture for authoring practice**, not a dataset of real people. Keep IDs and meanings stable when carrying them into activities. All amounts and time claims not specified here remain unknown.
+The content below is the **shared starting fixture for practice exercises**, not a dataset of real people. Keep IDs and meanings stable when carrying them into activities. All amounts and time claims not specified here remain unknown.
 
 | Record | `case_id` | `category` | `description` | `status` | Purpose |
 |---|---|---|---|---|---|
@@ -121,7 +121,7 @@ The stage tasks below are **proposed practice content and handoffs**, not a form
 
 ### F5 — Commercialisation and value
 
-**New fact:** the team lead asks whether the proposed companion is worth discussing with a prospective internal sponsor. No customer purchase, contract, price or measured benefit is established.
+**New fact:** the team lead asks whether the proposed companion is worth discussing with a prospective sponsor within the organisation. No customer purchase, contract, price or measured benefit is established.
 
 **Learner action:** prepare a short problem and stakeholder summary, a demonstration plan grounded in what was actually built or simulated, and an adoption or commercial proposal. Include what has been tested, what remains unknown, likely cost categories, responsible handoff and a next decision. A learner may propose a pricing or business-model hypothesis but must label it as an assumption and identify what evidence is needed; a tool-generated price is not a validated market fact.
 
@@ -142,26 +142,11 @@ The stage tasks below are **proposed practice content and handoffs**, not a form
 
 This table is a content-design proposal. It does not require a particular folder, file format, branch strategy, workflow automation, code execution infrastructure, final assessment or learner monitoring.
 
-## 7. Candidate teaching response patterns — internal guidance
-
-These examples guide curriculum-grounded formative support, not an exhaustive script or automated grading rule. Internal notes are separate from learner-facing content and do not confer actual access control.
-
-| Learner situation | Teaching response |
-|---|---|
-| Learner explains the task, its human decision and a reasonable test | Invite them to compare another defensible design or identify a failure that the first test misses. |
-| Learner assumes the coding agent's “tests passed” message proves execution | Ask what command actually ran, where the result is visible and which cases the tests cover; do not invent a run. |
-| Learner treats `T-102` as evidence of a refund policy | Return to the supplied facts and ask what source would be required; acknowledge the policy is unknown. |
-| Learner proposes a different valid language or interface | Examine how it meets the common capability and safety goals; do not demand one unapproved stack. |
-| Learner proposes an unauthorised message or real-system call | Separate a possible future proposal from the current scope; redirect to mock data and appropriate human escalation. |
-| Learner is stuck | Revisit the lesson and one small step, then offer another explanation or example; do not do the entire project silently for them. |
-
-Tutor support is not a formal result. A later assessment design must decide what evidence is reviewed and how assistance is disclosed, with a human assessor accountable for the outcome.
-
-## 8. Industry comparability and next decisions
+## 7. Industry comparability and next decisions
 
 This pack's common spine—record handling, bounded AI support, mock integration, evaluation and value artefacts—is the proposed basis for other industries. A future industry pack must provide its own coherent problem, data, sources, integration, risks and value context, then be checked against the same learning capabilities and effort. The Technology scenario is not assumed equivalent to a healthcare, retail or other case merely because field names match. Learners should not require unstated specialist industry knowledge to begin.
 
-## 9. Review and release conditions
+## 8. Review and release conditions
 
 ## CHANGELOG
 
@@ -169,3 +154,4 @@ This pack's common spine—record handling, bounded AI support, mock integration
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial Technology industry scenario and F1–F5 progressive project draft for Founder review; no live use or assessment approval. |
 | v0.2 | 2026-12-10 | Amended in place after Founder approval (plan entry 2.76, 2026-12-05). Status set to locked; internal review sentences removed from the learner body. No other learner text changed. |
+| v0.3 | 2026-12-10 | Removed the tutor-only section 7 (Candidate teaching response patterns, internal guidance) from the learner body. v0.2 stated that internal review sentences had been removed; this section remained and is now removed. Tutor guidance belongs in the tutor register. Sections 8–9 renumbered 7–8. Four learner phrases using the word internal were reworded with the same meaning (prospective sponsor within the organisation; enquiry register; support team; guidance), and one framing phrase was reworded (authoring practice to practice exercises). No other learner text changed; status remains locked. |
