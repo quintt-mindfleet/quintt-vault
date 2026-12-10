@@ -8,12 +8,14 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-audio-filename-dictionary-v0.3]]", "[[academy-tutor-scripts-index-v0.1]]", "[[academy-audio-source-lineage-checklist-v1.0]]"]
+related: ["[[academy-audio-filename-dictionary-v0.4]]", "[[academy-tutor-scripts-index-v0.1]]", "[[academy-audio-source-lineage-checklist-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/06_Programme-Reviews/academy-audio-ag-source-manifest-v1.0.md"
 tags: [academy, audio, source-manifest, ag, locked]
 ---
 
 # Academy — AG Audio Source Manifest
+
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
 
 > **Founder-approved selected source inventory (D-449), not a production package, recordings or an authorisation to generate or release.** The dictionary's paths are planned initial keys only. Script approval does not establish voice, rights, listening, actual audio, upload or learner release.
 
@@ -23,31 +25,31 @@ For AG, [[academy-audio-filename-dictionary-v0.3|dictionary v0.3]] names **25 so
 
 | Approved written source script | Planned initial-key folder | Segments | Branches | Split segment identifiers |
 |---|---|---:|---:|---|
-| [[ag-m01-l01-english-master-script-v0.1]] | `Audio/AG/EN/M1/` | 10 | 3 | — |
-| [[ag-m01-l02-english-master-script-v0.1]] | `Audio/AG/EN/M1/` | 10 | 3 | — |
-| [[ag-m01-l03-english-master-script-v0.1]] | `Audio/AG/EN/M1/` | 10 | 3 | — |
-| [[ag-m02-l01-english-master-script-v0.1]] | `Audio/AG/EN/M2/` | 10 | 3 | — |
-| [[ag-m02-l02-english-master-script-v0.1]] | `Audio/AG/EN/M2/` | 10 | 3 | — |
-| [[ag-m02-l03-english-master-script-v0.1]] | `Audio/AG/EN/M2/` | 10 | 3 | — |
-| [[ag-m03-l01-english-master-script-v0.1]] | `Audio/AG/EN/M3/` | 10 | 3 | — |
-| [[ag-m03-l02-english-master-script-v0.2]] | `Audio/AG/EN/M3/` | 17 | 3 | 04A, 04B, 04C, 04D, 04E, 04F, 04G, 04H |
-| [[ag-m03-l03-english-master-script-v0.1]] | `Audio/AG/EN/M3/` | 10 | 3 | — |
-| [[ag-m04-l01-english-master-script-v0.1]] | `Audio/AG/EN/M4/` | 10 | 3 | — |
-| [[ag-m04-l02-english-master-script-v0.1]] | `Audio/AG/EN/M4/` | 10 | 3 | — |
-| [[ag-m04-l03-english-master-script-v0.1]] | `Audio/AG/EN/M4/` | 10 | 3 | — |
-| [[ag-m05-l01-english-master-script-v0.1]] | `Audio/AG/EN/M5/` | 10 | 3 | — |
-| [[ag-m05-l02-english-master-script-v0.1]] | `Audio/AG/EN/M5/` | 10 | 3 | — |
-| [[ag-m05-l03-english-master-script-v0.1]] | `Audio/AG/EN/M5/` | 10 | 3 | — |
-| [[ag-m05-l04-english-master-script-v0.1]] | `Audio/AG/EN/M5/` | 10 | 3 | — |
-| [[ag-m06-l01-english-master-script-v0.1]] | `Audio/AG/EN/M6/` | 10 | 3 | — |
-| [[ag-m06-l02-english-master-script-v0.2]] | `Audio/AG/EN/M6/` | 10 | 3 | — |
-| [[ag-m06-l03-english-master-script-v0.2]] | `Audio/AG/EN/M6/` | 10 | 3 | — |
-| [[ag-m07-l01-english-master-script-v0.1]] | `Audio/AG/EN/M7/` | 10 | 3 | — |
-| [[ag-m07-l02-english-master-script-v0.1]] | `Audio/AG/EN/M7/` | 10 | 3 | — |
-| [[ag-m07-l03-english-master-script-v0.1]] | `Audio/AG/EN/M7/` | 10 | 3 | — |
-| [[ag-m08-s01-english-master-script-v0.1]] | `Audio/AG/EN/M8/` | 10 | 3 | — |
-| [[ag-m08-s02-english-master-script-v0.1]] | `Audio/AG/EN/M8/` | 10 | 3 | — |
-| [[ag-m08-s03-english-master-script-v0.1]] | `Audio/AG/EN/M8/` | 10 | 3 | — |
+| [[ag-m01-l01-english-master-script-v0.1]] | `Audio/AG/M1/L01/EN/` | 10 | 3 | — |
+| [[ag-m01-l02-english-master-script-v0.1]] | `Audio/AG/M1/L02/EN/` | 10 | 3 | — |
+| [[ag-m01-l03-english-master-script-v0.1]] | `Audio/AG/M1/L03/EN/` | 10 | 3 | — |
+| [[ag-m02-l01-english-master-script-v0.1]] | `Audio/AG/M2/L01/EN/` | 10 | 3 | — |
+| [[ag-m02-l02-english-master-script-v0.1]] | `Audio/AG/M2/L02/EN/` | 10 | 3 | — |
+| [[ag-m02-l03-english-master-script-v0.1]] | `Audio/AG/M2/L03/EN/` | 10 | 3 | — |
+| [[ag-m03-l01-english-master-script-v0.1]] | `Audio/AG/M3/L01/EN/` | 10 | 3 | — |
+| [[ag-m03-l02-english-master-script-v0.2]] | `Audio/AG/M3/L02/EN/` | 17 | 3 | 04A, 04B, 04C, 04D, 04E, 04F, 04G, 04H |
+| [[ag-m03-l03-english-master-script-v0.1]] | `Audio/AG/M3/L03/EN/` | 10 | 3 | — |
+| [[ag-m04-l01-english-master-script-v0.1]] | `Audio/AG/M4/L01/EN/` | 10 | 3 | — |
+| [[ag-m04-l02-english-master-script-v0.1]] | `Audio/AG/M4/L02/EN/` | 10 | 3 | — |
+| [[ag-m04-l03-english-master-script-v0.1]] | `Audio/AG/M4/L03/EN/` | 10 | 3 | — |
+| [[ag-m05-l01-english-master-script-v0.1]] | `Audio/AG/M5/L01/EN/` | 10 | 3 | — |
+| [[ag-m05-l02-english-master-script-v0.1]] | `Audio/AG/M5/L02/EN/` | 10 | 3 | — |
+| [[ag-m05-l03-english-master-script-v0.1]] | `Audio/AG/M5/L03/EN/` | 10 | 3 | — |
+| [[ag-m05-l04-english-master-script-v0.1]] | `Audio/AG/M5/L04/EN/` | 10 | 3 | — |
+| [[ag-m06-l01-english-master-script-v0.1]] | `Audio/AG/M6/L01/EN/` | 10 | 3 | — |
+| [[ag-m06-l02-english-master-script-v0.2]] | `Audio/AG/M6/L02/EN/` | 10 | 3 | — |
+| [[ag-m06-l03-english-master-script-v0.2]] | `Audio/AG/M6/L03/EN/` | 10 | 3 | — |
+| [[ag-m07-l01-english-master-script-v0.1]] | `Audio/AG/M7/L01/EN/` | 10 | 3 | — |
+| [[ag-m07-l02-english-master-script-v0.1]] | `Audio/AG/M7/L02/EN/` | 10 | 3 | — |
+| [[ag-m07-l03-english-master-script-v0.1]] | `Audio/AG/M7/L03/EN/` | 10 | 3 | — |
+| [[ag-m08-s01-english-master-script-v0.1]] | `Audio/AG/M8/S01/EN/` | 10 | 3 | — |
+| [[ag-m08-s02-english-master-script-v0.1]] | `Audio/AG/M8/S02/EN/` | 10 | 3 | — |
+| [[ag-m08-s03-english-master-script-v0.1]] | `Audio/AG/M8/S03/EN/` | 10 | 3 | — |
 
 ## How to use this inventory
 
@@ -61,3 +63,4 @@ Check [[academy-audio-source-lineage-checklist-v1.0|lineage and production gates
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted per-script structural inventory and explicit limits; no audio work. |
 | v1.0 | 2026-11-23 | Founder approved selected structural inventory scope (D-449); production, listening and release remain separate. |
+| v1.0.1 | 2026-12-09 | Re-pointed planned-key folder notation to dictionary v0.4 language-last structure (`Audio/FDE/M1/U01/L01/EN/`, `Audio/AG/M1/L01/EN/`, `Audio/FQP/AG/M1/L01/EN/` and `Audio/FQP/FDE/M1/L01/EN/`, `Audio/Common/EN/`). Counts and structural findings unchanged; no audio created, no generation authorised. |

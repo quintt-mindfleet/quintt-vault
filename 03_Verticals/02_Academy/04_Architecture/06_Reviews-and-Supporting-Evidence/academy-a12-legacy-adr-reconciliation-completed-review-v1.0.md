@@ -15,6 +15,8 @@ tags: [academy, a12, adr, assessment, voice, contracts, reconciliation, locked]
 
 # Academy — A12 Legacy ADR Reconciliation Completed Review
 
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
+
 > **Founder-approved selected source-and-clause review (D-434); source amendments remain separate.** This advances [[academy-a12-assessment-voice-and-contract-adr-review-v0.1|the preliminary P005–P010 review]] following the Founder's instruction to complete the review. Approval covers this review at its stated scope, not the earlier preliminary draft or source amendments. Findings are authoring analysis, not a source amendment, verified legal/provider claim, infrastructure decision or an operational test.
 
 ## 1. Conclusion in plain English

@@ -21,6 +21,8 @@ tags: [academy, lesson-delivery, tutor, content-governance, voiceover]
 
 # Academy Lesson and Tutor Delivery Decision
 
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
+
 ## 1. Founder-approved direction and scope
 
 The Founder approved the following delivery direction. It clarifies [[academy-lesson-experience-and-content-blueprint-v1.1]], [[academy-programme-and-content-architecture-v1.3]] and [[academy-tutor-architecture-v1.2]]; it does not silently rewrite those locked documents or settle their explicitly open technical, assessment or legacy-reconciliation decisions. This decision is documentation, not proof of implementation or permission to develop, migrate databases, publish lessons or generate audio.

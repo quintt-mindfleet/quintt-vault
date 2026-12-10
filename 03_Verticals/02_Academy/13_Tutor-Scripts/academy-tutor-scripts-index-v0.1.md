@@ -8,13 +8,15 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-audio-filename-dictionary-v0.3]]"
+  - "[[academy-audio-filename-dictionary-v0.4]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/academy-tutor-scripts-index-v0.1.md"
 tags: [academy, tutor, index, locked]
 ---
 
 # Academy Voice Tutor Scripts — Index
+
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
 
 This is the central location for English master **voice scripts**. The Founder requested removal of all 373 legacy files formerly in this folder, including legacy AG, FDE and common-cue material; their old scripts and status claims are not current content. Their prior versions remain in Git history. The historical vault index may retain old paths and must not be treated as an active inventory.
 

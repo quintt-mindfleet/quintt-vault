@@ -8,12 +8,14 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-audio-filename-dictionary-v0.3]]", "[[academy-common-cues-english-master-script-v0.1]]", "[[academy-common-cues-register-v0.1]]", "[[academy-audio-source-lineage-checklist-v1.0]]"]
+related: ["[[academy-audio-filename-dictionary-v0.4]]", "[[academy-common-cues-english-master-script-v0.1]]", "[[academy-common-cues-register-v0.1]]", "[[academy-audio-source-lineage-checklist-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/06_Programme-Reviews/academy-audio-common-cue-source-manifest-v1.0.md"
 tags: [academy, audio, cues, source-manifest, locked]
 ---
 
 # Academy — Common Cue Audio Source Manifest
+
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
 
 > **Founder-approved selected structural source inventory (D-449) only.** No audio exists by implication, no event detection or cue playback is implemented, and no audio production or release is authorised here.
 

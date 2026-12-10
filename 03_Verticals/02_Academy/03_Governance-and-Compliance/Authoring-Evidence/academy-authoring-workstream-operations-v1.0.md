@@ -15,6 +15,8 @@ tags: [academy, pmo, authoring, workstream, locked]
 
 # Academy — Authoring Workstream: Audio, Continuity and Later Readiness
 
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
+
 > **Founder-approved unscheduled authoring stories (D-456), not a development sprint, assignment, staffing commitment or permission for external access.** These stories extend the selected [[academy-fresh-authoring-batch-backlog-v1.0|approved planning backlog]] (AB-04/06; AC-09/10) with concrete outputs and boundaries. Founder remains accountable; specific authors, reviewers and operational owners are not appointed here.
 
 ## Stories and acceptance evidence

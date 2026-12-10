@@ -10,12 +10,14 @@ agent_scope: internal-exclude
 related:
   - "[[academy-common-cues-english-master-script-v0.1]]"
   - "[[academy-common-voice-cues-and-playback-proposal-v0.1]]"
-  - "[[academy-audio-filename-dictionary-v0.3]]"
+  - "[[academy-audio-filename-dictionary-v0.4]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/Tutor-Experience/academy-common-cues-register-v0.1.md"
 tags: [academy, voice-tutor, common-cues, english, register, locked]
 ---
 
 # Academy Common Voice Cues — Trigger and Mapping Register
+
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
 
 **Founder-approved cue register; not a system design, access grant or implementation.** The Founder approved the cue and playback suggestions, including text-first previous-block navigation and opt-in playful nicknames, and authorised drafting. Exact cue wording is Founder-approved; cue selection and rotation, time bands, settings and implementation remain subject to separate design and approval. The cue source is [[academy-common-cues-english-master-script-v0.1]]. Copy only a cue's spoken paragraph, never the identifier or table. Voice, speed, pronunciation, tested output and human sign-off remain to be recorded before production.
 

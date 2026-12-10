@@ -1,10 +1,24 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# Quintuple Academy — Master Audio Folder Setup Script
-# Rebranded: Quintuple Academy (formerly MindFleet Academy Platform)
-# Creates complete canonical local directory tree for AG (T1, T2), FDE (F1-F5), and Common
-# Default Root Target Directory: /Users/ag/AG Folder/Quintuple/quintuple_academy_tts
+# DEPRECATED — superseded 2026-12-09, do not run for Academy audio production.
+#
+# This script creates the pre-v0.4 structure (`ag/t1/s01/en`, `fde/f3/u3-1-3/en`):
+# lowercase, stage-based, with no M/U/L levels. It does NOT match the approved
+# dictionary v0.4 grammar (Audio/<TRACK>/M1[/U01]/L01/<LANG>/).
+#
+# Use instead:
+#   03_Verticals/02_Academy/13_Tutor-Scripts/Audio-Planning/create-audio-folders-v0.4.sh
+#
+# Origin: Quintuple Academy (formerly MindFleet Academy Platform).
+# Retained unaltered below as a historical record of the earlier TTS batch
+# trial. Its old default root was /Users/ag/AG Folder/Quintuple/quintuple_academy_tts.
+#
 # ==============================================================================
+# ---- ORIGINAL HEADER ----
+# Quintuple Academy — Master Audio Folder Setup Script
+# Creates complete canonical local directory tree for AG (T1, T2), FDE (F1-F5), and Common
+# ==============================================================================
+
 set -euo pipefail
 
 TARGET_DIR="${1:-/Users/ag/AG Folder/Quintuple/quintuple_academy_tts}"

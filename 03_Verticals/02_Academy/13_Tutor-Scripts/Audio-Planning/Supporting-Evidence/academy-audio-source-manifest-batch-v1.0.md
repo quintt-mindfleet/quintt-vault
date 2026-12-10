@@ -8,14 +8,14 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-audio-filename-dictionary-v0.3]]", "[[academy-tutor-scripts-index-v0.1]]", "[[academy-audio-source-lineage-checklist-v1.0]]", "[[academy-fresh-authoring-batch-backlog-v1.0]]"]
+related: ["[[academy-audio-filename-dictionary-v0.4]]", "[[academy-tutor-scripts-index-v0.1]]", "[[academy-audio-source-lineage-checklist-v1.0]]", "[[academy-fresh-authoring-batch-backlog-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/00_PMO-and-Control/06_Programme-Reviews/academy-audio-source-manifest-batch-v1.0.md"
 tags: [academy, audio, source-manifest, batch-review, locked]
 ---
 
 # Academy — Audio Source Manifest Batch
 
-> **Founder-approved selected source-inventory review (D-449), not audio production or release.** These five manifests make the approved [[academy-audio-filename-dictionary-v0.3|dictionary v0.3]] easier to check by programme and cue; the dictionary and source registers remain authoritative. No provider, audio file, bucket or learner environment was accessed.
+> **Founder-approved selected source-inventory review (D-449), not audio production or release.** These five manifests make the approved [[academy-audio-filename-dictionary-v0.4|dictionary v0.4]] easier to check by programme and cue; the dictionary and source registers remain authoritative. No provider, audio file, bucket or learner environment was accessed.
 
 | Manifest | Script sources | Planned keys | What was structurally checked |
 |---|---:|---:|---|
@@ -38,3 +38,4 @@ Founder approved the selected manifests together as a traceability aid at stated
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed five source manifests and documented the limited structural method and unperformed checks. |
 | v1.0 | 2026-11-23 | Founder approved selected structural inventory scope (D-449); production, listening and release remain separate. |
+| v1.0.1 | 2026-12-09 | Re-pointed to dictionary v0.4 (language-last keys) and its updated manifests; no audio created, none authorised. |

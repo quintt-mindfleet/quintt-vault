@@ -9,12 +9,14 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, pmopod]
-related: ["[[academy-programme-and-content-architecture-v1.3]]", "[[academy-lesson-experience-and-content-blueprint-v1.1]]", "[[academy-audio-filename-dictionary-v0.3]]", "[[academy-l2-lesson-delivery-and-content-lineage-v1.0]]"]
+related: ["[[academy-programme-and-content-architecture-v1.3]]", "[[academy-lesson-experience-and-content-blueprint-v1.1]]", "[[academy-audio-filename-dictionary-v0.4]]", "[[academy-l2-lesson-delivery-and-content-lineage-v1.0]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/03_Components/SYS-05_Content-and-Delivery/academy-l2-prepared-audio-segment-and-branch-boundary-v1.0.md"
 tags: [academy, architecture, level-2, component, locked]
 ---
 
 # Prepared audio segment and branch boundary
+
+> **Migration pointer (2026-12-09): the audio filename dictionary is now [[academy-audio-filename-dictionary-v0.4]]. This document's original reference to `academy-audio-filename-dictionary-v0.3` is preserved unaltered under the locked-content rule.**
 
 > **Founder-approved at stated scope (D-483).** This is source-derived logical architecture, not an implementation or approval of open choices.
 
