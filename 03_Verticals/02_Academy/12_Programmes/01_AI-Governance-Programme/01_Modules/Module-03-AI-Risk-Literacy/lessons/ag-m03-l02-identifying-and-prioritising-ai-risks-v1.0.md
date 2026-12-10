@@ -166,7 +166,7 @@ These concern dependencies, events or actors outside the organisation that may a
 4. Assess severity, likelihood and uncertainty in context. For example, outdated data may be a minor inconvenience in one situation and contribute to serious harm in another.
 5. Identify who can investigate or decide. A named category or legacy persona label does not itself establish who is authorised in a particular organisation.
 
-Some concerns can be examined through more than one category: malicious instructions might raise human, external and technology questions. The legacy source presents a single-cell mapping; the redesigned method for handling overlap, full severity ranges and ownership requires Founder review rather than an unannounced change to a locked framework.
+Some concerns can be examined through more than one category: malicious instructions might raise human, external and technology questions.
 
 The original five severity labels are **S1 Nuisance, S2 Limited, S3 Significant, S4 Severe and S5 Catastrophic**. These describe the original table's structure. They are not an automatic score for a learner's scenario or an approved universal escalation threshold. A response must explain the actual impact, affected people, likelihood and evidence—not simply quote the row or column.
 

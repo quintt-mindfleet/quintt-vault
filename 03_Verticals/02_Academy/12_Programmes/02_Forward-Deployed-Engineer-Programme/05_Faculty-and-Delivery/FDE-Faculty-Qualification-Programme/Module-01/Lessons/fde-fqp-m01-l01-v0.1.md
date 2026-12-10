@@ -31,7 +31,7 @@ FDE prepares beginners to understand and build a bounded application with coding
 
 Work from the relevant approved lesson and practice, not your preferred professional stack. Experienced candidates do not need to complete FDE as learners before entry, but must study enough of the actual F1–F5 materials during FQP to locate their learning aims, evidence and limits. If you discover a technical error, document and escalate it; do not silently alter the fixed learning path or teach a conflicting requirement as if approved.
 
-A realistic project can use a local fixture, a deterministic AI mock and a read-only mock service. This can teach data flow and decisions without proving that an enterprise integration, real model or authentication works. One actual application run/test is a selected certificate evidence requirement, not a claim that every component ran. The precise assessment standard is still a draft awaiting Founder review.
+A realistic project can use a local fixture, a deterministic AI mock and a read-only mock service. This can teach data flow and decisions without proving that an enterprise integration, real model or authentication works. One actual application run/test is a selected certificate evidence requirement, not a claim that every component ran.
 
 ## Step 03 — Worked example
 

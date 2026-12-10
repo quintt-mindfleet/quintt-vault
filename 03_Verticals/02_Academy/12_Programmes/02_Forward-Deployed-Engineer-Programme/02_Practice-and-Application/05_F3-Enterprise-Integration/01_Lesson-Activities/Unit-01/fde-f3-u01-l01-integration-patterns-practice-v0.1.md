@@ -18,7 +18,7 @@ tags: [academy, fde, f3, lesson-practice, locked]
 
 # Choose an Integration Pattern
 
-Content approval does not authorise learner release or operational use. Formative companion to [[fde-m03-u01-l01-integration-patterns-v0.1]] after F3 teaching and tutor explanations. Carry forward the same fictional scenario and project from F1–F2. F1 and F2 practice are approved as authored; F3 practice is now approved as authored. Reuse notes and checks for the F3 project application, not a separate project. This is not formal assessment, a score or a release gate; workload remains unvalidated.
+Formative companion to Integration Patterns after F3 teaching and tutor explanations. Carry forward the same fictional scenario and project from F1–F2. F1 and F2 practice are approved as authored; F3 practice is now approved as authored. Reuse notes and checks for the F3 project application, not a separate project. This is not formal assessment, a score or a release gate; workload remains unvalidated.
 
 **Safe working rule:** Use only supplied fictional data. No actual personal, patient, customer or employer data, credentials, live services, cloud resources, deployment or external calls. Coding-agent, repository and execution access require separate approval and safeguards. If unavailable, write a labelled design and predictions; do not claim unrun work as observed. Inspect agent suggestions and do not run unexplained commands.
 

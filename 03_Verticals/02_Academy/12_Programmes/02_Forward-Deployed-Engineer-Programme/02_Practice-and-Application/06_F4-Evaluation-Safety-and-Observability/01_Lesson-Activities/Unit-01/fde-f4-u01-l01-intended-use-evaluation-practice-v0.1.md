@@ -18,7 +18,7 @@ tags: [academy, fde, f4, lesson-practice, locked]
 
 # Design an Evaluation for the Intended Use
 
-Content approval does not authorise learner release or operational use. Formative companion to [[fde-m04-u01-l01-evaluation-starts-with-intended-use-v0.1]] after F4 teaching and tutor explanations. Continue the same fictional scenario and project from F1–F3; F1–F4 practice is approved as authored. Reuse notes and checks in the F4 project application, not a separate project. This is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated.
+Formative companion to Evaluation Starts with Intended Use after F4 teaching and tutor explanations. Continue the same fictional scenario and project from F1–F3; F1–F4 practice is approved as authored. Reuse notes and checks in the F4 project application, not a separate project. This is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated.
 
 **Safe working rule:** Use only supplied fictional data and separately labelled test variations. No real personal, patient, customer or employer data, credentials, live services, external calls, deployment or infrastructure changes. Coding-agent, repository and execution access require separate approval and safeguards. If unavailable, write a labelled plan and predictions; do not claim unrun work as observed. Inspect generated changes and never run unexplained commands.
 

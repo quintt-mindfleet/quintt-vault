@@ -18,7 +18,7 @@ tags: [academy, fde, f1, lesson-practice, locked]
 
 # Python: Make a Record Checkable
 
-Content approval is not learner release or operational approval. Formative companion to [[fde-m01-u01-l01-python-as-an-integration-language-v0.1]]; study the F1 lessons and tutor explanations before practice. Use your chosen fictional pack from [[fde-industry-scenario-review-index-v0.1]]. This activity is not formal assessment, a score, a gate or learner-release approval. Reuse the same notes and fictional project for the approved F1 application rather than creating a second project. Duration and beginner workload are unvalidated.
+Formative companion to Python as an Integration Language; study the F1 lessons and tutor explanations before practice. Use your chosen fictional pack from FDE Industry Scenarios — Combined Review Index. This activity is not formal assessment, a score, a gate or learner-release approval. Reuse the same notes and fictional project for the approved F1 application rather than creating a second project. Duration and beginner workload are unvalidated.
 
 **Safe working rule:** Use only supplied fictional material. No real personal or employer data, credentials, live services or external calls. Code execution, coding-agent use, repository creation and sharing depend on separately approved access and safeguards. Without access, produce a labelled design and predictions; do not represent unrun work as observed. Do not execute an unexplained agent command.
 
