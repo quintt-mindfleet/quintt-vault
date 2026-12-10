@@ -27,4 +27,11 @@ _CENSUS/
 
 # Local legal-hold folder — law-firm reference only, never vault content
 _Legal-Hold/
+
+# Installed agent-skill working copies (third-party references, not vault content;
+# adoption record lives in 02_Functions/03_Engineering-and-Technology/11_Website-Program/04_Design/)
+.agents/
+.claude/
+agent/
+skills-lock.json
 __pycache__/
