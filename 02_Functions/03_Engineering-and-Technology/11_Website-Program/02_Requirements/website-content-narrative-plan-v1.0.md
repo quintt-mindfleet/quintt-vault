@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.1
+version: v1.2
 last_updated: 2026-12-10
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -144,6 +144,13 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 4. **Status refresh:** all live numbers refresh together when W-1 answers arrive (single refresh pass, not per-page edits).
 5. **Screenshots:** real captures from the live build only; if a screen is not live, the section ships without a screenshot rather than with a mockup.
 6. **Copy pass:** every draft in this plan runs avoid-ai-writing (structure mode first, rewrite second) then impeccable `critique` before Founder review — per the skills adoption doc.
+7. **GEO definition block (dual-reader, adopted 2026-12-10):** every visionary headline sits above a dense, factual, machine-parsable definition block — who Quintt is for, the architectural problem MindFleet solves, and explicit boundaries — so AI summarizers and skimming humans receive the same truth. Pairs with the maintained `llms.txt`; this is answer-first (HV-1) made LLM-explicit.
+8. **Anti-persona block (adopted 2026-12-10):** home `#limits` carries a "when not to use this" disqualifier (draft: no-code chatbot wrappers / consumer prompt toys are out of scope; outputs that must survive regulatory audit or institutional sign-off are in scope) — **Founder-vetoable draft copy**; disqualifies bad-fit buyers without superlatives or claims.
+9. **Artifact exposure (adopted 2026-12-10):** academy/programme work orders show real artifacts — syllabus excerpts, rubric lines, governance/config snippets — instead of descriptions of them; real assets only, no mockups (extends rule 5).
+10. **W-11 framing — pricing drivers (adopted 2026-12-10):** the pricing answer explains what drives cost (deployment footprint, forward-deployed engineering sprint scope, Academy cohort size) so buyers self-qualify before contact; canonical numbers remain register row C15 / Founder ruling.
+11. **Enforced-today vs roadmap (adopted 2026-12-10):** W-1/W-3 security and compliance answers separate what is enforced in code today from what sits on the compliance roadmap — the C20 register discipline, generalised.
+
+**Rejected for the record (2026-12-10 research synthesis):** fabricated cost-of-inaction metrics (every sample number in the research is unregistered — never publish); interactive audit-trace sandbox (P1 per the kaniyan inventory decision); framework-driven spine rewrite (the ratified strategy v0.6 spine — tension → thesis → mechanism → evidence → boundary — stands; Minto/SCQA/Raskin/Dunford/Challenger converge on its existing shape).
 
 ## 7. Open items carried
 
@@ -161,3 +168,4 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 |---|---|---|
 | v1.0 | 2026-12-10 | Initial issue. Page narratives for the four core pages (home, about, academy, academy/programme) with governing-thought drafts, section tables, claims/sources/status per section; secondary-page carry-forward table; cross-page content rules; open items W-1, W-2, W-4, W-11, K-1/K-2. Records Founder decisions: immersive/funnel build direction, AWS deployment, Academy-live launch gate, shared asset pipeline, skills + palette approvals (2026-12-10). |
 | v1.1 | 2026-12-10 | Open items K-1/K-2 resolved: palette = Trial 4 (deep plum `#3D1219` / rice white `#F7E9D7` / matcha green `#95CA41`) per strategy D-W16 — asset re-renders key off plum tokens; persona wardrobe identity-locked. No narrative section text changes; W-1, W-2, W-4, W-11 remain open. |
+| v1.2 | 2026-12-10 | Founder go on research-synthesis adoption: cross-page rules 7–11 added (GEO definition blocks, anti-persona draft for `#limits`, artifact exposure for academy/programme, W-11 pricing-drivers framing, enforced-today vs roadmap structure for W-1/W-3). Rejections recorded: fabricated COI metrics, interactive sandbox (P1), spine rewrite. No page section text changes; W-1, W-2, W-4, W-11 remain open. |
