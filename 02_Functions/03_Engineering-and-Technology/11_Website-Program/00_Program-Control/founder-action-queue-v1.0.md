@@ -30,7 +30,7 @@ Last updated: 7 November 2026.
 |---|---|
 | **D-INFRA-01** | New site deploys to **AWS `ap-south-1` (Mumbai)**. Fly.io `sin` retired at cutover. Nitro stays `node-server`, running as a container, so `src/server.ts` middleware and the 301 table survive untouched. Compute recommendation and cost in `BUILD-FE-033` §14.7 |
 | **D-DATA-10** | Website DB is **`zhjwxamqeypgtvbvwcpd`** (`Quintt-website`, `ap-south-1`). Verified empty — no `public` schema at all |
-| **C20** (India residency) | Moved from *contradicted* to **CONDITIONAL** — publishable the moment the site actually serves from AWS. Not before |
+| **C20** (India residency) | **RESOLVED 2026-12-11** — Founder confirmed the live site serves from AWS `ap-south-1`; residency claims publishable. Header check folded into the S5 cutover checklist |
 
 ---
 
