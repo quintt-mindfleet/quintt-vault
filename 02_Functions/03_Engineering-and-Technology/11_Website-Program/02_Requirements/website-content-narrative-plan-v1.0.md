@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.3
+version: v1.4
 last_updated: 2026-12-10
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -39,7 +39,7 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 
 | # | Section | Headline (status) | Content | Claims / sources | Status |
 |---|---|---|---|---|---|
-| 1 | Hero + evidence rail | H1 = Answer line (**APPROVED 2026-12-11, W-2** — text in strategy §3); dek = live dek (approved); status line = live (pending C5 refresh) | Vision line above H1 (foundation v1.0, not a mission claim). Dek: live "Quintuple Technology builds AI infrastructure and learning systems that institutions can govern and defend, backed by our flagship academy." Evidence rail: 180+ hours, 25 guided sessions, 5 modules, ₹10,000 (register-verified). CTAs: Enrol → /academy/programme; See the proof → /proof | Roof: vision v1.0; C10, C15; live copy | Draft (H1 pending) |
+| 1 | Hero + evidence rail | H1 = Answer line (**APPROVED 2026-12-11, W-2** — text in strategy §3); dek = live dek (approved); status line = live (pending C5 refresh) | Vision line above H1 (foundation v1.0, not a mission claim). Dek: live verbatim "Every answer cited, every access controlled, every decision reconstructable by someone who was not in the room when it was made." (verified against the live site 2026-12-11; the previously quoted "Quintuple Technology builds…" line is meta-description text, not the hero dek). Evidence rail: 180+ hours, 25 guided sessions, 5 modules, ₹10,000 (register-verified). CTAs: Enrol → /academy/programme; See the proof → /proof | Roof: vision v1.0; C10, C15; live copy | H1 approved (W-2); dek corrected v1.4 |
 | 2 | Why now | "One model will not do everything." (draft) | The pattern from the live story (an institution bought software nobody would own; demos convinced, decisions didn't — D-W11); trust asked as a promise; DPDP Act obligations landing 13 May 2027 (statute — register row required); why governance now, not later | D-W11 narrative; DPDP date (NEW register row needed); H-1 role postings **not** used here (moved to /programme per prior decision) | Draft |
 | 3 | Method | "Governance built outside the model." (draft) | Inside/outside argument (governance inside a model is a suggestion; outside, where data lives, it is an obligation — W-2 rung 1/2); identity-with-roles one-liner at method level (D-W12 — no superlative, no IaaGS as architecture claim); the refusal (C2) deferred to /proof | W-2 ladder rungs 1–2; D-W12; C2 (not here) | Draft |
 | 4 | Products as proof | "Where it runs today." (draft — live headline counts three without Academy) | Four cards, Academy as flagship band (live platform, C5): Academy long-form card; then three equal cards with status chips (Distribution "production-ready, no tenant", Campus "pilot with faculty", Studio "engaging with prospective teams"). Each card: what it does → status chip → one CTA | C5 (refresh pending W-1), C7, C8, C9, campus/studio rows | Draft; C5 refresh pending |
@@ -170,3 +170,4 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 | v1.1 | 2026-12-10 | Open items K-1/K-2 resolved: palette = Trial 4 (deep plum `#3D1219` / rice white `#F7E9D7` / matcha green `#95CA41`) per strategy D-W16 — asset re-renders key off plum tokens; persona wardrobe identity-locked. No narrative section text changes; W-1, W-2, W-4, W-11 remain open. |
 | v1.2 | 2026-12-10 | Founder go on research-synthesis adoption: cross-page rules 7–11 added (GEO definition blocks, anti-persona draft for `#limits`, artifact exposure for academy/programme, W-11 pricing-drivers framing, enforced-today vs roadmap structure for W-1/W-3). Rejections recorded: fabricated COI metrics, interactive sandbox (P1), spine rewrite. No page section text changes; W-1, W-2, W-4, W-11 remain open. |
 | v1.3 | 2026-12-11 | **W-2 RESOLVED:** home H1 = Answer v2 approved (approved text lives in strategy §3). Hero row, open-on-home, and §7 updated. Remaining open: W-1, W-4, W-11, DPDP register row, draft headlines (sections 2 and 4), C5 refresh. |
+| v1.4 | 2026-12-11 | Hero dek corrected: the live hero dek is "Every answer cited, every access controlled, every decision reconstructable…" (verified against the live site); the previously recorded "Quintuple Technology builds…" quote is meta-description text, not the hero dek. Hero status column updated (H1 approved). Feeds the WO#13 dek fix. |
