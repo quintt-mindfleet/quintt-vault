@@ -79,6 +79,8 @@ Rules carried from v1.1 §2: the nav presents one thing to buy (Academy), one to
 
 `#why-now` · `#method` · `#products` · `#limits` · `#action` — one per spine section (narratives §1). Deep links from footer/Proof/About use these; IDs are contract, not implementation detail (rename = redirect work).
 
+**Entry links (added 2026-12-11):** `/kaniyan` is reachable via one text-link from home `#limits` (link text = "Kaniyan's scope and limits →", WO draft, Founder-vetoable at PR review); nav and footer unchanged. Kaniyan stays in the S5 27-URL crawl list (row 20 confirmed 2026-12-11).
+
 ## 5. Page-level deltas against v1.1 (the conflicts, named)
 
 | v1.1 says | Now governs | Source |

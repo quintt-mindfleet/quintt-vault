@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.3
+version: v1.5
 last_updated: 2026-12-10
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -39,7 +39,7 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 
 | # | Section | Headline (status) | Content | Claims / sources | Status |
 |---|---|---|---|---|---|
-| 1 | Hero + evidence rail | H1 = Answer line (**APPROVED 2026-12-11, W-2** — text in strategy §3); dek = live dek (approved); status line = live (pending C5 refresh) | Vision line above H1 (foundation v1.0, not a mission claim). Dek: live "Quintuple Technology builds AI infrastructure and learning systems that institutions can govern and defend, backed by our flagship academy." Evidence rail: 180+ hours, 25 guided sessions, 5 modules, ₹10,000 (register-verified). CTAs: Enrol → /academy/programme; See the proof → /proof | Roof: vision v1.0; C10, C15; live copy | Draft (H1 pending) |
+| 1 | Hero + evidence rail | H1 = Answer line (**APPROVED 2026-12-11, W-2** — text in strategy §3); dek = live dek (approved); status line = live (pending C5 refresh) | Vision line above H1 (foundation v1.0, not a mission claim). Dek: live verbatim "Every answer cited, every access controlled, every decision reconstructable by someone who was not in the room when it was made." (verified against the live site 2026-12-11; the previously quoted "Quintuple Technology builds…" line is meta-description text, not the hero dek). Evidence rail: 180+ hours, 25 guided sessions, 5 modules, ₹10,000 (register-verified). CTAs: Enrol → /academy/programme; See the proof → /proof | Roof: vision v1.0; C10, C15; live copy | H1 approved (W-2); dek corrected v1.4 |
 | 2 | Why now | "One model will not do everything." (draft) | The pattern from the live story (an institution bought software nobody would own; demos convinced, decisions didn't — D-W11); trust asked as a promise; DPDP Act obligations landing 13 May 2027 (statute — register row required); why governance now, not later | D-W11 narrative; DPDP date (NEW register row needed); H-1 role postings **not** used here (moved to /programme per prior decision) | Draft |
 | 3 | Method | "Governance built outside the model." (draft) | Inside/outside argument (governance inside a model is a suggestion; outside, where data lives, it is an obligation — W-2 rung 1/2); identity-with-roles one-liner at method level (D-W12 — no superlative, no IaaGS as architecture claim); the refusal (C2) deferred to /proof | W-2 ladder rungs 1–2; D-W12; C2 (not here) | Draft |
 | 4 | Products as proof | "Where it runs today." (draft — live headline counts three without Academy) | Four cards, Academy as flagship band (live platform, C5): Academy long-form card; then three equal cards with status chips (Distribution "production-ready, no tenant", Campus "pilot with faculty", Studio "engaging with prospective teams"). Each card: what it does → status chip → one CTA | C5 (refresh pending W-1), C7, C8, C9, campus/studio rows | Draft; C5 refresh pending |
@@ -126,13 +126,31 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 | /distribution | story of the distribution build (live structure) + "Production-ready, no tenant" chip + one action | C7, C8, C9 | Restyle only; status chip mandatory |
 | /studio | "Building for teams with real AI problems." (live) + engaging status | live (studio) | Restyle only |
 | /proof (RESTORED) | "What we can show — and what we can't." (draft). Contents: (a) the C2 refusal story as the flagship honest artifact, (b) distribution deployment coverage evidence, (c) academy live evidence (C5), (d) explicit "not yet proven" list | C2, C9, C5 | Closes W-3; flagship of S4 honesty |
-| /security | keep live structure; QUINT named here per quint-surface decision; zero-trust positioning | C20 (conditional — register), C21 | Refresh against live truth; C20 not used as headline until condition met |
+| /security | keep live structure; QUINT named here per quint-surface decision; zero-trust positioning | C20 (**CONFIRMED 2026-12-11** — AWS ap-south-1; register row), C21 | Refresh against live truth; C20 publishable (header check at S5) |
 | /careers | keep live; refresh team-growth claim against W-1 facts | C6, C26 | Restyle + refresh |
 | /contact | keep live paths | — | Restyle only |
-| /kaniyan | static scope page (live content carried); interactive demo = P1 (later) | — | Decision: static first |
+| /kaniyan | **Static scope page — copy approved 2026-12-11 (Founder "all approved"); full approved text in §5a below.** Assistant + answer register remain P1 (ratification #6). Entry link = home `#limits` text-link | D-BOT-01/02/03; R-P1-01; abstention KPI; published pages | IA row 20 confirmed; interactive demo P1 |
 | Legal ×6 | carry content forward; refresh DPDP/privacy facts | statute rows | S5 legal pack |
 | /platform/mindfleet, /platform/architecture | RETIRE → 301 → /about#architecture | — | Per S5 redirects |
 | /status | defer decision (S5) | — | Open |
+
+---
+
+### 5a. Kaniyan — approved copy (2026-12-11, Founder approval)
+
+**Page:** `/kaniyan` · eyebrow `SCOPE AND LIMITS` · H1 (approved): *What Kaniyan answers — and what it does not.*
+
+**Intro:** Kaniyan is Quintuple's site assistant: advisory in tone, computational in discipline. This page is the contract it operates under. The assistant ships after this site's launch — these rules bind it from its first answer.
+
+1. **What it answers** — Questions about Quintuple's published work: this site, its pages, and the claims they carry. Its corpus is exactly two things: published pages, and an answer register signed by Quintuple's founder. Outside that corpus it abstains — abstention is the rule, and the measure.
+2. **What it refuses** — It stays advisory: it does not decide for your institution. It does not answer where it cannot cite. It does not guess.
+3. **How it cites** — Every answer names its source: a published page or a registered answer. An answer without a source does not ship.
+4. **How to reach a human** — Anything Kaniyan cannot settle goes to people: Contact, and the grievance redressal page.
+5. **Retention** — Queries are handled under the Privacy Notice. The assistant is held to the same rules as the rest of this site.
+
+**Entry link (approved):** one text-link from home `#limits` → `/kaniyan`; nav and footer unchanged. Link text = WO draft (Founder-vetoable at PR review): "Kaniyan's scope and limits →".
+
+**Not page copy (author notes):** the page-structure note and sources line from the chat draft are documentation, not rendered text.
 
 ---
 
@@ -170,3 +188,5 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 | v1.1 | 2026-12-10 | Open items K-1/K-2 resolved: palette = Trial 4 (deep plum `#3D1219` / rice white `#F7E9D7` / matcha green `#95CA41`) per strategy D-W16 — asset re-renders key off plum tokens; persona wardrobe identity-locked. No narrative section text changes; W-1, W-2, W-4, W-11 remain open. |
 | v1.2 | 2026-12-10 | Founder go on research-synthesis adoption: cross-page rules 7–11 added (GEO definition blocks, anti-persona draft for `#limits`, artifact exposure for academy/programme, W-11 pricing-drivers framing, enforced-today vs roadmap structure for W-1/W-3). Rejections recorded: fabricated COI metrics, interactive sandbox (P1), spine rewrite. No page section text changes; W-1, W-2, W-4, W-11 remain open. |
 | v1.3 | 2026-12-11 | **W-2 RESOLVED:** home H1 = Answer v2 approved (approved text lives in strategy §3). Hero row, open-on-home, and §7 updated. Remaining open: W-1, W-4, W-11, DPDP register row, draft headlines (sections 2 and 4), C5 refresh. |
+| v1.4 | 2026-12-11 | Hero dek corrected: the live hero dek is "Every answer cited, every access controlled, every decision reconstructable…" (verified against the live site); the previously recorded "Quintuple Technology builds…" quote is meta-description text, not the hero dek. Hero status column updated (H1 approved). Feeds the WO#13 dek fix. |
+| v1.5 | 2026-12-11 | **Kaniyan decisions approved (Founder "all approved"):** static scope page this release (IA row 20 confirmed), five-part copy approved verbatim (recorded §5a), entry link = home `#limits` text-link; assistant + answer register remain P1 (ratification #6). Also: §5 security row updated — C20 CONFIRMED (2026-12-11) replaces conditional status. |
