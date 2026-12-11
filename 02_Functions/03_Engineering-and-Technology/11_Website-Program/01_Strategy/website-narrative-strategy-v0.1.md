@@ -2,7 +2,7 @@
 title: "Website Narrative Strategy"
 type: framework
 status: draft
-version: v0.7
+version: v0.8
 last_updated: 2026-12-10
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -69,7 +69,7 @@ Two tiers, because the site must open with the aspiration and answer with the me
 
 > To redefine how humans and intelligent systems collaborate, creating a world where autonomy serves purpose and innovation remains accountable.
 
-**Answer — the site's governing thought (draft v2 from the D-W11 angle, Founder approval required — W-2):**
+**Answer — the site's governing thought (draft v2 from the D-W11 angle; APPROVED 2026-12-11 by the Founder — W-2 resolved, this is the home H1):**
 
 > Quintuple is not an AI model company. One model will not do everything, and governance inside a model is only a suggestion — built outside it, where the data lives, it becomes an obligation no query can route around. That external system is what Quintuple builds.
 
@@ -205,7 +205,7 @@ Binding copy rules carried forward: [[website-copy-standard-hv1-conformance-v1.0
 | ID | Item | Owner |
 |---|---|---|
 | W-1 | Changed status facts list | Founder — blocks content plan and register refresh |
-| W-2 | Governing thought wording approval (§3 Answer) | Founder |
+| W-2 | Governing thought wording approval (§3 Answer) — **RESOLVED 2026-12-11: Answer v2 approved as the home H1** | — |
 | W-3 | Evidence destination shape: restore `/proof` or fold into About — decided in the IA doc | Strategy layer |
 | W-4 | Primary sources for H-2 / H-3 before any publication | Programme |
 | W-5 | Inciting-incident paragraph for the About story (carried from old N-2) | Founder |
@@ -227,3 +227,4 @@ Binding copy rules carried forward: [[website-copy-standard-hv1-conformance-v1.0
 | v0.5 | 2026-12-10 | Records D-W16 (K-1 resolved: palette Trial 4 plum/rice/matcha governs website + shared asset tokens + logo per-band; persona wardrobe identity-locked; K-2 moot) and D-W17 (two-account handoff: relay mode, work orders in 05_Build, live-repo rework constraint). Companion deliverables issued same day: IA restructure and navigation spec v1.0 (deliverable ②) and Work Order #0 (read-only repo audit for Arena 2). |
 | v0.6 | 2026-12-10 | Amends D-W17 per Founder instruction: Arena 2 prompt packs (work orders) are delivered in chat for copy-paste and are never committed to the vault — the vault records decisions and deliverables only. Removes `05_Build/work-order-00-repo-audit.md` from the vault; its content is reissued in chat. |
 | v0.7 | 2026-12-10 | Records D-W18 (stack ratified in place: TanStack Start + Motion — the audit showed the repo is Vite/TanStack, not Next.js; ratified by the Founder proceeding with WO#1). Work Order #1 (design-system foundations) verified and accepted with one accepted deviation — the lockfile acceptance line is corrected for all future work orders: lockfile changes must mirror the intended package.json changes only, nothing else. |
+| v0.8 | 2026-12-11 | **W-2 RESOLVED:** the Answer v2 line is approved by the Founder as the home H1 — "Quintuple is not an AI model company. One model will not do everything, and governance inside a model is only a suggestion — built outside it, where the data lives, it becomes an obligation no query can route around. That external system is what Quintuple builds." §3 marker updated; open-items row closed; unlocks the home rebuild work order. |
