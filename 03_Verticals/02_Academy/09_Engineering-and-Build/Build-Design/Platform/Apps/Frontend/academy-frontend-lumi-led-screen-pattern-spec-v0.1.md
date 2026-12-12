@@ -45,38 +45,87 @@ Lumi note that explains the screen and offers the next step.
 The persona-led requirement, as stated by the Founder: **every Academy screen is led by Lumi; Lumi
 walks the user through it.** The note is information from Lumi. **It is not a tab.**
 
-## 2. Anatomy of a Lumi-led screen
+## 2. Two densities, one grammar
 
-Top to bottom, one repeating skeleton:
+**Superseding note, 2026-12-12.** An earlier version of this specification applied one layout to
+every screen. That was wrong. The approved S04 study
+(`academy-lumi-explore-programmes-further-study.png`) leads with a **full Lumi figure**, while the
+approved S05 studies lead with a **small note card**. Reading both, the difference is deliberate and
+follows the screen's job:
 
-1. **Top bar** — the approved glass band. Brand mark on a white plate at the left and the log-out
-   icon at the right. No other controls. *[observed]*
-2. **Breadcrumb** — "Personas > Lumi > [screen]". One line, small, muted. *[observed in the studies]*
-3. **Page title** — the screen name only ("Programmes", "My learning"). Not a sentence.
+| Density | Used when | Lumi's presence | Screens |
+|---|---|---|---|
+| **Discovery** | The learner is choosing what to do next | **Full figure**, left of the content, with a name tag and her words beside her | S04, and any future discovery screen |
+| **Working** | The learner is reading their own data, a list or a record | **Note card**, right of the content, 40 px headshot | S05, S06 onward |
+
+The Founder confirmed on 2026-12-12 that **the approved S04 study wins** as the target for S04. This
+specification therefore defines both densities and no longer narrows S04 to the note card.
+
+Three Founder decisions of 2026-12-12 govern the deviations from the study:
+
+1. **No plinth.** The approved study shows Lumi on a stepped plinth. The "no plinth; containers
+   transparent; UI overlaps the artwork" rule supersedes that point, so the figure sits on the
+   approved backdrop without a hard-edged disc or stage under her.
+2. **One primary action per view.** The study fills "View programme" on every card. That is
+   superseded: the in-progress or recommended programme carries the vermilion primary, and every
+   other card carries the secondary treatment.
+3. **No chat input in S04 (still open for confirmation).** The study shows an "Ask Lumi about
+   programme navigation" input bar. Ask Lumi (S07) has no endpoint, so an input that cannot answer
+   is a false affordance. Until S07 exists, Lumi's words appear as static text beside her figure,
+   not as a field. **Recorded as an open item, not a decision.**
+
+## 3. Anatomy — discovery density (S04)
+
+Top to bottom:
+
+1. **Top bar** — the approved glass band; brand mark on a white plate at the left, log-out icon at
+   the right. *[observed]*
+2. **Back link** — "← Personas", small and muted. *[observed]*
+3. **Page title** — the screen name, on the same baseline area as in the study. *[observed]*
+4. **Stage** — a two-column field: the Lumi figure occupies the left third, standing on the
+   backdrop; the cards occupy the right two-thirds, **overlapping the artwork and each other in
+   height** rather than aligning to a grid. *[observed]*
+5. **Lumi's words** — a name tag "Lumi · AI" and a short line beneath it, anchored beside her
+   figure at roughly her waist height. *[observed]*
+6. **Cards** — the glass surface, free-standing, at staggered vertical offsets. *[observed]*
+
+The discovery layout is deliberately **asymmetric**. Do not tidy it into an even grid; the
+asymmetry is what makes the screen feel composed rather than filled.
+
+## 4. Anatomy — working density (S05 and later)
+
+1–3 as above (top bar, breadcrumb, title), then:
+
 4. **Lead line** — one short sentence saying what the screen is for.
-5. **Tab row** — the six workspace items (Programmes, My learning, Lessons, Ask Lumi, Practice,
-   Results), current item marked by an underline, not a filled pill. *[observed]*
-6. **Two-column body** — content column plus the Lumi note column.
-7. **Footer note** — the illustrative-data or provenance line where the screen is on fixtures.
+5. **Tab row** — the six workspace items, current item underlined, not a filled pill. *[observed]*
+6. **Two-column body** — content column, and the Lumi note on the **right**.
+7. **Footer note** — the illustrative-data or provenance line on fixture screens.
 
-## 3. Layout and geometry
+## 5. Layout and geometry
 
-| Property | Value | Basis |
+| Property | Discovery (S04) | Working (S05+) |
 |---|---|---|
-| Page container | `max-width: 1120px`, `margin-inline: auto`, `padding-inline: 24px` | *[constructed]* from the studies' margin-to-content ratio |
-| Body grid, ≥ 900 px | `grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start` | *[observed]* content column ≈ 2/3, note ≈ 1/3 |
-| Note column position | **Right of the content, on every learner screen including S04 and S05** | *[observed]* in `academy-s05-programme-learning-path-visual-study.png`; **confirmed by the Founder on 2026-12-12** |
-| Note column, ≥ 900 px | `position: sticky; top: 96px` so it stays with a long list | *[constructed]* |
-| Body grid, < 900 px | single column, **note first, then content** | *[constructed]* the Founder's "personas stack" rule |
-| Card padding | 20 px | *[observed]* |
-| Card radius | 24 px | *[observed]* matches the glass surface |
-| Card gap | 16 px | *[observed]* |
-| Content column must not exceed | 1120 px total page width | fixes the "text fills the page" defect |
+| Page container | `max-width: 1200px`, `margin-inline: auto`, `padding-inline: 32px` | `max-width: 1120px`, `padding-inline: 24px` |
+| Body | `grid-template-columns: 0.9fr 1.35fr`; figure left, cards right | `grid-template-columns: minmax(0, 1fr) 300px` |
+| Card alignment | **staggered** — `align-self: start` with `margin-top` offsets of 0 / 48 px / 96 px | aligned to the grid |
+| Card radius / padding / gap | 24 px / 20–24 px / 16 px | 24 px / 20 px / 16 px |
+| Under 900 px | figure above, cards stacked below | note first, then content |
 
-**Hard rule.** The content column never stretches to the viewport. At 1440 px wide the page keeps
-roughly 160 px of clear margin on each side. A card grid that touches both edges is a defect.
+**Hard rule either way.** The content never runs to the viewport edge. A card grid touching both
+edges is the defect that made the current screen look unfinished.
 
-## 4. The Lumi note
+### 5.1 The Lumi figure (discovery density)
+
+- Use `lumi-presenting.png` or `lumi-natural.png` from
+  `public/academy/personas/` — **lowercase filenames**. D-37 maps Presenting to "introductions and
+  guidance panels", which is what a discovery screen is.
+- Scale so the figure occupies roughly **55–70% of the viewport height** and stands clear of the
+  cards. Do not crop the head.
+- **No plinth, no disc, no stage.** A soft shadow is acceptable; a hard-edged ellipse is not.
+- Name tag: "Lumi · AI" in a small glass pill. Her words: one or two short lines, ink on a glass
+  surface, never white.
+
+## 6. The Lumi note (working density)
 
 Structure, in order:
 
@@ -96,7 +145,7 @@ Avatar rule: a circular crop, 40 px, `border-radius: 50%`, `object-fit: cover`, 
 `persona-crops/academy-persona-lumi-crop-v0.1.png` is a full-length figure and must not be used as
 the avatar.** Use `Lumi-Headshot.png` directly; crop with CSS `object-position: 50% 12%` if needed.
 
-## 5. Type scale
+## 7. Type scale
 
 The current screen's defect is scale, not font. Target values:
 
@@ -115,7 +164,7 @@ Headings use Bricolage Grotesque; interface, reading and numbers use Atkinson Hy
 **Hard rule.** The page title never exceeds 36 px on a 1440 px viewport. A title larger than the
 40 px it wraps at is the banner defect returning.
 
-## 6. Action hierarchy — one primary per view
+## 8. Action hierarchy — one primary per view
 
 This is the second defect on the current screen: four identical filled vermilion buttons.
 
@@ -131,7 +180,7 @@ secondary.
 
 Vermilion and matcha never signal error or success (register item D6).
 
-## 7. Glass and contrast
+## 9. Glass and contrast
 
 Apply the approved glass recipe to every card, the note panel, the tab strip and the top bar band:
 `background: rgba(250,242,232,0.55); backdrop-filter: blur(18px) saturate(140%);
@@ -145,7 +194,7 @@ against a 4.5:1 requirement, so glass text passes AA.
 - Placeholder text in the search field is ink at no less than 70% opacity, never the browser default.
 - If a backdrop darker than the approved artwork is introduced, re-measure before shipping.
 
-## 8. Focus and keyboard — fix for the outline defect
+## 10. Focus and keyboard — fix for the outline defect
 
 The visible ring around the "Programmes" title in the current build is a **programmatically focused
 heading**. The heading should receive focus on route change so screen readers announce the new
@@ -173,7 +222,7 @@ textarea:focus-visible,
 This is safe: `tabindex="-1"` is not reachable by Tab, so removing its ring does not weaken keyboard
 access. It must not be written as a global `:focus { outline: none }`.
 
-## 9. States
+## 11. States
 
 Every list screen defines all six, and none may be implied rather than built:
 
@@ -186,20 +235,22 @@ Every list screen defines all six, and none may be implied rather than built:
 | Partial | Show what exists with a count; do not invent the missing rows |
 | Fixture | The provenance line from §2 is visible whenever the data is synthetic |
 
-## 10. Copy (approved 2026-12-12)
+## 12. Copy (approved 2026-12-12)
 
 **Approved by the Founder on 2026-12-12, as written below, for S04 and S05.** Plain and calm — no hype, no
 exclamation, no promises the product does not keep.
 
-**S04 — Programmes**
+**S04 — Programme discovery** *(discovery density: Lumi's words appear beside her figure, not in a note card)*
 
-- Title: `Programmes`
+- Title: `Programmes` — **accepted copy.** *Conflict: the approved S04 study titles the screen
+  "Explore programmes", and the build plan calls S04 "Programme discovery and details". The accepted
+  copy wins until the Founder says otherwise; recorded as open item Q8 rather than changed silently.*
 - Lead: `Choose a programme to start learning with Lumi.` *(already accepted)*
-- Note heading: `A note from Lumi`
-- Note body: `This is where you choose what to learn with me. Two programmes are free previews, so
+- Lumi's name tag: `Lumi · AI`
+- Lumi's words: `This is where you choose what to learn with me. Two programmes are free previews, so
   you can look around before you commit. The other two need a place held for you.`
-- Primary action: on the in-progress programme, `Continue`; otherwise `Start a free preview`.
-- Secondary action: `View programme`.
+- Primary action: on the in-progress or recommended programme, `Continue`. **Exactly one per view.**
+- Secondary action: `View programme` on every other card.
 
 **S05 — My learning**
 
@@ -214,7 +265,7 @@ exclamation, no promises the product does not keep.
 The S05 strings "Pick up where you left off." and "You have no programmes in progress yet." were pending
 approval; they are now approved in the fuller sentences above.
 
-## 11. Verification the rebuild must return
+## 13. Verification the rebuild must return
 
 Design approval needs the rendered result, not a passing test. The build must return:
 
@@ -228,13 +279,15 @@ Design approval needs the rendered result, not a passing test. The build must re
    check invalid.
 7. Confirmation that no white text sits on glass.
 
-## 12. What this specification does not decide
+## 14. What this specification does not decide
 
 | # | Open item | Owner |
 |---|---|---|
-| ~~Q2~~ | **Closed:** `Lumi-Headshot.png`, per D-37 | — |
-| ~~Q4~~ | **Closed 2026-12-12:** the copy in §10 is approved as written | — |
-| ~~Q6~~ | **Closed 2026-12-12:** the right-hand card with actions, on both S04 and S05 | — |
+| ~~Q2~~ | **Closed:** `lumi-headshot.png` (lowercase — the file on disk is lowercase, and macOS hides the difference), per D-37 | — |
+| ~~Q4~~ | **Closed 2026-12-12:** the copy in §12 is approved as written | — |
+| ~~Q6~~ | **Revised 2026-12-12:** S04 follows its approved study (full figure, discovery density); S05 and later use the right-hand note card (working density). The Founder confirmed the approved S04 study wins | — |
+| Q7 | S04 chat input: the approved study shows "Ask Lumi about programme navigation" as a live field. Ask Lumi has no endpoint until S07 | **Closed 2026-12-12:** static words beside the figure, no input field, until S07 exists |
+| Q8 | S04 title: accepted copy says `Programmes`; the approved study and the build plan say `Explore programmes` | Open — Founder to confirm which title ships |
 | — | The balanced-glass values themselves remain unconfirmed register items D5/D6/D8/D9 until confirmed | Founder |
 
 ## Sources
@@ -246,5 +299,6 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.3 | 2026-12-12 | **Restructured into two densities.** The approved S04 study leads with a full Lumi figure; S05 leads with a note card. The Founder confirmed the S04 study wins, no plinth, and one primary per view. Adds Q7 for the study's chat input. Supersedes the single-layout assumption of v0.1–v0.2. | Founder, chat 2026-12-12. |
 | v0.2 | 2026-12-12 | Founder answers recorded: Q6 the right-hand note card on both S04 and S05; Q4 the copy in §10 approved as written; Q2 closed by D-37. | Founder, chat 2026-12-12. |
 | v0.1 | 2026-12-12 | Created the pattern specification so the S04/S05 rebuild has a written basis after the loss of the design brief (D-40). Values marked observed are from approved artwork; constructed values are Arena 1's and reversible. No design decision approved. | Arena 1 prepared. Founder review required; copy in §10 unapproved. |
