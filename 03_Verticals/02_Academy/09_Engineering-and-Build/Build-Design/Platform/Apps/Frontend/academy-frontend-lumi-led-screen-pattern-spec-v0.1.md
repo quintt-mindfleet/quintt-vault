@@ -264,6 +264,27 @@ exclamation, no promises the product does not keep.
 The S05 strings "Pick up where you left off." and "You have no programmes in progress yet." were pending
 approval; they are now approved in the fuller sentences above.
 
+### 12.1 A copy defect found by inspection, 2026-12-12
+
+The S05 screen renders a summary line "1 of 4 lessons completed" **above** cards that each say
+"1 of 3 lessons completed". Both are arithmetically correct — the first is the sum across all
+in-progress programmes, the second is that programme — but placed together they read as a
+contradiction, and a learner will assume one of them is wrong.
+
+**Rule.** When more than one programme is in progress, the summary must say what it is summing:
+
+```
+Across your programmes · 1 of 4 lessons completed
+```
+
+**And when only one programme is in progress, the summary is dropped entirely**, because it then
+duplicates the only card beneath it. This is a copy rule, not a data change: no fixture value and no
+calculation changes, only the label.
+
+| # | Open item | Owner |
+|---|---|---|
+| Q9 | Approve the "Across your programmes · …" wording, or drop the summary line altogether | Founder |
+
 ## 13. Verification the rebuild must return
 
 Design approval needs the rendered result, not a passing test. The build must return:
@@ -298,6 +319,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.5 | 2026-12-12 | Added 12.1: the S05 summary line aggregates across programmes while each card shows its own count, so the two read as a contradiction; recorded the "Across your programmes" wording and the drop-on-single-programme rule. Plinth confirmed deferred and out of scope (D-43). | Founder ruled the plinth out of scope, chat 2026-12-12. Q9 copy open. |
 | v0.4 | 2026-12-12 | Q8 closed: S04 title is `Explore programmes` (the study wins), tab row keeps `Programmes`. Next scope fixed at S04 and S05 only, then Founder review before S06. | Founder, chat 2026-12-12. |
 | v0.3 | 2026-12-12 | **Restructured into two densities.** The approved S04 study leads with a full Lumi figure; S05 leads with a note card. The Founder confirmed the S04 study wins, no plinth, and one primary per view. Adds Q7 for the study's chat input. Supersedes the single-layout assumption of v0.1–v0.2. | Founder, chat 2026-12-12. |
 | v0.2 | 2026-12-12 | Founder answers recorded: Q6 the right-hand note card on both S04 and S05; Q4 the copy in §10 approved as written; Q2 closed by D-37. | Founder, chat 2026-12-12. |

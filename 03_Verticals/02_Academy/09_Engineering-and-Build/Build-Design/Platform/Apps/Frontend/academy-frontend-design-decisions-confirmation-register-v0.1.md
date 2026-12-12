@@ -54,7 +54,7 @@ No item in §2–§4 is confirmed. Three of the six blocking questions in §6 ar
 | D7 | Text on vermilion | Black text only (`5.37:1` by calculation). White on vermilion fails AA normal text (`3.91:1` by calculation) | Unconfirmed | |
 | D8 | Motion | 2D only; about 0.9 s; the scene reverses on return | Unconfirmed | |
 | D9 | Reduced motion | A 150 ms fade | Unconfirmed | |
-| D10 | Backgrounds | No plinth; containers transparent; UI overlaps the artwork; one image per room; learning screens use `common-backdrop.png`; Orbi support screens use `orbi-workspace.png` | Unconfirmed | |
+| D10 | Backgrounds | No plinth; containers transparent; UI overlaps the artwork; one image per room; learning screens use `common-backdrop.png`; Orbi support screens use `orbi-workspace.png` | **Plinth: confirmed and closed 2026-12-12 — deferred and ruled out of scope.** The rest: Unconfirmed | |
 
 ## 3. Shell and navigation
 
