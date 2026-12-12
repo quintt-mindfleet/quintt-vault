@@ -55,7 +55,7 @@ follows the screen's job:
 
 | Density | Used when | Lumi's presence | Screens |
 |---|---|---|---|
-| **Discovery** | The learner is choosing what to do next | **Full figure**, left of the content, with a name tag and her words beside her | S04, and any future discovery screen |
+| **Discovery** | The learner is choosing what to do next | **Full figure on the right**, content on the left, so the presenting gesture sweeps toward the content. Name tag and words beside her | S04, and any future discovery screen |
 | **Working** | The learner is reading their own data, a list or a record | **Note card**, right of the content, 40 px headshot | S05, S06 onward |
 
 The Founder confirmed on 2026-12-12 that **the approved S04 study wins** as the target for S04. This
@@ -76,21 +76,47 @@ Three Founder decisions of 2026-12-12 govern the deviations from the study:
 
 ## 3. Anatomy — discovery density (S04)
 
+**Revised 2026-12-12: the figure moves to the right.** The approved study places Lumi on the left,
+but with her hands in her pockets. The build uses the **presenting** pose, whose extended arm sweeps
+to the viewer's left. Placed on the left, that gesture points off-screen, away from everything. Placed
+on the right, it sweeps into the content. The pose decides the composition, not the study's example
+placement — and D-37 maps Presenting to "introductions and guidance panels", which is what this
+screen is.
+
 Top to bottom:
 
 1. **Top bar** — the approved glass band; brand mark on a white plate at the left, log-out icon at
-   the right. *[observed]*
+   the right. **The page content must clear it.** *[observed]*
 2. **Back link** — "← Personas", small and muted. *[observed]*
-3. **Page title** — the screen name, on the same baseline area as in the study. *[observed]*
-4. **Stage** — a two-column field: the Lumi figure occupies the left third, standing on the
-   backdrop; the cards occupy the right two-thirds, **overlapping the artwork and each other in
-   height** rather than aligning to a grid. *[observed]*
-5. **Lumi's words** — a name tag "Lumi · AI" and a short line beneath it, anchored beside her
-   figure at roughly her waist height. *[observed]*
-6. **Cards** — the glass surface, free-standing, at staggered vertical offsets. *[observed]*
+3. **Page title** — the screen name. **Must sit inside the padded container, never at the viewport
+   edge.** *[observed]*
+4. **Stage** — a two-column field: **content on the left, the Lumi figure on the right**, standing on
+   the backdrop. *[revised]*
+5. **Lumi's words** — a name tag "Lumi · AI" and her note beneath it, anchored to the bottom of the
+   figure column so they never collide with the cards. *[revised]*
+6. **Cards** — the glass surface on the left, at staggered vertical offsets. *[observed]*
 
-The discovery layout is deliberately **asymmetric**. Do not tidy it into an even grid; the
-asymmetry is what makes the screen feel composed rather than filled.
+The discovery layout is deliberately **asymmetric**. Do not tidy it into an even grid; the asymmetry
+is what makes the screen feel composed rather than filled.
+
+### 3.1 Defects the first build produced, 2026-12-12
+
+Recorded because they are the difference between "the spec was not followed" and "the spec was wrong".
+The spec was not followed:
+
+| # | Defect, seen on screen | Cause | Fix |
+|---|---|---|---|
+| F1 | Title clipped at the viewport's left edge; first characters cut | No padded container around the title | Title and back link live inside the page container with its padding |
+| F2 | Cards run edge-to-edge across the viewport | `max-width` never applied to the body | Container `max-width` with `margin-inline: auto` |
+| F3 | Stray `•` bullets beside each card | `<ul>/<li>` used without a list-style reset | `list-style: none; margin: 0; padding: 0` on the card list |
+| F4 | Figure and cards stack vertically; a tall empty band above the cards | The two-column grid was not applied, so the figure took a full row | Apply the stage grid |
+| F5 | Title and content sit under the glass top bar | No top offset for the fixed bar | Page container gets `padding-top` equal to the bar's height |
+| F6 | "Lumi" rendered as a large centred label with a full-width sentence | The note was styled as a page heading, not a pill plus body | Pill is inline, small; note text is body size in a bounded box |
+| F7 | Figure overlapped the breadcrumb and tab row | Figure placed in normal flow above the stage | Figure is a child of the stage grid, bottom-anchored |
+| F8 | Huge empty upper area on first paint | Consequence of F4 and F6 together | Resolved by F4 and F6 |
+
+**Method rule.** A layout defect must be checked against the *rendered page*, not the component tree.
+Seven of these eight are invisible in a DOM inspection and obvious in a screenshot.
 
 ## 4. Anatomy — working density (S05 and later)
 
@@ -105,11 +131,12 @@ asymmetry is what makes the screen feel composed rather than filled.
 
 | Property | Discovery (S04) | Working (S05+) |
 |---|---|---|
-| Page container | `max-width: 1200px`, `margin-inline: auto`, `padding-inline: 32px` | `max-width: 1120px`, `padding-inline: 24px` |
-| Body | `grid-template-columns: 0.9fr 1.35fr`; figure left, cards right | `grid-template-columns: minmax(0, 1fr) 300px` |
+| Page container | `max-width: 1200px`, `margin-inline: auto`, `padding-inline: 32px`, **`padding-top` ≥ top-bar height** | `max-width: 1120px`, `padding-inline: 24px`, same top offset |
+| Body | `grid-template-columns: 1.35fr 0.9fr`; **cards left, figure right** | `grid-template-columns: minmax(0, 1fr) 300px` |
 | Card alignment | **staggered** — `align-self: start` with `margin-top` offsets of 0 / 48 px / 96 px | aligned to the grid |
+| Card list reset | `list-style: none; margin: 0; padding: 0` | same |
 | Card radius / padding / gap | 24 px / 20–24 px / 16 px | 24 px / 20 px / 16 px |
-| Under 900 px | figure above, cards stacked below | note first, then content |
+| Under 900 px | figure above at reduced height with her words beneath, then cards stacked | note first, then content |
 
 **Hard rule either way.** The content never runs to the viewport edge. A card grid touching both
 edges is the defect that made the current screen look unfinished.
@@ -179,6 +206,33 @@ programmes, the primary action is the one programme the learner should continue;
 secondary.
 
 Vermilion and matcha never signal error or success (register item D6).
+
+### 8.1 Accessible names — the rule the failing tests were protecting
+
+The first rebuild replaced links named `View Example programme A` with buttons named `View
+programme` on every card. A screen-reader user then hears "View programme, View programme, View
+programme" with no way to tell which programme each one opens. **This is an accessibility regression,
+not a markup change**, and it is what the old tests were in fact protecting.
+
+**Rule.** Visible label and accessible name are separate concerns.
+
+- The **visible** label is the short, calm string: `View programme`, `Continue`.
+- The **accessible name** must identify its target: use `aria-label="View programme: Example
+  programme A"`, or `aria-describedby` pointing at the card title.
+
+```tsx
+<button
+  type="button"
+  className="lumi-card-action"
+  onClick={() => onNavigate("programmes", programme.id)}
+  aria-label={`View programme: ${programme.title}`}
+>
+  View programme
+</button>
+```
+
+**Verification.** A test must be able to find each card's action by its programme-specific name.
+"All buttons say View programme" is a defect, not a design.
 
 ## 9. Glass and contrast
 
@@ -285,6 +339,33 @@ calculation changes, only the label.
 |---|---|---|
 | Q9 | Approve the "Across your programmes · …" wording, or drop the summary line altogether | Founder |
 
+### 12.2 Which test expectations may change, and which may not
+
+The first rebuild stopped correctly when old tests failed. Resolving them needs a rule, or "update the
+test" becomes the habit that hides defects.
+
+**May change — the test asserted the superseded design:**
+
+| Test expectation | Old | New | Why |
+|---|---|---|---|
+| S04 title | `Programmes` | `Explore programmes` | Q8, Founder decision |
+| S05 lead | `Pick up where you left off.` | `Everything you have started, and everything you can still open.` | Q4, copy approved |
+| S05 summary | `1 of 4 lessons completed` | `Across your programmes · 1 of 4 lessons completed` | §12.1 |
+| Action element | link named `View Example programme A` | button named `View programme: Example programme A` | role changed, **name preserved** |
+
+**May not change — the test asserts a property that must survive any redesign:**
+
+| Property | Must still hold |
+|---|---|
+| Programme-specific accessible names | Every card action names its programme |
+| Progress semantics | `role="progressbar"` with `aria-valuemin/max/now` and a programme-specific `aria-label` |
+| Breadcrumb | Reachable by its label and naming Personas › Lumi › screen |
+| One primary action per view | Exactly one |
+| No white text on glass | None |
+
+**Rule.** If a test fails, decide which table it belongs in *before* touching it. If it is in the second
+table, the code is wrong, not the test.
+
 ## 13. Verification the rebuild must return
 
 Design approval needs the rendered result, not a passing test. The build must return:
@@ -319,6 +400,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.6 | 2026-12-12 | **Figure moved to the right.** The presenting pose's arm sweeps to the viewer's left, so figure-right makes the gesture point into the content; the study's figure-left assumed hands-in-pockets. Adds 3.1 (eight layout defects the first build produced, all invisible to DOM inspection) and 8.1 (accessible names must stay programme-specific; the first rebuild regressed them). | Founder, chat 2026-12-12. |
 | v0.5 | 2026-12-12 | Added 12.1: the S05 summary line aggregates across programmes while each card shows its own count, so the two read as a contradiction; recorded the "Across your programmes" wording and the drop-on-single-programme rule. Plinth confirmed deferred and out of scope (D-43). | Founder ruled the plinth out of scope, chat 2026-12-12. Q9 copy open. |
 | v0.4 | 2026-12-12 | Q8 closed: S04 title is `Explore programmes` (the study wins), tab row keeps `Programmes`. Next scope fixed at S04 and S05 only, then Founder review before S06. | Founder, chat 2026-12-12. |
 | v0.3 | 2026-12-12 | **Restructured into two densities.** The approved S04 study leads with a full Lumi figure; S05 leads with a note card. The Founder confirmed the S04 study wins, no plinth, and one primary per view. Adds Q7 for the study's chat input. Supersedes the single-layout assumption of v0.1–v0.2. | Founder, chat 2026-12-12. |
