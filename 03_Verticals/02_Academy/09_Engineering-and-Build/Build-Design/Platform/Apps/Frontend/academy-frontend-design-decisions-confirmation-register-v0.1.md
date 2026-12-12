@@ -127,7 +127,7 @@ they evidence layout intent, not functionality.
 
 | # | Question | State |
 |---|---|---|
-| Q6 | Lumi note placement pattern per screen type | **Decided by the Founder on 2026-12-12: the right-hand card with actions, used on both S04 and S05** | Closed 2026-12-12 |
+| Q6 | Lumi note placement pattern per screen type | **Revised 2026-12-12:** S04 follows its approved study (full Lumi figure, discovery density); S05 and later use the right-hand note card (working density). Founder: "the approved S04 study wins" | Closed 2026-12-12 |
 
 ## 6.2 — Glass contrast: a measured worst case
 

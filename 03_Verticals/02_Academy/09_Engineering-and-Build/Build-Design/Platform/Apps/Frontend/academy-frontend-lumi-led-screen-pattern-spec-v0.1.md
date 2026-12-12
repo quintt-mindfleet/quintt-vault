@@ -242,9 +242,8 @@ exclamation, no promises the product does not keep.
 
 **S04 — Programme discovery** *(discovery density: Lumi's words appear beside her figure, not in a note card)*
 
-- Title: `Programmes` — **accepted copy.** *Conflict: the approved S04 study titles the screen
-  "Explore programmes", and the build plan calls S04 "Programme discovery and details". The accepted
-  copy wins until the Founder says otherwise; recorded as open item Q8 rather than changed silently.*
+- Title: `Explore programmes`; **tab row label stays `Programmes`** — **Founder decision 2026-12-12.** The approved S04 study and the build
+  plan both use "Explore programmes", so the study wins over the earlier "Programmes" copy.
 - Lead: `Choose a programme to start learning with Lumi.` *(already accepted)*
 - Lumi's name tag: `Lumi · AI`
 - Lumi's words: `This is where you choose what to learn with me. Two programmes are free previews, so
@@ -287,7 +286,7 @@ Design approval needs the rendered result, not a passing test. The build must re
 | ~~Q4~~ | **Closed 2026-12-12:** the copy in §12 is approved as written | — |
 | ~~Q6~~ | **Revised 2026-12-12:** S04 follows its approved study (full figure, discovery density); S05 and later use the right-hand note card (working density). The Founder confirmed the approved S04 study wins | — |
 | Q7 | S04 chat input: the approved study shows "Ask Lumi about programme navigation" as a live field. Ask Lumi has no endpoint until S07 | **Closed 2026-12-12:** static words beside the figure, no input field, until S07 exists |
-| Q8 | S04 title: accepted copy says `Programmes`; the approved study and the build plan say `Explore programmes` | Open — Founder to confirm which title ships |
+| ~~Q8~~ | **Closed 2026-12-12:** the title is `Explore programmes`, following the approved study; the tab row keeps the shorter label `Programmes` | — |
 | — | The balanced-glass values themselves remain unconfirmed register items D5/D6/D8/D9 until confirmed | Founder |
 
 ## Sources
@@ -299,6 +298,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.4 | 2026-12-12 | Q8 closed: S04 title is `Explore programmes` (the study wins), tab row keeps `Programmes`. Next scope fixed at S04 and S05 only, then Founder review before S06. | Founder, chat 2026-12-12. |
 | v0.3 | 2026-12-12 | **Restructured into two densities.** The approved S04 study leads with a full Lumi figure; S05 leads with a note card. The Founder confirmed the S04 study wins, no plinth, and one primary per view. Adds Q7 for the study's chat input. Supersedes the single-layout assumption of v0.1–v0.2. | Founder, chat 2026-12-12. |
 | v0.2 | 2026-12-12 | Founder answers recorded: Q6 the right-hand note card on both S04 and S05; Q4 the copy in §10 approved as written; Q2 closed by D-37. | Founder, chat 2026-12-12. |
 | v0.1 | 2026-12-12 | Created the pattern specification so the S04/S05 rebuild has a written basis after the loss of the design brief (D-40). Values marked observed are from approved artwork; constructed values are Arena 1's and reversible. No design decision approved. | Arena 1 prepared. Founder review required; copy in §10 unapproved. |
