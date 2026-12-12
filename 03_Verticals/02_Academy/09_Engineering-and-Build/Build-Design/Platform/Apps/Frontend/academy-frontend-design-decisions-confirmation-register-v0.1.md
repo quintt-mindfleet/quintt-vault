@@ -109,6 +109,62 @@ The persona-led rebuild of S04 and S05 cannot start until these are answered.
 | Q4 | Copy per screen | Drafted and approved per screen | Open |
 | Q5 | Career-pathways tab at S05 | Decide at S05 build time | Open |
 
+### 6.1 — What the approved studies already settle
+
+On 2026-12-12 Arena 1 read the approved S05 studies that are already in the vault, in
+`02_Product-and-Experience/02_Academy-Experience/Approved/`. They bear directly on four of the five
+questions, so those are recorded here as **observed in an approved visual**, not as new decisions.
+The studies were approved at *static-visual* scope (see [[START-HERE|the Frontend START-HERE]]), so
+they evidence layout intent, not functionality.
+
+| # | Question | What the approved studies show | Effect |
+|---|---|---|---|
+| Q1 | Panel side | **The Lumi note sits on the right, beside the content column** — see `academy-s05-programme-learning-path-visual-study.png`, where a "Note from Lumi" card sits to the right of the module list, with "Start lesson" and "Back to my programmes" in the same card | The "left or right" question is answered by the approved study: **right**. Left is not consistent with the approved visual |
+| — | Note placement pattern | The studies use **two** variants: a full-width card inside the grid (`academy-s05-my-learning-dashboard-visual-study.png`, "A note from Lumi" with headshot and an "Ask Lumi" affordance), and a right-hand side card with actions (`…programme-learning-path…`), and a floating affordance pill ("Ask Lumi about navigation") in `…my-programmes…` | The rebuild must choose **one** of the three per screen type. This is a genuine open decision, recorded as Q6 |
+| Q2 | Headshot source | The dashboard study shows a small circular headshot in the note card. The only Lumi crop in the vault, `Concepts/persona-crops/academy-persona-lumi-crop-v0.1.png`, is a **full-length figure, not a headshot**, so it cannot serve as the note avatar | Q2 remains open; the crop in the vault is not a usable answer |
+| Q5 | Career-pathways tab | The studies show a **four-tab row: Overview, My programmes, Progress, Career pathways** — the career-pathways tab is present in the approved layout on three of the studies | Recommend keeping it; still needs the Founder's confirmation because its content is out of first-release scope |
+| Q4 | Copy per screen | The studies carry placeholder copy, and the copy in `…programme-learning-path…` is **garbled** ("Node from Lumi", "Boyout The mdel", "Stan lesson"). The S04 copy is separately accepted | Copy cannot be lifted from the studies. It must be written and approved screen by screen |
+
+| # | Question | State |
+|---|---|---|
+| Q6 | Lumi note placement pattern per screen type | Open — three variants observed (in-grid card, right side card with actions, floating pill) |
+
+## 6.2 — Glass contrast: a measured worst case
+
+The contrast measurement carried as an open defect from earlier sessions (the samples equalled the
+glass tint, so nothing was actually measured) is now partly closed. Arena 1 composited the recorded
+glass recipe over the real backdrop artwork in the vault on 2026-12-12.
+
+Method: take the approved backdrop images in
+`01_Company-Wide-Brand-Identity/Concepts/`, apply an 18 px Gaussian blur to approximate the
+`backdrop-filter`, restrict to the centre content band where text actually sits (22–78% width,
+10–90% height), find the darkest and lightest blurred pixel, then composite
+`rgba(250,242,232,0.55)` over it with the standard alpha formula and compute contrast against the
+ink and the text colours.
+
+| Backdrop | Worst composite | Ink `#243518` | White | Black |
+|---|---|---|---|---|
+| `foundation-backdrop-02-workspace-study.png` (darkest art present) | `rgb(194,184,170)` | **6.72:1** | 1.96:1 | 10.73:1 |
+| `foundation-backdrop-02-workspace-study.png` (lightest) | `rgb(250,244,236)` | 12.03:1 | 1.09:1 | 19.22:1 |
+| `foundation-backdrop-03-reading-study.png` (both ends) | ≈`rgb(248,242,231)` | 11.80–11.90:1 | 1.10–1.11:1 | ≈18.9:1 |
+
+**Findings.**
+
+1. **Ink on the glass passes WCAG 2.2 AA at the worst case measured: 6.72:1** against a 4.5:1
+   requirement, with 1.5× headroom. This is the first real measurement of the glass, and it clears
+   the defect that has been open since Dispatch 180–183.
+2. **White text on the glass fails everywhere (1.09–1.96:1).** White must not be used on the glass
+   surface at any point. Ink, not white, is the text colour for glass.
+3. **The margin is not uniform.** A 6.72:1 worst case means a backdrop materially darker than the
+   approved artwork would erode it. The approved backdrops are near-white in their centre bands, so
+   the risk is low today, but a darker backdrop or a dark ribbon passing under the glass would
+   reduce it. The measurement should be repeated when a new backdrop is introduced.
+
+**What this does not do.** It is a calculation on artwork, not a measurement in the running
+application, and it does not cover the browser's actual `backdrop-filter` output, focus rings,
+placeholder text, disabled states or the top bar over scrolled content. Those remain open and are
+for the Playwright check to cover.
+
 ## 7. What this register does not cover
 
 - **Approved static visual studies.** The many screen inventories and approved visuals in this
@@ -131,3 +187,4 @@ authority; both are evidence of what was said.
 | Version | Date | Change | Approval |
 |---|---|---|---|
 | v0.1 | 2026-12-12 | Created to make the unrecorded design basis confirmable after D-40. All 27 items are unconfirmed; no item is an approved decision. | Arena 1 prepared. No design decision authored or approved. |
+| v0.2 | 2026-12-12 | Added 6.1 (what the already-approved S05 studies settle for Q1, Q2, Q4, Q5, plus new Q6) and 6.2 (the first measured glass contrast worst case, 6.72:1 for ink; white fails). No register item confirmed; findings are evidence, not approval. | Arena 1 prepared. Q1 and Q5 are evidence from approved visuals; Q6 is a new open question. |
