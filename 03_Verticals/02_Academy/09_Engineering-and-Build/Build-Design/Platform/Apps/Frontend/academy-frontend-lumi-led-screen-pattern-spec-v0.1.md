@@ -83,6 +83,10 @@ on the right, it sweeps into the content. The pose decides the composition, not 
 placement — and D-37 maps Presenting to "introductions and guidance panels", which is what this
 screen is.
 
+**Founder decision 2026-12-12: presenting pose with Lumi on the right.** Content on the left, figure
+on the right, her extended arm sweeping into the cards. `lumi-natural.png` is not used here; the
+study's figure-left placement is superseded for discovery screens.
+
 Top to bottom:
 
 1. **Top bar** — the approved glass band; brand mark on a white plate at the left, log-out icon at
@@ -400,6 +404,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.7 | 2026-12-12 | Founder confirmed presenting pose + figure right, content left. Recorded as a dated decision. | Founder, chat 2026-12-12. |
 | v0.6 | 2026-12-12 | **Figure moved to the right.** The presenting pose's arm sweeps to the viewer's left, so figure-right makes the gesture point into the content; the study's figure-left assumed hands-in-pockets. Adds 3.1 (eight layout defects the first build produced, all invisible to DOM inspection) and 8.1 (accessible names must stay programme-specific; the first rebuild regressed them). | Founder, chat 2026-12-12. |
 | v0.5 | 2026-12-12 | Added 12.1: the S05 summary line aggregates across programmes while each card shows its own count, so the two read as a contradiction; recorded the "Across your programmes" wording and the drop-on-single-programme rule. Plinth confirmed deferred and out of scope (D-43). | Founder ruled the plinth out of scope, chat 2026-12-12. Q9 copy open. |
 | v0.4 | 2026-12-12 | Q8 closed: S04 title is `Explore programmes` (the study wins), tab row keeps `Programmes`. Next scope fixed at S04 and S05 only, then Founder review before S06. | Founder, chat 2026-12-12. |
