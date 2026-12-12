@@ -39,7 +39,7 @@ entirely.
 | **Amended** | Confirmed with a change; the change is stated | 0 |
 | **Rejected** | Not adopted | 0 |
 
-No item is confirmed. This register has no approved content.
+No item in §2–§4 is confirmed. Three of the six blocking questions in §6 are now **closed by the Founder or by an existing decision** on 2026-12-12: **Q2** (headshot, by D-37), **Q4** (copy, approved as drafted) and **Q6** (right-hand card on both screens). The 27 design and lock items in §2–§4 remain unconfirmed.
 
 ## 2. Direction and visual language
 
@@ -106,7 +106,7 @@ The persona-led rebuild of S04 and S05 cannot start until these are answered.
 | Q1 | Lumi panel side | Left or right | Open |
 | Q2 | Headshot source | **Resolved by D-37:** "Headshot for avatars and identity labels". The Platform repo has `design-assets/academy/personas/Lumi-Headshot.png` (confirmed by the Founder's folder screenshot, 2026-12-12). The vault's only Lumi crop is a full figure and must not be used | Answered by D-37; awaiting the Founder's nod |
 | Q3 | Lumi note behaviour | Static now (recommended in session, since Ask Lumi is not built), or interactive later | Open |
-| Q4 | Copy per screen | Drafted and approved per screen | Open |
+| Q4 | Copy per screen | **Approved by the Founder on 2026-12-12 as drafted** in [[academy-frontend-lumi-led-screen-pattern-spec-v0.1]] §10, for S04 and S05 | Closed 2026-12-12 |
 | Q5 | Career-pathways tab at S05 | Decide at S05 build time | Open |
 
 ### 6.1 — What the approved studies already settle
@@ -127,7 +127,7 @@ they evidence layout intent, not functionality.
 
 | # | Question | State |
 |---|---|---|
-| Q6 | Lumi note placement pattern per screen type | Open — three variants observed (in-grid card, right side card with actions, floating pill) |
+| Q6 | Lumi note placement pattern per screen type | **Decided by the Founder on 2026-12-12: the right-hand card with actions, used on both S04 and S05** | Closed 2026-12-12 |
 
 ## 6.2 — Glass contrast: a measured worst case
 
@@ -187,4 +187,5 @@ authority; both are evidence of what was said.
 | Version | Date | Change | Approval |
 |---|---|---|---|
 | v0.1 | 2026-12-12 | Created to make the unrecorded design basis confirmable after D-40. All 27 items are unconfirmed; no item is an approved decision. | Arena 1 prepared. No design decision authored or approved. |
+| v0.3 | 2026-12-12 | Recorded the Founder's answers: Q4 copy approved as drafted; Q6 the right-hand card with actions on both S04 and S05; Q2 noted as answered by D-37. The 27 design and lock items remain unconfirmed. | Founder, chat 2026-12-12. |
 | v0.2 | 2026-12-12 | Added 6.1 (what the already-approved S05 studies settle for Q1, Q2, Q4, Q5, plus new Q6) and 6.2 (the first measured glass contrast worst case, 6.72:1 for ink; white fails). No register item confirmed; findings are evidence, not approval. | Arena 1 prepared. Q1 and Q5 are evidence from approved visuals; Q6 is a new open question. |

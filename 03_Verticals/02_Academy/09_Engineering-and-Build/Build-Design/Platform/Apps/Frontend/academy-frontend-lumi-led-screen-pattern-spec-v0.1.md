@@ -65,7 +65,7 @@ Top to bottom, one repeating skeleton:
 |---|---|---|
 | Page container | `max-width: 1120px`, `margin-inline: auto`, `padding-inline: 24px` | *[constructed]* from the studies' margin-to-content ratio |
 | Body grid, ≥ 900 px | `grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start` | *[observed]* content column ≈ 2/3, note ≈ 1/3 |
-| Note column position | **Right of the content** | *[observed]* `academy-s05-programme-learning-path-visual-study.png` |
+| Note column position | **Right of the content, on every learner screen including S04 and S05** | *[observed]* in `academy-s05-programme-learning-path-visual-study.png`; **confirmed by the Founder on 2026-12-12** |
 | Note column, ≥ 900 px | `position: sticky; top: 96px` so it stays with a long list | *[constructed]* |
 | Body grid, < 900 px | single column, **note first, then content** | *[constructed]* the Founder's "personas stack" rule |
 | Card padding | 20 px | *[observed]* |
@@ -186,10 +186,10 @@ Every list screen defines all six, and none may be implied rather than built:
 | Partial | Show what exists with a count; do not invent the missing rows |
 | Fixture | The provenance line from §2 is visible whenever the data is synthetic |
 
-## 10. Copy (draft for approval)
+## 10. Copy (approved 2026-12-12)
 
-Two screens, drafted to be plain and calm — no hype, no exclamation, no promises the product does
-not keep.
+**Approved by the Founder on 2026-12-12, as written below, for S04 and S05.** Plain and calm — no hype, no
+exclamation, no promises the product does not keep.
 
 **S04 — Programmes**
 
@@ -211,8 +211,8 @@ not keep.
 - Empty note body: `You have no programmes in progress yet. A free preview is a good place to start.`
 - Primary action: `Continue learning`.
 
-The S05 strings "Pick up where you left off." and "You have no programmes in progress yet." were
-pending approval; they are incorporated above in fuller sentences and still need approval as written.
+The S05 strings "Pick up where you left off." and "You have no programmes in progress yet." were pending
+approval; they are now approved in the fuller sentences above.
 
 ## 11. Verification the rebuild must return
 
@@ -232,9 +232,9 @@ Design approval needs the rendered result, not a passing test. The build must re
 
 | # | Open item | Owner |
 |---|---|---|
-| Q2 | Which headshot file — **resolved by D-37** (`Lumi-Headshot.png`), pending the Founder's nod | Founder |
-| Q4 | The copy in §10 | Founder |
-| Q6 | Note placement across screen types — this spec fixes **right, beside content** for list screens; the S05 dashboard study shows an in-grid variant | Founder |
+| ~~Q2~~ | **Closed:** `Lumi-Headshot.png`, per D-37 | — |
+| ~~Q4~~ | **Closed 2026-12-12:** the copy in §10 is approved as written | — |
+| ~~Q6~~ | **Closed 2026-12-12:** the right-hand card with actions, on both S04 and S05 | — |
 | — | The balanced-glass values themselves remain unconfirmed register items D5/D6/D8/D9 until confirmed | Founder |
 
 ## Sources
@@ -246,4 +246,5 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.2 | 2026-12-12 | Founder answers recorded: Q6 the right-hand note card on both S04 and S05; Q4 the copy in §10 approved as written; Q2 closed by D-37. | Founder, chat 2026-12-12. |
 | v0.1 | 2026-12-12 | Created the pattern specification so the S04/S05 rebuild has a written basis after the loss of the design brief (D-40). Values marked observed are from approved artwork; constructed values are Arena 1's and reversible. No design decision approved. | Arena 1 prepared. Founder review required; copy in §10 unapproved. |
