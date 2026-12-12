@@ -104,7 +104,7 @@ The persona-led rebuild of S04 and S05 cannot start until these are answered.
 | # | Question | Options as recorded | State |
 |---|---|---|---|
 | Q1 | Lumi panel side | Left or right | Open |
-| Q2 | Headshot source | Crop from `lumi-natural.png`, or a separate file | Open |
+| Q2 | Headshot source | **Resolved by D-37:** "Headshot for avatars and identity labels". The Platform repo has `design-assets/academy/personas/Lumi-Headshot.png` (confirmed by the Founder's folder screenshot, 2026-12-12). The vault's only Lumi crop is a full figure and must not be used | Answered by D-37; awaiting the Founder's nod |
 | Q3 | Lumi note behaviour | Static now (recommended in session, since Ask Lumi is not built), or interactive later | Open |
 | Q4 | Copy per screen | Drafted and approved per screen | Open |
 | Q5 | Career-pathways tab at S05 | Decide at S05 build time | Open |
