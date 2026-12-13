@@ -125,7 +125,63 @@ needs the title-top measurement, not just a passing test suite.
 **Also unresolved and must be re-verified:** `LearningScreen` renders `.lumi-tabs` **twice**
 (lines 59–65 and 92–98). One of those is dead code. Which one is live is unknown.
 
-## 2.2a Defect F11 — the screen title has no anchor for focus or measurement
+## 2.2a F11, corrected — the title exists, and the spec's selector was invented
+
+**First reported from 191Y as "`data-screen-title` is absent". The 191Z tree output corrects the
+diagnosis, and the correction matters.**
+
+The title element does exist, and it is already correct for focus:
+
+```tsx
+<h1 id="lumi-programmes-title" className="lumi-subheading" tabIndex={-1}>
+```
+
+It has an `id`, it is focusable via `tabIndex={-1}`, and the section is `aria-labelledby` that id. **The
+code was never the problem.**
+
+**The defect is in the specification.** §10 of the pattern spec wrote a rule against
+`[data-screen-title][tabindex="-1"]:focus`, an attribute that **this codebase never used**. So the fear
+that "focus-to-title was never delivered" was wrong — focus management works. What was wrong is that the
+rule removing the focus ring on the title **matched nothing**, which means a focused title on arrival
+would show a focus ring it was not supposed to.
+
+**Corrected rule** — target the element that exists, and keep the shell owning it:
+
+```css
+.lumi-subheading[tabindex="-1"]:focus { outline: none; }
+```
+
+**The lesson, and it is the same one as D-40.** A specification may not invent an attribute and then
+describe behaviour hanging off it. Where the code and the spec disagree about a selector, **the code is
+the fact and the spec is the guess.** This is the second time a plausible-sounding spec value has cost
+real time.
+
+**For the shell:** the frame should nonetheless own the title element, so `id`, `tabIndex={-1}` and the
+`aria-labelledby` wiring are written once rather than remembered per screen. The attribute the spec
+invented should be added by the shell **or the spec should stop referencing it**. Either is fine; both at
+once is not.
+
+## 2.2a-i Defect F12 — 332 px before the title, and it predates the wrapper
+
+**191Z measurement:** with `.lumi-screen` removed and the structure restored, `TITLE_TOP_PX` is still
+**332 px** at a 1440 px viewport, with `SCROLL_H` 1141.
+
+**This is not the 191W wrapper.** It is the base state, and it is the original empty band. Above the title
+the DOM stacks: the fixed top bar, the 48 px `.lumi-subscreen` inset, the breadcrumb, then the whole
+`.lumi-tabs` row — and only then the title. Roughly **200 px of that 332 is the tab row and the gaps
+around it.**
+
+**Two conclusions:**
+
+1. **The tab row must live in the shell, in one place, above the frame** — not be re-rendered by every
+   screen between the breadcrumb and the title. That is F10 and F12 with the same root cause.
+2. **Vertical rhythm is geometry too.** The shell must own the gaps (`--space-*`) as well as the
+   horizontal inset, or every screen will keep inventing its own stack of margins.
+
+**What F12 is not:** it is not a reason to move the title above the breadcrumb. Breadcrumb-then-title is
+correct. The fault is the volume of chrome between the two, and the fact that each screen draws it.
+
+## 2.2a-ii Defect F11 — the screen title has no anchor for focus or measurement
 
 **Found by the 191Y probe, 2026-12-12.** Querying `[data-screen-title]` on the live S04 screen returns
 **nothing**. The attribute the pattern spec relies on does not exist in the DOM.
@@ -297,6 +353,7 @@ D12 navigation, D14 Lumi workspace, L7 top-bar glass); and
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.4 | 2026-12-12 | **F11 corrected:** the title already has `id` and `tabIndex={-1}` and focus works; the defect was the spec's invented `[data-screen-title]` selector matching nothing. Adds F12: 332 px before the title is the base state, most of it the per-screen tab row, so the shell must own both the tab row and the vertical rhythm. | Arena 1, from the 191Z tree. |
 | v0.3 | 2026-12-12 | Added §2.2a F11: `data-screen-title` is absent from the DOM, so the §10 focus rule never matched anything and title-keyed measurements return null; the shell must own the title element. Added §2.2b: a removal dispatch must enumerate every artefact of the change. | Arena 1, from the 191Y probe. |
 | v0.2 | 2026-12-12 | Added §2.1 the platform-wide layout rule (workspace: figure left; all other screens: figure right) as D-55 with its DOM-order trap; §2.2 defect F9, a double page inset from stacked wrappers; §2.3 defect F10, navigation duplicated in four places; §5.1 the options comparison and recommended stack. Enforcement rewritten to target CSS page-level selectors, since all geometry lives in CSS. Build order now starts by correcting the tree. | Arena 1, after the 191X probe and the Founder's layout rule. |
 | v0.1 | 2026-12-12 | Created after the Founder's direction that the workspace layout must be fixed as a skeleton before more screens are built. Records the slot-based shell, three densities including the missing focus variant, the eight defects it makes unreachable, and the enforcement rule. | Arena 1 prepared. **Founder confirmation required**, especially the focus variant and the six tab labels. |
