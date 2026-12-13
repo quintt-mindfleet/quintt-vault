@@ -283,6 +283,40 @@ it is what the design shows: the workspace landing is the hub, the tiles are the
 is a place you return from rather than a tab you flick between. Adding a row of tabs to every screen to
 save one click would replace an approved composition with a conventional one.
 
+## 2.2a-v F14 — the breadcrumb was built as a glass pill, and the study shows plain text
+
+**Found by the 192C measurement, 2026-12-12. This is the cause of the empty band.**
+
+The numbers, in order down the page at 1440 px:
+
+| Element | Measurement |
+|---|---|
+| Top bar | bottom at **104** |
+| `.lumi-subscreen` | top **104**, `padding-top: 48px` |
+| Breadcrumb `<nav>` | top **152**, bottom **232** |
+| `<h1>` | top **332** (before) → **257** (after removing the tab row) |
+| `body`, `html`, `#root` padding/margin | all **0** — no hidden offset |
+
+**So the breadcrumb occupies 80 px of the 332.** Its `.crumbs` (lumi.css:23–40) is a **glass pill**:
+26 px line + 14 px × 2 padding + 1 px × 2 border = 56 px, plus `margin: 0 0 24px` = **80 px**. There is no
+double padding and no phantom owner.
+
+**But the approved studies show the breadcrumb as plain small text, not a pill.** S05's study reads
+`Lumi › My learning` followed by a muted `◦ Illustrative example` — no border, no fill, no pill. S04's study
+shows `← Personas` the same way, plain and small.
+
+**Therefore F14 is a build defect, not a spacing tweak.** The breadcrumb was styled as a glass chip; the
+design shows a quiet line of text at 13 px (which this spec's own §7 type scale already specifies as
+`Breadcrumb and meta — 0.8125 rem`). A pill adds roughly 32 px of padding and border the design never had,
+plus 24 px of margin below.
+
+**Consequence:** correcting the breadcrumb to the study removes about **56 px** of vertical space and makes
+the top of the page look like the drawings. That, not a tab row, is where the empty band came from.
+
+**Rule for the shell:** the breadcrumb is *type*, not a *surface*. It is one line, 13 px, muted, and it
+carries no background, border or padding block. Anything that puts the breadcrumb in a container repeats
+F14.
+
 ## 2.3 Defect F10 — the navigation exists in four places
 
 The probe found one source of truth and three copies:
@@ -422,6 +456,7 @@ D12 navigation, D14 Lumi workspace, L7 top-bar glass); and
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.7 | 2026-12-12 | Added §2.2a-v F14: the breadcrumb is built as a **glass pill** (56 px + 24 px margin = 80 px) while the approved studies show plain 13 px text, so the empty band is a breadcrumb styling defect, not a phantom offset or a tab row. Removing the pill recovers ~56 px. | Arena 1, from the 192C measurement. |
 | v0.6 | 2026-12-12 | Added §2.2a-iv: **navigation ruled** — the six items are the workspace landing's **tiles** (register D14), not a global tab strip; screens carry only their own local tabs where the study shows them; S04 has none, S05 has four after the title. The frame exposes an optional `tabs` slot. | Arena 1, per the Founder's direction that this is my decision. |
 | v0.5 | 2026-12-12 | Added §2.2a-iii F13 from reading the approved studies as images: the tab row comes **after** the title, it is **per-screen** and absent from S04 entirely, and the six-item LUMI_MENU appears in none of the S04/S05 studies. 192B was correctly halted; its premise was wrong. F12's 332 px must be measured elsewhere. | Arena 1, from the studies. |
 | v0.4 | 2026-12-12 | **F11 corrected:** the title already has `id` and `tabIndex={-1}` and focus works; the defect was the spec's invented `[data-screen-title]` selector matching nothing. Adds F12: 332 px before the title is the base state, most of it the per-screen tab row, so the shell must own both the tab row and the vertical rhythm. | Arena 1, from the 191Z tree. |
