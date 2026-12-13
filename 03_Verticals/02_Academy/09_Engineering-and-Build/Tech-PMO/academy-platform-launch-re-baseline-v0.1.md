@@ -145,7 +145,26 @@ Commercial work sits in Phase 4, which is frozen, with no payment provider appro
 | **B — Add C01–C03 to first release** | Unfreeze Phase 4, approve a payment provider, build checkout, simulated-to-live payment evidence, entitlements, expiry and the three route sets | Adds weeks, not days |
 | **C — Invite-only paid cohort** | Payment outside the product, enrolment by invitation, access provisioned per learner | Keeps scope; least automation |
 
-**Arena 1's recommendation: A now, B in release 2.** A paying learner can be onboarded honestly with an
+**Update 2026-12-12 (D-50).** Razorpay is the standing vendor and is evidenced in the pre-restart
+platform: `POST /v1/enrollments/:id/payments` creates an order, `POST /v1/webhooks/razorpay` verifies
+the HMAC and is idempotent on `provider_reference`, and the pilot blueprint records the same path
+working. So route B is **not new invention** — it is restoring a path the product already had.
+
+That helps, but it does not make B cheap. The restart phase plan still places checkout in Phase 4,
+frozen, with live charging out of scope, and the current route inventory does not include the payment
+routes. Restoring them means unfreezing Phase 4, re-constituting the commercial chain, and testing it
+with real money. **It is a known path, not a short one.**
+
+Two facts from the blueprint that bear on a paid launch:
+
+- **A house precedent for route A already exists.** Sponsored seats are priced INR 3,500–5,000 and
+  "invoiced, paid outside Razorpay". Invoice-and-grant is not improvisation; it is how sponsored seats
+  have been sold.
+- **The coupon zero-net defect (blueprint A1) is a launch risk.** If a coupon's quote is null or net
+  ≤ 0, the API must return 422 `COUPON_NOT_APPLICABLE`. If the first offer includes a discount and this
+  is not fixed, the paid launch ships a revenue defect on day one.
+
+**Arena 1's recommendation stands: A now, B in release 2.** A paying learner can be onboarded honestly with an
 invoice and a manual grant. Building checkout before a single lesson has ever run live is the same
 mistake as designing nineteen screens before touching a database — and it is the mistake this
 re-baseline exists to stop.
@@ -186,5 +205,6 @@ repository.
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.3 | 2026-12-12 | D-50: Razorpay is the standing vendor and route B is a restoration, not an invention; adds the invoice-paid sponsored-seat precedent and the coupon zero-net defect to §5.1. Recommendation unchanged. | Founder, chat 2026-12-12. |
 | v0.2 | 2026-12-12 | Corrected §4: the database is AWS RDS, not a free tier (D-48); the gate is now backup retention and a tested restore, plus DKIM. Added §5.1: a paid launch does not fit four screens, and three routes are put to the Founder (D-49). | Founder corrections, chat 2026-12-12. |
 | v0.1 | 2026-12-12 | Created after the Founder's answers: external commitment, four-screen first release, publish approved. Records the vertical-slice change, the critical path, the free-tier/no-backup risk as a spend decision, the stop-list, and a proposed Phase 3 amendment. | Arena 1 prepared. Founder approval of the strategy, the scope change and the infrastructure option is required. |
