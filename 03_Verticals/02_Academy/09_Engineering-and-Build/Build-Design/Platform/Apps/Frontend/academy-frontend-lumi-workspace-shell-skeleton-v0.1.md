@@ -214,6 +214,44 @@ block", which named the stylesheet but not the JSX, so the `<div className="lumi
 must verify the after-state contains none of them. Removing a stylesheet without removing the markup it
 existed for converts one defect into a different one.
 
+## 2.2a-iii F13 — the studies place the tab row AFTER the title, and not at all on S04
+
+**Found 2026-12-12 by reading the approved studies directly, after 192B correctly halted.**
+
+Three approved studies, read as images rather than trusted as prose:
+
+| Study | Order above the body | Tab row |
+|---|---|---|
+| `academy-lumi-explore-programmes-further-study.png` (S04) | brand → `← Personas` → title → body | **none** |
+| `academy-s05-my-learning-dashboard-visual-study.png` (S05) | brand → breadcrumb + "Illustrative example" → title → lead → **tabs** | `Overview / My programmes / Progress / Career pathways` |
+| `academy-s05-my-programmes-visual-study.png` (S05) | identical, different active tab | same four |
+
+**Three corrections follow, and all three contradict what we have been building.**
+
+**1. The tab row comes after the title, not before.** The study order is breadcrumb → title → lead →
+tabs → body. Pattern spec §4 already recorded this correctly. **My dispatch 192B said "tabs above the
+title" and was wrong**; the executor flagged the contradiction and I should have trusted the spec it was
+pointing at.
+
+**2. The tab row is per-screen, not global chrome.** S04's studies show **no tab row at all**. S05's show
+`Overview / My programmes / Progress / Career pathways` — which is **not** the six-item
+`LUMI_MENU` (`Programmes / My learning / Lessons / Ask Lumi / Practice / Results`). Two different
+navigations appear in the same workspace, and the six-item row appears in **none of the S04/S05 studies**.
+
+**3. F12's 332 px is therefore not the tab row.** With breadcrumb → title, the tab row sits *below* the
+title and cannot push it down. The gap must come from somewhere else — with `TOPBAR_H` at **104 px** and
+the breadcrumb bottom at **232 px**, there is roughly **80 px unaccounted for** between the top bar and the
+breadcrumb, on top of the 48 px `.lumi-subscreen` padding. **That is the thing to measure next, not the
+tabs.**
+
+**Consequence for the shell.** A global tab row was the wrong model. The frame must provide a **tab slot
+that a screen fills with its own items**, or nothing at all. `WorkspaceTabs` (192A) is therefore not the
+ship-wide chrome; it is one possible filler for that slot.
+
+**This is the third time a spec value has lost to the studies (D-40, F11, now this).** The rule stands:
+**read the approved study before writing a dispatch about composition.** Prose about a design is a guess;
+the study is the design.
+
 ## 2.3 Defect F10 — the navigation exists in four places
 
 The probe found one source of truth and three copies:
@@ -353,6 +391,7 @@ D12 navigation, D14 Lumi workspace, L7 top-bar glass); and
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.5 | 2026-12-12 | Added §2.2a-iii F13 from reading the approved studies as images: the tab row comes **after** the title, it is **per-screen** and absent from S04 entirely, and the six-item LUMI_MENU appears in none of the S04/S05 studies. 192B was correctly halted; its premise was wrong. F12's 332 px must be measured elsewhere. | Arena 1, from the studies. |
 | v0.4 | 2026-12-12 | **F11 corrected:** the title already has `id` and `tabIndex={-1}` and focus works; the defect was the spec's invented `[data-screen-title]` selector matching nothing. Adds F12: 332 px before the title is the base state, most of it the per-screen tab row, so the shell must own both the tab row and the vertical rhythm. | Arena 1, from the 191Z tree. |
 | v0.3 | 2026-12-12 | Added §2.2a F11: `data-screen-title` is absent from the DOM, so the §10 focus rule never matched anything and title-keyed measurements return null; the shell must own the title element. Added §2.2b: a removal dispatch must enumerate every artefact of the change. | Arena 1, from the 191Y probe. |
 | v0.2 | 2026-12-12 | Added §2.1 the platform-wide layout rule (workspace: figure left; all other screens: figure right) as D-55 with its DOM-order trap; §2.2 defect F9, a double page inset from stacked wrappers; §2.3 defect F10, navigation duplicated in four places; §5.1 the options comparison and recommended stack. Enforcement rewritten to target CSS page-level selectors, since all geometry lives in CSS. Build order now starts by correcting the tree. | Arena 1, after the 191X probe and the Founder's layout rule. |
