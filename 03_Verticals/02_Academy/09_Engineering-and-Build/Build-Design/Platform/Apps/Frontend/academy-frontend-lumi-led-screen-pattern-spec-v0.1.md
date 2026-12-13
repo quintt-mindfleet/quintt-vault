@@ -388,6 +388,51 @@ against a 4.5:1 requirement, so glass text passes AA.
 - Placeholder text in the search field is ink at no less than 70% opacity, never the browser default.
 - If a backdrop darker than the approved artwork is introduced, re-measure before shipping.
 
+## 9.1 Floating callouts — the depth recipe the intro box is missing
+
+**Founder observation 2026-12-12:** the intro box ("Welcome to Quintuple Academy…") looks flat next to
+every other surface on the screen. Comparing the two directly, the difference is not taste, it is five
+specific properties:
+
+| Property | Glass cards (correct) | Intro box (as built) |
+|---|---|---|
+| Fill | `rgba(250,242,232,0.55)` — translucent, backdrop visible through it | near-opaque cream — hides the artwork instead of sitting on it |
+| Backdrop | `blur(18px) saturate(140%)` | none |
+| Edge | `1px solid rgba(255,255,255,0.55)` — a light hairline | `1px` dark hairline — reads as a wireframe box |
+| Corners | `16px` | **0** — hard square corners |
+| Depth | `inset 0 1px 0 rgba(255,255,255,0.6)` + `0 12px 32px rgba(36,53,24,0.12)` | none |
+
+**So the box is missing the entire glass recipe, and it is the only element with square corners and a
+dark border.** That is why it reads as a browser dialog rather than part of the product.
+
+**Rule for any surface that floats above content** (intros, callouts, tooltips, the Lumi note):
+
+```css
+.floating {
+  background: var(--glass-tint);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255,255,255,0.55);
+  border-radius: 16px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.6), 0 18px 48px rgba(36,53,24,0.18);
+}
+```
+
+**One deliberate difference from a card:** a floating surface gets a **larger, softer shadow**
+(`0 18px 48px` rather than `0 12px 32px`) because it must read as *above* the page, not merely placed on
+it. Depth is not one value; it encodes height.
+
+**Action hierarchy inside a callout**, which the box currently also gets wrong: `Skip introduction` and
+`Next` are both plain bordered boxes, so neither looks primary. **One primary per view (§8)** applies
+inside a callout too — `Next` becomes the vermilion pill with **ink text** (black-on-vermilion is 5.37:1,
+the ruled pass; white would be 3.91:1 and fails), and `Skip introduction` becomes a quiet **ink text
+button with an underline**, not a second bordered box.
+
+**Persona attribution.** A callout that speaks in Lumi's voice should say so, using the same pattern as
+the note: `lumi-headshot.png` at 32 px, the label `Lumi · AI` at 13 px, then the message. This is
+consistent with D-37 (Presenting pose is for introductions and guidance) and stops the copy appearing to
+come from the software.
+
 ## 10. Focus and keyboard — fix for the outline defect
 
 The visible ring around the "Programmes" title in the current build is a **programmatically focused
@@ -540,6 +585,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.13 | 2026-12-12 | Added §9.1: the intro box is missing the whole glass recipe (five properties named), needs a larger shadow than a card because it floats, one primary per view inside a callout, and persona attribution via the headshot. | Founder observation 2026-12-12. |
 | v0.12 | 2026-12-12 | Added §8.2: colour is a pair, not a value. Records the full 28-colour measured inventory, the three failures including a live one on a rendered screen, and vermilion's standing rule (surface, icon fill, text on ink only). | Arena 1, from D-69/D-70. |
 | v0.11 | 2026-12-12 | Added §3.3: the summary line is an aggregate and each progress bar is a per-programme percentage with `aria-valuemax="100"`; a dispatch must derive a progress value from the fixture rather than assert a guessed one. | Arena 1, after dispatching a wrong `aria-valuenow`. |
 | v0.10 | 2026-12-12 | Added §3.2: when a recovered test and the fixtures disagree, the fixture data decides and the test string is amended; classify a test under §12.2 before acting; a zero-diff instruction does not authorise copying a fault. | Arena 1, after the S05 recovery conflict. |
