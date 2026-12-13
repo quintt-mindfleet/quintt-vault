@@ -317,6 +317,34 @@ the top of the page look like the drawings. That, not a tab row, is where the em
 carries no background, border or padding block. Anything that puts the breadcrumb in a container repeats
 F14.
 
+## 2.2a-vi F15 — a green suite proved nothing about whether the code builds
+
+**Found by 192D, 2026-12-12.** Adding `tsc --noEmit` to a dispatch's verification found:
+
+```
+src/academy/workspace/LumiNote.tsx(1,10): TS2305:
+  Module '"../copy.ts"' has no exported member 'LUMI_NOTE_COPY'.
+```
+
+**`LumiNote.tsx` — the component that renders "A note from Lumi", which the whole working density
+depends on — cannot compile. It has therefore never rendered.** And **73 tests passed** throughout.
+
+**Why:** `vitest` transpiles and runs; it does not typecheck. A missing export surfaces only when a
+bundler or `tsc` looks at it. The suite was never able to catch this class of defect.
+
+**Two rules follow:**
+
+1. **`tsc --noEmit` joins the verification gate on every dispatch.** A green suite is evidence about
+   behaviour, not about buildability. Reporting "73 passed" as though it meant "the code is sound" was
+   an overclaim we have now made repeatedly.
+2. **A probe before a repair.** `LUMI_NOTE_COPY` is either an export that was never written, or one lost
+   with the S05 work that the `reset --hard` destroyed. Those need different remedies — write it, or
+   recover it — and guessing would be the fourth time this session that an invented value cost real
+   time.
+
+**Note for the shell:** the note component is broken and untested, so it cannot be relied on as the
+`side` slot filler yet. F15 must clear before S05's working density can be built.
+
 ## 2.3 Defect F10 — the navigation exists in four places
 
 The probe found one source of truth and three copies:
@@ -456,6 +484,7 @@ D12 navigation, D14 Lumi workspace, L7 top-bar glass); and
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.8 | 2026-12-12 | Added §2.2a-vi F15: `LumiNote.tsx` fails `tsc` with a missing `LUMI_NOTE_COPY` export, so the note has never rendered while 73 tests passed — vitest does not typecheck. `tsc --noEmit` now joins the gate; probe before repairing. | Arena 1, from 192D. |
 | v0.7 | 2026-12-12 | Added §2.2a-v F14: the breadcrumb is built as a **glass pill** (56 px + 24 px margin = 80 px) while the approved studies show plain 13 px text, so the empty band is a breadcrumb styling defect, not a phantom offset or a tab row. Removing the pill recovers ~56 px. | Arena 1, from the 192C measurement. |
 | v0.6 | 2026-12-12 | Added §2.2a-iv: **navigation ruled** — the six items are the workspace landing's **tiles** (register D14), not a global tab strip; screens carry only their own local tabs where the study shows them; S04 has none, S05 has four after the title. The frame exposes an optional `tabs` slot. | Arena 1, per the Founder's direction that this is my decision. |
 | v0.5 | 2026-12-12 | Added §2.2a-iii F13 from reading the approved studies as images: the tab row comes **after** the title, it is **per-screen** and absent from S04 entirely, and the six-item LUMI_MENU appears in none of the S04/S05 studies. 192B was correctly halted; its premise was wrong. F12's 332 px must be measured elsewhere. | Arena 1, from the studies. |
