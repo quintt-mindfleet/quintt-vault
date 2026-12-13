@@ -98,17 +98,17 @@ Ordered. Each line is a gate that must be closed by evidence, not by a claim.
 | 5 | **Phase 4 accepted** — simulated payment, entitlements, expiry, assessment paths | Phase 7–10 | Simulated payment and human-review tests; no automatic pass or certificate |
 | 6 | **O5 decided** — persona charter and audience | Phase 5 entry | Founder decision recorded |
 | 7 | **Phase 5 accepted** — denial and safe-stop | Phase 10 | A denied request stays denied after a later re-check |
-| 8 | **Phase 6 accepted** — Mac consolidation | **Phase 7 entry** | Founder runs one command set; output compared with restart results |
-| 9 | **Phase 7 (G1)** — AWS validation on synthetic data | Phase 8 | Founder review of the working B2C build recorded; AWS authority |
+| 8 | ~~Phase 6~~ — **replaced by a clean-state migration reproduction** | **Phase 7 entry** | Migrations and seeds run from a clean database; row counts match the restart results |
+| 9 | **Phase 7 (G1)** — AWS validation on synthetic data; entry is Phases 0–5 plus the clean-state reproduction | Phase 8 | Founder review of the working B2C build recorded; AWS authority |
 | 10 | **Phase 8 (G2)** — B2B | Phase 9–10 | Founder review; cross-account and seat-privacy negative tests |
 | 11 | **Phase 9 (G3)** — platform operations | Phase 10 | Founder review; negative scope tests per role |
 | 12 | **Durability proven** — backup retention and one performed restore | Phase 10, T58 | Restore output on a disposable target, dated |
 | 13 | **Phase 10 (G4)** — production tests, cutover, monitoring | **Launch** | Founder's recorded launch decision; production, data and DNS authority for T56 |
 
-**The gates that have never run are the ones that worry me.** Phase 6 is *parked* on Mac access, and
-Phase 7 cannot start until Phases 0–6 are accepted. That means the AWS validation gate and everything
-after it sits behind a step that has not been performed once. Confirming Mac access is the cheapest
-thing on this list and it unblocks the longest chain.
+**The gate that had never run is now resolved (D-52).** Phase 6 is void because its premise dissolved.
+What remains from it, and still matters, is **reproducibility**: the committed migrations and seeds must
+run from a clean database and produce the same row counts the restart recorded. That is now a Phase 7
+entry condition rather than a separate phase, and it should be run before AWS work begins.
 
 ## 4. The risk that outranks the schedule — corrected 2026-12-12
 
@@ -159,7 +159,7 @@ weeks from the end:
 | **O5, O6, O7 and O1–O3 decided** | Founder only | These are decisions, not builds. They gate Phases 4 and 5 at their entry, so deciding now costs nothing and unblocks later |
 | **Backups and a tested restore** | Engineering | Phase 10 requires recovery exercises (T58); doing the first restore drill now means it is proven when it is needed |
 | **DKIM and auth email deliverability** | Engineering | Recorded as not started (F-06). Needed by real learners at Phase 10, and testable long before |
-| **Phase 6 Mac consolidation** | Mac access (O-2) | Parked, and Phase 7's entry requires Phases 0–6 accepted. Confirming Mac access unblocks a gate that is currently the only one that has never run |
+| ~~Phase 6 consolidation~~ | — | **Void (D-52).** The slot it freed goes to a clean-state migration reproduction, which is the one part of it that still earns its place |
 
 **What is explicitly *not* a time saving:** shipping with a phase unbuilt, taking real payments before
 Phase 10 cutover, or launching on unverified infrastructure. Those convert a delay into a defect.
@@ -195,7 +195,7 @@ the vendor, and this is settled precedent rather than a new decision (D-50):
 |---|---|---|
 | L1 | **The date promised to the waiting cohort** | Still not in the vault. With a full-phase launch, the honest answer to those people is a date derived from §3 — and it will be later than they were told. That conversation is unavoidable and better held once, with a plan, than again as an excuse |
 | L2 | **O1–O3, O5, O6, O7** | Five Founder decisions gate Phases 3, 4 and 5 at their entry. Undecided means the phase cannot start, so each day undecided is a day added at the end |
-| L3 | **Mac access (O-2)** | Phase 6 is parked and Phase 7's entry requires it. Nothing from G1 onward can begin until this is confirmed |
+| ~~L3~~ | **Answered 2026-12-12 (D-52): Phase 6 is void**, so O-2 closes. Phase 7 entry is now Phases 0–5 plus a clean-state migration reproduction | Unblocks the G1 chain |
 | L4 | **AWS authority** | Phase 7's entry requires explicit authority, and Phase 10 needs production, data and DNS authority for T56 |
 | L5 | Whether the Academy schema and data live on the RDS instance, and its backup retention | Presumed, not evidenced (D-48) |
 
@@ -230,6 +230,7 @@ repository.
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.5 | 2026-12-12 | D-52: Phase 6 void, its premise dissolved; Phase 7 entry amended to Phases 0–5 plus a clean-state migration reproduction. D-53: Razorpay is B2C only, B2B invoiced, recorded for Phase 4. | Founder, chat 2026-12-12. |
 | v0.4 | 2026-12-12 | **Founder rejected the reduced-release scope: no phase is skipped; launch is Phase 10 (G4).** §2 rewritten to the full phase plan with each phase's done-when and blocking decision; §5 rewritten from a stop-list to pace, with four safe parallel tracks. The four-screen release is withdrawn. Vertical slices and one-concern-per-dispatch survive as pace discipline, not as scope reduction. | Founder, chat 2026-12-12. |
 | v0.3 | 2026-12-12 | D-50: Razorpay is the standing vendor and route B is a restoration, not an invention; adds the invoice-paid sponsored-seat precedent and the coupon zero-net defect to §5.1. Recommendation unchanged. | Founder, chat 2026-12-12. |
 | v0.2 | 2026-12-12 | Corrected §4: the database is AWS RDS, not a free tier (D-48); the gate is now backup retention and a tested restore, plus DKIM. Added §5.1: a paid launch does not fit four screens, and three routes are put to the Founder (D-49). | Founder corrections, chat 2026-12-12. |

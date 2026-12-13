@@ -158,6 +158,33 @@ to it. Scope them to this screen only:
 </div>
 ```
 
+### 3.2 A gate is not a copy decision
+
+**Recorded 2026-12-12, after the S05 recovery produced a copy-versus-fixture conflict.** Two rules that
+were implicit are now explicit, because the build reached a deadlock by following both too literally.
+
+**1. When a test and the copy disagree, the fixture data decides — never the test string.**
+
+Programmes aggregate across in-progress programmes. With `prog-a` at 1 of 2 lessons and `prog-b` at
+0 of 1, the true aggregate is **1 of 3**. A test expecting "1 of 4" was written against a `totalLessons`
+value of 3 that has since been reverted, and restoring that value would bend the fixtures to suit a
+stale test — which the standing rule forbids.
+
+The correct action is to **amend the test to the truthful copy**, and to say so in the commit. This is
+not "editing a test to match a missing feature": the feature is present and rendering correctly. It is
+correcting an expectation that was built on data that no longer exists.
+
+**2. Classify before acting.** Spec §12.2 already splits tests into *may change* and *must not change*.
+The S05 aggregate string falls in *may change*; the programme-specific accessible names, the
+`role="progressbar"` contract and the breadcrumb fall in *must not change*. **Decide which class a test
+is in before touching either side.** Ambiguity about the class is what produced a halt where a decision
+was available.
+
+**3. A zero-diff instruction is not the same as a permitted copy.** A dispatch that says "match the
+file exactly" tells the executor *not to vary*, not *to preserve a fault*. If matching produces a wrong
+result, **stop and report the conflict** — which is what happened and was correct. The cost of one extra
+round trip is always smaller than a silent wrong value.
+
 ### 3.1 Defects the first build produced, 2026-12-12
 
 Recorded because they are the difference between "the spec was not followed" and "the spec was wrong".
@@ -459,6 +486,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.10 | 2026-12-12 | Added §3.2: when a recovered test and the fixtures disagree, the fixture data decides and the test string is amended; classify a test under §12.2 before acting; a zero-diff instruction does not authorise copying a fault. | Arena 1, after the S05 recovery conflict. |
 | v0.9 | 2026-12-12 | Corrected §3.0: `ProgrammesScreen` has no figure element, so CSS alone cannot create the composition. The minimum change is three added elements plus CSS; `.lumi-subscreen` must not be constrained because it is shared. Adds §3.0a. | Arena 1, after 191F halted correctly. |
 | v0.8 | 2026-12-12 | Added 3.0: the discovery composition needs about eight CSS declarations and no DOM restructuring; renaming or re-nesting classes is what breaks tests and drives churn. | Arena 1, after a failed build attempt. |
 | v0.7 | 2026-12-12 | Founder confirmed presenting pose + figure right, content left. Recorded as a dated decision. | Founder, chat 2026-12-12. |
