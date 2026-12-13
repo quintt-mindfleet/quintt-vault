@@ -185,6 +185,33 @@ file exactly" tells the executor *not to vary*, not *to preserve a fault*. If ma
 result, **stop and report the conflict** — which is what happened and was correct. The cost of one extra
 round trip is always smaller than a silent wrong value.
 
+### 3.3 Progress numbers — two different numbers, never interchangeable
+
+**Recorded 2026-12-12 after a dispatch asked for the wrong `aria-valuenow` and the executor
+correctly refused.** This is the second time this pair of numbers has been confused; it is now a rule.
+
+On the learning screen there are **two independent numbers**, and they must never be substituted for
+each other:
+
+| Where | What it means | Fixture example |
+|---|---|---|
+| **Summary line** (text) | **Aggregate** across all in-progress programmes: sum completed ÷ sum total | 1 of 3 → `33%` of 3 |
+| **Each progress bar** (`role="progressbar"`) | **That one programme**: its completed ÷ its own total, as a **percentage 0–100** | `prog-a` 1 of 2 → `aria-valuenow="50"`, `aria-valuemax="100"` |
+
+**Rules that follow:**
+
+1. `aria-valuemax` is **`100`**, because the component works in percentages. It is **not** the lesson
+   count.
+2. `aria-valuenow` is **per-programme** and is **not** the aggregate. With `prog-a` at 1 of 2 and
+   `prog-b` at 0 of 1, the first bar is `50` and the second is `0`, while the summary reads `1 of 3`.
+3. The accessible name of each bar carries the programme, so a screen reader hears *which* programme a
+   percentage belongs to. Without it, two bars reading 50 and 0 are meaningless.
+4. **A dispatch must never assert a progress value it has not derived from the fixture.** Derive it:
+   completed ÷ total × 100, rounded, per programme. Guessing the aggregate produces exactly this error.
+
+**Never "fix" a percentage to match a sentence.** If the summary and a bar disagree, they are measuring
+different things; check which one the assertion is about before changing either.
+
 ### 3.1 Defects the first build produced, 2026-12-12
 
 Recorded because they are the difference between "the spec was not followed" and "the spec was wrong".
@@ -486,6 +513,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.11 | 2026-12-12 | Added §3.3: the summary line is an aggregate and each progress bar is a per-programme percentage with `aria-valuemax="100"`; a dispatch must derive a progress value from the fixture rather than assert a guessed one. | Arena 1, after dispatching a wrong `aria-valuenow`. |
 | v0.10 | 2026-12-12 | Added §3.2: when a recovered test and the fixtures disagree, the fixture data decides and the test string is amended; classify a test under §12.2 before acting; a zero-diff instruction does not authorise copying a fault. | Arena 1, after the S05 recovery conflict. |
 | v0.9 | 2026-12-12 | Corrected §3.0: `ProgrammesScreen` has no figure element, so CSS alone cannot create the composition. The minimum change is three added elements plus CSS; `.lumi-subscreen` must not be constrained because it is shared. Adds §3.0a. | Arena 1, after 191F halted correctly. |
 | v0.8 | 2026-12-12 | Added 3.0: the discovery composition needs about eight CSS declarations and no DOM restructuring; renaming or re-nesting classes is what breaks tests and drives churn. | Arena 1, after a failed build attempt. |
