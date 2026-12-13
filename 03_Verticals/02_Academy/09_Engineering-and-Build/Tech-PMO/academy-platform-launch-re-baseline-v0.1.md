@@ -164,6 +164,27 @@ weeks from the end:
 **What is explicitly *not* a time saving:** shipping with a phase unbuilt, taking real payments before
 Phase 10 cutover, or launching on unverified infrastructure. Those convert a delay into a defect.
 
+## 5.5 Format of a dispatch — one block, nothing else
+
+**Founder requirement, 2026-12-12:** conversation and instruction must be visually separated, because a
+dispatch buried in prose is unclear to relay and easy to half-copy.
+
+Every dispatch follows this shape, without exception:
+
+1. **A one-line label** naming the dispatch number and its single concern.
+2. **Exactly one fenced block.** Everything the executor needs — goal, the edits, the verification
+   command, the stop rule and the result format — lives inside it. **Nothing outside the block is an
+   instruction.**
+3. **At most two sentences after the block**, and only to say what happens next.
+4. **No analysis, no reasoning, no alternatives inside the block.** Reasoning belongs in the
+   conversation, above the block, or in a separate message.
+
+**Why.** The executor has no context beyond what it is given, and a dispatch that mixes argument with
+instruction invites it to satisfy the argument instead of the instruction. 191D failed this way: seven
+steps, a restructure and a verification suite in one message, and the executor iterated for hours
+because it could not tell when it was done. **A dispatch should be short enough to read in one screen and
+specific enough that "done" is a single checkable fact.**
+
 ## 5.4 Payment, given the no-skip ruling
 
 **The question changed.** With no phase skipped, payment is no longer a scope choice between "invoice
@@ -230,6 +251,7 @@ repository.
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.6 | 2026-12-12 | Added §5.5: every dispatch is one labelled block containing all instructions; nothing outside the block is an instruction; no reasoning inside it. | Founder, chat 2026-12-12. |
 | v0.5 | 2026-12-12 | D-52: Phase 6 void, its premise dissolved; Phase 7 entry amended to Phases 0–5 plus a clean-state migration reproduction. D-53: Razorpay is B2C only, B2B invoiced, recorded for Phase 4. | Founder, chat 2026-12-12. |
 | v0.4 | 2026-12-12 | **Founder rejected the reduced-release scope: no phase is skipped; launch is Phase 10 (G4).** §2 rewritten to the full phase plan with each phase's done-when and blocking decision; §5 rewritten from a stop-list to pace, with four safe parallel tracks. The four-screen release is withdrawn. Vertical slices and one-concern-per-dispatch survive as pace discipline, not as scope reduction. | Founder, chat 2026-12-12. |
 | v0.3 | 2026-12-12 | D-50: Razorpay is the standing vendor and route B is a restoration, not an invention; adds the invoice-paid sponsored-seat precedent and the coupon zero-net defect to §5.1. Recommendation unchanged. | Founder, chat 2026-12-12. |
