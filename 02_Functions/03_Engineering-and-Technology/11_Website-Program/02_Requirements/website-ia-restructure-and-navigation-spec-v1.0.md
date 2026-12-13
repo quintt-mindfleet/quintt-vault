@@ -21,6 +21,8 @@ tags: [website, ia, redirects, navigation, restructure, draft]
 
 **Status: draft for Founder review.** Deliverable ② of the website program plan. Governs the single-release restructure of the live quintt.co.in (18 sitemap URLs, verified 2026-12-10) to the Founder-decided page inventory, with redirects live before cutover (S5). This spec supersedes §1 (site map) and §3 (redirect map) of [[website-site-architecture-and-page-specs-v1.1]]; everything else in v1.1 — page specifications, global chrome, copy requirements — **carries forward unchanged except where §7 below names a conflict.**
 
+**Amended 2026-12-11 (strategy D-W19, fresh-design pivot):** the visual/carry dispositions in §1 ("Carry + restyle", "Refresh") are **superseded** — the design layer restarts from zero under a new art direction. Structural decisions in this spec — URLs, redirect map, nav model, anchor IDs, S5 checklist — **stand unchanged.**
+
 ## 1. Disposition master table
 
 Every live URL plus every URL the release creates. "State" to be confirmed by Work Order #0 (repo audit + live crawl).
