@@ -125,6 +125,39 @@ needs the title-top measurement, not just a passing test suite.
 **Also unresolved and must be re-verified:** `LearningScreen` renders `.lumi-tabs` **twice**
 (lines 59–65 and 92–98). One of those is dead code. Which one is live is unknown.
 
+## 2.2a Defect F11 — the screen title has no anchor for focus or measurement
+
+**Found by the 191Y probe, 2026-12-12.** Querying `[data-screen-title]` on the live S04 screen returns
+**nothing**. The attribute the pattern spec relies on does not exist in the DOM.
+
+Two consequences, both quiet:
+
+1. **The §10 focus rule has nothing to attach to.** `[data-screen-title][tabindex="-1"]:focus
+   { outline: none }` was written for a pattern where focus is moved to the title after navigation. With
+   no attribute, that rule matches nothing and the focus-management behaviour was never actually
+   delivered — it was described, styled against, and never present.
+2. **Any measurement keyed to it silently returns `null`.** The 191Y check asked for `TITLE_TOP_PX` and
+   got `null`, which a less careful run would have reported as "cannot measure" rather than "the element
+   is missing".
+
+**The shell must own the screen title**, and therefore own `data-screen-title`, `id` and
+`tabindex="-1"` on it. Screens provide the words; the frame provides the element. That closes both gaps
+at once.
+
+**Measurement rule:** a probe that returns `null` for an expected element is a **finding**, not a tooling
+failure. Always report the fallback selector and its numbers beside it.
+
+## 2.2b Lesson — a removal dispatch must enumerate every artefact
+
+**191Y removed half of `191W` and reported it faithfully.** The dispatch said "remove the `.lumi-screen`
+block", which named the stylesheet but not the JSX, so the `<div className="lumi-stage">` and the
+`<figure className="lumi-figure">` survived with their CSS gone. The result is an unstyled figure at
+**864 × 1159 px** rendering below the cards at natural size.
+
+**Rule:** a dispatch that removes a change must list **every file and element that change touched**, and
+must verify the after-state contains none of them. Removing a stylesheet without removing the markup it
+existed for converts one defect into a different one.
+
 ## 2.3 Defect F10 — the navigation exists in four places
 
 The probe found one source of truth and three copies:
@@ -264,5 +297,6 @@ D12 navigation, D14 Lumi workspace, L7 top-bar glass); and
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.3 | 2026-12-12 | Added §2.2a F11: `data-screen-title` is absent from the DOM, so the §10 focus rule never matched anything and title-keyed measurements return null; the shell must own the title element. Added §2.2b: a removal dispatch must enumerate every artefact of the change. | Arena 1, from the 191Y probe. |
 | v0.2 | 2026-12-12 | Added §2.1 the platform-wide layout rule (workspace: figure left; all other screens: figure right) as D-55 with its DOM-order trap; §2.2 defect F9, a double page inset from stacked wrappers; §2.3 defect F10, navigation duplicated in four places; §5.1 the options comparison and recommended stack. Enforcement rewritten to target CSS page-level selectors, since all geometry lives in CSS. Build order now starts by correcting the tree. | Arena 1, after the 191X probe and the Founder's layout rule. |
 | v0.1 | 2026-12-12 | Created after the Founder's direction that the workspace layout must be fixed as a skeleton before more screens are built. Records the slot-based shell, three densities including the missing focus variant, the eight defects it makes unreachable, and the enforcement rule. | Arena 1 prepared. **Founder confirmation required**, especially the focus variant and the six tab labels. |
