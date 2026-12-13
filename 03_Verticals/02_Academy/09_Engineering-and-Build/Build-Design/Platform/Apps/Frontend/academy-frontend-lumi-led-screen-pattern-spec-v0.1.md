@@ -445,6 +445,39 @@ the note: `lumi-headshot.png` at 32 px, the label `Lumi · AI` at 13 px, then th
 consistent with D-37 (Presenting pose is for introductions and guidance) and stops the copy appearing to
 come from the software.
 
+## 9.2 Per-persona backdrops, and why coverage is the real problem
+
+**Founder ruling 2026-12-12 (D-79).** Every persona's screens use **that persona's own workspace
+artwork** as the backdrop. All Lumi screens use `lumi-workspace.png`; all Orbi screens use the Orbi
+artwork. **`common-backdrop.png` is retired** — it carries too much unrelated artwork for a learning
+surface, and the room image reads calmer behind content.
+
+**This supersedes register D10's backdrop clause.** Filenames are lowercase and assets are final (D-37):
+reference what `ls` prints, never rename or copy.
+
+**The measured result, done correctly.** With the room artwork, ink `#243518` on the composited card
+background measures:
+
+| Surface | Sampled backdrop | Composited card | Ink ratio |
+|---|---|---|---|
+| Title block | `176,150,123` | `217,201,183` | **8.13** |
+| Filter bar | `210,197,181` | `232,222,209` | **9.89** |
+| Card 1 | `201,185,169` | `228,216,204` | **9.39** |
+| Card 2 | `211,199,186` | `232,223,211` | **9.97** |
+
+**All pass AA comfortably.** A first pass reported the bottom row as failing at **3.69:1**; that number
+was **ink on pure white**, which is actually **12.42:1**. `3.91` is vermilion-on-white — a different
+pair, and the likely source of the confusion. **Do not compute a text colour's ratio against white when
+its real surface is a tinted card.**
+
+**The genuine defect is coverage, not contrast.** Below the artwork the page falls back to a light page
+colour, so `background-attachment`/sizing must ensure the room image covers the full scroll height, or
+ends deliberately at a soft band. A card floating on the page's own cream is fine at 12.42:1; a card half
+on artwork and half off it looks like a rendering accident.
+
+**Rule:** the backdrop is a **full-height** surface, fixed or cover-scaled, and it must never stop
+mid-page. Design the soft band where it ends if it must end.
+
 ## 10. Focus and keyboard — fix for the outline defect
 
 The visible ring around the "Programmes" title in the current build is a **programmatically focused
@@ -597,6 +630,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.15 | 2026-12-12 | Added §9.2: per-persona backdrops ruled, common backdrop retired (D-79); all measured ink ratios pass 8.13-9.97:1; the reported 3.69 failure was ink-on-white (actually 12.42) so the real defect is backdrop **coverage**, not contrast. | Founder ruling / Arena 1 correction. |
 | v0.14 | 2026-12-12 | Corrected §9.1: text on vermilion is **black** (5.37:1), not ink — ink measures 3.36:1 and fails; white 3.91:1 and fails. `--on-accent: #000000` was already right. Third instance of the same pairing error. | Arena 1, corrected by 192N. |
 | v0.13 | 2026-12-12 | Added §9.1: the intro box is missing the whole glass recipe (five properties named), needs a larger shadow than a card because it floats, one primary per view inside a callout, and persona attribution via the headshot. | Founder observation 2026-12-12. |
 | v0.12 | 2026-12-12 | Added §8.2: colour is a pair, not a value. Records the full 28-colour measured inventory, the three failures including a live one on a rendered screen, and vermilion's standing rule (surface, icon fill, text on ink only). | Arena 1, from D-69/D-70. |
