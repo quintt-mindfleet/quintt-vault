@@ -15,8 +15,8 @@ tags: [academy, launch, plan, scope, vertical-slice, phase-3, risk]
 # Launch re-baseline: vertical slices and first-release scope (v0.1)
 
 **Why this exists.** The Founder recorded on 2026-12-12 that the 5 December date was an
-**external commitment**, that the first release is the **four screens the API already supports**, and
-that publishing the loaded curriculum is **approved**. Those three answers change the governing plan:
+**external commitment from people waiting to pay and join**, that the first release is the **four
+screens the API already supports**, and that publishing the loaded curriculum is **approved**. Those three answers change the governing plan:
 [[academy-tech-pmo-restart-phase-plan-v1.0|the restart phase plan]] sequences design by phase and defers
 all live data until Phase 7. This document records the change, the critical path, and the risks that
 are now business decisions rather than technical ones.
@@ -92,29 +92,33 @@ Ordered. Each step is a single concern with one deciding piece of evidence.
 **Steps 2 and 8 are the two that are not design work, and they are the ones most likely to move the
 date.**
 
-## 4. The risk that outranks the schedule
+## 4. The risk that outranks the schedule — corrected 2026-12-12
 
-The vault records the current database as **"Mumbai, Supabase Free/Nano, no backups"**, with
-Supabase Pro deferred ("No funds yet", A-01) and the backup-and-restore drill **not started** (F-03,
-needs Pro for managed backups).
+**Correction (D-48).** This section originally described the database as a Supabase free tier with no
+backups. The Founder corrected that on 2026-12-12: **AWS RDS is in place**, not a free tier. The
+free-tier line came from the completion tracker's Day-0 facts dated 2026-10-16 and is superseded as a
+description of the current database.
 
-**An external commitment with real learners on a free-tier database with no backups is not a schedule
-risk; it is a data-loss risk.** Learner accounts and their progress would exist only in that instance.
-If it fails, there is nothing to restore, and the learners who were told to use it have lost their
-records. The same entry records auth email deliverability and DKIM as **not started** (F-06), which
-affects verification emails a real learner must receive.
+**What is now the gate.** Not the tier, but three facts that are presumed and not evidenced:
 
-This is a spend decision, which makes it the Founder's, not mine. Three options, and I have a
-recommendation:
-
-| Option | Effect | Cost |
+| # | Unverified fact | Consequence if absent |
 |---|---|---|
-| **A — Supabase Pro before any real learner** *(recommended)* | Managed backups, restore drill becomes possible, higher limits | Monthly subscription |
-| **B — Ship on free tier with manual dumps before every write** | No managed restore; recovery depends on the last dump being recent and tested | Staff time, and a real recovery gap |
-| **C — Defer real learners; launch to a controlled pilot only** | No external users until the database is paid for | Moves the external date |
+| 1 | That the Academy schema **and its data** live on the RDS instance, rather than RDS serving other databases while the Academy remains elsewhere | We would be launching real learners onto the instance we think is unused |
+| 2 | Backup retention on that instance | Point-in-time recovery may not extend far enough to matter |
+| 3 | That a restore has **actually been performed**, and when | A backup that has never been restored is a hope, not a backup |
 
-**I recommend A.** An external commitment makes "no backups" unacceptable, and it is the cheapest of
-the three in the only currency that matters here — a lost cohort's trust.
+The third is the one people skip and the one that fails. A restore drill on a disposable target, once,
+before launch, removes this risk almost entirely.
+
+**Also still open from the tracker:** auth email deliverability and DKIM for `quintt.co.in` are
+recorded as **not started** (F-06). With a paid, external cohort that is a hard blocker: a learner who
+never receives a verification email cannot join, and cannot pay.
+
+**A note on why this matters more than the date.** The Founder's concern is that the launch keeps
+slipping and excuses are being given to people who are waiting to pay. That is a real cost. But
+launching a paid product whose database has never been restored, and whose email may not arrive, would
+convert a delay into a refund event — and would cost far more credibility than a further delay
+explained honestly.
 
 ## 5. What we stop doing
 
@@ -126,13 +130,38 @@ release 2, after the endpoints exist.
 
 **This is the actual time saving.** Not designing faster — designing less, until something real works.
 
+## 5.1 The paid-launch conflict — the largest open question
+
+**D-49.** The Founder confirmed on 2026-12-12 that the launch is **paid**, and that the people waiting
+are ready to pay and join. That does not fit the four-screen first release: **S04, S05 and S06 contain
+no payment path.**
+
+Commercial work sits in Phase 4, which is frozen, with no payment provider approved (O6 open). So
+"paid launch" and "four screens" cannot both be true without one of three routes:
+
+| Route | What it needs | Effect on the date |
+|---|---|---|
+| **A — Out-of-band payment** *(recommended for this date)* | An invoice or transfer, and a manual step to grant access after payment clears. No payment code. | Keeps the four-screen critical path. Payment is real; the software does not take it. |
+| **B — Add C01–C03 to first release** | Unfreeze Phase 4, approve a payment provider, build checkout, simulated-to-live payment evidence, entitlements, expiry and the three route sets | Adds weeks, not days |
+| **C — Invite-only paid cohort** | Payment outside the product, enrolment by invitation, access provisioned per learner | Keeps scope; least automation |
+
+**Arena 1's recommendation: A now, B in release 2.** A paying learner can be onboarded honestly with an
+invoice and a manual grant. Building checkout before a single lesson has ever run live is the same
+mistake as designing nineteen screens before touching a database — and it is the mistake this
+re-baseline exists to stop.
+
+**What A requires that does not exist yet:** a documented manual access-grant procedure, and an
+entitlement that can be set by hand. `PATCH /v1/entitlements` is not in the route inventory, so even
+route A needs either that endpoint or a database write under the D-17 gate. That is a small piece of
+Platform work, and it should be estimated before the date is promised to anyone.
+
 ## 6. What is still unknown, and needed
 
 | # | Unknown | Why it matters |
 |---|---|---|
-| L1 | **Who the external commitment is, and the exact date** | The plan cannot be sequenced backwards without it. "External" is recorded; the counterparty and date are not |
+| L1 | **The exact date promised to the waiting cohort** | "External, people ready to pay" is now recorded. The specific date is still not in the vault, so the plan cannot be sequenced backwards from it |
 | L2 | Whether the launch is public or an invited cohort | Changes the risk profile of §4 and the onboarding need |
-| L3 | Paid or free at launch | Phase 4 commercial is frozen; if launch must take payment, the critical path grows substantially |
+| ~~L3~~ | **Answered 2026-12-12: paid launch.** See §5.1 — commercial flows are now on the critical path and need a route decision | Requires D-49 resolution |
 | L4 | Whether AWS validation (Phase 7) is required before this launch | The restart plan puts live data behind Phase 7 |
 
 ## 7. Proposed amendment to Phase 3
@@ -157,4 +186,5 @@ repository.
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.2 | 2026-12-12 | Corrected §4: the database is AWS RDS, not a free tier (D-48); the gate is now backup retention and a tested restore, plus DKIM. Added §5.1: a paid launch does not fit four screens, and three routes are put to the Founder (D-49). | Founder corrections, chat 2026-12-12. |
 | v0.1 | 2026-12-12 | Created after the Founder's answers: external commitment, four-screen first release, publish approved. Records the vertical-slice change, the critical path, the free-tier/no-backup risk as a spend decision, the stop-list, and a proposed Phase 3 amendment. | Arena 1 prepared. Founder approval of the strategy, the scope change and the infrastructure option is required. |

@@ -120,6 +120,44 @@ That is it. No new wrapper, no grid, no renamed class, no component split — ro
 declarations and two attribute additions. **A dispatch that asks for a restructure is wrong; refuse it
 and retarget the existing classes instead.**
 
+### 3.0a Correction — this composition needs one small JSX change
+
+**Recorded 2026-12-12, after 191F halted correctly.** §3.0 said eight CSS declarations and no DOM
+changes. That was wrong for one reason: **`ProgrammesScreen` has no figure element at all.** The
+composition cannot be produced by CSS alone, because there is nothing to position.
+
+What the code actually contains:
+
+| Needed | Actual |
+|---|---|
+| Screen wrapper | `.lumi-subscreen` — but it is **shared** by `PersonaSubScreen`, `PersonaPlaceholder` and `ProgrammesScreen` |
+| Stage element | **none** |
+| Figure element | **none** on this screen; `.lumi-figure` exists only on the persona landing page |
+| Cards list | `.lumi-programmes-grid` |
+
+So the correct minimum change is: **one JSX edit adding three elements** (a stage wrapper, a cards
+wrapper, a figure) plus the CSS block. That is a small, additive change — not the "complete
+restructuring" that earlier burned a day. The distinction matters: three added elements, existing
+class names preserved, tests unbroken.
+
+**Scope safety.** Because `.lumi-subscreen` is shared, page-level constraints must **not** be attached
+to it. Scope them to this screen only:
+
+```css
+.lumi-subscreen:has(> .lumi-programmes-grid) { max-width: 1200px; margin-inline: auto; padding-inline: 32px; padding-top: 88px; }
+```
+
+`ProgrammesScreen` gets its own wrapper so the constraint is local:
+
+```tsx
+<div className="lumi-screen">
+  <div className="lumi-stage">
+    <ul className="lumi-programmes-grid">…</ul>
+    <figure className="lumi-figure"><img src="/academy/personas/lumi-presenting.png" alt="" /></figure>
+  </div>
+</div>
+```
+
 ### 3.1 Defects the first build produced, 2026-12-12
 
 Recorded because they are the difference between "the spec was not followed" and "the spec was wrong".
@@ -421,6 +459,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.9 | 2026-12-12 | Corrected §3.0: `ProgrammesScreen` has no figure element, so CSS alone cannot create the composition. The minimum change is three added elements plus CSS; `.lumi-subscreen` must not be constrained because it is shared. Adds §3.0a. | Arena 1, after 191F halted correctly. |
 | v0.8 | 2026-12-12 | Added 3.0: the discovery composition needs about eight CSS declarations and no DOM restructuring; renaming or re-nesting classes is what breaks tests and drives churn. | Arena 1, after a failed build attempt. |
 | v0.7 | 2026-12-12 | Founder confirmed presenting pose + figure right, content left. Recorded as a dated decision. | Founder, chat 2026-12-12. |
 | v0.6 | 2026-12-12 | **Figure moved to the right.** The presenting pose's arm sweeps to the viewer's left, so figure-right makes the gesture point into the content; the study's figure-left assumed hands-in-pockets. Adds 3.1 (eight layout defects the first build produced, all invisible to DOM inspection) and 8.1 (accessible names must stay programme-specific; the first rebuild regressed them). | Founder, chat 2026-12-12. |
