@@ -347,6 +347,33 @@ not a markup change**, and it is what the old tests were in fact protecting.
 **Verification.** A test must be able to find each card's action by its programme-specific name.
 "All buttons say View programme" is a defect, not a design.
 
+## 8.2 Colour is a pair, not a value — measured inventory
+
+**Recorded 2026-12-12 after the vermilion link failure (D-69) and the full audit (D-70).**
+
+The vault long carried "vermilion `#EB4418`: black 5.37:1 pass, white 3.91:1 fail" as a settled
+contrast fact. **It is only true against pure black and pure white.** Measured against the actual
+surfaces in use — glass mean `rgb(251,240,226)` and cream `rgb(246,228,205)` — vermilion is **3.47:1 and
+3.15:1**, and it fails at every size below the large-text threshold.
+
+**Rule: a colour does not have a contrast ratio. A pair does.** Any inherited "this colour passes"
+statement must be re-measured against the surface it actually sits on.
+
+**Measured inventory (all text colours, 192K):** 25 of 28 pass.
+
+| Failing | Value | Ratio (glass / cream) |
+|---|---|---|
+| `.where-to-continue-link` | `#EB4418` 17 px | **3.47 / 3.15** — live defect on a rendered screen |
+| `.crumb-sep` | `#6b7560` 13 px | **4.30 / 3.89** |
+| `.lumi-note-ask` bare text | `#EB4418` 13 px | 3.47 / 3.15 — latent |
+
+**Passing, for reference:** ink `#243518` **11.68**, body `#4a5a3c` **6.62**, maroon hover `#3D1219`
+**14.37**, `.lumi-menu-access` at 0.85 opacity **7.54**, black on vermilion **5.37**.
+
+**Vermilion's standing rule:** valid as a **surface**, as an **icon fill**, and as **text on ink**. **Not
+valid as text on a light surface** below 24 px, or below 18.66 px bold. Where a link needs brand warmth,
+the affordance must come from the **underline**, not the hue.
+
 ## 9. Glass and contrast
 
 Apply the approved glass recipe to every card, the note panel, the tab strip and the top bar band:
@@ -513,6 +540,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.12 | 2026-12-12 | Added §8.2: colour is a pair, not a value. Records the full 28-colour measured inventory, the three failures including a live one on a rendered screen, and vermilion's standing rule (surface, icon fill, text on ink only). | Arena 1, from D-69/D-70. |
 | v0.11 | 2026-12-12 | Added §3.3: the summary line is an aggregate and each progress bar is a per-programme percentage with `aria-valuemax="100"`; a dispatch must derive a progress value from the fixture rather than assert a guessed one. | Arena 1, after dispatching a wrong `aria-valuenow`. |
 | v0.10 | 2026-12-12 | Added §3.2: when a recovered test and the fixtures disagree, the fixture data decides and the test string is amended; classify a test under §12.2 before acting; a zero-diff instruction does not authorise copying a fault. | Arena 1, after the S05 recovery conflict. |
 | v0.9 | 2026-12-12 | Corrected §3.0: `ProgrammesScreen` has no figure element, so CSS alone cannot create the composition. The minimum change is three added elements plus CSS; `.lumi-subscreen` must not be constrained because it is shared. Adds §3.0a. | Arena 1, after 191F halted correctly. |
