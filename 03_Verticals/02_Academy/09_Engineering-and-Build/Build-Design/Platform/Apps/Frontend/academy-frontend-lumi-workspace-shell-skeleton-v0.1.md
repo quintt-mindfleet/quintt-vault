@@ -444,6 +444,28 @@ screens cheap.
 **What none of these do is choose the design.** They fix *where* geometry lives. The figure side, the
 note column and the type scale are already decided (D-55, §3, §7 of the pattern spec).
 
+## 5.2 Workbench first — evidence from F15
+
+**192G produced the strongest argument yet for building the workbench before more screens.** Authoring
+CSS for `LumiNote` against a component that had never rendered produced **class-name mismatches in three
+places, in both directions**:
+
+| Component had | CSS expected | Result |
+|---|---|---|
+| `.lumi-note-inner`, `.lumi-note-content` | a single grid root | two useless wrappers |
+| an **empty `.lumi-note-avatar` div** | `img.lumi-note-headshot` | no image would ever appear |
+| `.lumi-note-action` (a `ReactNode`) | `.lumi-note-ask` as a `button` | a `div` styled as a button — not keyboard focusable |
+
+**None of these is visible to a test, a typecheck, or a code review.** All three would have been obvious
+in one second on a rendered page.
+
+**Therefore: the workbench is not documentation, it is an instrument.** It renders every density with the
+real chrome, so a mismatch between a component and its styles shows up immediately. Every dispatch spent
+on a screen that cannot be seen is a dispatch that will need a second one once it is.
+
+**Revised order:** tokens and layers → **workbench** → wire `LumiNote` into it → then screens onto the
+shell. The workbench costs roughly one dispatch and pays for itself the first time a class mismatches.
+
 ## 6. How to build it, in the order that costs least
 
 **Step 0 — correct the tree first.** F9 is in the worktree: `.lumi-screen` stacked on `.lumi-subscreen`
@@ -484,6 +506,7 @@ D12 navigation, D14 Lumi workspace, L7 top-bar glass); and
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.9 | 2026-12-12 | Added §5.2: the F15 class mismatches (three, in both directions, invisible to tests and typecheck) make the **workbench an instrument rather than documentation**; order revised to build it before more screens. | Arena 1, from 192G. |
 | v0.8 | 2026-12-12 | Added §2.2a-vi F15: `LumiNote.tsx` fails `tsc` with a missing `LUMI_NOTE_COPY` export, so the note has never rendered while 73 tests passed — vitest does not typecheck. `tsc --noEmit` now joins the gate; probe before repairing. | Arena 1, from 192D. |
 | v0.7 | 2026-12-12 | Added §2.2a-v F14: the breadcrumb is built as a **glass pill** (56 px + 24 px margin = 80 px) while the approved studies show plain 13 px text, so the empty band is a breadcrumb styling defect, not a phantom offset or a tab row. Removing the pill recovers ~56 px. | Arena 1, from the 192C measurement. |
 | v0.6 | 2026-12-12 | Added §2.2a-iv: **navigation ruled** — the six items are the workspace landing's **tiles** (register D14), not a global tab strip; screens carry only their own local tabs where the study shows them; S04 has none, S05 has four after the title. The frame exposes an optional `tabs` slot. | Arena 1, per the Founder's direction that this is my decision. |
