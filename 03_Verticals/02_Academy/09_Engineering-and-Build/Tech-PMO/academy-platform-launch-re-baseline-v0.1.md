@@ -15,8 +15,18 @@ tags: [academy, launch, plan, scope, vertical-slice, phase-3, risk]
 # Launch re-baseline: vertical slices and first-release scope (v0.1)
 
 **Why this exists.** The Founder recorded on 2026-12-12 that the 5 December date was an
-**external commitment from people waiting to pay and join**, that the first release is the **four
-screens the API already supports**, and that publishing the loaded curriculum is **approved**. Those three answers change the governing plan:
+**external commitment from people waiting to pay and join**, that publishing the loaded curriculum is
+**approved**, and that Razorpay is the standing payment vendor.
+
+**Then, on 2026-12-12, the Founder rejected the reduced-release scope outright:** *"we need to complete
+the full phases of development… we are not skipping anything and launching an unfinished product, just
+because we are late to launch. You will never skip a phase just because we are delayed."*
+
+**That ruling governs this document, and it overturns §2 and §5 below.** The four-screen first release
+is withdrawn. Launch is Phase 10 (G4), after Phases 3 through 9 are built and accepted. What survives
+from the earlier analysis is the work on **how we move**, not **what we ship**: vertical slices instead
+of design-all-then-connect, one concern per dispatch, and evidence over claims. The time saved comes
+from pace and from working in parallel where the plan allows — **never from dropping a phase.** Those three answers change the governing plan:
 [[academy-tech-pmo-restart-phase-plan-v1.0|the restart phase plan]] sequences design by phase and defers
 all live data until Phase 7. This document records the change, the critical path, and the risks that
 are now business decisions rather than technical ones.
@@ -44,53 +54,61 @@ accounts") becomes "on the live API with published curriculum and synthetic lear
 a scope change to an accepted phase and needs the Founder's approval, recorded as a decision. Phases 4
 and 5 (commercial, AI and support) stay frozen; they are release 2.
 
-## 2. First release — the four screens, and why these four
+## 2. Launch scope — the full phase plan, nothing removed
 
-The learner journey that already has live routes:
+**Ruled by the Founder, 2026-12-12.** Launch happens at **Phase 10 / G4**, after Phases 3, 4, 5, 6, 7,
+8 and 9 are each built and accepted against their own done-when. **No phase is skipped, deferred or
+merged to buy time.**
 
-| Screen | Live route | State |
-|---|---|---|
-| **S04 Programmes** | `GET /v1/programmes`, `GET /v1/preview`, `GET /v1/entitlements` | Routes exist |
-| **S05 My learning** | `GET /v1/progress` | Route exists |
-| **S06 Lesson list** | `GET /v1/direct/programmes/:programme/lessons` | Route exists |
-| **S06 Lesson + progress** | `GET /v1/lessons/:id`, `POST /v1/lessons/:id/progress` | Routes exist; **progress persists** |
-
-**This is the product.** A learner finds a programme, opens a real lesson from the approved curriculum,
-completes it, and the completion is saved. Everything else is release 2.
-
-**Explicitly out of first release** — because the routes do not exist, not because the design is
-unfinished:
-
-| Out | Blocking fact |
-|---|---|
-| S07 Ask Lumi | Tutor chat has no route; `tutor.allowed` is false |
-| S08 Practice | No practice route |
-| S11 Results, feedback, certificates | No results or certificate route |
-| C01–C03 commercial | Phase 4 frozen; payment provider not approved |
-| S09, S10 assessment and review | No submission or review route |
-| S12 Orbi, S13–S14 account | Support and account routes exist in part; not needed for a lesson |
-| B2B, platform users | Phases 8 and 9 frozen |
-| S01 login, S02 verification, S16 onboarding | Auth exists; onboarding and verification flows are Phase 3 UI and can follow the four screens |
-
-## 3. Critical path
-
-Ordered. Each step is a single concern with one deciding piece of evidence.
-
-| # | Step | Blocks | Evidence that closes it |
+| Phase | Status | Done when | Founder decision needed first |
 |---|---|---|---|
-| 1 | Finish S04 composition (CSS only, dispatch 191F) | S04, then S05 | Screenshot with title inside the container, no empty band |
-| 2 | **Publish the curriculum** (approved 2026-12-12) | Any learner seeing a lesson | Publish run output: N rows published, 0 refused by the 0019 trigger; ledger re-run recorded |
-| 3 | Connect S04 to `/v1/programmes`, `/v1/preview`, `/v1/entitlements` | S04 approval | Screenshot showing real programme names, not `Example programme A` |
-| 4 | S05 in working density, connected to `/v1/progress` | S05 approval | Real progress counts from the database |
-| 5 | S06 lesson list, connected to the direct lessons route | S06 | Real lesson titles listed in order |
-| 6 | S06 lesson body and `POST /v1/lessons/:id/progress` | The core loop | Complete a lesson; reload; progress persists |
-| 7 | WCAG 2.2 AA pass on the four screens | Launch | Measured ratios, keyboard-only run, reduced-motion check |
-| 8 | **Infrastructure decision** (see §4) | Any real learner | Founder decision recorded |
-| 9 | Deployment and domain | Launch | Live URL serving the four screens against the hosted database |
-| 10 | **G4 launch decision** | Launch | Founder's recorded decision |
+| 0 Restart foundation | Not accepted | Gate run on the consolidation branch | D-04 toolchain pin |
+| 1 Content in the database | Accepted (D-31, D-23) | — | — |
+| 2 Identity and access | Accepted (D-36) | — | — |
+| **3 Learner experience** | **In progress** | Learner journey end to end, WCAG 2.2 AA recorded | O1, O2 (palette, leaf-green hex), O3 (mobile behaviour) |
+| 4 Commercial and assessment | Frozen | Simulated payment and human-review paths tested; no automatic pass or certificate | **O6** (offer, terms, sandbox provider), **O7** (FQP placement) |
+| 5 AI and support | Frozen | Denial and safe-stop tested, a denied request staying denied | **O5** (T17 persona charter and audience) |
+| 6 Mac consolidation | Parked | Founder runs one command set; output compared with restart results | Mac access (O-2) |
+| 7 AWS validation (G1) | Not started | Founder review of the working B2C build recorded | Explicit AWS authority; Phases 0–6 accepted |
+| 8 B2B (G2) | Frozen | Founder review; cross-account and seat-privacy negative tests | D-604, D-647 holds in force |
+| 9 Platform operations (G3) | Frozen | Founder review; negative scope tests per role | — |
+| 10 Production and launch (G4) | Not started | The separate Founder launch decision recorded | **Production, data and DNS authority for T56** |
 
-**Steps 2 and 8 are the two that are not design work, and they are the ones most likely to move the
-date.**
+**Four decisions block phases from starting.** They are named O5, O6, O7 and the O1–O3 token set, and
+they are all Founder decisions. **They are now on the critical path** — a phase cannot begin without
+its decision, so time spent not deciding is time added to the end. O5 (persona charter and audience)
+gates all of Phase 5. O6 (offer, terms, sandbox provider) gates all of Phase 4. O7 (FQP placement)
+gates T28 inside Phase 4.
+
+**Razorpay does not bypass Phase 4 (D-50).** The vendor is agreed, and the pre-restart platform already
+ran `POST /v1/enrollments/:id/payments` and `POST /v1/webhooks/razorpay`. Phase 4 nonetheless requires
+*simulated* payment paths tested first, with live charging out of scope, because that is the phase's
+rule. Live charging returns at Phase 10 cutover, not at Phase 4 sign-off.
+
+## 3. Critical path — to Phase 10, not to a reduced release
+
+Ordered. Each line is a gate that must be closed by evidence, not by a claim.
+
+| # | Gate | Blocks | Evidence that closes it |
+|---|---|---|---|
+| 1 | **Finish Phase 3** — S04 to S16 in sequence, live data, WCAG 2.2 AA | Phase 4 entry | Sentry-by-sentry screenshots plus a keyboard-only run; each screen renders real data |
+| 2 | **Publish the curriculum** (approved; D-46) | Any learner, in any phase | Publish run: N rows published, none refused by the 0019 trigger; ledger re-run recorded |
+| 3 | **O1–O3 decided** — palette, leaf-green hex, mobile behaviour | Phase 3 final tokens | Founder decision recorded |
+| 4 | **O6, O7 decided** — offer, terms, sandbox provider; FQP placement | Phase 4 entry, T28 | Founder decisions recorded |
+| 5 | **Phase 4 accepted** — simulated payment, entitlements, expiry, assessment paths | Phase 7–10 | Simulated payment and human-review tests; no automatic pass or certificate |
+| 6 | **O5 decided** — persona charter and audience | Phase 5 entry | Founder decision recorded |
+| 7 | **Phase 5 accepted** — denial and safe-stop | Phase 10 | A denied request stays denied after a later re-check |
+| 8 | **Phase 6 accepted** — Mac consolidation | **Phase 7 entry** | Founder runs one command set; output compared with restart results |
+| 9 | **Phase 7 (G1)** — AWS validation on synthetic data | Phase 8 | Founder review of the working B2C build recorded; AWS authority |
+| 10 | **Phase 8 (G2)** — B2B | Phase 9–10 | Founder review; cross-account and seat-privacy negative tests |
+| 11 | **Phase 9 (G3)** — platform operations | Phase 10 | Founder review; negative scope tests per role |
+| 12 | **Durability proven** — backup retention and one performed restore | Phase 10, T58 | Restore output on a disposable target, dated |
+| 13 | **Phase 10 (G4)** — production tests, cutover, monitoring | **Launch** | Founder's recorded launch decision; production, data and DNS authority for T56 |
+
+**The gates that have never run are the ones that worry me.** Phase 6 is *parked* on Mac access, and
+Phase 7 cannot start until Phases 0–6 are accepted. That means the AWS validation gate and everything
+after it sits behind a step that has not been performed once. Confirming Mac access is the cheapest
+thing on this list and it unblocks the longest chain.
 
 ## 4. The risk that outranks the schedule — corrected 2026-12-12
 
@@ -120,78 +138,85 @@ launching a paid product whose database has never been restored, and whose email
 convert a delay into a refund event — and would cost far more credibility than a further delay
 explained honestly.
 
-## 5. What we stop doing
+## 5. What this changes about pace
 
-To protect the critical path, design work pauses on everything without a live route: S07, S08, S09,
-S10, S11, S12, S13–S14, S15, S16, B2B, the platform screens, and commercial. Their studies are
-approved and recorded in
-[[academy-frontend-screen-build-plan-and-study-register-v0.1|the screen build plan]]; they resume in
-release 2, after the endpoints exist.
+**Nothing is dropped.** The saving comes from three places, none of which removes a phase.
 
-**This is the actual time saving.** Not designing faster — designing less, until something real works.
+**5.1 Sequential screens, not batches.** Design and connect one screen at a time. A screen is not
+accepted until it renders live data. This is why S04 stalled for seven dispatches: it was briefed as a
+batch of changes rather than one verified step.
 
-## 5.1 The paid-launch conflict — the largest open question
+**5.2 One concern per dispatch.** Every dispatch has exactly one deciding number or screenshot. Large
+multi-step dispatches invite the executor to iterate indefinitely, which is what cost a day and $10 on
+191D/191E.
 
-**D-49.** The Founder confirmed on 2026-12-12 that the launch is **paid**, and that the people waiting
-are ready to pay and join. That does not fit the four-screen first release: **S04, S05 and S06 contain
-no payment path.**
+**5.3 Parallelism inside the plan, where it is safe.** The plan is largely sequential because later
+phases depend on earlier ones, but four things can run in parallel with Phase 3 and each removes
+weeks from the end:
 
-Commercial work sits in Phase 4, which is frozen, with no payment provider approved (O6 open). So
-"paid launch" and "four screens" cannot both be true without one of three routes:
-
-| Route | What it needs | Effect on the date |
+| Parallel track | Depends on | Why it can start now |
 |---|---|---|
-| **A — Out-of-band payment** *(recommended for this date)* | An invoice or transfer, and a manual step to grant access after payment clears. No payment code. | Keeps the four-screen critical path. Payment is real; the software does not take it. |
-| **B — Add C01–C03 to first release** | Unfreeze Phase 4, approve a payment provider, build checkout, simulated-to-live payment evidence, entitlements, expiry and the three route sets | Adds weeks, not days |
-| **C — Invite-only paid cohort** | Payment outside the product, enrolment by invitation, access provisioned per learner | Keeps scope; least automation |
+| **O5, O6, O7 and O1–O3 decided** | Founder only | These are decisions, not builds. They gate Phases 4 and 5 at their entry, so deciding now costs nothing and unblocks later |
+| **Backups and a tested restore** | Engineering | Phase 10 requires recovery exercises (T58); doing the first restore drill now means it is proven when it is needed |
+| **DKIM and auth email deliverability** | Engineering | Recorded as not started (F-06). Needed by real learners at Phase 10, and testable long before |
+| **Phase 6 Mac consolidation** | Mac access (O-2) | Parked, and Phase 7's entry requires Phases 0–6 accepted. Confirming Mac access unblocks a gate that is currently the only one that has never run |
 
-**Update 2026-12-12 (D-50).** Razorpay is the standing vendor and is evidenced in the pre-restart
-platform: `POST /v1/enrollments/:id/payments` creates an order, `POST /v1/webhooks/razorpay` verifies
-the HMAC and is idempotent on `provider_reference`, and the pilot blueprint records the same path
-working. So route B is **not new invention** — it is restoring a path the product already had.
+**What is explicitly *not* a time saving:** shipping with a phase unbuilt, taking real payments before
+Phase 10 cutover, or launching on unverified infrastructure. Those convert a delay into a defect.
 
-That helps, but it does not make B cheap. The restart phase plan still places checkout in Phase 4,
-frozen, with live charging out of scope, and the current route inventory does not include the payment
-routes. Restoring them means unfreezing Phase 4, re-constituting the commercial chain, and testing it
-with real money. **It is a known path, not a short one.**
+## 5.4 Payment, given the no-skip ruling
 
-Two facts from the blueprint that bear on a paid launch:
+**The question changed.** With no phase skipped, payment is no longer a scope choice between "invoice
+now" and "checkout later" — Phase 4 builds the commercial chain and Phase 10 turns it on. Razorpay is
+the vendor, and this is settled precedent rather than a new decision (D-50):
 
-- **A house precedent for route A already exists.** Sponsored seats are priced INR 3,500–5,000 and
-  "invoiced, paid outside Razorpay". Invoice-and-grant is not improvisation; it is how sponsored seats
-  have been sold.
-- **The coupon zero-net defect (blueprint A1) is a launch risk.** If a coupon's quote is null or net
-  ≤ 0, the API must return 422 `COUPON_NOT_APPLICABLE`. If the first offer includes a discount and this
-  is not fixed, the paid launch ships a revenue defect on day one.
+- `POST /v1/enrollments/:id/payments` creates the order, server re-priced and coupon-aware
+- `POST /v1/webhooks/razorpay` verifies the HMAC and is idempotent on `provider_reference`
+- The pilot blueprint records the whole path as sound, including webhook amount match and coupon
+  redemption
 
-**Arena 1's recommendation stands: A now, B in release 2.** A paying learner can be onboarded honestly with an
-invoice and a manual grant. Building checkout before a single lesson has ever run live is the same
-mistake as designing nineteen screens before touching a database — and it is the mistake this
-re-baseline exists to stop.
+**Three things must be true before Phase 4 can be called accepted:**
 
-**What A requires that does not exist yet:** a documented manual access-grant procedure, and an
-entitlement that can be set by hand. `PATCH /v1/entitlements` is not in the route inventory, so even
-route A needs either that endpoint or a database write under the D-17 gate. That is a small piece of
-Platform work, and it should be estimated before the date is promised to anyone.
+1. **Simulated first.** Phase 4's done-when is *simulated* payment paths tested, with live charging out
+   of scope. Restoring the parked routes does not change that; live charging belongs to Phase 10.
+2. **O6 decided.** Phase 4 cannot enter without the offer, terms and sandbox provider settled. This is
+   the single largest schedule exposure in the plan, because it gates an entire phase and it is a
+   decision, not a build.
+3. **The coupon zero-net defect fixed.** Blueprint item A1: a coupon whose quote is null or net ≤ 0 must
+   return 422 `COUPON_NOT_APPLICABLE`. On a discounted paid launch, leaving this open ships a revenue
+   defect at cutover.
+
+**Invoice-paid sponsored seats remain a real commercial path** — the blueprint prices them at INR
+3,500–5,000, paid outside Razorpay — and that is a sales mechanism, not a shortcut around Phase 4.
 
 ## 6. What is still unknown, and needed
 
 | # | Unknown | Why it matters |
 |---|---|---|
-| L1 | **The exact date promised to the waiting cohort** | "External, people ready to pay" is now recorded. The specific date is still not in the vault, so the plan cannot be sequenced backwards from it |
-| L2 | Whether the launch is public or an invited cohort | Changes the risk profile of §4 and the onboarding need |
-| ~~L3~~ | **Answered 2026-12-12: paid launch.** See §5.1 — commercial flows are now on the critical path and need a route decision | Requires D-49 resolution |
-| L4 | Whether AWS validation (Phase 7) is required before this launch | The restart plan puts live data behind Phase 7 |
+| L1 | **The date promised to the waiting cohort** | Still not in the vault. With a full-phase launch, the honest answer to those people is a date derived from §3 — and it will be later than they were told. That conversation is unavoidable and better held once, with a plan, than again as an excuse |
+| L2 | **O1–O3, O5, O6, O7** | Five Founder decisions gate Phases 3, 4 and 5 at their entry. Undecided means the phase cannot start, so each day undecided is a day added at the end |
+| L3 | **Mac access (O-2)** | Phase 6 is parked and Phase 7's entry requires it. Nothing from G1 onward can begin until this is confirmed |
+| L4 | **AWS authority** | Phase 7's entry requires explicit authority, and Phase 10 needs production, data and DNS authority for T56 |
+| L5 | Whether the Academy schema and data live on the RDS instance, and its backup retention | Presumed, not evidenced (D-48) |
 
-## 7. Proposed amendment to Phase 3
+**L2 and L3 are the two that cost the most and are the cheapest to close.** Neither is engineering work.
 
-> **Phase 3 — Learner experience.** Done when the four first-release screens (S04, S05, S06 lesson list,
-> S06 lesson body) run end to end **on the live API against published curriculum**, with learner
-> accounts synthetic, lesson completion persisted, and WCAG 2.2 AA checks recorded. Everything else in
-> the learner journey is release 2.
+## 7. Phase 3 definition of done — amended, consistent with the no-skip ruling
+
+> **Phase 3 — Learner experience.** Done when the learner journey (S04 discovery through S16 onboarding)
+> runs end to end **on the live API against published curriculum**, with learner accounts synthetic,
+> lesson completion persisted, and WCAG 2.2 AA checks recorded, using final tokens from O1–O3.
 
 This replaces "learner journey tested end to end on synthetic accounts", which permitted fixtures
-throughout and did not require anything to persist.
+throughout and did not require anything to persist. It **narrows nothing** — it requires more than the
+original text did, which is consistent with building every phase rather than trimming one.
+
+## 8. What this document is not
+
+It is not a schedule. It records the ruling, the gates and the order, and it names what must be
+decided. A defensible date requires L2 and L3 closed and an estimate for the remaining phases; until
+then any date is a guess dressed as a commitment, and this vault has already lost one plan to
+plausible-sounding values that were never true.
 
 ## Sources
 
@@ -205,6 +230,7 @@ repository.
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.4 | 2026-12-12 | **Founder rejected the reduced-release scope: no phase is skipped; launch is Phase 10 (G4).** §2 rewritten to the full phase plan with each phase's done-when and blocking decision; §5 rewritten from a stop-list to pace, with four safe parallel tracks. The four-screen release is withdrawn. Vertical slices and one-concern-per-dispatch survive as pace discipline, not as scope reduction. | Founder, chat 2026-12-12. |
 | v0.3 | 2026-12-12 | D-50: Razorpay is the standing vendor and route B is a restoration, not an invention; adds the invoice-paid sponsored-seat precedent and the coupon zero-net defect to §5.1. Recommendation unchanged. | Founder, chat 2026-12-12. |
 | v0.2 | 2026-12-12 | Corrected §4: the database is AWS RDS, not a free tier (D-48); the gate is now backup retention and a tested restore, plus DKIM. Added §5.1: a paid launch does not fit four screens, and three routes are put to the Founder (D-49). | Founder corrections, chat 2026-12-12. |
 | v0.1 | 2026-12-12 | Created after the Founder's answers: external commitment, four-screen first release, publish approved. Records the vertical-slice change, the critical path, the free-tier/no-backup risk as a spend decision, the stop-list, and a proposed Phase 3 amendment. | Arena 1 prepared. Founder approval of the strategy, the scope change and the infrastructure option is required. |
