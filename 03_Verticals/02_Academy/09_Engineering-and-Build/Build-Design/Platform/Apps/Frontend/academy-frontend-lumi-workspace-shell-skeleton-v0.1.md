@@ -252,6 +252,37 @@ ship-wide chrome; it is one possible filler for that slot.
 **read the approved study before writing a dispatch about composition.** Prose about a design is a guess;
 the study is the design.
 
+## 2.2a-iv Ruling — the navigation model (Arena 1, 2026-12-12)
+
+The Founder directed that this is a design and technical decision for Arena 1 to make, not a question for
+him. **Ruling: the approved studies govern. The six-item row is not a tab strip on every screen.**
+
+| Level | What it is | Source |
+|---|---|---|
+| Persona home | the four personas | approved study, already built |
+| **Workspace landing** | the persona with **six tiles** on the other side (figure left per D-55) | register D14; `LUMI_MENU` feeds these six |
+| **A screen** | **no global tab row.** Only its own local tabs where its study shows them | S04 study: none; S05 studies: four |
+
+**This dissolves the contradiction instead of choosing a side.** `LUMI_MENU`'s six items were never
+meant to be a tab strip — D14 records them as **the six tiles on the workspace landing**. The build
+turned tiles into tabs, which is why every screen carries a row no study shows. The six items keep their
+home; they just stop appearing as chrome on screens that never had them.
+
+**Per-screen tabs are therefore real where the study shows them:**
+
+- **S04 — no tabs.** `← Personas` and the header are the only wayfinding. Confirmed by the Founder.
+- **S05 — four local tabs:** `Overview / My programmes / Progress / Career pathways`, current item
+  underlined, sitting **after the title and lead**.
+
+**Consequence for the shell.** The frame provides an **optional `tabs` slot below the lead line**. A
+screen passes its own items or nothing. There is no global tab row, and `WorkspaceTabs` becomes the
+landing's **tile** renderer rather than ship-wide chrome.
+
+**What this costs.** A learner on S04 has no direct route to S05 from the screen. That is acceptable and
+it is what the design shows: the workspace landing is the hub, the tiles are the navigation, and a screen
+is a place you return from rather than a tab you flick between. Adding a row of tabs to every screen to
+save one click would replace an approved composition with a conventional one.
+
 ## 2.3 Defect F10 — the navigation exists in four places
 
 The probe found one source of truth and three copies:
@@ -391,6 +422,7 @@ D12 navigation, D14 Lumi workspace, L7 top-bar glass); and
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.6 | 2026-12-12 | Added §2.2a-iv: **navigation ruled** — the six items are the workspace landing's **tiles** (register D14), not a global tab strip; screens carry only their own local tabs where the study shows them; S04 has none, S05 has four after the title. The frame exposes an optional `tabs` slot. | Arena 1, per the Founder's direction that this is my decision. |
 | v0.5 | 2026-12-12 | Added §2.2a-iii F13 from reading the approved studies as images: the tab row comes **after** the title, it is **per-screen** and absent from S04 entirely, and the six-item LUMI_MENU appears in none of the S04/S05 studies. 192B was correctly halted; its premise was wrong. F12's 332 px must be measured elsewhere. | Arena 1, from the studies. |
 | v0.4 | 2026-12-12 | **F11 corrected:** the title already has `id` and `tabIndex={-1}` and focus works; the defect was the spec's invented `[data-screen-title]` selector matching nothing. Adds F12: 332 px before the title is the base state, most of it the per-screen tab row, so the shell must own both the tab row and the vertical rhythm. | Arena 1, from the 191Z tree. |
 | v0.3 | 2026-12-12 | Added §2.2a F11: `data-screen-title` is absent from the DOM, so the §10 focus rule never matched anything and title-keyed measurements return null; the shell must own the title element. Added §2.2b: a removal dispatch must enumerate every artefact of the change. | Arena 1, from the 191Y probe. |
