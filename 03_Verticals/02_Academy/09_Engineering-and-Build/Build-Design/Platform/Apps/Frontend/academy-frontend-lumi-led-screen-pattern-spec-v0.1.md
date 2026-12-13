@@ -424,9 +424,21 @@ it. Depth is not one value; it encodes height.
 
 **Action hierarchy inside a callout**, which the box currently also gets wrong: `Skip introduction` and
 `Next` are both plain bordered boxes, so neither looks primary. **One primary per view (§8)** applies
-inside a callout too — `Next` becomes the vermilion pill with **ink text** (black-on-vermilion is 5.37:1,
-the ruled pass; white would be 3.91:1 and fails), and `Skip introduction` becomes a quiet **ink text
-button with an underline**, not a second bordered box.
+inside a callout too — `Next` becomes the vermilion pill, and `Skip introduction` becomes a quiet **ink
+text button with an underline**, not a second bordered box.
+
+**Text on vermilion — measured, not assumed.** I wrote "ink text" here first, and it was wrong:
+
+| Pair | Ratio |
+|---|---|
+| **`#000000` on `#EB4418`** | **5.37:1 — passes**, and is what `--on-accent` already specifies |
+| `#FFFFFF` on `#EB4418` | 3.91:1 — fails |
+| `#243518` (ink) on `#EB4418` | **3.36:1 — fails** |
+
+**So text on a vermilion surface is black, not ink.** The existing `--on-accent: #000000` was already
+right; my instinct to make it "ink" was not. This is the third instance of the same error in this
+document — vermilion's contrast depends entirely on the pair, and the correct answer differs for
+vermilion-as-text, vermilion-as-surface, and ink-as-text.
 
 **Persona attribution.** A callout that speaks in Lumi's voice should say so, using the same pattern as
 the note: `lumi-headshot.png` at 32 px, the label `Lumi · AI` at 13 px, then the message. This is
@@ -585,6 +597,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.14 | 2026-12-12 | Corrected §9.1: text on vermilion is **black** (5.37:1), not ink — ink measures 3.36:1 and fails; white 3.91:1 and fails. `--on-accent: #000000` was already right. Third instance of the same pairing error. | Arena 1, corrected by 192N. |
 | v0.13 | 2026-12-12 | Added §9.1: the intro box is missing the whole glass recipe (five properties named), needs a larger shadow than a card because it floats, one primary per view inside a callout, and persona attribution via the headshot. | Founder observation 2026-12-12. |
 | v0.12 | 2026-12-12 | Added §8.2: colour is a pair, not a value. Records the full 28-colour measured inventory, the three failures including a live one on a rendered screen, and vermilion's standing rule (surface, icon fill, text on ink only). | Arena 1, from D-69/D-70. |
 | v0.11 | 2026-12-12 | Added §3.3: the summary line is an aggregate and each progress bar is a per-programme percentage with `aria-valuemax="100"`; a dispatch must derive a progress value from the fixture rather than assert a guessed one. | Arena 1, after dispatching a wrong `aria-valuenow`. |
