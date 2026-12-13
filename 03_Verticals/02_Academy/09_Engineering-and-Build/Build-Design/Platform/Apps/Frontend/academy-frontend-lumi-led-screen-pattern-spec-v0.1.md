@@ -103,6 +103,23 @@ Top to bottom:
 The discovery layout is deliberately **asymmetric**. Do not tidy it into an even grid; the asymmetry
 is what makes the screen feel composed rather than filled.
 
+### 3.0 Implementation approach — no DOM restructuring
+
+**Recorded 2026-12-12 after a build attempt burned hours on a "complete restructuring".** The
+discovery layout does **not** need new container elements, a new grid, or renamed classes. Renaming
+or re-nesting is what breaks the existing tests and drives the churn. Two CSS facts achieve the target
+composition:
+
+1. **The screen wrapper keeps its existing class** and gains `max-width`, `margin-inline: auto`,
+   `padding-inline`, and a top padding that clears the fixed bar.
+2. **The figure is positioned absolutely** inside the existing stage element (`position: relative` on
+   the parent, `position: absolute; right: 0; bottom: 0` on the figure), and the card list gets a
+   `max-width` under 100% so the right third stays clear.
+
+That is it. No new wrapper, no grid, no renamed class, no component split — roughly eight CSS
+declarations and two attribute additions. **A dispatch that asks for a restructure is wrong; refuse it
+and retarget the existing classes instead.**
+
 ### 3.1 Defects the first build produced, 2026-12-12
 
 Recorded because they are the difference between "the spec was not followed" and "the spec was wrong".
@@ -404,6 +421,7 @@ Approved S05 studies; the D-37 pose mapping; the measured contrast in the confir
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.8 | 2026-12-12 | Added 3.0: the discovery composition needs about eight CSS declarations and no DOM restructuring; renaming or re-nesting classes is what breaks tests and drives churn. | Arena 1, after a failed build attempt. |
 | v0.7 | 2026-12-12 | Founder confirmed presenting pose + figure right, content left. Recorded as a dated decision. | Founder, chat 2026-12-12. |
 | v0.6 | 2026-12-12 | **Figure moved to the right.** The presenting pose's arm sweeps to the viewer's left, so figure-right makes the gesture point into the content; the study's figure-left assumed hands-in-pockets. Adds 3.1 (eight layout defects the first build produced, all invisible to DOM inspection) and 8.1 (accessible names must stay programme-specific; the first rebuild regressed them). | Founder, chat 2026-12-12. |
 | v0.5 | 2026-12-12 | Added 12.1: the S05 summary line aggregates across programmes while each card shows its own count, so the two read as a contradiction; recorded the "Across your programmes" wording and the drop-on-single-programme rule. Plinth confirmed deferred and out of scope (D-43). | Founder ruled the plinth out of scope, chat 2026-12-12. Q9 copy open. |
