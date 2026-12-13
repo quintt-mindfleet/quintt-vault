@@ -23,6 +23,11 @@ enforcement rule.**
 
 **Status: draft for Founder confirmation.** Nothing here is implemented and nothing is approved.
 
+**v0.2 incorporates the 191X probe (2026-12-12), which changed three things:** all page geometry lives in
+CSS rather than in screen components, so the enforcement rule is rewritten; the tab row exists in **four
+places**, not one; and an unreported `191W` change is sitting in the tree with a **double page inset**.
+It also records the Founder's platform-wide layout rule as §3.
+
 ---
 
 ## 1. Why the founder is right — the vault's own evidence
@@ -69,6 +74,73 @@ focus-ring rules, the type scale, and the tab strip.
 
 **What a screen owns:** its title, its lead line, its content, and which density variant it uses.
 
+## 2.1 The platform-wide layout rule — Founder decision 2026-12-12
+
+The Founder settled the whole platform's composition in one sentence. It is recorded as **D-55**:
+
+| Screen class | Figure | Content |
+|---|---|---|
+| **Persona home** | already defined; unchanged | — |
+| **Persona workspace landing** (Nex, Lumi, Pris, Orbi) | **left** | **right** |
+| **Every other persona-led screen** | **right** | **left** |
+
+**This is not a new invention — it generalises two decisions already in the vault.** Register D14 records
+the Lumi workspace as "figure on the left, six tiles on the right". D-44 records discovery screens as
+"presenting pose, figure right, content left". The Founder has now extended both to the whole platform,
+which is exactly what was missing: a rule instead of a per-screen choice.
+
+**How it must be implemented — and the trap.**
+
+The figure is **decorative and not focusable** (`alt=""`, no interactive content), so it can be placed
+visually without ever touching tab order. Therefore:
+
+- **DOM order stays constant: content first, figure second, on every screen.**
+- The shell places the figure with **`grid-template-areas`**, flipped by a `data-figure-side`
+  attribute on the frame.
+- **Never use the CSS `order` property for this.** `order` reorders the visual box without moving it in
+  the accessibility tree, and once the figure stops being purely decorative — an "Ask Lumi" affordance
+  inside it, for example — that mismatch becomes a keyboard trap that no test catches.
+
+**One exception to confirm:** the **focus** density (S06 lesson, S09 assessment, S10 review, §3) should
+permit **no figure at all**. A character standing beside a learner mid-assessment is a distraction, and
+an examination screen with a persona watching is worse than plain.
+
+## 2.2 Defect F9 — stacked wrappers produce a double page inset
+
+**Found by the 191X probe, 2026-12-12.** A `191W` stylesheet change is present in the tree and was
+**reported by no one**. It added `.lumi-screen` (`max-width:1200px; padding-inline:32px;
+padding-top:88px`) wrapping the screen that **already** carried `.lumi-subscreen`
+(`padding:48px 48px 32px`). The result:
+
+| Property | Intended | Actual |
+|---|---|---|
+| Horizontal inset | 32 px | **80 px** |
+| Top offset to the title | 88 px | **88 + 48 + breadcrumb + tabs ≈ 420 px** |
+| Effect | a page | a page pushed down and in, with a large empty band above |
+
+**This is F8 returning in a new form.** The lesson: **a shell must *replace* a screen's page padding,
+never layer on top of it.** Any change that adds a wrapper is a change to the page inset, and therefore
+needs the title-top measurement, not just a passing test suite.
+
+**Also unresolved and must be re-verified:** `LearningScreen` renders `.lumi-tabs` **twice**
+(lines 59–65 and 92–98). One of those is dead code. Which one is live is unknown.
+
+## 2.3 Defect F10 — the navigation exists in four places
+
+The probe found one source of truth and three copies:
+
+| Location | Contents |
+|---|---|
+| `src/academy/copy.ts:52` — `LUMI_MENU` | the real list; consumed by `personaConfig.ts:21` |
+| `ProgrammesScreen.tsx:57–62` | a hard-coded copy of the same six items |
+| `LearningScreen.tsx:59–65` | a hard-coded copy |
+| `LearningScreen.tsx:92–98` | a second hard-coded copy in the same file |
+
+**Editing `LUMI_MENU` will not update two of the three screens.** This is the concrete mechanism by which
+screens drift apart, and it is the strongest argument for the router-level layout in §5. **Fixing this is
+the first skeleton task** — not because it is visually urgent, but because a shell cannot own navigation
+that screens also own.
+
 ## 3. Densities — and a third one the spec is missing
 
 The spec has two. The screen list implies **three**:
@@ -104,37 +176,72 @@ and a patch.
 
 ## 5. Enforcing it — the rule that stops the next explosion
 
-A skeleton decays the moment a screen is allowed to bypass it. So one mechanical check, added with the
-skeleton:
+A skeleton decays the moment a screen is allowed to bypass it. **The probe changed where the rule
+applies:** every declared page geometry is in **CSS**, and the screen components declare none of it. So
+the rule targets stylesheets and page-level selectors, not `.tsx` files.
 
-> **No file under `src/academy/workspace/` or `src/academy/screens/` may declare `max-width`,
-> `padding-inline`, `margin-inline`, `padding-top` or `list-style` on a page-level selector.**
+> **Page-level geometry — `max-width`, `padding-inline`, `margin-inline`, `padding-top`, `list-style` on a
+> page-level selector — may appear only in the shell stylesheet. Screen stylesheets may not declare it.**
 
-Enforced by a test that reads those files and fails on a match. Two benefits: a new screen physically
-cannot re-invent page geometry, and a reviewer has one rule to check instead of a judgement call per
-screen.
+Enforced by a test that reads every `.css` file under `src/academy/` and fails on a match outside the
+shell file. Mechanics: a plain vitest test, because it needs no new dependency, runs in the existing
+suite, and fails with a filename and line.
 
-**This single rule is the answer to "the screen explodes after another design came."** The explosions
-were never a taste problem; they were a missing boundary.
+**Two further guards worth adding in the same change:**
+
+1. **A single-inset check** — a test asserting exactly one page wrapper class exists per screen, which
+   would have caught F9 before it shipped.
+2. **A navigation single-source check** — `LUMI_MENU` is imported, never re-typed, which would have
+   caught F10.
+
+**CSS cascade layers (`@layer shell, layout, components, screens`)** should accompany this. Layers make
+the ordering explicit, so a screen stylesheet cannot silently override the shell regardless of import
+order — a cheaper and stronger guarantee than specificity rules.
+
+## 5.1 The options available — what each one prevents
+
+The Founder asked what else exists besides a skeleton component. Each option below kills a *different*
+failure mode; they are complementary, not alternatives.
+
+| Option | The failure it prevents | Cost | Verdict |
+|---|---|---|---|
+| **Router-level layout** (`<Outlet/>` nested routes) | Chrome duplicated or remounted per screen — **the actual cause of F10's four tab copies** | Small | **Adopt.** The idiomatic React answer, and it makes one-source navigation structural rather than a discipline |
+| **Shell component with named slots** | Page geometry drifting per screen | Small | **Adopt.** The skeleton itself |
+| **Design tokens as CSS custom properties** (`--page-max`, `--gutter`, `--topbar-h`, `--space-*`) | The same numbers re-typed, then diverging | Small | **Adopt.** Numbers get one home; changing the page width becomes one edit |
+| **Named grid areas per density** (`grid-template-areas`) | The column flip done ad hoc, differently each time | Tiny | **Adopt.** Also the mechanism for D-55's figure side |
+| **CSS cascade layers** (`@layer`) | A later stylesheet silently overriding the shell | Tiny | **Adopt.** Enforces order without specificity wars |
+| **Layout primitives** (`Stack`, `Cluster`, `Split`, `Sidebar`) | Bespoke grids written per screen | Medium | **Adopt for new screens.** Screens compose primitives instead of writing CSS; older screens migrate as they are re-homed |
+| **A workbench route** rendering every variant at once | Design reviewed one screen at a time, so the *system* is never seen | Small | **Adopt.** Becomes the acceptance evidence for the shell |
+| **Visual regression screenshots per screen** | An explosion caught only when someone notices | Medium | **Later.** Worth it once the shell is stable and there are screens worth guarding |
+| **Storybook** | Same benefit as the workbench, plus dependencies and maintenance | High | **Reject.** One route renders the variants; Storybook is a second build system for the same job |
+| **Container queries** for the column flip | Card layouts breaking when the container narrows without the viewport doing so | Small | **Optional.** Media queries suffice until a screen is embedded in a narrow region |
+
+**The recommended stack is the six "adopt" rows**, and the reason is that they are all small: a nested
+route, one shell component, a token block, named grid areas, a layer declaration, and a workbench route.
+**Together they cost less than one more S04 rebuild**, and they are what makes the remaining twelve
+screens cheap.
+
+**What none of these do is choose the design.** They fix *where* geometry lives. The figure side, the
+note column and the type scale are already decided (D-55, §3, §7 of the pattern spec).
 
 ## 6. How to build it, in the order that costs least
 
-1. **Probe first — one read-only dispatch.** We do not know the six tab labels. They exist in the
-   Platform repo's current tab row, and in code rather than in a study, so they are readable. **The
-   skeleton cannot be built on a guessed navigation.** The same probe should list every current page
-   component and its root class.
-2. **Build the shell once, as a workbench.** One route that renders all three variants with the real
-   top bar, tabs and breadcrumb. Screenshot it. This is the skeleton's own acceptance evidence.
-3. **Add the enforcement test** in the same change — a skeleton without the rule is a suggestion.
-4. **Re-home S04 and S05 onto it.** Both are being rebuilt anyway; this is the same work, done once.
-5. **Only then continue to S06** and the remaining screens, each starting from a variant.
+**Step 0 — correct the tree first.** F9 is in the worktree: `.lumi-screen` stacked on `.lumi-subscreen`
+gives an 80 px inset and a ~420 px title offset. **Remove the added wrapper and its block before building
+the shell**, so nothing is built on a broken inset. Delete; do not refine.
 
-**Estimated as one bounded job**: one probe, one shell component, one workbench route, one test, then
-two screens re-homed. It is smaller than the churn it prevents, and it is the reason the remaining
-twelve screens should cost less than the last four.
-
-**What it is not:** a redesign, a decision about S04's pose or S05's note, or a 13-screen restructure.
-Those are settled and this document changes none of them.
+1. **Collapse the navigation to one source (F10).** `ProgrammesScreen` and `LearningScreen` import
+   `LUMI_MENU`; the three hard-coded copies go. Small, testable, and the precondition for a shell owning
+   navigation.
+2. **Tokens and layers.** Add the custom properties and the `@layer` declaration. No visual change — that
+   is the point, and it is the evidence that nothing moved.
+3. **Build the shell and a workbench route.** Render all three densities with the real top bar, tabs and
+   breadcrumb. Screenshot all three: this is the shell's acceptance evidence, and the first time the
+   *system* is reviewed rather than a screen.
+4. **Ship the enforcement test** in the same change. A skeleton without the rule is a suggestion.
+5. **Re-home S04 and S05** onto the shell. Both are being rebuilt anyway — this is the same work, done
+   once, and it deletes the stacked wrappers.
+6. **Only then S06 onward**, each starting from a density variant.
 
 ## 7. Where this conflicts with what is already agreed
 
@@ -142,7 +249,7 @@ Those are settled and this document changes none of them.
 |---|---|
 | The spec describes two densities; this proposes **three** | Founder confirmation that a **focus** variant (S06, S09, S10) exists |
 | **The six tab labels are absent from the vault** | Must be read from the repo, then recorded so they are never guessed again |
-| The spec's §3.0/§3.0a approach patched S04 directly with three added elements | Superseded: those elements belong in the shell, not in `ProgrammesScreen` |
+| The spec's §3.0/§3.0a approach patched S04 directly with three added elements | Superseded: those elements belong in the shell, not in `ProgrammesScreen`. The `191W` block already in the tree is part of this and must be removed, not refined |
 | The Lumi workspace's six tiles (register D14) are unconfirmed and unnamed | Out of scope here. This document covers the screen skeleton, not the workspace landing |
 
 ## Sources
@@ -157,4 +264,5 @@ D12 navigation, D14 Lumi workspace, L7 top-bar glass); and
 
 | Version | Date | Change | Approval |
 |---|---|---|---|
+| v0.2 | 2026-12-12 | Added §2.1 the platform-wide layout rule (workspace: figure left; all other screens: figure right) as D-55 with its DOM-order trap; §2.2 defect F9, a double page inset from stacked wrappers; §2.3 defect F10, navigation duplicated in four places; §5.1 the options comparison and recommended stack. Enforcement rewritten to target CSS page-level selectors, since all geometry lives in CSS. Build order now starts by correcting the tree. | Arena 1, after the 191X probe and the Founder's layout rule. |
 | v0.1 | 2026-12-12 | Created after the Founder's direction that the workspace layout must be fixed as a skeleton before more screens are built. Records the slot-based shell, three densities including the missing focus variant, the eight defects it makes unreachable, and the enforcement rule. | Arena 1 prepared. **Founder confirmation required**, especially the focus variant and the six tab labels. |
