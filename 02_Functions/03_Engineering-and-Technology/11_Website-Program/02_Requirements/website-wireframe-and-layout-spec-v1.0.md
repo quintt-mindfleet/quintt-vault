@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v0.8 (Home → Campus APPROVED + authored; Studio presented)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus approved same day
+- version: v0.9 (Home → Studio APPROVED + authored; Distribution presented)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus · v0.9 Studio approved same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -70,8 +70,9 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 | Academy | **APPROVED 2026-12-14** — authored as §8 |
 | Programme | **APPROVED 2026-12-14** — authored as §9 |
 | Campus | **APPROVED 2026-12-14** — authored as §10 |
-| Studio | presented in viewer 2026-12-14 — pending approval |
-| Distribution → Contact | queued |
+| Studio | **APPROVED 2026-12-14** — authored as §11 |
+| Distribution | presented in viewer 2026-12-14 — pending approval |
+| MindFleet → Contact | queued |
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -300,3 +301,43 @@ Bound to approved §5a (eleven sections) + five Founder rulings. Chrome as §6.
 
 ### S11 · The action — close (plum)
 - **Blocks:** live headline "Bring the work you need to govern." → pricing on request (B5 never public) → CTA **Book a briefing → `contact?cta=campus_closing_briefing`**
+
+## 11. Studio wireframe — `/studio` (APPROVED 2026-12-14)
+
+Bound to approved §6a (ten sections) + six Founder rulings. Chrome as §6.
+
+### S1 · Hero — plum field
+- **Blocks:** kicker `QUINTUPLE STUDIO` → H1 (option A, live kept) "Build with clarity. Deliver with confidence." → **GEO definition block as dek** (custom-build service · build/rescue/extend · IaaGS with corrected expansion · QUINT) → CTAs **Send your requirement** (`studio_hero_requirement`) + **Explore how we work → `#studio-process`**
+
+### S2 · Who it's for (rice)
+- **Grid:** 3 audience cards + complement pinch
+- **Blocks:** live headline "You bring the challenge. We help find the way forward." → founders (live) · agencies (live: white-label, client relationship yours, terms-first) · **organisations & institutions (NEW, highlighted border)** (ERP/legacy/internal tools; extend, recover or build) → pinch: "…that's Campus — Studio builds what's yours."
+- **Motion:** cards stagger, hover border → matcha
+
+### S3 · The relationship — Studio ↔ MindFleet (plum)
+- **Blocks:** headline "Today we build it for you. Tomorrow you build it yourself." → complement mirror (Academy↔Campus) · "Studio is MindFleet's preview" · **stack-as-architecture** (IaaGS = system · QUINT = technology · MindFleet = what it's called) · moonshot band **[B17 register-flagged]**: 13+ personas · 115+ leads · 600+ specialist AI agents · **architecture only: no product page, no pricing, no purchase path (FY27 hold)**
+- **Motion:** stack assembles left→right · moonshot reveals weightily · counts static until register clears
+
+### S4 · Build · Rescue · Extend — keep live (rice)
+- **Blocks:** "Start from where you are." → 01/02/03 cards (live verbatim) → closing line reused as limits headliner
+
+### S5 · The engagement — DARK CHAPTER (dark) · §10b signature
+- **Grid:** 6-step glowing timeline full-width
+- **Blocks:** "Clarity before commitment. Visibility through delivery." → **Discovery → Assessment → Scope → Build → Verify → Handover** (matcha glow nodes) → change-control line + qualitative market context (paid discovery · fortnightly visibility · priced change control) — **no stat rows (Founder ruling)**
+- **Motion:** timeline draws left→right, nodes light in sequence · mobile = vertical rail
+
+### S6 · Proof — flagship artifact (rice)
+- **Blocks:** "A complex requirement. A client-reviewed demo in 6–7 days." **[B18 register-gated]** → reusable IaaGS components + project-specific engineering → honest demo-≠-production caveat
+
+### S7 · Pricing — gated (rice)
+- **Blocks:** "A starting point for the conversation." → five ranges **[B16 / W-1 refresh: MVP band]** → gates (final price after assessment; paid assessment scope+price agreed first; agencies note) → qualitative context + **ex-GST footnote at build**
+
+### S8 · Agreement — keep live (plum)
+- **Blocks:** "Know what you are agreeing to." → components licensed · ownership case-by-case · handover follows agreement
+
+### S9 · Limits — picks 1/2/4 (rice)
+- **Blocks:** headline "What we don't start with." → (1) not always a new build → fix/extend recommended · (2) not packaged software (Academy/Campus are the products) · (4) demo is not production (6–7 days = review point) → ends with one action
+
+### S10 · Action — close (plum)
+- **Blocks:** live headline "Tell us what you are trying to move forward." → CTA **Send your requirement → `contact?cta=studio_closing_requirement`**
+- **Motion:** dimmed weave · CTA reveal · footer handoff
