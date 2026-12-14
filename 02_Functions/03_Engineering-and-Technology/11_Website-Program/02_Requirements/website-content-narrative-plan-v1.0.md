@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.9
+version: v2.0
 last_updated: 2026-12-14
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -39,7 +39,7 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 5. **The 6-PM scene is the brand's emotional center** (base approved 2026-12-14; refined while writing — see home §1a).
 6. **Qualification arc** (current state → what is not working → cost of six more months broken) = the future conversation design for Kaniyan and the provocation pattern for action sections.
 
-**Scope note (2026-12-14):** this plan covers the **full Quintuple site**; Kaniyan is the site's chat assistant, not a product — see §5/§5a.
+**Scope note (2026-12-14):** this plan covers the **full Quintuple site**; Kaniyan is the site's chat assistant, not a product — see §6/§6a.
 
 ---
 
@@ -227,25 +227,54 @@ Ten sections:
 
 ---
 
-## 5. Secondary pages (carry-forward, restyle only — content plan condensed)
+## 5. Campus — `/campus`
+
+Core page, promoted from the secondary-pages carry-forward table (approved narrative supersedes "restyle only"). Products stay separate: Academy = custom curricula (today AG/FDE/FQP); Campus = institutional work only (approved school/college syllabi, no general course) — connection is roadmap only.
+
+### 5a. Campus copy — APPROVED (Founder, 2026-12-14)
+
+Full rendered copy approved in chat after five Founder rulings: **H1** = "Stop keying data. Start governing work." (Founder pick from two options); **diplomatic ERP framing** — respect the ERP businesses institutions already run on; Campus = the next step and the way to the future, never a raw replace-claim; **scope matrix condensed and moved ON-PAGE** as an old→new bridge (a briefing-only matrix never gives understanding; transition = old to new, future state derived from current state, not imposed); **action map interactive** — "proof with interactivity"; **stats = research + register rows** (both approved below, researched 2026-12-14).
+
+**Terminology ruling:** the five campus areas are **functions** where the AI identities operate — Nex, Lumi, Orbi, Pris (today, inside Learning & Faculty Operations) — not personas; the **Master Orchestrator** coordinates across them. Live `/campus` misnames them "personas"; this revision fixes it. More identities are planned — do not enumerate beyond the four.
+
+**Stats approved for register:** (A) OECD TALIS 2024 — teachers average **3.0 h/week** general administration; **69%** name administration their top workload stressor (the bottleneck-section stat line, Campus item 2). (B) NACUBO — administrative costs **24–28%** of total expenditure at four-year institutions, up from **18% in 2000** (primary-source check before publish = W-12). Vendor-blog figures (1,200+ re-keying hours/year; 73% cite data silos) are **not registered** — vendor-sourced, caveat only.
+
+Eleven sections:
+
+1. **Hero** — kicker `QUINTUPLE CAMPUS · PILOT`; H1 (approved): "Stop keying data. Start governing work."; dek (approved): Institutions run on systems that expect a person to type in what happened. Campus is governance-first infrastructure with AI identities inside it — they ease out the bottleneck of keying data in, and the institution keeps authority over what matters. CTAs: Book a briefing (primary, `campus_hero_briefing`) · See what we can show → `#what-we-can-show`.
+2. **The bottleneck** — headline (new): "Someone is keying it in right now."; stat line (register A): OECD TALIS 2024 — the average teacher spends three hours a week on general administration, and 69% name it their biggest source of workload stress; reframe: the bottleneck is not the integration layer between systems — it is the person who has to type it in twice; 6-PM scene (§0 emotional center): the administrator still at their desk at 6 PM entering the day's record by hand; close: Campus removes the re-keying, not the record.
+3. **The change** — live headline kept: "From maintaining software to governing work."; body (diplomatic): we respect the ERP businesses institutions already run on; Campus is the next step for institutions ready to move from maintaining software to governing work — not a rip-and-replace, a transition from where you are, one workflow at a time; positioned as the way forward, not a competitor to your existing integrations.
+4. **The operating model** — live kept: agents work inside defined boundaries; people retain authority over decisions that matter; IaaGS four-step model (Infrastructure as a Governed Service).
+5. **Five functions, one system** — headline (new): "Five functions. One institutional system."; body: the five functions — Management Decision · Admissions & Student Lifecycle · Institutional Compliance · Student Learning · Faculty Operations — are where the AI identities (Nex, Lumi, Orbi, Pris) operate today, coordinated by the Master Orchestrator; Academy connection = roadmap only (separate products); **scope matrix rendered ON-PAGE, condensed**, bridge caption: the left column is how your institution works today; the right column is the same work with the bottleneck removed — the future state is derived from your current state; dash = "not mapped here, not impossible"; intended-scope honesty kept ("not a statement that every workflow is available today").
+6. **The benchmark** — live headline kept: "An attendance record and an exam result should not carry the same authority."; **interactive action map** (JS enhancement; full static fallback mandatory — the no-JS baseline ships complete): per-function examples across the five consequence levels 01 LOW → 05 HIGHEST (exam marks = no autonomous consequential action; bulk payment/payroll release = designated approval and independent review; missing-document flag = agent acts within approved rules); safeguards kept verbatim: sensitive-record release cannot be approved away; immediate physical safety escalates to people/safety process; pre-authorisation = specific, reviewable, revocable — never blanket; out-of-authority → refer to a person; employee approval ≠ legal consent; terminology = functions, not personas.
+7. **Access** — condensed: headline "Access should follow authority."; individual record / cohort / aggregate views; access follows the authority of the role; "examples of possible access needs" honesty kept.
+8. **One system, two scopes** — live kept: Academy = programme-focused edition (link, live); Campus = broader institutional edition built to support work across the five functions; two separate products, roadmap connection only; terminology fixed (functions).
+9. **The transition** — live headline kept: "Your institution already has a way of working."; live body kept: existing ERP respected; no one-step replacement assumption.
+10. **Limits** — live kept: "What we can show you yet." + STATUS / SCOPE / BRIEFING honesty structure ("If a capability you need is not ready to show, we should say so."); intended system broader than today's demonstration.
+11. **The action** — live headline kept: "Bring the work you need to govern."; institutional pricing on request; CTA → `contact?cta=campus_closing_briefing`.
+
+**Build gates:** action map ships with static fallback (never JS-only); register rows A + B before publish (W-12 gates B); scene imagery `[SCENE·gen]` for the art-direction phase (§6b seed stands); C17 faculty quote — if used per the §6b seed — still requires its state-government reference check.
+
+---
+
+## 6. Secondary pages (carry-forward, restyle only — content plan condensed)
 
 | Page | Content carried (headline direction) | Claims | Notes |
 |---|---|---|---|
-| /campus | "Pilot, and a place to work together" (live) + faculty quote (C17 requires state-government reference check per register) | C16–C19 | Restyle only; C17 conditional |
 | /distribution | story of the distribution build (live structure) + "Production-ready, no tenant" chip + one action | C7, C8, C9 | Restyle only; status chip mandatory |
 | /studio | "Building for teams with real AI problems." (live) + engaging status | live (studio) | Restyle only |
 | /proof (RESTORED) | "What we can show — and what we can't." (draft). Contents: (a) the C2 refusal story as the flagship honest artifact, (b) distribution deployment coverage evidence, (c) academy live evidence (C5), (d) explicit "not yet proven" list | C2, C9, C5 | Closes W-3; flagship of S4 honesty |
 | /security | keep live structure; QUINT named here per quint-surface decision; zero-trust positioning | C20 (**CONFIRMED 2026-12-11** — AWS ap-south-1; register row), C21 | Refresh against live truth; C20 publishable (header check at S5) |
 | /careers | keep live; refresh team-growth claim against W-1 facts | C6, C26 | Restyle + refresh |
 | /contact | keep live paths | — | Restyle only |
-| /kaniyan | **NO standalone page (Founder, 2026-12-14).** Kaniyan = global chatbox on every page (click to chat); five-part approved copy (§5a) renders inside the widget. Assistant + answer register remain P1 (ratification #6) | D-BOT-01/02/03; R-P1-01; abstention KPI; published pages | Supersedes IA row 20 "create static"; conditional 301 → `/` only if audit finds a live URL |
+| /kaniyan | **NO standalone page (Founder, 2026-12-14).** Kaniyan = global chatbox on every page (click to chat); five-part approved copy (§6a) renders inside the widget. Assistant + answer register remain P1 (ratification #6) | D-BOT-01/02/03; R-P1-01; abstention KPI; published pages | Supersedes IA row 20 "create static"; conditional 301 → `/` only if audit finds a live URL |
 | Legal ×6 | carry content forward; refresh DPDP/privacy facts | statute rows | S5 legal pack |
 | /platform/mindfleet, /platform/architecture | RETIRE → 301 → /about#architecture | — | Per S5 redirects |
 | /status | defer decision (S5) | — | Open |
 
 ---
 
-### 5a. Kaniyan chatbox — approved scope copy (copy approved 2026-12-11; surface decision 2026-12-14)
+### 6a. Kaniyan chatbox — approved scope copy (copy approved 2026-12-11; surface decision 2026-12-14)
 
 **Surface:** global chatbox on every page (click to chat) — **no standalone `/kaniyan` page** (Founder decision 2026-12-14, supersedes IA row 20). The five-part copy below is the assistant's contract and renders as the chatbox's scope/intro panel; its heading line (approved): *What Kaniyan answers — and what it does not.*
 
@@ -261,7 +290,7 @@ Ten sections:
 
 **Not page copy (author notes):** the page-structure note and sources line from the chat draft are documentation, not rendered text.
 
-### 5b. Visual direction seeds — secondary pages (approved 2026-12-14)
+### 6b. Visual direction seeds — secondary pages (approved 2026-12-14)
 
 One-line direction per page; full section-by-section treatment follows in the same pass as the core pages. Composition rule and palette as §1a.
 
@@ -280,7 +309,7 @@ One-line direction per page; full section-by-section treatment follows in the sa
 
 ---
 
-## 6. Cross-page content rules
+## 7. Cross-page content rules
 
 1. **CTA hierarchy** (old spec §5): max two CTAs visible at a time; primary = enrol/contact actions, secondary = proof/method deep-links.
 2. **Citation chips** (home narrative §5): one claim + its status label per chip; never two status labels stacked; never a status label without a claim.
@@ -296,7 +325,7 @@ One-line direction per page; full section-by-section treatment follows in the sa
 
 **Rejected for the record (2026-12-10 research synthesis):** fabricated cost-of-inaction metrics (every sample number in the research is unregistered — never publish); interactive audit-trace sandbox (P1 per the kaniyan inventory decision); framework-driven spine rewrite (the ratified strategy v0.6 spine — tension → thesis → mechanism → evidence → boundary — stands; Minto/SCQA/Raskin/Dunford/Challenger converge on its existing shape).
 
-## 7. Open items carried
+## 8. Open items carried
 
 | ID | Item | Gates | Owner |
 |---|---|---|---|
@@ -304,6 +333,7 @@ One-line direction per page; full section-by-section treatment follows in the sa
 | W-1 | Changed-facts list (pricing, counts, dates, pilots, DPDP confirmation) | Home §4–5, Academy §1/7, Programme §7, careers | Founder |
 | W-4 | H-2/H-3 primary sources for FDE role | Programme §1 | Founder |
 | W-11 | **RESOLVED 2026-12-14 (see §4a):** AG ₹10,000 standalone; FDE bundle-only; bundle ₹17,500 launch (30% off ₹25,000), ex-GST; FQP selection; validity = time to complete (AG 6 months / bundle 1 year); vault numbers canonical | — | — |
+| W-12 | NACUBO primary-source verification — administrative costs 24–28% of expenditure (vs 18% in 2000) before stat B publishes | Campus §5 stat register row B | Founder |
 | K-1/K-2 | Palette selection + blue hex confirmation — **RESOLVED 2026-12-10: K-1 = Trial 4 (deep plum / rice white / matcha green), K-2 moot (strategy D-W16)** | Persona/asset re-render, design layer | Founder |
 
 ## Change log
@@ -313,10 +343,11 @@ One-line direction per page; full section-by-section treatment follows in the sa
 | v1.0 | 2026-12-10 | Initial issue. Page narratives for the four core pages (home, about, academy, academy/programme) with governing-thought drafts, section tables, claims/sources/status per section; secondary-page carry-forward table; cross-page content rules; open items W-1, W-2, W-4, W-11, K-1/K-2. Records Founder decisions: immersive/funnel build direction, AWS deployment, Academy-live launch gate, shared asset pipeline, skills + palette approvals (2026-12-10). |
 | v1.1 | 2026-12-10 | Open items K-1/K-2 resolved: palette = Trial 4 (deep plum `#3D1219` / rice white `#F7E9D7` / matcha green `#95CA41`) per strategy D-W16 — asset re-renders key off plum tokens; persona wardrobe identity-locked. No narrative section text changes; W-1, W-2, W-4, W-11 remain open. |
 | v1.2 | 2026-12-10 | Founder go on research-synthesis adoption: cross-page rules 7–11 added (GEO definition blocks, anti-persona draft for `#limits`, artifact exposure for academy/programme, W-11 pricing-drivers framing, enforced-today vs roadmap structure for W-1/W-3). Rejections recorded: fabricated COI metrics, interactive sandbox (P1), spine rewrite. No page section text changes; W-1, W-2, W-4, W-11 remain open. |
-| v1.3 | 2026-12-11 | **W-2 RESOLVED:** home H1 = Answer v2 approved (approved text lives in strategy §3). Hero row, open-on-home, and §7 updated. Remaining open: W-1, W-4, W-11, DPDP register row, draft headlines (sections 2 and 4), C5 refresh. |
+| v1.3 | 2026-12-11 | **W-2 RESOLVED:** home H1 = Answer v2 approved (approved text lives in strategy §3). Hero row, open-on-home, and §8 updated. Remaining open: W-1, W-4, W-11, DPDP register row, draft headlines (sections 2 and 4), C5 refresh. |
 | v1.4 | 2026-12-11 | Hero dek corrected: the live hero dek is "Every answer cited, every access controlled, every decision reconstructable…" (verified against the live site); the previously recorded "Quintuple Technology builds…" quote is meta-description text, not the hero dek. Hero status column updated (H1 approved). Feeds the WO#13 dek fix. |
-| v1.5 | 2026-12-11 | **Kaniyan decisions approved (Founder "all approved"):** static scope page this release (IA row 20 confirmed), five-part copy approved verbatim (recorded §5a), entry link = home `#limits` text-link; assistant + answer register remain P1 (ratification #6). Also: §5 security row updated — C20 CONFIRMED (2026-12-11) replaces conditional status. |
-| v1.6 | 2026-12-14 | **Purchase-psychology layer added (§0, Founder-approved):** Certainty-primary / Time-rejected verdict, customer-as-hero, 90/10 destination rule, scenes=visuals, 6-PM emotional center, qualification arc; full-Quintuple scope note. **Home visual directions approved (§1a)** incl. the 6-PM scene band at `#why-now` and the approved action provocation line. **Kaniyan surface change:** no standalone page — global chatbox on every page; §5 row and §5a re-scoped (five-part copy stays approved, renders inside the widget; entry link superseded). Secondary-page visual seeds added (§5b). |
+| v1.5 | 2026-12-11 | **Kaniyan decisions approved (Founder "all approved"):** static scope page this release (IA row 20 confirmed), five-part copy approved verbatim (recorded §6a), entry link = home `#limits` text-link; assistant + answer register remain P1 (ratification #6). Also: §6 security row updated — C20 CONFIRMED (2026-12-11) replaces conditional status. |
+| v1.6 | 2026-12-14 | **Purchase-psychology layer added (§0, Founder-approved):** Certainty-primary / Time-rejected verdict, customer-as-hero, 90/10 destination rule, scenes=visuals, 6-PM emotional center, qualification arc; full-Quintuple scope note. **Home visual directions approved (§1a)** incl. the 6-PM scene band at `#why-now` and the approved action provocation line. **Kaniyan surface change:** no standalone page — global chatbox on every page; §6 row and §6a re-scoped (five-part copy stays approved, renders inside the widget; entry link superseded). Secondary-page visual seeds added (§6b). |
 | v1.7 | 2026-12-14 | **Home copy APPROVED in full (§1b, Founder "Approved"):** complete rendered copy for all six sections; five review decisions resolved — vision line closes `#why-now` (not above H1), claim-safe products kicker, headline "One model will not do everything.", scene overlay "When the answer is challenged, the record simply holds.", QUINT stated definitionally (no deployment implied). Register additions pending: DPDP date, QUINT definition. |
 | v1.8 | 2026-12-14 | **Academy copy APPROVED in full (§3a):** eleven sections; new AI-partners section (Nex/Lumi/Orbi/Pris, text-first), new curricula section, single Campus roadmap pinch; H1 kept live; FQP = selection. **Corrected mental model recorded:** Campus five areas = functions where AI identities operate (live campus copy misnames them personas — fix queued to Campus revision); Academy↔Campus = separate products, roadmap connection only. |
 | v1.9 | 2026-12-14 | **Programme copy APPROVED in full (§4a); W-11 CLOSED:** pricing = AG ₹10,000 standalone / FDE bundle-only / bundle ₹17,500 launch (30% off ₹25,000) ex-GST / FQP selection; H1 "From foundation to FDE practice."; vault numbers canonical (AG 8·25·≈60h; FDE 5·12·36·≈120h; bundle ≈180h); validity = time to complete (6 months / 1 year); hours published (months-not-weeks positioning); FQP CTA = contact form; four market stats approved for register. |
+| v2.0 | 2026-12-14 | **Campus copy APPROVED in full (new §5, promoted from secondary carry-forward):** eleven sections — H1 "Stop keying data. Start governing work."; diplomatic ERP framing (respect existing ERP; transition, not rip-and-replace); scope matrix condensed ON-PAGE as old→new bridge; action map interactive with mandatory static fallback; TALIS stat line approved + NACUBO register stat (primary check = W-12); terminology fixed — five areas = functions where AI identities operate (live "personas" wording corrected); Master Orchestrator coordinates; vendor stats not registered. **Section renumber:** old §5 secondary → §6 (5a→6a, 5b→6b), §6 cross-page → §7, §7 open items → §8 — all in-doc refs updated; secondary-table /campus row removed (superseded by §5). |
