@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v1.1 (Home → MindFleet APPROVED + authored; Security presented)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus · v0.9 Studio · v1.0 Distribution · v1.1 MindFleet approved same day
+- version: v1.2 (Home → Security APPROVED + authored; Contact presented — final page)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus · v0.9 Studio · v1.0 Distribution · v1.1 MindFleet · v1.2 Security approved same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -73,8 +73,8 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 | Studio | **APPROVED 2026-12-14** — authored as §11 |
 | Distribution | **APPROVED 2026-12-14** — authored as §12 |
 | MindFleet | **APPROVED 2026-12-14** — authored as §13 |
-| Security | presented in viewer 2026-12-14 — pending approval |
-| Contact | queued |
+| Security | **APPROVED 2026-12-14** — authored as §14 |
+| Contact | presented in viewer 2026-12-14 — pending approval (final page) |
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -413,3 +413,42 @@ Bound to approved §8a (ten sections). Placement: footer + home `#method` pinch,
 ### S10 · Action — close (plum)
 - **Blocks:** "The rest of Quintuple was leading here." → **one CTA "See the preview today." → /studio**
 - **Motion:** dimmed weave · CTA reveal · footer handoff
+
+## 14. Security wireframe — `/security` (APPROVED 2026-12-14)
+
+Bound to approved §9a (eleven sections). Fintech Dark treatment. Chrome as §6.
+
+### S1 · Hero — Fintech Dark chapter
+- **Blocks:** kicker `SECURITY AT QUINTUPLE` → H1 (keep live) "Security is part of the responsibility we take on." → sharpened dek (QUINT + systems built on it) → CTAs **Explore our approach → `#commitment`** + **Discuss security → `security_hero_discuss`**
+- **Motion:** type stagger · no flourish (security = seriousness) · zero-trust positioning per carry
+
+### S2 · The commitments — NEW answer-first strip
+- **Grid:** 5 claim+status rows · **Kaniyan's citation surface**
+- **Blocks:** "The answers, before the questions." → never-trained (Founder-confirmed) · AWS Bedrock only · ap-south-1 Mumbai [C20] · DPDP Fiduciary/Processor [C18] · incident notice 72 hours of confirmation
+- **Firewall:** **B9 DPDP penalty figures permanently blocked — never publish**
+
+### S3 · Purpose — verbatim · "Protect what matters. Make responsibility clear."
+### S4 · Access and authority — verbatim · "The right access for the right responsibility."
+### S5 · Data stewardship — structure + facts
+- **Rows:** never-trained (never, not even to improve) · Bedrock inference · separation [C21] site DB never touches learner records · residency [C20] · DPDP roles [C18]
+- **Build gate:** confirm Bedrock inference in-region from ap-south-1 before claiming it
+
+### S6 · Accountability in practice — verbatim · "Important actions should be open to review."
+### S7 · The AI-specific threats — NEW
+- **Grid:** 4 threat cards (risk → shipped treatment)
+- **Cards:** prompt injection (OWASP LLM01) → untrusted inputs · contracts outrank content · adversarial test set · excessive agency → contracts + consequence levels + human approval · improper output handling → validation before record/screen + citation discipline · cross-context leakage → separation [C21] + permission-aware access
+- **Language:** **reduce and set limits — never "prevent"** · C13 note (we teach OWASP/NIST/EU AI Act, so we build it)
+- **Motion:** cards stagger · treatments reveal after risks
+
+### S8 · Trusted infrastructure — shared responsibility
+- **Grid:** AWS / Quintuple / your organisation three columns · C20 stated plainly · residency publishable
+
+### S9 · Operating discipline + incidents
+- **Blocks:** "Dependability is built through ongoing work" (operate/review/improve; not a promise systems can never fail) → **dark 72-hour band** (register row: including one beginning at our model provider)
+
+### S10 · Evidence and assurance
+- **Blocks:** three distinctions (principle ≠ control ≠ assurance; "AWS's certifications are not ours") → **enforced-today vs not-yet table**: CURRENT = never-trained · Bedrock only · ap-south-1 · separation [C21] · DPDP [C18] · release-gate testing | NOT YET = SOC 2 · ISO 42001 → home's "not that vendor yet" line carried
+
+### S11 · Limits + action — close (plum)
+- **Blocks:** "What we cannot show you yet." → no SOC 2/ISO today · launch-gate completes before Academy ships (no claimed pass early) → ask-Kaniyan one line → CTA **Discuss security → `contact?cta=security_closing_discuss`**
+- **Note:** Kaniyan = one line only on this page
