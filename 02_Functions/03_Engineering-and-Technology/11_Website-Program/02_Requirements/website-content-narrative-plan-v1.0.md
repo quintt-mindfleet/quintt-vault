@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.8
+version: v1.9
 last_updated: 2026-12-14
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -200,7 +200,30 @@ Eleven sections:
 | 6 | Framework coverage | keep live line | "Built on proven open-source frameworks" — register-check each named framework at refresh | C13 | Carry; verify at refresh |
 | 7 | Limit + action | "What we cannot show you yet." | Cohort outcomes to date (W-1: enrolment counts, completion); institutional CTA → /contact; learner CTA → enrol | W-1 pending | Draft |
 
-**Pricing reconciliation (NEW open item W-11):** register row C15 states "Stage 1 ₹10,000; full programme ₹17,500" (two prices). The live site and `home-page-narrative-v1.0` pricing table show three rows (AG ₹10,000 / FDE ₹15,000 / bundle ₹17,500). Founder must confirm the canonical public presentation; the narrative follows the register once confirmed.
+**Pricing reconciliation — RESOLVED (Founder ruling 2026-12-14):** see §4a. AG standalone ₹10,000; FDE bundle-only; bundle ₹17,500 launch offer (30% off ₹25,000); all ex-GST; FQP selection. Register C15 to be re-issued to this presentation.
+
+### 4a. Programme copy — APPROVED (Founder, 2026-12-14)
+
+Full rendered copy approved in chat; three final rulings incorporated (validity = **time to complete**; **hours published**; FQP CTA = **contact form**). Supersedes the §4 section table where they differ (two-stage framing, Stage-2 standalone price).
+
+**W-11 CLOSED — pricing ruling:** `AG` standalone **₹10,000** · `AG + FDE BUNDLE` ~~₹25,000~~ **₹17,500** (launch offer, 30% off, save ₹7,500) — **FDE lives only in the bundle** · `FQP` **by selection** · **all prices exclude GST** (rate footnote at build). Register C15 re-issue pending.
+
+**Numbers ruling:** live site = old data; **vault = canonical**. AG = **8 modules · 25 lessons · ≈60 hours** (AG structure v1.0). FDE = **5 modules · 12 units · 36 lessons · ≈120 hours** (source estimate 36×200 min; hours published per Founder directive — they signal months-not-weeks). Bundle ≈ **180 hours** total (matches home evidence rail). **Validity = time to complete: AG 6 months · bundle 1 year.** H1 (approved): "From foundation to FDE practice."
+
+**Four market stats approved for register:** FDE India **+1,807%** YoY (Indeed, June 2026) · FDE global **+729%** YoY (Indeed, April 2026) · AI-governance skills **+150%** YoY (LinkedIn, 2026) · **60%** of Fortune 118 to appoint head of AI governance by end-2026 (Forrester).
+
+Ten sections:
+
+1. **Hero** — eyebrow `ACADEMY PROGRAMME`; H1 (approved): "From foundation to FDE practice."; dek (draft): "Two programmes, one path: the governance mindset that AI-era institutions need, and the engineering role they are hiring for. Start with AG on your own — or take both together."; offer bar (ex-GST): AG ₹10,000 standalone · bundle ₹17,500 launch (FDE only here) · FQP by selection; CTAs Enrol (primary) · Talk to us → /contact.
+2. **Why AG** — headline (draft): "Not the theory of AI. The governance mindset."; body: AG installs the way of seeing — purpose, authority, evidence, consequence; analyse a use case, prioritise risks, build a proportionate approach, defend reasons/evidence/limits; stat row (four approved numbers, register rows); destination line: "You become the person an organisation turns to when the regulator, the auditor, or the board asks why."; access note: no technical background required.
+3. **Why FDE** — headline (draft): "The role every organisation wants to hire."; body: FDEs take AI from demo into institutions; India demand ~19× in a year; zero programming → coding agents (frame, ship, test, explain adoption); stat row (+1,807% · +729% · Palantir/OpenAI/Anthropic/Google/Databricks); destination line: "From no programming to shipping with coding agents — in a role that barely existed three years ago."
+4. **How it fits together** — headline (draft): "One path. Buy it once."; path visual: AG (standalone) → bundle (AG+FDE ₹17,500 launch) → FDE unlocks after AG completion; FQP side lane (selection); lines: first two FDE lessons free preview; FQP runs alongside for faculty.
+5. **AG detail** — headline (draft): "The foundation."; 🔒 promise verbatim (AG purpose v1.1 §3); eight module rows (vault titles M1–M8); facts: 8 modules · 25 lessons · ≈60 hours · any discipline · ₹10,000 ex-GST · **6 months to complete**; CTA Enrol in AG.
+6. **FDE detail** — headline (draft): "The role."; 🔒 promise verbatim (FDE purpose v0.2 §2); five stage rows (vault titles F1–F5, one project through all five); facts: 5 modules · 12 units · 36 lessons · ≈120 hours · little/no programming · unlocks after AG · bundle only · **1 year to complete** (bundle); CTA Get the bundle.
+7. **FQP** — headline (draft): "The proof that faculty are never replaced."; body: does the AI tutor replace the teacher? FQP is the answer — train faculty to lead in this era, work with AI tutors, review what AI cannot, hold the judgement only a teacher holds; by selection; CTA → **contact form** (`?intent=fqp`).
+8. **Assessment and credential** — headline (plan draft): "Credential from assessment, not attendance."; 🔒 human assessors decide, AI never certifies; 🔒 qualification attests demonstrated capability, not employment; validity display: AG 6 months / bundle 1 year (time to complete).
+9. **Institutional cohorts** — live line: "Institutional cohorts — on request, quoted per deployment." → /contact; self-qualify note: pricing follows cohort size and programme scope.
+10. **Limit + action** — headline (live-approved): "What we cannot show you yet."; limits: outcomes `[W-1 pending]` · "This is education, not employment." · hours: counts fixed, ≈60/≈120 published from vault; CTAs Enrol · Talk to us.
 
 ---
 
@@ -280,7 +303,7 @@ One-line direction per page; full section-by-section treatment follows in the sa
 | W-2 | Answer v2 + hero H1 approval — **RESOLVED 2026-12-11: approved as home H1** (text in strategy §3) | — | — |
 | W-1 | Changed-facts list (pricing, counts, dates, pilots, DPDP confirmation) | Home §4–5, Academy §1/7, Programme §7, careers | Founder |
 | W-4 | H-2/H-3 primary sources for FDE role | Programme §1 | Founder |
-| W-11 | Pricing presentation: two-price register vs three-row live table | Programme §3–4, home rail | Founder |
+| W-11 | **RESOLVED 2026-12-14 (see §4a):** AG ₹10,000 standalone; FDE bundle-only; bundle ₹17,500 launch (30% off ₹25,000), ex-GST; FQP selection; validity = time to complete (AG 6 months / bundle 1 year); vault numbers canonical | — | — |
 | K-1/K-2 | Palette selection + blue hex confirmation — **RESOLVED 2026-12-10: K-1 = Trial 4 (deep plum / rice white / matcha green), K-2 moot (strategy D-W16)** | Persona/asset re-render, design layer | Founder |
 
 ## Change log
@@ -296,3 +319,4 @@ One-line direction per page; full section-by-section treatment follows in the sa
 | v1.6 | 2026-12-14 | **Purchase-psychology layer added (§0, Founder-approved):** Certainty-primary / Time-rejected verdict, customer-as-hero, 90/10 destination rule, scenes=visuals, 6-PM emotional center, qualification arc; full-Quintuple scope note. **Home visual directions approved (§1a)** incl. the 6-PM scene band at `#why-now` and the approved action provocation line. **Kaniyan surface change:** no standalone page — global chatbox on every page; §5 row and §5a re-scoped (five-part copy stays approved, renders inside the widget; entry link superseded). Secondary-page visual seeds added (§5b). |
 | v1.7 | 2026-12-14 | **Home copy APPROVED in full (§1b, Founder "Approved"):** complete rendered copy for all six sections; five review decisions resolved — vision line closes `#why-now` (not above H1), claim-safe products kicker, headline "One model will not do everything.", scene overlay "When the answer is challenged, the record simply holds.", QUINT stated definitionally (no deployment implied). Register additions pending: DPDP date, QUINT definition. |
 | v1.8 | 2026-12-14 | **Academy copy APPROVED in full (§3a):** eleven sections; new AI-partners section (Nex/Lumi/Orbi/Pris, text-first), new curricula section, single Campus roadmap pinch; H1 kept live; FQP = selection. **Corrected mental model recorded:** Campus five areas = functions where AI identities operate (live campus copy misnames them personas — fix queued to Campus revision); Academy↔Campus = separate products, roadmap connection only. |
+| v1.9 | 2026-12-14 | **Programme copy APPROVED in full (§4a); W-11 CLOSED:** pricing = AG ₹10,000 standalone / FDE bundle-only / bundle ₹17,500 launch (30% off ₹25,000) ex-GST / FQP selection; H1 "From foundation to FDE practice."; vault numbers canonical (AG 8·25·≈60h; FDE 5·12·36·≈120h; bundle ≈180h); validity = time to complete (6 months / 1 year); hours published (months-not-weeks positioning); FQP CTA = contact form; four market stats approved for register. |
