@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v1.2 (Home → Security APPROVED + authored; Contact presented — final page)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus · v0.9 Studio · v1.0 Distribution · v1.1 MindFleet · v1.2 Security approved same day
+- version: v1.3 (**ALL TEN PAGES APPROVED + authored — wireframe stage COMPLETE**; asset manifest opened for art phase)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4–v1.2 Home→Security · v1.3 Contact approved, wireframe batch closed same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -74,7 +74,9 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 | Distribution | **APPROVED 2026-12-14** — authored as §12 |
 | MindFleet | **APPROVED 2026-12-14** — authored as §13 |
 | Security | **APPROVED 2026-12-14** — authored as §14 |
-| Contact | presented in viewer 2026-12-14 — pending approval (final page) |
+| Contact | **APPROVED 2026-12-14** — authored as §15 — **BATCH COMPLETE: 10/10** |
+
+**Wireframe stage closed 2026-12-14.** Next stage = art/assets per §16 manifest (design defines the needs; generation and integration follow Founder picks).
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -452,3 +454,80 @@ Bound to approved §9a (eleven sections). Fintech Dark treatment. Chrome as §6.
 ### S11 · Limits + action — close (plum)
 - **Blocks:** "What we cannot show you yet." → no SOC 2/ISO today · launch-gate completes before Academy ships (no claimed pass early) → ask-Kaniyan one line → CTA **Discuss security → `contact?cta=security_closing_discuss`**
 - **Note:** Kaniyan = one line only on this page
+
+## 15. Contact wireframe — `/contact` (APPROVED 2026-12-14 · batch complete)
+
+Bound to plan §10 (restyle-only) + DB v1.1 + rule 12. **No narrative.** Visual seed: minimal rice, scene-free clarity. Chrome as §6.
+
+### S1 · Hero — minimal rice
+- **Blocks:** kicker `CONTACT` → live headline + one-line dek kept → "the funnel convergence, not a story"
+
+### S2 · Context card — intent-aware
+- **Grid:** banner + exhaustive intent map
+- **Blocks:** context card renders only when `?intent=` present (carries click context into form, swaps intro line) · no param → no card · **intent map (rule 12, exhaustive):** fqp · demo · briefing · requirement · operation · discuss · talk · cohort · legacy `?cta=` values map at implementation (about_working_talk, about_closing_contact, campus_hero_briefing, campus_closing_briefing, studio_hero_requirement, studio_closing_requirement, distribution_hero_operation, distribution_closing_operation, security_hero_discuss, security_closing_discuss)
+- **Motion:** card drops only with param · never animates without one
+
+### S3 · The form — adaptive intake (DB v1.1 taxonomy)
+- **Grid:** single-column form, max 760
+- **Fields:** required = name · email · current state (Student/Working professional/Other (type)) · organisation **optional** · role/industry taxonomies → Other (type) on every dropdown · free-text "what you're trying to move forward" · hidden intent + source-page capture · **C29 consent line** (DPDP purpose record) · submit
+- **Rules:** minimal required (unlock ceiling) · selection over typing · conditional branches show only their branch · contact adopts brochure taxonomies
+- **Gates:** backend W-14 · routing/SLA W-13
+
+### S4 · Direct paths — keep live
+- **Rows:** email · Grievance Officer Karthick Saravanan → /grievance · office (form-bypass trust)
+
+### S5 · What happens next — honesty row
+- **Steps:** 01 Received (ID logged) → 02 Routed (intent decides the desk) → 03 Answered (a person replies; **SLA timing publishes only after W-13**)
+
+### S6 · Close — minimal (plum)
+- **Blocks:** one closing line (live) → one action or one reassurance, never both
+
+## 16. Asset manifest — art-phase input (opened 2026-12-14)
+
+Consolidated from every wireframe annotation + plan §10b seeds. **Design has defined the needs; generation/integration follow Founder picks.** No-photography rule holds except the two approved portraits.
+
+### A · Photography (only two on the whole site — portraits ruling)
+| ID | Asset | Placement | State |
+|---|---|---|---|
+| PORTRAIT-1 | Anand portrait, plum-graded | About S8 dark founder feature band | **Founder supplies photo** |
+| PORTRAIT-2 | Vimal portrait, plum-graded | About S8 photo card | **Founder supplies photo** |
+
+Team (Manoprathaban, Hemalatha, Hariharan) = bio-only, no imagery.
+
+### B · Generated scenes `[SCENE·gen]` (plum-graded, no stock, no old imagery)
+| ID | Scene | Placement | Seed |
+|---|---|---|---|
+| SCENE-1 | 6-PM administrator at the desk, entering the day's record by hand | Campus S2 (§0 emotional center) | §10b campus seed |
+| SCENE-2 | Voice/tutor moment (4:30–6:30 PM study beat) | Academy S3 | §10b academy seed |
+| SCENE-3 | optional hero texture scenes for Home/Programme if weave alone reads thin | Home/Programme | evaluate at art pass |
+
+### C · Product captures `[CAPTURE-gated]` (real screens, hairline frames, mono captions)
+| ID | Capture | Placement |
+|---|---|---|
+| CAP-1 | My Learning (learner home) | Academy S2 |
+| CAP-2 | Assessment performance | Academy S2 |
+| CAP-3 | Programme catalogue | Academy S2 |
+| CAP-4 | Administration overview (ships only when real) | Academy S5 |
+| CAP-5 | faculty view (ships only when real) | Academy S5 |
+| CAP-6 | syllabus / rubric excerpt plates | Programme S5–S6 (§10b artifact seeds) |
+
+### D · Diagram & art-direction pieces (code/SVG or generated, "highly decorative" where noted)
+| ID | Piece | Placement | Note |
+|---|---|---|---|
+| ART-1 | Set-of-five **line-art diagram** centerpiece | About S2 | §10b seed |
+| ART-2 | Stack diagram as **blueprint plate** | About S4 | §10b seed |
+| ART-3 | **Glowing org-structure diagram** + node badges | MindFleet S4 | richest on site (Founder directive) |
+| ART-4 | TODAY→FY27 glowing milestone line | MindFleet S8 | glow treatment |
+| ART-5 | Engagement timeline glow (6 nodes) | Studio S5 | dark chapter, CSS-first |
+| ART-6 | **Hairline data-flow diagram** | Security | §10b trust-portal seed |
+| ART-7 | Action-map ladder (interactive + static fallback) | Campus S6 | JS enhancement, no-JS baseline ships |
+| ART-8 | Weave backdrop pattern (procedural) | global plum fields | already procedural in wireframes |
+| ART-9 | Kaniyan widget surfaces + launcher | global | never covers CTA (mobile) |
+
+### E · System / brand
+favicon · OG image · logo states (already recolored #1016) · matcha glow sprites · legal icons · empty/error states for the contact form (W-14).
+
+### F · Deferred / conditional
+AI-partner portraits (Academy S4 — text cards until K-1 re-render) · Careers refresh (W-1 facts, restyle + refresh) · faculty quote imagery for Campus (C17, reference-check first) · brochure PDF designs (AG & FDE — design phase, after wireframes) · Home hero secondary CTA target (open flag, see §5 note).
+
+**Sequencing:** portraits (Founder) · scenes B → generate + pick · captures C → product build dependency · diagrams D → art pass · system E → alongside build.
