@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v2.5
+version: v2.6
 last_updated: 2026-12-14
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -201,6 +201,22 @@ Eleven sections:
 
 ---
 
+### 3b. Academy brochure system — APPROVED (Founder, 2026-12-14)
+
+**User-wise customised PDF brochures — not programme-wise** (Founder): Academy is live B2C + B2B (colleges, organisations), and the Academy spine is *every learner gets an individually customised learning experience* — the brochure must support the same principle.
+
+**Audience-tenure matrix (canonical, register rows):** total programme ≈**180 hours** (AG ≈60 + FDE ≈120); **Individual (B2C):** 2–3 hrs/day → **~6 months** · **College cohort:** 1–2 hrs (rarely more) → **~9 months** · **Organisation (bench training):** intensive → **~2–3 months**. Validity ≠ tenure (Founder round-2): §4a validity = **entitlement window** (AG 6 months / bundle 1 year) unchanged — W-11 stays closed; tenure = approximate completion months per audience. No conflict.
+
+**Four variants (college split government/private — Founder):** 1 **Individual** — full curriculum, ~6-month path, **the only variant with actual prices** (₹10,000 AG / ₹17,500 bundle, ex-GST); 2 **College — government**; 3 **College — private** — cohort schedule, faculty/FQP angle, assessment & credential, **"institutional cohort — quoted per deployment"** (no prices); 4 **Organisation** — bench-training framing, intensive ~2–3-month schedule, custom scoping, **"quoted per deployment"** (no prices).
+
+**Claim discipline (confirmed):** schedule yes, outcome no — "~2–3 months to complete the programme at an intensive pace", **never** "employees ready in 2–3 months".
+
+**Flow:** topbar CTA pair — **Enrol = primary, Brochure = secondary** (within max-two rule) → click opens **modal** (name, email, org, audience type) → submission stores the lead → **PDF download unlocks**. Modal design + brochure design = design phase. **DB (modal submissions + contact-form backend, one bucket): AWS-hosted — infra discussion parked (W-14).**
+
+**Generation pipeline:** PDFs generated from vault sources — AG structure v1.0 + FDE structure v0.1 + §4a copy + the tenure matrix above — versioned against curriculum docs (freshness-proof; regenerate on curriculum change). Register rows: tenure matrix (3 rows + ≈180h).
+
+---
+
 ## 4. Academy Programme — `/academy/programme`
 
 **Purpose and reader:** the enrolment page. Reader = learner deciding to pay ₹10,000, or an institution sending cohorts. Carries pricing, FDE evidence and the two-stage structure.
@@ -382,7 +398,7 @@ Eleven sections. H1 = **keep live** (Founder: "your lean"). Answer-first strip a
 | /distribution | story of the distribution build (live structure) + "Production-ready, no tenant" chip + one action | C7, C8, C9 | Restyle only; status chip mandatory |
 | /proof (RESTORED) | "What we can show — and what we can't." (draft). Contents: (a) the C2 refusal story as the flagship honest artifact, (b) distribution deployment coverage evidence, (c) academy live evidence (C5), (d) explicit "not yet proven" list | C2, C9, C5 | Closes W-3; flagship of S4 honesty |
 | /careers | keep live; refresh team-growth claim against W-1 facts | C6, C26 | Restyle + refresh |
-| /contact | keep live paths | — | Restyle only |
+| /contact | keep live paths + **adaptive intake per §11 rule 12** (intent map, context card, light fields); no narrative | — | Routing/SLA = W-13; backend = W-14 |
 | /kaniyan | **NO standalone page (Founder, 2026-12-14).** Kaniyan = global chatbox on every page (click to chat); five-part approved copy (§10a) renders inside the widget. Assistant + answer register remain P1 (ratification #6) | D-BOT-01/02/03; R-P1-01; abstention KPI; published pages | Supersedes IA row 20 "create static"; conditional 301 → `/` only if audit finds a live URL |
 | Legal ×6 | carry content forward; refresh DPDP/privacy facts | statute rows | S5 legal pack |
 | /platform/mindfleet, /platform/architecture | RETIRE → 301 → **/mindfleet** (Founder 2026-12-14; supersedes /about#architecture target) | — | Per S5 redirects, IA v1.2 |
@@ -438,6 +454,7 @@ One-line direction per page; full section-by-section treatment follows in the sa
 9. **Artifact exposure (adopted 2026-12-10):** academy/programme work orders show real artifacts — syllabus excerpts, rubric lines, governance/config snippets — instead of descriptions of them; real assets only, no mockups (extends rule 5).
 10. **W-11 framing — pricing drivers (adopted 2026-12-10):** the pricing answer explains what drives cost (deployment footprint, forward-deployed engineering sprint scope, Academy cohort size) so buyers self-qualify before contact; canonical numbers remain register row C15 / Founder ruling.
 11. **Enforced-today vs roadmap (adopted 2026-12-10):** W-1/W-3 security and compliance answers separate what is enforced in code today from what sits on the compliance roadmap — the C20 register discipline, generalised.
+12. **Enterprise funnel (approved 2026-12-14):** the site funnels to **one convergence — `/contact`** (no narrative page; functional clarity, scene-free per §10b seed). **One intent dialect:** `?intent=` with ten named journeys — `enrol` · `fqp` · `cohort` · `campus-briefing` · `studio-requirement` · `studio-agency` · `distribution-operation` · `security-review` · `talk` · `evidence`; legacy `?cta=` params map 1:1 at implementation. **Adaptive intake:** contact reads the intent → context card ("You're here from Studio — a build requirement") + intent-relevant fields over one shared core form; submissions tagged by intent (labelled queues). **Light self-qualification:** organisation, role, intent — no budget interrogation. Routing destination + published response SLA = open facts (W-13); form/lead backend infra parked with the brochure modal (W-14).
 
 **Rejected for the record (2026-12-10 research synthesis):** fabricated cost-of-inaction metrics (every sample number in the research is unregistered — never publish); interactive audit-trace sandbox (P1 per the kaniyan inventory decision); framework-driven spine rewrite (the ratified strategy v0.6 spine — tension → thesis → mechanism → evidence → boundary — stands; Minto/SCQA/Raskin/Dunford/Challenger converge on its existing shape).
 
@@ -450,6 +467,8 @@ One-line direction per page; full section-by-section treatment follows in the sa
 | W-4 | H-2/H-3 primary sources for FDE role | Programme §1 | Founder |
 | W-11 | **RESOLVED 2026-12-14 (see §4a):** AG ₹10,000 standalone; FDE bundle-only; bundle ₹17,500 launch (30% off ₹25,000), ex-GST; FQP selection; validity = time to complete (AG 6 months / bundle 1 year); vault numbers canonical | — | — |
 | W-12 | NACUBO primary-source verification — administrative costs 24–28% of expenditure (vs 18% in 2000) before stat B publishes | Campus §5 stat register row B | Founder |
+| W-13 | Contact routing destination (inbox/CRM) + published response SLA number (register claim if published) | Enterprise funnel, §11 rule 12 | Founder |
+| W-14 | Forms & lead infrastructure — brochure modal DB + contact-form backend, AWS-hosted (one bucket, infra phase) | §3b brochure flow + §11 rule 12 | Founder/infra |
 | K-1/K-2 | Palette selection + blue hex confirmation — **RESOLVED 2026-12-10: K-1 = Trial 4 (deep plum / rice white / matcha green), K-2 moot (strategy D-W16)** | Persona/asset re-render, design layer | Founder |
 
 ## Change log
@@ -472,3 +491,4 @@ One-line direction per page; full section-by-section treatment follows in the sa
 | v2.3 | 2026-12-14 | **MindFleet copy APPROVED (new §8, moonshot page):** ten sections — H1 B "Everything we built was leading here."; origin arc (logistics → EdTech → IT-services labels; the constant = MindFleet); three layers by function (personas = user-level interaction / leads = orchestrators / specialists = ground-level agents) with no counts, no backend names; architecture content absorbed from `/platform/architecture`; FY27 date string (Q2 2027 = internal gate only); D-NAME-06 AMENDED (vision page now, no pricing/no purchase path); QUINT = layer / MindFleet = system naming law; vault = internal name, QUINT = public-facing; "highly decorative" art-direction directive. **Both `/platform/*` pages decommissioned → 301 → `/mindfleet`** (IA v1.2); method content queues to About §2 (Founder: method stays with About). **Fourth renumber:** secondary §8→§9 (8a→9a, 8b→9b), cross-page §9→§10, open items §10→§11; in-doc refs updated. |
 | v2.4 | 2026-12-14 | **Security copy APPROVED (new §9, promoted from secondary):** eleven sections — H1 kept live; **answer-first commitments strip** ("The answers, before the questions" — never-trained · Bedrock-only · ap-south-1 · DPDP roles · 72-hour notice); AI-specific threats section (prompt injection/excessive agency/output handling/cross-context mapped to shipped governance, "reduce and limit — never prevent", C13 curriculum note); AWS shared responsibility + C20 stated plainly; enforced-today vs roadmap table (release-gate testing = security/privacy/accessibility before launch; SOC 2/ISO = not yet, home line carries); limits + one-line Kaniyan pointer. **Founder facts:** never-trained · AWS Bedrock only · apps in ap-south-1 · DPDP current (C18) · 72-hour incident notice · Kaniyan = Q&A layer. Register rows added to batch: never-trained, Bedrock-only, 72h, release-gate, ap-south-1 apps; Bedrock inference region = confirm-at-build; B9 penalty figures stay blocked. **Fifth renumber:** secondary §9→§10 (9a→10a, 9b→10b), cross-page §10→§11, open items §11→§12; in-doc refs updated; secondary-table /security row removed (superseded by §9). |
 | v2.5 | 2026-12-14 | **About copy APPROVED (§2a — no renumber, first page under an existing section):** nine sections in agreed order — locked vision statement verbatim as centerpiece (publishable for the first time) + **mission RATIFIED verbatim** ("To build governed AI infrastructure that institutions can adopt without being asked to trust a vendor.") + **values = names only** (pick B, no definitions) + **one approved first-person quote** (perspective stays internal-exclude beyond it) + method section rebuilt at `#architecture` (IaaGS full phrase, five principles, sharpened stack line, guard line — method queue DELIVERED) + dead `/platform/*` links retargeted → `/mindfleet` + limit+action close. Register additions to batch: mission (ratified), values names (canonical), vision publication. |
+| v2.6 | 2026-12-14 | **Two systems APPROVED:** **§3b Academy brochure system** — user-wise customised PDFs (not programme-wise; Academy spine = individually customised experience): four variants (Individual B2C · College-government · College-private · Organisation bench-training), audience-tenure matrix (≈180h total; ~6 months / ~9 months / ~2–3 months — canonical, register rows), validity ≠ tenure (window vs schedule, W-11 stays closed), pricing = B2C only (others "quoted per deployment"), schedule-not-outcome wording, topbar = Enrol primary + Brochure secondary → modal → lead stored → PDF unlocks, vault-generated freshness-proof, design = design phase, DB infra parked. **§11 rule 12 enterprise funnel** — single convergence `/contact`, `?intent=` ten-journey taxonomy, adaptive intake, labelled queues, light self-qualification. Open items **W-13** (routing + SLA) and **W-14** (forms & lead infra, one bucket). |
