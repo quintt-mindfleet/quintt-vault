@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v0.5 (Home + About APPROVED + authored; Academy presented)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home approved · v0.5 About approved (portraits ruling) same day
+- version: v0.6 (Home + About + Academy APPROVED + authored; Programme presented)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About (portraits) · v0.6 Academy approved same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -67,8 +67,9 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 |---|---|
 | Home | **APPROVED 2026-12-14** (visual review, "exactly how i expect") — authored as §6 |
 | About | **APPROVED 2026-12-14** (portraits ruling: Anand featured + Vimal photo; team bio-only) — authored as §7 |
-| Academy | presented in viewer 2026-12-14 — pending approval |
-| Programme → Contact | queued |
+| Academy | **APPROVED 2026-12-14** — authored as §8 |
+| Programme | presented in viewer 2026-12-14 — pending approval |
+| Campus → Contact | queued |
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -169,3 +170,48 @@ Bound to approved §2a (nine sections, agreed order). Chrome as §6.
 - **Grid:** centered stack, single action
 - **Blocks:** headline "How we can help you." → Minto limit line (live) → **Talk to Quintuple → `contact?cta=about_working_talk`** (legacy param maps to `?intent=talk`, rule 12)
 - **Motion:** dimmed weave · CTA reveal · footer handoff
+
+## 8. Academy wireframe — `/academy` (APPROVED 2026-12-14)
+
+Bound to approved §3a (eleven sections). Chrome as §6.
+
+### S1 · Hero — plum field
+- **Grid:** text stack + lesson-screen cell
+- **Blocks:** eyebrow `QUINTUPLE ACADEMY` + **LIVE chip [C5]** → H1 (live) "Learning, assessment and support—in one place." → dek (live) → **GEO definition block** (locked §1 verbatim) → CTAs **Enrol → /academy/programme** + **For institutions → /contact** → **[CAPTURE: real lesson screen]**
+- **Motion:** type stagger · GEO fade · capture reveal · release-gated (C27)
+
+### S2 · For the learner — keep live (rice)
+- **Blocks:** headline "Know where you are. Know what comes next." → body (live) → 3 screenshot cells: My Learning · assessment performance · programme catalogue `[CAPTURE-gated]`
+- **Motion:** stagger-reveal, hover lift · 3→1 col mobile
+
+### S3 · Your tutor — keep live (rice)
+- **Blocks:** headline → body (voice/text/mentor) → chips: Voice Mentor 4:30–6:30 PM Mon–Sat ⚠ verify-at-publish · English · தமிழ் · हिन्दी · identified as AI
+
+### S4 · Your AI partners — NEW, text-first (rice)
+- **Grid:** 4 equal cards + pinch line
+- **Blocks:** headline "AI-native partners. Different strengths. One purpose." → intro → **NEX** (clarity in decisions) · **LUMI** (insight in complexity) · **ORBI** (support at every step) · **PRIS** (precision in execution) → pinch: "The same identities are planned to operate across Campus later."
+- **Rulings:** text cards this release (portraits after K-1) · QUINT absent (row-separation)
+
+### S5 · For the assessor — keep live (rice)
+- **Blocks:** headline → body → escalation queue visual · faculty-view slot *"ships only when real"*
+
+### S6 · For the institution — keep live (rice)
+- **Blocks:** headline → body → `[CAPTURE-gated]` administration overview
+
+### S7 · Governed learning — keep live (plum)
+- **Blocks:** headline "Help should have boundaries." → 3 points (live) → close "Helpful guidance. Clear boundaries. People who remain responsible."
+- **Motion:** points stagger · close settles weightily
+
+### S8 · Curricula — NEW (rice)
+- **Blocks:** headline "Custom curriculum, by design." → body (AG · FDE · FQP by selection; as many programmes as the work asks for) → chips AG/FDE/FQP → CTA **Explore the programme → /academy/programme**
+
+### S9 · Platform vs programme — keep live (rice)
+- **Blocks:** headline (live) → 2-col split panels → CTA (live) · panels reveal left→right
+
+### S10 · The road ahead — the single Campus pinch (thin rice strip)
+- **Grid:** full-width strip, mono label — one sentence + **Campus → /campus**
+- **Ruling:** one roadmap pinch only, no dedicated band · quietest motion on page
+
+### S11 · Limit + action — close (plum)
+- **Blocks:** headline "What this is—and isn't." → rows: **STAGE** (live and young; outcomes [W-1 pending]) · **QUALIFICATION** (locked §1: attests demonstrated capability, not employment) · **PEOPLE** (locked: tutors are AI, identified as AI; human assessors decide) → CTAs **Enrol** + **Institutional cohorts — on request → /contact**
+- **Motion:** rows reveal in sequence · pills stack mobile
