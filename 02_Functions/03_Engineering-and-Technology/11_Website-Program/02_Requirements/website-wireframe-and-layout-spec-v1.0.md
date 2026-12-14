@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v0.6 (Home + About + Academy APPROVED + authored; Programme presented)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About (portraits) · v0.6 Academy approved same day
+- version: v0.7 (Home + About + Academy + Programme APPROVED + authored; Campus presented)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme approved same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -68,8 +68,9 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 | Home | **APPROVED 2026-12-14** (visual review, "exactly how i expect") — authored as §6 |
 | About | **APPROVED 2026-12-14** (portraits ruling: Anand featured + Vimal photo; team bio-only) — authored as §7 |
 | Academy | **APPROVED 2026-12-14** — authored as §8 |
-| Programme | presented in viewer 2026-12-14 — pending approval |
-| Campus → Contact | queued |
+| Programme | **APPROVED 2026-12-14** — authored as §9 |
+| Campus | presented in viewer 2026-12-14 — pending approval |
+| Studio → Contact | queued |
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -215,3 +216,44 @@ Bound to approved §3a (eleven sections). Chrome as §6.
 ### S11 · Limit + action — close (plum)
 - **Blocks:** headline "What this is—and isn't." → rows: **STAGE** (live and young; outcomes [W-1 pending]) · **QUALIFICATION** (locked §1: attests demonstrated capability, not employment) · **PEOPLE** (locked: tutors are AI, identified as AI; human assessors decide) → CTAs **Enrol** + **Institutional cohorts — on request → /contact**
 - **Motion:** rows reveal in sequence · pills stack mobile
+
+## 9. Programme wireframe — `/academy/programme` (APPROVED 2026-12-14)
+
+Bound to approved §4a (ten sections) + W-11 pricing. Chrome as §6.
+
+### S1 · Hero — plum field
+- **Grid:** centered stack + full-width offer bar
+- **Blocks:** eyebrow `ACADEMY PROGRAMME` → H1 (approved) "From foundation to FDE practice." → dek (draft) → **offer bar** (3 cells, ex-GST): AG ₹10,000 standalone · AG+FDE bundle ₹17,500 launch (~~₹25,000~~ · 30% off · FDE only here) · FQP by selection → CTAs **Enrol** + **Talk to us → /contact**
+- **Motion:** offer cells assemble left→right · type stagger · GST footnote at build
+
+### S2 · Why AG (rice)
+- **Blocks:** headline "Not the theory of AI. The governance mindset." → body → **4-stat row** (register-only: +150% [C38] · +1,807% [C36] · +729% [C37] · 60% Forrester [C39]) → destination line ("…the person an organisation turns to when the regulator, the auditor, or the board asks why.") → access note (no technical background required)
+- **Motion:** stat count-up on scroll · destination reveals weightily
+
+### S3 · Why FDE (rice)
+- **Blocks:** headline "The role every organisation wants to hire." → body (India ~19×; zero programming → coding agents) → stat row (+1,807% · +729% · ~19× · employer row) → employers (Palantir · OpenAI · Anthropic · Google · Databricks — register check at build) → destination line
+- **Motion:** count-up · employer row marquee-optional
+
+### S4 · How it fits together (plum)
+- **Grid:** path flow full-width + FQP side lane
+- **Blocks:** headline "One path. Buy it once." → **path: AG (standalone) → Bundle (₹17,500 launch) → FDE unlocks after AG → FQP side lane (selection, faculty)** → first-two-FDE-lessons free-preview line
+- **Motion:** path draws left→right on scroll (signature moment) · FQP lane drops last · stacks vertical mobile
+
+### S5 · AG detail (rice)
+- **Blocks:** headline "The foundation." → 🔒 promise (AG purpose v1.1 §3 verbatim) → **8 module rows M1–M8** (vault titles) → facts: 8 modules · 25 lessons · ≈60 hours · any discipline · ₹10,000 ex-GST · 6 months to complete → CTA **Enrol in AG** [C32]
+
+### S6 · FDE detail (rice)
+- **Blocks:** headline "The role." → 🔒 promise (FDE purpose v0.2 §2 verbatim) → **5 stage rows F1–F5** (one project through all five) → facts: 5 modules · 12 units · 36 lessons · ≈120 hours · little/no programming · unlocks after AG · bundle only · 1 year → CTA **Get the bundle** [C33, B6]
+
+### S7 · FQP (plum)
+- **Blocks:** headline "The proof that faculty are never replaced." → body → by-selection chip [C35] → CTA **contact form → `?intent=fqp`**
+
+### S8 · Assessment and credential (rice)
+- **Blocks:** headline "Credential from assessment, not attendance." → 🔒 human assessors decide, AI never certifies → 🔒 qualification = capability not employment → validity chips: AG 6 months / bundle 1 year = time to complete (validity ≠ tenure, §3b)
+
+### S9 · Institutional cohorts (rice)
+- **Blocks:** live line "Institutional cohorts — on request, quoted per deployment." → self-qualify note (pricing follows cohort size and scope) → CTA `?intent=cohort`
+
+### S10 · Limit + action — close (plum)
+- **Blocks:** headline "What we cannot show you yet." → rows: outcomes [W-1 pending] · "This is education, not employment." · hours from vault → CTAs **Enrol** + **Talk to us**
+- **Motion:** rows sequence (weighty) · pills stack mobile
