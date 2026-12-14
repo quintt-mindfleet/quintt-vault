@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v1.3 (**ALL TEN PAGES APPROVED + authored — wireframe stage COMPLETE**; asset manifest opened for art phase)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4–v1.2 Home→Security · v1.3 Contact approved, wireframe batch closed same day
+- version: v1.5 (**wireframe batch COMPLETE 10/10 · art strategy FINAL = code-art only**)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4–v1.2 Home→Security · v1.3 Contact approved, batch closed · v1.4 art rulings · v1.5 code-art confirmed (2026-12-15)
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -26,7 +26,7 @@
 **Motion stack (approved shortlist):**
 - **Base layer (every page):** alternating-contrast scroll rhythm · reveal-on-scroll per section · **sticky scrollytelling** on big narrative moments (serves "one action per screen") · **count-ups** (register-backed numbers only) · text masks (plum gradient / abstract fills — **no photography**) · hover states
 - **Optional signatures (design-phase calls):** marquee strips · custom cursor · page-transition wipes
-- **Mandatory guardrails:** reduced-motion = full static fallback (release gate, C27) · mobile motion simplified · anti-split-layout (full-bleed sticky, never text-beside-image) · one action per screen (max 2 CTAs)
+- **Mandatory guardrails:** reduced-motion = full static fallback (release gate, C27) · mobile motion simplified · anti-split-layout (full-bleed sticky, never text-beside-image) · one action per screen (max 2 CTAs) · **visuals = code-art only** — no photography, no stock, no AI-generated imagery (Founder final, 2026-12-15; portraits = sole standing exception)
 
 ## 2. Navigation architecture (APPROVED 2026-12-14 — IA amended to v1.3)
 
@@ -486,12 +486,12 @@ Bound to plan §10 (restyle-only) + DB v1.1 + rule 12. **No narrative.** Visual 
 
 Consolidated from every wireframe annotation + plan §10b seeds. **Design has defined the needs; generation/integration follow Founder picks.** No-photography rule holds except the two approved portraits.
 
-### Art-phase rulings (Founder, 2026-12-14)
-- **Pipeline:** all raster imagery + diagram art generated **externally by Founder via ChatGPT/Gemini, hyper-realistic, enterprise-grade** — agent in-session image generation rejected ("comical, not enterprise standards") and is NOT the pipeline.
-- **People in scenes:** **no faces** — environment, hands, over-shoulder framing only (Founder pick).
-- **Diagrams:** generated via the same ChatGPT/Gemini route (Founder pick; overrides agent SVG-build lean) — agent authors paste-ready briefs for each piece.
-- **Agent role:** author generation briefs (subject, grade, composition, negatives) · integrate picks into wireframe pages (grade, motion, breakpoints) · build only procedural/brand elements (weave, sprites, form states).
-- **Briefs:** first = SCENE-1 (Campus 6 PM) delivered 2026-12-14; SCENE-2 + diagram briefs queued after Founder review of SCENE-1 output.
+### Art-phase rulings (Founder, 2026-12-14 → **FINAL 2026-12-15**)
+- **FINAL: code-art only.** All visuals = code-art (CSS/SVG/generative) — Founder confirmed after reviewing four samples: *"the code artwork itself fine rather than using images."* Supersedes everything below-and-before: stock photography (Shutterstock-class considered, declined) · external ChatGPT/Gemini hyper-real pipeline (attempts rejected: *"clearly look AI-generated… this is our official website"*) · agent in-session generation (rejected earlier, "comical") · diagram-generation route (reverts to code/SVG like all visuals).
+- **Samples approved as the visual-language basis:** `wireframes/art-samples.html` — S1 "6 PM" dusk-office abstraction (emotional center → Campus S2) · S2 breathing weave (identity field) · S3 constellation (orchestration) · S4 dawn band (chapter transitions). Mechanisms: light, absence, tempo, grain, metaphor.
+- **Portraits:** standing ruling unchanged — Anand + Vimal remain the only photography (Founder-supplied) unless reversed.
+- **People in scenes:** moot for now (no scene imagery); no-face rule stays in force if any raster is ever reconsidered.
+- **Agent role:** author all code-art components + variants · integrate into pages (motion, breakpoints, reduced-motion) · procedural/brand elements (weave, sprites, grain, glows, form states) · diagrams all code/SVG.
 
 ### A · Photography (only two on the whole site — portraits ruling)
 | ID | Asset | Placement | State |
