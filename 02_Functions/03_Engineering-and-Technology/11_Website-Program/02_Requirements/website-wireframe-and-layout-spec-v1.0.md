@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v0.2 (design language + navigation APPROVED; Home wireframe appended)
-- status: DRAFT — opened 2026-12-14 · v0.2 same day (nav taxonomy nodded; Home reference wireframe complete)
+- version: v0.3 (design language + navigation APPROVED; page wireframes follow chat-first approval process)
+- status: DRAFT — opened 2026-12-14 · v0.3 same day (process correction: wireframes verified in chat, authored to vault only after Founder approval)
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -59,51 +59,11 @@ Home (reference implementation) → About → Academy → Programme → Campus �
 
 Per-page wireframe format: section-by-section — **grid columns · content block (bound to approved §Xa copy) · motion annotation · CTA placement · scene slot (asset hook) · breakpoint behavior.**
 
-## 5. Home wireframe — `/` (reference implementation, 2026-12-14)
+## 5. Page wireframes — approval process (Founder 2026-12-14)
 
-Bound to approved §1b copy + §1a visual directions. Chrome on every section: topbar (transparent over hero → solid plum after scroll) · Kaniyan launcher (never over CTAs) · footer continues plum.
+**Wireframes are presented in chat for Founder verification first; they are authored into this vault only after approval.** Each page's wireframe is shown in full (grid · content blocks · motion · scene slots · breakpoints) for review. On approval it lands here as that page's section, in the §4 batch order.
 
-### S1 · Hero — full viewport (100vh), plum field, centered stack
-- **Grid:** single centered column (content ~1100px), full-bleed background layer
-- **Blocks:** kicker `QUINTUPLE TECHNOLOGY` (mono-caps, matcha) → H1 "AI infrastructure your institution can defend." (Bricolage, rice, clamp 72–120px) → dek (rice/75%, max 720px) → CTA row: **Enrol** (matcha pill) + secondary ghost → chips ×4 (ACADEMY LIVE · CAMPUS PILOT · DISTRIBUTION ONE CUSTOMER · STUDIO ENGAGING, hairline mono) → evidence rail (180+ hours · 25 guided sessions · 5 modules · ₹10,000 — mono numerals, matcha dots)
-- **Motion:** orbital weave continuous slow counter-rotation; type reveal on load, staggered kicker→H1→dek→CTAs→chips→rail; reduced-motion = static weave frame
-- **Scene slot:** none — the weave motif *is* the image (§1a.1)
-- ⚠️ **[OPEN — Founder]:** secondary CTA "See the proof → `/proof`" — page skipped (plan v2.7). Candidates: `#limits` anchor (honesty already on this page) · `/security` · remove secondary. Re-target before build.
-- **Breakpoints:** tablet — H1 scales, rail 2×2 · mobile — full stack, chips wrap, rail 2×2, weave opacity −40%
-
-### S2 · `#why-now` — full-bleed scene band, min 100vh
-- **Grid:** overlay text block (max 720px) **over** the scene — copy overlays, never sits beside (anti-split)
-- **Blocks:** [SCENE-1] bg → overlay line "When the answer is challenged, the record simply holds." → headline "One model will not do everything." → four paragraphs (pattern story · "The model was never the hard part. Ownership was." · DPDP 13 May 2027 **[C45]** · governance para) → **vision line closes the section** (pull-quote, weighty)
-- **Motion:** scene slow parallax/scrub; paragraphs reveal on scroll; vision line = final, slowest reveal
-- **Scene slot: [SCENE-1 — generate, art-direction phase:** institutional office at dusk, one calm lit screen where a reconstruction holds (sources, access, decision), plum-graded, no faces**]**
-- **Breakpoints:** mobile — scene static top image, text stacks below (still full-bleed)
-
-### S3 · `#method` — rice field, diagrammatic
-- **Grid:** centered diagram (max 900px) + stacked text modules (max 720px) — never beside-imagery
-- **Blocks:** headline "Governance built outside the model." → inside/outside para → policy-at-data-layer para → QUINT naming para **[C46]** → **[DIAGRAM-1]** → upstream/downstream panels (2-col) → GEO definition block (mono, hairline box, plum on rice)
-- **Motion:** SVG stroke draw-in on scroll; panels stagger-reveal; GEO block fade
-- **Scene slot: [DIAGRAM-1 — vector blueprint:** five-loop architecture line-art, plum lines on rice, matcha node accents, numbered**]**
-- **Breakpoints:** panels 2-col → 1-col; diagram scales, labels simplify on mobile
-
-### S4 · `#products` — rice field
-- **Grid:** Academy = full-width flagship band (12-col) · cards = 3-col equal · substrate line full-width
-- **Blocks:** headline "Where it runs today." + kicker → Academy band (chip LIVE, copy, CTAs: Enrol → programme · For institutions → contact) → cards **01 CAMPUS/PILOT · 02 DISTRIBUTION/ONE CUSTOMER · 03 STUDIO/ENGAGING** (matcha index, chip = matcha dot + mono label, "On request →") → substrate line (MindFleet — architecture, About page)
-- **Motion:** card stagger-reveal; hover border → matcha; chip dots subtle pulse
-- **Scene slot: [CAPTURE-1 — Academy platform screenshot, Academy-gated (release gate C27)]**
-- **Breakpoints:** 3-col → 1-col; band CTAs stack
-
-### S5 · `#limits` — rice field, type-as-image
-- **Grid:** full-width single column, hairline-divided rows
-- **Blocks:** headline "What we cannot show you yet." → rows PRODUCTION / OUTCOME DATA / COVERAGE / ASSURANCE (mono labels + matcha dots) → closing procurement line → anti-persona = plum inset panel → citation chips
-- **Motion:** rows reveal in sequence (slow, weighty easing); inset panel slide-in
-- **Scene slot:** none — the honesty *is* the visual
-- **Breakpoints:** rows full-width at all sizes; type clamp scales
-
-### S6 · `#action` — plum band → footer
-- **Grid:** centered stack, generous vertical air
-- **Blocks:** headline "Start with the work that fits." → live line → provocation "What does six more months of un-auditable answers cost?" (approved) → CTA pair: **Enrol** (matcha pill) + **Talk to us** (ghost pill) → footer continues plum
-- **Motion:** weave dimmed to 20% behind; CTA reveal; smooth handoff into footer
-- **Scene slot:** weave reuse (dimmed)
-- **Breakpoints:** pills stack full-width on mobile
-
-*Home complete. Next: About (§2a).*
+| Page | State |
+|---|---|
+| Home | **Presented in chat 2026-12-14 — pending Founder approval** (not yet authored here) |
+| About → Contact | queued behind Home |
