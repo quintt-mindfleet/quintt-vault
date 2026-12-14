@@ -1,8 +1,8 @@
 # Contact & Lead Database — Requirements
 
 - file: `website-website-program/contact-and-lead-db-requirements-v1.0.md`
-- version: v1.0 (draft for Founder review)
-- status: DRAFT — authored 2026-12-14
+- version: v1.1 (field taxonomy approved; open facts pending)
+- status: DRAFT — v1.0 authored 2026-12-14 · **v1.1 field taxonomy APPROVED by Founder 2026-12-14**
 - owner: Founder
 - depends-on: `website-content-narrative-plan-v1.0.md` v2.7 (§11 rule 12 enterprise funnel · §3b brochure system)
 - implements-when: **infra phase** (Founder ruling: AWS-hosted, discussion parked as W-14) · modal UX = design phase
@@ -18,9 +18,41 @@ Out of scope for this document: hosting provisioning, engine choice, schema DDL,
 
 ## 1. Data captured
 
-**Contact core (all intents):** name · email · organisation · role · intent (journey tag) · free-text "what you're trying to move forward" · source page + CTA param (`?intent=` value).
+**Field principles (Founder-approved 2026-12-14):**
 
-**Intent-specific fields (adaptive intake):**
+- **Minimal required, rest optional** — required = the unlock friction ceiling; every other field is optional-but-one-tap.
+- **Selection-based over typing** — prefilled dropdowns/multi-selects wherever possible; **every taxonomy ends with "Other (type)"** so it never traps a user.
+- **Conditional display** — respondents see only their branch (student fields OR professional fields, never both).
+- **Data minimisation (DPDP, C18):** every field carries a stated use (below); a field with no use does not enter the form. Consent line covers profile-based follow-up.
+- **Capture now (Founder):** all qualifiers collected at capture for the brochure — taps are cheap, the PDF is the reward; the contact form adopts the same taxonomies.
+
+### Brochure modal — B2C variant (Individual)
+
+**Required (unlock set):** Name (text) · Email (text) · **Current state** (dropdown: Student · Working professional · Other)
+
+**Optional qualifiers:**
+
+| Field | Type | Options |
+|---|---|---|
+| Industry | dropdown | IT/ITES · BFSI · Manufacturing · Healthcare · Education · Government · Retail & E-commerce · Logistics & Supply chain · Consulting · Media & Telecom · Other (text) |
+| Job profile / role | dropdown | Software/Engineering · Data & AI · Product · Operations · Sales & Marketing · Management · HR/People · Finance · Fresher/seeking role · Other (text) |
+| Education level *(if Student)* | dropdown | UG · PG · PhD · Diploma/Certification |
+| Field of study *(if Student)* | dropdown | CS/IT · Engineering (other) · Management · Science · Commerce/Finance · Arts/Humanities · Other (text) |
+| Company name *(if Professional)* | text | **Optional** (the one intentional typing field — Founder) |
+| Company size band *(if Professional)* | dropdown | 1–10 · 11–50 · 51–200 · 201–1000 · 1000+ |
+| Programme interest | dropdown (multi allowed) | AG · FDE · Both / not sure |
+
+### Brochure modal — College variant (government | private)
+
+Institution name (text, required) · Department (dropdown: CSE/IT · ECE · Mechanical · Management · Science · Administration · Other) · Designation (dropdown: Faculty · HOD · Dean · Training & Placement · Admin · Other) · Student intake band (dropdown: <100 · 100–500 · 501–2000 · 2000+) · Programme interest (as above)
+
+### Brochure modal — Organisation variant
+
+Company name (text, required) · Industry (as B2C list) · Designation (dropdown: L&D/HR · Engineering manager · Department head · Executive · Other) · Trainee count band (dropdown: <10 · 10–25 · 26–100 · 100+) · Deployment timeline (dropdown: now · this quarter · exploring) · Programme interest (as above)
+
+### Contact form
+
+Core (all intents): name · email · organisation · role · intent (journey tag) · free-text "what you're trying to move forward" · source page + `?intent=` param. **Role/organisation/institution fields use the taxonomies above** (industry, designation, institution type, size bands — Founder: contact adopts the same selection-based treatment). Intent-specific fields (adaptive intake, plan §11 rule 12):
 
 | Intent | Additional fields |
 |---|---|
@@ -31,7 +63,9 @@ Out of scope for this document: hosting provisioning, engine choice, schema DDL,
 | `campus-briefing` | briefing topic (free text) |
 | `talk` / `evidence` / `enrol` | none beyond core |
 
-**Brochure modal:** name · email · organisation · **audience type** (individual · college-government · college-private · organisation) → determines which of the four PDF variants unlocks.
+### Stated uses (DPDP purpose record)
+
+Programme interest + current state → PDF variant routing + follow-up segment · industry/role/education → personalised follow-up and content · company size / trainee / intake bands → qualification · email → delivery + follow-up. No field ships without a use here.
 
 ## 2. Record requirements
 
@@ -74,6 +108,14 @@ Every submission stores: submission ID · timestamp · intent/journey · source 
 
 ## Acceptance (for this document)
 
-- [ ] Founder reviews and promotes v1.0 → v1.1 approved (open facts 1–3 filled or explicitly deferred)
+- [x] Field taxonomy approved (v1.1, Founder 2026-12-14) — required set, option lists, conditional branches, capture-now, company-name-optional, contact-form adoption
+- [ ] Full promotion to approved — open facts 1–3 filled or explicitly deferred (SLA channel, PDF delivery method, retention window)
 - [ ] Infra phase picks up §6–§7 as its input
-- [ ] Design phase picks up §3 delivery behaviour for the modal UX
+- [ ] Design phase picks up §3 delivery behaviour + §1 taxonomies for the modal UX
+
+## Document change log
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-12-14 | Initial draft: scope (one store, two consumers), record schema, behaviour, DPDP posture, access/security, AWS constraints, 5 open facts. |
+| v1.1 | 2026-12-14 | **Field taxonomy APPROVED (Founder):** minimal required set (name, email, current state) + optional selection-based qualifiers with full option lists for B2C / College / Organisation variants; conditional display; "Other (type)" escape on every dropdown; capture-now for brochure; company name optional; contact form adopts same taxonomies; stated-uses record added (DPDP). |
