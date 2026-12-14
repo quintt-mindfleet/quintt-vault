@@ -2,7 +2,7 @@
 title: "Website Content and Claim Register"
 type: registry
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-12-14
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -19,7 +19,7 @@ tags: [claim-register, governance, copy, evidence]
 # 13 — Content and Claim Register
 
 **Quintuple Technology Private Limited**
-Version v1.1 · 14 December 2026 · **Authority: what may be said, and on what evidence**
+Version v1.2 · 14 December 2026 · **Authority: what may be said, and on what evidence**
 
 Governing rule (D-SEO-01): **no claim ships without a source, a verification date and an approver.**
 Every row below is either usable, blocked, or retired. There is no fourth state.
@@ -76,6 +76,8 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | C42 | FY27 is the public date string for roadmap timelines; Q2 2027 is internal only and never published | MindFleet, About, Home | Founder ruling 2026-12-14 (§8) | 2026-12-14 | AG | **LIVE** |
 | C43 | Audience tenure (approximate completion — schedule, never outcome): individual ~6 months at 2–3 hrs/day · college cohort ~9 months at 1–2 hrs · organisation ~2–3 months intensive; total ≈180 hours | Academy, brochure | §3b tenure matrix, Founder 2026-12-14 | 2026-12-14 | AG | **LIVE** — *validity ≠ tenure; never phrase as readiness* |
 | C44 | Kaniyan is a Q&A layer, not a product | Security, Home | Founder ruling 2026-12-14; D-BOT-02 | 2026-12-14 | AG | **LIVE** |
+| C45 | DPDP Act obligations commence 13 May 2027 (statute date, published in home `#why-now`) | Home | DPDP Act statute; date per approved §1b copy | 2026-12-14 | AG | **LIVE** |
+| C46 | QUINT = Quintuple Unified Intelligence Neural Technology — the governance-first technology layer (identity, roles, citation and refusal, enforced at the data layer); definitional only, no deployment implied | Home, About | D-554 register extension; approved §1b GEO block | 2026-12-14 | AG | **LIVE** — *definitional; never as deployment* |
 
 ## 2. Blocked claims
 
