@@ -2,7 +2,7 @@
 title: "Website IA Restructure and Navigation Spec"
 type: system-document
 status: draft
-version: v1.2
+version: v1.3
 last_updated: 2026-12-14
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -68,14 +68,24 @@ Every live URL plus every URL the release creates. "State" to be confirmed by Wo
 
 Implementation method (next.config redirects vs edge/host level) = Work Order #0's finding; the map is binding regardless of method. Verification = §6 checklist.
 
-## 3. Navigation model
+## 3. Navigation model (v1.3 — mega-menu taxonomy, Founder-approved 2026-12-14)
 
-**Primary nav (5 items max):** Academy · Campus · Distribution · Proof · About
-**Right cluster:** Security · Contact · filled CTA · ghost "Sign in" (→ learn.quintt.co.in)
-**CTA button (page-class aware, v1.1 §5):** consumer pages (`/`, `/academy`, `/academy/programme`) → **Enrol**; institutional pages (`/campus`, `/security`, `/contact`) → **Book a demo**
+**Rule (Founder):** 10 pages including Home never sit flat in the menu — **3–4 top-level max**, categories expand via mega menu / dropdown.
+
+**Primary nav — 4 top-level (all 10 pages covered):**
+
+| Top-level | Contents | Pattern |
+|---|---|---|
+| **Home** | — (direct) | no dropdown |
+| **Academy** | Academy overview · Programme | simple dropdown |
+| **Products** | Campus · Distribution · Studio · **MindFleet** (labeled *moonshot · FY27*) | **mega menu** — 4 cards, each with the footer one-liner |
+| **Company** | About · Security · Contact | simple dropdown |
+
+**Right cluster:** **Enrol (primary) + Brochure (secondary)** — fixed topbar pair (narrative §3b) · ghost "Sign in" → learn.quintt.co.in (utility, not a nav item).
+**CTA rules:** topbar = fixed pair; in-page CTAs remain page-class aware (v1.1 §5: consumer → Enrol, institutional → Book a demo).
+**Mobile:** hamburger → same 4 categories as accordions (mega = expanded section).
+**Supersedes (v1.2 §3):** flat "Primary nav (5) + right-cluster" model · the Proof entry (page skipped, plan v2.7) · "Studio stays out of primary nav" · "MindFleet stays out of primary nav" — Studio and MindFleet now appear inside the Products mega (Founder 2026-12-14), MindFleet labeled moonshot. No `/platform/*` links anywhere — every reference resolves to `/mindfleet` (method home remains About `#architecture`).
 **Footer:** category one-liner · Academy · Campus · Distribution · Studio · **MindFleet (moonshot)** · **About → `#architecture` (method home; with MindFleet, replaces all platform links)** · legal set (6) · `legal@quintt.co.in` · registered office · copyright
-
-Rules carried from v1.1 §2: the nav presents one thing to buy (Academy), one to aspire to (Campus), one proof (Distribution), one evidence page (Proof), one company (About). Studio stays out of primary nav. **MindFleet stays out of primary nav** (footer + one home `#method` pinch — Founder 2026-12-14). No `/platform/*` links anywhere — every reference resolves to `/mindfleet` (the method's home remains About `#architecture`).
 
 **Kaniyan (amended 2026-12-14):** global chatbox launcher on every page (click to chat); no `/kaniyan` URL, no nav/footer entry, no home text-link. Launcher must never cover the primary CTA on mobile (v1.1 §5). Scope copy = narratives §9a, rendered inside the widget.
 
@@ -136,3 +146,4 @@ Everything not named here — page specs §4.1–4.10, chrome §5, copy requirem
 | v1.0 | 2026-12-10 | Initial issue. Disposition table for the18 live URLs (+ proof, kaniyan, status), binding redirect map (two `/platform/*` retires + two historical carried rows), navigation model with page-class CTA rule, five stable home anchors, named conflicts against site-architecture v1.1 (FDE band out, four-card products, kaniyan static, status deferred, proof restored, pricing per W-11), S5 release checklist, document relationship table, open items IA-1…IA-3. |
 | v1.1 | 2026-12-14 | **Kaniyan surface decision (Founder):** no standalone `/kaniyan` page — global chatbox launcher on every page instead (row 20 disposition → do-not-create, conditional 301 if audit finds a live URL); §4 entry-link note superseded; §3 chatbox rules added; S5 crawl list adjusted; IA-1 reworded. |
 | v1.2 | 2026-12-14 | **MindFleet moonshot page (Founder):** both `/platform/*` retargeted 301 → **`/mindfleet`** (supersedes `/about#architecture` redirect target; architecture content absorbed by narrative-plan §8, method content queues to About); MindFleet added to footer, out of primary nav (footer + home `#method` pinch); net = 19 published (−2 platform, +1 proof, +1 mindfleet; kaniyan = no page); S5 checklist retargeted; stale `narratives §5a` refs → §9a. |
+| v1.3 | 2026-12-14 | **Mega-menu taxonomy (Founder):** 3–4 top-level max for the 10 pages — Home · Academy (dropdown) · **Products** (mega: Campus, Distribution, Studio, MindFleet-moonshot) · Company (dropdown: About, Security, Contact); right cluster = Enrol + Brochure (§3b topbar pair) + sign-in utility; mobile = accordion categories. Supersedes v1.2 flat nav + Proof entry (page skipped) + "Studio/MindFleet out of primary nav" rulings; in-page page-class CTA rule, Kaniyan and footer rules unchanged. |
