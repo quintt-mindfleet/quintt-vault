@@ -486,6 +486,13 @@ Bound to plan §10 (restyle-only) + DB v1.1 + rule 12. **No narrative.** Visual 
 
 Consolidated from every wireframe annotation + plan §10b seeds. **Design has defined the needs; generation/integration follow Founder picks.** No-photography rule holds except the two approved portraits.
 
+### Art-phase rulings (Founder, 2026-12-14)
+- **Pipeline:** all raster imagery + diagram art generated **externally by Founder via ChatGPT/Gemini, hyper-realistic, enterprise-grade** — agent in-session image generation rejected ("comical, not enterprise standards") and is NOT the pipeline.
+- **People in scenes:** **no faces** — environment, hands, over-shoulder framing only (Founder pick).
+- **Diagrams:** generated via the same ChatGPT/Gemini route (Founder pick; overrides agent SVG-build lean) — agent authors paste-ready briefs for each piece.
+- **Agent role:** author generation briefs (subject, grade, composition, negatives) · integrate picks into wireframe pages (grade, motion, breakpoints) · build only procedural/brand elements (weave, sprites, form states).
+- **Briefs:** first = SCENE-1 (Campus 6 PM) delivered 2026-12-14; SCENE-2 + diagram briefs queued after Founder review of SCENE-1 output.
+
 ### A · Photography (only two on the whole site — portraits ruling)
 | ID | Asset | Placement | State |
 |---|---|---|---|
