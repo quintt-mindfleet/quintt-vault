@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v0.7 (Home + About + Academy + Programme APPROVED + authored; Campus presented)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme approved same day
+- version: v0.8 (Home → Campus APPROVED + authored; Studio presented)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus approved same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -69,8 +69,9 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 | About | **APPROVED 2026-12-14** (portraits ruling: Anand featured + Vimal photo; team bio-only) — authored as §7 |
 | Academy | **APPROVED 2026-12-14** — authored as §8 |
 | Programme | **APPROVED 2026-12-14** — authored as §9 |
-| Campus | presented in viewer 2026-12-14 — pending approval |
-| Studio → Contact | queued |
+| Campus | **APPROVED 2026-12-14** — authored as §10 |
+| Studio | presented in viewer 2026-12-14 — pending approval |
+| Distribution → Contact | queued |
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -257,3 +258,45 @@ Bound to approved §4a (ten sections) + W-11 pricing. Chrome as §6.
 ### S10 · Limit + action — close (plum)
 - **Blocks:** headline "What we cannot show you yet." → rows: outcomes [W-1 pending] · "This is education, not employment." · hours from vault → CTAs **Enrol** + **Talk to us**
 - **Motion:** rows sequence (weighty) · pills stack mobile
+
+## 10. Campus wireframe — `/campus` (APPROVED 2026-12-14)
+
+Bound to approved §5a (eleven sections) + five Founder rulings. Chrome as §6.
+
+### S1 · Hero — plum field
+- **Blocks:** kicker `QUINTUPLE CAMPUS` + **PILOT chip** → H1 (approved) "Stop keying data. Start governing work." → dek (approved) → CTAs **Book a briefing** (`campus_hero_briefing`) + **See what we can show → `#what-we-can-show`**
+
+### S2 · The bottleneck (rice)
+- **Blocks:** headline "Someone is keying it in right now." → **TALIS stat line [C40]** (3.0 h/week · 69%) → reframe (the person types it twice, not the integration layer) → **[SCENE-2: 6-PM administrator at the desk, plum-graded]** → close "Campus removes the re-keying, not the record."
+- **Motion:** stat counts · scene parallax · close settles · slot = art-direction (§10b)
+
+### S3 · The change — keep live (rice)
+- **Blocks:** live headline "From maintaining software to governing work." → diplomatic ERP body (respect existing ERP; transition one workflow at a time; never a raw replace-claim — Founder ruling)
+
+### S4 · The operating model — keep live (plum)
+- **Blocks:** live headline (agents inside boundaries; people retain authority) → IaaGS four-step row (expansion = "Intelligence as a Governed System"; live check at implementation)
+
+### S5 · Five functions + scope matrix (rice)
+- **Grid:** 5 function cards + 2-col old→new matrix on-page
+- **Blocks:** headline "Five functions. One institutional system." → body (identities **Nex·Lumi·Orbi·Pris** + **Master Orchestrator**; Academy = roadmap only; never enumerate beyond four) → cards: Management Decision · Admissions & Student Lifecycle · Institutional Compliance · Student Learning · Faculty Operations → bridge caption → **matrix** (today | bottleneck removed; dash = "not mapped here, not impossible"; intended-scope honesty)
+- **Ruling:** five areas = **functions**, not personas (live-site fix queued) · matrix condensed ON-PAGE
+
+### S6 · The benchmark — interactive action map (rice)
+- **Grid:** ladder full-width + safeguards dark inset · **static fallback mandatory (no-JS baseline ships complete)**
+- **Blocks:** headline "An attendance record and an exam result should not carry the same authority." → ladder **01 LOW → 05 HIGHEST** (exam marks = no autonomous consequential action; bulk payment = designated approval + independent review; missing-document flag = agent within approved rules) → safeguards verbatim (no blanket pre-authorisation; out-of-authority → person; employee approval ≠ legal consent; safety escalates)
+- **Motion:** levels reveal bottom-up · interactive on real build only
+
+### S7 · Access — condensed (plum)
+- **Blocks:** headline "Access should follow authority." → individual / cohort / aggregate views → "examples of possible access needs" honesty
+
+### S8 · One system, two scopes — keep live (rice)
+- **Blocks:** 2-col comparison Academy (programme-focused → /academy) vs Campus (institutional, five functions) · roadmap connection only
+
+### S9 · The transition — keep live (rice)
+- **Blocks:** live headline "Your institution already has a way of working." → live body (ERP respected; no one-step replacement)
+
+### S10 · Limits — keep live (rice)
+- **Blocks:** "What we can show you yet." → STATUS / SCOPE / BRIEFING rows · C17 faculty quote only after state-government reference check
+
+### S11 · The action — close (plum)
+- **Blocks:** live headline "Bring the work you need to govern." → pricing on request (B5 never public) → CTA **Book a briefing → `contact?cta=campus_closing_briefing`**
