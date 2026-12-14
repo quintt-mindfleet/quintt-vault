@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v1.5 (**wireframe batch COMPLETE 10/10 · art strategy FINAL = code-art only**)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4–v1.2 Home→Security · v1.3 Contact approved, batch closed · v1.4 art rulings · v1.5 code-art confirmed (2026-12-15)
+- version: v1.6 (**wireframe batch COMPLETE 10/10 · art FINAL = code-art only · BUILD PHASE OPEN — RECON-0 done, B-01 next**)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4–v1.2 Home→Security · v1.3 Contact approved, batch closed · v1.4 art rulings · v1.5 code-art confirmed · v1.6 build-phase rulings (2026-12-15)
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -87,7 +87,7 @@ Bound to approved §1b copy + §1a visual directions. Chrome on every section: t
 - **Blocks:** kicker `QUINTUPLE TECHNOLOGY` (mono-caps, matcha) → H1 "AI infrastructure your institution can defend." (Bricolage, rice, clamp 72–120px) → dek (rice/75%, max 720px) → CTA row: **Enrol** (matcha pill) + secondary ghost → chips ×4 (ACADEMY LIVE · CAMPUS PILOT · DISTRIBUTION ONE CUSTOMER · STUDIO ENGAGING, hairline mono) → evidence rail (180+ hours · 25 guided sessions · 5 modules · ₹10,000 — mono numerals, matcha dots)
 - **Motion:** orbital weave continuous slow counter-rotation; type reveal on load, staggered kicker→H1→dek→CTAs→chips→rail; reduced-motion = static weave frame
 - **Scene slot:** none — the weave motif *is* the image (§1a.1)
-- ⚠️ **[OPEN — Founder]:** secondary CTA "See the proof → `/proof`" — page skipped (plan v2.7). Candidates: `#limits` anchor · `/security` · remove secondary. Re-target before build.
+- ✅ **[RULED — Founder 2026-12-15]:** secondary CTA **REMOVED**. Hero carries **one action only** (Enrol → `learn.quintt.co.in`); `/proof` stays dead. The evidence rail does the proof job — proof is shown, not navigated to.
 - **Breakpoints:** tablet — H1 scales, rail 2×2 · mobile — full stack, chips wrap, rail 2×2, weave opacity −40%
 
 ### S2 · `#why-now` — full-bleed scene band, min 100vh
@@ -535,6 +535,32 @@ Team (Manoprathaban, Hemalatha, Hariharan) = bio-only, no imagery.
 favicon · OG image · logo states (already recolored #1016) · matcha glow sprites · legal icons · empty/error states for the contact form (W-14).
 
 ### F · Deferred / conditional
-AI-partner portraits (Academy S4 — text cards until K-1 re-render) · Careers refresh (W-1 facts, restyle + refresh) · faculty quote imagery for Campus (C17, reference-check first) · brochure PDF designs (AG & FDE — design phase, after wireframes) · Home hero secondary CTA target (open flag, see §5 note).
+AI-partner portraits (Academy S4 — text cards until K-1 re-render) · Careers refresh (W-1 facts, restyle + refresh) · faculty quote imagery for Campus (C17, reference-check first) · brochure PDF designs (AG & FDE — design phase, after wireframes) · Home hero secondary CTA — **REMOVED (Founder 2026-12-15)**, single-action hero; see §5 note.
 
 **Sequencing:** portraits (Founder) · scenes B → generate + pick · captures C → product build dependency · diagrams D → art pass · system E → alongside build.
+
+---
+
+## 17. Build phase (opened 2026-12-15)
+
+**Protocol.** This vault (quintt-mindfleet) is the **brain only** — no website development happens here. Development happens in **quintt-ai/quintt** via a relay: packages are written here (B-xx, numbered, one completable unit each, fully self-contained because the build session carries no context) → Founder relays into the build session → the session implements and reports → report is validated here against the package's acceptance checklist → approve next package or issue a fix package. Approved design source of truth = spec §6–§15 (layouts) + §16 (code-art) + narrative plan v2.9 (copy) + register v1.2 (claims).
+
+**Founder rulings (2026-12-15):**
+1. **Deploy policy:** complete **all** development first → pull the repo to the Founder's Mac → local test → **deploy on AWS**. No per-page deployment, no premature hosting decisions. Vercel/Nitro config in the repo stays untouched during the build; AWS migration is a separate, later workstream (W-14).
+2. **Home hero secondary CTA: REMOVED** — hero = one action (Enrol). §5 note updated; the evidence rail replaces the proof link.
+3. **Page order: as recommended** (B-01 chrome/system first, then Home, then the commercial spine, then the rest, then a global QA pass).
+
+**RECON-0 result (build repo, read-only, 2026-12-15) — facts the packages are written against:**
+- Stack: **React 18.3 + TypeScript 5.8 + Vite 7 + TanStack Start/Router (file-based routes) + Nitro**, Node 22, npm. Not Next.js, not Astro, not WordPress.
+- Styling: **Tailwind CSS v3.4** + global tokens in `src/index.css` (`:root` CSS custom properties), shadcn-style `components.json`, Radix primitives, lucide-react, sonner. No CSS-in-JS.
+- **The approved palette already exists**: `--plum: #3D1219`, `--rice: #F7E9D7`, `--matcha: #95CA41`, plus semantic `--canvas/--panel/--ink/--ink-muted/--hairline/--accent/--inverse` tokens. B-01 aligns and extends, does not re-invent.
+- Type: `@fontsource` — **Atkinson Hyperlegible Next** (sans/body), **Bricolage Grotesque** (display), **IBM Plex Mono** (mono). Type scale tokens already named display/h1–h4/lead/body/small/eyebrow with clamps. `maxWidth.site = 75rem`, `measure = 64ch`, radii 2–3px, shadows intentionally none.
+- Motion: **GSAP 3.15 + ScrollTrigger already installed and wired** — `src/lib/motion.ts` (`motionAllowed()` gate on `prefers-reduced-motion: no-preference`), `src/hooks/useSectionMotion.ts` (gsap.context, refresh on fonts/images), `src/lib/motionHelpers.ts` (revealOnEntry, heroExit, staggerChildren, maskHeadings, drawRules, arriveLift, tonalLift, depthParallax, emphasis, axisReveal). `.reveal`/`.is-visible` CSS + reduced-motion CSS already present. `framer-motion` is an unused dependency; `ogl` powers `CrystalizedBall` (legacy visual).
+- Chrome: `src/layouts/MainLayout.tsx` (Header/Footer/CookiePreferences), `src/components/layout/MegaMenu.tsx`, `MobileNav.tsx`, `src/content/navigation.ts`, `src/config/`.
+- Routes today (16): `/` `/about` `/academy` `/academy/programme` `/campus` `/careers` `/contact` `/distribution` `/studio` `/security` `/privacy` `/terms` `/refunds` `/cookies` `/grievance` `/accessibility`. **`/mindfleet` does not exist** (README mentions `/platform/*`; neither route is in `src/routes/` nor in `scripts/public-routes.mjs`) — B-09 creates it and adds the 301s.
+- Home composes via `PageTemplate.tsx` special-case → `HomeVisionHero · HomeWhyNow · HomeMethod · HomeProducts · HomeLimitsSection · HomeAction` (≈564 lines). Several orphan `Home*.tsx` files exist unused — reusable parts, not architecture.
+- Commands: `dev` (vite, port 8080, `--host`), `build` (sitemap + vite build), `preview`, `lint`, `test` (vitest). CI = GitHub Actions on `main` + PRs: `npm ci` → lint → test → build. **CI does not deploy.**
+- No in-repo production-branch or Vercel-preview config beyond `vercel.json`; deployment is platform-side and out of scope for the build.
+
+**Package sequence (each shipped only after the previous is approved):**
+B-01 design system + global chrome · B-02 Home · B-03 About · B-04 Academy · B-05 Programme · B-06 Campus · B-07 Studio · B-08 Distribution · B-09 MindFleet (new route + 301s) · B-10 Security · B-11 Contact (form + DB wiring) · B-12 Careers · B-13 legal/utility pages · B-14 global QA (a11y, perf, SEO, reduced-motion, responsive sweep).
