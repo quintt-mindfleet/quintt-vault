@@ -2,8 +2,8 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.5
-last_updated: 2026-12-10
+version: v1.6
+last_updated: 2026-12-14
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
 access: full-read-all-team
@@ -28,6 +28,21 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 
 ---
 
+## 0. Purchase-psychology layer (approved 2026-12-14)
+
+**Purpose:** the persuasion filter that sits on top of the Minto contract — the pyramid fixes the order; this fixes what is persuasive inside it. Approved by the Founder 2026-12-14; governs every draft headline, section and action line in this plan.
+
+1. **Certainty is the one thing we sell.** Clarity is how we deliver it. Status is used only for the buyer's private self-image, never in copy. Connection belongs to Academy. **Time/efficiency is explicitly rejected** — Quintuple never pitches saved time.
+2. **Customer as hero.** Every section opens in the reader's world; Quintuple appears only as the guide. Cut any line that is about us without serving the reader.
+3. **90/10 destination rule.** Each section leads with the destination (the change for the reader's institution); the plane (mechanics) sits beneath it — rendered as the GEO definition block (rule 7): scene for humans, facts for machines.
+4. **Scenes are visuals.** The moments the brand sells are carried by imagery created for the site (generation approach decided in the art-direction phase, after narratives settle).
+5. **The 6-PM scene is the brand's emotional center** (base approved 2026-12-14; refined while writing — see home §1a).
+6. **Qualification arc** (current state → what is not working → cost of six more months broken) = the future conversation design for Kaniyan and the provocation pattern for action sections.
+
+**Scope note (2026-12-14):** this plan covers the **full Quintuple site**; Kaniyan is the site's chat assistant, not a product — see §5/§5a.
+
+---
+
 ## 1. Home — `/`
 
 **Purpose and reader:** one-stop story. A reader who has never heard Quintuple must understand the company, the offer and the honesty in one scroll. Reader = first-time visitor (institution decision-maker or learner, mixed).
@@ -47,6 +62,17 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 | 6 | One action | "Start with the work that fits." (keep — live, approved) | Two actions: Join the programme (→ /academy/programme); Talk to us (→ /contact). One action per screen, hierarchy per old spec §5 | Live | Keep |
 
 **Open on home:** H1 approved (W-2 **RESOLVED 2026-12-11**). Still open: C5/W-1 facts gate sections 4–5; DPDP register row; section-2 headline and section-4 headline are drafts.
+
+### 1a. Home visual directions (approved 2026-12-14)
+
+Composition rule for every section: centered, full-bleed, grid, or stacked — **never content-beside-imagery splits**. Palette = Trial 4 (plum `#3D1219` / rice `#F7E9D7` / matcha `#95CA41`); display = Bricolage Grotesque, body = Atkinson Hyperlegible; card radius 4px; hairline borders.
+
+1. **Hero + rail** — full-viewport plum field, centered stack. Five-band orbital weave alive behind (slow counter-rotation, rice+matcha hairlines; governance knot, not a brain), three trajectory lines at matcha 25%. Kicker mono-caps matcha; H1 Bricolage huge; dek rice/75%; rail = mono numerals + matcha dots (facts as ornament). Motion: weave continuous, type reveal on load, reduced-motion honored. No scene — the motif is the image.
+2. **#why-now** — full-bleed **scene band** [SCENE · generate in art-direction phase]: the 6-PM moment — institutional office at dusk, one calm lit screen where a reconstruction holds (sources, access, decision), no faces required, plum-graded. Copy overlays the scene as a short destination line, never beside it. Page's emotional anchor; scene refined during drafting.
+3. **#method** — rice field, diagrammatic: five-loop architecture as hairline line-art (blueprint plate; plum lines on rice, matcha node accents, numbered). Centered diagram + stacked text modules; lines draw in on scroll. GEO definition block beneath in mono. The plane section — visually tightest of the six.
+4. **#products** — rice field. Academy = full-width flagship band (plum panel or plum gradient-field — final call at art direction) with real screenshot when live [CAPTURE · Academy-gated]; three equal cards below (3-col grid, hairline plum/15 borders, matcha index numbers, status chips = matcha dot + mono label); hover border → matcha. Four offerings; Kaniyan is not among them.
+5. **#limits** — rice field, **type-as-image**: oversized Bricolage limit statements, mono rows with hairline dividers, evidence-register styling (mono labels + matcha dots); anti-persona block = single plum inset panel; citation chips. No imagery — the honesty is the visual. Rows reveal in sequence, weighty motion.
+6. **#action** — plum band, centered, weave dimmed to 20% behind (off-center). Matcha pill primary (Join the programme) + ghost pill secondary (Talk to us), one action per screen; approved provocation line above CTAs: *"What does six more months of un-auditable answers cost?"* (approved 2026-12-14). Generous vertical air; footer continues the plum (dark close).
 
 ---
 
@@ -129,16 +155,16 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 | /security | keep live structure; QUINT named here per quint-surface decision; zero-trust positioning | C20 (**CONFIRMED 2026-12-11** — AWS ap-south-1; register row), C21 | Refresh against live truth; C20 publishable (header check at S5) |
 | /careers | keep live; refresh team-growth claim against W-1 facts | C6, C26 | Restyle + refresh |
 | /contact | keep live paths | — | Restyle only |
-| /kaniyan | **Static scope page — copy approved 2026-12-11 (Founder "all approved"); full approved text in §5a below.** Assistant + answer register remain P1 (ratification #6). Entry link = home `#limits` text-link | D-BOT-01/02/03; R-P1-01; abstention KPI; published pages | IA row 20 confirmed; interactive demo P1 |
+| /kaniyan | **NO standalone page (Founder, 2026-12-14).** Kaniyan = global chatbox on every page (click to chat); five-part approved copy (§5a) renders inside the widget. Assistant + answer register remain P1 (ratification #6) | D-BOT-01/02/03; R-P1-01; abstention KPI; published pages | Supersedes IA row 20 "create static"; conditional 301 → `/` only if audit finds a live URL |
 | Legal ×6 | carry content forward; refresh DPDP/privacy facts | statute rows | S5 legal pack |
 | /platform/mindfleet, /platform/architecture | RETIRE → 301 → /about#architecture | — | Per S5 redirects |
 | /status | defer decision (S5) | — | Open |
 
 ---
 
-### 5a. Kaniyan — approved copy (2026-12-11, Founder approval)
+### 5a. Kaniyan chatbox — approved scope copy (copy approved 2026-12-11; surface decision 2026-12-14)
 
-**Page:** `/kaniyan` · eyebrow `SCOPE AND LIMITS` · H1 (approved): *What Kaniyan answers — and what it does not.*
+**Surface:** global chatbox on every page (click to chat) — **no standalone `/kaniyan` page** (Founder decision 2026-12-14, supersedes IA row 20). The five-part copy below is the assistant's contract and renders as the chatbox's scope/intro panel; its heading line (approved): *What Kaniyan answers — and what it does not.*
 
 **Intro:** Kaniyan is Quintuple's site assistant: advisory in tone, computational in discipline. This page is the contract it operates under. The assistant ships after this site's launch — these rules bind it from its first answer.
 
@@ -148,9 +174,26 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 4. **How to reach a human** — Anything Kaniyan cannot settle goes to people: Contact, and the grievance redressal page.
 5. **Retention** — Queries are handled under the Privacy Notice. The assistant is held to the same rules as the rest of this site.
 
-**Entry link (approved):** one text-link from home `#limits` → `/kaniyan`; nav and footer unchanged. Link text = WO draft (Founder-vetoable at PR review): "Kaniyan's scope and limits →".
+**Entry link — SUPERSEDED (2026-12-14):** no `/kaniyan` URL and no home `#limits` text-link; the chatbox launcher on every page is the single access point. Launcher must never cover the primary CTA on mobile (v1.1 §5).
 
 **Not page copy (author notes):** the page-structure note and sources line from the chat draft are documentation, not rendered text.
+
+### 5b. Visual direction seeds — secondary pages (approved 2026-12-14)
+
+One-line direction per page; full section-by-section treatment follows in the same pass as the core pages. Composition rule and palette as §1a.
+
+| Page | Visual direction seed |
+|---|---|
+| `/about` | Rice, editorial: set-of-five as **line-art diagram centerpiece**; founder quote as oversized Bricolage pull-quote (no portrait required); stack diagram = blueprint plate |
+| `/academy` | The *alive* page: real screenshots in hairline frames + mono captions `[CAPTURE-gated]`; personas as palette-locked imagery (K-1 re-render, QUINT row separate); voice/tutor moments as scene imagery |
+| `/academy/programme` | Transaction-led: two-stage timeline (glowing-step craft in plum/matcha); price rows as oversized numerals; artifacts (syllabus/rubric excerpts) as inspectable plates |
+| `/campus` | Warm rice + location/scene imagery `[SCENE·gen]`; faculty quote as pull-quote; pilot honesty chips |
+| `/distribution` | Dark plum technical: status chip mandatory; coverage evidence as mono register rows |
+| `/studio` | **The dark chapter**: glowing vertical timeline for engagements, glass-edge panels, weave dimmed |
+| `/proof` | Honesty flagship: C2 refusal story as the centerpiece artifact (big-type moment), "not yet proven" list in mono, captures in hairline frames |
+| `/security` | Trust-portal aesthetic: data-flow as hairline diagram, enforced-today vs roadmap as two-column mono table (grid, not split), C20 ap-south-1 stated plainly |
+| `/careers`, `/contact` | Minimal rice; contact = intent-aware (`?intent=demo`) with scene-free clarity |
+| Legal ×6 | Untouched structurally; palette/type application only |
 
 ---
 
@@ -190,3 +233,4 @@ tags: [website, content, narrative, home, about, academy, programme, draft]
 | v1.3 | 2026-12-11 | **W-2 RESOLVED:** home H1 = Answer v2 approved (approved text lives in strategy §3). Hero row, open-on-home, and §7 updated. Remaining open: W-1, W-4, W-11, DPDP register row, draft headlines (sections 2 and 4), C5 refresh. |
 | v1.4 | 2026-12-11 | Hero dek corrected: the live hero dek is "Every answer cited, every access controlled, every decision reconstructable…" (verified against the live site); the previously recorded "Quintuple Technology builds…" quote is meta-description text, not the hero dek. Hero status column updated (H1 approved). Feeds the WO#13 dek fix. |
 | v1.5 | 2026-12-11 | **Kaniyan decisions approved (Founder "all approved"):** static scope page this release (IA row 20 confirmed), five-part copy approved verbatim (recorded §5a), entry link = home `#limits` text-link; assistant + answer register remain P1 (ratification #6). Also: §5 security row updated — C20 CONFIRMED (2026-12-11) replaces conditional status. |
+| v1.6 | 2026-12-14 | **Purchase-psychology layer added (§0, Founder-approved):** Certainty-primary / Time-rejected verdict, customer-as-hero, 90/10 destination rule, scenes=visuals, 6-PM emotional center, qualification arc; full-Quintuple scope note. **Home visual directions approved (§1a)** incl. the 6-PM scene band at `#why-now` and the approved action provocation line. **Kaniyan surface change:** no standalone page — global chatbox on every page; §5 row and §5a re-scoped (five-part copy stays approved, renders inside the widget; entry link superseded). Secondary-page visual seeds added (§5b). |
