@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v1.0 (Home → Distribution APPROVED + authored; MindFleet presented)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus · v0.9 Studio · v1.0 Distribution approved same day
+- version: v1.1 (Home → MindFleet APPROVED + authored; Security presented)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus · v0.9 Studio · v1.0 Distribution · v1.1 MindFleet approved same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -72,8 +72,9 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 | Campus | **APPROVED 2026-12-14** — authored as §10 |
 | Studio | **APPROVED 2026-12-14** — authored as §11 |
 | Distribution | **APPROVED 2026-12-14** — authored as §12 |
-| MindFleet | presented in viewer 2026-12-14 — pending approval |
-| Security → Contact | queued |
+| MindFleet | **APPROVED 2026-12-14** — authored as §13 |
+| Security | presented in viewer 2026-12-14 — pending approval |
+| Contact | queued |
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -368,4 +369,47 @@ Bound to approved §7a (nine sections). Chrome as §6.
 
 ### S9 · Close — keep live (plum)
 - **Blocks:** closing headline (live) → one primary CTA → `distribution_closing_operation`
+- **Motion:** dimmed weave · CTA reveal · footer handoff
+
+## 13. MindFleet wireframe — `/mindfleet` (APPROVED 2026-12-14)
+
+Bound to approved §8a (ten sections). Placement: footer + home `#method` pinch, **not primary nav**. Chrome as §6.
+
+### S1 · Hero — dark · richest page
+- **Grid:** centered stack · dark chapter
+- **Blocks:** kicker `MINDFLEET · THE MOONSHOT` → H1 (**option B**) "Everything we built was leading here." → dek (three years · QUINT = layer today · MindFleet = system by FY27) → **`LAUNCHING FY27` chip** → **one CTA "See the preview today." → /studio**
+- **Rulings:** FY27 only (Q2 2027 internal, never published) · no pricing · no purchase path (D-NAME-06) · option-A sentiment reserved for internal voice
+
+### S2 · The origin (rice)
+- **Blocks:** "We were called a logistics company. Then an EdTech company. Then an IT services company." → body (labels changed, MindFleet didn't · one name now: governance-first AI infrastructure, QUINT, IaaGS)
+- **Never says "vault" publicly** (vault = internal · QUINT = public)
+
+### S3 · What it is — GEO definition (plum)
+- **Blocks:** "One system. Three layers. Every action governed." → GEO: Personas (user-level interaction) · Leads (orchestrators) · Specialists (ground-level agents) · QUINT = layer today / MindFleet = system · two names because only the layer exists
+- **Rule:** layers addressed by function, never backend names
+
+### S4 · The three layers — glowing org structure (dark) · "highly decorative"
+- **Grid:** 3 glowing cards + governance strip + art-direction slot
+- **Blocks:** "The organisation, in three layers." → Personas ("a way in, not a chatbot") · Leads (coordination/handoffs/conflict/priority) · Specialists (one bounded purpose) → strip: contract · authority (human-in-the-loop by risk) · escalation · memory scope · cost discipline → "no layer speaks outside its contract"
+- **Slot:** [ART-DIRECTION: glowing org-structure diagram, node badges] — richest visual on the site
+- **Rule:** **no counts ever** (structure still moving)
+
+### S5 · The governance DNA (rice)
+- **Blocks:** "Governance isn't the tagline. It's the schema." → Campus discipline in-schema: contracts · risk-rated review · escalation in architecture · every run budgeted · every product = this DNA pointed at one problem
+
+### S6 · The architecture (rice) — absorbed from `/platform/architecture`
+- **Blocks:** "Shared foundations. Coordinated work. Context-specific applications." → perspectives 01 shared foundations · 02 coordination · 03 applications in context → authority ladder: Assisted work → Review or approval → Human judgement → contexts one line → honesty (conceptual explanation, not a technical diagram, not every capability available today)
+- **Note:** `/platform/*` → 301 `/mindfleet` ships with this content
+
+### S7 · The proof so far (plum)
+- **Blocks:** "You've already met it." → Distribution (governance in revenue work) · Campus (executive functions) · Academy (teaches the method) · Studio (touch it today — MindFleet's preview) → "no numbers — claims belong to each product's own page"
+
+### S8 · The milestone (dark)
+- **Blocks:** "A method today. A product ambition for tomorrow." → **TODAY → BY FY27** timeline → disclaimer (direction, not an offer to purchase; scope/availability when confirmed)
+
+### S9 · Limits (rice)
+- **Blocks:** "What we cannot show you yet." → concept-to-structure (layer real, organisation ships FY27) · no counts published · "This page describes what is being built, not what is deployed."
+
+### S10 · Action — close (plum)
+- **Blocks:** "The rest of Quintuple was leading here." → **one CTA "See the preview today." → /studio**
 - **Motion:** dimmed weave · CTA reveal · footer handoff
