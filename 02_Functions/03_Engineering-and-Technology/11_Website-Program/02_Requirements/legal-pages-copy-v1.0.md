@@ -1,8 +1,8 @@
 # Legal Pages — Recheck & Refreshed Copy
 
 - file: `website-website-program/legal-pages-copy-v1.0.md`
-- version: v1.0 (DRAFT — content-level refresh; formal legal review before publishing is standard practice)
-- status: recheck + drafts authored 2026-12-14 (Founder: author autonomously)
+- version: v1.0 (**APPROVED by Founder 2026-12-14** — content-level refresh; formal legal review before publishing is standard practice)
+- status: APPROVED — authored 2026-12-14 (Founder: author autonomously) · approved same day
 - owner: Founder · legal contact: `legal@quintt.co.in`
 - scope: the six footer legal pages (IA rows 13–18) · live text rechecked 2026-12-14
 - register-gated phrases marked `[REG: …]` — publish only when that register row ships (batch pending)
