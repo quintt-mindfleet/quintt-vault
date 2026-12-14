@@ -2,8 +2,8 @@
 title: "Website Content and Claim Register"
 type: registry
 status: living
-version: v1.0
-last_updated: 2026-11-07
+version: v1.1
+last_updated: 2026-12-14
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -19,7 +19,7 @@ tags: [claim-register, governance, copy, evidence]
 # 13 — Content and Claim Register
 
 **Quintuple Technology Private Limited**
-Version v1.0 · 7 November 2026 · **Authority: what may be said, and on what evidence**
+Version v1.1 · 14 December 2026 · **Authority: what may be said, and on what evidence**
 
 Governing rule (D-SEO-01): **no claim ships without a source, a verification date and an approver.**
 Every row below is either usable, blocked, or retired. There is no fourth state.
@@ -41,12 +41,12 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | C7 | First Quintuple product to generate revenue: ₹1.5 lakh, Jan–Mar 2026, one customer | About, Distribution, Proof | Founder ruling 2026-11-07 | 2026-11-07 | AG | **LIVE** |
 | C8 | The customer demanded sole rights and on-premises-only deployment; Quintuple declined and disengaged | About, Distribution, Proof | `Canonical-Facts` §7; Founder 2026-11-07 | 2026-11-07 | AG | **LIVE** *(public phrasing: "significant equity stake" — never the % figure)* |
 | C9 | Quintuple Distribution is production-ready and has no live tenant today | Distribution, About | `Canonical-Facts` §7; `Website-Canonical-Facts` H1 | 2026-11-07 | AG | **LIVE** |
-| C10 | AI Governance Programme (Stage 1): 15 weeks, 25 sessions, 75 hours, 3 blocks, 3 capstones | Academy | Annexure A | 2026-11-07 | AG | **LIVE** — *Stage 1 only. Whole programme is 180+ hours (D-PRC-01). Never present 75 hours as the total* |
+| C10 | AI Governance Programme (Stage 1): 15 weeks, 25 sessions, 75 hours, 3 blocks, 3 capstones | Academy | Annexure A | 2026-11-07 | AG | **RETIRED 2026-12-14** — structure superseded by C32 (§4a numbers ruling: vault canonical). Never publish 15 weeks / 75 hours / 3 blocks / 3 capstones. Whole-programme ≈180 hours stands (D-PRC-01) |
 | C11 | FDE Programme is live from 9 November 2026 | Academy, Home | Founder ruling 2026-11-07; D-PROD-01 | 2026-11-07 | AG | **LIVE from 9 Nov** |
 | C12 | FDE requires completion of Stage 1 (AI Governance) | Academy | `FDE-Programme-Blueprint` §1.2; D-PROD-02 | 2026-11-07 | AG | **LIVE** |
 | C13 | Curriculum covers DPDP 2023, RBI Master Direction, IRDAI guidelines, EU AI Act, NIST AI RMF and OWASP LLM Top 10 | Academy | Annexure A, sessions T2-S01…T2-S13 | 2026-11-07 | AG | **LIVE** |
 | C14 | Certificate in AI Governance issued by Quintuple; co-branding available with partner college | Academy | Annexure A p7 | 2026-11-07 | AG | **LIVE** |
-| C15 | Stage 1 ₹10,000; full programme ₹17,500 (B2C only) | Academy | D-PROD-03; `programmes` table | 2026-11-07 | AG | **LIVE** |
+| C15 | Stage 1 ₹10,000; full programme ₹17,500 (B2C only) | Academy | D-PROD-03; `programmes` table | 2026-11-07 | AG | **LIVE** — *re-noted 2026-12-14: presentation re-issued via C34 (bundle launch ₹17,500 = 30% off ₹25,000, ex-GST, FDE bundle-only); base figures stand* |
 | C16 | Quintuple Campus unifies six institutional functions | Campus | Founder 2026-11-07 | 2026-11-07 | AG | **LIVE** |
 | C17 | Campus has been demonstrated to a state government | Campus, Proof | `Quintuple-Rapid-Engineering.pdf`; canon | 2026-11-07 | AG | **LIVE** |
 | C18 | Under DPDP the institution is Data Fiduciary and Quintuple is Data Processor | Campus, Security, Privacy | `Edu-OS-Technical-and-Governance-Record` | 2026-11-07 | AG | **LIVE** |
@@ -55,6 +55,27 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | C21 | Marketing data and product data are deliberately separated; the site database never touches learner records | Security, Privacy | D-DATA-01 | 2026-11-07 | AG | **LIVE** *(true once the new project is live)* |
 | C22 | The 13-function governed model | About | `personas.csv` | 2026-11-07 | AG | **LIVE as architecture only — never as counts (D-PROD-07)** |
 | C23 | Withdrawal within 15 days of payment, running through cohort start; pro-rata against undelivered sessions after | Academy/Programme, Refunds | L4 v0.2 §3–§4 (ratified 2026-11-07) | 2026-11-07 | AG | **LIVE** |
+| C24 | Customer data is never used to train AI models | Security, Privacy, Home | Founder ruling 2026-12-14 (Security §9a) | 2026-12-14 | AG | **LIVE** |
+| C25 | All AI models are served through AWS Bedrock only | Security, Home | Founder ruling 2026-12-14 (Security §9a) | 2026-12-14 | AG | **LIVE** |
+| C26 | Incident notification within 72 hours of confirmation | Security, Home | Founder ruling 2026-12-14 (Security §9a) | 2026-12-14 | AG | **LIVE** |
+| C27 | Academy launches only after security, privacy and accessibility tests pass (release gate) | Security, Accessibility, Home | Founder ruling 2026-12-14 (Security §9a) | 2026-12-14 | AG | **LIVE** |
+| C28 | DPDP compliance posture is current; institution = Data Fiduciary, Quintuple = Data Processor (C18 unchanged) | Security, Privacy | Founder ruling 2026-12-14 | 2026-12-14 | AG | **LIVE** |
+| C29 | Mission, ratified verbatim: "To build governed AI infrastructure that institutions can adopt without being asked to trust a vendor." | About | Founder ratification 2026-12-14; vision-mission-and-values v0.1 | 2026-12-14 | AG | **LIVE** |
+| C30 | Vision statement, locked verbatim (page centerpiece, on-page status label ASPIRATIONAL): "To redefine how humans and intelligent systems collaborate, creating a world where autonomy serves purpose and innovation remains accountable." | About | vision-statement v1.0 LOCKED; Founder 2026-12-14 | 2026-12-14 | AG | **LIVE** — *publishable for the first time* |
+| C31 | Values = five names only, no definitions published: Governance-First · Architect Mindset · Practitioner-Led · Compounding Intelligence · Built in India | About | Canonical Facts §6 (names verified); Founder pick B 2026-12-14 | 2026-12-14 | AG | **LIVE** |
+| C32 | AG structure: 8 modules · 25 lessons · ≈60 hours · validity = 6 months (time to complete) | Programme, Academy | AG structure v1.0; §4a numbers ruling (vault canonical) 2026-12-14 | 2026-12-14 | AG | **LIVE** — *supersedes C10* |
+| C33 | FDE structure: 5 modules · 12 units · 36 lessons · ≈120 hours; sold only inside the AG + FDE bundle | Programme | FDE structure v0.1; W-11 closed 2026-12-14 | 2026-12-14 | AG | **LIVE** — *standalone blocked (B6)* |
+| C34 | AG + FDE bundle ₹17,500 launch price (30% off ₹25,000), ex-GST; bundle validity = 1 year (time to complete) | Programme | W-11 closed (Founder 2026-12-14) | 2026-12-14 | AG | **LIVE** — *re-issues C15 presentation* |
+| C35 | FQP (Faculty Qualification Programme) runs by selection — not a separate exam | Academy, Programme | §3a/§4a approved 2026-12-14 | 2026-12-14 | AG | **LIVE** |
+| C36 | FDE roles in India up +1,807% year over year (Indeed, June 2026) | Programme | §4a stat register A (approved 2026-12-14) | 2026-12-14 | AG | **LIVE** |
+| C37 | FDE roles globally up +729% year over year (Indeed, April 2026) | Programme | §4a stat register B (approved 2026-12-14) | 2026-12-14 | AG | **LIVE** |
+| C38 | AI-governance skills demand up +150% year over year (LinkedIn, 2026) | Programme | §4a stat register C (approved 2026-12-14) | 2026-12-14 | AG | **LIVE** |
+| C39 | 60% of the Fortune 118 expected to appoint a head of AI governance by end-2026 (Forrester) | Programme | §4a stat register D (approved 2026-12-14) | 2026-12-14 | AG | **LIVE** |
+| C40 | OECD TALIS 2024: teachers average 3.0 hours/week on general administration; 69% name it their top workload stressor | Campus | §5 stat register A (approved 2026-12-14); OECD TALIS 2024 | 2026-12-14 | AG | **LIVE** |
+| C41 | Naming law: QUINT = the public-facing technology layer today; MindFleet = the system it becomes (by FY27); vault-internal names never appear publicly | All | D-NAME-06 amended; §8 approved 2026-12-14 | 2026-12-14 | AG | **LIVE** |
+| C42 | FY27 is the public date string for roadmap timelines; Q2 2027 is internal only and never published | MindFleet, About, Home | Founder ruling 2026-12-14 (§8) | 2026-12-14 | AG | **LIVE** |
+| C43 | Audience tenure (approximate completion — schedule, never outcome): individual ~6 months at 2–3 hrs/day · college cohort ~9 months at 1–2 hrs · organisation ~2–3 months intensive; total ≈180 hours | Academy, brochure | §3b tenure matrix, Founder 2026-12-14 | 2026-12-14 | AG | **LIVE** — *validity ≠ tenure; never phrase as readiness* |
+| C44 | Kaniyan is a Q&A layer, not a product | Security, Home | Founder ruling 2026-12-14; D-BOT-02 | 2026-12-14 | AG | **LIVE** |
 
 ## 2. Blocked claims
 
@@ -72,6 +93,12 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | B10 | Distributor OS customer name | NDA | Written consent |
 | B11 | "The rubric is published before the cohort starts" | Asserted in the v2 reference; no record of publication | Founder confirmation that it is published, and where |
 | B12 | "Most engineers carrying the forward-deployed title have done two of those five modules' worth of work" | A market assertion about candidates; no survey behind it | Either a first-hand hiring record, or rewrite as an explicitly attributed opinion |
+| B13 | NACUBO stat: administrative costs 24–28% of expenditure (vs 18% in 2000) | W-12 primary-source verification pending | Verified primary source (W-12) |
+| B14 | Self-paced refund post-window trigger ("materials not yet made available") | Drafted in legal-pages-copy v1.0; not Founder-ratified | Legal review sign-off |
+| B15 | Any published contact response SLA ("we reply within X") | W-13 — no number given | Founder SLA number |
+| B16 | Studio five indicative price ranges as currently published | W-1 refresh pending (MVP band vs ₹5–20L market norm) | Founder reconfirm or refresh |
+| B17 | MindFleet moonshot counts (13+ personas, 115+ leads, 600+ specialist agents) as public claims | FY27 architecture-only ruling (§8) | FY27 + register refresh |
+| B18 | The 6–7-day demo claim | Named in §6 build gates; no source row yet | Source + Founder approval |
 
 ## 3. Retired claims — must never appear
 
@@ -87,22 +114,26 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | X8 | "Edu OS", "Distributor OS", "MindFleet Academy", "IaaGS Studio" | Renamed (D-NAME-02…05) |
 | X9 | "Delivered in weeks" | Services promise, not corporate positioning |
 | X10 | "AI-powered", "cutting-edge", "seamless", "enterprise-grade", "revolutionary" | Mechanism-free adjectives |
+| X11 | AG structure figures "15 weeks / 75 hours / 3 blocks / 3 capstones" | Superseded by C32 (2026-12-14, vault-canonical numbers ruling); never publish |
 
 ## 4. Copy inventory
 
 | Page | Copy status | Owner | Notes |
 |---|---|---|---|
-| `/` | **To write** | Programme | Needs the category sentence; the single most important paragraph on the site |
-| `/academy` | **To write** | Programme | Longest page. Two-stage spine. Pricing block. Assessment section |
-| `/campus` | **To write** | Programme | Six personas as architecture. Compliance wedge |
-| `/distribution` | **To write** | Programme | Includes the ₹1.5L story — the highest-value paragraph in the site |
-| `/studio` | **To write** | Programme | Short |
-| `/about` | **Revise** | Programme | Existing page is good; needs MindFleet reframe, name story, AE removal |
-| `/proof` | **Revise** | Programme | Existing page exists; needs the distribution story and refusal |
-| `/security` | **Rewrite** | Engineering | Replace with AWS-anchored posture + data separation statement |
-| `/contact` | **Revise** | Programme | Intent-based routing; consent; SLA copy |
-| Legal L1/L2/L4/L5 | **Draft** | Programme + counsel | See doc 15 |
-| `/kaniyan` | **To write** | Programme | P1 |
+| `/` | **Approved (§1b)** | Programme | Plan v1.7 |
+| `/about` | **Approved (§2a)** | Programme | Plan v2.5; mission/values/vision = C29–C31 |
+| `/academy` | **Approved (§3a)** | Programme | Plan v1.8 |
+| `/academy/programme` | **Approved (§4a)** | Programme | Plan v1.9; numbers = C32–C35, stats = C36–C39 |
+| `/campus` | **Approved (§5)** | Programme | Plan v2.0; TALIS = C40, NACUBO = B13 |
+| `/studio` | **Approved (§6)** | Programme | Plan v2.1; pricing ranges = B16 |
+| `/distribution` | **Approved (§7)** | Programme | Plan v2.2; C7/C8/C9 carry |
+| `/mindfleet` | **Approved (§8)** | Programme | Plan v2.3; counts = B17; FY27 = C42 |
+| `/security` | **Approved (§9)** | Engineering | Plan v2.4; C24–C28, Kaniyan = C44 |
+| `/contact` | **Spec'd (no narrative)** | Programme | §11 rule 12 + contact-and-lead DB v1.1 |
+| Legal set (privacy/terms/refunds/cookies/grievance/accessibility) | **Approved (legal-pages-copy v1.0)** | Programme + counsel | Formal legal review = standard practice before publish |
+| Brochure PDFs (4 variants) | **Spec'd (§3b)** | Programme | Design phase; tenure matrix = C43 |
+| `/proof` | **SKIPPED** | — | Founder 2026-12-14 |
+| `/kaniyan` | **Superseded** | Programme | No standalone page; global widget (plan §10a) |
 | Annexure A public edition | **Revise** | Programme | 10 changes, see doc 15 §5 |
 
 ## 5. Vocabulary
