@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v0.9 (Home → Studio APPROVED + authored; Distribution presented)
-- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus · v0.9 Studio approved same day
+- version: v1.0 (Home → Distribution APPROVED + authored; MindFleet presented)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home · v0.5 About · v0.6 Academy · v0.7 Programme · v0.8 Campus · v0.9 Studio · v1.0 Distribution approved same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -71,8 +71,9 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 | Programme | **APPROVED 2026-12-14** — authored as §9 |
 | Campus | **APPROVED 2026-12-14** — authored as §10 |
 | Studio | **APPROVED 2026-12-14** — authored as §11 |
-| Distribution | presented in viewer 2026-12-14 — pending approval |
-| MindFleet → Contact | queued |
+| Distribution | **APPROVED 2026-12-14** — authored as §12 |
+| MindFleet | presented in viewer 2026-12-14 — pending approval |
+| Security → Contact | queued |
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -340,4 +341,31 @@ Bound to approved §6a (ten sections) + six Founder rulings. Chrome as §6.
 
 ### S10 · Action — close (plum)
 - **Blocks:** live headline "Tell us what you are trying to move forward." → CTA **Send your requirement → `contact?cta=studio_closing_requirement`**
+- **Motion:** dimmed weave · CTA reveal · footer handoff
+
+## 12. Distribution wireframe — `/distribution` (APPROVED 2026-12-14)
+
+Bound to approved §7a (nine sections). Chrome as §6.
+
+### S1 · Hero — plum field + C9 chip (mandatory)
+- **Grid:** centered stack · dark plum chapter per §10b seed
+- **Blocks:** kicker `QUINTUPLE DISTRIBUTION` → **C9 chip `PRODUCTION-READY · NO LIVE TENANT`** (register-mandatory) → problem-statement H1 (live kept verbatim) → dek (live) → CTAs: See the operation → `#operation` + `distribution_hero_operation` → /contact?intent=operation
+- **Motion:** chip settles first · type stagger after
+
+### S2 · Plan & Decide — keep live (rice) — verbatim
+### S3 · A hundred decisions — keep live (rice) — verbatim
+### S4 · A clearer day — keep live (rice) — verbatim · person stays in the decision
+### S5 · Inventory & collections — keep live (rice) — verbatim + flow row
+### S6 · Business picture — keep live (rice) — verbatim · estimates disclaimer visible
+### S7 · One connected operation — keep live (rice) — verbatim · AI prepares, people decide · `#operation` anchor target
+- **Page rules:** no market stats · no stack line · no sibling pinch (audience = distribution businesses)
+
+### S8 · Proof — NEW (C7 · C8 · C9) · dark plum chapter · §10b signature
+- **Grid:** mono register rows on dark plum
+- **Blocks:** headline (approved) "The first product to earn." → **C7 row**: ₹1.5 lakh · January–March 2026 · one customer — first Quintuple product to generate revenue → **C8 row**: sole-rights + on-premises demand → Quintuple declined and disengaged (public phrasing "significant equity stake", never the percentage) → **C9 row**: production-ready, no live tenant today → **limit line = section's closing sentence** (rule 3 light form, no separate limits header): the first operation at scale will be the real test, and we'll say so when it arrives.
+- **Ruling:** C7/C8/C9 already LIVE claims — no new register rows
+- **Motion:** rows reveal top→down · mono feel · chip re-pulses
+
+### S9 · Close — keep live (plum)
+- **Blocks:** closing headline (live) → one primary CTA → `distribution_closing_operation`
 - **Motion:** dimmed weave · CTA reveal · footer handoff
