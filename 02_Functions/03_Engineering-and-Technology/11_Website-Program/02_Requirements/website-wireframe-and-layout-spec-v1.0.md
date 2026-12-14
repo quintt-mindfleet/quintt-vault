@@ -1,8 +1,8 @@
 # Website Wireframe and Layout Spec
 
 - file: `website-website-program/website-wireframe-and-layout-spec-v1.0.md`
-- version: v0.4 (Home wireframe APPROVED + authored; About presented)
-- status: DRAFT — opened 2026-12-14 · v0.3 process correction (chat-first approval) · v0.4 Home approved same day
+- version: v0.5 (Home + About APPROVED + authored; Academy presented)
+- status: DRAFT — opened 2026-12-14 · v0.3 chat-first process · v0.4 Home approved · v0.5 About approved (portraits ruling) same day
 - owner: Founder · depends-on: narrative plan v2.9 · IA spec v1.2 (§3 to be amended per §2 below) · register v1.1 · Trial-4 palette
 - governing rule (Founder 2026-12-14): **design first, assets after** — the wireframes define what imagery/motion assets the site needs; not the reverse.
 
@@ -66,8 +66,9 @@ Per-page wireframe format: section-by-section — **grid columns · content bloc
 | Page | State |
 |---|---|
 | Home | **APPROVED 2026-12-14** (visual review, "exactly how i expect") — authored as §6 |
-| About | presented in viewer 2026-12-14 — pending approval |
-| Academy → Contact | queued |
+| About | **APPROVED 2026-12-14** (portraits ruling: Anand featured + Vimal photo; team bio-only) — authored as §7 |
+| Academy | presented in viewer 2026-12-14 — pending approval |
+| Programme → Contact | queued |
 
 ## 6. Home wireframe — `/` (APPROVED 2026-12-14)
 
@@ -115,3 +116,56 @@ Bound to approved §1b copy + §1a visual directions. Chrome on every section: t
 - **Motion:** weave dimmed to 20% behind; CTA reveal; smooth handoff into footer
 - **Scene slot:** weave reuse (dimmed)
 - **Breakpoints:** pills stack full-width on mobile
+
+## 7. About wireframe — `/about` (APPROVED 2026-12-14)
+
+Bound to approved §2a (nine sections, agreed order). Chrome as §6.
+
+### S1 · Hero — plum field, centered stack
+- **Grid:** single centered column (~1100px), weave bg
+- **Blocks:** kicker `ABOUT QUINTUPLE` → H1 (live) "Building technology with purpose, structure and responsibility." → dek (light-tightened) → CTAs: **Explore what we build → `#portfolio`** (primary) + **Meet the people → `#people`** (ghost)
+- **Motion:** weave reuse; staggered type reveal
+
+### S2 · The vision — centerpiece (rice field)
+- **Grid:** centered pull-quote (max 960px), oversized Bricolage
+- **Blocks:** kicker `OUR VISION` → **pull-quote (locked verbatim)** "To redefine how humans and intelligent systems collaborate…" → supporting line ("Trust should be earned through what a system can demonstrate…") → **mission line (ratified) [C29]** → status label `COMPANY VISION — ASPIRATIONAL, NOT A CLAIM THAT IT ALREADY EXISTS`
+- **Motion:** weightiest reveal on the page; mission follows; status label fades last
+
+### S3 · Why we exist — keep live (rice)
+- **Grid:** text module (max 720) + scene
+- **Blocks:** headline "Technology should do more than add capability." → purpose paras (live) → scene + honest caption (live)
+- **Slot:** live scene restyled plum-grade (no new photography)
+- **Motion:** caption reveals after scene settles
+
+### S4 · The name — set-of-five (rice)
+- **Grid:** centered line-art centerpiece + meanings row (5-col) + values strip
+- **Blocks:** headline "Why we named it Quintuple." → **[DIAGRAM-2: set-of-five line-art]** → five meanings (foundation, not claim) → **values strip names only [C31]**
+- **Motion:** line-art draws in · meanings stagger · values settle last
+
+### S5 · The method — `#architecture` (rice)
+- **Grid:** text modules (max 720) · principles 5-col · stack full-width
+- **Blocks:** headline "Governance is a system property." → **IaaGS full phrase** → five principles (Purpose/Context/Authority/Accountability/Learning) → **stack line** (IaaGS the system · QUINT the layer today · MindFleet by FY27) → guard line verbatim
+- **Slot:** [DIAGRAM-3: stack blueprint plate]
+- **Motion:** principles stagger · stack assembles left→right · guard line fades
+
+### S6 · What we build — keep live (rice)
+- **Grid:** 4 offering cards + honesty line
+- **Blocks:** headline "One company. Different contexts. A shared discipline." → Academy/Campus/Distribution/Studio cards (live, → links) → maturity honesty line
+- **Motion:** cards stagger; hover border → matcha · anchor `#portfolio`
+
+### S7 · What comes next — TODAY → BY FY27 (plum-tint)
+- **Grid:** centered timeline (max 900)
+- **Blocks:** headline "A method today. A product ambition for tomorrow." → Today box (method + four offerings) → **BY FY27** box (MindFleet direction → `/mindfleet`; "not a product available for purchase today" kept) [C42]
+- **Motion:** timeline draws left→right
+
+### S8 · The people — `#people` (rice) — **portraits ruling applied**
+- **Grid:** founder feature band (full-width, unique layout) · Vimal photo card · team bios 3-col
+- **Blocks:** headline (live) → **the one approved Anand quote** (pull-quote + attribution) → **FOUNDER FEATURE BAND** (dark plum panel: large 3:4 portrait `[PORTRAIT-1]` + name at feature scale + identity chips 15 yrs · 100+ bots · 20+ countries · Six Sigma · MC² [C3/C4] + bio) → **Vimal photo card** `[PORTRAIT-2]` → **team bio-only, no photos** (Manoprathaban · Hemalatha · Hariharan; facts under W-1)
+- **Ruling (Founder 2026-12-14):** photos = Anand (featured, unique layout) + Vimal only; all others bio-only
+- **Motion:** quote reveal → founder band slides up (weighty) → Vimal → team stagger
+- **Slots:** [PORTRAIT-1] Anand real photo · [PORTRAIT-2] Vimal real photo — plum-graded at art direction (only photography on the site)
+
+### S9 · Limit + action — close (plum)
+- **Grid:** centered stack, single action
+- **Blocks:** headline "How we can help you." → Minto limit line (live) → **Talk to Quintuple → `contact?cta=about_working_talk`** (legacy param maps to `?intent=talk`, rule 12)
+- **Motion:** dimmed weave · CTA reveal · footer handoff
