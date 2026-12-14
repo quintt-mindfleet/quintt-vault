@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.7
+version: v1.8
 last_updated: 2026-12-14
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -159,6 +159,26 @@ Substrate line: "MindFleet — the platform QUINT powers — is architecture rat
 
 **Open on academy:** C5/W-1 refresh; screenshots gated on launch (2–3 days per Founder); palette-dependent persona re-render after K-1; Voice Tutor details verify against live product before publish.
 
+### 3a. Academy copy — APPROVED (Founder, 2026-12-14)
+
+Full rendered copy approved in chat review. Resolved decisions: H1 = live (kept); AI-partners section ships **text-first** (no portraits until palette re-render); FQP = **selection basis**; Campus presence = **one roadmap strip only** (no dedicated band).
+
+**Corrected mental model (Founder, 2026-12-14):** Campus's five areas are **functions** where the AI identities (**Nex · Lumi · Orbi · Pris**) operate — live `/campus` copy misnames them "personas" (fix queued to the Campus revision work order). Academy and Campus are **separate products connected by roadmap only**: Academy = custom curricula (AG · FDE · FQP, expandable); Campus = institutional, approved school/college syllabi only, no general courses.
+
+Eleven sections:
+
+1. **Hero** — eyebrow `QUINTUPLE ACADEMY` + **LIVE chip (C5)**; H1 (live, kept): "Learning, assessment and support—in one place."; dek (live): "Quintuple Academy brings learners, assessors and institutions into one governed learning experience. From the first lesson to the work that follows it, everyone has a place to take part."; GEO definition block = locked definition §1 verbatim ("Quintuple Academy is the education arm of Quintuple Technology: a governance-first, AI-native learning and qualification platform that helps people develop how they think and act—not just what they know."); CTAs: **Enrol → /academy/programme** · **For institutions → /contact**; visual = real lesson screen `[CAPTURE]`.
+2. **For the learner** (live verbatim): "Know where you are. Know what comes next." + body + screenshots My Learning / assessment performance / programme catalogue `[CAPTURE-gated]`.
+3. **Your tutor** (live verbatim): "A tutor who teaches the lesson—not just reads it." + voice/text/mentor (Voice Mentor 4:30–6:30 PM Mon–Sat — verify at publish), English · தமிழ் · हिन्दी, tutor identified as AI.
+4. **Your AI partners (NEW)** — headline (approved): "AI-native partners. Different strengths. One purpose."; intro (draft): "Four AI identities work inside Academy. Each has a defined role, and defined limits."; cards: **NEX** — Clarity in decisions · **LUMI** — Insight in complexity · **ORBI** — Support at every step · **PRIS** — Precision in execution; one-clause pinch: "The same identities are planned to operate across Campus later."; QUINT absent (row-separation rule); text cards this release (portraits re-render after K-1).
+5. **For the assessor** (live verbatim): "Learning deserves someone who can review the work." + escalation queue; faculty-view screenshot ships only when real.
+6. **For the institution** (live verbatim): "See the learning operation, not just the lesson." + administration overview `[CAPTURE-gated]`.
+7. **Governed learning** (live verbatim): "Help should have boundaries." + three points + close "Helpful guidance. Clear boundaries. People who remain responsible."
+8. **Curricula (NEW)** — headline (draft): "Custom curriculum, by design."; body: "Academy runs its own programmes. Today: **AI Governance (AG)**, **Forward Deployed Engineer (FDE)**, and the **Faculty Qualification Programme (FQP)** for the people who will teach and assess — by selection. The curriculum is built custom — and Academy can carry as many programmes as the work asks for."; CTA: Explore the programme → `/academy/programme`.
+9. **Platform vs programme** (live verbatim): "Academy is where the learning happens. The programme is what you study." + split + CTA.
+10. **The road ahead (NEW — the single Campus pinch)** — headline (draft): "Today Academy. Tomorrow Campus."; one sentence: "Campus — our institution-wide platform for schools and colleges — carries the same governance forward on approved syllabi rather than custom programmes. It is in pilot." + link `Campus → /campus`; thin rice strip, mono label.
+11. **Limit + action** — headline (draft): "What this is—and isn't."; limits: **STAGE** — Academy is live and young; cohort outcomes `[W-1 pending]`; **QUALIFICATION** (locked definition §1): "A qualification attests that you demonstrated the programme's defined capabilities. It is not a guarantee of employment."; **PEOPLE** (locked): "Tutors are AI and identified as AI. Human assessors decide assessments."; CTAs: Enrol → `/academy/programme` + "Institutional cohorts — on request → /contact" (live line).
+
 ---
 
 ## 4. Academy Programme — `/academy/programme`
@@ -275,3 +295,4 @@ One-line direction per page; full section-by-section treatment follows in the sa
 | v1.5 | 2026-12-11 | **Kaniyan decisions approved (Founder "all approved"):** static scope page this release (IA row 20 confirmed), five-part copy approved verbatim (recorded §5a), entry link = home `#limits` text-link; assistant + answer register remain P1 (ratification #6). Also: §5 security row updated — C20 CONFIRMED (2026-12-11) replaces conditional status. |
 | v1.6 | 2026-12-14 | **Purchase-psychology layer added (§0, Founder-approved):** Certainty-primary / Time-rejected verdict, customer-as-hero, 90/10 destination rule, scenes=visuals, 6-PM emotional center, qualification arc; full-Quintuple scope note. **Home visual directions approved (§1a)** incl. the 6-PM scene band at `#why-now` and the approved action provocation line. **Kaniyan surface change:** no standalone page — global chatbox on every page; §5 row and §5a re-scoped (five-part copy stays approved, renders inside the widget; entry link superseded). Secondary-page visual seeds added (§5b). |
 | v1.7 | 2026-12-14 | **Home copy APPROVED in full (§1b, Founder "Approved"):** complete rendered copy for all six sections; five review decisions resolved — vision line closes `#why-now` (not above H1), claim-safe products kicker, headline "One model will not do everything.", scene overlay "When the answer is challenged, the record simply holds.", QUINT stated definitionally (no deployment implied). Register additions pending: DPDP date, QUINT definition. |
+| v1.8 | 2026-12-14 | **Academy copy APPROVED in full (§3a):** eleven sections; new AI-partners section (Nex/Lumi/Orbi/Pris, text-first), new curricula section, single Campus roadmap pinch; H1 kept live; FQP = selection. **Corrected mental model recorded:** Campus five areas = functions where AI identities operate (live campus copy misnames them personas — fix queued to Campus revision); Academy↔Campus = separate products, roadmap connection only. |
