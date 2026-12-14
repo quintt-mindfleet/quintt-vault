@@ -2,7 +2,7 @@
 title: "Website Content Narrative Plan — Core Pages"
 type: content-specification
 status: draft
-version: v1.6
+version: v1.7
 last_updated: 2026-12-14
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -73,6 +73,46 @@ Composition rule for every section: centered, full-bleed, grid, or stacked — *
 4. **#products** — rice field. Academy = full-width flagship band (plum panel or plum gradient-field — final call at art direction) with real screenshot when live [CAPTURE · Academy-gated]; three equal cards below (3-col grid, hairline plum/15 borders, matcha index numbers, status chips = matcha dot + mono label); hover border → matcha. Four offerings; Kaniyan is not among them.
 5. **#limits** — rice field, **type-as-image**: oversized Bricolage limit statements, mono rows with hairline dividers, evidence-register styling (mono labels + matcha dots); anti-persona block = single plum inset panel; citation chips. No imagery — the honesty is the visual. Rows reveal in sequence, weighty motion.
 6. **#action** — plum band, centered, weave dimmed to 20% behind (off-center). Matcha pill primary (Join the programme) + ghost pill secondary (Talk to us), one action per screen; approved provocation line above CTAs: *"What does six more months of un-auditable answers cost?"* (approved 2026-12-14). Generous vertical air; footer continues the plum (dark close).
+
+### 1b. Home copy — APPROVED (Founder, 2026-12-14)
+
+Full rendered copy, approved in chat review. Supersedes the Content-column drafts in §1 above where they differ (vision-line placement, products kicker, scene overlay). Register notes: DPDP-date row and QUINT definition row still to be added to the claim register.
+
+**1 · Hero** — vision line does NOT sit above H1 (decision 5: it closes `#why-now`); hero top = kicker only. Kicker `QUINTUPLE TECHNOLOGY` · **H1 (approved):** "AI infrastructure your institution can defend." · **Dek (approved):** "Every answer cited, every access controlled, every decision reconstructable by someone who was not in the room when the decision was made." · CTAs: **Enrol → /academy/programme** (primary); **See the proof → /proof** (secondary) · Chips: ACADEMY LIVE · CAMPUS PILOT · DISTRIBUTION ONE CUSTOMER · STUDIO ENGAGING · Evidence rail: 180+ hours · 25 guided sessions · 5 modules · ₹10,000 (register-verified).
+
+**2 · #why-now — headline (decision 3): "One model will not do everything."**
+
+> Here is the pattern we keep seeing. An institution buys AI software that impresses everyone in the room. The pilot works. Then a question arrives that nobody owns — from procurement, from security, from the person who has to sign — and the decision quietly dies.
+>
+> The model was never the hard part. Ownership was.
+>
+> On 13 May 2027, the DPDP Act's obligations stop being a calendar item. **[DPDP date = register row required]**
+>
+> Governance is the part that gets skipped. It is also the part that decides whether an answer still holds when it is challenged — a year later, in front of someone who was not in the room.
+
+Scene overlay (decision 4a): **"When the answer is challenged, the record simply holds."** Vision line closes the section: "To redefine how humans and intelligent systems collaborate, creating a world where autonomy serves purpose and innovation remains accountable."
+
+**3 · #method — headline: "Governance built outside the model."**
+
+> Governance inside a model is a suggestion. Outside it — where the data lives, where identity is enforced, where a refusal is recorded — it is an obligation you can keep.
+>
+> Policy is enforced at the data layer rather than in the application, so a query that should be refused is refused by the database, not filtered out by code somebody may adjust later. When an auditor asks what your system did last Tuesday and why, the answer is a record rather than a reconstruction.
+>
+> That layer has a name: **QUINT** — Quintuple Unified Intelligence Neural Technology. It is the governance-first technology layer for AI: identity, roles, citation and refusal, enforced before data crosses a boundary. **[definitional only — no deployment implied; QUINT definition = D-554 register extension]**
+
+Upstream/downstream panels (live verbatim). **GEO definition block (mono):**
+
+> `QUINT (Quintuple Unified Intelligence Neural Technology) is the governance-first technology layer built by Quintuple Technology, Chennai. It enforces policy at the data layer — identity, roles, citation and refusal — before data crosses a boundary. Built for institutions whose outputs must survive audit: DPDP, procurement, internal sign-off. It is a layer: not a model, not a dashboard, not a no-code tool.`
+
+**4 · #products — headline: "Where it runs today." Kicker (decision 2, claim-safe): "Four things running today — and what each one is for."**
+
+Academy band — chip LIVE (C5): "Quintuple's governance-first learning platform: real learners, real tutors, and an assessor escalation that is built in — every week." CTAs: Enrol → programme; For institutions → contact.
+Cards (live verbatim + mandatory chips): **01 CAMPUS — PILOT** · Institutional deployment, aggregate-only data access · On request → · **02 DISTRIBUTION — ONE CUSTOMER** (zero live tenants) · Order, credit and route for field operations · On request → · **03 STUDIO — ENGAGING** · Build, rescue and extend engagements · On request →
+Substrate line: "MindFleet — the platform QUINT powers — is architecture rather than a product. It is described on the About page." **[public-copy sign-off per D-554]**
+
+**5 · #limits — headline (approved): "What we cannot show you yet."** Rows live verbatim: PRODUCTION / OUTCOME DATA / COVERAGE / ASSURANCE + closing line ("If your procurement needs a case study and a SOC 2 report, we are not that vendor yet. You should learn that in the first meeting rather than the third."). Anti-persona: "If you want a no-code chatbot wrapper or a consumer prompt toy, we are the wrong vendor. If your outputs must survive audit, DPDP scrutiny or institutional sign-off, you are in the right place."
+
+**6 · #action — headline (approved): "Start with the work that fits."** Line (live): "If the programme is wrong for you, you will be told so in the first conversation." Provocation (approved): "What does six more months of un-auditable answers cost?" CTAs: **Enrol → /academy/programme**; **Talk to us → /contact**.
 
 ---
 
@@ -234,3 +274,4 @@ One-line direction per page; full section-by-section treatment follows in the sa
 | v1.4 | 2026-12-11 | Hero dek corrected: the live hero dek is "Every answer cited, every access controlled, every decision reconstructable…" (verified against the live site); the previously recorded "Quintuple Technology builds…" quote is meta-description text, not the hero dek. Hero status column updated (H1 approved). Feeds the WO#13 dek fix. |
 | v1.5 | 2026-12-11 | **Kaniyan decisions approved (Founder "all approved"):** static scope page this release (IA row 20 confirmed), five-part copy approved verbatim (recorded §5a), entry link = home `#limits` text-link; assistant + answer register remain P1 (ratification #6). Also: §5 security row updated — C20 CONFIRMED (2026-12-11) replaces conditional status. |
 | v1.6 | 2026-12-14 | **Purchase-psychology layer added (§0, Founder-approved):** Certainty-primary / Time-rejected verdict, customer-as-hero, 90/10 destination rule, scenes=visuals, 6-PM emotional center, qualification arc; full-Quintuple scope note. **Home visual directions approved (§1a)** incl. the 6-PM scene band at `#why-now` and the approved action provocation line. **Kaniyan surface change:** no standalone page — global chatbox on every page; §5 row and §5a re-scoped (five-part copy stays approved, renders inside the widget; entry link superseded). Secondary-page visual seeds added (§5b). |
+| v1.7 | 2026-12-14 | **Home copy APPROVED in full (§1b, Founder "Approved"):** complete rendered copy for all six sections; five review decisions resolved — vision line closes `#why-now` (not above H1), claim-safe products kicker, headline "One model will not do everything.", scene overlay "When the answer is challenged, the record simply holds.", QUINT stated definitionally (no deployment implied). Register additions pending: DPDP date, QUINT definition. |
