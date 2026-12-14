@@ -2,7 +2,7 @@
 title: "Website IA Restructure and Navigation Spec"
 type: system-document
 status: draft
-version: v1.1
+version: v1.2
 last_updated: 2026-12-14
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -30,7 +30,7 @@ Every live URL plus every URL the release creates. "State" to be confirmed by Wo
 | # | URL | State | Disposition | Target / notes |
 |---|---|---|---|---|
 | 1 | `/` | live | **Rebuild** | New home spine (vision-led hero → why now → method → products as proof → evidence and limits → one action). FDE band removed (D-W6); ₹ evidence rail kept |
-| 2 | `/about` | live | **Rebuild** | Canonical `#architecture` anchor (replaces both `/platform/*` pages); perspective + set-of-five + hierarchy diagram + stack |
+| 2 | `/about` | live | **Rebuild** | Canonical `#architecture` anchor = the method's home (platform pages now 301 → `/mindfleet`, v1.2); perspective + set-of-five + hierarchy diagram + stack |
 | 3 | `/academy` | live | **Rebuild** | Flagship platform page; real screenshots only (D-W9); pricing NOT on this page (v1.1 §4.2 carries) |
 | 4 | `/academy/programme` | live | **Rebuild** | Revenue page; two-stage spine; FDE evidence (H-1…H-6, W-4 pending); pricing per W-11 |
 | 5 | `/campus` | live | **Carry + restyle** | v1.1 §4.3 page spec carries; C16–C19 refresh under W-1 |
@@ -39,8 +39,8 @@ Every live URL plus every URL the release creates. "State" to be confirmed by Wo
 | 8 | `/careers` | live | **Carry + refresh** | Team-growth claim refresh under W-1 |
 | 9 | `/security` | live | **Refresh** | v1.1 §4.8 carries; QUINT named here; C20 conditional (register) |
 | 10 | `/contact` | live | **Refresh** | Intent params (`?intent=demo`) preserved |
-| 11 | `/platform/mindfleet` | live | **Retire → 301** | → `/about#architecture` |
-| 12 | `/platform/architecture` | live | **Retire → 301** | → `/about#architecture` |
+| 11 | `/platform/mindfleet` | live | **Retire → 301** | → `/mindfleet` (Founder 2026-12-14: fold into moonshot page) |
+| 12 | `/platform/architecture` | live | **Retire → 301** | → `/mindfleet` (architecture content absorbed by MindFleet §8) |
 | 13 | `/privacy` | live | **Refresh** | Legal set unchanged URLs; DPDP date check (W-1) |
 | 14 | `/terms` | live | **Refresh** | Legal |
 | 15 | `/refunds` | live | **Refresh** | Legal |
@@ -48,11 +48,11 @@ Every live URL plus every URL the release creates. "State" to be confirmed by Wo
 | 17 | `/grievance` | live | **Refresh** | Legal |
 | 18 | `/accessibility` | live | **Refresh** | Legal; must match shipped a11y reality |
 | 19 | `/proof` | to confirm | **Restore / create** | Closes W-3. Must exist at cutover (home CTA + nav point here). Contents per narratives §5 |
-| 20 | `/kaniyan` | to confirm (audit) | **Do not create — global chatbox instead** | Founder decision 2026-12-14: Kaniyan = chatbox launcher on every page; scope copy lives in the widget (narratives §5a). If the audit finds a live `/kaniyan`, 301 → `/` |
+| 20 | `/kaniyan` | to confirm (audit) | **Do not create — global chatbox instead** | Founder decision 2026-12-14: Kaniyan = chatbox launcher on every page; scope copy lives in the widget (narratives §9a). If the audit finds a live `/kaniyan`, 301 → `/` |
 | 21 | `/status` | not live | **Deferred — excluded** | Decision parked (D-W… S5); URL behaves as 404 until decided |
 | 22 | `404` / `500` | — | **Keep, no dead end** | Routes to Home · Academy · Contact (v1.1 §5) |
 
-**Net:** 18 live → 18 published (−2 platform, +1 proof, +1 kaniyan), single release. `learn.quintt.co.in` unchanged (Enrol destination).
+**Net:** 18 live → 19 published (−2 platform, +1 proof, +1 mindfleet; `/kaniyan` = no page, global chatbox), single release. `learn.quintt.co.in` unchanged (Enrol destination).
 
 **Deliberately absent (carried from v1.1):** `/mindfleet`, standalone `/pricing`, roadmap pages, five-item products mega-menu.
 
@@ -60,8 +60,8 @@ Every live URL plus every URL the release creates. "State" to be confirmed by Wo
 
 | Retired URL | Target | Code | Notes |
 |---|---|---|---|
-| `/platform/mindfleet` | `/about#architecture` | 301 | Inventory decision; fragment re-applied by browser |
-| `/platform/architecture` | `/about#architecture` | 301 | Same target — single canonical architecture section |
+| `/platform/mindfleet` | `/mindfleet` | 301 | Founder 2026-12-14: fold into moonshot page (supersedes /about#architecture target) |
+| `/platform/architecture` | `/mindfleet` | 301 | Founder 2026-12-14: architecture content absorbed by the moonshot page |
 | `/edu-os` | `/campus` | 301 | Carried from v1.1 §3 (historical URLs — cheap insurance) |
 | `/distributor-os` | `/distribution` | 301 | Carried from v1.1 §3 |
 | `/status` | — | 404 | Deferred page: normal not-found behaviour until decided |
@@ -73,11 +73,11 @@ Implementation method (next.config redirects vs edge/host level) = Work Order #0
 **Primary nav (5 items max):** Academy · Campus · Distribution · Proof · About
 **Right cluster:** Security · Contact · filled CTA · ghost "Sign in" (→ learn.quintt.co.in)
 **CTA button (page-class aware, v1.1 §5):** consumer pages (`/`, `/academy`, `/academy/programme`) → **Enrol**; institutional pages (`/campus`, `/security`, `/contact`) → **Book a demo**
-**Footer:** category one-liner · Academy · Campus · Distribution · Studio · **About → `#architecture` (replaces all platform links)** · legal set (6) · `legal@quintt.co.in` · registered office · copyright
+**Footer:** category one-liner · Academy · Campus · Distribution · Studio · **MindFleet (moonshot)** · **About → `#architecture` (method home; with MindFleet, replaces all platform links)** · legal set (6) · `legal@quintt.co.in` · registered office · copyright
 
-Rules carried from v1.1 §2: the nav presents one thing to buy (Academy), one to aspire to (Campus), one proof (Distribution), one evidence page (Proof), one company (About). Studio stays out of primary nav. No `/platform/*` links anywhere — every reference resolves to `/about#architecture`.
+Rules carried from v1.1 §2: the nav presents one thing to buy (Academy), one to aspire to (Campus), one proof (Distribution), one evidence page (Proof), one company (About). Studio stays out of primary nav. **MindFleet stays out of primary nav** (footer + one home `#method` pinch — Founder 2026-12-14). No `/platform/*` links anywhere — every reference resolves to `/mindfleet` (the method's home remains About `#architecture`).
 
-**Kaniyan (amended 2026-12-14):** global chatbox launcher on every page (click to chat); no `/kaniyan` URL, no nav/footer entry, no home text-link. Launcher must never cover the primary CTA on mobile (v1.1 §5). Scope copy = narratives §5a, rendered inside the widget.
+**Kaniyan (amended 2026-12-14):** global chatbox launcher on every page (click to chat); no `/kaniyan` URL, no nav/footer entry, no home text-link. Launcher must never cover the primary CTA on mobile (v1.1 §5). Scope copy = narratives §9a, rendered inside the widget.
 
 ## 4. Home in-page anchors (stable IDs for internal links)
 
@@ -101,7 +101,7 @@ Everything not named here — page specs §4.1–4.10, chrome §5, copy requirem
 
 ## 6. Release checklist (S5, pre-cutover)
 
-1. All five 301s live and tested (curl each: single hop, correct target, fragment intact in the `Location` for `#architecture` rows).
+1. All five 301s live and tested (curl each: single hop, correct target — both `/platform/*` rows now → `/mindfleet`).
 2. Crawl the 18 old sitemap URLs + `/proof`: every one resolves (200 or 301) — no soft-404s; `/kaniyan` only if the audit found one live (then 301 → `/`).
 3. `sitemap.xml` regenerated = exactly the final published URL list (§1, rows without deferred); no `/platform/*`, no `/status`.
 4. Nav reachability: every published page reachable ≤2 clicks from home; Proof reachable from home CTA and primary nav.
@@ -135,3 +135,4 @@ Everything not named here — page specs §4.1–4.10, chrome §5, copy requirem
 |---|---|---|
 | v1.0 | 2026-12-10 | Initial issue. Disposition table for the18 live URLs (+ proof, kaniyan, status), binding redirect map (two `/platform/*` retires + two historical carried rows), navigation model with page-class CTA rule, five stable home anchors, named conflicts against site-architecture v1.1 (FDE band out, four-card products, kaniyan static, status deferred, proof restored, pricing per W-11), S5 release checklist, document relationship table, open items IA-1…IA-3. |
 | v1.1 | 2026-12-14 | **Kaniyan surface decision (Founder):** no standalone `/kaniyan` page — global chatbox launcher on every page instead (row 20 disposition → do-not-create, conditional 301 if audit finds a live URL); §4 entry-link note superseded; §3 chatbox rules added; S5 crawl list adjusted; IA-1 reworded. |
+| v1.2 | 2026-12-14 | **MindFleet moonshot page (Founder):** both `/platform/*` retargeted 301 → **`/mindfleet`** (supersedes `/about#architecture` redirect target; architecture content absorbed by narrative-plan §8, method content queues to About); MindFleet added to footer, out of primary nav (footer + home `#method` pinch); net = 19 published (−2 platform, +1 proof, +1 mindfleet; kaniyan = no page); S5 checklist retargeted; stale `narratives §5a` refs → §9a. |
