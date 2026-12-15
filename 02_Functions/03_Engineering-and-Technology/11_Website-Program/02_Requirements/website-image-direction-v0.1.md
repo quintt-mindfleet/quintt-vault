@@ -127,3 +127,69 @@ Concept renders carry no claims and need no register row. Their **captions** mus
 
 - Palette: images are neutral warm-white on plum; the current live hero is cyan-teal. Decide whether the emissive runs **neutral/green** (sits with matcha) or **mint-teal** (cooler, more software). One or the other, site-wide.
 - Logo: the live mark is orchid/purple. Either the mark is re-drawn in plum/rice, or the UI accent shifts toward the mark. Cannot stay both.
+
+## 9. Hero prompt — issued 2026-12-15 (IMG-01, for Gemini)
+
+Approved direction: plate 03 (`wireframes/plate-03-image.html`). Image must carry the metaphor *and* hold type — therefore the **left third is empty and dark by construction**, not by scrim.
+
+### 9.1 Primary prompt (copy whole block)
+
+```
+A wide cinematic architectural photograph, 16:9, of a solitary installation in a vast empty
+near-black gallery. In the RIGHT half of the frame stands a tall rectangular pane of thick cast
+glass — visibly deep like a block of ice, with faint milky striations inside — held in a heavy dark
+brushed-steel frame resting on a polished charcoal stone floor with a dim reflection.
+
+Through the dark air on the LEFT, a bundle of about fourteen fine, restless filaments of pale
+warm-white light converges and passes into the glass. On the right, a SINGLE filament emerges
+alone, thin, slightly sagging in a shallow downward curve, and it ends a short distance from the
+frame rather than running to the edge of the picture.
+
+The LEFT THIRD of the image is empty near-black space falling into deep shadow, reserved for text.
+
+Light: one soft key source raking from behind the glass so the pane glows softly from within, as a
+lamp behind frosted glass; deep unlit shadow at the edges; one faint warm bounce on the floor; thin
+atmospheric haze and fine dust suspended in the air.
+
+Palette: near-black charcoal with a deep plum-brown undertone; pale warm-white highlights; the
+faintest green note in the glass glow; everything else desaturated.
+
+Camera: medium-format quality, 85mm, shallow depth of field with the glass in sharp focus, high
+dynamic range, fine natural grain, restrained editorial colour grade. Quiet, engineered, expensive,
+institutional — a technical plate, not a sci-fi illustration.
+
+Avoid: people, hands, faces, text, watermarks, logos, neon, cyan or purple-blue colour, saturated
+gradients, lens flare, glowing orbs, holograms, circuit-board patterns, sparks, particle confetti,
+HDR halos, oversharpening, plastic CGI sheen, symmetrical product-shot lighting, movie-poster drama.
+```
+
+Settings: aspect ratio **16:9** (21:9 if offered) · highest resolution available (2K/4K) · no style preset · generate 3–4 variations, keep the seed/composition of the best one.
+
+### 9.2 Vertical variant (mobile crop of the same scene)
+
+```
+The same installation photographed vertically, 4:5: the glass pane centred and filling most of the
+frame, the tangle of filaments entering from the left edge, the single filament leaving to the
+right, deep near-black at the top and bottom of the frame for text. Same materials, same single key
+light behind the glass, same near-black charcoal with plum undertone, same 85mm medium-format
+character, fine grain. Avoid: people, text, neon, cyan, purple, glow bloom, lens flare.
+```
+
+### 9.3 Regeneration fixes
+
+| Symptom | Change this line |
+|---|---|
+| Glass looks like cheap plastic | "thick CAST glass with visible internal striations and milky depth, cut edges catching light" |
+| Filaments read as spaghetti | "about ten filaments, flowing calmly and parallel, only lightly crossing" |
+| Too dark, subject lost | "raise the key light behind the pane by one stop, keep the left third in shadow" |
+| Reads sci-fi | delete "glows", add "the light behaves like a domestic lamp behind frosted glass, no bloom" |
+| Left side busy | "clear the left third to pure near-black, no highlights, no dust" |
+| Any text appears | add at the front: "no text of any kind anywhere in the image" |
+
+### 9.4 Acceptance before handing back
+
+1. Left third empty and dark enough for a 96px serif headline to sit at 7:1+.
+2. Exactly one filament leaves the pane; it does not run to the frame edge.
+3. No cyan, no purple, no bloom; light reads as a lamp, not a neon tube.
+4. Glass has visible depth — you can see *into* it.
+5. No text, watermark, signature, or people. Delivered as **PNG** (no re-compression).
