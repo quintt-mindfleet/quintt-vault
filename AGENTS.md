@@ -40,6 +40,12 @@ Follow the Founder's explicit instructions and the governing environment's permi
 
 Publication is not content approval: a draft remains `draft` on `main` until the Founder explicitly approves its promotion under the applicable lifecycle rules. Do not merge unrelated changes, silently supersede locked material, or treat this publishing instruction as authorization for product development, infrastructure, database, deployment or other external-system changes. Never imply unperformed testing, independent review or approval.
 
+## Team operations branch exception
+
+When the current branch is `team/academy-operations`, this checkout is a dedicated Academy team workspace. In that branch only, `03_Verticals/02_Academy/15_Team-Operations/AGENTS.md` supplements this file and overrides the default publication workflow above: do not open or merge a pull request, do not push to `main`, and do not treat team work as authorization for product development, infrastructure, deployment, database or external-system changes. Commit or push only when the Founder explicitly asks for that action.
+
+This exception is branch-specific and is not intended to be merged into `main`. If the branch's material is later merged, remove this exception and keep only the separately approved knowledge documents.
+
 ## Vault integrity
 
 The current structural authorities include `00_Vault-System/Vault-Master-Architecture-v1.2.md`, `01_Canonical/Architecture/Vault-Architecture-ADR-v1.0.md` and applicable authoring protocols. Consult their relevant provisions before editing knowledge documents. Retain their frontmatter, status, type, naming, placement, versioning and supersession requirements unless properly amended; do not invent a sanctioned status or type. Root tooling files such as this `AGENTS.md` are not vault knowledge documents and do not require knowledge-document frontmatter.
