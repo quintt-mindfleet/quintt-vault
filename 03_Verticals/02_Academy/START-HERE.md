@@ -133,7 +133,7 @@ Counts include regular, non-hidden Markdown files under each folder; they do not
 | `10_Operations-and-Release` | 12 |
 | `11_Commercial` | 0 |
 | `12_Programmes` | 411 |
-| `13_Tutor-Scripts` | 99 |
+| `13_Tutor-Scripts` | 98 |
 | `14_Infrastructure` | 14 |
 | `15_Team-Operations` | 5 |
 
