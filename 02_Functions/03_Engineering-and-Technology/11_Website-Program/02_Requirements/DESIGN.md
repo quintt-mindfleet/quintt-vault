@@ -174,3 +174,30 @@ Uppercase tracked labels · pill badges above a headline · mid-dot metadata str
 5. Imagery: full-bleed only, ≤3 bands, never adjacent.
 6. No literal spacing values; no uppercase labels; no pills above headlines.
 7. Substituting a competitor's name breaks the page.
+
+---
+
+## 8. One property, one writer
+
+Three defects in one week had the same shape: two systems writing the same thing.
+
+| Property | Writers that collided | Outcome |
+|---|---|---|
+| `grid-column` | page grid + section wrapper | track collapsed to 110px, headings one word per line |
+| `transform` | scroll scrub + `:hover` | hover silently overwrote the scrub |
+| scrim alpha | per-band grade + contrast fix | two sources of truth for the same number |
+
+**The rule.** Any property may have exactly one writer. A second system that needs to influence
+it composes through a custom property instead of writing it:
+
+```css
+.card{ --scroll-y:0px; --lift:0px; transform:translate3d(0,calc(var(--scroll-y) + var(--lift)),0) }
+.card:hover{ --lift:-2px }
+```
+```js
+el.style.setProperty('--scroll-y', `${y}px`)   // never el.style.transform = …
+```
+
+The same applies to gaps, spacing and colour: if two rules set the same value, one of them is
+wrong and the other is about to be surprised. Before adding a rule, ask which existing writer
+owns that property.
