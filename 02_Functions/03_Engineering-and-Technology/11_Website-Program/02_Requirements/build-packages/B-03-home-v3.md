@@ -60,7 +60,7 @@ Order of systems: **bleed → band → split → bleed → bento → bleed → s
 
 ### Section detail
 
-**S1 Hero.** `min-height: 92svh`, `align-items:flex-end`, content `padding-bottom:96`. H1 `d1` at `clamp(40px,5.4vw,74px)`, max 16ch, copy verbatim. Lede max 42ch. **One** CTA (`Enrol` → `/academy/programme`) plus the price line `₹10,000 · 25 guided sessions · ex-GST` as plain 13px text (mid-dot strings are banned in labels, allowed only in this single price line — keep it consistent across the site). Status row at the bottom: four items, `5px` dot + word, `12.5px`, no pills, no boxes.
+**S1 Hero.** `min-height: 92svh`, `align-items:flex-end`, content `padding-bottom:96`. H1 `d1` at `clamp(40px,5.4vw,74px)`, max 16ch, copy verbatim. Lede max 42ch. **One** CTA (`Enrol` → `/academy/programme`) and nothing beside it — **no price line in the hero** (Founder, 2026-12-16). Price appears once on Home, in the evidence band. Status row at the bottom: four items, sentence case (`Academy live`), `5px` matcha dot, `12.5px`, no uppercase, no letter-spacing, no pills, no boxes. **No kicker above the H1** — the wordmark in the header is the brand statement; `QUINTUPLE TECHNOLOGY` as an eyebrow is a banned tracked label. The hero CTA is `background: var(--rice); color: var(--plum)`. Matcha is never a button fill.
 
 **S2 Evidence band.** Four columns divided by `1px` hairlines, no cards. Numerals in mono `34px`; label `13.5px` at 62% ink. First column has no left border.
 
