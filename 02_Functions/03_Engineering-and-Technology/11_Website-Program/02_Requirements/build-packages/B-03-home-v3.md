@@ -64,7 +64,7 @@ Order of systems: **bleed → band → split → bleed → bento → bleed → s
 
 **S2 Evidence band.** Four columns divided by `1px` hairlines, no cards. Numerals in mono `34px`; label `13.5px` at 62% ink. First column has no left border.
 
-**S3 Why-now.** `7fr 5fr`, gap `48`. Left: `d2` max 16ch + lead. Right: four ruled rows, each `padding:24px 0` with `.oh` hairline overhang, `h3` Inter 600 16px + body 15px max 56ch. No italic display in this section.
+**S3 Why-now.** `7fr 5fr`, gap `48`, `align-items:start`. Left is a **sticky rail**: `position:sticky; top:96px; align-self:start` — it holds while the detail column passes, then releases at the section end (DESIGN.md §3, sticky rail). Right: four ruled rows, each `padding:24px 0` with `.oh` hairline overhang, body 15px max 56ch. No italic display in this section. Sticky requires no `overflow:hidden`, `transform`, `filter`, `will-change` or `contain:paint` on any ancestor — a transformed ancestor silently kills the pin.
 
 **S4 Method.** `min-height:82svh`, veil-left, content `grid-column: 1 / span 6`. `d2` "Governance built outside the model." + lead + six plates in a 2-column list: mono `01`–`06` + Inter 500 14px label (Identity, Policy, Retrieval, Evaluation, Record, Orchestrator), each row with a `1px` `rgba(237,231,222,.18)` top border. Right six columns stay **empty of type** — the image is the content there.
 
