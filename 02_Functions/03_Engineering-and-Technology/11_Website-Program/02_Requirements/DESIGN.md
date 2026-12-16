@@ -49,6 +49,18 @@ Systems change only at a `64px` paper gap (`--s8`). A full-bleed band never butt
 Radius: `12px` cells and image frames, `6px` buttons, `0` bands.
 Palette: paper `#EDE7DE` · white `#FBF7F1` · plum `#3D1219` · plum-deep `#2C1016` · ink `#2A1519` · body `#4E3B3A` · line `rgba(61,18,25,.14)` · rice `#EDE7DE` · matcha `#95CA41` (signal only: live dots, one CTA moment per page).
 
+### 1.7 Nested grids — the collapse rule
+A 12-column grid may only contain **direct children that declare a span**. A child that
+declares nothing falls into column 1, which is 1/12 of the page (~110px), and its own
+`7fr 5fr` then resolves inside that track: headings wrap one word per line, paragraphs
+wrap at eight characters.
+- Any wrapper placed inside a 12-column grid must declare `grid-column: 1 / -1` (or an
+  explicit span) — never nothing.
+- Every grid child gets `min-width: 0`, so an unbreakable word can never force a track
+  to min-content.
+- A layout rule that looks like a spacing or alignment problem on a narrow column is
+  almost always this. Check track width before touching type or padding.
+
 ### 1.6 Signature rule
 `.oh` — a hairline that overhangs the content edge by one step (`right: calc(var(--s5) * -1)`). Used on ruled paragraph rows, band dividers and card footers. It is the only decorative device in the system.
 
@@ -95,6 +107,16 @@ On viewports below 1080px the scrim becomes a single heavy directional gradient 
 
 A page uses at least three different systems. A page using one system throughout is a defect.
 
+### 3.1 Cards over a veil
+Allowed only when the cards are the *content* of an image section (e.g. the governance
+layers over the field image), never to decorate text.
+Recipe: `background: rgba(30,12,17,.84)` · `border: 1px solid rgba(237,231,222,.16)` ·
+`border-radius: 12px` · `padding: 16px 16px 20px` · hover border `rgba(237,231,222,.34)`.
+**No `backdrop-filter`** — frosted glass is the trend-swap the banned list forbids. The
+card is a machined panel, near-opaque, with a hairline edge.
+Layout: the image section becomes a split — copy in columns 1–5, cards in columns 7–12,
+two abreast. Two supporting cards (`Upstream`, `Downstream`) sit under the copy.
+
 ---
 
 ## 4. Motion contract — mandatory, on every section
@@ -108,7 +130,7 @@ A page uses at least three different systems. A page using one system throughout
 |---|---|
 | **scrub** | continuous, position-linked: parallax, masks, draws, keyed opacity |
 | **toggle-reverse** | enter/exit transitions that should resolve |
-| **play-once** | **count-ups only** — a number counting backwards reads as a bug |
+| **play-once** | **odometer numerals only** — see §4.1. A number rolling backwards reads as a bug |
 
 **Rule M4.** Budget: at most **two** scroll-linked effects per viewport; no continuous or idle animation; hover motion only on interactive elements.
 
@@ -119,6 +141,19 @@ A page uses at least three different systems. A page using one system throughout
 **Rule M7.** Under `prefers-reduced-motion: reduce` every scrub is skipped, every element sits at its end state, sticky/pin becomes `position: static`. Nothing is left mid-transition.
 
 **Rule M8.** Nothing depends on JS to be readable. A `js` class on `<html>` scopes all motion CSS; without JS the page is final-state visible.
+
+### 4.1 Odometer numerals
+Numbers roll, they do not fade or count.
+- Each digit is a 1em window over a column of `0–9`; the column translates to `-Nem`.
+- Duration `1.15s`, easing `cubic-bezier(.16,.84,.44,1)`, `70ms` stagger per digit,
+  left to right. Prefix (`₹`) and suffix (`+`) are static.
+- **Forward only.** No reverse, ever — this is the one exception to M2.
+- It may **replay only after the element has left the viewport entirely**. It never
+  replays on a small upward scroll.
+- Reduced motion: set the final transform with no transition.
+- No JS: the final number must already be in the HTML.
+- Accessibility: the digits are `aria-hidden`; a visually hidden text node carries the
+  real value (`180+`). A screen reader must never receive a column of 0–9.
 
 **Rule M9.** Only `transform` and `opacity` animate, plus `clip-path` for wipes. `will-change` on at most four elements. `ScrollTrigger.refresh()` after fonts and image decode.
 
