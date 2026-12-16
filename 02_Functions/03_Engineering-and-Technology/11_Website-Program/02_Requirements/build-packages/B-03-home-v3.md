@@ -76,7 +76,7 @@ Order of systems: **bleed → band → split → bleed → bento → bleed → s
 | Campus | 3 cols | `d3`, one line, `meta` "Pilot" at the foot |
 | Distribution | 3 cols | `d3`, one line, `meta` "One customer" |
 | Studio | 3 cols | `d3`, one line, `meta` "Engaging" |
-| Note | 6 cols, dashed border, transparent | "Two of four live…" + link to `#limits` |
+| Note | 6 cols, dashed border, transparent | register sentence, verbatim: "Two of the six institutional functions are live." + link to `#limits` |
 
 No image cell. Every row of the grid is full.
 
