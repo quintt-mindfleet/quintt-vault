@@ -49,6 +49,9 @@ Systems change only at a `64px` paper gap (`--s8`). A full-bleed band never butt
 Radius: `12px` cells and image frames, `6px` buttons, `0` bands.
 Palette: paper `#EDE7DE` · white `#FBF7F1` · plum `#3D1219` · plum-deep `#2C1016` · ink `#2A1519` · body `#4E3B3A` · line `rgba(61,18,25,.14)` · rice `#EDE7DE` · matcha `#95CA41` (signal only: live dots, one CTA moment per page).
 
+### 1.6 Signature rule
+`.oh` — a hairline that overhangs the content edge by one step (`right: calc(var(--s5) * -1)`). Used on ruled paragraph rows, band dividers and card footers. It is the only decorative device in the system.
+
 ### 1.7 Nested grids — the collapse rule
 A 12-column grid may only contain **direct children that declare a span**. A child that
 declares nothing falls into column 1, which is 1/12 of the page (~110px), and its own
@@ -60,9 +63,6 @@ wrap at eight characters.
   to min-content.
 - A layout rule that looks like a spacing or alignment problem on a narrow column is
   almost always this. Check track width before touching type or padding.
-
-### 1.6 Signature rule
-`.oh` — a hairline that overhangs the content edge by one step (`right: calc(var(--s5) * -1)`). Used on ruled paragraph rows, band dividers and card footers. It is the only decorative device in the system.
 
 ---
 
