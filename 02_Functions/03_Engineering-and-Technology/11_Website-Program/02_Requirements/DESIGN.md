@@ -116,6 +116,26 @@ value repairs a layout.
 That was the other half of the defect: not only was the scrim too heavy, the band had nowhere for a picture
 to be.
 
+### 2.1.3 The window is vertical
+
+The exposed rectangle is a **column**, not a floor. A bottom strip is a fraction of band height, and band
+height belongs to the content — it came back 5.8 / 15.9 / 27.5% against a 12% floor and could not be held.
+A column is a fraction of width, so it is the same number at every height.
+
+| Band | Columns | Window |
+|---|---|---|
+| Hero | copy 7 | 5/12 — 41.7% |
+| Method | copy 4 · cards 5 | 3/12 — 25.0% |
+| Limits | copy 4 · ledger 5 | 3/12 — 25.0% |
+
+The scrim runs `to right`: .95 → .93 at 42% → .90 at `calc(100% - var(--window) - 14px)` → .12 at
+`calc(100% - var(--window))` → .10. The .90 station is a straight vertical line 14px inside the window,
+so the ruler is exact and no gradient carries an angle.
+
+Below 900px there is no vertical room — a 25% window is 98px of 390 and reads as a sliver, not a picture.
+The window lies down: full width, **300px**, placed between the copy and the cards. That is the only
+horizontal window in the system, and it exists because the constraint does, not because the treatment varies.
+
 ### 2.3 A surface over an image is opaque
 
 A card, ledger panel or input floating on a band may not be translucent. At 84% opacity, 16% of whatever the
