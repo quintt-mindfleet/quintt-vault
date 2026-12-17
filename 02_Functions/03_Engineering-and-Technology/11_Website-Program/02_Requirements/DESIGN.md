@@ -68,29 +68,72 @@ wrap at eight characters.
 
 ## 2. R1 — imagery is a place, never an object
 
-1. Every image is a **full-bleed section background**. No image cards, tiles, thumbnails, bento image cells, or "featured image" blocks. Ever.
+1. Every **generated** image is a **full-bleed section background**. No image cards, tiles, thumbnails, bento image cells, or "featured image" blocks. Ever. The only images that are not full-bleed are real photographs of named people, under §2.2.
 2. **Maximum three image bands per page**, and never two adjacent.
 3. Every image band uses the **veil** pattern (§2.1): overscanned 118%, directional scrim, content on the same 12-column grid.
-4. Type over an image sits only on the scrimmed side. Max two columns of text per band.
+4. Type over an image sits only where the scrim is **α ≥ 0.90** — a geometric rule, checked with a ruler, not a photometer (§2.1). Max two columns of text per band.
 5. No captions with plate numbers. A short sentence only if the image carries a specific claim.
 6. Alt text describes the metaphor in plain words, never the file name.
-7. Never a stock, scraped or externally sourced image. No people, faces, hands, text, logos or UI in any render.
+7. Never a stock, scraped or externally sourced image. No people, faces, hands, text, logos or UI in any *render*. Real photographs of the founders are governed by §2.2.
 
 ### 2.1 The veil
+
+**The contrast guarantee.** A fixed scrim over a moving image cannot be proven by sampling
+pixels: endpoints do not bound intermediate luminance, and any set of samples misses the
+pixels it did not see. So the guarantee is geometric.
+
+> Type is placed only where the scrim is **α ≥ 0.90**. Against a pure-white image that yields
+> **5.76 / 5.09 / 4.81 : 1** at rice opacity 1 / .86 / .80. Nothing below .90 may carry text.
+
+Verification is four numbers per band: the type block's right edge as a percentage of band
+width, and the percentage at which the gradient reaches .90. Edge ≤ stop, or the band fails.
+
 ```css
 .veil{position:relative;overflow:hidden;isolation:isolate}
 .veil-bg{position:absolute;inset:0;z-index:0}
-.veil-bg img{width:100%;height:118%;margin-top:-9%;object-fit:cover;
-  filter:saturate(.62) contrast(1.06) brightness(.9)}
+.veil-bg img{width:100%;height:118%;margin-top:-9%;object-fit:cover;filter:var(--grade-hero)}
 .veil-bg::after{content:"";position:absolute;inset:0;background:var(--plum);
-  mix-blend-mode:multiply;opacity:.16}
+  mix-blend-mode:multiply;opacity:.24}
+.veil-bg::before{content:"";position:absolute;inset:0;background:var(--matcha);
+  mix-blend-mode:overlay;opacity:var(--grade-matcha,.46)}
 .veil-scrim{position:absolute;inset:0;z-index:1;pointer-events:none}
-/* type side heavy, calm side open */
-.veil-l .veil-scrim{background:linear-gradient(100deg,rgba(18,7,10,.95) 0%,rgba(18,7,10,.86) 34%,rgba(18,7,10,.46) 62%,rgba(18,7,10,.24) 100%)}
-.veil-b .veil-scrim{background:linear-gradient(to top,rgba(18,7,10,.96) 0%,rgba(18,7,10,.82) 38%,rgba(18,7,10,.42) 72%,rgba(18,7,10,.30) 100%)}
+/* .90 zone runs to 46% so any text block that spans the band is still covered */
+.veil-l .veil-scrim{background:linear-gradient(100deg,
+  rgba(18,7,10,.95) 0%,rgba(18,7,10,.92) 30%,rgba(18,7,10,.90) 46%,
+  rgba(18,7,10,.52) 66%,rgba(18,7,10,.26) 100%)}
+.veil-b .veil-scrim{background:linear-gradient(to top,
+  rgba(18,7,10,.95) 0%,rgba(18,7,10,.92) 30%,rgba(18,7,10,.90) 46%,
+  rgba(18,7,10,.52) 66%,rgba(18,7,10,.26) 100%)}
 .veil-in{position:relative;z-index:2;max-width:1348px;margin:0 auto;padding:0 16px;width:100%}
 ```
-On viewports below 1080px the scrim becomes a single heavy directional gradient and the band loses its fixed `min-height`. It stays full-bleed.
+
+Below 1080px the scrim is a single directional gradient that stays at or above .90 across the
+whole band (`170deg: .95 → .92 55% → .90 100%`), and the band loses its fixed `min-height`.
+It stays full-bleed.
+
+The **image grade** is one recipe, four strengths, CSS only:
+
+```css
+--grade-hero:    saturate(.40) contrast(1.14) brightness(.95);  /* matcha .46 */
+--grade-method:  saturate(.40) contrast(1.14) brightness(.95);  /* matcha .34 */
+--grade-calm:    saturate(.40) contrast(1.14) brightness(.95);  /* matcha .22 */
+```
+
+---
+
+### 2.2 Portrait exemption — founders only
+
+Generated imagery is never a portrait (R1.7). **Real photographs of named people are the one
+exception, and only on About.**
+
+- One portrait per founder, in its own column inside a split section. Never full-bleed, never
+  a background, never a card, never a bento cell, never cropped into a banner or a band.
+- Max 40% of the section width. Natural grade: no matcha wash, no duotone, no plum multiply.
+  A face is not a surface we tint.
+- Square corners, one portrait per person, no hover effect, no overlay text.
+- Alt text is the person's name and role.
+- If a portrait is not available, the section is text-only. Never a placeholder silhouette,
+  never a generated face, never a stand-in.
 
 ---
 
@@ -171,9 +214,42 @@ Uppercase tracked labels · pill badges above a headline · mid-dot metadata str
 2. Every section carries a declared motion behaviour in its build package's motion map.
 3. Scroll down then up: everything reverses except count-ups.
 4. Reduced motion: everything resolves instantly, nothing hides.
-5. Imagery: full-bleed only, ≤3 bands, never adjacent.
+5. Imagery: full-bleed only, ≤3 bands, never adjacent. Only About carries portraits (§2.2).
 6. No literal spacing values; no uppercase labels; no pills above headlines.
 7. Substituting a competitor's name breaks the page.
+8. Every component is one from §7. A page does not invent a second card, a second button or a
+   second footer.
+
+---
+
+## 7. The component register — what Home established
+
+Home is the reference build. Every later page uses these components and **invents none of
+its own.** A page that needs something new proposes it here first, so the register stays the
+single source.
+
+| Component | Where it lives | Rule |
+|---|---|---|
+| **Card (elevation L1)** | any card, any page | `#FCF3E6`, border `rgba(61,18,25,.09)`, radius 16, pad 32 (24 on stat cells), shadow `0 1px 1px rgba(61,18,25,.03), 0 10px 28px -12px rgba(61,18,25,.13), inset 0 1px 0 rgba(255,255,255,.75)`, hover `--lift:-2px`. Dark surface: rice film 6%, border `rgba(247,233,215,.13)`, top highlight .07. **One elevation site-wide** — nothing else is elevated |
+| **Card title** | card top | Instrument Serif `d3`. Never Inter, never uppercase, never tracked |
+| **Primary CTA** | one per page | plum fill + `inset 0 -3px 0 0 var(--matcha)`; rice fill on dark. Header buttons carry no inset. Matcha is never a button fill |
+| **Input** | forms | `#FCF3E6`, border `rgba(61,18,25,.12)`, radius 10, no shadow |
+| **Logo plate** | header, footer, over images | the unmodified PNG (SHA `df830b5…a314`) on a `--logo-bg` plate, radius 9px at 1.28× padding, rendered 72 / 44 / 32px. `--logo-bg`: plum on rice · rice on plum · `rgba(20,8,12,.72)` over an image. The artwork is never recoloured, re-cut or redrawn |
+| **Image band** | ≤3 per page | §2.1. Full-bleed, veil, grade, α ≥ .90 under type |
+| **Status row** | hero | sentence case, no bullets, no pills: `Academy live` · `Campus pilot` · `Distribution, one customer` · `Studio engaging` |
+| **Ledger row** | limits, any list of rows | hairline `rgba(247,233,215,.2)`, label column 120px + 1fr, no table borders, no zebra |
+| **Odometer numerals** | any number that counts | §4.1. Digits roll; never a fade, never a count-up |
+| **Footer** | every page | five social links as **text**, never five tiles. No elevation |
+| **Divided band** | values, specs | hairline rules, no boxes, no fills |
+
+**Type roles stay three per section** (§1.3): a display line, a body, a meta. Four is a defect.
+
+**Motion ledger** — seven sections, seven different behaviours, none repeated: S1 scale · S2 band
+lines · S3 pin · S4 counter-parallax · S5 bento stagger · S6 zoom-out + row y-stagger · S7 wipe.
+A new page may reuse a behaviour but not adjacent to itself, and never on the whole page.
+
+**Page plan.** Before any page is built, its package states: the systems per section, the motion
+per section, which §7 components are used, and every string with its register ID. No plan, no build.
 
 ---
 
