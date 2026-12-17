@@ -85,16 +85,49 @@ pixels it did not see. So the guarantee is geometric.
 > Type is placed only where the scrim is **α ≥ 0.90**. Against a pure-white image that yields
 > **5.76 / 5.09 / 4.81 : 1** at rice opacity 1 / .86 / .80. Nothing below .90 may carry text.
 
-**The ruler measures the text, not the container.** Take the right edge of the `h1`/`h2`/`p`/ledger
-bounding box — never `.veil-in`, which is a full-width grid wrapper with no text in its right half.
-Set the .90 stop at that edge plus 10 points, never below 46%. v3.5e measured the container and had
-to hold .90 across the whole band; that erased the image (§2.1.1).
+**Scrims are square.** `90deg` or `to top`, never an angle. With an angled gradient the .90 crossing
+moves with height — at `100deg` a text box spanning the band varies by 17 points of width from top to
+bottom — and a ruler measured in x silently passes text sitting at α .80.
 
-Verification is three numbers per band: text right edge %, .90 stop %, and the **retention** of the
-open zone (x > stop). Stop ≥ edge + 10, and retention ≥ **75%** — the composite's mean light divided
-by the graded image's mean light, both measured over the open zone. It is a ratio, so a deliberately
-dark render passes and a scrimmed one cannot. On the three Home renders, the full-band .90 scrim kept
-33 / 50 / 42%; the shipping stop keeps 91 / 93 / 92%.
+**The ruler measures text, not containers.** Project the furthest corner of *every* text box onto the
+gradient axis — the `h1`/`h2`/`p`, and the text inside cards and ledgers, which is the part v3.5f forgot
+— and set the .90 stop at that projection + 10 points. Never `.veil-in`: it is a full-width wrapper with
+no text in its right half.
+
+Verification is four numbers per band: furthest text projection %, .90 stop %, stop ≥ projection + 10,
+and the **retention** of the exposed rectangle (§2.1.2) — composite mean light ÷ graded mean light, both
+over that rectangle. Retention ≥ **75%**. It is a ratio, so a deliberately dark render passes and a
+scrimmed one cannot.
+
+Retention is only defined over the exposed rectangle. Measured over "everything right of the stop" on
+Home it returns 46 / 66 / 30% — but that is measuring the card surfaces, not the picture (§2.1.2).
+
+### 2.1.2 The exposed rectangle — the picture needs somewhere to be
+
+On Home at 1440px there is no empty region on an image band: copy reaches 43.5%, the method cards reach
+93.1%, the ledger 95.3%. The right side of those bands is not open image — it is cards. Opening the scrim
+there changes nothing the reader sees, and it *lowers* contrast, because the cards are not opaque.
+
+So every image band declares **one exposed rectangle**: contiguous, no type, no card, no ledger, no control,
+at least **12% of the band area**. Retention is measured only there. A band that cannot name its exposed
+rectangle fails the picture test whatever the scrim does — the layout is hiding the image, and no alpha
+value repairs a layout.
+
+That was the other half of the defect: not only was the scrim too heavy, the band had nowhere for a picture
+to be.
+
+### 2.3 A surface over an image is opaque
+
+A card, ledger panel or input floating on a band may not be translucent. At 84% opacity, 16% of whatever the
+image is doing arrives under the type, so contrast becomes a function of the photograph — the defect class
+§8 exists to prevent. Over an image, card surfaces are **opaque** (§7 dark surface, solid), and the scrim
+then only has to protect the copy column.
+
+### 2.4 Backdrop-filter — one exception, and it must not be load-bearing
+
+`backdrop-filter` is permitted **only in the sticky header**, where it is chrome rather than a text surface.
+It sits on a film of `rgba(20,8,12,.92)` so that deleting the blur changes nothing about legibility. Everywhere
+else — cards, panels, modals, in-page sections — it is removed and replaced with an opaque surface.
 
 ### 2.1.1 Why α is a value and an extent, not just a value
 
@@ -118,7 +151,7 @@ what is behind it), and they turn the image back into an object.
   mix-blend-mode:overlay;opacity:var(--grade-matcha,.46)}
 .veil-scrim{position:absolute;inset:0;z-index:1;pointer-events:none}
 /* .90 zone runs to 46% so any text block that spans the band is still covered */
-.veil-l .veil-scrim{background:linear-gradient(100deg,
+.veil-l .veil-scrim{background:linear-gradient(90deg,
   rgba(18,7,10,.95) 0%,rgba(18,7,10,.92) 30%,rgba(18,7,10,.90) 46%,
   rgba(18,7,10,.45) 58%,rgba(18,7,10,.18) 74%,rgba(18,7,10,.12) 100%)}
 .veil-b .veil-scrim{background:linear-gradient(to top,
@@ -225,7 +258,7 @@ Numbers roll, they do not fade or count.
 
 ## 5. Banned tells (audit list)
 
-Uppercase tracked labels · pill badges above a headline · mid-dot metadata strings · plate numbers and captions · chapter numerals (`04 /`) · drop shadows on cards · gradient text · glass panels on text · emoji · more than one accent colour per screen · centring a composition to hide an empty column · an empty grid cell · any literal spacing value · a competitor's name fitting the layout.
+Uppercase tracked labels · pill badges above a headline · mid-dot metadata strings · plate numbers and captions · chapter numerals (`04 /`) · drop shadows on cards · gradient text · glass panels on text (§2.4 for the header exception) · emoji · more than one accent colour per screen · centring a composition to hide an empty column · an empty grid cell · any literal spacing value · a competitor's name fitting the layout.
 
 ---
 
