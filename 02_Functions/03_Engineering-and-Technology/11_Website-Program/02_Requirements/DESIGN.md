@@ -85,15 +85,32 @@ pixels it did not see. So the guarantee is geometric.
 > Type is placed only where the scrim is **α ≥ 0.90**. Against a pure-white image that yields
 > **5.76 / 5.09 / 4.81 : 1** at rice opacity 1 / .86 / .80. Nothing below .90 may carry text.
 
-Verification is four numbers per band: the type block's right edge as a percentage of band
-width, and the percentage at which the gradient reaches .90. Edge ≤ stop, or the band fails.
+**The ruler measures the text, not the container.** Take the right edge of the `h1`/`h2`/`p`/ledger
+bounding box — never `.veil-in`, which is a full-width grid wrapper with no text in its right half.
+Set the .90 stop at that edge plus 10 points, never below 46%. v3.5e measured the container and had
+to hold .90 across the whole band; that erased the image (§2.1.1).
+
+Verification is three numbers per band: text right edge %, .90 stop %, and the mean pixel value of
+the rightmost 20% of the rendered band. Stop ≥ edge + 10, and the open side ≥ **70/255**.
+
+### 2.1.1 Why α is a value and an extent, not just a value
+
+At α .90 only a tenth of the image survives compositing. `fig-01`'s brightest structure is 202/255;
+under .90 over `rgb(18,7,10)` it renders at **31** — against a scrim of 18. The image is not dimmed,
+it is deleted. Three mechanisms were stacked and all three were global: `brightness(.95)`, a
+full-surface plum multiply at .24, and the scrim. Only the scrim needs to be global.
+
+So: the scrim carries the contrast and stops where the text stops. The grade lifts the open side
+rather than dulling it. `backdrop-filter` and glass panels are never the answer — they blur a
+31/255 image into a 31/255 smear, they un-prove the contrast (a panel's effective alpha depends on
+what is behind it), and they turn the image back into an object.
 
 ```css
 .veil{position:relative;overflow:hidden;isolation:isolate}
 .veil-bg{position:absolute;inset:0;z-index:0}
 .veil-bg img{width:100%;height:118%;margin-top:-9%;object-fit:cover;filter:var(--grade-hero)}
 .veil-bg::after{content:"";position:absolute;inset:0;background:var(--plum);
-  mix-blend-mode:multiply;opacity:.24}
+  mix-blend-mode:multiply;opacity:.12}
 .veil-bg::before{content:"";position:absolute;inset:0;background:var(--matcha);
   mix-blend-mode:overlay;opacity:var(--grade-matcha,.46)}
 .veil-scrim{position:absolute;inset:0;z-index:1;pointer-events:none}
@@ -114,9 +131,10 @@ It stays full-bleed.
 The **image grade** is one recipe, four strengths, CSS only:
 
 ```css
---grade-hero:    saturate(.40) contrast(1.14) brightness(.95);  /* matcha .46 */
---grade-method:  saturate(.40) contrast(1.14) brightness(.95);  /* matcha .34 */
---grade-calm:    saturate(.40) contrast(1.14) brightness(.95);  /* matcha .22 */
+--grade-hero:    saturate(.46) contrast(1.18) brightness(1.06);  /* matcha .46 */
+--grade-method:  saturate(.46) contrast(1.18) brightness(1.06);  /* matcha .34 */
+--grade-calm:    saturate(.46) contrast(1.18) brightness(1.06);  /* matcha .22 */
+/* the plum multiply is .12, not .24 — it tints the palette, it does not darken the picture */
 ```
 
 ---

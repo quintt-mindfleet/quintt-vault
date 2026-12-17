@@ -70,7 +70,7 @@ The six layers and the upstream/downstream pair stop being a ruled list. The sec
 | Forbidden | `backdrop-filter` (frosted glass is a banned trend-swap) |
 | Mobile | cards stack under the copy; the band keeps a heavy scrim and stays full-bleed |
 
-**Card lines — NEW COPY, pending Founder approval.** The six one-line glosses are new strings, not from the register. Insert them only after approval:
+**Card lines — APPROVED by the Founder 2026-12-17, as written.** Insert verbatim. Do not reword, do not add a seventh, do not shorten the citation line:
 | # | Layer | Line |
 |---|---|---|
 | 01 | Identity | Who is asking, and in what role. |
