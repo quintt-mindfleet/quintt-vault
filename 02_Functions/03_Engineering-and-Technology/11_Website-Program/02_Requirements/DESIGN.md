@@ -90,8 +90,11 @@ bounding box — never `.veil-in`, which is a full-width grid wrapper with no te
 Set the .90 stop at that edge plus 10 points, never below 46%. v3.5e measured the container and had
 to hold .90 across the whole band; that erased the image (§2.1.1).
 
-Verification is three numbers per band: text right edge %, .90 stop %, and the mean pixel value of
-the rightmost 20% of the rendered band. Stop ≥ edge + 10, and the open side ≥ **70/255**.
+Verification is three numbers per band: text right edge %, .90 stop %, and the **retention** of the
+open zone (x > stop). Stop ≥ edge + 10, and retention ≥ **75%** — the composite's mean light divided
+by the graded image's mean light, both measured over the open zone. It is a ratio, so a deliberately
+dark render passes and a scrimmed one cannot. On the three Home renders, the full-band .90 scrim kept
+33 / 50 / 42%; the shipping stop keeps 91 / 93 / 92%.
 
 ### 2.1.1 Why α is a value and an extent, not just a value
 
@@ -117,10 +120,10 @@ what is behind it), and they turn the image back into an object.
 /* .90 zone runs to 46% so any text block that spans the band is still covered */
 .veil-l .veil-scrim{background:linear-gradient(100deg,
   rgba(18,7,10,.95) 0%,rgba(18,7,10,.92) 30%,rgba(18,7,10,.90) 46%,
-  rgba(18,7,10,.52) 66%,rgba(18,7,10,.26) 100%)}
+  rgba(18,7,10,.45) 58%,rgba(18,7,10,.18) 74%,rgba(18,7,10,.12) 100%)}
 .veil-b .veil-scrim{background:linear-gradient(to top,
   rgba(18,7,10,.95) 0%,rgba(18,7,10,.92) 30%,rgba(18,7,10,.90) 46%,
-  rgba(18,7,10,.52) 66%,rgba(18,7,10,.26) 100%)}
+  rgba(18,7,10,.45) 58%,rgba(18,7,10,.18) 74%,rgba(18,7,10,.12) 100%)}
 .veil-in{position:relative;z-index:2;max-width:1348px;margin:0 auto;padding:0 16px;width:100%}
 ```
 
