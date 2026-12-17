@@ -132,6 +132,15 @@ The scrim runs `to right`: .95 → .93 at 42% → .90 at `calc(100% - var(--wind
 `calc(100% - var(--window))` → .10. The .90 station is a straight vertical line 14px inside the window,
 so the ruler is exact and no gradient carries an angle.
 
+**The window must contain the subject, not just the picture.** A window is a crop, and these renders
+carry their subject in the middle 40% of the frame — fig-01 at x .485, fig-02 at .387, fig-05 at .438.
+A side window that simply takes the last columns shows floor. So each image band declares a focal point
+and the layer is scaled to `--zoom` (150%) to buy horizontal freedom; the subject is centred in the window.
+
+**Retention cannot detect an empty window.** It is a ratio: 88% of near-black is near-black. The absolute
+test is the one that bites — the window's **95th percentile luminance ≥ 70/255**. Below that the window is
+a dark panel with a picture somewhere else. Both numbers are required, per band, or the band fails.
+
 Below 900px there is no vertical room — a 25% window is 98px of 390 and reads as a sliver, not a picture.
 The window lies down: full width, **300px**, placed between the copy and the cards. That is the only
 horizontal window in the system, and it exists because the constraint does, not because the treatment varies.
