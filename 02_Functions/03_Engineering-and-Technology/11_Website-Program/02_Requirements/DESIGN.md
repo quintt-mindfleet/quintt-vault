@@ -83,7 +83,12 @@ pixels: endpoints do not bound intermediate luminance, and any set of samples mi
 pixels it did not see. So the guarantee is geometric.
 
 > Type is placed only where the scrim is **α ≥ 0.90**. Against a pure-white image that yields
-> **5.76 / 5.09 / 4.81 : 1** at rice opacity 1 / .86 / .80. Nothing below .90 may carry text.
+> **13.3 : 1** at α .90 (11.7 at .86, 9.4 at .80). Nothing below .90 may carry text.
+
+**Correction, 2026-12-17.** The figures `5.76 / 5.09 / 4.81` quoted in v3.5e through v3.5i were wrong —
+they had been computed against the wrong backdrop. Recomputing properly: a .90 scrim over pure white
+composites to `rgb(42,32,34)`, and rice on that is **13.27:1**, not 5.76. The rule was never wrong and
+it stays; the number that justified it was. Anything that cites the old triple is quoting a defect.
 
 **Scrims are square.** `90deg` or `to top`, never an angle. With an angled gradient the .90 crossing
 moves with height — at `100deg` a text box spanning the band varies by 17 points of width from top to
