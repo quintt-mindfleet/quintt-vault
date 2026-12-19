@@ -349,7 +349,7 @@ Numbers roll, they do not fade or count.
 
 ## 5. Banned tells (audit list)
 
-Uppercase tracked labels · pill badges above a headline · mid-dot metadata strings · plate numbers and captions · chapter numerals (`04 /`) · drop shadows on cards · gradient text · glass panels on text (§2.4 for the header exception) · emoji · more than one accent colour per screen · centring a composition to hide an empty column · an empty grid cell · any literal spacing value · a competitor's name fitting the layout.
+Internal notation in the DOM — placeholder labels, `fig-0`, candidate names, TODO, lorem · uppercase tracked labels · pill badges above a headline · mid-dot metadata strings · plate numbers and captions · chapter numerals (`04 /`) · drop shadows on cards · gradient text · glass panels on text (§2.4 for the header exception) · emoji · more than one accent colour per screen · centring a composition to hide an empty column · an empty grid cell · any literal spacing value · a competitor's name fitting the layout.
 
 ---
 
