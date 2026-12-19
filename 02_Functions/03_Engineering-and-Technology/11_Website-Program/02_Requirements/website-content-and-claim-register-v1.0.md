@@ -78,6 +78,7 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | C44 | Kaniyan is a Q&A layer, not a product | Security, Home | Founder ruling 2026-12-14; D-BOT-02 | 2026-12-14 | AG | **LIVE** |
 | C45 | DPDP Act obligations commence 13 May 2027 (statute date, published in home `#why-now`) | Home | DPDP Act statute; date per approved §1b copy | 2026-12-14 | AG | **LIVE** |
 | C46 | QUINT = Quintuple Unified Intelligence Neural Technology — the governance-first technology layer (identity, roles, citation and refusal, enforced at the data layer); definitional only, no deployment implied | Home, About | D-554 register extension; approved §1b GEO block | 2026-12-14 | AG | **LIVE** — *definitional; never as deployment* |
+| C47 | Anand Ganesan — fifteen years structuring enterprise execution across BPO, banking and distribution; 100+ automation bots deployed across 20+ countries; Six Sigma Black Belt | Home, About | Founder confirmation 2026-12-17 | 2026-12-17 | AG | **LIVE** — *personal credentials, attestable by the Founder only; never aggregated into a company statistic, never rounded, never restated as a business metric* |
 
 ## 2. Blocked claims
 
