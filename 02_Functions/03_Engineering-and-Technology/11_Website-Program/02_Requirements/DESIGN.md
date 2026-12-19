@@ -121,6 +121,35 @@ value repairs a layout.
 That was the other half of the defect: not only was the scrim too heavy, the band had nowhere for a picture
 to be.
 
+### 2.1.4 Why no brightness metric survives — retire them all
+
+Four metrics were tried on Home's bands in one week. All four were wrong, and each was wrong in a way
+that a screenshot would have caught immediately:
+
+| Metric | What it did | Why it failed |
+|---|---|---|
+| Rightmost-20% mean ≥ 70 | fixed pixel floor | the right edge is the emptiest part of these renders |
+| Retention ≥ 75% | ratio, composite ÷ graded | 88% of near-black is near-black — passes an empty window |
+| Window p95 ≥ 70 | absolute, inside the window | correct, but the window was aimed at floor |
+| Right-third p95 ≥ 70 | absolute, right of centre | the subject sits at 38–49% of the frame, not at 70% |
+
+The last one is the instructive failure: the subject of every render is near the middle of the frame,
+which is *where the copy goes*. So the bright part of the picture is always under the heaviest part of
+the scrim. That is not a defect to be measured away — **it is the definition of a full-bleed image with
+text on it.** Dimming where the words are is the whole mechanism.
+
+So the band's acceptance is **geometric and nothing else**:
+
+1. The image spans 0–100% of band width, one continuous plane, no window, no strip, no seam.
+2. The scrim reaches .90 at the copy's right edge and falls away monotonically after it.
+3. Anything that carries text and is not the copy — cards, ledger rows — carries its own opaque surface
+   or film, so its contrast is independent of the image.
+4. No element may sit where the scrim is below .90 unless it satisfies 3.
+5. Whether the picture *reads* is the Founder's eye on a screenshot. Not a number.
+
+Any future proposal to reintroduce a brightness threshold must first explain why it cannot be turned into
+a screenshot. The answer, so far, has always been that it can be.
+
 ### 2.1.3 The window is vertical
 
 The exposed rectangle is a **column**, not a floor. A bottom strip is a fraction of band height, and band
