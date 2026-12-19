@@ -121,6 +121,28 @@ value repairs a layout.
 That was the other half of the defect: not only was the scrim too heavy, the band had nowhere for a picture
 to be.
 
+### 2.1.5 Falloff stops live in the remaining width
+
+Stops expressed as `edge + 13%` / `edge + 27%` are only valid while the edge is narrow. At About's A1 the
+copy edge is 74.4%, so `edge + 27%` lands at 101.4%: the stop order breaks, the gradient clamps, and the
+band's right edge renders at **α .33 instead of .12** — the picture dimmed by a third, silently, at exactly
+the widest band on the site.
+
+Express the tail in the space that is left:
+
+```css
+background:linear-gradient(to right,
+  rgba(18,7,10,.95) 0,
+  rgba(18,7,10,.93) 40%,
+  rgba(18,7,10,.90) var(--edge),
+  rgba(18,7,10,.62) calc(var(--edge) + (100% - var(--edge))*0.35),
+  rgba(18,7,10,.30) calc(var(--edge) + (100% - var(--edge))*0.65),
+  rgba(18,7,10,.12) 100%)
+```
+
+That is monotonic for any edge below 100%. Report the **rendered alpha at the band's right edge** as a
+number, not the intended one: a clamped stop looks correct in source and wrong on screen.
+
 ### 2.1.4 Why no brightness metric survives — retire them all
 
 Four metrics were tried on Home's bands in one week. All four were wrong, and each was wrong in a way
