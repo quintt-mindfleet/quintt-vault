@@ -106,6 +106,15 @@ A1 uses `fig-05` as a placeholder and the package is not shippable.
 
 **A4** reuses an existing band render; same brief constraint — subject right of centre.
 
+**Founder portraits — supplied 2026-12-17.** The real photographs are already in the code repo at
+`public/images/team`. They are the §2.2 exemption: natural grade, square corners, `4:5`, max 40% of the
+section, alt text = name + role, no hover. A landscape original is cropped with `object-fit:cover` and
+`object-position:center 30%` so no head is cut; the crop is reported, not eyeballed.
+
+**Still gated:** role titles and two lines of bio per founder (invent none), and the closing line. If the
+repo carries pre-existing team copy, it is reported for approval and **not rendered** until the Founder
+confirms it — pre-existing is not the same as approved.
+
 ## 7. Acceptance
 
 1. `.90` station at the right edge of each copy block + 10px, measured at 1440 / 1200 / 1024 / 768 / 390.
