@@ -35,6 +35,27 @@ Founder's eye on a screenshot.
 backdrop. Corrected: a `.90` scrim over pure white composites to `rgb(42,32,34)`, and rice on that measures
 **13.27 : 1** (11.68 at .86, 9.42 at .80). The rule was never wrong; the arithmetic justifying it was.
 
+## Found after close — unsourced copy on the method band
+
+The Home method lead block carried three paragraphs. None of them exists in the vault: not in any file, not
+in any commit across the repository's whole history.
+
+| String | Vault status |
+|---|---|
+| "QUINT stands for Quality, Utility, Integrity, Novelty and Trust — five things an output has to satisfy…" | **never existed.** Contradicts `C46` |
+| "Every governed answer begins from the learner's own material…" | never existed |
+| "Every claim in the answer carries a citation…" | never existed |
+
+`C46` (LIVE, 2026-12-14, from `D-554`) defines QUINT as **Quintuple Unified Intelligence Neural
+Technology** — the governance-first technology layer. That is the only definition in the record.
+
+`B-03-v31-delta.md` line 83 describes these paragraphs as "the three approved method paragraphs" and
+instructs that they not be deleted. No vault file has ever contained their text. **The block is withdrawn**
+and is replaced by the `C46` definitional line from `B-02-home.md`.
+
+**Rule that follows:** a package may not describe copy as approved unless it quotes the copy and names the
+register ID. "Approved" is not a provenance.
+
 ## Open at close
 
 - Founder's eye-check on the PR's band screenshots at 1440.
