@@ -119,6 +119,21 @@ station at 74.4%.
 **Engineer lines — differentiation requested, not yet supplied.** The two lines are held as published until
 the Founder supplies one distinguishing fact each; rewriting them without a fact would be invention.
 
+### 3.3 Approved 2026-12-17, third round — the last copy decisions
+
+**A6 closing line — approved, option 1.** The page now ends on a sentence instead of three names:
+
+> "Ask us the question we cannot answer yet. It is how the rest of this was built."
+> Action: **Talk to us** → `/contact?cta=about_closing_talk`
+
+**Anand's counts — confirmed current by the Founder.** Fifteen years, 100+ automation bots across 20+
+countries, Six Sigma Black Belt. Carried as `C47`, a personal credential claim, never aggregated into a
+company statistic.
+
+**Engineer lines — left as published.** Differentiating them would need a fact per person that does not
+exist in the record, and inventing one is the failure this pass was convened to fix. They stand, near
+identical, and that is the honest state.
+
 ## 4. Layout
 
 Grid `1348px / 12 col / 16px`. Type roles: three per section, never four.
