@@ -42,12 +42,59 @@ same surface or the same motion.
 | A4 | "Governance built outside the model." | Home h2, approved | reuse |
 | A4 | Three method paragraphs (QUINT acronym; "Every governed answer begins…"; "Every claim in the answer carries a citation…") | approved v3.1 | reuse, do not reword |
 | A4 | Six layer glosses, 01–06 | approved 2026-12-17 | reuse verbatim |
-| A5 | Anand — name, role, two lines | ⛔ **not supplied** | **gate** |
-| A5 | Vimal — name, role, two lines | ⛔ **not supplied** | **gate** |
+| A5 | Anand Ganesan — Founder & Chief Architect, bio, LinkedIn | live site, supplied 2026-12-17 | reuse, see §3.1 |
+| A5 | A. Vimal Christopher — Chief Business Officer (CBO), bio | live site, supplied 2026-12-17 | reuse, see §3.1 |
+| A5 | Manoprathaban S — Engineering Architect | live site | reuse |
+| A5 | Hemalatha T — Engineer | live site | reuse |
+| A5 | Hariharan Rajesh — Engineer | live site | reuse |
+| A5 | "The method travels beyond the founder." + lead | live site | reuse |
 | A6 | closing line | ⛔ **not supplied** | **gate** |
 
 **No unapproved string may render.** Where a gate is open, the element is omitted, not filled with
 placeholder prose. A section with no copy shrinks; it does not invent.
+
+### 3.1 The people section — five people, three parts
+
+The live site (`quintt.co.in/about#people`) is the source. **The team is five, not two** — founders plus an
+engineering group — and the framing that earns the group its place is *the method travels beyond the founder*.
+
+**A5.1 Founders** — portrait 4 columns, bio 6 columns, hairline between rows.
+
+- **Anand Ganesan** — Founder & Chief Architect · label *Founder / architecture*
+  Bio (published): "Fifteen years structuring enterprise execution across BPO, banking, and distribution —
+  100+ automation bots deployed across 20+ countries, and a Six Sigma Black Belt. That experience produced
+  one conviction: execution fails not for lack of effort, but for lack of structure. Quintuple is the
+  structure — and I = MC², Intelligence = Models × Context², is its thesis. We build Intelligence as a
+  Governed System: intelligence designed to operate within clear boundaries."
+  Text link: LinkedIn → `linkedin.com/in/anandg148`. Text, not an icon, `rel="noopener"`.
+- **A. Vimal Christopher** — Chief Business Officer (CBO) · label *Business / operations*
+  Bio (published): "Vimal leads business growth, sales, and operational execution at Quintuple. He brings
+  broad experience in strategic planning, enterprise operations, organizational leadership, and performance
+  management. His background spans financial services, business transformation, technology-enabled
+  solutions, and process excellence. At Quintuple, he focuses on translating the company's governed
+  technology into durable customer, commercial, and operating outcomes."
+
+**A5.2 Engineering transfer** — no portraits; only the two founders have photographs, and §2.2 grants the
+exemption to founders. Heading: *The method travels beyond the founder.* Lead: "The engineering group
+carries the governed method from design through delivery." Then three hairline rows, name + role + one line:
+
+| Name | Role | Line |
+|---|---|---|
+| Manoprathaban S | Engineering Architect | Leads Quintuple's core engineering function and led the team building Quintuple Distribution. |
+| Hemalatha T | Engineer | Contributed to the engineering of Quintuple Distribution as part of the team applying the governed method to its build. |
+| Hariharan Rajesh | Engineer | Contributed to the engineering of Quintuple Distribution, working with the team through its build and delivery. |
+
+**Labels are sentence case.** The live site prints `FOUNDER / ARCHITECTURE` and `BUSINESS / OPERATIONS` — uppercase
+tracked labelling is banned (§5). Render *Founder / architecture*, *Business / operations*.
+
+**Three things need the Founder before they render:**
+1. Anand's bio turns from third person to first person mid-paragraph — "That experience produced one
+   conviction… and I = MC²… is its thesis. We build…". Either the whole bio stays third person, or the last
+   two sentences become a signed statement. Not both in one block.
+2. The counts — "Fifteen years", "100+ automation bots", "20+ countries", "Six Sigma Black Belt" — are
+   attestable personal claims and need register IDs before they are treated as verified copy.
+3. Hemalatha's and Hariharan's lines are near-identical. Either differentiate them, or collapse the group to
+   one paragraph plus three names and roles, which reads stronger than three sentences saying the same thing.
 
 ## 4. Layout
 
