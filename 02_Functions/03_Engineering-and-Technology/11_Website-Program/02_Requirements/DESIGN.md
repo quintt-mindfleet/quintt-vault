@@ -143,6 +143,12 @@ background:linear-gradient(to right,
 That is monotonic for any edge below 100%. Report the **rendered alpha at the band's right edge** as a
 number, not the intended one: a clamped stop looks correct in source and wrong on screen.
 
+**Scope: new bands only.** Home's two bands were built, measured and signed off with the absolute form, and
+their stops never clamped (edges 58.4% and 34%). Rewriting them to the relative form would brighten the
+mid-band fade — 47% → 57% on method and limits — which is a change to a closed page, not a fix. Home stays
+byte-identical. Any band whose edge exceeds ~60% uses the relative form; anything narrower may use either,
+and reports which.
+
 ### 2.1.4 Why no brightness metric survives — retire them all
 
 Four metrics were tried on Home's bands in one week. All four were wrong, and each was wrong in a way
@@ -373,7 +379,7 @@ single source.
 | **Card title** | card top | Instrument Serif `d3`. Never Inter, never uppercase, never tracked |
 | **Primary CTA** | one per page | plum fill + `inset 0 -3px 0 0 var(--matcha)`; rice fill on dark. Header buttons carry no inset. Matcha is never a button fill |
 | **Input** | forms | `#FCF3E6`, border `rgba(61,18,25,.12)`, radius 10, no shadow |
-| **Logo plate** | header, footer, over images | the unmodified PNG (SHA `df830b5…a314`) on a `--logo-bg` plate, radius 9px at 1.28× padding, rendered 72 / 44 / 32px. `--logo-bg`: plum on rice · rice on plum · `rgba(20,8,12,.72)` over an image. The artwork is never recoloured, re-cut or redrawn |
+| **Logo plate** | header, footer, over images | the unmodified PNG (SHA `df830b5…a314`) on a `--logo-bg` plate, radius 9px at 1.28× padding, plate 72 / 44 / 32px. The artwork inside renders at **78.125%** of the plate — 56.25 / 34.375 / 25px — so derivatives are cut at 2× that: **114 / 70 / 50px**, WebP with alpha, `srcset` with `sizes`. The master stays in the repo as the reference. Derivatives must be visually identical — same shape, same colour, same alpha; resampling differences at 56px are accepted, because no derivative can be pixel-identical to a browser scaling a 1263px master. `--logo-bg`: plum on rice · rice on plum · `rgba(20,8,12,.72)` over an image. The artwork is never recoloured, re-cut or redrawn |
 | **Image band** | ≤3 per page | §2.1. Full-bleed, veil, grade, α ≥ .90 under type |
 | **Status row** | hero | sentence case, no bullets, no pills: `Academy live` · `Campus pilot` · `Distribution, one customer` · `Studio engaging` |
 | **Ledger row** | limits, any list of rows | hairline `rgba(247,233,215,.2)`, label column 120px + 1fr, no table borders, no zebra |
