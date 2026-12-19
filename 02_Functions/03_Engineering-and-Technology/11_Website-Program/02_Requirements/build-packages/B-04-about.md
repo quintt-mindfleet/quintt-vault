@@ -96,6 +96,29 @@ tracked labelling is banned (§5). Render *Founder / architecture*, *Business / 
 3. Hemalatha's and Hariharan's lines are near-identical. Either differentiate them, or collapse the group to
    one paragraph plus three names and roles, which reads stronger than three sentences saying the same thing.
 
+### 3.2 Approved 2026-12-17, second round
+
+**Bridge line — approved, option A.** Sits between `C46` and the six cards, in both bands (Home method,
+About A4). It is the only new string on the site since the glosses, and it carries no claim `C46` does not:
+
+> "Six layers carry it. None of them is the model."
+
+**Anand's bio — third person throughout, approved.** Replaces the published version, which switched from
+third to first person mid-paragraph. Counts are preserved and **still await confirmation**:
+
+> "Fifteen years structuring enterprise execution across BPO, banking and distribution — 100+ automation
+> bots deployed across 20+ countries, and a Six Sigma Black Belt. That experience produced one conviction:
+> execution fails less from a lack of effort than from a lack of structure. Quintuple is that structure.
+> Its thesis is I = MC² — Intelligence = Models × Context² — and from it the company builds Intelligence as
+> a Governed System: intelligence designed to operate within clear boundaries."
+
+**A1 image — approved.** Candidate A, 1699×926, subject at the right edge. Replaces the `fig-05`
+placeholder. Grade is the shipped band grade; the subject must sit in the open zone, right of the `.90`
+station at 74.4%.
+
+**Engineer lines — differentiation requested, not yet supplied.** The two lines are held as published until
+the Founder supplies one distinguishing fact each; rewriting them without a fact would be invention.
+
 ## 4. Layout
 
 Grid `1348px / 12 col / 16px`. Type roles: three per section, never four.
