@@ -40,6 +40,17 @@ Exposed as `--s1…--s10`. Section padding `96` (`--s9`) desktop, `64` on tablet
 
 **Serif is display only.** Body, meta, buttons, nav and labels are Inter.
 **Mono is numerals only** (`₹10,000`, `180+`, `01`–`06`) — it is a signature, not a label style.
+A word set in mono is a defect, including diagram labels: they take `meta`, in sentence case.
+
+**What the ceiling counts.** Three roles *per section*, meaning the type a section uses to speak in its own
+voice: a display line, one text role (lead **or** body, not both), and a meta label. That is the count.
+
+Components bring their own type and are **not** counted against the section: a card's numeral, name and
+gloss are card type (§7), a ledger row's label and value are row type. Counting them makes the rule
+unsatisfiable — Home's method band has a heading, a lead, six cards and a caption and is correct at three.
+
+A section that needs both a lead and a body has one too many. If a second sentence must sit under the
+first, it takes the same role as the first — which is also how it should read.
 Italic only on an `h1`'s closing phrase. No other italics.
 
 ### 1.4 Seam
