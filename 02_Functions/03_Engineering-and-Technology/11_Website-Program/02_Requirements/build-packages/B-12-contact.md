@@ -49,14 +49,14 @@ Every page shipped so far carries a **legacy `?cta=` parameter**, and `§11` rul
 - **Context card** — driven by intent, dismissible, restated above the form: the origin line from §1 plus a **Change** control that exposes all ten journeys as a select.
 - **Core form, all intents:** name · email · organisation · role · free-text *"what you're trying to move forward"* · hidden: intent · source page · original param.
 - **Selection-based, not typing:** role and organisation use the approved taxonomies (industry, designation, institution type, size band). Company name is the one intentional typing field.
-- **Intent-relevant extras**, small:
-  - `distribution-operation` — how many vehicles / outlets, roughly
-  - `campus-briefing` — institution type, roughly how many students
-  - `security-review` — what your procurement needs to see
-  - `studio-requirement` — what exists today, and what the build is for
-  - `enrol` / `fqp` / `cohort` — which programme, and preferred start
-  - `evidence` — what the review is for
-  - `talk` — nothing extra. The free-text field is the form.
+- **Intent-relevant extras** — the approved table, verbatim from `contact-and-lead-db-requirements-v1.0.md` §1:
+  - `fqp` / `cohort` — institution type (college/organisation), cohort size band
+  - `studio-requirement` / `studio-agency` — requirement text (free text)
+  - `distribution-operation` — operation description (free text)
+  - `security-review` — questionnaire-handoff flag (link or file reference)
+  - `campus-briefing` — briefing topic (free text)
+  - `talk` / `evidence` / `enrol` — none beyond core
+- **Do not invent extras.** An earlier draft of this package asked for vehicle counts, student numbers and "what your procurement needs to see". None of those are in the approved table and all three are now removed.
 - **Light self-qualification:** organisation · role · intent. No budget field. No "how did you hear about us."
 
 ### 3 · What happens next — the honest block
@@ -124,3 +124,15 @@ Scope: this route's authored copy.
 | 12 | No-JS | four blocks in SSR; form remains usable or fails honestly — never a dead button |
 | 13 | Reduced motion | static |
 | 14 | Motion | ≤600ms, reverses |
+
+---
+
+## 6. Where the lists live — and one correction to this package
+
+Arena 2 correctly refused to guess the Contact taxonomies. They are approved and already on disk:
+
+**`02_Functions/.../02_Requirements/contact-and-lead-db-requirements-v1.0.md` §1** — header reads *"v1.1 field taxonomy APPROVED by Founder 2026-12-14"*.
+
+Population required, straight from that document: every taxonomy **ends with "Other (type)"** so it never traps a user. Selection-based over typing. Conditional display — student fields OR professional fields, never both. Every field carries a stated use or it does not enter the form.
+
+**Corrected in this package:** §2's intent extras asked for vehicle/outlet counts, student numbers and a procurement description. The approved table asks for far less — free text for three journeys, a size band for two, a file reference for one, and nothing for three. The build follows the approved table, not this package's earlier prose.
