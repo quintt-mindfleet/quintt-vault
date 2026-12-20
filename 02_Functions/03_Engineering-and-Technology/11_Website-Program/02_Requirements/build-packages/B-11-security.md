@@ -151,3 +151,36 @@ Scope: authored copy of this route. Shared chrome and the Kaniyan widget itself 
 ## 5. Why the two hedges are the page
 
 Every competitor's security page asserts. This one asserts six things, names two it cannot prove, and says **"we are not that vendor yet."** §10 and §11 are not disclaimers appended to a sales page — they are the section a procurement lead will screenshot and forward, because it's the only one that survives contact with their checklist.
+
+---
+
+## 6. Shipped + four rulings
+
+Eleven sections, 216 tests, zero lint errors. Type roles 3·2·2·3·3·3·3·3·3·3·2 /3.
+
+### Two rows were over-scoped — mine, not Arena 2's. That is now eight.
+
+**Row 7** banned "SOC 2" outside the NOT YET column. But §10's mandatory procurement quote — *"we are not that vendor yet"* — **contains "SOC 2" and must**. The quote is the most honest sentence on the page; the row was wrong to constrain it. **Rescoped:** the strings may appear only as absences, in the NOT YET column or inside the approved quote.
+
+**Row 11** demanded all eleven treatments reverse, while §3 is authored as *"deliberately still"* and §9 as a loop. **Rescoped:** nine reverse; §3 has no scroll effect by design; **§9 must still be scroll-driven and reverse** — a self-running loop is not motion, it's a decoration that plays at the reader.
+
+### A word ban changed approved copy for no reason
+
+§6's live copy said **"may be required"**; the build changed it to **"could be required"** to satisfy "no hedged variant (may)". The ban was aimed at hedging the **never-trained** claim, not at the English word. **Revert to live wording.**
+
+### The Kaniyan line is a promise the site cannot keep
+
+§11 instructs the reader: *"Ask Kaniyan — it answers from these published claims and hands to a human what it can't settle."* The launcher is an **unmounted stub**. Asking Kaniyan currently does nothing.
+
+A page whose thesis is *"a design principle is not an implemented control"* cannot ship a CTA to a control that isn't implemented.
+
+> **Until the launcher is mounted and verified, §11 carries:**
+> *"If your question isn't answered here, ask us directly — we'd rather answer it than have you guess."* → `/contact?cta=security_closing_discuss`
+>
+> The approved Kaniyan sentence returns the moment the launcher answers from these five claims and hands off. Not before.
+
+### "Before Academy ships" is stale
+
+§11 warns that launch-gate testing completes *before Academy ships*. Home's approved copy calls Academy **live**. Both cannot stand. **Corrected:** *"Launch-gate testing completes as part of Academy's launch gate, and we will not claim a pass before it happens."* — true whether or not Academy has shipped.
+
+Both corrections go into the reconciliation order.
