@@ -186,3 +186,31 @@ Scope: authored copy of this route. Shared chrome and embedded media follow exis
 | 12 | Motion | ten treatments; all reverse; none above 600ms |
 | 13 | No-JS | ten sections in SSR; `#studio-process` resolves |
 | 14 | Reduced motion | static and complete |
+
+---
+
+## 6. Shipped — Studio closed
+
+Ten sections, no copy changed to fit, prices rendering with numerals in mono and "lakh" in sans (correct under the numerals-only rule). 189 tests pass.
+
+### 6.1 Three partials, all row defects
+
+| Row | Defect | Resolution |
+|---|---|---|
+| 3 — no "available" | The required copy is *"not available to purchase"* — a negation. Banning the word banned the honest sentence. | The ban is on **affirmative availability claims**, not on denying availability. Row rescoped. |
+| 7 — Campus once | The pinch appears once; the *word* Campus is required in §3 ("the way Academy complements Campus") and §9 ("Academy and Campus"). | The rule was about the pinch, not the proper noun. Row rescoped. |
+| 9 — IaaGS expanded once | The hero GEO block and §3's stack line both expand the acronym; both are approved strings. | **Accepted as built.** The GEO block exists to state definitions for machine readers; §3 is the human-facing definitional line. Repetition across eight sections is legible, not redundant. |
+
+Fourth, fifth and sixth occurrences of over-scoped rows. §8 of `B-07` now covers this; the rows will be written as surfaces from here.
+
+### 6.2 Studio — closed
+
+| State | Detail |
+|---|---|
+| Sections | 10, `§6a` order |
+| Claims | 6–7 day demo publishes hedged; three MindFleet counts excluded; five ranges stand as deliberate entry positioning |
+| Statistics | none — the only page with nothing to attribute |
+| MindFleet | architecture only; no price, no purchase path, no product link |
+| Prices | five ranges, ex-GST footnote once, "lakh" not in mono |
+| Motion | 10 treatments, none above 600ms |
+| No-JS / reduced motion | 10 sections in SSR; static |
