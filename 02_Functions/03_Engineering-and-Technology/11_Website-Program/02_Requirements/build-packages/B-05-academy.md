@@ -179,3 +179,31 @@ WO-A = 1–7 (port the platform story). WO-B = 8–11 (the new sections).
 | 13 | Motion | seven distinct treatments; every scroll-linked value reverses; nothing above 600ms |
 | 14 | Reduced motion + no-JS | static and complete; all seven sections in the SSR HTML |
 | 15 | Copy | no string differs from this document |
+
+---
+
+## 6. Decisions — personas and captures (Founder, 2026-12-20)
+
+### 6.1 Section 4 portraits: graded crops, not text-only
+
+`§3a` deferred portraits to the K-1 palette re-render. Four identity images arrived this session (`wireframes/img/personas/persona-1..4.png`, 2:3 full-body studio cutouts). Founder decision: **use them, graded, cropped.**
+
+- **Crop:** 4:5, head and shoulders, exported at 2× (560×700). Cropped at source, not by `object-fit` — a 2:3 full-body in a 4:5 frame puts the face at ~14px when left to `cover`.
+- **Grade:** the site's existing grade, unchanged — `saturate(.46) contrast(1.18) brightness(1.06)` plus plum multiply `.12`. No new treatment is invented for this section.
+- **Why the grade:** the four arrive in cream, forest green and terracotta. Terracotta appears nowhere in the system. The grade pulls them into the same register as every other image on the site.
+- **Alt text states what they are:** "Nex, an AI identity of Quintuple Academy." Never a description of a person, never an implication of staff.
+- **Cards:** four equal, rice ground, hairline, name in display, tagline in body beneath. QUINT still absent from this section.
+
+**Open gate:** the mapping of the four files to NEX · LUMI · ORBI · PRIS. Four images were sent in order (cream outfit · green blazer · cream sweater · orange turtleneck) without names. **Not guessed.** Recorded here when supplied; the section does not ship until the mapping is exact — a wrong name on a face is a misattribution, not a layout error.
+
+### 6.2 Platform captures: real now, swapped later
+
+The platform is being rebuilt; its new screenshots will arrive later. Decision: **the six existing live captures ship now** and are replaced when the new ones arrive.
+
+- lesson screen · my-learning · assessment-performance · programme-catalogue · escalation queue · administration overview
+- **No placeholder boxes, no "coming soon" captions.** A stale real screen is a real screen; a grey box with an apology is the defect removed from About and from the live Academy page this week.
+- The faculty view remains the only absent slot, because no real capture exists for it at all. It is omitted, not reserved.
+
+### 6.3 Standing rule added
+
+**A portrait is not an asset decision, it is a naming decision.** Four images and four names require an explicit mapping from the Founder before build, held in this document. No inference from order, style or gender.
