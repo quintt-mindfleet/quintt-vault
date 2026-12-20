@@ -315,3 +315,36 @@ Commit `dc6e8ca` (code repo). Ring removed; plate built in CSS and inline SVG; n
 **Correction:** remove `max-width` from `.phrase`. Let the column track (≈244px at 1440) be the measure, and set `text-wrap: balance` so two-line phrases break evenly. One rule, five equal blocks, no exceptions in the acceptance table.
 
 **Not verified here:** the three screenshots (`about-name-plate/name-1440.jpg`, `-900.jpg`, `-390.jpg`) live in the code repo, which is unreachable from the vault workspace. Acceptance of the rendered result is therefore conditional on the Founder's eye, not on this record.
+
+---
+
+## 9. The three blockers — decided
+
+Founder, 2026-12-20: `/mindfleet` links stand as they are; the origin line and the section 9 headline are decisions delegated to this account.
+
+### 9.1 `/mindfleet` — stands
+
+Both section 7 links keep pointing at `/mindfleet`. That route currently 301s to `/about#architecture`. The redirect is accepted as a temporary connection: when the MindFleet page ships, the links resolve without a page edit. **Not a defect; recorded so it is not "fixed" by rewiring to `/about#architecture` in markup** — the link must name its real destination.
+
+### 9.2 The origin line — deleted
+
+The line was `corporate-brand-strategy-v0.1` §4.4, canonical but internal, standing in for copy that was never written for publication. Deleted for three reasons:
+
+1. **Provenance.** Internal strategy wording is not public copy. It would have been the only string on the page without a public approval behind it.
+2. **Term collision.** It says "the philosophy and the architecture converged on five irreducible principles." On this page, *architecture* already means the method — `#architecture` is section 5. Two senses of one word, three sections apart.
+3. **It argues about branding on a page about a company.** "Not branding retrofitted to a name" defends the name to a reader who never doubted it.
+
+The section now answers its own headline: the headline asks why the name, the five rows answer. Type roles drop from 3 to **2** (display + meta) — under the ceiling, not at it.
+
+### 9.3 Section 9 headline — live wording kept
+
+`§2a` records the headline as "How we can help you." and annotates it **(live)**. It is not what is live. The live page reads **"Different challenges call for different conversations."**
+
+The annotation is the tell: `§2a` intended to *keep* the live headline and mis-transcribed it. The plan's intent is served by the live wording, which is also the better headline — it sets up the four chips beneath it and the body's four audiences, where "How we can help you." is generic and vendor-voiced. **Keep live.** No copy change ships.
+
+### 9.4 Build delta
+
+1. Delete the origin line from §4. Plate top: h2 spans columns 1–7, right half deliberately empty. Plate `min-height` 448 (from 520); horizon stays at 40% of plate height.
+2. `.phrase { max-width: none; text-wrap: balance; }` — removes the 16ch exception (see §8.8).
+3. Verify §9's headline reads "Different challenges call for different conversations."; change it if the build shipped "How we can help you."
+4. No other change. No `/platform/` rewiring.
