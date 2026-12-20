@@ -131,3 +131,15 @@ Scope: authored copy of this route. Shared chrome exempt.
 | 10 | Motion | nine treatments; all reverse; none above 600ms |
 | 11 | No-JS / reduced motion | nine sections in SSR; static |
 | 12 | One action | §9 carries the page's final CTA |
+
+---
+
+## 6. Shipped — Distribution closed
+
+Nine sections, no video, no captions notes, no percentages. Gated equity sentence correctly omitted for lack of confirmation. 198 tests pass; no horizontal overflow 320–1920.
+
+One partial: shared navigation and footer name Campus, Academy and Studio. **Chrome is exempt** — the row said "on this page", meaning Distribution's own content, where none appear.
+
+§8 as rendered is `C7` + `C8` + `C9` in four sentences with no connective invention beyond the register's own clauses. The limit is carried by the closing sentence, with no separate limits header — the light form the Founder approved.
+
+**Still open:** if the equity sentence is confirmed, it renders in §8 as a single added sentence. Nothing else changes.
