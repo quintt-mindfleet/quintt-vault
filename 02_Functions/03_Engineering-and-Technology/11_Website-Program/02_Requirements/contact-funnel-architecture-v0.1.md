@@ -1,0 +1,170 @@
+# Contact funnel — architecture v0.1
+
+- status: DRAFT for Founder decision · supersedes `contact-and-lead-db-requirements-v1.0.md` v1.1 where the two differ
+- scope: `/contact` and the brochure modal — one store, two consumers (unchanged)
+- authority: plan §11 rule 12 · `C18` `C20` `C21` `C23` · `legal-pages-copy-v1.0.md`
+- replaces: `W-14` "parked" — this is now a build, not a discussion
+
+---
+
+## 0. The shift
+
+The old spec described **what the form captures**. This describes **what the system does with it** — which is the part that makes it enterprise-grade or not.
+
+A lead that lands in an inbox and is read on Thursday is not a funnel. A lead that is stored, deduplicated, consented, routed, owned, SLA-tracked, audit-logged and erasable on request is.
+
+---
+
+## 1. One rule above all others
+
+**Quintuple is the Data Fiduciary for site leads.** Not the Processor.
+
+`/security` says: *institution = Data Fiduciary, Quintuple = Data Processor* — that is true for **customer learner data inside the products**. Site visit data is different: the person filling the form is the data principal, and Quintuple decides why and how that data is used. That makes Quintuple the Fiduciary for this flow, with the obligations that follow.
+
+Both statements are true at once and they must never be conflated on either page.
+
+---
+
+## 2. Data model — nine tables
+
+```
+organisations     id · name_norm · domain · industry · size_band · institution_type
+                  created_at · updated_at
+
+contacts          id · email_norm (unique) · full_name · role · organisation_id
+                  first_seen · last_seen · status(active|erased|suppressed)
+                  consent_version · erasure_requested_at
+
+submissions       id · contact_id · organisation_id
+                  intent_key · intent_raw · source_page · source_param
+                  payload (typed jsonb) · free_text
+                  priority · queue · owner · state · created_at
+                  first_response_at · closed_at · close_reason
+                  idempotency_key (unique)
+
+consent_events    id · contact_id · purpose · granted(bool) · notice_version
+                  surface(form|brochure) · ip_hash · user_agent_hash · created_at
+                  withdrawn_at
+
+state_history     id · submission_id · from_state · to_state · actor · reason · created_at
+
+routing_rules     intent_key · queue · priority · sla_minutes · notify_to
+
+notifications     id · submission_id · channel · template · provider_id · status · sent_at
+
+audit_log         id · actor · action · entity · entity_id · before · after · created_at
+
+suppression       email_norm · reason(erasure|marketing_optout|complaint) · created_at
+```
+
+**Design notes**
+
+- **`contacts` is keyed on normalised email, not on a submission.** The same buyer arriving from Studio and later from Security is one person with two submissions — that is the difference between a funnel and a spreadsheet.
+- **`organisations` is keyed on email domain.** Nineteen people from one institution is one account with nineteen contacts.
+- **`intent_raw` and `intent_key` are separate columns.** Pages have shipped three dialects (`?cta=`, `?intent=campus`, `?intent=campus-briefing`). Store what arrived, normalise to a canonical key, keep the history — never rewrite the URL.
+- **`payload` is typed JSONB**, validated by a shared schema before write. Free text is a field, not a dumping ground.
+- **`consent_events` is append-only.** Consent is an event, not a checkbox state. Withdrawal adds a row; nothing is updated in place.
+- **`audit_log` is append-only too.** Who changed a state, when. This is what makes "records that hold" true rather than aspirational.
+- **No file uploads in v1.** `security-review` takes a link or a file reference. This removes malware scanning, size limits and a whole class of DPDP exposure from the launch path.
+
+---
+
+## 3. Pipeline states
+
+```
+new → acknowledged → routed → in_conversation → qualified → proposal
+                                                          → won
+                                                          → lost
+      any state → spam | duplicate | erased
+```
+
+Every transition writes `state_history` and, where a human did it, `audit_log`. `lost` requires a reason from a closed list — "no reason" is not an option, because a funnel that can't say why it lost can't be improved.
+
+---
+
+## 4. Routing and priority
+
+| Intent | Queue | Priority | First response target |
+|---|---|---|---|
+| `security-review` | Founder | P1 | see OPEN-3 |
+| `campus-briefing` | Founder | P1 | see OPEN-3 |
+| `distribution-operation` | Founder | P1 | see OPEN-3 |
+| `studio-requirement` | Founder | P2 | see OPEN-3 |
+| `studio-agency` | Founder | P3 | see OPEN-3 |
+| `cohort` / `fqp` | Programme | P2 | see OPEN-3 |
+| `enrol` | Programme | P3 | see OPEN-3 |
+| `evidence` | Founder | P2 | see OPEN-3 |
+| `talk` | Founder | P3 | see OPEN-3 |
+
+P1 means a notification that is hard to miss, not an email in a pile. Priority is set by `routing_rules`, not in code — a rule change must not need a deploy.
+
+**The SLA is only published once it is measured.** The page promises nothing today. When `sla_minutes` is set and the timer has run for a month, the page can say what is actually true — and only then.
+
+---
+
+## 5. Compliance — DPDP, as it applies to this flow
+
+1. **Notice before collection.** A short purpose notice on the form itself, linked to the Privacy Notice. Not a link alone.
+2. **Consent is specific and per-purpose.** "Contact me about this enquiry" and "send me occasional updates" are **two separate, unticked** controls. Marketing consent is never bundled into a submission.
+3. **Consent record** — notice version, timestamp, surface, hashed IP. Append-only. If we can't produce it, we didn't have it.
+4. **Withdrawal is as easy as giving.** One link in every non-transactional email; withdrawal writes a `consent_events` row and a `suppression` row in the same transaction.
+5. **Erasure** — a verified request sets `contacts.status = erased`, scrubs PII from `contacts` and `submissions.payload`, and keeps the `audit_log` row. Deleting the audit row would defeat its purpose; the audit row holds no PII.
+6. **Grievance officer** must be named and reachable on the legal pages. This is a statutory requirement, not a nicety — and it's currently a gap.
+7. **Retention** — submissions and contact records auto-purged after OPEN-4; audit rows retained; suppression rows retained indefinitely (they are the record of a refusal).
+8. **No third-party analytics on the form.** No pixels, no session recording, no ad network. The page's own claims make that mandatory.
+9. **Existing consent bar stands.** No second cookie banner appears because the form exists — one bar, sitewide.
+
+---
+
+## 6. Anti-abuse, without contradicting /security
+
+Recommended: **self-hosted proof-of-work** challenge plus a honeypot field and per-IP rate limiting at the edge.
+
+**Not recommended: reCAPTCHA or hCaptcha.** Both send visitor data to a third party for scoring. On a site that says *"never trained on your data"* and *"data separation"*, silently shipping Google a behavioural signal is a contradiction a procurement reviewer will find. If a managed challenge is chosen later, it goes in the Privacy Notice as a named processor and on `/security`'s CURRENT TODAY list.
+
+SES handles transactional mail. Rate limit: 5 submissions per IP per hour, 3 per email per day, both configurable.
+
+---
+
+## 7. Internal visibility
+
+**No custom admin UI in P0.** Two options, in order of preference:
+
+1. **CRM as the workspace** (OPEN-2). The DB stays the system of record; the CRM is a synced view. Sales-shaped work happens where it belongs.
+2. **A read-only internal route** behind SSO with a queue view and state transitions — only if no CRM is chosen.
+
+Either way: no public admin path, no shared password, no PII in application logs.
+
+---
+
+## 8. Phasing
+
+**P0 — launch blocking**
+store · validation · normalisation · dedupe · consent capture · acknowledgement email · routing rules · queue visibility · retention job · audit log · erasure path · anti-abuse.
+
+**P1 — the funnel proper**
+CRM sync · SLA timers and breach alerting · priority escalation · state transitions with reasons · intent-alias normalisation across all shipped pages.
+
+**P2 — measurement**
+Internal dashboard: submissions by intent and week, time to first response p50/p90, conversion by intent, loss reasons. Internal only.
+
+---
+
+## 9. What this changes on other pages
+
+- `/contact` row 9 becomes passable and the page becomes deployable.
+- `/security` CURRENT TODAY can gain the funnel's real controls once built — but **not** as a claim until each is live and tested.
+- The Privacy Notice needs the purpose list and the grievance officer named.
+- Home's legacy `intent=` values stay as links; normalisation happens at the store, not the URL.
+
+---
+
+## 10. OPEN — Founder decisions required
+
+| # | Question | Why it blocks |
+|---|---|---|
+| OPEN-1 | Where does the store live: Supabase (Mumbai) or AWS-native (RDS/Postgres in ap-south-1)? | Determines `C20` wording and the whole build |
+| OPEN-2 | Is there a CRM from day one, or does the DB stand alone behind an internal queue view? | Determines P0 scope |
+| OPEN-3 | What first-response target can actually be held, and who owns the queue? | The only number the page may ever publish |
+| OPEN-4 | Retention window for submissions and contact records | Statutory + page copy |
+| OPEN-5 | Who is the named grievance officer? | Statutory, published, currently missing |
