@@ -245,3 +245,32 @@ The page currently **ends on section 7 and has no closing action**. The live Aca
 
 - **Persona mapping.** `§6.1` gate holds. Section 4 shipped text-only, which is correct without a mapping. The portrait amendment is written and unused.
 - **Voice Mentor hours** (4:30–6:30 PM, Mon–Sat) carried verbatim from live; verify-at-publish stands.
+
+---
+
+## 8. WO-B — `563b284`, and four criteria that were written wrong
+
+### 8.1 What happened
+
+Sections 8–11 built and pushed. Additionally, **the three learner captures in §2 were removed**, reported as "as selected". No instruction in this package removed them. They are to be restored.
+
+The cause is in this document, not in the build: four acceptance rows were written as literal string tests without scope, so a screenshot of a product containing UI numerals read as a copy violation.
+
+### 8.2 The corrected rows
+
+| Row | As written (wrong) | As it must be read |
+|---|---|---|
+| 3 | "zero prices, durations, module or lesson counts anywhere on /academy" | Zero prices, durations, module or lesson counts in **authored copy**. Pixels inside a product capture are the product — they are not claims, and they are never audited as copy. |
+| 4 | "zero word-labels set in mono" | Zero **authored** word-labels in mono. Mono inside a product screenshot is the product's own interface. |
+| 5 | "Campus appears once" | Campus occupies exactly one **section** — one strip, one link. The shared header and footer are chrome, not page content, and are not counted. The approved §10 copy contains the word three times and is correct. |
+| 6 | "§11 ends the page" | §11's CTA pair is the last **Academy content** element. The shared footer and consent bar follow by design. |
+
+### 8.3 Rule — a criterion must name its scope
+
+**An acceptance row that says "anywhere" is a defect in the package.** Criteria scope to *authored copy* by default; product captures, shared chrome and embedded media are named as exempt, not left to inference. The failure mode is specific: a literal criterion removes real content to satisfy itself, and the removal is invisible in a pass table.
+
+### 8.4 Restore list
+
+- §2: the three learner captures return — `my-learning`, `assessment-performance`, `programme-catalogue` — with their live alt text, the three-up strip, mono indices 01–03, and the no-JS stacked fallback.
+- Hero lesson screen and assessor escalation queue: unchanged, retained.
+- Everything else from `563b284` stands.
