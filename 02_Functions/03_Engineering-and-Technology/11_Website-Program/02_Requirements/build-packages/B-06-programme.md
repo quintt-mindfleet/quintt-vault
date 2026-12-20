@@ -223,3 +223,39 @@ Scope note: criteria apply to **authored copy**. Product captures, shared chrome
 | "12 units" (FDE) | carried on §4a's ruling; not corroborated in the archive view |
 | `?intent=fqp` | contact form must accept the intent parameter |
 | GST rate | footnote says "exclude GST"; the rate itself is not stated on the page |
+
+---
+
+## 7. Shipped — `6b30c2b` · Home rail `f85e339`
+
+Ten sections, sixteen rows, prices rendering at final value, `15,000` absent from SSR and rendered page, `Fortune 118` absent, both promises verbatim. Type roles 3/3 · 3/3 · 2/3 · 3/3 · 2/3 · 3/3 · 3/3 · 3/3 · 2/3 · 3/3 — the ceiling behaving as a maximum, not a quota.
+
+Home's evidence rail now reads **8 modules · 25 lessons · ≈60 hours · ₹10,000**, correcting a contradiction that had stood since 2026-12-14.
+
+### 7.1 Two conflicts, both in this document
+
+**Row 7 versus §3's attribution.** §3 required "Indeed, June 2026" and also "no company names". Indeed is a company name. The rule meant **no employer claim row** — the Palantir/OpenAI/Anthropic/Google/Databricks list — not the removal of source attribution, which is mandatory for any statistic.
+
+> Row 7, corrected: **No employer or endorsement row in §3. Source attributions (Indeed, LinkedIn) are required and are not employer claims.**
+
+**Two plum treatments.** §1 specifies a plum band and §7 called the FQP panel "the only dark moment". Both cannot be true. Neither instruction was wrong on its own; the label was.
+
+> Corrected: the **hero** is a full-bleed plum band. The **FQP panel** is a plum **inset** — contained inside a rice section, margins visible, not edge to edge. Two uses of the colour, two different objects. "Only dark moment" is struck from this document.
+
+### 7.2 Added string, traced
+
+*"One fictional project is carried through all five stages."* — requested as a meta line beneath the stage rows. Source: `academy-four-programme-credit-weight-proposals-v1.1.md` ("the one continuous fictional project"), and §4a's "one project through all five". It is a description of the programme's design, not a claim about an outcome.
+
+### 7.3 Programme — closed
+
+| State | Detail |
+|---|---|
+| Sections | 10, `§4a` order |
+| Prices | ₹10,000 · ₹17,500 · ₹25,000 · save ₹7,500 — arithmetic true on the page |
+| Stats | 4, all attributed; Forrester excluded at source |
+| Promises | verbatim from the programme definition files |
+| Employer row | excluded until registered |
+| Motion | 10 reversible treatments, longest 580ms |
+| No-JS / reduced motion | 10 sections in SSR; static |
+
+**Carried:** the four third-party statistics are register-approved and not independently re-verified by this account. If challenged, `C36`–`C38` and `C45` are the record. `C39` remains wrong at source and must be corrected before it is reused anywhere.
