@@ -224,3 +224,77 @@ The live page's final band — `BUILD WITH CLARITY` / *Let's make useful technol
 - **Section 9 headline** — §2a says "How we can help you."; live says "Different challenges call for different conversations."
 - **Section 3 scene asset** — the live `about-purpose.png` with its honest caption is retained. Replace only if the Founder calls it.
 - **Team facts** — W-1 refresh outstanding; the bios above stand as the current record.
+
+---
+
+## 8. Section 4 — visual treatment (decided)
+
+### 8.1 What went wrong in the first build
+
+The first nine-section build rendered section 4 as an unlabelled ring: five dots of equal size on a circle, one of them matcha, no numerals, no labels, no relationship to the five rows beneath it.
+
+Three defects, recorded so they are not reintroduced:
+
+1. **Wrong metaphor.** Five evenly spaced points on a circle read as a cycle or a dependency. The five meanings are a set. The numbering 01–05 is editorial, not causal.
+2. **No information.** The most prominent object in the section carried zero content — 200px of geometry, no labels, no numerals.
+3. **Arbitrary colour.** The single matcha dot pointed at nothing. Colour that marks nothing is decoration.
+
+### 8.2 The decision
+
+Three directions were rendered as art reference (`wireframes/img/`):
+
+| Ref | Direction | Founder |
+|---|---|---|
+| `name-a-schematic.png` | Labelled ring, drafting grid | selected option 1, not adopted |
+| `name-c-plate.png` | Blueprint plate, horizon + five ticks | **adopted** |
+| `name-b-specimen.png` | Five specimen panels | selected option 2, not adopted |
+
+**Adopted: the plate's structure, with the ring's drafting detail.**
+
+The panel direction was set aside because five empty boxes are the skeleton of an idea rather than the idea. The ring was set aside because it asserts a cycle; its construction grid was kept because that grid is what separates a drafting sheet from a stock circle.
+
+### 8.3 Two corrections the reference images could not carry
+
+1. **The matcha node becomes state.** In the reference, node 01 is filled for no reason. All five nodes start open. As each row enters view, its node fills matcha and its tick thickens by 0.5px; scrolling up empties it. Colour then means *this one, now*.
+2. **The construction grid is adopted from the ring reference.** A 2%-plum grid, visible only inside the plate, behind the horizon.
+
+### 8.4 Not assets
+
+The two selected images are **direction, not artwork for the page.** Section 4 is built in CSS and inline SVG:
+
+- a raster plate goes soft on any 2× display;
+- it cannot carry the state change in 8.3;
+- it cannot expose the five phrases to assistive technology;
+- the numerals must be text, not pixels.
+
+No image file from `wireframes/img/` ships to the site.
+
+### 8.5 Build spec
+
+**1440.** Plate inset 64px, 1px plum border at 30% opacity, ground `#FBF2E6`. Horizon at 40% of the plate's height, 1px solid plum, full plate width minus inset. Five equal columns. Per column: tick rising 14px above the horizon; node 9px centred on the tick top; numeral `01`–`05` in mono 11px, +0.12em, 55% plum, 18px above the node; phrase in Instrument Serif 26px/1.14, `max-width: 12ch`, 16px below the numeral. The longest phrase — *Quality from considered decisions* — must break as *Quality from / considered decisions*; if it orphans "decisions" the column is too narrow.
+
+**Values strip.** Hairline under the plate, inside the inset, aligned to the same five columns, Inter 12px, `#4E3B3A`, names in title case. It reads as a legend for the five above it, not a footnote.
+
+**Type ceiling.** display (h2) + one text role (origin line) + meta (numerals, values) = **3 / 3**. Phrases sit inside a component and are listed separately.
+
+**≤900.** The plate unrolls: five rows stacked, ticks become 16px left-edge leaders into each phrase, numerals inline at the left, horizon retained as the row-divider rule. Nothing shrinks below 22px.
+
+**≤600.** Plate inset drops to 32px; border retained.
+
+### 8.6 Motion
+
+Horizon draws left→right over 480ms on entry; ticks land 60ms apart; each phrase rises 8px behind its tick and the node fills as it settles. Entirely reversing on scroll-up. Reduced motion: plate static and complete, nodes filled per 8.3's resting state (all open). No transition above 600ms.
+
+### 8.7 Acceptance
+
+| # | Row | Pass condition |
+|---|---|---|
+| 1 | No raster | zero image files from `wireframes/img/` in the built bundle |
+| 2 | No ring | zero circular paths in the section |
+| 3 | Numerals | five, mono, above their ticks, as text nodes |
+| 4 | Node state | nodes empty at rest; fill follows row entry; empties on scroll-up |
+| 5 | Longest phrase | breaks 2 lines, no orphan |
+| 6 | Values alignment | five values on five column centres, legend under the plate |
+| 7 | Type roles | 3 / 3, component type listed separately |
+| 8 | Reduced motion | static, complete, no state change |
+| 9 | Copy | unchanged from §4 — no glosses, no new strings |
