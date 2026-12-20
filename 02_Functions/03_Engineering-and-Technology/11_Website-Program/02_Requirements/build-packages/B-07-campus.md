@@ -139,3 +139,27 @@
 | 9 | Type roles | per section, N / 3 max |
 | 10 | Motion | five distinct treatments; all reverse; none above 600ms |
 | 11 | No-JS | five sections in SSR; matrix readable as a real table, not a JS widget |
+
+---
+
+## 5. WO-A shipped — `3f7af86`, held undeployed
+
+Five sections, eleven rows, all pass. Zero occurrences of "persona" in the rendered page and in SSR. One matrix in the DOM with nine rows, the caption and both honesty lines. §2 carries no image and no frame. Longest motion 580ms.
+
+Two implementation notes accepted:
+- The five cards sit in two columns with the orchestrator full-width on a fourth row — five cards plus a spanning card cannot occupy six cells. The alternative is a 3+2, which strands a column.
+- The hero's second CTA points at the scope matrix and its availability caveat **until WO-B creates `#what-we-can-show`**. Interim, and corrected by WO-B.
+
+**Known risk carried into WO-B:** unmounted legacy components still contain authored "persona" strings. They are listed in the code-repo audit. The rendered page is clean; the risk is reintroduction during WO-B's rebuild of §6, which touches the action-map components that used that terminology.
+
+---
+
+## 6. WO-B — sections 6–11
+
+The action map is the centrepiece and the risk. Three constraints govern it:
+
+1. **Never JS-only.** The SSR response contains all five function groups in full. JavaScript converts them into a filter; it does not create content.
+2. **ARIA only after init.** `role="tablist"` in server HTML with no JS is a false promise to a screen reader. The markup ships as headings and sections; JS applies roles, states and keyboard handling on init.
+3. **One rendering.** Live duplicates the entire map — an accordion and a button list of the same data. One instance ships.
+
+Level names are words: they take `meta`, sentence case. Numerals 01–05 take mono.
