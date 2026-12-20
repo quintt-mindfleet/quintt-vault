@@ -163,3 +163,52 @@ The action map is the centrepiece and the risk. Three constraints govern it:
 3. **One rendering.** Live duplicates the entire map — an accordion and a button list of the same data. One instance ships.
 
 Level names are words: they take `meta`, sentence case. Numerals 01–05 take mono.
+
+---
+
+## 7. WO-B shipped — Campus closed
+
+Six sections appended; one action map in the DOM; all twenty actions present without JavaScript; tab roles applied only after init; `#what-we-can-show` resolving to §10. Type roles across eleven sections: 3 · 3 · 2 · 3 · 3 · 3 · 3 · 3 · 2 · 3 · 3.
+
+### 7.1 Two exceptions, both row wording
+
+**"Persona" anywhere in the build.** The row said the term must appear nowhere in the built output. It cannot: Academy's own metadata classifies the four identities, Home carries an `antiPersona` component identifier, and legal pages contain "personal". **The scope is the Campus DOM.** Campus SSR and hydrated DOM are clean, including inactive panels. Third occurrence of this error in this build; see §8.
+
+**Chrome after the final CTA.** Row 1 said the page ends on §11's CTA. It ends on §11's *content*; the shared footer and consent bar follow. Already corrected once in B-05 §8.2 and re-broken here by a differently-worded row — which is the lesson.
+
+### 7.2 The copy contradiction — resolved
+
+Two approved strings disagreed:
+
+- §5 — *"Academy is a separate product; the connection is roadmap only."*
+- §8 (live) — *"They are different scopes of the same system."*
+
+Both were supplied; neither can stand beside the other. **§8 is the section that owns this relationship**, so the boundary moves there and §5's sentence stays:
+
+> §8 closing, edited: **"They are two scopes of the same system, built as separate products. Which one is relevant depends on what your institution is trying to do."**
+
+Minimum change to live copy: one sentence, adding the separation the product structure requires, keeping the live phrasing that works. "Roadmap only" stays internal — Academy §10's strip already carries the public version ("the same governance forward", "in pilot").
+
+### 7.3 Campus — closed
+
+| State | Detail |
+|---|---|
+| Sections | 11, `§5a` order |
+| Terminology | zero "persona" in Campus DOM; functions throughout |
+| Statistics | TALIS only (`C40`); NACUBO and vendor figures excluded |
+| Action map | one instance; 20 actions; static fallback complete; ARIA after init |
+| Prices | none; institutional pricing on request |
+| Scene | none — 6 PM administrator still owed to art direction |
+| Motion | 11 treatments, max 580ms |
+
+---
+
+## 8. Rule — the third "anywhere"
+
+The same error has now cost real work twice and wasted a check once:
+
+1. **B-04g** — zero-hit grep scoped to the whole bundle (impossible; `grid-template`, `placeholder` attributes).
+2. **B-05 §8.3** — "zero durations/counts anywhere" deleted three real captures.
+3. **B-07 §6** — "zero persona anywhere in the DOM" produced a build-wide search that cannot pass.
+
+**An acceptance row never says "anywhere", "site-wide" or "the build". It names a surface:** the rendered page, the SSR response of one route, the DOM of one component. Where a term is banned as *copy*, say so — a metadata field and a component identifier are not copy.
