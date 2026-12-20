@@ -1,5 +1,8 @@
 # B-04 — About page
 
+> **SUPERSEDED (section spine only) — see `B-04p-about-nine-section.md`.**
+> The A1–A6 spine in §2 below was authored here; it appears in no other vault document. The approved spine is `website-content-narrative-plan-v1.0.md` **§2a** — nine sections, Founder 2026-12-14. Five of those nine were never built from this package, and A4 was built on Home's six layer glosses instead of About's five principles. `B-04p` carries the nine-section rebuild. The copy approvals in §3.1–§3.3 and the measurements in §4–§5 remain valid and are carried forward.
+
 **Status:** plan agreed by the Founder 2026-12-17. Build after B-03 close. **Gated items marked ⛔ must be supplied before the page can ship.**
 
 ---
