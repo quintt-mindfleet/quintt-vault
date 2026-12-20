@@ -1,0 +1,226 @@
+# B-04p · About — the nine-section rebuild
+
+**Status:** issued, supersedes the section spine in `B-04-about.md`
+**Page:** `/about`
+**Source of record:** `website-content-narrative-plan-v1.0.md` **§2a** (About copy — APPROVED, Founder 2026-12-14; doc changelog to v2.9, nothing after 2026-12-14 amends About)
+
+---
+
+## 0. Why this package exists
+
+`B-04-about.md` issued a six-section spine — A1 Vision · A2 Mission · A3 Values · A4 Architecture · A5 Founders · A6 Close.
+
+**That spine appears in no vault document.** It was authored in the build package itself. The approved spine in §2a is nine sections, and five of them were never built:
+
+| §2a | Section | Built under B-04 |
+|---|---|---|
+| 1 | Hero | **absent** |
+| 2 | The vision | A1 + A2 (split across two bands) |
+| 3 | Why we exist | **absent** |
+| 4 | The name | reduced to values strip only (A3) — set-of-five and five meanings absent |
+| 5 | The method | A4 — **built on the six QUINT layer glosses instead of the five principles** |
+| 6 | What we build | **absent** |
+| 7 | What comes next | **absent** |
+| 8 | The people | A5 |
+| 9 | Limit + action | A6 |
+
+The three unsourced method paragraphs retracted on 2026-12-19 were written into the gap left by section 5's approved copy — the five principles and the guard line, which were in §2a throughout.
+
+**Rule added:** a build package may not define its own section spine. The spine is quoted from the plan, section by section, before any copy is written.
+
+---
+
+## 1. Sources, by section
+
+| Section | Copy source | Status |
+|---|---|---|
+| 1 Hero | live `/about` (headline, dek) + §2a anchors | approved |
+| 2 Vision | `C30` + supporting line (§2a) + `C29` + status label | approved |
+| 3 Why we exist | live `/about`, section "WHY WE EXIST" | live, verbatim |
+| 4 The name | §2a five meanings + `C31`; origin line from `corporate-brand-strategy-v0.1` §4.4 | **origin line gated — sign-off** |
+| 5 The method | §2a: headline, IaaGS phrase, five principles, stack, guard line | approved |
+| 6 What we build | live `/about`, section "WHAT WE BUILD" | live, verbatim |
+| 7 What comes next | live `/about`, section "WHAT COMES NEXT" | live, verbatim |
+| 8 The people | live `/about` + `C47` + `B-04-about.md` §3.2 third-person bio | approved |
+| 9 Limit + action | §2a limit line + live body + `?cta=about_working_talk` | approved |
+
+Live copy was re-fetched from `https://www.quintt.co.in/about` during this session. It is quoted here rather than paraphrased; it is the source of truth for sections 3, 6, 7, 8 and the body of 9.
+
+---
+
+## 2. What the current build must lose
+
+1. **A4's six layer glosses** (01 Identity · 02 Policy · 03 Retrieval · 04 Evaluation · 05 Record · 06 Orchestrator). They are approved, and they belong to Home's method band. About's method is the **five principles**. Do not carry them across.
+2. **The headline "Governance built outside the model."** on A4. That is Home's h2. §2a's method headline is **"Governance is a system property."**
+3. **The "BUILD WITH CLARITY / Let's make useful technology more responsible."** band and its two CTAs. The spine ends on **one action** (section 9). Two closing action bands is a defect.
+4. **A3 Values as its own band.** The values strip lives inside section 4, under the name's headline, per §2a.
+5. **Both `/platform/*` links.** Retarget to `/mindfleet`.
+
+---
+
+## 3. The nine sections
+
+| # | Section | Anchor | Display | Text role | Meta | Motion | Image |
+|---|---|---|---|---|---|---|---|
+| 1 | Hero | — | H1 d1 | dek (lead) | kicker, two CTAs | type rises on enter, reverses on scroll-up | none — type-led |
+| 2 | The vision | — | pull-quote, d2 oversized | supporting + mission (one role) | status label | pin; quote drifts against the image | approved band, 1699×926 |
+| 3 | Why we exist | `#why` | H2 d2 | two paragraphs + closing line (one role) | kicker, caption | scrub reveal, reverses | live scene asset |
+| 4 | The name | — | H2 d2 | five meanings | kicker, values strip | stroke draw on the diagram, reverses | set-of-five line-art |
+| 5 | The method | `#architecture` | H2 d2 | IaaGS + five principles + stack | guard line | stagger, rule draws | stack plate |
+| 6 | What we build | `#portfolio` | H2 d2 | lead + maturity line | four card labels | card stagger, reversible | none |
+| 7 | What comes next | — | H2 d2 | two paragraphs | TODAY / BY FY27 | timeline draws left→right, reverses | none |
+| 8 | The people | `#people` | H2 d2 | two paragraphs + quote + bios | kickers, roles, attribution | text rises, portraits still | three portraits |
+| 9 | Limit + action | — | H2 d2 | body + limit line | four chips | settle | none |
+
+Type ceiling per `DESIGN.md` §1.3: **3 / 3** in every section. Diagram and card type is component type and is listed separately, never counted.
+
+---
+
+## 4. Copy — verbatim, with provenance
+
+### 1 · Hero
+
+- Kicker (meta): `ABOUT QUINTUPLE`
+- H1 (display): **Building technology with purpose, structure and responsibility.** — live, kept (§2a)
+- Dek (text): **Quintuple is a technology company working at the intersection of governed AI, practical systems and human responsibility. We bring together a method for thinking and building, products designed for specific contexts, and a team focused on turning ideas into useful work.** — live, kept. The live page splits this across two paragraphs; render as one lead.
+- CTA 1: **Explore what we build** → `#portfolio`
+- CTA 2: **Meet the people** → `#people`
+
+### 2 · The vision
+
+- Kicker (meta): `OUR VISION`
+- Pull-quote (display, `C30`, verbatim): **"To redefine how humans and intelligent systems collaborate, creating a world where autonomy serves purpose and innovation remains accountable."**
+- Supporting line (text, §2a): **"Trust should be earned through what a system can demonstrate, with its limitations and conditions made clear — not assumed because of what it promises."**
+- Mission line (text, `C29`, verbatim): **"Our mission: To build governed AI infrastructure that institutions can adopt without being asked to trust a vendor."**
+- Status label (meta, sentence case): `Company vision — aspirational, not a claim that it already exists.`
+
+Supporting line and mission share one text role; the mission line is separated by 32px and no rule.
+
+### 3 · Why we exist
+
+- Kicker (meta): `WHY WE EXIST`
+- H2 (display): **Technology should do more than add capability.**
+- Text: **Organisations are being given more powerful tools, more information and more ways to automate. But useful technology must do more than produce an impressive result. It must fit the work people do, respect the context in which decisions are made and make responsibility clear.**
+- Text: **Quintuple exists to bring those considerations together—to build technology that is purposeful in its design and practical in its application.**
+- Caption (meta, on the image): **Illustrative scene, not a Quintuple team, office or customer.**
+- Closing line (text role, after a hairline): **The question is not only what technology can do. It is what it should help people do, and how responsibly.**
+
+### 4 · The name
+
+- Kicker (meta): `THE NAME`
+- H2 (display): **Why we named it Quintuple.**
+- Origin line (text, **gated**): **"The name, the philosophy and the architecture converged on five irreducible principles — first-principles design, not branding retrofitted to a name."** — `corporate-brand-strategy-v0.1` §4.4. Canonical internal wording, first public use. **Founder sign-off required before publish.** If not signed, delete this line and keep the section on headline + five meanings + values strip.
+- Five meanings (text role, ruled rows, numerals in mono 01–05):
+  1. **Human purpose**
+  2. **Autonomy with boundaries**
+  3. **Accountability by evidence**
+  4. **Learning and continuity**
+  5. **Quality from considered decisions**
+
+  Stated as foundation, not claim. **No glosses, no expansion** — the plan gives the five phrases only; a sentence under each would be invention.
+- Values strip (meta, `C31`, names only, title case, no definitions): Governance-First · Architect Mindset · Practitioner-Led · Compounding Intelligence · Built in India
+
+### 5 · The method — `#architecture`
+
+- Kicker (meta): `THE METHOD`
+- H2 (display): **Governance is a system property.**
+- Text: **Intelligence as a Governed System — IaaGS — is the approach that brings purpose, context, authority and accountability into how technology is conceived and delivered.**
+- Five principles (text role, five ruled rows, numerals mono):
+  1. **Purpose** — what are we trying to achieve?
+  2. **Context** — what do we need to understand?
+  3. **Authority** — who can decide and act?
+  4. **Accountability** — how can decisions be understood and reviewed?
+  5. **Learning** — what should improve next?
+- Stack line (text role, three parts): **IaaGS — the system · QUINT — the technology layer that exists today · MindFleet — the system it becomes, by FY27.**
+- Guard line (meta): **"A public explanation of the method's principles — not an exposure of its internal operating model."**
+
+### 6 · What we build — `#portfolio`
+
+- Kicker (meta): `WHAT WE BUILD`
+- H2 (display): **One company. Different contexts. A shared discipline.**
+- Lead (text): **Quintuple's work spans learning, institutional systems, distribution operations and technology delivery. Each offering addresses a different need, while drawing on the company's governed approach.**
+- Four cards (component type, not counted):
+  - `01 / Learning` · **Quintuple Academy** · A learning experience that brings AI Governance and Forward Deployed Engineering together in a structured programme. → `/academy`
+  - `02 / Institutional software` · **Quintuple Campus** · An institutional software product bringing together the people, responsibilities and workflows involved in education. → `/campus`
+  - `03 / Distribution operations` · **Quintuple Distribution** · A product focused on the connected operational needs of distribution businesses. → `/distribution`
+  - `04 / Technology delivery` · **Quintuple Studio** · Technology support, development and implementation for founders, agencies and organisations looking to build, rescue or extend their systems. → `/studio`
+- Maturity line (text): **Each offering has its own purpose, scope and stage of maturity. We aim to be clear about those differences wherever we present them.**
+
+### 7 · What comes next
+
+- Kicker (meta): `WHAT COMES NEXT`
+- H2 (display): **A method today. A product ambition for tomorrow.**
+- Text: **MindFleet is the governed method informing Quintuple's work today. Its architecture provides a conceptual structure for connecting that method to systems and applications.**
+- Text: **Quintuple intends to make MindFleet commercially ready as a product by FY27. It is a future direction—not a product available for purchase today.**
+- Timeline (meta labels): **TODAY** — Governed method informing Quintuple's work · **BY FY27** — Intended commercial product readiness
+- Links: **Explore the method** → `/mindfleet` · **Explore the architecture** → `/mindfleet` (both dead `/platform/*` targets retargeted)
+
+`FY27` only. "Q2 2027" is never published.
+
+### 8 · The people — `#people`
+
+- Kicker (meta): `THE PEOPLE BEHIND QUINTUPLE`
+- H2 (display): **A company is built by the people who carry the work forward.**
+- Text: **Quintuple is founder-led and built through the contribution of people across business, engineering, operations and delivery.**
+- Text: **The method gives the work a common direction. The people behind it bring judgement, experience and responsibility to the decisions that move it forward.**
+- Quote (text role, after 48px and a hairline): **"How do we ensure that intelligence serves the purpose of the people using it?"**
+  Attribution (meta): **Anand Ganesan, Founder & Chief Architect**
+  This is the **only** first person on the page. The perspective file stays internal beyond it.
+- Founder card: `FOUNDER / ARCHITECTURE` · **Anand Ganesan** · **Founder & Chief Architect** · third-person bio approved in `B-04-about.md` §3.2, verbatim:
+  > Fifteen years structuring enterprise execution across BPO, banking and distribution — 100+ automation bots deployed across 20+ countries, and a Six Sigma Black Belt. That experience produced one conviction: execution fails less from a lack of effort than from a lack of structure. Quintuple is that structure. Its thesis is I = MC² — Intelligence = Models × Context² — and from it the company builds Intelligence as a Governed System: intelligence designed to operate within clear boundaries.
+  Counts are `C47`: personal credentials, never aggregated, never rounded, never restated as a business metric.
+- Business card: `BUSINESS / OPERATIONS` · **A. Vimal Christopher** · **Chief Business Officer (CBO)** · live bio verbatim:
+  > Vimal leads business growth, sales, and operational execution at Quintuple. He brings broad experience in strategic planning, enterprise operations, organizational leadership, and performance management. His background spans financial services, business transformation, technology-enabled solutions, and process excellence. At Quintuple, he focuses on translating the company's governed technology into durable customer, commercial, and operating outcomes.
+- Engineering group: `ENGINEERING TRANSFER` · **The method travels beyond the founder.** · **The engineering group carries the governed method from design through delivery.**
+  - **Manoprathaban S** — Engineering Architect — Leads Quintuple's core engineering function and led the team building Quintuple Distribution, applying the governed method to the work of engineering and delivery.
+  - **Hemalatha T** — Engineer — Contributed to the engineering of Quintuple Distribution as part of the team applying the governed method to its build.
+  - **Hariharan Rajesh** — Engineer — Contributed to the engineering of Quintuple Distribution, working with the team through its build and delivery.
+- Portraits: existing files in `public/images/team`. Alt text carries name **and** role, per `B-04o`.
+
+### 9 · Limit + action
+
+- Kicker (meta): `WORK WITH US`
+- H2 (display): **How we can help you.** — §2a wording. **Open:** the live page reads "Different challenges call for different conversations." One-word swap if the Founder prefers live.
+- Text: **You may be exploring a learning programme, considering an institutional system, looking at distribution operations or seeking technology support.**
+- Text: **Start with the work you need to do. We'll help identify the relevant Quintuple offering and the right next conversation.**
+- Limit line (text), separated by 32px: **This page describes who we are and where we're going — the vision is a direction, not a claim that the future, or the technology behind it, already exists. What we cannot show you yet, we say so.**
+- Chips (meta, not links): Learning · Institutional systems · Distribution · Technology
+- **One** action: **Talk to Quintuple** → `/contact?cta=about_working_talk`
+
+---
+
+## 5. Removal of the trailing band
+
+The live page's final band — `BUILD WITH CLARITY` / *Let's make useful technology more responsible.* with CTAs to `/academy` and `?cta=about_closing_contact` — is **not in the nine-section spine** and is removed. The page ends on section 9's single action. Two action bands on one page is a defect, not a flourish.
+
+---
+
+## 6. Acceptance — enumerated
+
+| # | Row | Pass condition |
+|---|---|---|
+| 1 | Section count | 9, in §2a order: hero → vision → why → name → method → build → next → people → limit+action |
+| 2 | Anchors | `#why`, `#portfolio`, `#people`, `#architecture` all resolve; hero CTAs land on `#portfolio` and `#people` |
+| 3 | Six glosses absent | 0 occurrences of `Identity` / `Policy` / `Retrieval` / `Evaluation` / `Record` / `Orchestrator` as About section content |
+| 4 | Method headline | reads "Governance is a system property."; "Governance built outside the model." absent from `/about` |
+| 5 | Five principles | all five present with their exact questions |
+| 6 | Guard line | present, verbatim |
+| 7 | Stack line | IaaGS · QUINT · MindFleet, FY27; the string "Q2 2027" absent |
+| 8 | Values | five names, title case, no definitions, no uppercase tracking |
+| 9 | Five meanings | five phrases, no glosses |
+| 10 | Dead links | 0 occurrences of `/platform/` in the built page; both section-7 links land on `/mindfleet` |
+| 11 | Trailing band | "Let's make useful technology more responsible." absent |
+| 12 | One action | exactly one CTA in section 9, `?cta=about_working_talk` |
+| 13 | First person | the Anand quote is the only first-person sentence on the page |
+| 14 | Type ceiling | every section reports N used / 3 max, components listed separately |
+| 15 | Motion | nine sections, nine distinct treatments; every scroll-linked value reverses on scroll-up; no transition exceeds 600ms |
+| 16 | No-JS + reduced motion | all nine sections render in SSR; reduced motion leaves a static, complete page |
+
+---
+
+## 7. Open, carried
+
+- **Section 4 origin line** — `corporate-brand-strategy-v0.1` §4.4 is canonical but internal. First public use; needs a sign-off or a delete. The section is complete without it.
+- **Section 9 headline** — §2a says "How we can help you."; live says "Different challenges call for different conversations."
+- **Section 3 scene asset** — the live `about-purpose.png` with its honest caption is retained. Replace only if the Founder calls it.
+- **Team facts** — W-1 refresh outstanding; the bios above stand as the current record.
