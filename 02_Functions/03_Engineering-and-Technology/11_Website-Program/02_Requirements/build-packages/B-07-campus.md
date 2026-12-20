@@ -1,0 +1,141 @@
+# B-07 · Campus — `/campus`
+
+**Status:** opened. WO-A = sections 1–5. WO-B = sections 6–11.
+**Source of record:** `website-content-narrative-plan-v1.0.md` **§5a** — APPROVED (Founder 2026-12-14), five rulings.
+**Live copy:** `https://www.quintt.co.in/campus`, fetched this session — sections marked *live kept* are quoted from it.
+
+---
+
+## 0. The five rulings this page must obey
+
+1. **H1** — "Stop keying data. Start governing work." (replaces live "An institution runs on more than records.")
+2. **Diplomatic ERP framing** — respect the ERP businesses institutions already run on. Campus is the next step, never a rip-and-replace claim.
+3. **Scope matrix condensed and ON-PAGE** as an old→new bridge — not a briefing-only artefact.
+4. **Action map interactive** — "proof with interactivity", with a mandatory static fallback.
+5. **Terminology: functions, not personas.** The five institutional areas are *functions*; the AI identities (Nex, Lumi, Orbi, Pris) operate inside them; the Master Orchestrator coordinates. Live `/campus` says "persona" throughout. **Every instance changes.**
+
+---
+
+## 1. Sections
+
+| # | Section | Status | WO |
+|---|---|---|---|
+| 1 | Hero | approved (H1 replacement) | A |
+| 2 | The bottleneck | new — stat `C40` LIVE, scene deferred | A |
+| 3 | The change | live headline + new diplomatic body | A |
+| 4 | The operating model | live kept, IaaGS four-step | A |
+| 5 | Five functions | new + on-page matrix | A |
+| 6 | The benchmark | live kept + interactive map + static fallback | B |
+| 7 | Access | live kept, condensed | B |
+| 8 | One system, two scopes | live kept | B |
+| 9 | The transition | live kept | B |
+| 10 | Limits | live kept, STATUS / SCOPE / BRIEFING | B |
+| 11 | The action | live kept | B |
+
+---
+
+## 2. Copy — sections 1–5 (WO-A)
+
+### 1 · Hero
+
+- kicker (meta): `QUINTUPLE CAMPUS` + **PILOT** chip
+- h1 (display): **Stop keying data. Start governing work.**
+- dek (text): **Institutions run on systems that expect a person to type in what happened. Campus is governance-first infrastructure with AI identities inside it — they ease out the bottleneck of keying data in, and the institution keeps authority over what matters.**
+- CTAs: **Book a briefing** → `/contact?cta=campus_hero_briefing` · **See what we can show** → `#what-we-can-show`
+
+### 2 · The bottleneck
+
+- h2 (display): **Someone is keying it in right now.**
+- stat (mono figures, `C40`): **3.0 hours** a week · **69%** — OECD TALIS 2024: the average teacher spends three hours a week on general administration, and 69% name it their biggest source of workload stress.
+- text: **The bottleneck is not the integration layer between systems. It is the person who has to type it in twice.**
+- **Scene: deferred.** `[SCENE·gen]` 6 PM administrator belongs to the art-direction phase; this section ships type-led. No stock substitute, no placeholder frame.
+- close: **Campus removes the re-keying, not the record.**
+
+### 3 · The change
+
+- h2 (live kept): **From maintaining software to governing work.**
+- text: **We respect the ERP businesses institutions already run on. Campus is the next step for institutions ready to move from maintaining software to governing work — not a rip-and-replace, a transition from where you are, one workflow at a time.**
+- text: **It is positioned as the way forward, not a competitor to your existing integrations.**
+
+### 4 · The operating model
+
+- h2 (live kept): **Agents do the work. People set the authority.**
+- text (live, condensed to two): **An action does not become autonomous simply because an agent can perform it. Its authority depends on what the action does, who it affects and what could happen if it goes wrong.**
+- IaaGS expansion (corrected): **Intelligence as a Governed System**
+- four steps (live kept):
+  1. **A task arises** — Information arrives or an institutional workflow needs attention.
+  2. **The action is assessed** — The action is considered against its permitted scope and risk.
+  3. **The right authority acts** — The agent completes an allowed action or prepares the work for an authorised person to review and decide.
+  4. **The action can be reviewed** — The action, its basis and any required approval are recorded so the institution can review what happened.
+- disclaimer (live kept): **This is the governance model Campus is being designed around. Implementation and availability vary by workflow.**
+
+### 5 · Five functions, one system
+
+- h2 (new): **Five functions. One institutional system.**
+- text: **The five functions — Management Decision · Admissions & Student Lifecycle · Institutional Compliance · Student Learning · Faculty Operations — are where the AI identities operate today: Nex, Lumi, Orbi and Pris, coordinated by the Master Orchestrator. Academy is a separate product; the connection is roadmap only.**
+- Five function cards (live descriptions kept, terminology corrected):
+  - **Management Decision** — Supports institutional leadership with operational information, financial oversight and reporting. *(finance, payroll oversight, institutional reporting, facilities and service operations, aggregate analysis)*
+  - **Admissions & Student Lifecycle** — Supports the student journey from the first application through enrolment, progression and exit. *(admissions, student records, onboarding, fee-related student workflows, lifecycle administration)*
+  - **Institutional Compliance** — Supports the preparation, organisation and review of information needed for institutional compliance and reporting. *(accreditation evidence, regulatory reporting, compliance records, audit preparation)*
+  - **Student Learning** — Supports learning, assessment and student progression; helps students learn and gives teachers information they can use. *(learning support, concept assessment, student progression, learning records)*
+  - **Faculty Operations** — Supports the people and operational processes involved in teaching and running an institution. *(attendance, faculty records, workload, leave, examination administration, staff operations)*
+  - **Master Orchestrator** — Coordinates work across the five functions; where a workflow crosses functions, it routes the work while respecting the authority and governance boundaries that apply.
+- **Identities:** Nex · Lumi · Orbi · Pris — say "today, inside Learning and Faculty Operations". Do not enumerate beyond the four.
+
+#### 5.1 The matrix — and the one decision
+
+`§5a` says the matrix is an **old→new bridge**: *"the left column is how your institution works today; the right column is the same work with the bottleneck removed — the future state is derived from your current state."*
+
+**The cells for a two-state matrix do not exist in any approved source.** Writing nine "today" descriptions would be publishing copy nobody approved — the exact failure this build has spent a week removing.
+
+**Built instead, from sourced material only:** the nine work rows from the live matrix, with the function(s) that carry each one, retitled *function* from *persona*, rendered **once** (live duplicates it — a table and an accordion of the same data), with the approved bridge caption beneath it. The transition is carried by the caption rather than by a second state column.
+
+| Institutional work | Carried by |
+|---|---|
+| Admissions and student records | Admissions & Student Lifecycle |
+| Attendance | Faculty Operations |
+| Fees and financial workflows | Admissions & Student Lifecycle · Management Decision |
+| Examinations, marks and results | Faculty Operations · Student Learning |
+| HR and payroll | Faculty Operations · Management Decision |
+| Institutional communication | Across functions, according to the workflow |
+| Library | Student Learning · Management Decision |
+| Transport, hostel and cafeteria | Management Decision |
+| Analytics and reporting | Management Decision · Institutional Compliance |
+
+- caption (approved framing): **The left column is how your institution works today. The right column is the same work with the bottleneck removed — the future state is derived from your current state.**
+- honesty line (live kept): **A dash means "not mapped here", not "impossible" or "not supported".**
+- disclaimer (live kept): **This is the intended scope of Campus, not a statement that every workflow is available today.**
+
+**Decision needed:** if a true two-state matrix is wanted, supply the "today" cells. Until then this version ships and the page never claims a state nobody wrote.
+
+---
+
+## 3. Gates
+
+| Gate | Effect |
+|---|---|
+| `C40` TALIS | publishable — LIVE register row |
+| NACUBO (B) | **excluded** — W-12 primary-source check outstanding |
+| Vendor figures (1,200+ hours, 73%) | **excluded** — not registered |
+| Scene: 6 PM administrator | deferred to art direction; §2 ships type-led |
+| `C17` faculty quote | not used — reference check outstanding |
+| Action map | WO-B; static fallback mandatory |
+| Institutional pricing | never published — on request only |
+
+---
+
+## 4. Acceptance — WO-A
+
+| # | Row | Pass condition |
+|---|---|---|
+| 1 | H1 | "Stop keying data. Start governing work." |
+| 2 | Terminology | zero occurrences of "persona" / "personas" in authored copy |
+| 3 | Identities | Nex · Lumi · Orbi · Pris named once, no fifth identity, no enumeration beyond four |
+| 4 | Stat | TALIS 3.0 h/week and 69%, attributed; no other statistic on the page |
+| 5 | Scene | no image in §2, no empty frame, no placeholder |
+| 6 | Matrix | rendered once; nine rows; caption present; dash honesty line present |
+| 7 | ERP framing | no "replace"/"rip and replace" claim about an existing ERP |
+| 8 | CTAs | hero has two; briefing link carries `campus_hero_briefing` |
+| 9 | Type roles | per section, N / 3 max |
+| 10 | Motion | five distinct treatments; all reverse; none above 600ms |
+| 11 | No-JS | five sections in SSR; matrix readable as a real table, not a JS widget |
