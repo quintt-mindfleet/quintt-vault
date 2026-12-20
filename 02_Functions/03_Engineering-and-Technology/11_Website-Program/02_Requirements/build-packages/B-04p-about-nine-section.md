@@ -348,3 +348,19 @@ The annotation is the tell: `§2a` intended to *keep* the live headline and mis-
 2. `.phrase { max-width: none; text-wrap: balance; }` — removes the 16ch exception (see §8.8).
 3. Verify §9's headline reads "Different challenges call for different conversations."; change it if the build shipped "How we can help you."
 4. No other change. No `/platform/` rewiring.
+
+### 8.9 Shipped — `1b13704`
+
+| Measure | Value |
+|---|---|
+| Plate height @1440 | 448px |
+| Phrase size @1440 | 26px — unchanged, per the no-shrink rule |
+| Line counts @1440 | 1 · 2 · 1 · 1 · 2 |
+| Fifth phrase @1440 | "Quality from" / "considered decisions" — no orphan |
+| §9 headline as rendered | "Different challenges call for different conversations." |
+
+Removing the per-item `max-width` and letting the track carry the measure changed four of the five line counts — three phrases that were wrapping are now single-line. The ragged bottom (columns 2 and 5 two lines, the rest one) is expected for a set and needs no correction.
+
+**Open defect, 901–1024px.** The five-column grid cannot hold these phrases at those widths: "decisions" drops alone onto a third line. Reported, not patched, as instructed.
+
+**Decision — move the unroll breakpoint to 1024.** A five-column read needs roughly 240px per track to hold a 26px phrase without breaking mid-thought; between 901 and 1024 the tracks are narrower than that. The correction is a format change, not a type change: below 1025 the plate unrolls into the stacked treatment already specified in §8.5 (ticks become left-edge leaders, numerals inline). This removes the defective range entirely rather than fudging a width inside it. Phrases stay at 26px.
