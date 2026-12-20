@@ -298,3 +298,20 @@ Horizon draws left→right over 480ms on entry; ticks land 60ms apart; each phra
 | 7 | Type roles | 3 / 3, component type listed separately |
 | 8 | Reduced motion | static, complete, no state change |
 | 9 | Copy | unchanged from §4 — no glosses, no new strings |
+
+### 8.8 Shipped
+
+Commit `dc6e8ca` (code repo). Ring removed; plate built in CSS and inline SVG; no raster in the bundle.
+
+| Measure | Value |
+|---|---|
+| Plate height @1440 | 520px |
+| Phrase measure | 16ch on the fifth column (spec said 12ch) |
+| Phrase line counts @1440 | 1 · 2 · 2 · 2 · 2 |
+| Type roles | 3 / 3; five serif phrases reported as component type |
+
+**Deviation accepted, with a correction owed.** The 16ch exception was granted as a width change to stop "decisions" orphaning. It should not survive as an exception: a per-column `max-width` makes five columns of unequal measure, and unequal measure across a set reads as accidental. The measure belongs to the grid track, not to each item.
+
+**Correction:** remove `max-width` from `.phrase`. Let the column track (≈244px at 1440) be the measure, and set `text-wrap: balance` so two-line phrases break evenly. One rule, five equal blocks, no exceptions in the acceptance table.
+
+**Not verified here:** the three screenshots (`about-name-plate/name-1440.jpg`, `-900.jpg`, `-390.jpg`) live in the code repo, which is unreachable from the vault workspace. Acceptance of the rendered result is therefore conditional on the Founder's eye, not on this record.
