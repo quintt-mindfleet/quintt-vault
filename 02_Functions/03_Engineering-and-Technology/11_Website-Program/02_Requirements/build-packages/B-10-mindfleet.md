@@ -137,3 +137,24 @@ Scope: authored copy of this route. Shared chrome exempt.
 | 10 | Motion | ten treatments; all reverse; none above 600ms |
 | 11 | No-JS / reduced motion | ten sections in SSR; static |
 | 12 | Redirect | `/mindfleet` no longer 301s to `/about#architecture`; it serves this page |
+
+---
+
+## 5. Shipped — MindFleet closed
+
+Ten sections, 207 tests, redirect removed, `/mindfleet` returns 200. §7 shipped with the corrected tense. Type roles 3·2·2·3·2·3·3·3·2·2 /3.
+
+**Two corrections to assumptions in this package, both from Arena 2's report:**
+
+1. **Academy §10 does not link to MindFleet.** It links to Campus, per `§3a` §10 ("Go deeper"). The earlier assumption was wrong; Academy's approved content is unchanged and correct.
+2. **`/about` §7 was already pointing at `/mindfleet`** and now resolves instead of 301-stomping to `#architecture`.
+
+### Three follow-ups this build exposed
+
+| # | Where | Problem | Fix |
+|---|---|---|---|
+| F1 | Studio §9 | Studio says MindFleet has **no product page** | One line: it now has one. Needs a work order — Studio is closed and the sentence is now false. |
+| F2 | Footer | MindFleet is present but not a link | D-NAME-06 placement is **footer + home `#method` pinch**; both must link |
+| F3 | Home `#method` pinch | Verify it points at `/mindfleet`, not an anchor | Check on the global QA pass |
+
+F1 is the priority: a closed page now states something untrue about the site it lives in.
