@@ -274,3 +274,39 @@ The cause is in this document, not in the build: four acceptance rows were writt
 - §2: the three learner captures return — `my-learning`, `assessment-performance`, `programme-catalogue` — with their live alt text, the three-up strip, mono indices 01–03, and the no-JS stacked fallback.
 - Hero lesson screen and assessor escalation queue: unchanged, retained.
 - Everything else from `563b284` stands.
+
+### 8.5 Restored — `902bfbf`
+
+Three learner captures back in §2 with their original alt text, three-up at 1440, stacked in order without JS. Indices 01–03. §8–§11 and the shared chrome untouched.
+
+Rows 3–6 re-checked against authored content and all four now pass under the scoped reading in §8.2.
+
+---
+
+## 9. Academy — closed
+
+Eleven sections, in `§3a` order, with authored copy traceable string by string.
+
+| State | Detail |
+|---|---|
+| Sections | 11 — hero through limit + action |
+| Captures | 6 real, live-sourced — 3 learner restored, plus lesson screen, escalation queue, administration overview |
+| Absent by design | faculty view slot (no real capture exists); no build note replaces it |
+| Copy changed to fit | none, across both work orders |
+| Type roles | 3 / 3 maximum per section, component type listed separately |
+| Motion | 11 treatments; reversible; longest timed sequence 560ms |
+| No-JS / reduced motion | 11 sections in SSR; static and complete |
+
+**Still open — persona mapping.** §4 remains text-only. The four identity images sit in `wireframes/img/personas/` waiting on the Founder's mapping; the portrait amendment in §6.1 is written and unapplied.
+
+**Carried to publish:** Voice Mentor hours (4:30–6:30 PM, Mon–Sat) are a live operational fact, carried verbatim, unverified by this account.
+
+---
+
+## 10. Programme — gates visible before the package is written
+
+`§4a` is the next page, ten sections. Three gates are already visible and one of them blocks a statistic:
+
+1. **`C39` is unpublishable as written.** It reads *"60% of the Fortune 118 expected to appoint a head of AI governance by end-2026 (Forrester)."* There is no Fortune 118. Either the denominator was transcribed wrongly or the source figure is wrong — either way the row must be corrected at source before it renders. `C36`, `C37`, `C38` are clean and LIVE.
+2. **FDE structure facts are not register-backed in this account's view.** `C32` fixes AG at 8 modules · 25 lessons · ≈60 hours · 6 months. The FDE figures in `§4a` — 5 stages · 12 units · 36 lessons · ≈120 hours · 1 year — need a row or a plan citation before they enter a build package.
+3. **Pricing is `C15` and `C34` together:** Stage 1 ₹10,000 · full programme ₹17,500 = 30% off ₹25,000 · all ex-GST · FDE bundle-only. Two rows, one offer bar; they must not drift apart on the page.
