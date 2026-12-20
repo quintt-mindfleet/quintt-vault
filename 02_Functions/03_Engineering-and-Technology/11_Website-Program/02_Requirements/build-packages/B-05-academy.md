@@ -207,3 +207,41 @@ The platform is being rebuilt; its new screenshots will arrive later. Decision: 
 ### 6.3 Standing rule added
 
 **A portrait is not an asset decision, it is a naming decision.** Four images and four names require an explicit mapping from the Founder before build, held in this document. No inference from order, style or gender.
+
+---
+
+## 7. WO-A shipped — `e5a3c44`
+
+Sections 1–7 built and pushed. Sections 8–11 not rendered, by design.
+
+| Row | Result |
+|---|---|
+| Order | hero → learner → tutor → partners → assessor → institution → governed learning |
+| Build notes in text | none |
+| Faculty slot | absent, no frame — the live placeholder sentence is gone |
+| LIVE chip | present |
+| Hero CTAs | two; no closing band |
+| GEO block | verbatim |
+| QUINT in §4 | zero |
+| Partners | four cards + pinch |
+| Tamil / Hindi | Noto loaded locally |
+| Captures | six |
+| No-JS learner strip | all three stacked |
+| Motion | seven treatments, longest sequence 550ms |
+
+### 7.1 Correction — my count was wrong
+
+Acceptance row 10 said "five live captures". The asset list named six, and six is correct: lesson screen, my-learning, assessment-performance, programme-catalogue, escalation queue, administration overview. **Arena 2 shipped all six and flagged the conflict instead of silently satisfying the smaller number.** The error was in this document, not in the build.
+
+### 7.2 Note — 3/3 is a ceiling, not a quota
+
+Every section reported 3/3. The rule in `DESIGN.md` §1.3 is a maximum; a section that reads better with two roles should use two. No rework — but future packages must say "N / 3, max" and stop implying three is a target.
+
+### 7.3 Deploy gate — WO-B is not optional
+
+The page currently **ends on section 7 and has no closing action**. The live Academy page ends with a CTA. This branch must not deploy until sections 8–11 land: the limits section is the only thing preventing a page that stops mid-thought.
+
+### 7.4 Still open
+
+- **Persona mapping.** `§6.1` gate holds. Section 4 shipped text-only, which is correct without a mapping. The portrait amendment is written and unused.
+- **Voice Mentor hours** (4:30–6:30 PM, Mon–Sat) carried verbatim from live; verify-at-publish stands.
