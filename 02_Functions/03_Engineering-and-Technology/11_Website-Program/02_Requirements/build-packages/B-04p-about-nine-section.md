@@ -364,3 +364,23 @@ Removing the per-item `max-width` and letting the track carry the measure change
 **Open defect, 901–1024px.** The five-column grid cannot hold these phrases at those widths: "decisions" drops alone onto a third line. Reported, not patched, as instructed.
 
 **Decision — move the unroll breakpoint to 1024.** A five-column read needs roughly 240px per track to hold a 26px phrase without breaking mid-thought; between 901 and 1024 the tracks are narrower than that. The correction is a format change, not a type change: below 1025 the plate unrolls into the stacked treatment already specified in §8.5 (ticks become left-edge leaders, numerals inline). This removes the defective range entirely rather than fudging a width inside it. Phrases stay at 26px.
+
+### 8.10 Breakpoint settled at 1100 — `2e1637f`
+
+Measured after the move to 1024:
+
+| Phrase | 1025 | 1100 | 1200 |
+|---|---|---|---|
+| Human purpose | 1 | 1 | 1 |
+| Autonomy with boundaries | 2 | 2 | 2 |
+| Accountability by evidence | 2 | 2 | 2 |
+| Learning and continuity | 2 | 2 | 2 |
+| Quality from considered decisions | **3** | 2 | 2 |
+
+Conflict range **1025–1066**. At 1025 the whole grid is degraded (2·2·2·2·3) against 1·2·1·1·2 at 1440 — so the five-up plate was never a real state at that width, it was a squeeze.
+
+**Rule:** a breakpoint is not placed at the measured pixel of failure. Margin is set above the measurement, because font loading, zoom and longer strings all move the edge. **Unroll at ≤1100; the five-up plate runs from 1101.**
+
+This is a format decision, not a type compromise: phrases stay 26px, no width rules, no intermediate sizes. The plate is a wide-viewport component, which is acceptable for a set that reads as a diagram.
+
+Arena 2 declined to relax a constraint to make the acceptance row pass, and reported the conflict instead. That is the behaviour that kept the About rebuild honest.
