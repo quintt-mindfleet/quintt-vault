@@ -30,7 +30,7 @@
 
 | Check | Applies to |
 |---|---|
-| 200 on the canonical path | all twelve public routes + six legal |
+| 200 on the canonical path | **17 routes: 11 public + 6 legal** (corrected 2026-12-21 — "twelve" was my error; Arena 2's T1 inventory counts 11 non-legal routes and an inline confirmation state, not a route) |
 | No horizontal overflow at 320 / 375 / 768 / 1024 / 1440 / 1920 | all |
 | Ten+ sections in SSR with JS disabled | all narrative pages |
 | Reduced motion: static, nothing hidden, nothing collapsed | all |
