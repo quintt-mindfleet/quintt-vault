@@ -1,7 +1,22 @@
-# B-25 · Home page — three deviations found in the running build
+# B-25 · RETRACTED — the three deviations were the old tree
 
-**Status:** issued 2026-12-21. Found by comparing the running `main` build (`e80d074`) against the
-approved record. The header, not the hero, is wrong.
+**Status: WITHDRAWN 2026-12-21, same day. Do not act on this package.**
+
+The screenshot was taken from the operator's working copy at `e1de10d` — the tree from **before** PR #26
+merged. `git fetch` had updated `origin/main` to `e80d074` but the local branch was never
+fast-forwarded. The running site was the old website, correctly.
+
+On the actual release tree the header is correct: `Home · Academy · Products · Company`, right cluster
+`Brochure + Enrol`, and the dek reads *"when the decision was made."*
+
+**All three deviations below are false for `v1.0.3`. Nothing is to be fixed.**
+
+The one durable lesson: the fetch output line `e1de10d..e80d074 main -> origin/main` states that the
+local branch was at `e1de10d`. A fetch is not an update. `git rev-parse --short HEAD` is the only proof
+of what is running, and it was the one line asked for and not returned.
+
+---
+## Withdrawn content, kept for the record
 
 ## First: the dark hero is correct
 
