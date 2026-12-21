@@ -87,3 +87,33 @@
 - Failures listed, not summarised away
 - The diff for this stage contains only QA fixes
 - **No deploy until rows 3–6 of §1 are answered by the Founder**
+
+---
+
+## 7. The four gates — answered
+
+| Gate | Founder's answer | Consequence |
+|---|---|---|
+| Grievance officer | **Restore the person the page already named** | The page becomes a mechanism again; the contact line ships beside the name |
+| Fallback address | **info@quintt.co.in confirmed** | **Contact becomes deployable** — in both states |
+| HubSpot region | **United States** | Privacy Notice names the country instead of "outside India" |
+| First response | **Founder, for now** | `owner = "founder"` on all ten intents; same-day is his to hold |
+
+### The unlock nobody expected
+
+With a **verified address**, Contact's row 9 stops being an either/or:
+
+- **Store live** → success over a committed row.
+- **Store not yet live** → honest failure that **names a real inbox**: *"This form isn't connected yet. Email us at info@quintt.co.in and we'll pick it up from there."*
+
+Both states are now honest and useful. The page is **deployable today**, and improves when `DATABASE_URL` is set. It no longer needs to wait for infrastructure — only for the address, which now exists.
+
+**The rule is unchanged:** never a success message over a failed write. The address makes the pre-launch state honest, not green.
+
+### Same-day now has a name and a machine
+
+`owner = "founder"`, and the saved view `Needs first response` is the thing to open each morning. A same-day target with neither an owner nor a view is a sentence; with both, it is a promise that can be kept or broken where someone can see it.
+
+### Grievance — restored with a caveat
+
+Restoring the previously published name is the Founder's call as fiduciary. The page must carry a **reachable contact beside the name**, because a named officer with no route to them is a name on a page, not redressal.
