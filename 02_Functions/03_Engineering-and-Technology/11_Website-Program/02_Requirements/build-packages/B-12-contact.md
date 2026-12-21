@@ -136,3 +136,25 @@ Arena 2 correctly refused to guess the Contact taxonomies. They are approved and
 Population required, straight from that document: every taxonomy **ends with "Other (type)"** so it never traps a user. Selection-based over typing. Conditional display — student fields OR professional fields, never both. Every field carries a stated use or it does not enter the form.
 
 **Corrected in this package:** §2's intent extras asked for vehicle/outlet counts, student numbers and a procurement description. The approved table asks for far less — free text for three journeys, a size band for two, a file reference for one, and nothing for three. The build follows the approved table, not this package's earlier prose.
+
+---
+
+## 7. Process correction + blocked state
+
+**Arena 2 has no access to this vault or this repository.** Every work order must be pasted in chat, complete — copy, rows, field lists, all of it. Pointing at a path is not a delivery. This package is the *brain's* record; the chat prompt is the *build's* input, and they must carry the same content.
+
+Two consequences of that rule:
+
+1. `B-09`–`B-12` were issued partly by path. Those prompts are superseded by the inline text pasted in chat this turn, which is authoritative for the build.
+2. Arena 2's refusal was correct on both counts: no verifiable store, no verified fallback address. Nothing was built. **Contact is blocked at one row, not at the page.**
+
+### The blocked row
+
+`§5` row 9 says success only over a stored record; otherwise the honest failure plus **a real address**. Neither exists yet:
+
+- **Submission store** — `W-14` parked; last rollout record says deployment was not executed. Unverified.
+- **Fallback address** — `info@quintt.co.in` is published, but is **not confirmed as the Founder-approved address for this flow**. Do not use it.
+
+**Therefore the page builds to a pre-launch state:** four blocks, all copy, all ten cards, the full form with validation — and submission blocked with the honest failure text and **no address invented**. That state is **not deployable**. It becomes deployable the moment the Founder supplies a channel and an address.
+
+Never substitute a plausible address. A wrong inbox is worse than an honest "not connected yet".
