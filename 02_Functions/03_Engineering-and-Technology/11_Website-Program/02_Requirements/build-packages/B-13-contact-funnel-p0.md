@@ -452,3 +452,30 @@ The units run `node dist/jobs/*.mjs`. **Nitro's build output is `.output/server/
 ### Verification available without a host
 
 `systemd-analyze verify /etc/systemd/system/quintt-contact-*.service` validates unit syntax and paths on any Linux box, no activation and no timezone change required.
+
+---
+
+## 17. Audit criterion corrected — and sandbox limitation recorded
+
+### The rule was wrong, not the packages
+
+§16 criterion 1 said "appears in `devDependencies`". `@vitest/mocker` and `tinypool` are **transitive** dev dependencies — never listed directly by anyone, pulled in by vitest. The criterion excluded the entire transitive dev tree, which is most of it.
+
+**Corrected criterion:**
+
+> The package must be **unreachable from the production dependency graph** — proven by `npm ls <package> --omit=dev` returning empty, and by its absence from the build output.
+
+Dev-only transitive packages pass. That is now the eleventh over-scoped row in this build, and the most avoidable: the question was never "is it in `devDependencies`", it was "can it ship".
+
+**Expected outcome:** both findings pass, because vitest and tinypool exist only in the test runner. If either appears in `.output/`, that is a genuine blocker.
+
+### Sandbox verification is not a failure
+
+`systemd-analyze verify` exited 1 because `/usr/bin/node` does not exist in the sandbox. The unit text is correct; the sandbox is not a host. Recorded as an environment limitation, not a defect.
+
+**Host checklist — four checks, all trivial on the real box:**
+
+1. `command -v node` and confirm it equals the `ExecStart` path
+2. `systemd-analyze verify /etc/systemd/system/quintt-contact-*.service` → exit 0
+3. `timedatectl status` shows `Asia/Kolkata`
+4. `systemctl list-timers 'quintt-contact-*'` shows three timers with a next run
