@@ -1,7 +1,18 @@
 # B-17 · Deploy order — brochure download to production
 
-**Status:** issued. Six tasks, in this order.
+**Status:** issued, **re-scoped 2026-12-21.** This order is executed by the **operator** (Founder's
+machine, or the deployment team). It is **not** an Arena 2 work order.
 **Precondition:** brochure download implemented locally, 14/14 (B-16 §8).
+
+> **Why the re-scope.** Arena 2 reported Task 0 blocked: no production database, no cloud credentials,
+> no account or instance identified in the runbook. That is correct behaviour and the correct answer.
+> Arena 2's remit is the website build. Production credentials are not, and must not become, part of it.
+> The order stands unchanged in substance; only its addressee changes.
+
+> **macOS caveat.** Task 5 uses `systemctl`, `timedatectl` and `systemd-analyze` — Linux only. If the
+> MacBook is the operator machine and the application runs on a Linux host (AWS ap-south-1), those
+> checks run over SSH on that host. If the MacBook is itself the application host, Task 5 must be
+> rewritten for `launchd` before it can pass, and this order should not be used as-is.
 **Rule:** report each task as **done / blocked-on-access**, with the evidence named below. Do not report
 "done" for a task you could not run. If you lack credentials for a task, say which and stop there —
 that is a useful answer; a guessed one is not.
