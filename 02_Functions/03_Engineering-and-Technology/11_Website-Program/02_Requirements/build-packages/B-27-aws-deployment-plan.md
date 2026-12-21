@@ -105,3 +105,30 @@ GRANT CONNECT ON DATABASE quintt_website TO website_app;
 8. Live smoke: one real enquiry → submission row + two consent rows + CRM mirror + brochure token + eight-page PDF; direct PDF path 404; `/stats/script.js` 404.
 9. Retention dry run.
 10. Old release directory retained one week, then removed.
+
+---
+
+## Discovery on the host — 2026-12-21
+
+```
+nginx.service              active running
+quintt-website.service     active running   "Quintuple website interim v1.0.2"
+/opt/quintt                exists
+/var/www                   absent
+/etc/letsencrypt/live      absent
+/etc/nginx/sites-enabled   no output (likely absent on AL2023)
+```
+
+**Conclusion:** nginx terminates and `quintt-website.service` runs the Node process. The deployment is a
+**swap**, not a new build-out: new release directory, updated unit, nginx reload.
+
+**Open, and needed before the runbook is final:**
+
+1. Where the nginx server blocks live (`/etc/nginx/conf.d/` is the AL2023 convention) and what
+   `server_name` / `proxy_pass` they contain.
+2. **Where TLS for `www.quintt.co.in` comes from.** `/etc/letsencrypt` is absent, so it is not certbot in
+   the default location. Until this is known, the certificate renewal question is unanswered.
+3. The unit's `ExecStart`, `WorkingDirectory`, `User` and `EnvironmentFile` — the swap must match them.
+4. Node version on the host (`engines` requires 22.x).
+5. **Free memory.** t4g.small is 2 GB. A vite + nitro production build can exhaust that; add a 2 GB
+   swapfile before the first on-host build rather than discovering it during the cutover.
