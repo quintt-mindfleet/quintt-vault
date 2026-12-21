@@ -37,3 +37,28 @@ one-time operation. Clean at each release, not annually.
 - `main` is the default branch.
 - Branch protection on `main`: no force push, no direct delete, PR required.
 - `v1.0.0` exists on the remote and points at the commit that was deployed.
+
+---
+
+## Outcome 2026-12-21
+
+- Stable branch `173e696`, PR #26, merged `--no-ff` → `main` = `ebfc7ca`.
+- Clean archive of `main` verified: `npm ci`, build, **261 tests**, Academy build exactly three files.
+- Annotated `v1.0.0` on `ebfc7ca`. `handover-2026-12-22` retained.
+- Branches: 35 before, 35 after. Arena 2's session cannot delete branches.
+- 27 merged, eligible for deletion. **7 unmerged, kept.**
+
+### Two follow-ups before deletion
+
+1. **The inventory predates the merge.** `Docs/archive/branches-2026-12-22.txt` was written before
+   `ebfc7ca` existed. It is a useful historical snapshot but not the deletion record. Re-generate it
+   immediately before deleting, so the archived SHAs are the ones that actually disappear.
+2. **The seven unmerged branches need a verdict each**, not indefinite preservation. In particular
+   `vercel/install-vercel-web-analytics-i-m38bco` and `vercel/install-and-configure-vercel-s-k3dmz7`
+   name a third-party analytics installation. The standing rule is no third-party tracking on the
+   public site, ever. Confirm whether any analytics package, script or build step reached `main` —
+   dependency tree and built output both.
+
+### Deletion is an operator action
+
+The Founder's credentials, not Arena 2's. Delete merged branches only, after re-snapshotting.
