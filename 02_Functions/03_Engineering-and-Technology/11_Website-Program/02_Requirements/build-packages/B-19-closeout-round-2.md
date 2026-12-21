@@ -68,11 +68,34 @@ Re-check the whole redirect table against the approved map and report any other 
 to a retired anchor or a page that no longer carries the content. Four 301s that land on a heading which
 moved is exactly the kind of thing a crawl finds after cutover and nobody can explain.
 
-## 3. `GET /api/contact` must not be 200
+## 3. Method hygiene — amended 2026-12-21
 
-A write endpoint answering GET with an HTML page is a false success — to a scanner, to a monitor, to
-anyone testing whether the funnel is up. Return **405** with `Allow: POST`. Same for `/api/brochure`
-if GET on the wrong path falls through.
+**The original wording was ambiguous and this section replaces it.** "Same for `/api/brochure`" should
+have read: *the read endpoint must answer bad input with an error, not a page.* `/api/brochure` is a
+GET download endpoint by design; valid signed downloads stay exactly as accepted.
+
+**`/api/contact`** — write endpoint, POST only:
+
+| Request | Response |
+|---|---|
+| `POST` valid | 201, or 200 for a suppressed duplicate |
+| `POST` invalid payload | 400 |
+| `GET`, `PUT`, `PATCH`, `DELETE`, `HEAD` | **405** + `Allow: POST` |
+
+**`/api/brochure`** — read endpoint, GET only:
+
+| Request | Response |
+|---|---|
+| `GET` valid token + matching variant | **200** PDF, four headers unchanged |
+| `GET` missing token or variant | 400 |
+| `GET` unknown variant | 400 |
+| `GET` tampered, expired or spent token | 403 |
+| `GET` unsupported path below the endpoint | 404 |
+| `HEAD` | 200, headers only |
+| `POST`, `PUT`, `PATCH`, `DELETE` | **405** + `Allow: GET` |
+
+The defect being closed is only this: a request that is not a valid download must never return 200
+with an HTML page. Nothing else about the download flow changes.
 
 ## 4. The tree must be clean at handover
 
