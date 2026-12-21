@@ -71,3 +71,47 @@ Also available: `erase` (`scripts/contact/erase.ts`), `contact:interrupt-probe`,
 6. Repoint the unit at `/opt/quintt/current`; remove the drop-in; `daemon-reload`; restart.
 7. Three timers; retention dry run.
 8. Live smoke: one real enquiry.
+
+## Confirmed values, read from the v1.0.3 source (2026-12-21)
+
+```
+src/server/mail/adapter.ts:25   if ((process.env.MAIL_ADAPTER ?? "smtp") !== "smtp") throw ...
+src/server/crm/adapter.ts:21    const system = process.env.CRM_ADAPTER ?? "local-log";
+src/server/contact/abuse.ts:7   const rawDifficulty = Number(process.env.CONTACT_POW_DIFFICULTY ?? 16);
+```
+
+- `MAIL_ADAPTER=smtp`, or unset. **Any other value throws "Mail adapter unavailable".**
+- `CRM_ADAPTER` defaults to `local-log`. HubSpot is **not** the default.
+- `CONTACT_POW_DIFFICULTY` defaults to **16**.
+- `src/server/contact/contact.test.ts:10` stubs **`CONTACT_POW_SECRET`** with "at least thirty-two
+  characters". This key was absent from the field inventory because it is read by a pattern the first
+  grep did not match. **The inventory must be treated as incomplete until a bracket-access and
+  destructuring grep has run.**
+
+## Database creation on Aurora PostgreSQL 17.9
+
+`CREATE DATABASE … OWNER website_app` as `academy_admin` fails:
+
+```
+ERROR:  must be able to SET ROLE "website_app"
+```
+
+The master user is not a superuser; it needs membership first:
+
+```sql
+GRANT website_app TO academy_admin;
+CREATE DATABASE quintt_website OWNER website_app;
+```
+
+Fallback if the grant is refused: create it owned by `academy_admin`, then as `website_app` inside
+`quintt_website` run `GRANT CREATE, USAGE ON SCHEMA public TO website_app;` — Postgres 15 and later no
+longer grant CREATE on `public` to PUBLIC, so the migration would fail on its first `CREATE TABLE`.
+
+Snapshot `pre-website-migration` taken before any migration ran. ✅
+
+## Recurring operator hazard: placeholders and rich text are pasted literally
+
+Twice now a `<…>` placeholder has been executed verbatim — first as a shell filename, then as a role
+password. `website_app` was created with the literal string `<openssl rand -hex 24>` as its password.
+**Never print an angle-bracket placeholder inside a copyable block.** Use a psql `\set` with a
+backtick `cat` of a 0600 file instead, so no secret is typed or left in shell history.
