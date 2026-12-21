@@ -75,3 +75,25 @@ small, but they are the three things every visitor sees.
 **Not established from a screenshot:** whether the rebuilt home is being served at all, or whether the
 header component was never rewired. The discriminator is in the build, not the picture — see the order
 sent to Arena 2.
+
+---
+
+## Appendix — the branch that was running
+
+The operator's local `main` was at `017d27b`, six commits ahead of `e1de10d` and never pushed:
+
+| Commit | Subject |
+|---|---|
+| `f6916a3` | Ship approved Academy brochures and stabilize the test environment |
+| `09077b1` | Avoid cold-import timeout in the analytics test |
+| `9fca731` | Bundle the brochure-request dependency for deployment |
+| `8974608` | Refresh social sharing cards and metadata |
+| `2a41994` | Bundle the contact-submit dependency and correct brochure schema evidence |
+| `017d27b` | Fix production Contact endpoint fallback and verify built client |
+
+This is the **pre-rebuild site plus deployment fixes**. It is not disposable: three of the six address
+bundling and endpoint behaviour in deployed environments, which is exactly the class of problem still
+open against `v1.0.3` (are the brochure PDFs inside the serverless bundle?).
+
+**Preserved as `backup/local-main-017d27b` before any reset.** If the release tree already carries
+equivalent behaviour, the branch is archival. If it does not, those patches are the head start.
