@@ -104,3 +104,14 @@ gh release list
 ```
 
 `gh release list` must show `v1.0.3` as Latest and no other tag as current.
+
+---
+
+## Closed 2026-12-21
+
+- `v1.0.3` published as a GitHub Release, marked **Latest**.
+- `v1.0.0`, `v1.0.1`, `v1.0.2` marked **Pre-release**.
+- `handover-2026-12-14` and `handover-2026-12-22` **deleted** from the remote.
+- Remote now presents exactly one current release: `v1.0.3` = `e80d074` = `main`.
+
+**The release is `v1.0.3`. Nothing else on the remote is deployable.**
