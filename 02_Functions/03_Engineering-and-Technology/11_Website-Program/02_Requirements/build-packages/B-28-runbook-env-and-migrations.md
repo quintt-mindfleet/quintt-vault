@@ -115,3 +115,35 @@ Twice now a `<…>` placeholder has been executed verbatim — first as a shell 
 password. `website_app` was created with the literal string `<openssl rand -hex 24>` as its password.
 **Never print an angle-bracket placeholder inside a copyable block.** Use a psql `\set` with a
 backtick `cat` of a 0600 file instead, so no secret is typed or left in shell history.
+
+## `src/server/contact/abuse.ts` — three fail-closed gates, read 2026-12-21
+
+```ts
+function secret(name: string): string { const value = process.env[name]; if (!value || value.length < 32) throw ...
+```
+
+1. **`IP_PEPPER` is required, minimum 32 characters.** It is read through `process.env[name]`, so it is
+   **invisible to every static grep** — including the two run in this session. Any environment inventory
+   assembled by grep is therefore provably incomplete. Only the contract document or the acceptance run
+   can close this.
+2. **`SITE_ORIGIN` is fail-closed.** `originAllowed()` returns `false` when it is unset, and compares
+   `site.origin === configured` — so a trailing slash, a missing scheme, or a non-canonical host makes
+   `https://www.quintt.co.in` a **403 on every enquiry**. Value must be exactly
+   `https://www.quintt.co.in` with no trailing slash.
+3. **`CONTACT_POW_SECRET` is required, minimum 32 characters.** `CONTACT_POW_DIFFICULTY` must be an
+   integer 8–22; anything outside that range throws rather than degrading.
+
+## `X-Forwarded-For` must be replaced, not appended
+
+`clientHashes()` uses `request.headers.get(header)?.split(",")[0]` — the **first** element. nginx's
+`$proxy_add_x_forwarded_for` *appends* to a client-supplied header, which puts a forged value first and
+the real address second. A client sending `X-Forwarded-For: 1.1.1.1` would then be hashed as `1.1.1.1`.
+
+```nginx
+proxy_set_header X-Forwarded-For $remote_addr;
+proxy_set_header X-Real-IP $remote_addr;
+```
+
+The code comment says as much: *"A configured header is trusted only when infrastructure strips
+client-supplied values."* Since the IP hash feeds dedupe and abuse limits, appending would let an
+attacker mint unlimited distinct "clients".
