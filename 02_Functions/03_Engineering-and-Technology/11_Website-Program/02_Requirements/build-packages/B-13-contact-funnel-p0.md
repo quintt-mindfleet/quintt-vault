@@ -412,3 +412,19 @@ Janitor retries rows stuck in `sending` older than 10 minutes, **maximum two att
 ### What P0 did not build
 
 `HubSpotAdapter` (only the interface and the local implementation exist), the nightly schedule, and the notification state machine. All three are P0.5.
+
+---
+
+## 15. Preset confirmed — node-server, systemd timers
+
+Deployment metadata returned 403, so the preset is confirmed by **decision**, not by record: **node-server**. Jobs run as systemd timers on the host, not EventBridge.
+
+Three consequences that shape the implementation:
+
+1. **The host timezone must be `Asia/Kolkata`.** systemd `OnCalendar` uses system local time; an unset TZ silently shifts the retention job. Interval timers (`OnUnitActiveSec`) are TZ-independent and are used for the two frequent jobs.
+2. **Jobs must take a Postgres advisory lock.** `pg_try_advisory_lock(hashtext('job:<name>'))` at start, release at end. Without it, a manual run and a timer run can execute the same batch twice — the mirror is idempotent, but the acknowledgement janitor is not.
+3. **Jobs use their own pool, `max: 2`.** node-server shares one process with the web app; a job borrowing from the request pool under load is how a lead form times out at 6pm.
+
+**Unit files:** `quintt-contact-mirror`, `quintt-contact-notifications`, `quintt-contact-retention`. Env from `/etc/quintt/contact.env`, mode `0600`, root-owned. Direct `node` invocation of built entry points, not `npm run` — npm adds a process layer that complicates signal handling and logs.
+
+**Retention uses `Persistent=true`** so a missed 02:30 run catches up after a reboot; the two interval timers do not, because catching up is meaningless for a five-minute sync.
