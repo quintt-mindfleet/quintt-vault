@@ -208,3 +208,22 @@ Founder: a custom CRM is already being built in-house. HubSpot is a **bridge**, 
 4. **Never import learner records.** Academy learner data belongs to the platform, where Quintuple is a **Processor** under `C18`. Site leads are Quintuple's own **Fiduciary** obligation. Putting learner PII into a US-hosted CRM would breach the purpose limitation the Academy DPA depends on — and cannot be undone.
 
 **Public-surface rule stands:** no HubSpot script, forms, chat or tracking on quintt.co.in.
+
+---
+
+## 13. Correction — one pipeline, not two
+
+§12 rule 3 said two pipelines. **Superseded.** HubSpot Free provides **one deal pipeline**; a second requires an upgrade the bridge account does not need. Worse, HubSpot's onboarding proposed a six-stage **student enrolment** funnel — Enrollment Interest · Program Selected · Enrollment Started · Payment Pending · Closed Won · Closed Lost — which is the B2C motion wearing the institution's name.
+
+**Corrected model — one pipeline, eight stages:**
+
+```
+New → Acknowledged → In conversation → Qualified → Proposal sent → Procurement / PO → Closed Won
+                                                                                   → Closed Lost
+```
+
+- `Payment Pending` is deleted. Payment lives on the Academy platform; a CRM stage that waits on a payment gateway is a second source of truth for money.
+- `Procurement / PO` is added. Institutional buyers go to legal and purchasing before signature; a funnel that jumps from proposal to won will report wins that haven't been signed.
+- **B2C and B2B are separated by property, not by pipeline**: views filtered on `qt_intent` (`enrol` = learner, everything else = institution). This is what the single-pipeline limit actually costs, and it costs little.
+
+**Loss reasons:** no budget · no fit · timing · chose competitor · unresponsive · duplicate. Required on every `Closed Lost`.
