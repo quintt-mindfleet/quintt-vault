@@ -199,3 +199,16 @@ carry both names. This replaces Fly's redirect with one we control and can see.
 `api`, `learn`, `www.learn` → `15.252.127.161`; MX → Zoho; SPF (Zoho, SES, `send`/`mail`, zeptomail,
 resend); the three SES DKIMs; `login` → Okta; `app`, `portfolio`, `try` → Vercel (pending Founder
 confirmation on which of these are still live).
+
+## Build on the host — 2026-12-21, succeeded
+
+- Deploy key added read-only; clone + `git checkout v1.0.3` → `e80d074`.
+- Swap 1286 MB active; `npm ci`, `npm run build` → **Nitro preset node-server, linux-arm64**.
+- `.output/assets/brochure/` — four PDFs, 404,360–404,890 bytes each.
+- `dist/academy-launch/` — `index.html` 2,080 · `styles.css` 3,915 · `academy-background.webp` 18,214.
+
+The artefact is built by the same architecture that will run it, which was the point of building on the
+host rather than on the Mac.
+
+**Still required before the unit is repointed:** the environment variable names the app actually reads,
+and the migration command. Neither may be guessed.
