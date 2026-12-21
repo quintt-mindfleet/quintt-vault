@@ -28,38 +28,37 @@ name future archaeology starts from; a release artefact must not misstate its ow
 - Confirm with `git ls-remote --tags` — exactly one handover tag, pointing at the final commit.
 - If the commit changes for any reason below, the tag moves with it.
 
-## 3. The notify action — `enrol`, not `talk`
+## 3. The placeholder — scoped down 2026-12-21
 
-`talk` was my fallback and it is the wrong answer now that we know `talk` demands industry and role too.
+**Founder correction:** the page has a 72-hour life. Its only job is that Enrol does not land on a dead
+URL. It has been specified far beyond that job, and most of the specification is withdrawn.
 
-**Ruling:** the placeholder action uses **`enrol`**.
+**Stands, because it is already done or is one line:**
 
-- `enrol` routes to the programme queue, p3, 540 minutes. `talk` routes to a founder queue. A person
-  asking to be told when Academy opens is a prospective learner; the wrong queue is a wrong owner.
-- `enrol` is the word the button says everywhere else on the site.
-- No new intent key. That constraint has not moved.
+- one sentence, "opening this week", no date
+- zero input elements, zero disabled controls
+- `noindex`
+- measured contrast (7.01:1 / 12.21:1 — done, no further work)
+- its own build output containing only that page
+- the action links to `https://www.quintt.co.in/contact?intent=enrol`
 
-**Field requirement.** Make `industry` and `role` optional **for `enrol` only**, and only if the
-columns are already nullable.
+**Withdrawn:**
 
-- If nullable: drop the requirement to `email` + consent. Nothing else is needed to notify someone,
-  and the approved architecture asks for *light* fields at intake, not an interrogation.
-- If the columns are `NOT NULL`: **do not add a migration during a handover.** Leave the fields
-  required, ship, and fix after launch. Say which case applies.
+- ~~relaxing `industry` / `role` for `enrol`~~ — the placeholder links to the existing form, unchanged.
+  No dev work, no migration question, no ruling. **Carried to after launch** as a separate item: an
+  individual enrolling in AG has no industry to give, which is friction on the revenue path. It is not
+  a 72-hour page's problem and it does not block this deploy.
+- ~~self-canonical / noindex-flip ceremony~~ — the page is replaced by the platform, not migrated.
+- ~~further accessibility, copy or layout iteration~~ — it is a signpost.
 
-**Why this is bigger than the placeholder.** An individual learner enrolling in AI Governance has no
-industry to give. Requiring it on the primary revenue path is a real defect that the placeholder merely
-made visible — a person who clicked Enrol to buy is asked a question they cannot answer.
+## 4. Two items, then green
 
-## 4. Three small confirmations
-
-| # | Item | Evidence wanted |
+| # | Item | Evidence |
 |---|---|---|
-| 1 | The placeholder is **not** reachable on the main host | request `https://quintt.co.in/academy-launch` → 404 |
-| 2 | The placeholder has a **documented build command** in the environment contract | the command, and where it writes, since `dist/` is not committed — otherwise the operator cannot produce the artefact |
-| 3 | Name the three development-tool audit findings | the three, and for each: present in the production dependency tree — yes or no |
+| 1 | Re-tag with the correct date; delete the wrong tag locally and remotely | `git ls-remote --tags` output |
+| 2 | Name the three development-tool audit findings, each marked production dependency tree yes/no | the three, and the answer each |
 
 ## 5. Then re-tag
 
-Apply 2–4, re-run the suite, move the tag to the final commit, push, and report the SHA plus
-`git ls-remote --tags` output. The operator pulls **once**, from that tag.
+Re-run the suite if item 1 changes the commit; move the tag; push; report the SHA. The operator pulls
+**once**, from that tag.
