@@ -132,3 +132,39 @@ quintt-website.service     active running   "Quintuple website interim v1.0.2"
 4. Node version on the host (`engines` requires 22.x).
 5. **Free memory.** t4g.small is 2 GB. A vite + nitro production build can exhaust that; add a 2 GB
    swapfile before the first on-host build rather than discovering it during the cutover.
+
+## Host facts — 2026-12-21, from `systemctl cat` and nginx
+
+**Base unit** `quintt-website.service`: `/usr/bin/node`, port 3000 on 127.0.0.1, `DynamicUser=yes`,
+`ProtectSystem=strict`, `ProtectHome=yes`, `PrivateTmp=yes`, `Restart=on-failure`.
+
+**Drop-in** `90-candidate-2a41994.conf`: overrides `WorkingDirectory` and `ExecStart` to
+`/opt/quintt/releases/candidate-2a41994` with `/usr/bin/node-22`.
+
+### Finding — production runs a candidate
+
+The live site is **`candidate-2a41994`**, and `2a41994` is one of the six pre-rebuild commits sitting
+unpushed on the operator's `main`. So:
+
+1. Production is not a tagged release. It is a candidate build of a tree that exists in one place.
+2. The unit has **two sources of truth** — a base unit naming `interim-v1.0.2` and a drop-in naming a
+   candidate. Anyone reading the base unit draws the wrong conclusion, as this document did.
+
+**Fix in the same change that deploys:** delete the drop-in, point the base unit at
+`/opt/quintt/current`, and let the symlink carry the version. One source of truth.
+
+### Node on the host
+
+`node -v` → **v22.23.4**; `/usr/bin/node-22` proven by the running process. `engines: 22.x` is satisfied
+natively. Keep `/usr/bin/node-22` in `ExecStart` — it is the binary with a working process behind it.
+
+### Swap
+
+1840 MB RAM, 1350 MB available, no swap at discovery. 1.3 GB swapfile created and in `/etc/fstab`.
+Confirm with `free -m` that it is active before the first on-host build.
+
+### TLS — correction to §5
+
+`/etc/letsencrypt` appeared absent because a non-root `ls` cannot read it. nginx serves
+`/etc/letsencrypt/live/www.quintt.co.in/{fullchain,privkey}.pem`, so **certbot is installed and issuing**.
+Renewal must still be confirmed: `sudo certbot certificates` and the `certbot.timer` state.
