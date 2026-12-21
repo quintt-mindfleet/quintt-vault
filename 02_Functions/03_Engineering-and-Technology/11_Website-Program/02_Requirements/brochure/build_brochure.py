@@ -19,12 +19,14 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import (BaseDocTemplate, Frame, NextPageTemplate, PageBreak,
+from reportlab.platypus import (BaseDocTemplate, Frame, Image, NextPageTemplate, PageBreak,
                                 PageTemplate, Paragraph, Spacer, Table, TableStyle)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "fonts")
 OUT = os.path.join(HERE, "pdf")
+ASSETS = os.path.join(HERE, "assets")
+MARK = os.path.join(ASSETS, "logo-quint.png")
 
 PLUM = HexColor("#3D1219")
 RICE = HexColor("#F7E9D7")
@@ -164,8 +166,9 @@ class Brochure(BaseDocTemplate):
     def cover_bg(self, c, doc):
         c.setFillColor(PLUM)
         c.rect(0, 0, W, H, stroke=0, fill=1)
+        c.drawImage(MARK, ML, H - 70 * mm, width=30 * mm, height=29.6 * mm, mask="auto")
         c.setFillColor(MATCHA)
-        c.rect(ML, H - 40 * mm, 24 * mm, 1.8, stroke=0, fill=1)
+        c.rect(ML, H - 76 * mm, 18 * mm, 1.6, stroke=0, fill=1)
         c.setFillColor(HAIR)
         c.rect(ML, 26 * mm, CW, 0.5, stroke=0, fill=1)
         c.setFillColor(RICE)
@@ -396,6 +399,8 @@ def page_limits(v):
             Spacer(1, 7 * mm), hair(9),
             Paragraph("Talk to a person", S["h3"]),
             Spacer(1, 2 * mm),
+            Image(MARK, width=13 * mm, height=13 * mm, mask="auto"),
+            Spacer(1, 3 * mm),
             Paragraph("info@quintt.co.in", S["body-tight"]),
             Spacer(1, 5 * mm), hair(9),
             Paragraph("Where to go next", S["kicker"]),
