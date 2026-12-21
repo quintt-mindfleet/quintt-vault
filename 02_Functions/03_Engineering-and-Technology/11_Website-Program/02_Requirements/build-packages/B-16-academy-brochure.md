@@ -131,16 +131,17 @@ Folder `1MEZaWKnQsgJkB0PcvMOPP0QLGr24QZz0`:
 | 13 | `brochure` appears in `routing_rules`; enquiries it creates appear in the programme queue |
 | 14 | The stream sends `no-store` and `X-Robots-Tag: noindex` |
 
-## 7. Open items the Founder has not yet ruled on
+## 7. Founder rulings (2026-12-21)
 
-1. **FDE "36 modules" vs "36 lessons".** `07_Programme/Academy-Programme-Catalogue-v1.0.md` says
-   36 modules; the FDE programme definition and §4a say 5 modules · 12 units · 36 lessons. The
-   brochure follows the definition. The catalogue line needs correcting.
-2. **Lesson titles are now public.** The AG structure document is classified Hybrid IP with
-   `agent_scope: internal-exclude`. The approved brochure publishes the full lesson map on a
-   downloadable PDF. Approved knowingly, or to revisit before the download goes live.
-3. **FDE is listed as Locked in the catalogue** while the bundle is sold with FDE included. Either
-   the catalogue status is stale, or the bundle page needs a line on when FDE opens.
+1. **FDE is deliverable. The bundle stays on sale as written** — no copy change to the brochure or
+   the Academy page.
+2. **The catalogue's "36 modules" was a typo.** Corrected in
+   `07_Programme/Academy-Programme-Catalogue-v1.0.md` to 5 modules · 12 units · 36 lessons, with a
+   dated changelog row. The catalogue's FDE status line was stale too ("Locked — not live"); it now
+   records the programme as sellable with content locked at v0.1.
+3. **The lesson map stays public on the downloadable PDF.** Raised twice, approved twice: the lessons
+   are the reason the brochure works. The IP caveat is closed by the Founder's approval, not
+   overlooked.
 
 ## 8. Implementation report — Arena 2, local acceptance
 

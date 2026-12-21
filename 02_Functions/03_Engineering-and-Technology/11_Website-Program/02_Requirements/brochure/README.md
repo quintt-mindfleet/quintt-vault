@@ -61,9 +61,8 @@ Pages 02–04 answer "what do I actually learn"; 05 answers "is anyone hiring"; 
 
 v1.1 files are superseded and removed.
 
-## Known conflict to reconcile (not resolved here)
+## Resolved 2026-12-21
 
-`07_Programme/Academy-Programme-Catalogue-v1.0.md` describes FDE as **"36 modules"**. The FDE
-programme definition — and the site copy in §4a — say **5 modules · 12 units · 36 lessons**.
-The brochure follows the programme definition, which is the locked curriculum document. The
-catalogue line needs correcting in the vault before either number is quoted anywhere else.
+`07_Programme/Academy-Programme-Catalogue-v1.0.md` described FDE as **"36 modules"**. It was a typo;
+the catalogue now reads 5 modules · 12 units · 36 lessons, matching this brochure, the Academy page
+and the FDE programme definition. Do not quote 36 modules anywhere.
