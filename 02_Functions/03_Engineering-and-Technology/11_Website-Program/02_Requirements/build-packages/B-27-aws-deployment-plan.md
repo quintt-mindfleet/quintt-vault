@@ -168,3 +168,34 @@ Confirm with `free -m` that it is active before the first on-host build.
 `/etc/letsencrypt` appeared absent because a non-root `ls` cannot read it. nginx serves
 `/etc/letsencrypt/live/www.quintt.co.in/{fullchain,privkey}.pem`, so **certbot is installed and issuing**.
 Renewal must still be confirmed: `sudo certbot certificates` and the `certbot.timer` state.
+
+---
+
+## Addendum — Fly.io is decommissioned; the apex must move to AWS
+
+Founder 2026-12-21: *all deployment happens on AWS only; Fly was decommissioned long ago.*
+
+**Consequence:** `quintt.co.in` A → `213.188.213.251` (Fly) points at a retired host. The apex has been
+answering nothing, while `www` answers correctly. The domain root is the URL people type.
+
+### Records to remove — after the apex works, not before
+
+| Record | Why it exists | Remove when |
+|---|---|---|
+| `quintt.co.in` A → `213.188.213.251` | Fly app | replaced by `43.204.70.17` |
+| `_acme-challenge.quintt.co.in` CNAME → `quintt.co.in.yjzm3r6.flydns.net` | Fly-managed DNS-01 validation | after `certbot renew --dry-run` passes on HTTP-01 |
+| `_fly-ownership.www.quintt.co.in` TXT | Fly domain ownership proof | immediately, harmless either way |
+
+**Order is not optional.** Point the apex at the box and confirm the certificate covers it *first*;
+remove the Fly validation CNAME *last*, once renewal no longer depends on it.
+
+### Apex on the EC2
+
+`quintt.co.in` → `43.204.70.17`, nginx returns `301 → https://www.quintt.co.in`, certificate expanded to
+carry both names. This replaces Fly's redirect with one we control and can see.
+
+### Records that stay
+
+`api`, `learn`, `www.learn` → `15.252.127.161`; MX → Zoho; SPF (Zoho, SES, `send`/`mail`, zeptomail,
+resend); the three SES DKIMs; `login` → Okta; `app`, `portfolio`, `try` → Vercel (pending Founder
+confirmation on which of these are still live).
