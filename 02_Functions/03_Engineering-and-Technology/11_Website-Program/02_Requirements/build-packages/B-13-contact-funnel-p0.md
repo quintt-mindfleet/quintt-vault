@@ -428,3 +428,27 @@ Three consequences that shape the implementation:
 **Unit files:** `quintt-contact-mirror`, `quintt-contact-notifications`, `quintt-contact-retention`. Env from `/etc/quintt/contact.env`, mode `0600`, root-owned. Direct `node` invocation of built entry points, not `npm run` — npm adds a process layer that complicates signal handling and logs.
 
 **Retention uses `Persistent=true`** so a missed 02:30 run catches up after a reboot; the two interval timers do not, because catching up is meaningless for a five-minute sync.
+
+---
+
+## 16. P0.5 shipped + audit triage rule
+
+240 tests. Job locks, crash recovery, notification retries and mocked HubSpot all exercised locally. Two Arena 2 corrections accepted without argument: the retry counter must not misclassify exhausted rows as dead letters, and a failed `sent` write must stay recoverable rather than strand a row.
+
+### Audit triage rule — dev/test findings
+
+Two critical and one moderate, all in dev/test tooling. Acceptable **only if all three hold**, each proven in the report:
+
+1. The package appears in `devDependencies`, never in `dependencies`.
+2. `npm ls <package> --omit=dev` returns empty.
+3. Grepping the built output for the package name returns nothing.
+
+If any of the three fails, it is a release blocker regardless of how it is described.
+
+### A path problem I introduced
+
+The units run `node dist/jobs/*.mjs`. **Nitro's build output is `.output/server/index.mjs`** — `dist/jobs/` will not exist unless it is built deliberately. So either the job entry points are compiled by a separate step into `dist/jobs/`, or the units point at real paths in the Nitro output. **Arena 2 reports the actual emitted paths and the units are corrected to match.** A unit referencing a file that does not exist fails at 02:30 with nobody watching.
+
+### Verification available without a host
+
+`systemd-analyze verify /etc/systemd/system/quintt-contact-*.service` validates unit syntax and paths on any Linux box, no activation and no timezone change required.
