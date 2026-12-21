@@ -195,3 +195,16 @@ HubSpot Free is **US-hosted** — EU data residency is not offered on the free t
 ### Capability rule
 
 **No HubSpot capability is load-bearing.** If the free tier lacks workflows, sequences, scoring or SLA automation — as it may — none of it matters: routing, priority, timers and escalation live in the RDS tables and the Lambda that writes them. HubSpot is where a human works the lead, not where the funnel runs.
+
+---
+
+## 12. HubSpot is temporary — configuration rules that follow
+
+Founder: a custom CRM is already being built in-house. HubSpot is a **bridge**, not a destination. Four rules follow, and they make the eventual switch cheap:
+
+1. **Nothing unique lives in HubSpot.** Every field mirrors an RDS column. Switching CRMs becomes re-pointing the mirror, not migrating data.
+2. **Standard objects and properties wherever possible.** Custom properties only for `qt_` fields that have no standard equivalent. No custom objects (not on free tier anyway).
+3. **Two pipelines, not one.** `Academy` (B2C learners — `enrol`) and `Enterprise` (institutions and organisations — `campus-briefing`, `studio-requirement`, `studio-agency`, `distribution-operation`, `security-review`, `cohort`, `fqp`, `evidence`, `talk`). Two buying motions, two shapes of follow-up.
+4. **Never import learner records.** Academy learner data belongs to the platform, where Quintuple is a **Processor** under `C18`. Site leads are Quintuple's own **Fiduciary** obligation. Putting learner PII into a US-hosted CRM would breach the purpose limitation the Academy DPA depends on — and cannot be undone.
+
+**Public-surface rule stands:** no HubSpot script, forms, chat or tracking on quintt.co.in.
