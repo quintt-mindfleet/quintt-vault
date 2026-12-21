@@ -80,3 +80,38 @@ restore.
 
 Gate 10 joins gates 7–9. None of them changes the build; all three of the first four gates are operator
 actions on hosts that do not exist yet. `v1.0.0` = `ebfc7ca` remains the release.
+
+---
+
+## Outcome 2026-12-21
+
+Implemented, local only, not pushed:
+
+- `VITE_ANALYTICS_ENABLED` defaults to `false`; the build **rejects** enabled values (fails closed).
+- No Umami code or marker in browser or server output; `/stats/script.js` 404 even with runtime
+  analytics settings supplied.
+- Local audit of all 17 routes plus the placeholder, page load, scroll and the Enrol event, with consent
+  both off and accepted: **no external hosts**.
+- 263 tests, build, lint, TypeScript pass.
+- Environment contract updated.
+
+### Consequence — `v1.0.0` is superseded before it was ever deployed
+
+`v1.0.0` = `ebfc7ca` predates the analytics work. Deploying it would ship the analytics-capable build.
+It must not be the release.
+
+**Ruling: cut `v1.0.1` on the new commit; leave `v1.0.0` where it is, recorded as never deployed.**
+
+A force-moved tag diverges from every clone that already fetched it, and this tag has been referenced in
+a mirror and a bundle. Re-cutting is one command and has no downside.
+
+### The fail-closed guard is deliberate friction
+
+Enabling analytics later now requires a code change, not a setting. That is the correct cost: the
+decision to measure people on a public site should be a committed act with a review, not a console
+value. Recorded as such so it is not mistaken for a bug in six months.
+
+### Remaining operator checks
+
+- Purge the CDN for `/stats/script.js` before verifying its 404 — a cached 200 defeats the check.
+- Gate 10 on the deployed host, all 17 routes plus the placeholder.
