@@ -134,6 +134,23 @@ included.
 Tasks 1–4 complete with evidence, 5 and 6 green. Then run the ten-row **delta QA** (issued separately,
 2026-12-21) against the same tree, and the release is a go/no-go decision on those results alone.
 
+## Task 7–9 — the Enrol destination gates cutover
+
+Site-first sequencing (B-20, Founder 2026-12-21) means the Academy host must answer before the main
+site does. These three rows block cutover:
+
+| # | Gate | Evidence |
+|---|---|---|
+| 7 | `https://www.academy.quintt.co.in` returns 200 with a valid certificate and no browser warning | response + cert chain shown |
+| 8 | `academy.quintt.co.in` and `learn.quintt.co.in` both 301 to the canonical host | two responses |
+| 9 | Every Enrol control on the built site resolves to the canonical host | count of controls, count resolving |
+
+Certificate must carry explicit SANs for `www.academy.quintt.co.in`, `academy.quintt.co.in` and
+`learn.quintt.co.in` — `*.quintt.co.in` does not cover a `www` on a second-level subdomain. If
+CloudFront terminates TLS, the certificate is issued in us-east-1.
+
+Task 3 still applies: the placeholder artefact carries only that page, and it has no database.
+
 ## What this order does not cover
 
 - No copy, layout or design changes. Brochure v2.0 is approved and frozen.
