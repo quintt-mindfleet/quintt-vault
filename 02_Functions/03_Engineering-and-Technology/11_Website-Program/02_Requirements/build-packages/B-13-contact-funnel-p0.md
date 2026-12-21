@@ -342,3 +342,38 @@ The repository runs **TanStack Start on Nitro**. §0 named Next.js; superseded. 
 **Rejected:** a separate Next.js service behind a proxy. Two servers to deploy, two dependency trees, an extra failure point, and a cookie/origin boundary for no benefit.
 
 **Watch items:** ensure the adapters never reach the client bundle (a server module imported by a component is a leaked secret waiting to happen); confirm the Nitro preset the site actually deploys with before writing the SES/RDS wiring.
+
+---
+
+## 13. Consent controls — exact wording
+
+Consent controls are **form chrome, not page copy**: the nine sections and their text are untouched.
+
+### Purpose notice — small text above the checkboxes
+
+> We use what you send here to reply to your enquiry, and to keep a record of it for 12 months from your last contact with us. Never for anything else. Your details are stored in India, and a working copy is mirrored to our CRM workspace (HubSpot), which is hosted outside India, so our team can follow up. We never use your data to train AI models. To correct or delete it, see the Privacy Notice.
+
+### Checkbox 1 — required
+
+> I agree to Quintuple contacting me about this enquiry.
+
+### Checkbox 2 — optional, unticked by default
+
+> Also send me occasional updates about Quintuple's work. I can withdraw this at any time.
+
+### Withdrawal line — below the checkboxes
+
+> You can withdraw either consent at any time by replying to any email from us, or by writing to the address in our Privacy Notice.
+
+### Rules
+
+1. **Two controls, never one.** Marketing is never bundled with enquiry consent.
+2. **Never pre-ticked**, never required-as-a-condition for the second.
+3. Enquiry consent **must** be true to submit; marketing stores exactly what was sent.
+4. Both write `consent_events` rows with `notice_version = "2026-12"`.
+5. Every non-transactional email carries the withdrawal line.
+6. `notice_version` changes whenever the purpose notice changes — a consent record pointing at a version nobody can produce is not evidence.
+
+**Pending:** the notice names no grievance officer. DPDP requires one to be named and reachable, so this line is added to the notice the moment `OPEN-5` is answered. Until then the Privacy Notice carries the gap.
+
+**Note on region wording:** the notice says *"hosted outside India"* rather than naming a country. That is true whatever `OPEN-6` returns, and it does not have to be rewritten when the data-hosting setting is confirmed.
