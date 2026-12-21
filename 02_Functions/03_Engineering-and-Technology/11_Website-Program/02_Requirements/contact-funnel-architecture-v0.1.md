@@ -168,3 +168,30 @@ Internal dashboard: submissions by intent and week, time to first response p50/p
 | OPEN-3 | What first-response target can actually be held, and who owns the queue? | The only number the page may ever publish |
 | OPEN-4 | Retention window for submissions and contact records | Statutory + page copy |
 | OPEN-5 | Who is the named grievance officer? | Statutory, published, currently missing |
+
+---
+
+## 11. DECIDED — Founder, this session
+
+| # | Decision | Value |
+|---|---|---|
+| OPEN-1 | Store | **AWS-native** — Postgres in `ap-south-1`. No third-party processor for the authoritative store. |
+| OPEN-2 | CRM | **HubSpot Free** — account created by Founder with Quintuple's official email. Workspace mirror only. |
+| OPEN-3 | SLA | **Same business day.** Target tracked from day one; published only after measured for a month. |
+| OPEN-4 | Retention | **12 months after last contact.** Resets on any new interaction. |
+| OPEN-5 | Grievance officer | **Still open.** Statutory, published, unresolved. |
+
+### The consequence of OPEN-2 that must not be lost
+
+HubSpot Free is **US-hosted** — EU data residency is not offered on the free tier. So a mirror is not a preference, it is the only defensible design:
+
+- **RDS in `ap-south-1` is the system of record.** Every submission, every consent event, every state transition lives there and only there.
+- **HubSpot holds a working copy** of the fields needed to answer a lead, keyed on the same normalised email, with `qt_`-prefixed properties and a stable external id back to the RDS row.
+- **Consent fields are read-only in HubSpot.** Our DB is authoritative; a CRM edit must never overwrite a consent record.
+- **The Privacy Notice names HubSpot as a processor and discloses cross-border transfer.** The `/security` page's CURRENT TODAY list gains the mirror once it is live — not before.
+
+**No HubSpot tracking script, no HubSpot forms, no HubSpot chat on the site.** A client-side HubSpot script would set cookies and ship visitor behaviour to a third party, contradicting "data separation" and the no-third-party-analytics rule in §5. HubSpot is back-office only; the public surface never loads it.
+
+### Capability rule
+
+**No HubSpot capability is load-bearing.** If the free tier lacks workflows, sequences, scoring or SLA automation — as it may — none of it matters: routing, priority, timers and escalation live in the RDS tables and the Lambda that writes them. HubSpot is where a human works the lead, not where the funnel runs.
