@@ -1,6 +1,6 @@
 # B-16 · Academy brochure + gated download
 
-**Status:** proposal v2.0 **APPROVED by the Founder** (2026-12-21). Download path = one work order, below.
+**Status:** brochure v2.0 **approved** (2026-12-21) · download path **implemented, 14/14 local** (Arena 2, 248 tests) · **not deployed** — see §8.
 **Source:** plan **§3b** (approved 2026-12-14) · **§4a** (approved programme copy) · tenure matrix §3b.
 **Curriculum:** `AG structure v1.0` §2–§3 · `FDE structure v0.1` §1–§2 (quoted verbatim, never paraphrased).
 
@@ -141,3 +141,47 @@ Folder `1MEZaWKnQsgJkB0PcvMOPP0QLGr24QZz0`:
    downloadable PDF. Approved knowingly, or to revisit before the download goes live.
 3. **FDE is listed as Locked in the catalogue** while the bundle is sold with FDE included. Either
    the catalogue status is stale, or the bundle page needs a line on when FDE opens.
+
+## 8. Implementation report — Arena 2, local acceptance
+
+14/14 rows pass, 248 tests, Node build green. Report: `Docs/audit-files/brochure-download-acceptance.md`
+(their repo). Verified against §6 by the Founder's office, not by reading their code.
+
+**Two findings in the report that were not in the spec:**
+
+1. **The development server could serve private files through a filesystem URL.** Blocked before the
+   gated flow was built. This is the failure mode the §3 correction was written to prevent, found
+   independently and closed narrowly rather than by moving the files back into a served directory.
+2. **The old public draft PDFs (v1.0 / v1.1) were retired.** Correct: a superseded edition left
+   reachable is a version-discipline bug, and v1.1 was rejected copy.
+
+**One row is under-specified and needs naming.** Row 14 reads "required download headers". Confirm
+these four by name in the report, not the phrase "required": `Content-Type: application/pdf` ·
+`Content-Disposition: attachment; filename="<exact filename>"` · `Cache-Control: private, no-store` ·
+`X-Robots-Tag: noindex`. A row that says "required" is the same defect as a row that says "anywhere".
+
+**The tree moved after global QA.** B-15 was issued against the pre-brochure tree; this lands
+changes to routing, a new route, a new migration and a new env var. The B-15 report will describe a
+tree that is not the one that ships. A delta pass over B-15 §5–§7 on the current tree is required
+before deploy, or the global QA evidence is stale on arrival.
+
+**Token in the query string — accepted, with a named residual.** `GET /api/brochure?variant=&token=`
+puts the token in access logs, CDN logs and browser history. Accepted because the artefact is public
+marketing collateral (confidentiality risk ≈ zero), the token is single-use, 24-hour and
+variant-bound, and the exposure requires log access. Mitigation: query-string redaction at ingress
+and CDN. **The eventual fix, for the next contract revision — not now:** accept the token in a POST
+body and stream the response, which removes it from every URL. Do not reopen this mid-launch.
+
+## 9. Deploy prerequisites (blocking go-live, not this build)
+
+| # | Prerequisite | Owner |
+|---|---|---|
+| 1 | Migration 005 applied to the real database | Engineering |
+| 2 | The four approved PDFs placed at `assets/brochure/` in the deployed artefact | Engineering |
+| 3 | `BROCHURE_TOKEN_SECRET` set in the real environment | Engineering |
+| 4 | Query-string redaction at CDN / ingress | Engineering |
+| 5 | B-15 delta pass on the current tree | Arena 2 |
+| 6 | Host checklist executed; timers active | Engineering |
+
+Until 1–4 are done the preview shows an honest failure. That is the correct behaviour: a brochure
+download that silently succeeds over a failed lead write is worse than one that fails loudly.
