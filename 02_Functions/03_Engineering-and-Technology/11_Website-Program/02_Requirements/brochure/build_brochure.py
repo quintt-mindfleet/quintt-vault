@@ -24,7 +24,7 @@ from reportlab.platypus import (BaseDocTemplate, Frame, NextPageTemplate, PageBr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "fonts")
-OUT = os.path.join(HERE, "out")
+OUT = os.path.join(HERE, "pdf")
 
 PLUM = HexColor("#3D1219")
 RICE = HexColor("#F7E9D7")

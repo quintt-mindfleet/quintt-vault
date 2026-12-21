@@ -5,10 +5,10 @@ regeneration follows the vault, so the brochure cannot drift from the curriculum
 
 | File | Audience | Prices shown |
 |---|---|---|
-| `out/quintuple-academy-individual-v1.0.pdf` | individual learners | **yes** — the only variant with prices |
-| `out/quintuple-academy-college-government-v1.0.pdf` | government colleges | no — quoted per deployment |
-| `out/quintuple-academy-college-private-v1.0.pdf` | private colleges | no — quoted per deployment |
-| `out/quintuple-academy-organisation-v1.0.pdf` | organisations | no — quoted per deployment |
+| `pdf/quintuple-academy-individual-v1.0.pdf` | individual learners | **yes** — the only variant with prices |
+| `pdf/quintuple-academy-college-government-v1.0.pdf` | government colleges | no — quoted per deployment |
+| `pdf/quintuple-academy-college-private-v1.0.pdf` | private colleges | no — quoted per deployment |
+| `pdf/quintuple-academy-organisation-v1.0.pdf` | organisations | no — quoted per deployment |
 
 ## Rebuild
 
