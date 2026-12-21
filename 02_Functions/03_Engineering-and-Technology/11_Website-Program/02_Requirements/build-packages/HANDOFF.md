@@ -4,7 +4,7 @@
 
 | | this account | Arena 2 |
 |---|---|---|
-| repo | `quintt-mindfleet/quintt-vault` (private, internal) | `quintt-ai/quintt` (public site code) |
+| repo | `quintt-mindfleet/quintt-vault` (private, internal) | `quintt-ai/quintt` (**private** — corrected by Founder 2026-12-21; this row previously said "public site code", which was wrong and caused a false alarm about the brochure PDFs) |
 | sees | `02_Requirements/`, `build-packages/`, `DESIGN.md` | only its own repo |
 | does not see | — | this vault, `wireframes/`, the Drive folder |
 
