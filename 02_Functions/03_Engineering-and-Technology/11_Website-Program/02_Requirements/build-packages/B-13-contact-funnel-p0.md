@@ -1,0 +1,324 @@
+# B-13 · Contact funnel P0 — build package
+
+**Status:** issued as an inline work order (Arena 2 has no repo access).
+**Architecture:** `contact-funnel-architecture-v0.1.md` §1–§14.
+**Replaces:** `contact-and-lead-db-requirements-v1.0.md` where the two differ.
+**Unblocks:** Contact row 9 · `/contact` deployability · the Privacy Notice's purpose list.
+
+---
+
+## 0. Build constraint
+
+Deployment has not been executed. There is no live RDS, no verified SES domain, no provisioned secrets.
+
+So the build targets **interfaces, not infrastructure**:
+
+| Concern | P0 (now) | At deploy |
+|---|---|---|
+| Database | Postgres 16 in Docker, SQL migrations | RDS in `ap-south-1`, same migrations |
+| Mail | Mailpit (SMTP catcher) | SES, verified domain |
+| CRM | `CrmAdapter` → `LocalLogAdapter` | `CrmAdapter` → `HubSpotAdapter`, token from Secrets Manager |
+| Abuse | self-hosted PoW, DB rate limits | same, plus WAF rule |
+
+Nothing in P0 may import an AWS SDK at module scope in a way that breaks local start. Adapters are selected by env.
+
+---
+
+## 1. Schema — nine tables
+
+```sql
+create extension if not exists pgcrypto;
+
+create table organisations (
+  id uuid primary key default gen_random_uuid(),
+  name text not null,
+  name_norm text not null,
+  domain text,
+  industry text,
+  size_band text,
+  institution_type text,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+create unique index org_domain_uq on organisations(domain) where domain is not null;
+create index org_name_norm_idx on organisations(name_norm);
+
+create table contacts (
+  id uuid primary key default gen_random_uuid(),
+  email_norm text not null unique,
+  full_name text,
+  role text,
+  organisation_id uuid references organisations(id),
+  first_seen timestamptz not null default now(),
+  last_seen timestamptz not null default now(),
+  status text not null default 'active'
+    check (status in ('active','erased','suppressed')),
+  consent_version text,
+  erasure_requested_at timestamptz
+);
+
+create table submissions (
+  id uuid primary key default gen_random_uuid(),
+  contact_id uuid not null references contacts(id),
+  organisation_id uuid references organisations(id),
+  intent_key text not null,
+  intent_raw text,
+  source_page text,
+  source_param text,
+  payload jsonb not null default '{}'::jsonb,
+  free_text text,
+  priority smallint not null default 3,
+  queue text not null,
+  owner text,
+  state text not null default 'new'
+    check (state in ('new','acknowledged','in_conversation','qualified',
+                     'proposal','procurement','won','lost','spam','duplicate','erased')),
+  idempotency_key text not null unique,
+  created_at timestamptz not null default now(),
+  respond_by timestamptz,
+  first_response_at timestamptz,
+  closed_at timestamptz,
+  close_reason text
+);
+create index sub_state_idx on submissions(state, created_at);
+create index sub_contact_idx on submissions(contact_id);
+
+create table consent_events (
+  id uuid primary key default gen_random_uuid(),
+  contact_id uuid not null references contacts(id),
+  submission_id uuid references submissions(id),
+  purpose text not null check (purpose in ('enquiry','marketing')),
+  granted boolean not null,
+  notice_version text not null,
+  surface text not null check (surface in ('form','brochure')),
+  ip_hash text,
+  ua_hash text,
+  created_at timestamptz not null default now(),
+  withdrawn_at timestamptz
+);
+create index consent_contact_idx on consent_events(contact_id, purpose);
+
+create table state_history (
+  id uuid primary key default gen_random_uuid(),
+  submission_id uuid not null references submissions(id),
+  from_state text,
+  to_state text not null,
+  actor text not null,
+  reason text,
+  created_at timestamptz not null default now()
+);
+
+create table routing_rules (
+  intent_key text primary key,
+  queue text not null,
+  priority smallint not null,
+  sla_minutes int not null,
+  notify_to text[] not null default '{}',
+  active boolean not null default true
+);
+
+create table notifications (
+  id uuid primary key default gen_random_uuid(),
+  submission_id uuid not null references submissions(id),
+  channel text not null,
+  template text not null,
+  provider_id text,
+  status text not null check (status in ('queued','sent','failed')),
+  error text,
+  sent_at timestamptz
+);
+
+create table audit_log (
+  id uuid primary key default gen_random_uuid(),
+  actor text not null,
+  action text not null,
+  entity text not null,
+  entity_id uuid,
+  before jsonb,
+  after jsonb,
+  created_at timestamptz not null default now()
+);
+
+create table suppression (
+  email_norm text primary key,
+  reason text not null check (reason in ('erasure','marketing_optout','complaint')),
+  created_at timestamptz not null default now()
+);
+
+create table mirror_map (
+  entity_type text not null,
+  local_id uuid not null,
+  system text not null default 'hubspot',
+  external_id text not null,
+  synced_at timestamptz not null default now(),
+  primary key (entity_type, local_id, system)
+);
+
+create table rate_events (
+  id bigserial primary key,
+  scope text not null,
+  key_hash text not null,
+  created_at timestamptz not null default now()
+);
+create index rate_events_lookup on rate_events(scope, key_hash, created_at);
+```
+
+**Append-only by policy:** `consent_events`, `state_history`, `audit_log`. No UPDATE or DELETE paths exist in application code.
+
+---
+
+## 2. Endpoint contract — `POST /api/contact`
+
+Request:
+
+```json
+{
+  "intent_key": "security-review",
+  "source_page": "/security",
+  "source_param": "security_closing_discuss",
+  "contact": { "name": "…", "email": "…", "organisation": "…", "role": "…" },
+  "fields": { "questionnaire_handoff": "…" },
+  "free_text": "…",
+  "consent": { "enquiry": true, "marketing": false },
+  "notice_version": "2026-12",
+  "hp": "",
+  "pow": { "challenge": "…", "solution": 12345 },
+  "idempotency_key": "uuid-v4"
+}
+```
+
+Responses:
+
+| Code | Body | When |
+|---|---|---|
+| 201 | `{ok:true, submission_id, received_at}` | stored |
+| 200 | `{ok:true, submission_id, replayed:true}` | same idempotency key |
+| 400 | `{ok:false, code:"invalid", fields:{…}}` | validation |
+| 403 | `{ok:false, code:"challenge_failed"}` | PoW failed |
+| 429 | `{ok:false, code:"rate_limited", retry_after}` | limits |
+| 503 | `{ok:false, code:"store_unavailable"}` | DB unreachable |
+
+**Never 200 with a success body over a failed write.** The client shows success only on 201/200-with-replay.
+
+**Validation:** zod schema shared between client and server. `email` RFC-lite plus MX-free format check. `free_text` ≤ 4000 chars, HTML stripped. `name` ≤ 120. Body ≤ 32 KB. Origin header must equal the site origin.
+
+**Anti-abuse:** `GET /api/contact/challenge` returns `{challenge, salt, difficulty}`; solution verified server-side within 5 minutes. `hp` non-empty → 400 `code:"invalid"` without a stored row. Rate limits: 5/IP-hour, 3/email-day, both from `rate_events`.
+
+**IP handling:** `ip_hash = substr(hmac_sha256(ip, IP_PEPPER), 1, 16)`. Raw IP never stored, never logged.
+
+---
+
+## 3. Write path, in one transaction
+
+1. normalise email → `email_norm`
+2. `contacts` upsert on `email_norm`, touch `last_seen`
+3. `organisations` upsert by domain, **excluding free-mail domains** (gmail, yahoo, outlook, hotmail, rediffmail, icloud, proton)
+4. `submissions` insert; `respond_by` computed from `routing_rules` + business calendar (Mon–Fri, 09:00–19:00 IST; after-hours rolls to next business day)
+5. `consent_events` insert — **two rows always**: `enquiry` (must be true) and `marketing` (true/false)
+6. `state_history` insert (`→ new`, actor `system`)
+7. `audit_log` insert (`submission.created`)
+8. commit, then enqueue acknowledgement + mirror
+
+**Dedupe:** same `email_norm` + same `intent_key` within 10 minutes → mark the new row `duplicate`, return the existing id.
+
+---
+
+## 4. Routing seeds
+
+| intent_key | queue | priority | sla_minutes |
+|---|---|---|---|
+| security-review | founder | 1 | 540 |
+| campus-briefing | founder | 1 | 540 |
+| distribution-operation | founder | 1 | 540 |
+| studio-requirement | founder | 2 | 540 |
+| studio-agency | founder | 3 | 540 |
+| evidence | founder | 2 | 540 |
+| talk | founder | 3 | 540 |
+| cohort | programme | 2 | 540 |
+| fqp | programme | 2 | 540 |
+| enrol | programme | 3 | 540 |
+
+`540` minutes = same business day. **Target only — never printed on the page until measured for 30 days.**
+
+---
+
+## 5. Acknowledgement mail
+
+Via `MailAdapter`. Template: received, what happens next, no response-time promise, no marketing, one line on consent withdrawal, no tracking pixel, plain text plus minimal HTML. Sent once per submission; `notifications` row records provider id.
+
+**No SLA sentence.** The page's copy stays exactly as shipped.
+
+---
+
+## 6. HubSpot mirror
+
+Worker run by cron, batch of 50 unsynced submissions, idempotent:
+
+- contact upsert by email → `mirror_map`
+- company upsert by domain → `mirror_map`
+- deal create in the one pipeline, stage `New`
+- `qt_` properties written; consent properties read-only in the UI
+- state changes push stage updates using a stage-id map from config
+- 429/5xx → exponential backoff, dead-letter at 5 attempts
+- deletion on erasure (contact delete via API)
+
+**Never** sends: passwords, tokens, learner data, marketing email.
+
+---
+
+## 7. Retention, erasure, audit
+
+- **Retention job** nightly: submissions where `contacts.last_seen < now() - interval '12 months'` → PII nulled, `state='erased'`, audit row kept.
+- **Erasure**: `npm run erase -- --email <x>` → null PII, `contacts.status='erased'`, `suppression` row, HubSpot delete, audit row with actor `admin`.
+- **Suppression** blocks re-creation as `active`.
+- **Audit** covers: creation, state change, erasure, consent withdrawal, mirror failure.
+
+---
+
+## 8. Page wiring
+
+Remove the pre-launch block from `/contact`. States: idle · validating · submitting · success · error. Success renders on 201/200 only. 503 renders the honest failure sentence, **and the page remains deployable only when a real store answers**.
+
+---
+
+## 9. Acceptance — sixteen rows
+
+| # | Row |
+|---|---|
+| 1 | nine tables exist, migrations idempotent, `migrate` from empty DB |
+| 2 | 201 on valid submission; row count +1 |
+| 3 | success body only over a committed row — kill the DB mid-request, expect 503 |
+| 4 | two `consent_events` per submission; `enquiry` never false |
+| 5 | marketing unticked by default; server stores false unless sent true |
+| 6 | idempotency: same key twice → one row, 200 replay |
+| 7 | dedupe: same email+intent within 10 min → `duplicate`, existing id |
+| 8 | 5/IP-hour and 3/email-day enforced; 429 with `retry_after` |
+| 9 | honeypot filled → 400, zero rows |
+| 10 | PoW: wrong solution → 403; expired → 403 |
+| 11 | raw IP absent from all tables and all logs; only 16-char hash |
+| 12 | `respond_by` respects business calendar (Fri 19:30 → Mon 19:00) |
+| 13 | ack mail sent once, contains no time promise, no pixel |
+| 14 | mirror idempotent: run twice → one contact, one company, one deal |
+| 15 | erasure nulls PII, writes suppression + audit, removes CRM contact |
+| 16 | retention job purges >12 months idle, keeps audit |
+
+**Logs discipline:** every acceptance run greps the full log output for the test email address and the free-text marker; a hit is a fail.
+
+---
+
+## 10. Out of scope for P0
+
+Internal admin UI · SLA breach alerting · dashboards · brochure modal · attribution · scoring · WAF · CDN. P1 items, in that order.
+
+---
+
+## 11. Still needing the Founder
+
+| # | Item | Blocks |
+|---|---|---|
+| OPEN-3a | Who owns first response | The name in `owner`; SLA is unenforceable without it |
+| OPEN-5 | Grievance officer | Privacy Notice + grievance page |
+| OPEN-6 | HubSpot data-hosting region | Privacy Notice processor wording |
+| OPEN-7 | Fallback address | Contact row 9 deployability |
+
+None of these block P0 construction. All block the deploy.
