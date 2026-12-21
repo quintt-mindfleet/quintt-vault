@@ -227,3 +227,25 @@ New → Acknowledged → In conversation → Qualified → Proposal sent → Pro
 - **B2C and B2B are separated by property, not by pipeline**: views filtered on `qt_intent` (`enrol` = learner, everything else = institution). This is what the single-pipeline limit actually costs, and it costs little.
 
 **Loss reasons:** no budget · no fit · timing · chose competitor · unresponsive · duplicate. Required on every `Closed Lost`.
+
+---
+
+## 14. HubSpot onboarding — what was accepted, changed and refused
+
+| Step | Offered | Decision | Why |
+|---|---|---|---|
+| 1 | Business description, audience | **Replaced** | Scraped the old live narrative; named no product |
+| 2 | Six "first goal" options | **Track institutional deals** | The only one whose scaffold matches post-arrival work |
+| 4 | 8 qualification properties | **Accepted** | Semantically right; 4 edits afterwards (dropdowns, dedupe) |
+| 5 | 6-stage student enrolment funnel | **Edited** | Wrong buying motion; `Procurement / PO` added, `Payment Pending` deleted |
+| 6 | 5-report sales dashboard | **Skipped** | No data yet; two reports need figures nobody agreed to |
+
+**Dashboard reasoning.** `Deal closed totals vs goal` and `Sales forecast by deal stage` both require a target and deal amounts that do not exist. An empty chart is harmless; a chart against an invented goal becomes a number someone repeats in a meeting. The bridge account does not need to manufacture instrumentation — and since the custom CRM is coming, HubSpot dashboard work is throwaway.
+
+**Instead — three saved views, thirty seconds each:**
+
+1. `Needs first response` — stage `New` or `Acknowledged`, oldest first. This is the same-day SLA, made visible.
+2. `Learner enquiries` — `qt_intent = enrol`.
+3. `Institutional live` — stage `In conversation` or `Qualified`.
+
+**Real reporting is built on the RDS data in P2**, where time-in-stage is a query rather than a widget: submissions by intent and week, time to first response p50/p90, conversion by intent, loss reasons.
