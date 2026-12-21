@@ -5,7 +5,8 @@ operator.
 **Remit:** Arena 2 builds the website. Arena 2 does not hold production credentials, does not apply
 migrations to the real database, and does not deploy. Anything requiring those is out of scope and is
 reported as such — which is what B-17 Task 0 correctly did.
-**Gate:** this package is closed when T1–T7 are reported and the delta QA has a per-row verdict. Then
+**Gate:** this package is closed when T1–T7 are reported and all ten T5 checks are pass or
+not-applicable with a reason. Then
 the repository is tagged and pulled to the operator machine.
 
 ---
@@ -64,22 +65,29 @@ Both were carried from B-15 §1. They are cosmetic and they are also the only tw
 that belong to the build. Either fix them or state that they ship as known defects — carried twice
 now, so decide rather than carry a third time.
 
-## T5 — Delta QA, ten rows, per-row verdict
+## T5 — Ten checks, ten verdicts
 
-Re-run the delta rows from B-15 §5–§7 against the tree that would ship. Report each row as **pass**,
-**fail**, or **not-applicable**, with the evidence that settles it. Do not summarise; ten rows, ten
-verdicts.
+Run each against the tree that would ship. Report **pass**, **fail**, or **not-applicable**, with the
+evidence that settles it. Ten verdicts, not a summary. This list is the whole of it — you do not need
+any other document to complete it.
 
-Two rows are expected to fail and are the reason this order exists:
+| # | Check | Evidence that settles it |
+|---|---|---|
+| 1 | Every `intent_key` reaches storage: submission row + consent row written together | one submit per intent, rows shown |
+| 2 | Dedupe: same email + same intent inside 10 minutes returns 200 without a second row | two submits 30 s apart, count shown |
+| 3 | Routing: owner and priority resolve for every intent, including `brochure` → programme queue p3, 540 min | resolved table, all intents |
+| 4 | `respond_by` computed Mon–Fri 09:00–19:00 IST from a submit at 20:00 Friday | computed timestamp shown |
+| 5 | Retention enumeration includes `brochure` — a brochure lead older than the window appears in the plan | the list, with `brochure` present |
+| 6 | Erasure enumeration includes `brochure` — PII scrubbed, audit row retained | before/after rows |
+| 7 | CRM mirror sends `brochure` leads like every other intent, with `qt_intent` set | mirrored deal or payload |
+| 8 | Token: single-use, 24 h, variant-bound. Replay → 403. Cross-variant → 403. Unknown variant → 400 | four responses |
+| 9 | Rate limits enforced: 5/IP/hour, 3/email/day, 429 with no row written | the responses |
+| 10 | Database failure returns 503, never 200 over a failed write | induced failure, response shown |
 
-- **Row 5 — retention and erasure enumerations.** Both run from lists. A `brochure` intent added
-  after those lists were written will be silently out of scope. Enumerate the lists and show
-  `brochure` present in each.
-- **Row 6 — CRM mirror.** Confirm brochure leads mirror to HubSpot like every other intent, with
-  the same property set and the same `qt_intent` handling.
-
-If either fails, fix it in this package and re-run. A funnel that stores brochure leads outside its
-own retention and erasure scope cannot ship.
+**Rows 5, 6 and 7 are the reason this package exists.** Retention, erasure and the CRM mirror all run
+from lists written before `brochure` existed; a new intent escapes them silently, and a funnel that
+stores brochure leads outside its own retention and erasure scope cannot ship. If any of the three
+fails, fix it here and re-run that row.
 
 ## T6 — Name the four headers
 
