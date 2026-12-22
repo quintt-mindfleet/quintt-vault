@@ -3,7 +3,7 @@ title: "Academy Programme Catalogue and Delivery Roadmap"
 type: registry
 status: living
 version: v1.0
-last_updated: 2026-11-12
+last_updated: 2026-12-21
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -35,7 +35,7 @@ A programme catalogue: what the Academy offers, what state each programme is in,
 | Programme | Status | Content | Voice |
 |---|---|---|---|
 | **AI Governance** | **Live** — 25 lessons (Tier 1 ×10, Tier 2 ×15) | Assessment-gated; certificate on viva pass | Pre-recorded voiceover: launch batch WS-T1 S01–S10, English + Tamil; live voice tutor 4:30–6:30 PM window |
-| **FDE** (Forward Deployed Engineer) | **Locked** — not live | 36 modules, seeded into local PG; migrates to RDS in the same cutover event | Voiceover batch follows the AI Governance launch batch |
+| **FDE** (Forward Deployed Engineer) | **Locked** — sellable; content locked at v0.1, module build follows the AG launch | 5 modules · 12 units · 36 lessons; seeded into local PG, migrates to RDS in the same cutover event | Voiceover batch follows the AI Governance launch batch |
 
 Both programmes require AI Governance completion before FDE — a learner cannot enter FDE directly.
 
@@ -109,3 +109,4 @@ A visitor reaches `learn.quintt.co.in`, signs up, enrolls in AI Governance, and 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-12 | Initial document. Programme pivot recorded: Fly deactivated; tutor forced to AWS; Mantle locked; RDS immediate; TTS two-deployment plan; launch definition; decision log M1–M7. |
+| v1.0 | 2026-12-21 | FDE correction: "36 modules" → 5 modules · 12 units · 36 lessons, per the FDE programme definition and the Academy page. Status clarified as sellable with content locked; confirmed by the Founder. |
