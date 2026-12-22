@@ -15,15 +15,15 @@ related:
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[BUILD-B1-fde-learner-content-pack-v1.0]]"
   - "[[BUILD-B1-Results-20261113-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|_Learner-Pack-Manifest-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-CAS-Addendum-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|_Learner-Pack-Manifest-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-CAS-Addendum-v1.0]]"
 tags: [results, quintuple-academy, G1, P1, fde, runtime-metadata, evidence]
 ---
 
 # RESULTS-QA-G1-P1 — FDE runtime-metadata contract reconciliation
 
-> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index]].
 
 
 ## Verdict

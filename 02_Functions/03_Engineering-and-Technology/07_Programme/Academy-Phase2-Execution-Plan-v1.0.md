@@ -21,14 +21,14 @@ related:
   - "[[Academy-Frontend-Completion-Plan-v1.0]]"
   - "[[ADR-ENG-003-Inference-Gateway-Without-LiteLLM-v1.0]]"
   - "[[AUDIT-RDS-002-post-cutover-verification-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-Programme-Blueprint-v1.0]]"
 vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/07_Programme/Academy-Phase2-Execution-Plan-v1.0.md"
 tags: [academy, phase-2, rds, fde, tts, cognito, backend-hardening, pmo]
 ---
 
 # Academy Phase 2 Execution Plan
 
-> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index]].
 
 
 > **Current-delivery authority update — 13 Nov 2026.** This is retained as the Phase 2 sequencing

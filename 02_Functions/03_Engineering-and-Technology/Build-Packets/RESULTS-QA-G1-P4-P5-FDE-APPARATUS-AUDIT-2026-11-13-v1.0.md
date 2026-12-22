@@ -11,14 +11,14 @@ related:
   - "[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]"
   - "[[RESULTS-QA-G1-P4-SOURCE-INVENTORY-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-CAS-Addendum-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-CAS-Addendum-v1.0]]"
 tags: [result, quintuple-academy, G1, P4, P5, fde, assessment, capstone, source-only]
 ---
 
 # QA G1/P4/P5 FDE Apparatus Audit Result
 
-> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index]].
 
 
 ## 1. Purpose and audit boundary

@@ -22,7 +22,7 @@ tags: [fde-programme, product-index, engineering, index]
 
 > **Function-level outline. Detailed files live in the FDE Programme.**
 >
-> The entries below are historical FDE reference material, removed from the current working tree by Founder direction. Links lead to the pre-removal Git snapshot; repository access is required. They are not automatically the current curriculum or build instructions. The approved learner lessons are in the programme’s `01_Modules/`; see [[fde-legacy-archive-and-approval-record-v0.1]].
+> The entries below are historical FDE reference material, removed from the current working tree by Founder direction. Links lead to the pre-removal Git snapshot; repository access is required. They are not automatically the current curriculum or build instructions. The approved learner lessons are in the programme’s `01_Modules/`; see [[fde-legacy-archive-and-approval-record]].
 
 ---
 

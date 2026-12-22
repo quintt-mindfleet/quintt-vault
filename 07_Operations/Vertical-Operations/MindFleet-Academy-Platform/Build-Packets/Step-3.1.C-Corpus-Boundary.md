@@ -8,7 +8,7 @@ owner: Founder (Anand Ganesan)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary]]"
   - "[Chapter-Authoring-Standard-v1.2](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Chapter-Authoring-Standard-v1.2.md)"
   - "[[Vault-Master-Architecture-v1.2]]"
   - "[[AI-ML-Infrastructure-Architecture-v1.0]]"
