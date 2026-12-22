@@ -147,3 +147,49 @@ proxy_set_header X-Real-IP $remote_addr;
 The code comment says as much: *"A configured header is trusted only when infrastructure strips
 client-supplied values."* Since the IP hash feeds dedupe and abuse limits, appending would let an
 attacker mint unlimited distinct "clients".
+
+## Database layer complete — 2026-12-21
+
+`npm run contact:migrate` applied **001 → 006 in order**, all as `website_app`. Fourteen relations,
+every one owned by `website_app`:
+
+```
+audit_log  brochure_tokens  consent_events  contacts  mirror_map  notifications
+organisations  rate_events  routing_rules  schema_migrations  state_history
+submission_idempotency_aliases  submissions  suppression
+```
+
+Six migrations, six `Applied` lines — including `006_dedupe_and_token_reissues`, the B-19 §1 fix.
+
+## TIER 1 for the `pg` driver: `sslmode=require` IS `verify-full`
+
+```
+Warning: The SSL modes 'prefer', 'require', and 'verify-ca' are treated as aliases for 'verify-full'.
+```
+
+`pg` 8 (via `pg-connection-string`) does **not** implement libpq's semantics. `require` performs full
+certificate verification, and Node's trust store does not contain the Amazon RDS CA, so the connection
+dies with:
+
+```
+code: 'UNABLE_TO_GET_ISSUER_CERT_LOCALLY'
+```
+
+The connection string must therefore carry the CA:
+
+```
+?sslmode=verify-full&sslrootcert=/etc/quintt/global-bundle.pem
+```
+
+with `global-bundle.pem` installed **mode 644** at `/etc/quintt/` because the service runs as a
+`DynamicUser`. Do not reach for `uselibpqcompat=true` — that disables verification entirely.
+
+## Two shell-layer traps, both hit in this deployment
+
+1. **`&` in a sourced env file.** `DATABASE_URL=…?sslmode=verify-full&sslrootcert=…` is parsed when
+   sourced as an assignment plus a **background job**, so the variable never reaches the foreground
+   shell. Symptom: `Error: DATABASE_URL is required` and psql falling back to a local socket.
+   **Quote every value** in `website.env`; systemd strips the quotes and bash needs them.
+2. **`$(cat /root/…)` inside a `sudo tee` heredoc runs as the invoking user**, not root. `/root` is mode
+   700, so it fails with *Permission denied* for a file that may not even exist. Either run the whole
+   block under `sudo bash -s <<'ROOT'`, or write to a path the invoking user owns.
