@@ -18,7 +18,7 @@ related:
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
   - "[[Academy-Platform-ADR-P004-Repo-Topology-v1.0]]"
-  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[Academy-Platform-System-Architecture-v1.0]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
@@ -80,7 +80,7 @@ Ownership in this programme is role-based. Do not bind personal names in this ca
 | **CTO–Engineering** | Engineering co-lead. Build execution ownership across Workstreams C (specs), D (technical gates), and E (engineering build). Tech KB co-authorship per [[Platform-Architecture-ADR-v1.0]] §4.3. |
 | **Education** | Curriculum content ownership. Assessment bank stewardship. RAGAS golden set authoring. Two-Consumer Split apparatus content ownership (answer keys, rubrics, trainer notes). |
 | **Counsel** | Legal instrument ownership: Enrollment Agreement, Bedrock DPA. DPDPA compliance sign-off. |
-| **Content** | Curriculum vault maintenance. `agent_scope: tutor` tagging discipline. Ingest contract compliance per [[academy-corpus-and-persona-knowledge-boundary-v1.1]]. |
+| **Content** | Curriculum vault maintenance. `agent_scope: tutor` tagging discipline. Ingest contract compliance per [[academy-corpus-and-persona-knowledge-boundary]]. |
 
 > **FLAG — Education Lead:** Role-to-person mapping for the Education function is pending formalisation. Do not bind a personal name here at v1.0.
 
@@ -138,7 +138,7 @@ The programme is structured into six workstreams (A–F). This charter describes
 
 | Priority | Specification | Governing authority |
 |---|---|---|
-| **1 — FIRST** | Assessment Engine spec | [[academy-corpus-and-persona-knowledge-boundary-v1.1]] §Two-Consumer Split mandates a separate non-RAG apparatus delivery path. This spec must be authored before any assessment-related build work begins. |
+| **1 — FIRST** | Assessment Engine spec | [[academy-corpus-and-persona-knowledge-boundary]] §Two-Consumer Split mandates a separate non-RAG apparatus delivery path. This spec must be authored before any assessment-related build work begins. |
 | 2 | Application Data Model + RLS spec (FLAG-DATA-MODEL) | [[Academy-Platform-System-Architecture-v1.0]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] D3 |
 | 3 | Backend Services spec: Learning Core, certificate engine, escalation queue (FLAG-BACKEND) | [[MindFleet-Academy-Platform-Blueprint]] §5, §11, D5, D7 |
 | 4 | Frontend spec: React 19 + TanStack Start / Cloudflare Workers (FLAG-FRONTEND) | Blueprint §3.1 |
@@ -232,7 +232,7 @@ Phase 1 does **not** ship until all four Launch Gates clear. These are hard stop
 
 | Gate | Gate criterion | Status | Governing source |
 |---|---|---|---|
-| **LG-1 — Assessment Engine Spec** | Assessment Engine spec authored and locked. The non-RAG apparatus delivery path is fully specified and build-ready. | ⏳ Not started | [[academy-corpus-and-persona-knowledge-boundary-v1.1]] §Two-Consumer Split |
+| **LG-1 — Assessment Engine Spec** | Assessment Engine spec authored and locked. The non-RAG apparatus delivery path is fully specified and build-ready. | ⏳ Not started | [[academy-corpus-and-persona-knowledge-boundary]] §Two-Consumer Split |
 | **LG-2 — RAGAS Golden Set + Calibration** | RAGAS golden Q&A set authored (question + ground-truth answer + source chunk triples). P-003 D-d abstention thresholds calibrated against the golden set. RAGAS CI gate wired to build pipeline. | ⏳ Not started | [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]] D-d; Tutor-Architecture §6 |
 | **LG-3 — Bedrock DPA** | AWS Data Processing Agreement for Bedrock (Mumbai ap-south-1) executed. DPDPA compliance sign-off obtained from Counsel. | ⏳ Not started | [[MindFleet-Academy-Platform-Blueprint]] §12 (DPDPA compliance layer) |
 | **LG-4 — Phase-1 RAGAS Release Gate** | RAGAS CI gate passes on the production build: faithfulness, answer relevance, context precision, and context recall all above calibrated thresholds. Build pipeline fails and does not deploy on gate failure. | ⏳ Not started | [[Academy-Platform-Tutor-Architecture-v1.0]] §6; [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]] D-d |
@@ -324,7 +324,7 @@ This programme builds what the six locked and living architecture documents spec
 | [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] | **Locked** | LiteLLM gateway (mandatory abstraction layer); AWS Bedrock-Claude Sonnet + Haiku (Mumbai ap-south-1); nomic-embed-text v1.5 local inference (Mac Mini Pro); model-swap seam architecture |
 | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] | **Locked** | pgvector HNSW cosine 768-dim; Supabase Postgres India region; `tenant_id` + RLS at vector layer; no second datastore in Phase 1 |
 | [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]] | **Locked** | Heading-aware chunking (256–512 tokens, 10–20% overlap); hybrid dense+sparse retrieval + RRF fusion; configurable RAGAS-calibrated abstention thresholds; RAGAS CI gate (Phase 1 release gate) |
-| [[academy-corpus-and-persona-knowledge-boundary-v1.1]] | **Locked** | Allowlist ingest (`agent_scope: tutor` fail-closed); Two-Consumer Split (Tutor RAG path vs. Assessment Engine non-RAG path); scaffolding exclusion; chunk metadata schema |
+| [[academy-corpus-and-persona-knowledge-boundary]] | **Locked** | Allowlist ingest (`agent_scope: tutor` fail-closed); Two-Consumer Split (Tutor RAG path vs. Assessment Engine non-RAG path); scaffolding exclusion; chunk metadata schema |
 | [[Academy-Platform-Tutor-Architecture-v1.0]] | **Living** | Tutor LCM (Brain / Eyes / Hands); Governance Cycle per-turn (5 stages); AGF Rules 1/5/6; per-turn audit log schema (10 required fields); abstention contract; TAP v1 read-only profile |
 | [[Academy-Platform-System-Architecture-v1.0]] | **Living** | Platform topology; 8-Layer Architecture mapping; 19-component inventory (9 specified, 10 forward-ref); request lifecycle; multi-tenancy seams; all FLAG-* forward references that Workstream C must close |
 

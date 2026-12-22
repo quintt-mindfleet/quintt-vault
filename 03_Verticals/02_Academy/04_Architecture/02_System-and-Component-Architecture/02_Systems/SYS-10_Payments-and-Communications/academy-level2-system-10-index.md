@@ -1,0 +1,38 @@
+---
+title: "Academy Level 2 — SYS-10 Payments and Communications navigation"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-sys-10-payments-communications-architecture]]", "[[academy-system-and-component-architecture-v1.1]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/02_System-and-Component-Architecture/02_Systems/SYS-10_Payments-and-Communications/academy-level2-system-10-index.md"
+tags: [academy, architecture, navigation, level-2, draft]
+---
+
+# SYS-10 — Payments and Communications
+
+**Level 2 authority:** [[academy-system-and-component-architecture-v1.1|integrated system/component architecture §6]]. **Approved logical system architecture (in this folder):** [[academy-sys-10-payments-communications-architecture|open system architecture]]. **Related Level 3 source:** [[academy-sys-10-payments-communications-specification|approved system specification]]. The architecture was relocated without content changes; the system specification remains in its existing location. Both retain their original scope and status.
+
+**Components:** [[academy-level2-components-system-10-index|component navigation for this system]].
+
+## Foundational source mapping (draft review)
+
+These rows come from the grouped source traces, not a verified exhaustive clause-by-clause inventory. A system reference does not independently approve an operation or imply implementation.
+
+| Foundation and section | Mapped responsibility from prior trace | Detailed trace |
+|---|---|---|
+| [[academy-authorization-architecture|Authorization]] §2.3–2.5 | One associated email/account, at most two addresses and one active; verified addition, expiry, recovery and organisation conditions. | [[academy-foundation-l2-l4-trace-authorization|finding and Level 4 evidence]] |
+| [[academy-authorization-architecture|Authorization]] §4.5–4.6; §5 | Quintuple assigns faculty/assessors; payment, invitation, programme entitlement, seat and credit are distinct. | [[academy-foundation-l2-l4-trace-authorization|finding and Level 4 evidence]] |
+| [[academy-tutor-architecture|Tutor]] §10 | Reminders and re-engagement should be balanced, contextual and under learner control. | [[academy-foundation-l2-l4-trace-tutor|finding and Level 4 evidence]] |
+
+**Outstanding:** Resolve the precise source-to-responsibility mapping, gaps and conflicts before claiming Level 2 completeness. No extra architecture file, system or component is implied by this navigation.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Created navigation to existing approved sources and draft trace; no source amended or approval implied. |
+| v0.1 | 2026-11-23 | Linked approved logical architecture relocated into this Level 2 folder; its content is unchanged. |

@@ -16,15 +16,15 @@ related:
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]"
   - "[[BUILD-SCHEMA-017-activity-submissions-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|_Learner-Pack-Manifest-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-CAS-Addendum-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|_Learner-Pack-Manifest-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-CAS-Addendum-v1.0]]"
 tags: [build-packet, quintuple-academy, G1, P2, academy-platform, activity-submissions, fde]
 ---
 
 # BUILD-QA-G1-P2 — activity/evidence contract source audit
 
-> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index]].
 
 
 > **Packet class: read-only preflight.** This is the only authorized P2 activity in this

@@ -9,7 +9,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
-  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary]]"
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"

@@ -12,7 +12,7 @@ persona_routing: [masterpod, ctopod, pmopod, engineer]
 related:
   - "[[vault-renaming-and-organisation-plan-v1.0]]"
   - "[[Academy-Phase2-Execution-Plan-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-Programme-Blueprint-v1.0]]"
   - "[[Academy-Auth-Migration-Plan-Cognito-v1.0]]"
   - "[[RESULTS-RDS-COGNITO-FOUNDER-ACCEPTANCE-2026-11-13-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
@@ -22,7 +22,7 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 
 # Quintuple Academy Completion and Production-Live Plan
 
-> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index]].
 
 
 > **Execution authority.** This is the controlling delivery sequence for completing and taking

@@ -2,7 +2,7 @@
 
 **Status:** issued, one work order (ten sections).
 **Source of record:** `website-content-narrative-plan-v1.0.md` **§4a** — APPROVED (Founder 2026-12-14). Supersedes §4 where they differ.
-**Verified this session:** `C32`, `C15`, `C34`, `C35`, `C36`–`C38`, `C45`; AG and FDE promises from `ag-programme-purpose-and-promise-v1.1.md` and `fde-programme-purpose-and-promise-v0.2.md`; module and stage titles from `academy-four-programme-credit-weight-proposals-v1.1.md`.
+**Verified this session:** `C32`, `C15`, `C34`, `C35`, `C36`–`C38`, `C45`; AG and FDE promises from `ag-programme-purpose-and-promise.md` and `fde-programme-purpose-and-promise.md`; module and stage titles from `academy-four-programme-credit-weight-proposals-v1.1.md`.
 
 ---
 
@@ -107,7 +107,7 @@ Three of the four approved numbers publish, all attributable. The Forrester figu
 ### 5 · AG detail
 
 - h2 (display): **The foundation.**
-- promise (text, locked verbatim — `ag-programme-purpose-and-promise-v1.1.md`):
+- promise (text, locked verbatim — `ag-programme-purpose-and-promise.md`):
   > **An AG graduate can analyse a defined AI-enabled use case, identify and prioritise its risks, develop a proportionate governance and data approach, and explain and defend the reasons, evidence and limits of that approach.**
 - eight module rows, mono `M01`–`M08`, vault titles:
   1. AI as an organisational system
@@ -124,7 +124,7 @@ Three of the four approved numbers publish, all attributable. The Forrester figu
 ### 6 · FDE detail
 
 - h2 (display): **The role.**
-- promise (text, locked verbatim — `fde-programme-purpose-and-promise-v0.2.md`):
+- promise (text, locked verbatim — `fde-programme-purpose-and-promise.md`):
   > **A learner develops the understanding and practical judgment to frame a problem, learn the relevant technologies, work effectively with a coding agent to build a bounded application, examine and test the result, and explain a path to its adoption or commercial use.**
 - five stage rows, mono `F1`–`F5`, vault titles, one project carried through all five:
   1. Foundations and Core Engineering
