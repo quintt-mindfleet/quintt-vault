@@ -1,0 +1,63 @@
+# B-29 · Production cutover — v1.0.3 serving www.quintt.co.in
+
+**2026-12-22 00:11 UTC.** The public site moved from `candidate-2a41994` to release **`v1.0.3`
+(`e80d074`)**, built on the host for `linux-arm64`.
+
+## What changed
+
+| Item | Before | After |
+|---|---|---|
+| Unit | base + drop-in `90-candidate-2a41994.conf` | one base unit, no drop-ins |
+| WorkingDirectory / ExecStart | `/opt/quintt/releases/candidate-2a41994` | `/opt/quintt/current` |
+| Node | `node-22` on the candidate path | `node-22` on the symlink |
+| Environment | none | `EnvironmentFile=/etc/quintt/website.env` |
+| Port | 3000 | 3000 (unchanged — nginx untouched) |
+
+`/opt/quintt/current` → `/opt/quintt/releases/v1.0.3`. Every future deploy is `ln -sfn` + restart.
+
+**No nginx change was required.** `quintt-website.conf` already carried
+`proxy_set_header X-Forwarded-For $remote_addr;` — a replace, not an append — so the hashed client IP
+cannot be forged. That was verified before cutover, not assumed.
+
+## Verified after cutover, at the public hostname
+
+```
+https://www.quintt.co.in/                      200
+<title>Quintuple Technology | Governed AI Infrastructure
+/assets/brochure/…-individual-v2.0.pdf         404
+/stats/script.js                               404
+```
+
+Earlier, on the second port before switching: `home 200`, `mindfleet 200`, `pdf-direct 404`,
+`api-get 400`, `stats-js 404`. `POST /api/brochure` → `405` (it is a GET endpoint).
+
+## Rollback, retained
+
+`/root/quintt-website.service.base.bak` and `/root/90-candidate-2a41994.conf.bak` reproduce the old
+service exactly. `/opt/quintt/releases/candidate-2a41994` is untouched.
+
+## Environment — `/etc/quintt/website.env`, mode 600, root-owned
+
+Read by systemd as root and passed in, so a `DynamicUser` service never needs file permission on it.
+`global-bundle.pem` is 644 at `/etc/quintt/` for the `sslrootcert` parameter.
+
+Secrets generated on the host and never transmitted: `db.pass`, `pow.secret`, `ip.pepper`,
+`brochure.secret` — all in `/etc/quintt/`, 600.
+
+## Not yet done
+
+- Three systemd timers (notifications, mirror, retention).
+- One real enquiry, verified in SQL: submission + two consent rows + notification + brochure token.
+- SMTP credentials — `MAIL_ADAPTER=smtp` with no host configured means notifications will fail.
+- `CRM_ADAPTER=local-log` — HubSpot mirror deliberately off until token, pipeline and stage map exist.
+- Two Fly DNS records still in Wix.
+- `learn.quintt.co.in` still on `15.252.127.161`; its 301 to the Academy host is deferred to launch.
+
+## The acceptance harness cannot run here
+
+`scripts/contact/acceptance.ts` requires **both** `CONTACT_TEST_DISPOSABLE=yes` **and** a database whose
+host is `localhost`/`127.0.0.1`. It is a development harness, by design unrunnable against RDS. The
+proof of the funnel is therefore a real enquiry plus SQL, not that script.
+
+**Never put `CONTACT_TEST_DISPOSABLE` in the production env file** — it is the interlock that stops a
+test script from writing to, or clearing, real tables.
