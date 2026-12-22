@@ -41,3 +41,38 @@ and it belongs with the CDN decision.
 - `v1.0.4` tag not yet created. Tag **after** a verified deploy, never before.
 - Two Fly DNS records still present in Wix.
 - `learn.quintt.co.in` still on `15.252.127.161`; its 301 to the Academy host is deferred to launch.
+
+## The `x-release` header: the variable is `GIT_SHA`
+
+```js
+const sha = (process.env.GIT_SHA || "unknown").trim();
+```
+
+Not `RELEASE_IDENTITY`. `RELEASE_IDENTITY` in `/etc/quintt/website.env` has no effect on the header at all —
+it is written at build time into `src/build-info.json` and served from the bundle. Setting the runtime
+variable only creates a contradiction.
+
+**Corrected deploy step — the build line is:**
+
+```bash
+sudo env GIT_SHA="$(sudo git rev-parse --short HEAD)" VITE_ANALYTICS_ENABLED="false" npm run build
+sudo env VITE_ANALYTICS_ENABLED="false" npm run build:academy-launch
+sudo chmod -R a+rX .output dist
+```
+
+`v1.0.4` tagged and pushed from `main` at `881313b`, after the deploy was verified — tag follows deploy,
+never precedes it.
+
+## Website development and deployment: closed 2026-12-22
+
+Live on `https://www.quintt.co.in`: 17 routes, contact funnel writing to Aurora with SES acknowledgements
+and HubSpot mirroring, brochure downloads behind signed tokens, Academy launch page at
+`www.academy.quintt.co.in`, apex 301, certificate covering both names, four systemd timers, analytics off.
+
+Remaining, all deferred and none affecting the running site:
+
+- Two Fly DNS records in Wix.
+- `learn.quintt.co.in` 301 to the Academy host — at Academy launch.
+- `security@quintt.co.in` mailbox, so `security.txt` can name an address rather than a form.
+- Post-quantum key exchange — infrastructure, alongside any CDN decision.
+- Home chip flips `Academy launching soon` → `LIVE` when the Academy host serves the platform.
