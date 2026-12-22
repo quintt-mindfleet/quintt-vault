@@ -96,3 +96,31 @@ Two conclusions. The origin gate passed. And the submit contract requires exactl
 
 **A 400 here is a pass.** It means the request reached the handler. A 403 would mean `SITE_ORIGIN`
 comparison failed; a 500 would mean the handler reached for the database or a secret and missed.
+
+## Appendix 3 — the 503, and the trap it came from
+
+`POST /api/contact` returned **503** with a JSON body and wrote nothing. The cause was a directory mode I had
+set myself:
+
+```
+sudo install -d -m 700 /etc/quintt
+```
+
+systemd reads `EnvironmentFile=` **as root**, so every variable arrived correctly — which is why the app
+started and served pages. But `sslrootcert=/etc/quintt/global-bundle.pem` is opened by the **application at
+runtime as a `DynamicUser`**, which cannot traverse a mode-700 directory. The database connection failed on
+the CA file, and the handler answered 503.
+
+**Rule:** a directory holding secrets is not a directory holding only secrets. Anything the service must
+*open* — CA bundles, static assets, certificates — needs a traversable path (`755` directory, `644` file),
+while secret *values* can stay at `600` because systemd reads them and passes them through the environment.
+
+## Funnel proven end to end — 2026-12-22
+
+- One real enquiry from a browser on an iPhone: **`submissions` = 1**.
+- Brochure downloaded successfully through a signed token.
+- `POST /api/contact` with an empty body returns 400 naming seven required fields; the same route with a
+  real browser payload returns success. Origin gate, proof-of-work and schema all exercised.
+
+The remaining gap is delivery: `MAIL_ADAPTER=smtp` with no SMTP host configured means the notification job
+cannot succeed, so emails are not yet sent. The enquiry itself is stored, so nothing is lost.
