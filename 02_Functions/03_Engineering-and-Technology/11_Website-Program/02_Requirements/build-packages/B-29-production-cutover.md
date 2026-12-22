@@ -61,3 +61,38 @@ proof of the funnel is therefore a real enquiry plus SQL, not that script.
 
 **Never put `CONTACT_TEST_DISPOSABLE` in the production env file** — it is the interlock that stops a
 test script from writing to, or clearing, real tables.
+
+## Appendix 1 — the 502, and the rule it produced
+
+Rebuilding in place as root left `.output/server/index.mjs` at **mode 600, owner root**. The service runs as
+a `DynamicUser`, so it could not read the file and Node reported `MODULE_NOT_FOUND` — a misleading error
+that reads like a missing artefact rather than a permission denial.
+
+Compounding it: 39 consecutive failed starts tripped systemd's rate limiter, so `systemctl restart` became
+a no-op and the rollback to `candidate-2a41994` appeared to fail as well. `systemctl reset-failed` is
+required before the unit will start again.
+
+**Deploy procedure, now mandatory:**
+
+```bash
+sudo chmod -R a+rX <release>/.output <release>/dist     # after every build
+sudo systemctl reset-failed quintt-website.service      # after any crash loop
+```
+
+A drop-in `/etc/systemd/system/quintt-website.service.d/10-startlimit.conf` with
+`StartLimitIntervalSec=0` removes the lockout risk permanently.
+
+## Appendix 2 — the contact API contract, read from a validator response
+
+`POST /api/contact` with an empty body and `Origin: https://www.quintt.co.in` returns **400**, not 403:
+
+```json
+{"ok":false,"code":"invalid","fields":{"intent_key":"Invalid","contact":"Invalid","consent":"Invalid",
+ "notice_version":"Invalid","pow":"Invalid","idempotency_key":"Invalid","consent.enquiry":"Invalid"}}
+```
+
+Two conclusions. The origin gate passed. And the submit contract requires exactly: `intent_key`,
+`contact`, `consent`, `notice_version`, `pow`, `idempotency_key`, and `consent.enquiry`.
+
+**A 400 here is a pass.** It means the request reached the handler. A 403 would mean `SITE_ORIGIN`
+comparison failed; a 500 would mean the handler reached for the database or a secret and missed.
