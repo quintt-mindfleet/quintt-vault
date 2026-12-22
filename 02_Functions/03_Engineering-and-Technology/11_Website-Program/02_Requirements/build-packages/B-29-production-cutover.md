@@ -124,3 +124,41 @@ while secret *values* can stay at `600` because systemd reads them and passes th
 
 The remaining gap is delivery: `MAIL_ADAPTER=smtp` with no SMTP host configured means the notification job
 cannot succeed, so emails are not yet sent. The enquiry itself is stored, so nothing is lost.
+
+## Appendix 4 — mail and CRM live, and the undocumented schema prerequisite
+
+**SES:** `verify()` and `sendMail()` both succeeded against
+`email-smtp.ap-south-1.amazonaws.com:587` (STARTTLS). Both failed notifications were requeued from
+`status='failed'` to `'queued'` and reached `sent` with provider ids.
+
+**HubSpot:** service keys have replaced private apps on this account; a plain
+`Authorization: Bearer <key>` works unchanged, so no code change was needed. Pipeline is
+`default` ("Academy Enrollment Sales") with stages `4878871246` New · `4878871247` Acknowledged ·
+`4878871248` In conversation · `4878871249` Qualified · `4878871250` Proposal sent ·
+`4878871251` Procurement / PO · `4878871252` Closed won · `closedlost` Closed Lost.
+First mirrored records: contact, company and deal with numeric HubSpot ids.
+
+### The prerequisite nobody documented
+
+`createDeal` writes **nine** custom deal properties: `qt_intent`, `qt_source_page`, `qt_source_param`,
+`qt_queue`, `qt_priority`, `qt_state`, `qt_submission_id`, `qt_consent_version`, `qt_consent_at`.
+If any is missing, HubSpot returns `PROPERTY_DOES_NOT_EXIST` — a 400, which the adapter treats as
+**non-retryable**:
+
+```ts
+const attempts = error instanceof CrmError && !error.retryable ? 5 : row.failures+1;
+```
+
+So a single attempt jumps straight to `attempt: 5, dead_letter: true` and the mirror silently never runs
+again. Symptom from outside: the job logs `contact job complete` and exits 0. **The only place the failure
+is visible is `audit_log` where `action='mirror.failed'`.** Any future mirror problem should be diagnosed
+there first, not from the unit's exit status.
+
+### State vocabulary (submissions_state_check)
+
+`new`, `acknowledged`, `in_conversation`, `qualified`, `proposal`, `procurement`, `won`, `lost`, `spam`,
+`duplicate`, `erased`. The worker excludes `spam`, `duplicate` and `erased` from mirroring — correct, since
+a deal for an erased contact would be a compliance problem rather than a reporting one.
+
+`CRM_STAGE_MAP` must cover every state the funnel can reach; a missing key throws `CrmError` and the
+adapter falls back to `{}` if the JSON fails to parse, which fails the same way.
