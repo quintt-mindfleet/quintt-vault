@@ -81,7 +81,10 @@ Five lanes, one parked. The distinction that matters: **some lanes are the engin
 | **C — Organisation** | Bundle per seat, scoped | L&D head, CTO, engineering leadership | **Revenue engine 2.** Highest value per conversation |
 | **D — Government** | Per deployment, quoted | DPI, state education department | **Strategic.** Relationship and credibility. No 6-month revenue assumption |
 | **E — Services (Studio)** | ₹5–20L per engagement | Founders, agencies, SMEs | **Cash bridge.** Two documents only. Never a marketing priority |
+| **F — Third-party courses** | Client curriculum hosted on Academy | Creator, college, company | **Roadmap.** Manual onboarding today, two courses/quarter. Scoped in [[academy-third-party-courses-lane-v0.1]] |
 | **— Parked** | Distribution | Distribution businesses | No activity. Re-activation requires a signed pilot |
+
+**Academy and Campus never mix.** Academy is the course platform for value-based courses; Campus is academic curriculum for schools and colleges. They never appear in the same deck, proposal, quote or conversation. This is a boundary, not a preference — a buyer who hears both in one breath reads Academy as Campus's catalogue and buys neither.
 
 ### Why B2C is not the engine — the attention arithmetic
 
