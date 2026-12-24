@@ -18,7 +18,7 @@ related:
   - "[[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0]]"
   - "[[quintuple-brand-identity-start-v0.1]]"
   - "[[academy-authorization-architecture-v1.6]]"
-vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/website-narrative-strategy-v0.1.md"
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/02_Marketing/website-strategy/website-narrative-strategy-v0.1.md"
 tags: [website, narrative, strategy, minto, vision-led, governance-first, ai-native, draft]
 ---
 

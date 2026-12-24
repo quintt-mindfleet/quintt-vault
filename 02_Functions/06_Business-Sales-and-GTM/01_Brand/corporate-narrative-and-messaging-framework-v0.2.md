@@ -13,7 +13,7 @@ related:
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
   - "[[website-content-and-claim-register-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/corporate-narrative-and-messaging-framework-v0.2.md
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md"
 tags: [narrative, messaging, vocabulary, manifesto]
 ---
 

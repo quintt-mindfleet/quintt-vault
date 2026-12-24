@@ -34,6 +34,8 @@ What v1.0 got right and this document inherits: the dual-pod architecture (sales
 
 What v1.0 got wrong and this document discards: "Autonomous Enterprise" as the category, Distributor OS pricing and naming, "MindFleet Academy" naming, ₹2,500 Academy pricing, and the assumption of a team that does not exist.
 
+**Relocated into this function (2026-12-24):** the strategy set previously held under `03_Engineering-and-Technology/11_Website-Program/01_Strategy/`. Brand doctrine now lives in `01_Brand/`, the website channel plan in `02_Marketing/website-strategy/`; two predecessor documents are archived as superseded. The Website Program retains requirements, build packages and releases — it owns how the position ships, not what it is.
+
 **Still authoritative elsewhere, not restated here:** public page copy and claims ([[website-content-narrative-plan-v1.0]] + claim register), company vision ([[quintuple-company-vision-statement-v1.0]]), brand identity system (Company-Wide Brand Identity folder, relocating to `01_Brand/`).
 
 ---

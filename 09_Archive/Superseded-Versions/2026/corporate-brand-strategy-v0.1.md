@@ -1,7 +1,7 @@
 ---
 title: "Corporate Brand Strategy"
 type: framework
-status: locked
+status: superseded
 version: v0.1
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
@@ -13,11 +13,19 @@ related:
   - "[[I-equals-MC2]]"
   - "[[Strategy-Blueprint-v1.0]]"
   - "[[website-decision-register-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/corporate-brand-strategy-v0.1.md
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/corporate-brand-strategy-v0.1.md"
 tags: [brand-strategy, positioning, category, governed-ai-infrastructure]
 ---
 
 # Corporate Brand Strategy
+
+> **SUPERSEDED 2026-12-24 by [[brand-and-marketing-strategy-v1.0]].**
+>
+> This document's substance — the category argument against "AI governance platform", the positioning statement, the proof ladder, the brand philosophy, the values and the goals — is absorbed into the successor. The successor wins on every point.
+>
+> Retained because it is the record of how the position was reached, and because the D-BR decision series it originates is cited elsewhere in the vault. **Do not cite it for current positioning, messaging or channel decisions.**
+>
+> Moved here from `02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/` on the same date: the website programme was where the thinking was forced, not where it belongs. Brand and marketing doctrine now lives in `02_Functions/06_Business-Sales-and-GTM/01_Brand/`.
 
 Version v0.1 · 7 November 2026 · For Founder ratification
 Scope: positioning, category definition, brand philosophy, vision, mission, values, goals, competitive differentiation

@@ -4,8 +4,8 @@ type: vault-index
 status: generated
 index_format_version: v1.0
 generator_version: v1.2
-generated: 2026-11-23 22:20
-file_count: 1707
+generated: 2026-12-24 23:53
+file_count: 3617
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
 tags: [vault-system, vault-index, generated, live-tracker]
@@ -15,15 +15,15 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-11-23 22:20  ·  **Files:** 1707  ·  **Generator:** v1.2
+**Generated:** 2026-12-24 23:53  ·  **Files:** 3617  ·  **Generator:** v1.2
 
-**By status:** `Accepted` 7 · `Foundation document — seed for the dedicated platform project` 1 · `Living` 2 · `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 1 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)` 1 · `SCOPED (recon vault-side complete; P0 probe out for founder run)` 1 · `Specified` 4 · `active` 31 · `amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending` 1 · `approved` 191 · `approved / implementation in progress` 1 · `approved-limited-platform-implementation-and-proof` 1 · `approved-no-code-infra-design-only` 1 · `approved-platform-read-only-provenance-evidence` 1 · `approved-protocol-design-no-execution` 1 · `approved-read-only-baseline` 1 · `approved-ready-for-founder-read-only-execution` 1 · `archived` 4 · `authored-awaiting-pack-completion` 1 · `authorised-awaiting-api-lane-source-only-review` 1 · `authorised-awaiting-infra-lane-source-only-design` 1 · `authorised-source-artifact-preparation` 1 · `aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open` 1 · `blocked` 4 · `blocked-convergence-preflight-stop` 1 · `blocked-draft` 1 · `blocked_no_authenticated_database_session` 1 · `captured-api-route-reconciliation-authorised` 1 · `closed` 2 · `closed-verified` 1 · `complete` 1 · `completed-awaiting-platform-source-reconciliation` 1 · `completed-failed-safe-test-coverage-insufficient-test-patch-authorised` 1 · `completed-merged-source-only-fresh-local-authority-required` 3 · `completed-no-code-authorised` 2 · `completed-pass-infra-verifier-static-review-pending` 1 · `completed-pass-minimal-source-implementation-authorised` 1 · `completed-pass-normal-merge-authorised` 1 · `completed-pass-pr-review-pending` 1 · `completed-read-only` 2 · `completed-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `consumed-failed-safe-infra-pr-presentation-pending` 1 · `definitive-live-hardening-mismatch` 1 · `documented (3 LOCKED + 5 PROPOSED)` 1 · `documented (all PROPOSED v1.0)` 1 · `documented (all PROPOSED v1.0; soft consideration per D5)` 1 · `draft` 278 · `evidence-recorded` 1 · `executed` 1 · `execution-attempted-failed-safe-no-evidence` 1 · `failed-safe-forward-artifact-verification-platform-static-attestation-required` 1 · `failed-safe-no-migration-applied-symbolic-diagnostic-required` 1 · `failed-safe-offline-integrity-no-executor-preflight-invoked` 1 · `failed-safe-test-coverage-insufficient-source-test-change-required` 1 · `final` 5 · `generated` 6 · `implementation-merged-source-only-fresh-local-authority-required` 1 · `implemented_main` 1 · `in-flight` 2 · `infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised` 1 · `infra-merged-local-preflight-command-extraction-pending` 1 · `insufficient-browser-evidence-no-code-authorised` 1 · `living` 482 · `living-production-record` 1 · `local-validation-passed-pr-presentation-pending` 1 · `local-validation-passed-pr-presented-review-pending` 1 · `locked` 246 · `locked (operational doctrine v1.0)` 1 · `mapped-source-change-required` 1 · `merge-authorised-local-preflight-pending` 1 · `merged-awaiting-aurora-release-mechanism` 1 · `merged-awaiting-infra-manifest-binding` 1 · `merged-infra-test-patch-local-pass-pr-presentation-pending` 2 · `merged-local-preflight-command-extraction-pending` 1 · `merged-source-only-fresh-local-authority-required` 3 · `merged-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `no-safe-baseline-identified-founder-governance-decision-required` 1 · `open` 1 · `p4-content-ratified-p5-policy-gaps-deferred` 1 · `packet-approved-source-only` 1 · `part-applied` 1 · `pass` 5 · `passed-infra-verifier-static-review-required` 1 · `passed-normal-merge-authorised` 1 · `passed-pr-review-pending` 1 · `path-b-negative-no-qualifying-artifact` 1 · `pending-application` 1 · `protocol-drafted-execution-not-authorised` 1 · `provenance-decision-required-no-implementation-authorised` 1 · `ready` 2 · `ready-for-founder-contract-approval` 1 · `ready-for-founder-read-only-execution` 1 · `ready-for-read-only-preflight` 1 · `ready-to-relay` 9 · `resolved` 1 · `s3g-pinned-mapping-capture-authorized` 1 · `source-change-api-profile-repair-static-proof-pass-review-pending` 1 · `source-implemented-proof-blocked-not-release-ready` 1 · `source-input-ready-platform-implementation-pending` 1 · `source-merged-operations-gate-blocked` 1 · `source-only-amendment-implemented` 1 · `source-only-implemented-human-review-complete-stacked-pr-open` 1 · `source-only-implemented-main-merged-later-acceptance-pending` 1 · `source-only-preflight-authorized` 1 · `source-repair-static-proof-pass-pr-review-pending` 1 · `source_contract_pass_production_evidence_blocked` 1 · `stopped-no-mutation` 1 · `stopped-pending-read-only-state-reconciliation` 1 · `stopped-required-function-absent` 1 · `superseded` 15 · `superseded-by-approved-source-only-amendment-result` 1 · `superseded-for-current-delivery` 3 · `w1-source-only-implemented-human-review-complete-stacked-pr-open` 1 · `—` 304
+**By status:** `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 1 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)` 1 · `SCOPED (recon vault-side complete; P0 probe out for founder run)` 1 · `active` 34 · `amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending` 1 · `approved` 5 · `approved-for-dispatch` 1 · `approved-limited-platform-implementation-and-proof` 1 · `approved-no-code-infra-design-only` 1 · `approved-platform-read-only-provenance-evidence` 1 · `approved-protocol-design-no-execution` 1 · `approved-read-only-baseline` 1 · `approved-ready-for-founder-read-only-execution` 1 · `archived` 18 · `authored-awaiting-pack-completion` 1 · `authorised-awaiting-api-lane-source-only-review` 1 · `authorised-awaiting-infra-lane-source-only-design` 1 · `authorised-source-artifact-preparation` 1 · `aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open` 1 · `blocked` 4 · `blocked-convergence-preflight-stop` 1 · `blocked-draft` 1 · `blocked_no_authenticated_database_session` 1 · `captured-api-route-reconciliation-authorised` 1 · `closed` 2 · `complete` 1 · `completed-awaiting-platform-source-reconciliation` 1 · `completed-failed-safe-test-coverage-insufficient-test-patch-authorised` 1 · `completed-merged-source-only-fresh-local-authority-required` 3 · `completed-no-code-authorised` 2 · `completed-pass-infra-verifier-static-review-pending` 1 · `completed-pass-minimal-source-implementation-authorised` 1 · `completed-pass-normal-merge-authorised` 1 · `completed-pass-pr-review-pending` 1 · `completed-read-only` 2 · `completed-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `consumed-failed-safe-infra-pr-presentation-pending` 1 · `decided-by-arena-1` 1 · `decision-recorded` 1 · `definitive-live-hardening-mismatch` 1 · `dispatched` 2 · `draft` 1275 · `evidence-recorded` 1 · `executed` 1 · `execution-attempted-failed-safe-no-evidence` 1 · `failed-safe-forward-artifact-verification-platform-static-attestation-required` 1 · `failed-safe-no-migration-applied-symbolic-diagnostic-required` 1 · `failed-safe-offline-integrity-no-executor-preflight-invoked` 1 · `failed-safe-test-coverage-insufficient-source-test-change-required` 1 · `final` 5 · `generated` 6 · `implementation-merged-source-only-fresh-local-authority-required` 1 · `implemented_main` 1 · `infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised` 1 · `infra-merged-local-preflight-command-extraction-pending` 1 · `insufficient-browser-evidence-no-code-authorised` 1 · `living` 473 · `local-validation-passed-pr-presentation-pending` 1 · `local-validation-passed-pr-presented-review-pending` 1 · `locked` 1439 · `mapped-source-change-required` 1 · `merge-authorised-local-preflight-pending` 1 · `merged-awaiting-aurora-release-mechanism` 1 · `merged-awaiting-infra-manifest-binding` 1 · `merged-infra-test-patch-local-pass-pr-presentation-pending` 2 · `merged-local-preflight-command-extraction-pending` 1 · `merged-source-only-fresh-local-authority-required` 3 · `merged-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `no-safe-baseline-identified-founder-governance-decision-required` 1 · `p4-content-ratified-p5-policy-gaps-deferred` 1 · `packet-approved-source-only` 1 · `part-applied` 1 · `pass` 5 · `passed-infra-verifier-static-review-required` 1 · `passed-normal-merge-authorised` 1 · `passed-pr-review-pending` 1 · `path-b-negative-no-qualifying-artifact` 1 · `pending-application` 1 · `protocol-drafted-execution-not-authorised` 1 · `provenance-decision-required-no-implementation-authorised` 1 · `ratified` 1 · `ready-for-founder-contract-approval` 1 · `ready-for-founder-read-only-execution` 1 · `ready-for-read-only-preflight` 1 · `ready-to-relay` 9 · `reported` 2 · `resolved` 1 · `s3g-pinned-mapping-capture-authorized` 1 · `source-change-api-profile-repair-static-proof-pass-review-pending` 1 · `source-implemented-proof-blocked-not-release-ready` 1 · `source-input-ready-platform-implementation-pending` 1 · `source-merged-operations-gate-blocked` 1 · `source-only-amendment-implemented` 1 · `source-only-implemented-human-review-complete-stacked-pr-open` 1 · `source-only-implemented-main-merged-later-acceptance-pending` 1 · `source-only-preflight-authorized` 1 · `source-repair-static-proof-pass-pr-review-pending` 1 · `source_contract_pass_production_evidence_blocked` 1 · `stopped-no-mutation` 1 · `stopped-pending-read-only-state-reconciliation` 1 · `stopped-required-function-absent` 1 · `superseded` 32 · `superseded-by-approved-source-only-amendment-result` 1 · `superseded-for-current-delivery` 3 · `w1-source-only-implemented-human-review-complete-stacked-pr-open` 1 · `—` 203
 
-**By type:** `adr` 2 · `amendment-proposal` 1 · `analytics-report` 2 · `api-contract-evidence-review` 1 · `api-source-projection-inventory` 1 · `architectural-decision-record` 9 · `assessment-bank` 5 · `assessment-rubric` 2 · `audit` 23 · `audit-results` 5 · `authenticated-browser-route-manifest` 1 · `backend-contract-lock` 1 · `brand-design` 1 · `brief` 1 · `build` 4 · `build-guide` 2 · `build-packet` 37 · `build-plan` 1 · `build-results` 4 · `build-sequencing-plan` 1 · `canon-chapter` 100 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 5 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `capstone-brief` 1 · `chapter` 1 · `child-document` 4 · `content-asset` 4 · `content-specification` 2 · `controlled-local-offline-diagnostic-outcome` 1 · `controlled-production-read-only-preflight-outcome` 2 · `controlled-production-read-protocol-design` 1 · `cowork-packet` 40 · `cutover-results` 1 · `decision-log` 28 · `decision-log-entry` 1 · `decision-packet` 1 · `deep-research-report` 1 · `delegated-api-source-route-reconciliation-authority` 1 · `delegated-infra-source-diagnostic-design-authority` 1 · `delegated-infra-source-diagnostic-implementation-authority` 1 · `delegated-infra-source-implementation-authority` 1 · `delegated-infra-source-pr-merge-authority` 2 · `delegated-infra-source-pr-presentation-authority` 2 · `delegated-infra-source-pr-review-authority` 2 · `delegated-infra-source-static-review-authority` 1 · `delegated-infra-source-test-implementation-authority` 1 · `delegated-local-offline-diagnostic-authority` 1 · `delegated-platform-source-static-attestation-authority` 1 · `delegated-production-read-only-preflight-authority` 1 · `delivery-guide` 19 · `design-contract` 1 · `development-baseline` 1 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `foundation-document` 5 · `founder-approved-infra-source-diagnostic-design-authority` 1 · `founder-contract-approval` 1 · `founder-controlled-read-only-execution-approval` 1 · `founder-delegated-delivery-authority` 1 · `founder-governance-approval` 3 · `framework` 16 · `function-architecture` 2 · `function-blueprint` 8 · `function-guide` 1 · `governance-intake` 1 · `guide` 1 · `handbook` 1 · `handoff` 2 · `index` 1 · `infra-source-diagnostic-design-outcome` 1 · `infra-source-diagnostic-implementation-outcome` 1 · `infra-source-merge-evidence` 2 · `infra-source-pr-merge-outcome` 2 · `infra-source-pr-presentation-outcome` 2 · `infra-source-pr-review-outcome` 2 · `infra-source-review` 1 · `infra-source-static-review-outcome` 1 · `infra-source-test-implementation-outcome` 1 · `infrastructure-baseline-design` 1 · `infrastructure-readiness-audit` 1 · `initiative-blueprint` 1 · `learner-pack-manifest` 1 · `legal-instrument` 4 · `map-of-content` 4 · `marketing-content` 1 · `operating-protocol` 1 · `operational-guide` 2 · `operational-handoff` 1 · `operational-runbook` 1 · `ops` 2 · `ops-results` 1 · `ops-runbook` 2 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 16 · `platform-implementation-design` 1 · `platform-implementation-result` 1 · `platform-provenance-evidence-audit` 1 · `platform-release-validation` 1 · `platform-rollback-artifact-evidence` 1 · `platform-source-merge-evidence` 1 · `platform-source-static-attestation-outcome` 1 · `platform-source-to-live-reconciliation` 1 · `playbook` 5 · `pmo-story-register` 2 · `policy` 2 · `product-index` 9 · `production-incident` 1 · `production-read-only-metadata-audit` 1 · `production-release-plan` 1 · `program-control` 1 · `programme-charter` 1 · `project-tracking` 4 · `proposal` 2 · `protocol` 4 · `recon-report` 3 · `reconnaissance` 2 · `registry` 14 · `relay-packet` 1 · `research-briefing` 3 · `result` 12 · `result-record` 1 · `results` 6 · `role-charter` 2 · `runbook` 2 · `schema-contract` 1 · `session-recap` 80 · `session-summary` 4 · `sop` 15 · `source-audit` 2 · `standing-index` 2 · `statutory-audit` 1 · `statutory-checklist` 1 · `strand-register` 5 · `strategic-intel` 1 · `strategy-document` 1 · `system-document` 15 · `system-readme` 1 · `template` 9 · `tier-2-expansion` 15 · `vault-index` 1 · `vault-patch` 5 · `verification-record` 5 · `vertical-adr` 14 · `vertical-intelligence-brief` 21 · `vertical-kb` 345 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `workstream-output` 3 · `—` 563
+**By type:** `adr` 2 · `amendment-proposal` 1 · `analytics-report` 2 · `api-contract-evidence-review` 1 · `api-source-projection-inventory` 1 · `architectural-decision-record` 8 · `audit` 22 · `audit-results` 5 · `authenticated-browser-route-manifest` 1 · `backend-contract-lock` 1 · `brand-design` 1 · `brief` 1 · `build` 4 · `build-packet` 35 · `build-plan` 1 · `build-results` 4 · `build-sequencing-plan` 1 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 5 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `child-document` 4 · `content-asset` 4 · `content-specification` 3 · `controlled-local-offline-diagnostic-outcome` 1 · `controlled-production-read-only-preflight-outcome` 2 · `controlled-production-read-protocol-design` 1 · `copy-pack` 2 · `cowork-packet` 40 · `cutover-results` 1 · `decision-log` 28 · `decision-log-entry` 1 · `decision-packet` 1 · `decision-record` 1 · `deep-research-report` 1 · `delegated-api-source-route-reconciliation-authority` 1 · `delegated-infra-source-diagnostic-design-authority` 1 · `delegated-infra-source-diagnostic-implementation-authority` 1 · `delegated-infra-source-implementation-authority` 1 · `delegated-infra-source-pr-merge-authority` 2 · `delegated-infra-source-pr-presentation-authority` 2 · `delegated-infra-source-pr-review-authority` 2 · `delegated-infra-source-static-review-authority` 1 · `delegated-infra-source-test-implementation-authority` 1 · `delegated-local-offline-diagnostic-authority` 1 · `delegated-platform-source-static-attestation-authority` 1 · `delegated-production-read-only-preflight-authority` 1 · `design-contract` 1 · `design-specification` 1 · `development-baseline` 1 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `founder-approved-infra-source-diagnostic-design-authority` 1 · `founder-contract-approval` 1 · `founder-controlled-read-only-execution-approval` 1 · `founder-delegated-delivery-authority` 1 · `founder-governance-approval` 3 · `framework` 18 · `function-architecture` 2 · `function-blueprint` 9 · `function-guide` 1 · `function-kb` 1 · `governance-intake` 1 · `guide` 1 · `handbook` 1 · `infra-source-diagnostic-design-outcome` 1 · `infra-source-diagnostic-implementation-outcome` 1 · `infra-source-merge-evidence` 2 · `infra-source-pr-merge-outcome` 2 · `infra-source-pr-presentation-outcome` 2 · `infra-source-pr-review-outcome` 2 · `infra-source-review` 1 · `infra-source-static-review-outcome` 1 · `infra-source-test-implementation-outcome` 1 · `infrastructure-baseline-design` 1 · `infrastructure-readiness-audit` 1 · `initiative-blueprint` 1 · `lane-scope` 1 · `legal-instrument` 4 · `map-of-content` 3 · `marketing-content` 1 · `operational-guide` 2 · `operational-handoff` 1 · `operational-runbook` 1 · `ops` 2 · `ops-results` 1 · `persona-charter` 21 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 15 · `platform-implementation-design` 1 · `platform-implementation-result` 1 · `platform-provenance-evidence-audit` 1 · `platform-release-validation` 1 · `platform-rollback-artifact-evidence` 1 · `platform-source-merge-evidence` 1 · `platform-source-static-attestation-outcome` 1 · `platform-source-to-live-reconciliation` 1 · `playbook` 6 · `playbook-outline` 1 · `pmo-story-register` 2 · `policy` 2 · `product-index` 9 · `production-incident` 1 · `production-read-only-metadata-audit` 1 · `production-release-plan` 1 · `program-control` 1 · `programme-charter` 1 · `programme-definition` 1 · `project-tracking` 3 · `proposal` 2 · `protocol` 6 · `recon-report` 3 · `register` 1 · `registry` 14 · `relay-packet` 1 · `research-briefing` 3 · `result` 12 · `result-record` 1 · `results` 6 · `role-charter` 2 · `runbook` 2 · `session-recap` 80 · `session-summary` 4 · `sop` 15 · `source-audit` 2 · `standing-index` 2 · `statutory-audit` 1 · `statutory-checklist` 1 · `strategic-intel` 1 · `strategy` 1 · `strategy-document` 1 · `system-document` 7 · `system-readme` 1 · `tech-pmo-review` 1 · `template` 11 · `vault-index` 1 · `vault-patch` 5 · `verification-record` 5 · `vertical-adr` 6 · `vertical-intelligence-brief` 21 · `vertical-kb` 2043 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `worklist` 1 · `—` 937
 
-**Compliance (v1.1, in-scope):** `missing-version` 34 · `non-canonical-status` 152 · `non-canonical-type` 237  ·  (+424 parked Academy violations, out of scope)
+**Compliance (v1.1, in-scope):** `missing-version` 34 · `non-canonical-status` 153 · `non-canonical-type` 246  ·  (+56 parked Academy violations, out of scope)
 
-**Frontmatter exceptions:** 280 (flagged inline below and listed in the Exceptions section)
+**Frontmatter exceptions:** 180 (flagged inline below and listed in the Exceptions section)
 
 ---
 
@@ -177,7 +177,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | AI-Governance-Experience-v1.0.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
 | Academy-Delivery-Roadmap-2026-Q4-v1.0.md | — | — | — | — | — | malformed-fence |
 | Academy-Phase2-Execution-Plan-v1.0.md | plan | living | v1.32 | 2026-11-13 | Hybrid IP |  |
-| Academy-Programme-Catalogue-v1.0.md | registry | living | v1.0 | 2026-11-12 | Hybrid IP |  |
+| Academy-Programme-Catalogue-v1.0.md | registry | living | v1.0 | 2026-12-21 | Hybrid IP |  |
 | Delivery-Programme-Status-2026-10-30-v1.0.md | — | — | — | — | — | malformed-fence |
 | Vertical-Core-Docs-Linkage-Registry-v1.0.md | — | — | — | — | — | malformed-fence |
 | AgriFly-Technical-Status-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
@@ -197,7 +197,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Design-Direction-Academy-Daylight-and-Phosphor-v1.0.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
 | Design-Milestone-Cadence-v1.0.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
 | INDEX-MindFleet-Academy-Content.md | product-index | living | v1.1 | 2026-11-13 | Hybrid IP | non-canonical-type |
-| INDEX-MindFleet-Academy-Engineering.md | product-index | living | v1.2 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| INDEX-MindFleet-Academy-Engineering.md | product-index | living | v1.3 | 2026-11-23 | Hybrid IP | non-canonical-type |
 | MindFleet-Academy-Platform-Technical-Status-v1.0.md | vertical-kb | living | v1.1 | 2026-11-13 | Hybrid IP |  |
 | MindFleet-for-Quintuple-Build-Sequencing-v1.0.md | build-sequencing-plan | locked | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
 | Platform-Completion-Definition-2026-11-03-v1.0.md | — | — | — | — | — | yaml-error: while scanning an alias |
@@ -221,27 +221,79 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | website-program-lead-and-conflict-register-v0.1.md | project-tracking | living | v0.1 | 2026-11-07 | Hybrid IP |  |
 | website-program-ratification-record-v1.0.md | decision-log | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
 | website-team-relay-and-handover-note-v1.0.md | plan | draft | v1.0 | 2026-11-12 | Hybrid IP |  |
-| brand-architecture-and-service-positioning-v0.2.md | framework | locked | v0.2 | 2026-11-07 | Hybrid IP |  |
-| corporate-brand-strategy-v0.1.md | framework | locked | v0.1 | 2026-11-07 | Hybrid IP |  |
-| corporate-narrative-and-messaging-framework-v0.2.md | framework | locked | v0.2 | 2026-11-07 | Hybrid IP |  |
-| visual-identity-and-art-direction-v0.1.md | framework | draft | v0.1 | 2026-11-07 | Hybrid IP |  |
+| DESIGN.md | — | — | — | — | — | no-frontmatter |
+| README.md | — | — | — | — | — | no-frontmatter |
+| B-01-design-system-and-global-chrome.md | — | — | — | — | — | no-frontmatter |
+| B-02-home.md | — | — | — | — | — | no-frontmatter |
+| B-03-CLOSED.md | — | — | — | — | — | no-frontmatter |
+| B-03-home-image-led-v2.md | — | — | — | — | — | no-frontmatter |
+| B-03-home-image-led.md | — | — | — | — | — | no-frontmatter |
+| B-03-home-v3.md | — | — | — | — | — | no-frontmatter |
+| B-03-v31-delta.md | — | — | — | — | — | no-frontmatter |
+| B-03-v35-brand.md | — | — | — | — | — | no-frontmatter |
+| B-03-v35bc-closeout.md | — | — | — | — | — | no-frontmatter |
+| B-03-v35d-contrast-bound.md | — | — | — | — | — | no-frontmatter |
+| B-03-v35e-contrast-geometric.md | — | — | — | — | — | no-frontmatter |
+| B-03-v35f-picture.md | — | — | — | — | — | no-frontmatter |
+| B-04-about.md | — | — | — | — | — | no-frontmatter |
+| B-04p-about-nine-section.md | — | — | — | — | — | no-frontmatter |
+| B-05-academy.md | — | — | — | — | — | no-frontmatter |
+| B-06-programme.md | — | — | — | — | — | no-frontmatter |
+| B-07-campus.md | — | — | — | — | — | no-frontmatter |
+| B-08-studio.md | — | — | — | — | — | no-frontmatter |
+| B-09-distribution.md | — | — | — | — | — | no-frontmatter |
+| B-10-mindfleet.md | — | — | — | — | — | no-frontmatter |
+| B-11-security.md | — | — | — | — | — | no-frontmatter |
+| B-12-contact.md | — | — | — | — | — | no-frontmatter |
+| B-13-contact-funnel-p0.md | — | — | — | — | — | no-frontmatter |
+| B-14-reconciliation.md | — | — | — | — | — | no-frontmatter |
+| B-15-global-qa.md | — | — | — | — | — | no-frontmatter |
+| B-16-academy-brochure.md | — | — | — | — | — | no-frontmatter |
+| B-17-deploy-order-brochure.md | — | — | — | — | — | no-frontmatter |
+| B-18-arena2-build-closeout.md | — | — | — | — | — | no-frontmatter |
+| B-19-closeout-round-2.md | — | — | — | — | — | no-frontmatter |
+| B-20-academy-launch-host.md | — | — | — | — | — | no-frontmatter |
+| B-21-handover-acceptance.md | — | — | — | — | — | no-frontmatter |
+| B-22-v1-release-and-branch-consolidation.md | — | — | — | — | — | no-frontmatter |
+| B-23-analytics-ruling.md | — | — | — | — | — | no-frontmatter |
+| B-24-release-identity.md | — | — | — | — | — | no-frontmatter |
+| B-25-home-deviations.md | — | — | — | — | — | no-frontmatter |
+| B-26-deployment-shape-confirmed.md | — | — | — | — | — | no-frontmatter |
+| B-27-aws-deployment-plan.md | — | — | — | — | — | no-frontmatter |
+| B-28-runbook-env-and-migrations.md | — | — | — | — | — | no-frontmatter |
+| B-29-production-cutover.md | — | — | — | — | — | no-frontmatter |
+| B-30-release-v1.0.4-discovery.md | — | — | — | — | — | no-frontmatter |
+| B-31-gsc-baseline-and-india-fde-plan.md | — | — | — | — | — | no-frontmatter |
+| B-32-visibility-platform-plan.md | — | — | — | — | — | no-frontmatter |
+| B-33-four-platform-rebuild-kit.md | — | — | — | — | — | no-frontmatter |
+| B-34-profile-audit-anand-ganesan.md | — | — | — | — | — | no-frontmatter |
+| B-35-day1-linkedin-profile-sheet.md | — | — | — | — | — | no-frontmatter |
+| HANDOFF.md | — | — | — | — | — | no-frontmatter |
+| contact-and-lead-db-requirements-v1.0.md | — | — | — | — | — | no-frontmatter |
+| contact-funnel-architecture-v0.1.md | — | — | — | — | — | no-frontmatter |
 | home-page-narrative-v1.0.md | content-specification | approved | v1.0 | 2026-11-08 | Internal | non-canonical-status; non-canonical-type |
+| legal-pages-copy-v1.0.md | — | — | — | — | — | no-frontmatter |
 | navigation-architecture-v1.0.md | content-specification | approved | v1.0 | 2026-11-08 | Internal | non-canonical-status; non-canonical-type |
 | website-archetype-and-component-specs-v1.0.md | system-document | living | v1.0 | 2026-11-07 | Hybrid IP |  |
 | website-build-backlog-and-acceptance-criteria-v1.0.md | plan | living | v1.0 | 2026-11-07 | Hybrid IP |  |
-| website-content-and-claim-register-v1.0.md | registry | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-content-and-claim-register-v1.0.md | registry | living | v1.2 | 2026-12-14 | Hybrid IP |  |
+| website-content-narrative-plan-v1.0.md | content-specification | draft | v2.6 | 2026-12-14 | Hybrid IP | non-canonical-type |
 | website-copy-standard-hv1-conformance-v1.0.md | framework | living | v1.0 | 2026-11-07 | Hybrid IP |  |
 | website-funnel-and-data-requirements-v1.0.md | system-document | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-ia-restructure-and-navigation-spec-v1.0.md | system-document | draft | v1.3 | 2026-12-14 | Hybrid IP |  |
+| website-image-direction-v0.1.md | — | — | — | — | — | no-frontmatter |
 | website-legal-and-compliance-requirements-v1.0.md | framework | living | v1.0 | 2026-11-07 | Hybrid IP |  |
 | website-media-asset-spec-v1.0.md | system-document | living | v1.0 | 2026-11-07 | Hybrid IP |  |
 | website-requirements-specification-v1.0.md | plan | living | v1.0 | 2026-11-07 | Hybrid IP |  |
 | website-site-architecture-and-page-specs-v1.1.md | system-document | living | v1.1 | 2026-11-07 | Hybrid IP |  |
 | website-technical-seo-and-discovery-requirements-v1.0.md | system-document | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-wireframe-and-layout-spec-v1.0.md | — | — | — | — | — | no-frontmatter |
 | consumer-terms-of-service-draft-v0.2.md | legal-instrument | draft | v0.2 | 2026-11-07 | Closed IP | non-canonical-type |
 | grievance-redressal-policy-draft-v0.2.md | legal-instrument | draft | v0.2 | 2026-11-07 | Closed IP | non-canonical-type |
 | legal-pack-status-v0.1.md | child-document | draft | v0.1 | 2026-11-07 | Closed IP |  |
 | privacy-notice-dpdp-draft-v0.2.md | legal-instrument | draft | v0.2 | 2026-11-07 | Closed IP | non-canonical-type |
 | refund-and-cancellation-policy-draft-v0.2.md | legal-instrument | draft | v0.2 | 2026-11-07 | Closed IP | non-canonical-type |
+| website-design-craft-and-skills-v1.0.md | system-document | draft | v1.1 | 2026-12-10 | Hybrid IP |  |
 | API-Platform-Audit-v1.0.md | audit | active | v1.0 | — | — | non-canonical-status |
 | AWS-Activate-Credit-and-Supabase-Migration-v1.0.md | adr | superseded-for-current-delivery | v1.3 | 2026-11-13 | Hybrid IP | non-canonical-status; non-canonical-type |
 | AUDIT-AP-001-academy-api-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
@@ -408,6 +460,19 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | CA-Appointment-Brief-v1.0.md | engagement-brief | draft | v1.0 | 2026-09-17 | Hybrid IP | non-canonical-type |
 | GST-Registration-Checklist-v1.0.md | statutory-checklist | draft | v1.0 | 2026-09-17 | Hybrid IP | non-canonical-type |
 | Statutory-Compliance-Audit-v1.0.md | statutory-audit | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
+| business-sales-and-gtm-blueprint-v2.0.md | function-blueprint | draft | v2.0 | 2026-12-24 | Hybrid IP |  |
+| brand-and-marketing-strategy-v1.0.md | strategy | draft | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| corporate-narrative-and-messaging-framework-v0.2.md | framework | locked | v0.2 | 2026-11-07 | Hybrid IP |  |
+| visual-identity-and-art-direction-v0.1.md | framework | draft | v0.1 | 2026-11-07 | Hybrid IP |  |
+| website-narrative-strategy-v0.1.md | framework | draft | v0.9 | 2026-12-10 | Hybrid IP |  |
+| academy-third-party-courses-lane-v0.1.md | lane-scope | draft | v0.1 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| pricing-and-packaging-register-v1.0.md | register | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| fqp-programme-v1.0.md | programme-definition | ratified | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-status; non-canonical-type |
+| government-lane-outline-v0.1.md | playbook-outline | draft | v0.1 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| institutional-playbook-v1.0.md | playbook | draft | v1.0 | 2026-12-24 | Hybrid IP |  |
+| proposal-and-quote-template-v1.0.md | template | draft | v1.0 | 2026-12-24 | Hybrid IP |  |
+| college-outreach-copy-v1.0.md | copy-pack | draft | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| fqp-recruitment-copy-v1.0.md | copy-pack | draft | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
 | Academy-B2C-Commercial-State-v0.1.md | registry | living | v0.1 | 2026-08-21 | Hybrid IP |  |
 | Business-Sales-and-GTM-Blueprint-v1.0.md | function-blueprint | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | LinkedIn_Company_Insights.md | analytics-report | living | v1.0 | 2026-05-31 | Closed IP | non-canonical-type |
@@ -426,6 +491,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Layer-2-GEO-Execution-Guide-v1.0.md | operational-guide | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
 | LinkedIn-Copy-Company-and-Founder-v1.0.md | content-asset | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
 | Quintuple-GTM-Spine-v0.1.md | playbook | living | v0.1 | 2026-08-21 | Hybrid IP |  |
+| START-HERE.md | function-kb | draft | v0.1 | 2026-12-24 | Hybrid IP | non-canonical-type |
 | Operations-and-PMO-Blueprint-v1.0.md | function-blueprint | locked | v1.0.1 | 2026-08-28 | Hybrid IP |  |
 | I-equals-MC2-Doctrine-Extension.md | doctrine-extension | draft | v0.2 | 2026-06-02 | Hybrid IP — conviction layer | non-canonical-type |
 | I = MC2 - Pressure-Testing the Energy-Intensity and De-Concentration Thesis.md | — | — | — | — | — | no-frontmatter |
@@ -713,651 +779,2017 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Distributor-OS-Runbook-RB-SEC-TENANT-ISOLATION-001-Tenant-Isolation-Incident-Response-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
 | Distributor-OS-Runbook-RB-WORKER-BACKLOG-002-Dispatch-Worker-Pool-Backlog-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
 | Distributor-OS-Runbooks-Registry-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
-| Vault-Recon-Summary-v1.0.md | reconnaissance | draft | v1.0 | 2026-05-30 | Hybrid IP | non-canonical-type |
-| Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md | vertical-kb | locked | v1.0.2 | 2026-06-01 | Hybrid IP |  |
-| Academy-Platform-System-Architecture-v1.0.md | vertical-kb | living | v1.0.2 | 2026-06-02 | Hybrid IP |  |
-| Academy-Platform-Tutor-Architecture-v1.0.md | vertical-kb | living | v1.0.5 | 2026-06-05 | Hybrid IP |  |
-| Lesson-Module-Architecture-v1.0.md | vertical-kb | living | v1.1 | 2026-08-14 | Hybrid IP |  |
-| Academy-Platform-API-Backend-Spec-v1.0.md | — | Accepted | v1.0.1 | — | — | non-canonical-status |
-| Academy-Platform-Assessment-Engine-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-Contract-Registry-v1.0.md | — | Living | v1.0.9 | — | — | non-canonical-status |
-| Academy-Platform-Data-Model-and-RLS-v1.0.md | — | Accepted | v1.2.1 | — | — | non-canonical-status |
-| Academy-Platform-Frontend-Spec-v1.0.md | — | Specified | v2.0 | — | — | non-canonical-status |
-| Academy-Platform-Infra-Spec-v1.0.md | — | Specified | v1.0.1 | — | — | non-canonical-status |
-| Academy-Platform-Platform-Spec-v1.0.md | — | Specified | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-Spec-Registry-v1.0.md | — | living | v1.0 | — | — |  |
-| Academy-Platform-Tutor-Spec-v1.0.md | — | Specified | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0.md | vertical-adr | locked | v1.0.2 | 2026-08-10 | Hybrid IP |  |
-| Academy-Platform-ADR-P002-Vector-Store-v1.0.md | vertical-adr | locked | v1.0.1 | 2026-06-01 | Hybrid IP |  |
-| Academy-Platform-ADR-P003-RAG-Pipeline-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P004-Repo-Topology-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md | vertical-adr | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
-| Academy-Platform-ADR-P008-Scheduled-Cohort-Voice-Tutor-v1.0.md | vertical-adr | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
-| Academy-Platform-ADR-P008-Scheduled-Premium-Mentor-v1.1.md | vertical-adr | locked | v1.1 | 2026-11-07 | Hybrid IP |  |
-| Academy-Platform-ADR-P009-GPU-Sizing-and-Scaling-v1.0.md | vertical-adr | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
-| Academy-Platform-ADR-P009-GPU-Sizing-and-Scaling-v1.1.md | vertical-adr | locked | v1.1 | 2026-11-07 | Hybrid IP |  |
-| Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md | vertical-adr | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
-| BUILD-AP-001-academy-api-v1.0.md | build-guide | living | v1.0 | 2026-06-04 | internal | non-canonical-type |
-| BUILD-FE-001-academy-frontend-v1.0.md | — | living | v1.5 | — | — |  |
-| BUILD-IN-001-academy-infra-v1.0.md | — | living | v1.0.2 | 2026-08-10 | — |  |
-| BUILD-PL-001-academy-platform-v1.0.md | — | living | v1.0 | — | — |  |
-| BUILD-TU-001-academy-tutor-v1.0.md | build-guide | living | v1.0.1 | 2026-06-04 | internal | non-canonical-type |
-| Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14.md | architectural-decision-record | living | v1.0 | 2026-08-14 | Hybrid IP |  |
-| Academy-Platform-Frontend-Phase2-Kombai-Design-Instructions-v1.0.md | — | living | v1.1 | — | — |  |
-| Academy-Platform-Frontend-Phase2-Scope-of-Work-v1.0.md | — | living | v1.0 | — | — |  |
-| Academy-Platform-Onboarding-Wizard-Decision-AP-S7-2026-08-26.md | — | approved / implementation in progress | — | — | — | non-canonical-status |
-| Design-System.md | — | Living | v0.3 | — | — | non-canonical-status |
-| PH5-self-paced-curriculum-validation.md | — | — | — | — | — | no-frontmatter |
-| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Policy-Framework-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-of-Data-Governance-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
-| Academy-Tutor-Script-COMMON-Cues-and-Closings-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-COMMON-Cues-and-Closings-hi-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-COMMON-Cues-and-Closings-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-COMMON-Cues-and-Closings-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-COMMON-Cues-and-Closings-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-hi-v1.0.md | — | draft | v1.0 | — | — |  |
-| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
-| INDEX-Tutor-Scripts.md | index | — | v2.1 | 2026-11-16 | — | non-canonical-type |
-| 02_Hybrid-IP-Doctrine.md | foundation-document | locked (operational doctrine v1.0) | v1.0.1 | 2026-06-02 | — | non-canonical-status; non-canonical-type |
-| 03_Three-Layer-Canon-Composition-v1.1.md | foundation-document | locked | v1.1 | 2026-05-11 | — | non-canonical-type |
-| 04_SMART-Gatekeeping-Methodology.md | foundation-document | locked | v1.0.1 | 2026-06-02 | — | non-canonical-type |
-| 05_Five-Year-Operating-Arc.md | foundation-document | locked | v1.0 | 2026-05-10 | — | non-canonical-type |
-| 01_Academy-Blueprint.md | foundation-document | locked | v1.0 | 2026-05-10 | — | non-canonical-type |
-| WS2.4_Delivery-Model.md | workstream-output | documented (3 LOCKED + 5 PROPOSED) | — | 2026-05-10 | — | non-canonical-status; non-canonical-type |
-| WS2.5_Competitive-Landscape.md | workstream-output | documented (all PROPOSED v1.0) | — | 2026-05-10 | — | non-canonical-status; non-canonical-type |
-| WS2.6_Platform-Hooks.md | workstream-output | documented (all PROPOSED v1.0; soft consideration per D5) | — | 2026-05-10 | — | non-canonical-status; non-canonical-type |
-| WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md | — | — | — | — | — | no-frontmatter |
-| WS3.6.D2_Capstone-Selection-Pathways.md | — | — | — | — | — | no-frontmatter |
-| WS3.6.D3_Examiner-Training-Material.md | — | — | — | — | — | no-frontmatter |
-| WS3.6.D4_Capstone-Defence-Protocol.md | — | — | — | — | — | no-frontmatter |
-| V1.1.2_Trustworthy-AI-Characteristics-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V1.2.1_OWASP-Top-10-LLM-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V1.2.1_OWASP-Top-10-LLM.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| V1.2.2_OWASP-Top-10-Agentic-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V1.2.3_MITRE-ATLAS-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V2.2.1_NIST-AI-Risk-Management-Framework-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V2.2.1_NIST-AI-Risk-Management-Framework.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| V2.2.2_EU-AI-Act-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V2.2.2_EU-AI-Act.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| V2.2.3_ISO-IEC-42001-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V2.5.1_Frontier-AI-Vendor-Governance-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | Hybrid IP | non-canonical-type |
-| V3.2.1_Model-Cards-System-Cards-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V3.2.2_Datasheets-for-Datasets-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V3.2.3_AIBOM-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V1.3.1_RBI-FREE-AI-Risk-Taxonomy-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V2.3.1_Indian-AI-Governance-Policy-Framework-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V2.3.1_Indian-AI-Governance-Policy-Framework.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| V2.3.2_RBI-FREE-AI-Framework-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V2.3.3_IndiaAI-Mission-Canon.md | canon-chapter | draft | v1.0 | 2026-05-31 | internal | non-canonical-type |
-| V3.2.1_DPDPA-2023-Delivery.md | delivery-guide | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| V3.2.1_DPDPA-2023.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| V3.2.2_RBI-Master-Direction-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V3.2.2_RBI-Master-Direction.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| V3.2.3_IRDAI-Information-and-Cyber-Security-Guidelines-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V3.2.3_IRDAI-Information-and-Cyber-Security-Guidelines.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| V3.2.4_SEBI-AI-Governance.md | canon-chapter | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V3.2.5_Companies-Act-AI-Governance.md | canon-chapter | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V3.2.6_Indian-Regulatory-Sector-Summary.md | canon-chapter | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| V1.1.1_AI-Risk-Periodic-Table.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| V2.1.2_LCM-Architecture-Canon.md | — | draft | v0.1 | 2026-05-31 | internal |  |
-| V2.1.3_I-equals-MC2-Canon.md | — | draft | v0.1 | 2026-05-31 | internal |  |
-| V2.4.1_Autonomous-Enterprise-Category.md | canon-chapter | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| V2.4.2_8-Layer-Architecture-Canon.md | — | draft | v0.1 | 2026-05-31 | internal |  |
-| V3.1.1_Eight-Pillars-of-Data-Governance.md | canon-chapter | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| G0_Quintuple-AI-Governance-Framework-Canon.md | — | draft | v0.2 | 2026-08-16 | internal |  |
-| G1_Quintuple-Persona-Mesh-Architecture-Canon.md | — | draft | v0.2 | 2026-08-16 | internal |  |
-| G1_Quintuple-Persona-Mesh-Architecture.md | canon-chapter | superseded | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| G2_Quintuple-Governance-Cycle-Canon.md | — | locked | v1.0 | 2026-06-02 | internal |  |
-| G2_Quintuple-Governance-Cycle.md | canon-chapter | superseded | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| G3_Quintuple-Protocol-Stack-Canon.md | — | draft | v0.1 | 2026-05-31 | internal |  |
-| G3_Quintuple-Protocol-Stack.md | canon-chapter | superseded | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| T2.G1_Quintuple-Persona-Mesh_Tier-2-Delivery.md | delivery-guide | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| T2.G1_Quintuple-Persona-Mesh_Tier-2.md | tier-2-expansion | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| T2.G2_Quintuple-Governance-Cycle_Tier-2-Delivery.md | delivery-guide | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| T2.G2_Quintuple-Governance-Cycle_Tier-2.md | tier-2-expansion | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| T2.G3_Quintuple-Protocol-Stack_Tier-2-Delivery.md | delivery-guide | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| T2.G3_Quintuple-Protocol-Stack_Tier-2.md | tier-2-expansion | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| T2.V1.1.1_AI-Risk-Periodic-Table_Tier-2-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| T2.V1.1.1_AI-Risk-Periodic-Table_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| T2.V1.2.1_OWASP-Top-10-LLM_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| T2.V2.2.1_NIST-AI-Risk-Management-Framework_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| T2.V2.2.2_EU-AI-Act_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| T2.V2.3.1_Indian-AI-Governance-Policy_Tier-2-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| T2.V2.3.1_Indian-AI-Governance-Policy_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| T2.V2.4.1_Autonomous-Enterprise_Tier-2-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| T2.V2.4.1_Autonomous-Enterprise_Tier-2.md | tier-2-expansion | draft | v1.1 | 2026-08-16 | internal | non-canonical-type |
-| T2.V3.1.1_Eight-Pillars_Tier-2-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| T2.V3.1.1_Eight-Pillars_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| T2.V3.2.1_DPDPA-2023_Tier-2-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| T2.V3.2.1_DPDPA-2023_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| T2.V3.2.2_RBI-Master-Direction_Tier-2-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| T2.V3.2.2_RBI-Master-Direction_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| T2.V3.2.3_IRDAI-Guidelines_Tier-2-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
-| T2.V3.2.3_IRDAI-Guidelines_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| Annual-Showcase-Playbook.md | — | — | — | — | — | no-frontmatter |
-| WS-FDP-00_Master-Architecture.md | — | — | — | — | — | no-frontmatter |
-| WS-FDP-D01_AI-Governance-Foundations.md | — | — | — | — | — | no-frontmatter |
-| WS-FDP-D02-D04_Data-Architecture-Regulation-Cofacilitation.md | — | — | — | — | — | no-frontmatter |
-| WS-FDP-D05-D06_Assessor-Training-Certification.md | — | — | — | — | — | no-frontmatter |
-| Hackathon-Design-Template.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-DT-00_Master-Programme-Architecture.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S02_AI-Risk-Periodic-Table-Part1.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S03_AI-Risk-Periodic-Table-Part2.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S04_Data-Foundation.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S05_Data-Governance-Practice.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S06_AI-Governance-Lifecycle.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S07_India-AI-Regulatory-Landscape.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S08_Global-AI-Governance.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S09_Autonomous-Enterprise-Careers.md | — | — | — | — | — | no-frontmatter |
-| WS-T1-S10_Integration-Assessment.md | — | — | — | — | — | no-frontmatter |
-| WS-T2-DT-00_Master-Programme-Architecture.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s01-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s02-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s03-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s04-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s05-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s06-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s07-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s08-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s09-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s10-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s11-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s12-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s13-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s14-lesson.md | — | — | — | — | — | no-frontmatter |
-| ws-t2-s15-lesson.md | — | — | — | — | — | no-frontmatter |
-| WS-TC-00_Trainer-Certification-Programme.md | — | — | — | — | — | no-frontmatter |
-| WS-TC-01_Anchor-Paper-Specification.md | — | — | — | — | — | no-frontmatter |
-| Academy-Vault-Completion-Register-v1.0.md | project-tracking | living | v1.0.11 | 2026-05-31 | Hybrid IP |  |
-| Authoring-Workload-Tracker-v1.2.md | system-document | living | v1.2 | 2026-05-11 | — |  |
-| Canon-Cross-Reference-Map-v1.5.md | — | — | — | — | — | no-frontmatter |
-| Canon-Decisions-Log-v2.4-FINAL.md | — | — | — | — | — | no-frontmatter |
-| Canon-ID-Crosswalk-v1.0.md | reconnaissance | draft | v1.0.1 | 2026-05-30 | Hybrid IP | non-canonical-type |
-| Chapter-Authoring-Standard-v1.0.md | system-document | superseded | v1.0 | 2026-05-30 | internal |  |
-| Chapter-Authoring-Standard-v1.1.md | system-document | superseded | v1.1 | 2026-05-30 | internal |  |
-| Chapter-Authoring-Standard-v1.2.md | system-document | locked | v1.2.2 | 2026-05-30 | internal |  |
-| Corpus-Parse-Check-v1.0.md | system-document | draft | v1.2 | 2026-05-30 | internal |  |
-| Edu-OS-Reconnaissance-Methodology.md | — | — | — | — | — | no-frontmatter |
-| Naming-Conventions.md | system-document | living | v1.0 | 2026-05-10 | — |  |
-| Open-Questions-Register-v1.1.md | system-document | living | v1.1 | 2026-05-10 | — |  |
-| README.md | system-document | locked | v1.0 | 2026-05-10 | — |  |
-| Series-A-IR-Narrative-Academy.md | — | — | — | — | — | no-frontmatter |
-| Vault-Completeness-Audit-2026-05-31.md | audit | living | v1.0 | 2026-05-31 | internal |  |
-| Version-Control-Discipline.md | system-document | living | v1.0 | 2026-05-10 | — |  |
-| Chapter-Template-T1-Canon.md | canon-chapter | draft | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
-| Chapter-Template-T1-Delivery.md | delivery-guide | draft | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
-| Chapter-Template-T2-Canon.md | tier-2-expansion | draft | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
-| Chapter-Template-T2-Delivery.md | delivery-guide | draft | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
-| Chapter-Template-Tier1.md | canon-chapter | superseded | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
-| Chapter-Template-Tier2.md | tier-2-expansion | superseded | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
-| F1.1.1_Python-as-an-Integration-Language.md | canon-chapter | draft | v1.0 | 2026-11-13 | internal | non-canonical-type |
-| F1.1.2_TypeScript-and-JSON-Contracts.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F1.1.3_Git-Tests-and-Repeatability.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F1.2.1_HTTP-Service-Basics.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F1.2.2_Async-and-Production-Hygiene.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F1.2.3_Model-Internals-and-Selection.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.1.1_Specifying-the-Task.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.1.2_Examples-and-Context.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.1.3_Structured-Outputs-and-Rationale.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.2.1_Ingestion-and-Chunking.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.2.2_Embeddings-and-Retrieval.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.2.3_Grounded-Generation-and-Citations.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.3.1_Retrieval-Quality-and-Reranking.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.3.2_Tools-Loops-and-Control.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2.3.3_ReAct-Multi-Agent-and-MCP.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F3.1.1_Integration-Patterns.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F3.1.2_Reliability-and-Contracts.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F3.1.3_Identity-and-Authorization.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F3.2.1_Boundaries-and-Deployment-Shape.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F3.2.2_Cloud-Landing-Zones-and-Containers.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F3.2.3_Infrastructure-as-Code-and-Resilience.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F4.1.1_Evaluation-Starts-with-Intended-Use.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F4.1.2_RAG-and-Agent-Evaluation.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F4.1.3_Security-Privacy-and-Compliance.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F4.2.1_Logs-Metrics-and-Traces.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F4.2.2_Continuous-Delivery-and-Release-Gates.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F4.2.3_Incident-Response.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.1.1_Interview-for-Workflow-Evidence.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.1.2_Process-Mapping-and-Opportunity-Framing.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.1.3_Success-Criteria-and-Scope.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.2.1_Audience-Specific-Communication.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.2.2_Scope-Objections-and-Change-Control.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.2.3_Value-Realization.md | chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.3.1_Validating-the-Integrated-System.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.3.2_Demonstration-and-Executive-Narrative.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5.3.3_Handover-and-Retrospective.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F1-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F3-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F4-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| FDE-Exception-Protocol-v1.0.md | operating-protocol | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| FDE-Capstone-Rubric-v1.0.md | assessment-rubric | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| FDE-Viva-Rubric-v1.0.md | assessment-rubric | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| BUILD-B5-engine-handoff-v1.0.md | handoff | ready | v1.1 | — | — | non-canonical-status; non-canonical-type |
-| BUILD-B5-fde-enrollment-payments-v1.0.md | build-packet | open | v1.9 | — | — | non-canonical-status; non-canonical-type |
-| BUILD-B6-fde-onboarding-v1.0.md | build-packet | closed-verified | v1.3 | — | — | non-canonical-status; non-canonical-type |
-| BUILD-C1-s3-voiceover-bucket-runbook-v1.0.md | ops-runbook | in-flight | v1.0 | — | — | non-canonical-status; non-canonical-type |
-| BUILD-C2-C5-voiceover-schema-and-serve-v1.0.md | handoff | ready | v1.0 | — | — | non-canonical-status; non-canonical-type |
-| BUILD-C3-tts-gpu-launch-runbook-v1.0.md | ops-runbook | in-flight | v1.0 | — | — | non-canonical-status; non-canonical-type |
-| FDE-Capstone-Brief-v1.0.md | capstone-brief | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| _schema-v1.md | schema-contract | draft | v1.0 | — | — | non-canonical-type |
-| F1.1.1_Python-as-an-Integration-Language.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F1.1.2_TypeScript-and-JSON-Contracts.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F1.1.3_Git-Tests-and-Repeatability.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F1.2.1_HTTP-Service-Basics.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F1.2.2_Async-and-Production-Hygiene.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F1.2.3_Model-Internals-and-Selection.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.1.1_Specifying-the-Task.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.1.2_Examples-and-Context.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.1.3_Structured-Outputs-and-Rationale.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.2.1_Ingestion-and-Chunking.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.2.2_Embeddings-and-Retrieval.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.2.3_Grounded-Generation-and-Citations.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.3.1_Retrieval-Quality-and-Reranking.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.3.2_Tools-Loops-and-Control.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F2.3.3_ReAct-Multi-Agent-and-MCP.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F3.1.1_Integration-Patterns.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F3.1.2_Reliability-and-Contracts.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F3.1.3_Identity-and-Authorization.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F3.2.1_Boundaries-and-Deployment-Shape.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F3.2.2_Cloud-Landing-Zones-and-Containers.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F3.2.3_Infrastructure-as-Code-and-Resilience.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F4.1.1_Evaluation-Starts-with-Intended-Use.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F4.1.2_RAG-and-Agent-Evaluation.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F4.1.3_Security-Privacy-and-Compliance.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F4.2.1_Logs-Metrics-and-Traces.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F4.2.2_Continuous-Delivery-and-Release-Gates.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F4.2.3_Incident-Response.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.1.1_Interview-for-Workflow-Evidence.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.1.2_Process-Mapping-and-Opportunity-Framing.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.1.3_Success-Criteria-and-Scope.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.2.1_Audience-Specific-Communication.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.2.2_Scope-Objections-and-Change-Control.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.2.3_Value-Realization.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.3.1_Validating-the-Integrated-System.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.3.2_Demonstration-and-Executive-Narrative.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| F5.3.3_Handover-and-Retrospective.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
-| _Learner-Pack-Manifest-v1.0.md | learner-pack-manifest | living-production-record | v1.3 | 2026-11-13 | internal | non-canonical-status; non-canonical-type |
-| _checksum-register-20261113160000.md | — | — | — | — | — | no-frontmatter |
-| FDE-CAS-Addendum-v1.0.md | system-document | draft | v1.0 | 2026-10-29 | internal |  |
-| FDE-Programme-Blueprint-v1.0.md | vertical-kb | draft | v1.0.1 | 2026-10-29 | Hybrid IP |  |
-| F1-Strand-Register-v1.0.md | strand-register | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F2-Strand-Register-v1.0.md | strand-register | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
-| F3-Strand-Register-v1.0.md | strand-register | draft | v1.1 | 2026-10-30 | internal | non-canonical-type |
-| F4-Strand-Register-v1.0.md | strand-register | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
-| F5-Strand-Register-v1.0.md | strand-register | draft | v1.1 | 2026-10-30 | internal | non-canonical-type |
-| Academy-Pilot-Readiness-Blueprint-v1.0.md | plan | draft | v1.0 | 2026-10-30 | Hybrid IP |  |
-| Academy-Platform-Master-KB-v1.0.md | vertical-kb | living | v1.0.1 | 2026-06-02 | Hybrid IP |  |
-| MindFleet-Academy-Platform-Blueprint.md | — | Foundation document — seed for the dedicated platform project | v1.0 | — | — | non-canonical-status |
-| academy-platform-research-report-v1.0.md | — | — | — | — | — | no-frontmatter |
-| curriculum-source-map-v1.0.md | map-of-content | draft | v1.0 | 2026-10-10 | Hybrid IP |  |
+| academy-executive-pmo-dashboard-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-risk-issue-dependency-register-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-completeness-and-readiness-register-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-tracker-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-master-index-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-file-disposition-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-requirements-authoring-inventory-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-top-down-authoring-coverage-audit-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| START-HERE.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-scope-status-report-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-authoring-dashboard-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-decisions-risks-open-items-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-documentation-master-index-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| quintuple-brand-hierarchy-and-product-relationships-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| quintuple-company-positioning-and-scope-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| quintuple-company-vision-mission-and-values-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| quintuple-company-vision-statement-v1.0.md | — | locked | 1.0 | — | Hybrid IP |  |
+| quintuple-origin-and-logo-concept-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| quintuple-vision-and-founders-perspective-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-product-definition-and-vision-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| academy-product-foundation-review-index-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-product-scope-and-first-release-boundary-v0.8.md | vertical-kb | locked | v0.8 | 2026-11-23 | Hybrid IP |  |
+| academy-product-vision-fresh-build-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| START-HERE.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-product-scope-and-first-release-boundary-v0.4.md | vertical-kb | locked | v0.4 | 2026-11-23 | Hybrid IP |  |
+| foundation-theme-explorer-source-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| quintuple-visual-foundation-batch-review-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| quint-mindfleet-brand-hierarchy-controlled-decision-v1.0.md | framework | locked | v1.0 | — | Hybrid IP |  |
+| quintuple-brand-identity-start-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-b2b-organisation-batch-review-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-b2c-commercial-batch-review-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-platform-operations-batch-review-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-s07-lumi-tutor-batch-review-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-s15-fqp-batch-review-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-s16-onboarding-batch-review-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-connected-organisation-platform-experience-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-experience-coverage-and-handoff-review-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-experience-design-start-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| quintuple-experience-first-iteration-method-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-experience-requirements-assessment-feedback-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-requirements-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-requirements-learner-context-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-requirements-learner-start-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-requirements-learning-progress-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-requirements-organisation-purchase-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-requirements-persona-review-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-requirements-removal-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-requirements-support-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-assessment-certification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-catalogue-purchase-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-faculty-qualification-work-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-identity-onboarding-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-interaction-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-learner-home-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-lesson-delivery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-organisation-seats-invitations-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-organisation-verification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-sponsored-learner-reporting-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-support-notices-continuity-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-tutor-memory-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-interaction-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-interaction-lumi-lesson-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-interaction-lumi-practice-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-interaction-memory-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-interaction-nex-denial-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-interaction-orbi-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-interaction-orbi-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-interaction-pause-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-interaction-pris-audit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-mindfleet-persona-foundation-brief-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-naming-rationale-and-guidelines-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-naming-rationale-and-guidelines-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pre-product-experience-and-quint-oversight-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-user-experience-and-journeys-v0.3.md | vertical-kb | locked | v0.3 | 2026-11-23 | Hybrid IP |  |
+| academy-user-experience-and-journeys-v0.5.md | vertical-kb | locked | v0.5 | 2026-11-23 | Hybrid IP |  |
+| academy-approved-gap-integration-register-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-operations-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-personas-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-programmes-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-security-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstreams-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-specification-authoring-plan-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fresh-authoring-batch-backlog-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-gap-integration-progress-count-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-01-identity-and-access-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-02-organisations-seats-and-payments-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-03-programmes-learning-and-content-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-04-assessment-faculty-and-certificates-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-05-personas-tools-and-coordination-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-06-privacy-governance-and-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-07-support-experience-and-accessibility-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-08-architecture-data-and-infrastructure-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-09-pmo-authoring-approval-and-readiness-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-10-unclassified-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-001-040-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-041-080-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-081-120-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-121-160-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-161-200-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-201-240-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-241-280-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-281-320-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-321-360-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-361-406-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-407-423-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-424-443-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-topic-map-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-decision-register-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-architecture-reorganisation-relocation-manifest-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-executive-pmo-dashboard-before-markdown-pmo-v0.1.md | vertical-kb | living | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-architecture-relocation-manifest-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-markdown-pmo-operating-model-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-operating-guide-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-relocation-path-register-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-reorganisation-relocation-manifest-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pmo-start-here-before-reorganisation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-design-supersession-metadata-correction-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-governance-ethics-privacy-security-requirements-v0.3.md | vertical-kb | locked | v0.3 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-and-certification-architecture-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-authorization-architecture-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-authorization-architecture-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-authorization-architecture-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-authorization-architecture-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-authorization-architecture-v1.6.md | vertical-kb | locked | v1.6 | 2026-11-23 | Hybrid IP |  |
+| academy-corpus-and-persona-knowledge-boundary-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-corpus-and-persona-knowledge-boundary-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-learning-experience-architecture-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-lesson-experience-and-content-blueprint-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-operating-architecture-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-foundation-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-and-content-architecture-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-tutor-architecture-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-operating-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-authorisation-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-persona-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-learning-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-programme-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-assessment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-tutor-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-01-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-01-identity-access-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-02-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-02-persona-workforce-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-03-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-03-learner-organisation-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-04-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-04-programme-entitlements-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-05-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-05-content-delivery-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-06-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-06-ai-teaching-knowledge-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-07-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-07-assessment-faculty-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-08-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-08-support-governance-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-09-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-09-trace-safety-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-10-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-10-payments-communications-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-system-11-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-11-infrastructure-operations-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-authorisation-exact-source-matrix-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-current-context-and-revocation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-identity-and-address-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-platform-administration-and-sensitive-access-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-scoped-authorisation-boundaries-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-secondary-email-verification-and-recovery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-01-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-authority-and-handoff-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-charter-change-and-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-tool-admission-and-action-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-vision-and-legacy-source-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-02-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-authority-and-reporting-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-owner-transfer-and-closure-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-report-generation-and-export-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-seats-and-entitlements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-verification-and-registrant-authority-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-sponsored-seat-reservation-and-credit-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-03-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-completion-and-fde-study-gates-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-complimentary-access-and-administrative-override-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-governed-learner-journey-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-paid-programme-start-validity-and-expiry-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-paid-programme-start-validity-and-expiry-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-paid-programme-start-validity-and-expiry-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-paid-programme-start-validity-and-expiry-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-04-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-formative-practice-and-eligibility-handoff-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-risk-knowledge-and-internal-ip-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-content-release-dependency-and-withdrawal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-corpus-admission-and-scoped-retrieval-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-evaluation-evidence-and-value-handoff-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-guidance-source-and-mock-integration-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-local-project-practice-safety-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-progressive-project-and-practice-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-scenario-choice-and-evidence-continuity-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-unit-and-programme-structure-clarification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-illustrative-ag-and-fde-example-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learner-onboarding-and-milestones-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learning-continuity-and-media-recovery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-lesson-delivery-and-content-lineage-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-lesson-learning-and-release-gate-clarification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-onboarding-context-and-recommendation-correction-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ordered-lesson-content-boundaries-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-prepared-audio-segment-and-branch-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-programme-content-change-and-localisation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-progress-disclosure-and-correction-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-real-case-verification-and-approval-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-05-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learner-in-lesson-prompt-preference-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learner-memory-and-record-boundaries-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-tutor-style-selection-and-safeguards-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-tutor-teaching-and-context-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-tutor-usage-and-cost-attribution-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-06-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-assessment-assistance-and-integrity-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-formal-evidence-and-human-decision-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-fqp-supervised-demonstration-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-professional-review-case-and-evidence-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-assessment-evidence-rights-and-certificate-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-assessment-fairness-and-review-handoffs-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-assessment-review-window-and-delay-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-faculty-qualification-and-assignment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-advisory-project-audit-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-capability-evidence-and-human-outcome-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-fqp-role-demonstration-and-learner-protection-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-fqp-selection-and-practical-precheck-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-professional-review-conversation-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-project-evidence-intake-and-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-project-submission-revision-and-review-version-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-formal-assessment-and-certification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-reviewed-learning-session-evidence-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-self-funded-faculty-entry-and-bundle-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-sponsored-faculty-nomination-and-allowance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-teaching-assessment-and-entitlement-authorisation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-07-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-orbi-support-allowance-and-human-route-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-denial-decision-and-recheck-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-personal-data-request-and-record-boundaries-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-pris-disclosure-and-lesson-audit-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-sensitive-support-access-and-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-support-disclosure-and-human-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-08-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-incident-triage-containment-and-recovery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-trace-access-correction-and-disposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-trace-pause-and-recovery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-09-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learning-reminder-eligibility-and-stop-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-seat-quote-and-payment-verification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-payment-status-and-learner-communications-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-10-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-corpus-model-weight-authority-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-data-service-and-operational-boundaries-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-model-selection-and-fallback-boundary-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-components-system-11-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-action-audit-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-role-cell-reconciliation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-completion-inventory-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-navigation-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-system-and-component-architecture-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| START-HERE.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-persona-charter-v1.0.md | persona-charter | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-nex-persona-charter-v1.0.md | persona-charter | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-orbi-persona-charter-v1.0.md | persona-charter | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-pris-persona-charter-v1.0.md | persona-charter | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-completion-before-fde-study-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-fqp-study-gate-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-certification-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authorization-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-first-release-persona-scope-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-closure-and-a11-entry-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-reconciliation-batch-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fresh-build-legacy-applicability-decision-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-learning-experience-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lesson-and-tutor-delivery-decision-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lesson-delivery-experience-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-content-amendment-proposal-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-tutor-architecture-amendment-proposal-v0.1.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-authorization-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-blueprint-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-corpus-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-learning-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-operating-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-persona-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-programme-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundation-l2-l4-trace-tutor-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-assessment-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-downstream-action-check-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-entitlement-cell-check-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-learner-information-cell-check-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-organisation-role-cell-check-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-platform-role-cell-check-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-source-to-approved-matrix-verification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-teaching-assessment-cell-check-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-view-review-scope-amendment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorization-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-blueprint-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-corpus-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-learning-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-nine-foundation-coverage-baseline-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-operating-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-persona-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-programme-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-remaining-nineteen-group-disposition-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-blueprint-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-corpus-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-learning-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-operating-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-persona-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-programme-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-semantic-review-tutor-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-targeted-coverage-checks-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-tutor-requirement-coverage-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-authority-followup-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-authority-followup-fqp-supervision-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-authority-followup-learning-memory-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-authority-followup-payment-uncertainty-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-authority-followup-recovery-replay-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-authority-followup-support-continuity-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-closure-work-plan-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-assessment-certificate-map-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-authoring-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-content-tutor-map-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-identity-entitlement-map-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-identity-entitlement-map-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-operations-evidence-map-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-persona-support-map-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-requirements-and-dependency-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-content-audio-lumi-exception-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-accounts-seats-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-assessment-fqp-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-payments-study-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-personas-handoffs-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-safety-recovery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-fresh-baseline-journey-and-boundary-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-fresh-source-exception-review-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-identity-context-exception-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-integrated-logical-architecture-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-organisation-payment-exception-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-organisation-payment-exception-trace-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-persona-handoff-denial-exception-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-account-context-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-denial-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-fde-eligibility-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-invitation-expiry-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-pause-recovery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-exception-review-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-source-clause-inventory-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-assessment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-content-teaching-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-identity-entitlement-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-operations-payments-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-personas-safety-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-to-a12-authoring-handoff-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-trace-pause-recovery-exception-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-assessment-voice-and-contract-adr-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-current-link-controlled-correction-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-data-lifecycle-purpose-boundary-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-enforcement-boundary-design-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-evidence-gate-separation-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-fqp-role-evidence-boundary-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-fresh-data-enforcement-review-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-learning-safety-lifecycle-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-legacy-adr-reconciliation-completed-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-logical-lifecycle-authoring-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-open-decisions-and-source-consistency-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-access-examples-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-adversarial-assurance-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-api-interaction-contracts-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-api-platform-repository-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-application-operations-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-architecture-reconciliation-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-auth-focused-design-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-bulk-nonfrontend-completion-direction-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-calculation-specifications-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-capability-decision-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-clock-credit-design-reconciliation-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-commercial-lifecycle-design-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-commercial-operation-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-commit-boundary-specifications-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-communication-delivery-design-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-communications-business-event-review-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-business-event-review-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-communications-event-detail-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-communications-event-handoff-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-completion-criteria-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-connected-platform-pillar-approval-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-consolidation-baseline-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-consolidation-handoff-direction-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-contract-integrity-verification-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-corpus-routine-persona-review-controlled-amendment-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-corpus-routine-persona-review-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-credit-redemption-boundary-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-credit-redemption-capability-hold-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-cross-domain-acceptance-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-cross-domain-contract-packs-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-cross-domain-handoff-details-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-cross-domain-walkthrough-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-data-change-migration-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-data-lifecycle-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-database-concurrency-schedules-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-decision-cases-preparation-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-decision-readiness-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-dependency-plan-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-development-readiness-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-domain-event-contracts-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-enforcement-specifications-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-exception-handling-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-experience-requirements-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-external-service-boundary-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-fde-bundle-deliberate-start-controlled-amendment-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-foundation-batch-source-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundational-architecture-coverage-audit-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundational-architecture-inventory-and-gap-assessment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-founder-clock-credit-and-exception-decisions-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-founder-discussion-handoff-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-founder-solo-stage-review-timing-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-four-programme-credit-weight-proposals-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-four-programme-credit-weight-proposals-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-four-programme-credit-weight-proposals-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-four-programme-credit-weight-proposals-v1.2.md | — | locked | 1.2 | — | — |  |
+| academy-fqp-and-half-credit-expiry-controlled-amendment-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-fqp-persona-cross-system-boundary-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-start-and-credit-pathway-controlled-amendment-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-human-assessment-decision-evidence-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-human-assessment-design-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-identity-commercial-packet-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-identity-corpus-amendment-application-readiness-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-operation-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-implementation-slices-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-inherited-technical-clause-reconciliation-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-inherited-technical-decision-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-inherited-technical-provenance-and-resolution-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-integration-design-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-invitation-seven-elapsed-days-controlled-amendment-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-item-reconciliation-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-learning-assessment-design-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-learning-assessment-operation-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-learning-persona-privacy-handoff-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level3-authorisation-model-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-authorization-action-consumer-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-blueprint-corpus-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-corpus-and-content-lineage-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-corpus-persona-closure-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-eight-authorisation-and-corpus-downstream-comparisons-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-eight-governance-and-operating-handoff-comparisons-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-eight-operating-persona-and-programme-comparisons-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-eight-organisation-authority-rechecks-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-eight-programme-and-authority-source-comparisons-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-eight-readiness-and-continuity-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-eight-teaching-and-programme-handoff-comparisons-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-existing-document-inventory-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-grouped-coverage-inventory-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-learning-assessment-tutor-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-learning-destination-and-capability-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-minimal-closure-decisions-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-minimal-closure-decisions-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-operating-batch-2-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-persona-and-protected-review-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-persona-change-and-learning-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-persona-identity-and-roles-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-persona-safeguards-and-recovery-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-programme-assessment-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-progress-and-assessment-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-remaining-eight-group-completion-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-remaining-group-closure-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-scope-and-inventory-plan-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-sensitive-support-and-emergency-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-shared-data-and-operating-boundaries-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-six-group-detailed-source-verification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-six-remaining-groups-and-system-handoff-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-six-remaining-groups-and-system-handoff-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-tutor-session-and-record-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level4-action-resource-boundaries-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-action-resource-boundaries-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-additional-operation-contracts-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-additional-operation-contracts-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-assessment-evidence-handoffs-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-assessment-evidence-handoffs-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-assessment-persona-safety-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-assessment-persona-safety-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-clock-reconciliation-and-evidence-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-clock-reconciliation-and-evidence-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-clock-reconciliation-and-evidence-bulk-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-clock-reconciliation-and-evidence-bulk-v1.2.md | — | locked | 1.2 | — | — |  |
+| academy-level4-communications-message-consolidation-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-communications-message-consolidation-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-contract-lifecycle-decision-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-contract-lifecycle-decision-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-contract-lifecycle-decision-bulk-batch-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-cross-boundary-execution-and-recovery-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-cross-boundary-execution-and-recovery-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-cross-boundary-execution-and-recovery-bulk-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-cross-boundary-execution-and-recovery-bulk-v1.2.md | — | locked | 1.2 | — | — |  |
+| academy-level4-cross-domain-reconciliation-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-cross-domain-reconciliation-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-cross-domain-reconciliation-bulk-batch-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-current-baseline-and-closure-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-current-baseline-and-closure-handoff-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-current-baseline-and-closure-handoff-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-current-baseline-and-closure-handoff-v1.2.md | — | locked | 1.2 | — | — |  |
+| academy-level4-data-fields-lifecycle-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-data-fields-lifecycle-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-data-fields-lifecycle-bulk-batch-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-data-rights-and-evidence-controls-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-data-rights-and-evidence-controls-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-design-dependencies-and-handoff-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-design-dependencies-and-handoff-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-design-dependencies-and-handoff-bulk-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-design-dependencies-and-handoff-bulk-v1.2.md | — | locked | 1.2 | — | — |  |
+| academy-level4-end-to-end-evidence-scenarios-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-end-to-end-evidence-scenarios-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-end-to-end-evidence-scenarios-bulk-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-entitlement-payment-learning-content-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-entitlement-payment-learning-content-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-entitlement-payment-learning-content-bulk-batch-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-extraction-closeout-proposal-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-extraction-closeout-proposal-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-field-disclosure-communications-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-field-disclosure-communications-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-foundation-and-first-bulk-design-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-foundation-and-first-bulk-design-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-founder-decision-and-status-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-founder-decision-and-status-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-founder-decision-and-status-bulk-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-founder-decision-and-status-bulk-v1.2.md | — | locked | 1.2 | — | — |  |
+| academy-level4-founder-decision-and-status-bulk-v1.3.md | — | locked | 1.3 | — | — |  |
+| academy-level4-operation-contract-record-trace-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-operation-contract-record-trace-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-operation-contract-record-trace-bulk-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-operation-input-output-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-operation-input-output-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-priority-relationships-access-transactions-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-priority-relationships-access-transactions-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-priority-relationships-access-transactions-batch-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-privacy-recovery-and-decision-pack-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-privacy-recovery-and-decision-pack-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-privacy-recovery-and-decision-pack-bulk-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-purchase-and-invitation-clock-change-impact-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-record-policy-lifecycle-mapping-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-record-policy-lifecycle-mapping-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-relationship-and-integrity-design-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-relationship-and-integrity-design-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-relationship-constraints-bulk-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-relationship-constraints-bulk-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-state-integrity-and-decisions-bulk-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-level4-state-integrity-and-decisions-bulk-batch-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-level4-state-integrity-and-decisions-bulk-batch-v1.1.md | — | locked | 1.1 | — | — |  |
+| academy-level4-state-integrity-and-decisions-bulk-batch-v1.2.md | — | locked | 1.2 | — | — |  |
+| academy-level4-state-integrity-and-decisions-bulk-batch-v1.3.md | — | locked | 1.3 | — | — |  |
+| academy-lifecycle-flows-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-local-design-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-logical-api-message-contracts-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-logical-record-models-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-non-frontend-authoring-workflow-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-notice-content-contracts-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-operation-level-platform-design-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-operation-record-policy-evidence-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-operational-evidence-signals-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-operational-recovery-case-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-persona-authorization-governance-source-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-function-interaction-matrix-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-interaction-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-persona-knowledge-source-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-persona-support-operation-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-physical-design-proposal-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-platform-ownership-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-postgresql-integrity-design-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-prestart-credit-india-calendar-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-prestart-sponsored-credit-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-privacy-lifecycle-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-programme-actual-lesson-practice-inventory-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-and-invitation-clock-controlled-amendment-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-programme-calendar-boundary-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-programme-capability-formal-evidence-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-capability-formal-evidence-comparison-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-protected-artifact-lifecycle-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-quality-requirements-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-reconciliation-playbooks-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-record-access-enforcement-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-record-contract-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-record-integrity-design-packs-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-record-integrity-specifications-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-retrieval-design-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-retrieval-source-family-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-role-template-reporting-and-persona-recommendation-decision-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-service-handler-algorithms-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-six-group-closure-and-level4-access-workpack-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-source-design-trace-batch-01-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-source-design-trace-batch-02-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-state-transition-contracts-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-synthetic-acceptance-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-system-component-tracker-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-task-verification-planning-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-tech-pmo-task-packs-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-technical-options-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-technology-delivery-decision-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-temporal-decision-evidence-contracts-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-transaction-boundaries-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-transaction-invariant-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-worker-candidates-batch-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| academy-worker-execution-contract-approval-v1.0.md | — | locked | 1.0 | — | — |  |
+| START-HERE.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decision-brief-audio-human-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decision-brief-environments-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decision-brief-models-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decision-brief-privacy-data-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-decision-and-adr-registry-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-account-verification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-assessment-certificate-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-delivery-contract-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-faculty-pathway-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-invitation-seats-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-learning-entitlement-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-organisation-verification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-payment-uncertainty-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-safety-denial-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-specification-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-support-handoff-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-communications-tutor-memory-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-optional-learning-reminder-boundary-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-optional-learning-reminder-boundary-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-accounts-organisations-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-assessment-qualification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-content-experience-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-enrolment-eligibility-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-enrolment-eligibility-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-enrolment-eligibility-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-identity-context-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-invitations-seats-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-invitations-seats-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-payments-operations-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-persona-coordination-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-policy-enforcement-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-support-safety-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-tutor-retrieval-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-01-identity-access-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-02-persona-workforce-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-03-learner-organisation-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-04-programme-entitlements-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-05-content-delivery-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-06-ai-teaching-knowledge-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-07-assessment-faculty-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-08-support-governance-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-09-trace-safety-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-10-payments-communications-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-11-infrastructure-operations-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-fresh-baseline-legacy-reference-correction-batch-2-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-identity-corpus-companion-clause-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-current-source-legacy-consistency-controlled-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-capability-to-practice-source-trace-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-capability-to-practice-source-trace-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-formal-assessment-controlled-amendment-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-formal-assessment-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.6.md | vertical-kb | locked | v1.6 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.7.md | vertical-kb | locked | v1.7 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.8.md | vertical-kb | locked | v1.8 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.9.md | vertical-kb | locked | v1.9 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v2.0.md | vertical-kb | locked | v2.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v2.1.md | vertical-kb | locked | v2.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-and-entitlement-role-matrix-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-and-entitlement-role-matrix-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-delivery-gap-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.8.md | vertical-kb | locked | v1.8 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.9.md | vertical-kb | locked | v1.9 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v2.0.md | vertical-kb | locked | v2.0 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v2.1.md | vertical-kb | locked | v2.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v2.2.md | vertical-kb | locked | v2.2 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v2.3.md | vertical-kb | locked | v2.3 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v2.4.md | vertical-kb | locked | v2.4 | 2026-11-23 | Hybrid IP |  |
+| academy-blueprint-illustrations-and-authoring-boundary-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-blueprint-illustrations-and-authoring-boundary-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.6.md | vertical-kb | locked | v1.6 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.7.md | vertical-kb | locked | v1.7 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.8.md | vertical-kb | locked | v1.8 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.9.md | vertical-kb | locked | v1.9 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v2.0.md | vertical-kb | locked | v2.0 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v2.1.md | vertical-kb | locked | v2.1 | 2026-11-23 | Hybrid IP |  |
+| academy-corpus-admission-evidence-and-withdrawal-boundary-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-corpus-admission-evidence-and-withdrawal-boundary-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-corpus-model-weight-and-fallback-boundary-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-corpus-model-weight-and-fallback-boundary-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-cross-system-service-contracts-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-cross-system-service-contracts-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-cross-system-service-contracts-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-cross-system-service-contracts-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-data-boundaries-and-interface-contracts-draft-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-entitlement-override-suspension-role-matrix-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-entitlement-override-suspension-role-matrix-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-entry-feedback-certificate-verification-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-faculty-bundle-eligibility-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-faculty-persona-review-gap-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-faculty-qualification-pending-review-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fairness-assignment-concerns-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-capability-to-practice-source-trace-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-capability-to-practice-source-trace-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-project-evidence-intake-review-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-project-evidence-intake-review-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-submission-delivery-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-formal-assessment-human-decision-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-qualification-pathway-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-supervised-review-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-governance-privacy-verification-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.8.md | vertical-kb | locked | v1.8 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.9.md | vertical-kb | locked | v1.9 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v2.0.md | vertical-kb | locked | v2.0 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v2.1.md | vertical-kb | locked | v2.1 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v2.2.md | vertical-kb | locked | v2.2 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v2.3.md | vertical-kb | locked | v2.3 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v2.4.md | vertical-kb | locked | v2.4 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v2.5.md | vertical-kb | locked | v2.5 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v2.6.md | vertical-kb | locked | v2.6 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v2.7.md | vertical-kb | locked | v2.7 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-learning-session-gap-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-operations-detailed-specification-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-inherited-identity-and-corpus-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-learner-information-and-teaching-role-matrix-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-learner-information-and-teaching-role-matrix-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-learner-reporting-field-and-role-handoffs-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-learner-reporting-field-and-role-handoffs-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-learning-content-eligibility-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-learning-continuity-and-recovery-handoffs-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-learning-continuity-and-recovery-handoffs-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-lesson-design-and-release-review-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lesson-design-and-release-review-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-review-window-prompts-trace-session-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level3-review-window-prompts-trace-session-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-logical-data-lifecycle-specification-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-logical-data-lifecycle-specification-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-logical-data-lifecycle-specification-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-logical-data-lifecycle-specification-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-learning-memory-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-milestone-sessions-learning-context-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-onboarding-governance-gap-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-onboarding-role-home-support-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-orbi-human-support-handoff-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ordered-learning-and-protected-corpus-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ordered-learning-and-protected-corpus-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-administration-role-handoffs-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-administration-role-handoffs-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-administration-role-matrix-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-administration-role-matrix-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-email-administration-export-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.6.md | vertical-kb | locked | v1.6 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.7.md | vertical-kb | locked | v1.7 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.8.md | vertical-kb | locked | v1.8 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.9.md | vertical-kb | locked | v1.9 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v2.0.md | vertical-kb | locked | v2.0 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v2.1.md | vertical-kb | locked | v2.1 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v2.2.md | vertical-kb | locked | v2.2 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v2.3.md | vertical-kb | locked | v2.3 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v2.4.md | vertical-kb | locked | v2.4 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v2.5.md | vertical-kb | locked | v2.5 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-seat-invitation-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-seat-invitation-lifecycle-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-seat-invitation-lifecycle-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-seat-invitation-lifecycle-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-seat-invitation-lifecycle-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-seat-invitation-lifecycle-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-p005-assessment-format-controlled-amendment-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-payment-entitlement-reconciliation-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-payment-entitlement-reconciliation-lifecycle-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-payment-entitlement-reconciliation-lifecycle-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-payments-communications-detailed-specification-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-payments-communications-detailed-specification-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-change-evaluation-and-review-boundary-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-change-evaluation-and-review-boundary-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-classification-and-task-authority-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-classification-and-task-authority-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-denial-incidents-memory-continuity-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-denial-review-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-disclosure-coordination-gap-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-disclosure-handoff-continuity-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-identity-and-legacy-vision-boundary-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-identity-and-legacy-vision-boundary-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-memory-support-continuity-gap-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-pause-restart-safety-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-review-cost-denial-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-review-incident-gap-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-tool-contract-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-workforce-coordination-detailed-specification-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-workforce-coordination-detailed-specification-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-workforce-coordination-detailed-specification-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-workforce-coordination-detailed-specification-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-platform-governance-role-action-handoffs-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-platform-governance-role-action-handoffs-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-platform-governance-role-action-matrix-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-platform-governance-role-action-matrix-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-platform-support-and-organisation-role-matrix-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-platform-support-and-organisation-role-matrix-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-postgresql-enforcement-policy-design-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-privacy-rights-improvement-review-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-professional-review-and-fde-audit-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-capability-map-and-learner-destination-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-capability-map-and-learner-destination-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-entry-assessment-gaps-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-purpose-ownership-and-change-handoffs-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-purpose-ownership-and-change-handoffs-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-progress-activity-fqp-verification-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-progress-correction-and-removal-credit-boundary-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-progress-correction-and-removal-credit-boundary-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-real-cases-localisation-assessment-impact-amendment-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-real-cases-localisation-assessment-impact-amendment-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-scoped-access-and-shared-isolation-boundary-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-scoped-access-and-shared-isolation-boundary-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-sensitive-support-and-emergency-access-boundary-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sensitive-support-and-emergency-access-boundary-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-shared-persona-governance-controlled-amendment-proposal-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-shared-persona-tool-governance-gap-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-support-and-entitlement-action-handoffs-final-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-support-and-entitlement-action-handoffs-final-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.8.md | vertical-kb | locked | v1.8 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.9.md | vertical-kb | locked | v1.9 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v2.0.md | vertical-kb | locked | v2.0 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v2.1.md | vertical-kb | locked | v2.1 | 2026-11-23 | Hybrid IP |  |
+| academy-system-specification-batch-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-teaching-assessment-and-certificate-role-handoffs-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-teaching-assessment-and-certificate-role-handoffs-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-tutor-style-and-learning-context-boundaries-batch-2-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-tutor-style-and-learning-context-boundaries-batch-2-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-tutor-teaching-style-boundaries-batch-1-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-tutor-teaching-style-boundaries-batch-1-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-assessment-qualification-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-content-learning-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-entitlement-payment-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-entitlement-payment-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-entitlement-payment-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-entitlement-payment-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-entitlement-payment-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-identity-organisation-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-persona-safety-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-assessment-qualification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-content-learning-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-entitlement-payment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-entitlement-payment-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-identity-organisation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-persona-safety-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-identity-policy-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-learning-assessment-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-organisation-payment-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-organisation-payment-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-organisation-payment-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-organisation-payment-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-organisation-payment-v1.5.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-organisation-payment-v1.6.md | vertical-kb | locked | v1.6 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-persona-safety-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-developer-design-shared-conventions-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-identity-policy-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-learning-assessment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-organisation-payment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-organisation-payment-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-organisation-payment-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-organisation-payment-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-persona-safety-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-commercial-lifecycle-detailed-design-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-commercial-operation-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-cross-domain-walkthrough-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-walkthrough-assessment-isolation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-walkthrough-bundle-completion-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-walkthrough-fqp-leap-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-walkthrough-revocation-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-walkthrough-sponsor-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-walkthrough-uncertain-action-release-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-walkthrough-weights-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-walkthrough-withdrawn-source-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-assessment-review-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-clocks-credits-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-content-retrieval-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-handling-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-identity-access-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-invitation-capacity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-payment-uncertainty-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-persona-support-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-exception-release-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-learning-assessment-connected-design-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-learning-assessment-operation-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-assessment-qualification-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-content-learning-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-flows-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-identity-context-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-payment-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-persona-denial-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-programme-clocks-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-release-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-lifecycle-removal-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-api-contracts-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-change-sequence-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-database-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-denial-oversight-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-files-lifecycle-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-infra-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-local-delivery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-persona-tasks-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-scope-status-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-support-access-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-verification-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-integration-worker-delivery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-non-frontend-integration-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-operational-recovery-case-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-accessibility-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-availability-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-maintainability-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-performance-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-privacy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-requirements-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-quality-security-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-source-design-resolution-plan-01-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-01-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-02-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-03-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-04-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-05-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-06-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-07-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-08-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-09-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-10-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-11-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-12-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-13-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-14-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-15-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-16-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-17-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-18-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-19-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-20-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-21-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-22-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-23-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-24-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-01-25-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-batch-01-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-resolution-plan-02-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-01-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-02-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-03-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-04-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-05-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-06-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-07-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-08-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-09-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-10-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-11-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-12-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-13-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-14-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-15-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-16-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-17-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-18-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-19-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-20-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-21-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-22-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-23-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-24-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-02-25-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-source-design-trace-batch-02-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-design-overview-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-whole-scope-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-connected-platform-pillar-draft-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-contract-integrity-verification-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-cross-domain-contract-packs-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-operation-level-platform-design-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-operation-record-policy-evidence-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-contracts-data-verification-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-expansion-first-discussion-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-integrity-design-packs-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-task-and-verification-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-pmo-adr-handoff-process-proposal-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technology-delivery-decision-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-infra-requirements-application-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-infra-requirements-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-infra-requirements-data-storage-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-infra-requirements-delivery-policy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-infra-requirements-environments-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-infra-requirements-identity-access-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-infra-requirements-network-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-infra-requirements-observability-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-infra-requirements-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-api-interaction-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-api-message-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-assessment-communications-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-content-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-identity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-application-operations-programme-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-service-handler-algorithms-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-api-boundaries-operations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-api-operation-envelope-matrix-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-choice-platform-api-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-frontend-account-access-trust-screen-inventory-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-frontend-assessment-evidence-screen-inventory-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-frontend-design-craft-discussion-guidance-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-frontend-design-decisions-confirmation-register-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-frontend-lesson-experience-screen-inventory-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-frontend-lumi-led-screen-pattern-spec-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-frontend-lumi-workspace-shell-skeleton-v0.1.md | design-specification | draft | v0.1 | — | Hybrid IP | non-canonical-type |
+| academy-frontend-major-pages-and-persona-navigation-v0.1.md | — | locked | 0.1 | — | Hybrid IP |  |
+| academy-frontend-my-learning-screen-inventory-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-frontend-orbi-support-screen-inventory-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-frontend-practice-and-fde-scenario-screen-inventory-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-frontend-professional-review-screen-inventory-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-frontend-results-feedback-certificate-screen-inventory-v0.1.md | — | draft | 0.1 | — | Hybrid IP |  |
+| academy-frontend-screen-build-plan-and-study-register-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-tech-choice-frontend-runtime-v0.1.md | — | draft | 0.1 | 2026-12-03 | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-worker-execution-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-worker-candidate-assessment-followup-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-worker-candidate-content-propagation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-worker-candidate-credit-review-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-worker-candidate-denial-review-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-worker-candidate-dispatch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-worker-candidate-invitation-expiry-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-worker-candidate-payment-reconciliation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-worker-candidate-programme-evidence-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-worker-candidates-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-transaction-recovery-ledger-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-workers-dispatch-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-choice-background-work-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-commit-boundary-specifications-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-change-migration-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-assessment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-communications-operations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-curriculum-learning-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-entitlement-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-identity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-organisation-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-data-lifecycle-persona-support-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-assessment-support-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-content-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-identity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-models-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-organisation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-programme-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-logical-record-progress-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-design-proposal-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-proposal-assessment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-proposal-content-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-proposal-entitlements-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-proposal-governance-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-proposal-identity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-proposal-organisation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-proposal-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-physical-proposal-shared-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-postgresql-integrity-design-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-privacy-lifecycle-contract-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-protected-artifact-lifecycle-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-assessment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-content-progress-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-entitlement-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-identity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-organisation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-contract-persona-support-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-integrity-specifications-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-state-transition-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-assessment-decision-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-boundaries-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-content-publication-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-dispatch-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-invitation-seat-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-payment-reconcile-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-persona-denial-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-programme-start-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-removal-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-transaction-invariant-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-data-assessment-support-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-data-content-learning-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-data-credit-fractions-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-data-identity-assignment-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-data-organisation-invitation-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-data-payment-reconciliation-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-data-persona-safety-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-data-programme-clocks-integrity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-logical-record-integrity-map-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-postgres-ownership-enforcement-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-choice-postgres-data-access-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-decision-evidence-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-assignment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-completion-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-credential-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-decision-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-fairness-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-intake-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-professional-review-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-rules-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-human-assessment-verification-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-assessment-evidence-operation-record-policy-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-assessment-qualification-handoffs-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-human-assessment-qualification-detail-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-assessor-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-curriculum-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-learner-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-manager-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-organisation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-payments-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-access-examples-support-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-capability-decision-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-accounts-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-address-lifecycle-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-data-enforcement-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-persona-audit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-policy-evaluation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-review-package-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-auth-detail-roles-delegation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-api-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-context-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-database-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-delegation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-design-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-file-search-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-support-audit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-enforcement-worker-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-identity-operation-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-record-access-enforcement-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-auth-context-policy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-auth-operation-record-policy-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-identity-role-assignment-detail-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-account-verification-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-assessment-certificate-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-faculty-pathway-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-invitation-seats-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-learning-entitlement-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-organisation-verification-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-payment-uncertainty-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-safety-denial-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-support-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-detail-tutor-memory-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-account-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-assessment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-contract-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-faculty-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-invitations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-learning-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-organisation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-payments-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-safety-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communication-delivery-support-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-handoff-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-notice-content-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-event-disclosure-handoff-matrix-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-content-learning-operation-record-policy-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-content-version-retrieval-detail-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-curriculum-publishing-retrieval-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-ag-start-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-annual-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-evidence-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-fde-fqp-start-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-halves-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-removal-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-specifications-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-calculation-weights-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-clock-and-credit-lifecycle-matrix-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-entitlement-clocks-credit-detail-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-entitlement-credit-operation-record-policy-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-organisation-entitlement-lifecycle-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-governance-support-safety-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-support-oversight-recovery-detail-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-support-safety-operation-record-policy-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-learning-progress-experience-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-org-invitation-operation-record-policy-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-organisation-invitation-transitions-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-order-payment-external-events-detail-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-payment-communications-recovery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-payment-notice-operation-record-policy-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-projection-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-source-family-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-admission-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-decisions-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-families-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-files-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-propagation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-query-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-records-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-retrieval-design-verification-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-knowledge-source-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-source-assessment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-source-commerce-entitlement-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-source-curriculum-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-source-identity-organisation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-source-learning-personal-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-source-operations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-source-policy-governance-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-source-support-safety-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-persona-support-operation-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-persona-review-operation-record-policy-trace-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-persona-task-policy-review-detail-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-persona-work-orchestration-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-choice-persona-model-retrieval-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-reconciliation-playbooks-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-apps-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-assessment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-commerce-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-foundations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-identity-org-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-learning-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-platform-ownership-support-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-domain-event-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-external-service-boundary-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-cross-domain-handoff-details-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-handoff-assessment-outcome-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-handoff-completion-eligibility-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-handoff-context-policy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-handoff-event-dispatch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-handoff-invitation-accept-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-handoff-progress-removal-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-handoff-source-retrieval-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-handoff-verified-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-build-contract-assessment-support-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-contract-content-learning-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-contract-identity-role-context-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-contract-organisation-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-contract-payment-dispatch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-contract-persona-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-contract-programme-clock-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-contract-removal-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-cross-module-contracts-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-policy-resource-boundary-matrix-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-dependency-plan-baseline-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-data-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-identity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-metadata-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-retrieval-adr-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-sequence-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-supply-chain-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-verification-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-dependency-plan-workers-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-technical-options-background-delivery-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technical-options-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technical-options-data-access-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technical-options-frontend-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technical-options-identity-policy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technical-options-model-retrieval-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technical-options-runtime-api-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technical-options-supply-chain-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-technical-options-test-evidence-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-temporal-decision-evidence-contracts-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-shared-utilities-dependency-boundaries-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-dependency-candidate-register-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-adversarial-assurance-scenarios-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-cross-domain-acceptance-scenarios-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-database-concurrency-schedules-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-operational-evidence-signals-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-synthetic-acceptance-access-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-synthetic-acceptance-assessment-release-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-synthetic-acceptance-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-synthetic-acceptance-clocks-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-synthetic-acceptance-content-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-synthetic-acceptance-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-synthetic-acceptance-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-synthetic-acceptance-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-synthetic-acceptance-persona-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-cross-domain-verification-cases-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-verification-strategy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-candidate-execution-tests-assessment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-candidate-execution-tests-curriculum-learning-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-candidate-execution-tests-entitlement-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-candidate-execution-tests-identity-context-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-candidate-execution-tests-invitation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-candidate-execution-tests-payment-dispatch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-candidate-execution-tests-persona-denial-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-candidate-execution-tests-support-safety-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-choice-verification-tooling-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-apps-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-database-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-fixtures-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-hardware-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-inspection-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-secrets-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-local-design-workspace-v0.1.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | — | — | — | — | — | no-frontmatter |
+| academy-arena-opencode-execution-protocol-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-build-state-and-handoff-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-development-evidence-and-status-protocol-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-development-execution-backlog-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-development-execution-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-development-to-production-gates-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-development-tracker-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decisions-and-blocker-routing-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-task-pack-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-task-pack-enrolment-learning-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-task-pack-foundation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-task-pack-identity-policy-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-task-pack-persona-operations-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-completion-criteria-academy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-completion-criteria-apps-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-completion-criteria-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-completion-criteria-foundations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-completion-criteria-infra-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-completion-criteria-modules-business-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-completion-criteria-modules-core-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-completion-criteria-packages-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-completion-criteria-tech-pmo-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-event-coverage-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-communications-remaining-event-reconciliation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-founder-discussion-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-identity-commercial-decision-packet-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-learning-persona-privacy-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-non-frontend-consolidation-handoff-baseline-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-assessment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-clock-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-data-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-identity-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-operations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-payment-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-prestart-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-redemption-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-case-repositories-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-founder-priority-decision-questions-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-assessment-operations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-clocks-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-content-retrieval-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-frontend-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-identity-authority-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-payment-reconciliation-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-persona-oversight-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-decision-readiness-release-handoff-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-development-readiness-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-readiness-experience-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-readiness-founder-decision-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-readiness-infrastructure-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-readiness-local-repos-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-readiness-scope-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-readiness-sequence-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-readiness-technical-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-readiness-verification-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-implementation-slices-batch-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-item-reconciliation-index-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-non-frontend-decision-and-evidence-path-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-reconcile-academy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-reconcile-apps-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-reconcile-assessment-safety-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-reconcile-business-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-reconcile-core-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-reconcile-infra-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-reconcile-packages-foundations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-reconcile-pmo-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-build-design-status-report-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-pmo-task-packs-index-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-task-pack-assessment-qualification-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-task-pack-baselines-local-infra-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-task-pack-curriculum-learning-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-task-pack-entitlement-credit-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-task-pack-experience-integration-release-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-task-pack-identity-policy-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-task-pack-organisation-payment-invitations-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-task-pack-persona-safety-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-agriculture-candidate-diff-for-founder-v0.1.md | — | — | — | — | — | no-frontmatter |
+| academy-content-seed-owner-worklist-v0.1.md | worklist | draft | v0.1 | — | — | non-canonical-type |
+| academy-opencode-mac-dispatch-log-v0.1.md | — | — | — | — | — | no-frontmatter |
+| academy-platform-launch-re-baseline-v0.1.md | decision-record | draft | v0.1 | — | Hybrid IP | non-canonical-type |
+| academy-tech-pmo-arena2-b2c-t14-dispatch-v0.1.md | — | — | — | — | — | no-frontmatter |
+| academy-tech-pmo-arena2-seed-dispatch-v0.1.md | vertical-kb | reported | v0.1 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-arena2-seed-phase2-dispatch-v0.1.md | vertical-kb | dispatched | v0.1 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-arena2-t13-publish-dispatch-v0.1.md | vertical-kb | reported | v0.1 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-arena2-t13b-extraction-dispatch-v0.1.md | vertical-kb | dispatched | v0.1 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-authoring-and-delivery-register-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-pmo-b2c-content-dependency-map-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-tech-pmo-content-seed-instructions-v0.1.md | vertical-kb | approved-for-dispatch | v0.2 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-content-seed-review-v0.2.md | vertical-kb | decided-by-arena-1 | v0.2 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-d11-provider-selection-proposal-v0.1.md | — | — | — | — | — | no-frontmatter |
+| academy-tech-pmo-epic-sprint-task-plan-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-tech-pmo-executive-dashboard-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-tech-pmo-gate-1-learner-text-review-v0.1.md | tech-pmo-review | draft | v0.1 | 2026-12-05 | Internal — Tech PMO | non-canonical-type |
+| academy-tech-pmo-mac-dependency-register-v0.1.md | — | — | — | — | — | no-frontmatter |
+| academy-tech-pmo-platform-agent-handoff-v0.1.md | vertical-kb | draft | v0.1 | — | — |  |
+| academy-tech-pmo-quint-logo-3d-brief-v0.1.md | vertical-kb | active | v0.1 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-remaining-development-plan-v0.1.md | vertical-kb | active | v0.1 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-restart-phase-plan-v1.0.md | vertical-kb | active | v1.0 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-restart-status-and-log-v0.1.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
+| academy-tech-pmo-t05-identity-scope-v0.1.md | vertical-kb | draft | v0.1 | — | — |  |
+| academy-tech-pmo-t13b-verification-v0.1.md | vertical-kb | decision-recorded | v0.1 | — | Hybrid IP | non-canonical-status |
+| academy-candidate-verification-assessment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-authoring-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-entitlement-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-entitlement-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-entitlement-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-entitlement-v1.3.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-identity-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-safety-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-teaching-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-test-and-readiness-gate-plan-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-build-design-discussion-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-build-design-repository-and-local-baseline-proposal-v0.1.md | — | draft | 0.1 | — | — |  |
+| academy-experience-epic-map-and-validation-plan-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-observability-alert-catalog-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-alert-lifecycle-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-learning-payment-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-persona-safety-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-platform-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-operations-batch-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-privacy-and-evidence-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-telemetry-requirements-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-access-telemetry-failure-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-backup-restore-and-service-recovery-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-learning-payment-disruption-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-persona-pause-and-recovery-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| ag-graduate-capability-map-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-programme-purpose-and-promise-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| ag-programme-source-and-review-register-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-programme-structure-and-learning-path-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-redesign-and-archive-quality-check-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-module-overview-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l01-beyond-the-model-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l02-ai-in-organisational-workflows-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l03-understanding-an-ai-use-case-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-module-overview-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l01-what-ai-governance-is-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l02-accountability-and-authority-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l03-governance-across-the-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-module-overview-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l01-understanding-ai-risk-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l03-risk-treatment-and-residual-risk-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-module-overview-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l01-data-foundations-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l02-data-quality-access-and-appropriate-use-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l03-privacy-and-data-responsibilities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-module-overview-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l01-designing-governance-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l02-designing-and-selecting-controls-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l03-evidence-assurance-and-change-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l04-integrating-and-defending-a-governance-design-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l04-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-module-overview-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l01-law-regulation-guidance-and-standards-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l02-indian-context-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l03-selected-global-frameworks-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-module-overview-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l01-monitoring-controls-and-evidence-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l02-incidents-and-escalation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l03-change-and-improvement-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-module-overview-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s01-project-framing-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s02-integrated-governance-design-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s03-professional-review-and-reflection-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-integrated-application-blueprint-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-lesson-practice-blueprint-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-module-application-blueprint-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-case-01-community-service-requests-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-case-01-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-case-02-college-support-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-case-02-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-case-03-internal-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-case-03-retail-delivery-routing-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-teaching-case-index-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-integrated-application-activity-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-integrated-application-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-lesson-practice-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-lesson-practice-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-lesson-practice-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-lesson-practice-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-lesson-practice-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-lesson-practice-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-lesson-practice-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-lesson-practice-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-lesson-practice-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-lesson-practice-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-lesson-practice-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-lesson-practice-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-lesson-practice-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-lesson-practice-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-lesson-practice-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-lesson-practice-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-module-application-activities-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-module-application-tutor-guidance-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-practice-activity-index-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-applied-project-assessment-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-ai-conducted-professional-review-content-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-professional-review-assessment-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-assessment-standards-and-assessor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-assessment-blueprint-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-assessment-complete-content-proposal-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-assessment-operations-and-certification-draft-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-formal-assessment-combined-review-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-formal-assessment-draft-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l01-english-master-script-register-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l04-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-complete-qualification-proposal-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-qualification-assessment-candidate-brief-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-qualification-assessor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-supervised-demonstration-and-decision-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-fictional-context-packs-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-practice-and-tutor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-l01-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-l02-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-application-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-l01-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-l02-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-l01-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-l02-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-application-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-l01-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-l02-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-l01-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-l02-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-application-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-l01-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-l02-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l01-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l02-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-application-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l01-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l02-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-integrated-application-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-programme-overview-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-capability-standards-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-programme-blueprint-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-supervised-qualification-blueprint-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-assessor-review-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-faculty-review-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-review-quality-improvement-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-graduate-capability-map-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-programme-purpose-and-promise-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-programme-source-and-review-register-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-programme-structure-and-learning-path-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l01-python-as-an-integration-language-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l02-typescript-and-json-contracts-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l03-git-tests-and-repeatability-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l01-http-service-basics-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l02-async-and-production-hygiene-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l03-model-internals-and-selection-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-module-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-source-and-lesson-review-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l01-specifying-the-task-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l02-examples-and-context-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l03-structured-outputs-and-rationale-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l01-ingestion-and-chunking-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l02-embeddings-and-retrieval-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l03-grounded-generation-and-citations-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l01-retrieval-quality-and-reranking-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l02-tools-loops-and-control-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l03-react-multi-agent-and-mcp-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-module-overview-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-source-and-lesson-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l01-integration-patterns-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l02-reliability-and-contracts-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l03-identity-and-authorization-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l01-boundaries-and-deployment-shape-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l02-cloud-landing-zones-and-containers-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l03-infrastructure-as-code-and-resilience-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-module-overview-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l01-evaluation-starts-with-intended-use-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l02-rag-and-agent-evaluation-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l03-security-privacy-and-compliance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l01-logs-metrics-and-traces-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l02-continuous-delivery-and-release-gates-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l03-incident-response-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-module-overview-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l01-interview-for-workflow-evidence-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l02-process-mapping-and-opportunity-framing-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l03-success-criteria-and-scope-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l01-audience-specific-communication-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l02-scope-objections-and-change-control-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l03-value-realization-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l01-validating-the-integrated-system-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l02-demonstration-and-executive-narrative-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l03-handover-and-retrospective-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-module-overview-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-industry-scenario-and-project-blueprint-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-industry-scenario-review-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-agriculture-and-food-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-banking-financial-services-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-education-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-general-business-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-healthcare-operations-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-hospitality-and-travel-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-logistics-and-distribution-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-manufacturing-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-professional-business-services-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-public-and-community-services-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-retail-and-ecommerce-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-technology-support-project-scenario-v0.1.md | vertical-kb | locked | v0.4 | 2026-12-10 | Hybrid IP |  |
+| fde-f1-u01-l01-python-record-validation-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f1-u01-l02-typescript-json-contracts-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f1-u01-l03-git-tests-repeatability-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f1-u02-l01-http-service-contract-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f1-u02-l02-async-failure-hygiene-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f1-u02-l03-model-choice-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f1-foundation-project-activity-pilot-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f1-lesson-practice-tutor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f1-practice-review-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u01-l01-task-specification-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u01-l02-examples-and-context-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u01-l03-structured-outputs-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u02-l01-ingestion-and-chunking-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u02-l02-embeddings-and-retrieval-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u02-l03-grounding-and-citations-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u03-l01-retrieval-quality-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u03-l02-tools-and-control-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-u03-l03-agent-patterns-and-mcp-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-guidance-feature-project-activity-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-lesson-practice-tutor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f2-practice-review-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-u01-l01-integration-patterns-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-u01-l02-reliability-and-contracts-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-u01-l03-identity-and-authorization-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-u02-l01-boundaries-and-deployment-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-u02-l02-landing-zone-and-containers-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-u02-l03-iac-and-resilience-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-mock-integration-project-activity-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-lesson-practice-tutor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f3-practice-review-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-u01-l01-intended-use-evaluation-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-u01-l02-rag-agent-evaluation-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-u01-l03-security-and-privacy-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-u02-l01-logs-metrics-traces-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-u02-l02-release-gates-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-u02-l03-incident-response-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-evaluation-safety-project-activity-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-lesson-practice-tutor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f4-practice-review-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u01-l01-workflow-interview-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u01-l02-process-mapping-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u01-l03-success-and-scope-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u02-l01-audience-communication-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u02-l02-objections-and-change-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u02-l03-value-realization-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u03-l01-integrated-validation-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u03-l02-demonstration-narrative-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-u03-l03-handover-retrospective-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-value-and-handover-project-activity-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-lesson-practice-tutor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-f5-practice-review-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-practice-and-application-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-applied-project-review-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-applied-project-submission-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-certificate-and-issuance-proposal-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-assessment-feedback-and-reassessment-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-independent-human-decision-standards-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-independent-human-decision-standards-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| fde-professional-review-ai-conversation-guide-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-professional-review-learner-brief-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-professional-review-learner-brief-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| fde-applied-project-assessor-review-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-human-assessor-decision-record-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-opencode-advisory-audit-scale-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-opencode-project-audit-instruction-packet-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-assessment-and-certification-blueprint-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-assessment-and-certification-combined-review-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-assessment-and-certification-combined-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| fde-professional-review-and-decision-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-professional-review-and-decision-index-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l03-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-l01-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-l02-english-master-script-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-qualification-assessor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-qualification-candidate-brief-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-supervised-demonstration-and-decision-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-faculty-tutor-audit-packet-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-fictional-practice-cases-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-practice-and-tutor-guidance-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-l01-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-l02-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-l01-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-l02-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-l01-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-l02-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-l01-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-l02-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-l01-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-l02-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-l01-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-l02-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-l01-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-l02-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-l01-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-l02-practice-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-complete-review-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-entry-and-selection-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-programme-overview-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-legacy-archive-and-approval-record-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-legacy-removal-and-history-index-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-fde-capability-map-selected-source-comparison-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-fde-formal-assessment-current-source-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-application-continuity-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-m01-m02-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-m03-m04-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-m05-m06-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-m07-m08-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-required-practice-source-map-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f1-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f2-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f3-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f4-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f5-trace-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-trace-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-comparability-review-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-project-source-map-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-01-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-02-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-03-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-04-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-findings-current-integration-crosswalk-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-qualification-source-clause-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-ag-entry-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-ag-tasks-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-fde-case-q-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-fde-entry-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-supervision-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-source-authoring-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m01-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m02-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l02-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-m03-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m04-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m05-l04-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l02-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-m06-l03-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m07-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-m08-s03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-ag-fqp-source-manifest-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-ag-source-manifest-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-common-cue-source-manifest-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-fde-fqp-source-manifest-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-fde-source-manifest-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-source-lineage-checklist-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-source-manifest-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-object-key-migration-register-v0.1.md | vertical-kb | draft | v0.1 | 2026-12-09 | Hybrid IP |  |
+| academy-common-cues-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u01-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m01-u02-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u01-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u02-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m02-u03-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u01-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m03-u02-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u01-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m04-u02-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u01-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u02-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-m05-u03-l03-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m01-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m02-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-l01-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m03-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l01-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l02-english-master-script-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-l01-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m01-l02-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-l01-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m02-l02-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-l01-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m03-l02-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-l01-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| fde-fqp-m04-l02-english-master-script-v0.2.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-behaviour-family-evaluation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-01-04-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-05-08-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-09-12-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-13-16-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-authoring-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-common-cues-register-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-common-voice-cues-and-playback-proposal-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-edge-tts-voice-research-and-validation-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-english-voice-script-blueprint-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-tutor-persona-and-modular-script-proposal-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-filename-dictionary-v0.4.md | vertical-kb | locked | v0.4 | 2026-12-09 | Hybrid IP |  |
+| academy-tutor-scripts-index-v0.1.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-application-boundaries-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-backup-cost-location-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-change-and-deployment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-design-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-environment-separation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-files-audio-storage-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-identity-context-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-local-development-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-models-and-integrations-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-network-ingress-egress-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-postgresql-enforcement-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-secrets-and-privilege-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-aws-infrastructure-and-credit-evidence-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-local-and-epic-planning-baseline-v0.1.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| AGENTS.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | vertical-kb | draft | v0.1 | 2026-12-03 | Hybrid IP |  |
+| academy-regional-pronunciation-test-workflow-v0.1.md | protocol | draft | v0.1 | 2026-12-03 | Hybrid IP |  |
+| academy-task-and-handoff-template-v0.1.md | template | draft | v0.1 | 2026-12-03 | Hybrid IP |  |
+| academy-voice-and-translation-operations-guide-v0.1.md | protocol | draft | v0.1 | 2026-12-03 | Hybrid IP |  |
+| AGENTS.md | — | — | — | — | — | no-frontmatter |
+| START-HERE.md | vertical-kb | draft | v0.1 | 2026-12-03 | Hybrid IP |  |
 | pharma-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
 | pharma-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
 | logistics-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
@@ -1745,6 +3177,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
 | AEO-GEO-AIO-Strategy-v1.0-superseded-2026-08-13.md | strategy-document | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
+| Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23.md | vertical-kb | superseded | v1.0.2 | 2026-06-01 | Hybrid IP |  |
 | Accreditation-Recognition-Roadmap-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
 | CSR-Sponsorship-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
 | Capstone-IP-Consent-Form-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
@@ -1762,6 +3195,480 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Trainer-Contractor-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
 | Trainer-Employment-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
 | University-Curriculum-Synopsis-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| academy-a11-component-flow-assessment-certificate-map-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-authoring-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-content-tutor-map-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-identity-entitlement-map-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-operations-evidence-map-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-component-flow-persona-support-map-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-content-audio-lumi-exception-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-accounts-seats-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-assessment-fqp-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-payments-study-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-personas-handoffs-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-exception-review-safety-recovery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-fresh-baseline-journey-and-boundary-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-fresh-baseline-legacy-reference-correction-batch-2-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-fresh-source-exception-review-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-identity-context-exception-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-organisation-payment-exception-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-persona-handoff-denial-exception-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-account-context-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-denial-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-fde-eligibility-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-invitation-expiry-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-authority-trace-pause-recovery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-exception-review-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-selected-source-clause-inventory-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-content-teaching-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-identity-entitlement-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-operations-payments-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-source-clause-inventory-personas-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-to-a12-authoring-handoff-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a11-trace-pause-recovery-exception-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-current-link-controlled-correction-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-current-source-legacy-consistency-controlled-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-data-lifecycle-purpose-boundary-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-decision-and-adr-registry-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-decision-and-adr-registry-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-decision-and-adr-registry-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-decision-and-adr-registry-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-enforcement-boundary-design-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-evidence-gate-separation-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-fqp-role-evidence-boundary-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-fresh-data-enforcement-review-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-learning-safety-lifecycle-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-legacy-adr-reconciliation-completed-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-logical-lifecycle-authoring-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-a12-open-decisions-and-source-consistency-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-fde-formal-assessment-current-source-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-application-continuity-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-m01-m02-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-m03-m04-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-m05-m06-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-practice-source-trace-m07-m08-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ag-required-practice-source-map-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.0-archived-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.1-archived-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.2-archived-2026-11-23.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.3-archived-2026-11-23.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-ai-teaching-knowledge-detailed-specification-v1.4.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-approved-gap-integration-register-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-and-certification-architecture-v1.0-superseded-2026-11-23.md | vertical-kb | superseded | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-and-certification-architecture-v1.1-superseded-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-delivery-gap-requirements-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.0-archived-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.1-archived-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.2-archived-2026-11-23.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.3-archived-2026-11-23.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.4-archived-2026-11-23.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.5-archived-2026-11-23.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.6-archived-2026-11-23.md | vertical-kb | locked | v1.6 | 2026-11-23 | Hybrid IP |  |
+| academy-assessment-faculty-certificate-detailed-specification-v1.7.md | vertical-kb | locked | v1.7 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-ag-fqp-source-manifest-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-ag-source-manifest-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-common-cue-source-manifest-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-fde-fqp-source-manifest-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-fde-source-manifest-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-filename-dictionary-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-filename-dictionary-v0.2-superseded-2026-11-23.md | vertical-kb | superseded | v0.2 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-filename-dictionary-v0.3-superseded-2026-12-09.md | vertical-kb | superseded | v0.3 | 2026-12-09 | Hybrid IP |  |
+| academy-audio-source-lineage-checklist-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-audio-source-manifest-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-architecture-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-operations-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-personas-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-programmes-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstream-security-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authoring-workstreams-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-authorization-architecture-v1.0-superseded-2026-11-23.md | vertical-kb | superseded | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-authorization-architecture-v1.1-superseded-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-authoring-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-entitlement-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-identity-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-candidate-verification-teaching-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-accounts-organisations-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-assessment-qualification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-content-experience-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-enrolment-eligibility-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-identity-context-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-invitations-seats-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-payments-operations-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-persona-coordination-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-policy-enforcement-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-support-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-spec-tutor-retrieval-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-component-specification-authoring-plan-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.0-archived-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.1-archived-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-content-learning-delivery-detailed-specification-v1.2.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-identity-policy-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-identity-policy-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-learning-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-learning-assessment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-organisation-payment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-organisation-payment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-persona-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-contract-design-persona-safety-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-cross-system-service-contracts-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-cross-system-service-contracts-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-cross-system-service-contracts-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-boundaries-and-interface-contracts-draft-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-assessment-qualification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-assessment-qualification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-content-learning-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-content-learning-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-entitlement-payment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-entitlement-payment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-identity-organisation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-identity-organisation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-persona-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-design-persona-safety-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-assessment-qualification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-content-learning-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-entitlement-payment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-identity-organisation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-data-dictionary-persona-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-001-040-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-041-080-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-081-120-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-121-160-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-161-200-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-201-240-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-241-280-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-281-320-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-321-360-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-361-406-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-407-423-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-decision-trace-batch-424-443-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-design-supersession-metadata-correction-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-developer-design-shared-conventions-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-developer-design-shared-conventions-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-entry-feedback-certificate-verification-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-assessment-certification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-catalogue-purchase-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-faculty-qualification-work-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-identity-onboarding-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-interaction-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-learner-home-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-lesson-delivery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-organisation-seats-invitations-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-organisation-verification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-sponsored-learner-reporting-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-support-notices-continuity-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-experience-tutor-memory-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-faculty-bundle-eligibility-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-faculty-persona-review-gap-requirements-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-faculty-qualification-pending-review-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fairness-assignment-concerns-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f1-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f2-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f3-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f4-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-f5-trace-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-continuing-project-trace-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-comparability-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-project-source-map-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-01-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-02-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-03-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-04-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-source-comparison-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fde-scenario-submission-delivery-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-formal-assessment-human-decision-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-foundational-architecture-inventory-and-gap-assessment-v0.1-archived-2026-11-23.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-findings-current-integration-crosswalk-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-persona-cross-system-boundary-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-persona-cross-system-contract-controlled-amendment-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-qualification-pathway-controlled-amendment-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-supervised-review-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-ag-entry-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-ag-tasks-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-fde-case-q-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-fde-entry-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fqp-task-source-trace-supervision-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fresh-authoring-batch-backlog-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-fresh-baseline-legacy-reference-controlled-correction-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-governance-ethics-privacy-security-requirements-v0.1-superseded-2026-11-23.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-governance-ethics-privacy-security-requirements-v0.2-superseded-2026-11-23.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| academy-governance-privacy-verification-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.0-archived-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.1-archived-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.2-archived-2026-11-23.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.3-archived-2026-11-23.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.4-archived-2026-11-23.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.5-archived-2026-11-23.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.6-archived-2026-11-23.md | vertical-kb | locked | v1.6 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-account-access-detailed-specification-v1.7.md | vertical-kb | locked | v1.7 | 2026-11-23 | Hybrid IP |  |
+| academy-identity-learning-session-gap-requirements-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-application-boundaries-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-backup-cost-location-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-change-and-deployment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-design-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-environment-separation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-files-audio-storage-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-identity-context-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-local-development-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-models-and-integrations-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-network-ingress-egress-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-operations-detailed-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-operations-detailed-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-postgresql-enforcement-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-infrastructure-secrets-and-privilege-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-inherited-identity-and-corpus-controlled-amendment-proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-inherited-technical-clause-reconciliation-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-inherited-technical-decision-review-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-inherited-technical-provenance-and-resolution-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-assessment-assistance-and-integrity-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-completion-and-fde-study-gates-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-formal-evidence-and-human-decision-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-formative-practice-and-eligibility-handoff-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-fqp-supervised-demonstration-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-professional-review-case-and-evidence-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ag-risk-knowledge-and-internal-ip-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-assessment-evidence-rights-and-certificate-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-assessment-fairness-and-review-handoffs-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-assessment-review-window-and-delay-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-authorisation-exact-source-matrix-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-complimentary-access-and-administrative-override-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-content-release-dependency-and-withdrawal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-corpus-admission-and-scoped-retrieval-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-corpus-model-weight-authority-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-current-context-and-revocation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-data-service-and-operational-boundaries-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-faculty-qualification-and-assignment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-advisory-project-audit-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-capability-evidence-and-human-outcome-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-evaluation-evidence-and-value-handoff-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-fqp-role-demonstration-and-learner-protection-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-fqp-selection-and-practical-precheck-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-guidance-source-and-mock-integration-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-local-project-practice-safety-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-professional-review-conversation-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-progressive-project-and-practice-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-project-evidence-intake-and-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-project-submission-revision-and-review-version-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-scenario-choice-and-evidence-continuity-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-fde-unit-and-programme-structure-clarification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-formal-assessment-and-certification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-governed-learner-journey-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-identity-and-address-lifecycle-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-illustrative-ag-and-fde-example-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-incident-triage-containment-and-recovery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learner-in-lesson-prompt-preference-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learner-memory-and-record-boundaries-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learner-onboarding-and-milestones-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learning-continuity-and-media-recovery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-learning-reminder-eligibility-and-stop-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-lesson-delivery-and-content-lineage-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-lesson-learning-and-release-gate-clarification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-onboarding-context-and-recommendation-correction-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-orbi-support-allowance-and-human-route-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-ordered-lesson-content-boundaries-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-authority-and-reporting-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-owner-transfer-and-closure-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-report-generation-and-export-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-seat-quote-and-payment-verification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-seats-and-entitlements-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-organisation-verification-and-registrant-authority-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-paid-programme-start-validity-and-expiry-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-payment-status-and-learner-communications-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-authority-and-handoff-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-charter-change-and-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-denial-decision-and-recheck-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-model-selection-and-fallback-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-tool-admission-and-action-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-persona-vision-and-legacy-source-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-personal-data-request-and-record-boundaries-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-platform-administration-and-sensitive-access-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-prepared-audio-segment-and-branch-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-pris-disclosure-and-lesson-audit-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-programme-content-change-and-localisation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-progress-disclosure-and-correction-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-real-case-verification-and-approval-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-reviewed-learning-session-evidence-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-scoped-authorisation-boundaries-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-secondary-email-verification-and-recovery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-self-funded-faculty-entry-and-bundle-boundary-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-sensitive-support-access-and-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-sponsored-faculty-nomination-and-allowance-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-sponsored-seat-reservation-and-credit-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-support-disclosure-and-human-review-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-teaching-assessment-and-entitlement-authorisation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-trace-access-correction-and-disposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-trace-pause-and-recovery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-tutor-style-selection-and-safeguards-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-tutor-teaching-and-context-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-l2-tutor-usage-and-cost-attribution-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-learning-content-eligibility-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-learning-experience-architecture-v1.0-superseded-2026-11-23.md | vertical-kb | superseded | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-learning-experience-architecture-v1.1-superseded-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lesson-and-tutor-delivery-decision-v1.0-superseded-2026-11-23.md | vertical-kb | superseded | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-lesson-experience-and-content-blueprint-v1.0-superseded-2026-11-23.md | vertical-kb | superseded | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-authorisation-view-review-scope-amendment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-authorisation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-authorisation-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-learning-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-operating-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-persona-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-programme-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-level2-view-tutor-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-logical-data-lifecycle-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-logical-data-lifecycle-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-logical-data-lifecycle-specification-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-behaviour-family-evaluation-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-learning-memory-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-persona-charter-v0.1-archived-2026-11-23.md | persona-charter | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-01-04-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-05-08-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-09-12-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-13-16-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-lumi-style-evaluation-authoring-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-milestone-sessions-learning-context-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-mindfleet-persona-foundation-brief-v0.1-archived-2026-11-23.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-nex-persona-charter-v0.1-archived-2026-11-23.md | persona-charter | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-alert-catalog-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-alert-catalog-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-alert-lifecycle-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-alert-lifecycle-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-learning-payment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-learning-payment-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-persona-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-persona-safety-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-platform-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-metrics-platform-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-operations-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-operations-batch-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-privacy-and-evidence-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-privacy-and-evidence-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-telemetry-requirements-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-observability-telemetry-requirements-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-onboarding-governance-gap-requirements-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-onboarding-role-home-support-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decision-brief-audio-human-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decision-brief-environments-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decision-brief-models-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-open-decision-brief-privacy-data-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-operating-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-operating-architecture-v1.0-superseded-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-identity-policy-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-learning-assessment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-organisation-payment-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-operation-contracts-persona-safety-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-orbi-human-support-handoff-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-orbi-persona-charter-v0.1-archived-2026-11-23.md | persona-charter | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-email-administration-export-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.0-archived-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.1-archived-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-programme-entitlement-detailed-specification-v1.2-archived-2026-11-23.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-organisation-seat-invitation-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-payment-entitlement-reconciliation-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-payments-communications-detailed-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-payments-communications-detailed-specification-v1.0-archived-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-denial-incidents-memory-continuity-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-denial-review-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-disclosure-coordination-gap-requirements-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-disclosure-handoff-continuity-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-foundation-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-memory-support-continuity-gap-requirements-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-naming-rationale-and-guidelines-v0.1-archived-2026-11-23.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-pause-restart-safety-lifecycle-draft-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-review-cost-denial-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-review-incident-gap-requirements-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-tool-contract-batch-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-workforce-coordination-detailed-specification-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-persona-workforce-coordination-detailed-specification-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-postgresql-enforcement-policy-design-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-postgresql-enforcement-policy-design-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-postgresql-enforcement-policy-design-v1.1.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-pris-persona-charter-v0.1-archived-2026-11-23.md | persona-charter | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-privacy-rights-improvement-review-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-product-definition-and-vision-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-product-scope-and-first-release-boundary-v0.2-superseded-2026-11-23.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| academy-product-scope-and-first-release-boundary-v0.3-superseded-2026-11-23.md | vertical-kb | locked | v0.3 | 2026-11-23 | Hybrid IP |  |
+| academy-professional-review-and-fde-audit-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-and-content-architecture-v1.0-superseded-2026-11-23.md | vertical-kb | superseded | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-and-content-architecture-v1.1-superseded-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-and-content-architecture-v1.2-superseded-2026-11-23.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-entry-assessment-gaps-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-programme-source-authoring-batch-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-progress-activity-fqp-verification-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-access-telemetry-failure-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-access-telemetry-failure-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-backup-restore-and-service-recovery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-backup-restore-and-service-recovery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-learning-payment-disruption-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-learning-payment-disruption-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-persona-pause-and-recovery-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-runbook-persona-pause-and-recovery-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-shared-persona-governance-controlled-amendment-proposal-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-shared-persona-tool-governance-gap-requirements-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.0-archived-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.1-archived-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.2-archived-2026-11-23.md | vertical-kb | locked | v1.2 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.3-archived-2026-11-23.md | vertical-kb | locked | v1.3 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.4-archived-2026-11-23.md | vertical-kb | locked | v1.4 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.5-archived-2026-11-23.md | vertical-kb | locked | v1.5 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.6-archived-2026-11-23.md | vertical-kb | locked | v1.6 | 2026-11-23 | Hybrid IP |  |
+| academy-support-governance-trace-safety-detailed-specification-v1.7-archived-2026-11-23.md | vertical-kb | locked | v1.7 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-01-identity-access-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-01-identity-access-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-02-persona-workforce-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-02-persona-workforce-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-03-learner-organisation-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-03-learner-organisation-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-04-programme-entitlements-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-04-programme-entitlements-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-05-content-delivery-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-05-content-delivery-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-06-ai-teaching-knowledge-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-06-ai-teaching-knowledge-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-07-assessment-faculty-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-07-assessment-faculty-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-08-support-governance-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-08-support-governance-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-09-trace-safety-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-09-trace-safety-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-10-payments-communications-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-10-payments-communications-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-11-infrastructure-operations-architecture-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-sys-11-infrastructure-operations-specification-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-system-and-component-architecture-v0.1.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-system-and-component-architecture-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-test-and-readiness-gate-plan-v0.1-archived-2026-11-23.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-test-and-readiness-gate-plan-v1.0.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-tutor-architecture-v1.0-superseded-2026-11-23.md | vertical-kb | superseded | v1.0 | 2026-11-23 | Hybrid IP |  |
+| academy-tutor-architecture-v1.1-superseded-2026-11-23.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
+| academy-user-experience-and-journeys-v0.1-superseded-2026-11-23.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| academy-user-experience-and-journeys-v0.2-superseded-2026-11-23.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
+| ag-formal-assessment-combined-review-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-complete-qualification-proposal-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l01-english-master-script-register-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l01-english-master-script-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-m04-l01-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-programme-blueprint-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-programme-overview-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-qualification-assessment-candidate-brief-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-fqp-supervised-qualification-blueprint-v0.1-superseded-2026-11-23.md | vertical-kb | superseded | v0.1 | 2026-11-23 | Hybrid IP |  |
+| ag-programme-purpose-and-promise-v1.0-superseded-2026-11-23.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
+| brand-architecture-and-service-positioning-v0.2.md | framework | superseded | v0.2 | 2026-11-07 | Hybrid IP |  |
+| corporate-brand-strategy-v0.1.md | framework | superseded | v0.1 | 2026-11-07 | Hybrid IP |  |
+| fde-programme-purpose-and-promise-v0.1-superseded-2026-11-23.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
+| fde-programme-source-and-review-register-v0.1-superseded-2026-11-23.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
 | quintuple-academy-legacy-legal-and-gtm-retirement-v1.0.md | decision-log | locked | v1.0 | 2026-11-13 | Hybrid IP |  |
 | vault-master-architecture-v1.0-superseded-2026-05-27.md | canonical-document | superseded | v1.0 | 2026-05-20 | Internal — Authoritative |  |
 | Vault-Master-Architecture-v1.1-superseded-2026-06-01.md | canonical-document | superseded | v1.1 | 2026-05-27 | Internal — Authoritative |  |
@@ -1770,6 +3677,8 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
+| Gaming-PC-Build-Bundle-Specification-v1.0.md | vertical-kb | draft | v2.1 | 2026-11-28 | Internal |  |
+| Gaming-PC-Build-Quotation-Options-v1.0.md | vertical-kb | draft | v1.0 | 2026-11-28 | Internal |  |
 | V-Farm-SRS-Ingest-Record-v1.0.md | vertical-kb | living | v1.2 | 2026-09-18 | Hybrid IP |  |
 | V-Farm-Engagement-Terms-v1.0.md | vertical-kb | living | v1.0 | 2026-09-16 | Hybrid IP |  |
 | V-Farm-ADR-001-Core-Reuse-Strategy-v1.0.md | architectural-decision-record | living | v1.0 | 2026-09-18 | Hybrid IP |  |
@@ -1797,6 +3706,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
 | README.md | — | — | — | — | — | no-frontmatter |
+| EDGE-TTS-PHONETICS-GUIDE.md | — | — | — | — | — | no-frontmatter |
 | MASTER-AUDIO-NAMING-DICTIONARY.md | — | — | — | — | — | no-frontmatter |
 | PROGRESS-TRACKER.md | — | — | — | — | — | no-frontmatter |
 | TUTOR-SCRIPTS-INTENSIVE-QA-REPORT.md | — | — | — | — | — | no-frontmatter |
@@ -1842,6 +3752,7 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/relay-fe-001-results-and-corrections-v1.0.md | non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/home-page-narrative-v1.0.md | non-canonical-status; non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/navigation-architecture-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-content-narrative-plan-v1.0.md | non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/03_Legal/consumer-terms-of-service-draft-v0.2.md | non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/03_Legal/grievance-redressal-policy-draft-v0.2.md | non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/03_Legal/privacy-notice-dpdp-draft-v0.2.md | non-canonical-type |
@@ -1948,11 +3859,19 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 02_Functions/05_Finance-and-Capital-Operations/Statutory-Compliance/CA-Appointment-Brief-v1.0.md | non-canonical-type |
 | 02_Functions/05_Finance-and-Capital-Operations/Statutory-Compliance/GST-Registration-Checklist-v1.0.md | non-canonical-type |
 | 02_Functions/05_Finance-and-Capital-Operations/Statutory-Compliance/Statutory-Compliance-Audit-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/01_Brand/brand-and-marketing-strategy-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/03_GTM/academy-third-party-courses-lane-v0.1.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/03_GTM/pricing-and-packaging-register-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/fqp-programme-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/college-outreach-copy-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/fqp-recruitment-copy-v1.0.md | non-canonical-type |
 | 02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/Company-Page/LinkedIn_Company_Insights.md | non-canonical-type |
 | 02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/Personal-Page/LinkedIn_Personal_Insights.md | non-canonical-type |
 | 02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/_README_LinkedIn-Analytics-System.md | non-canonical-type |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Layer-2-GEO-Execution-Guide-v1.0.md | non-canonical-type |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/LinkedIn-Copy-Company-and-Founder-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/START-HERE.md | non-canonical-type |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/I-equals-MC2-Doctrine-Extension.md | non-canonical-type |
 | 02_Functions/09_Customer-and-Product-Experience/Brand-Design/Voice-Tutor-Marketing-Content-v1.0.md | non-canonical-status; non-canonical-type |
 | 03_Verticals/04_Pharma-OS/pharma-os-vertical-intelligence-brief-v1.0.md | non-canonical-type; missing-version |
@@ -2099,6 +4018,59 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-platform-engineering-handoff.md | malformed-fence |
 | 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-tnsdc-demo-runbook.md | malformed-fence |
 | 02_Functions/03_Engineering-and-Technology/10_Runbooks/AWS-Console-Runbook-2026-11-02-v1.0.md | yaml-error: while scanning an alias |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/DESIGN.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/brochure/README.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-01-design-system-and-global-chrome.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-02-home.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-CLOSED.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-home-image-led-v2.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-home-image-led.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-home-v3.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-v31-delta.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-v35-brand.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-v35bc-closeout.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-v35d-contrast-bound.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-v35e-contrast-geometric.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-v35f-picture.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-04-about.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-04p-about-nine-section.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-05-academy.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-06-programme.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-07-campus.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-08-studio.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-09-distribution.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-10-mindfleet.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-11-security.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-12-contact.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-13-contact-funnel-p0.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-14-reconciliation.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-15-global-qa.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-16-academy-brochure.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-17-deploy-order-brochure.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-18-arena2-build-closeout.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-19-closeout-round-2.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-20-academy-launch-host.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-21-handover-acceptance.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-22-v1-release-and-branch-consolidation.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-23-analytics-ruling.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-24-release-identity.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-25-home-deviations.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-26-deployment-shape-confirmed.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-27-aws-deployment-plan.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-28-runbook-env-and-migrations.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-29-production-cutover.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-30-release-v1.0.4-discovery.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-31-gsc-baseline-and-india-fde-plan.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-32-visibility-platform-plan.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-33-four-platform-rebuild-kit.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-34-profile-audit-anand-ganesan.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-35-day1-linkedin-profile-sheet.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/HANDOFF.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/contact-and-lead-db-requirements-v1.0.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/contact-funnel-architecture-v0.1.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/legal-pages-copy-v1.0.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-image-direction-v0.1.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-wireframe-and-layout-spec-v1.0.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-RDS-001-ledger-reconciliation-v1.0.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-PLATFORM-028-idempotency-fix-225141-v1.0.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Brand-Color-Enrichment-Approval-2026-08-20.md | no-frontmatter |
@@ -2117,202 +4089,48 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/P1-Discoverability-Workstream-v1.0.md | no-frontmatter |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Website-Rebuild-State-Addendum-2026-08-20.md | no-frontmatter |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/source-research/I = MC2 - Pressure-Testing the Energy-Intensity and De-Concentration Thesis.md | no-frontmatter |
-| 03_Verticals/02_Academy/Archive/Legacy-Reference/05_Release-Records/PH5-self-paced-curriculum-validation.md | no-frontmatter |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Policy-Framework-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-of-Data-Governance-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D2_Capstone-Selection-Pathways.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D3_Examiner-Training-Material.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Annual-Showcase-Playbook.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-00_Master-Architecture.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D01_AI-Governance-Foundations.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D02-D04_Data-Architecture-Regulation-Cofacilitation.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D05-D06_Assessor-Training-Certification.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Hackathon-Design-Template.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S02_AI-Risk-Periodic-Table-Part1.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S03_AI-Risk-Periodic-Table-Part2.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S04_Data-Foundation.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S05_Data-Governance-Practice.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S06_AI-Governance-Lifecycle.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S07_India-AI-Regulatory-Landscape.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S08_Global-AI-Governance.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S09_Autonomous-Enterprise-Careers.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S10_Integration-Assessment.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s01-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s02-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s03-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s04-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s05-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s06-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s07-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s08-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s09-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s10-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s11-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s12-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s13-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s14-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s15-lesson.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Trainer-Certification/WS-TC-00_Trainer-Certification-Programme.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Trainer-Certification/WS-TC-01_Anchor-Paper-Specification.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Canon-Cross-Reference-Map-v1.5.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Canon-Decisions-Log-v2.4-FINAL.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Edu-OS-Reconnaissance-Methodology.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Series-A-IR-Narrative-Academy.md | no-frontmatter |
-| 03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/migration/_checksum-register-20261113160000.md | no-frontmatter |
-| 03_Verticals/02_Academy/Archive/Legacy-Reference/Root-Documents/academy-platform-research-report-v1.0.md | no-frontmatter |
+| 03_Verticals/02_Academy/01_Vision-and-Scope/01_Quintuple-Company-Foundation/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/02_Product-and-Experience/01_Company-Wide-Brand-Identity/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Academy/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Infra/Docs/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Infra/Environments/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Infra/Modules/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Infra/Policies/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Infra/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Infra/Tests/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Apps/API/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Apps/Frontend/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Apps/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Apps/Workers/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Database/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Assessment/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Auth/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Communications/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Curriculum/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Entitlements/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Governance/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Learning/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Organisations/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Payments/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Persona/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Qualifications/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Modules/Support/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Packages/Contracts/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Packages/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Packages/Shared/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Tests/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/Platform/Tooling/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Build-Design/START-HERE.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-agriculture-candidate-diff-for-founder-v0.1.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-opencode-mac-dispatch-log-v0.1.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-tech-pmo-arena2-b2c-t14-dispatch-v0.1.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-tech-pmo-d11-provider-selection-proposal-v0.1.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-tech-pmo-mac-dependency-register-v0.1.md | no-frontmatter |
+| 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-tech-pmo-restart-status-and-log-v0.1.md | yaml-error: while scanning a block scalar |
+| 03_Verticals/02_Academy/15_Team-Operations/AGENTS.md | no-frontmatter |
+| 03_Verticals/02_Academy/AGENTS.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Edu OS Deep Research Vault — 12 Files (2025–2026).md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/edu-os-developer-integration-spec.md | no-frontmatter |
@@ -2354,6 +4172,7 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | AGENTS.md | no-frontmatter |
 | _Inbox/Website-Narrative-Canon-Change-Proposal-2026-08-20.md | no-frontmatter |
 | quintuple_academy_tts_batch/README.md | no-frontmatter |
+| quintuple_academy_tts_batch/manifests/EDGE-TTS-PHONETICS-GUIDE.md | no-frontmatter |
 | quintuple_academy_tts_batch/manifests/MASTER-AUDIO-NAMING-DICTIONARY.md | no-frontmatter |
 | quintuple_academy_tts_batch/manifests/PROGRESS-TRACKER.md | no-frontmatter |
 | quintuple_academy_tts_batch/manifests/TUTOR-SCRIPTS-INTENSIVE-QA-REPORT.md | no-frontmatter |

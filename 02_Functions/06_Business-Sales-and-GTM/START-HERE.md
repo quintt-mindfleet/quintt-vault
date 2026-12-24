@@ -74,6 +74,7 @@ Do not write a number, a claim or a price without checking which document owns i
 | Who may sell what, and how | [[institutional-playbook-v1.0]] · [[proposal-and-quote-template-v1.0]] | **Live** for college and organisation |
 | Channel choice and cadence | [[Quintuple-GTM-Spine-v0.1]] (cadence) — superseded on facts by the charter | Partly superseded |
 | Brand identity system (palette, type, logo) | `03_Verticals/02_Academy/02_Product-and-Experience/01_Company-Wide-Brand-Identity/` | Live; relocates to `01_Brand/` in a controlled batch |
+| Messaging framework · visual direction · website channel plan | `01_Brand/` · `02_Marketing/website-strategy/` | **Live** — moved from the Website Program 2026-12-24 |
 | Canon, vision, ratified facts | `01_Canonical/` | Live |
 
 **Conflict rule.** If two documents disagree, the more recently ratified one wins, and the loser is corrected in the same week — not left standing. Money and claims are never decided by whichever document someone happened to open.

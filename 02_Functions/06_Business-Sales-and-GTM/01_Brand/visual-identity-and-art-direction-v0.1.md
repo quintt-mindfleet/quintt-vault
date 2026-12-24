@@ -13,7 +13,7 @@ related:
   - "[[website-archetype-and-component-specs-v1.0]]"
   - "[[website-decision-register-v1.0]]"
   - "[[website-site-architecture-and-page-specs-v1.1]]"
-vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/visual-identity-and-art-direction-v0.1.md
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md"
 tags: [visual-identity, art-direction, design-system, tokens, motion]
 ---
 

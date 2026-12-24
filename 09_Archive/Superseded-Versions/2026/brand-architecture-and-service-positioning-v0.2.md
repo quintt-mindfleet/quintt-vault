@@ -1,7 +1,7 @@
 ---
 title: "Brand Architecture and Service Positioning"
 type: framework
-status: locked
+status: superseded
 version: v0.2
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
@@ -13,11 +13,17 @@ related:
   - "[[website-content-and-claim-register-v1.0]]"
   - "[[website-decision-register-v1.0]]"
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/brand-architecture-and-service-positioning-v0.2.md
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/brand-architecture-and-service-positioning-v0.2.md"
 tags: [brand-architecture, naming, portfolio, positioning]
 ---
 
 # Brand Architecture and Service Positioning
+
+> **SUPERSEDED AS STRATEGY 2026-12-24 by [[brand-and-marketing-strategy-v1.0]]**, which restates the architecture in §4 (Quintuple → IaaGS → QUINT → MindFleet → Academy / Campus / Distribution / Studio) and adds the boundary rule that the two education products never share a document.
+>
+> **It remains the decision record for the D-NAME series** — the naming decisions (Academy, Campus, Distribution, Studio) that other live documents cite. Those decisions are not repealed by the supersession; only the strategy framing is.
+>
+> Do not cite it for positioning. Cite it for what a product must never be called.
 
 Version v0.2 · 7 November 2026 · *terminology amended per D-TERM-01 — "Stage" replaces "semester"* · **Companion to** [[corporate-brand-strategy-v0.1]]
 Scope: architecture model, naming system, portfolio roles, per-product positioning, services, migration
