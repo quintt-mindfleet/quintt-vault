@@ -70,8 +70,8 @@ Do not write a number, a claim or a price without checking which document owns i
 |---|---|---|
 | What business we are in, positioning, category | `01_Brand/brand-and-marketing-strategy-v1.0` | **Awaiting authoring** — until then, the live website narrative plan governs public wording |
 | Public page copy and claims | [[website-content-narrative-plan-v1.0]] + `website-content-and-claim-register-v1.0` | Live, Founder-approved |
-| Price, discount, floor | `03_GTM/pricing-and-packaging-register-v1.0` | **Awaiting authoring** — until then, §7 of the charter governs |
-| Who may sell what, and how | `04_Sales/` motion playbooks | **Awaiting authoring** |
+| Price, discount, floor | [[pricing-and-packaging-register-v1.0]] | **Live** — single source of price truth |
+| Who may sell what, and how | [[institutional-playbook-v1.0]] · [[proposal-and-quote-template-v1.0]] | **Live** for college and organisation |
 | Channel choice and cadence | [[Quintuple-GTM-Spine-v0.1]] (cadence) — superseded on facts by the charter | Partly superseded |
 | Brand identity system (palette, type, logo) | `03_Verticals/02_Academy/02_Product-and-Experience/01_Company-Wide-Brand-Identity/` | Live; relocates to `01_Brand/` in a controlled batch |
 | Canon, vision, ratified facts | `01_Canonical/` | Live |
@@ -146,8 +146,8 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 | Item | State |
 |---|---|
 | Charter v2.0 (constitution + six-month plan) | **Authored, awaiting ratification** |
-| Pricing register | Awaiting — corporate lane and proof-ladder steps need Founder ruling |
-| Motion playbooks | Awaiting — Wave 2 |
+| Pricing register | **Live** — v1.0, Founder-ratified 2026-12-24 |
+| Institutional playbook · quote template · outreach copy | **Live** — college and organisation lanes |
 | Brand & marketing strategy v1.0 | Awaiting — Wave 1 |
 | B.S.G operator | 1 dedicated person, 6–8 h/day |
 | Cash on hand | Nil. First cash event is waitlist conversion at launch. |
