@@ -250,7 +250,7 @@ CASH COLLECTED (₹, by lane)  ← primary
 |---|---|---|
 | **0 — Chassis** | This charter · [[START-HERE]] | Orientation |
 | **1 — Offer** | Pricing & packaging register · institutional conversion kit (one-pager, proposal, MoU outline, pricing sheet) · B2C enrolment flow | Stages 1–2 |
-| **2 — Motion** | College playbook · organisation playbook · government outline · FQP programme pack (criteria, fee, agreement, rate card) | Stages 2–4 |
+| **2 — Motion** | ~~College playbook · organisation playbook · FQP programme pack~~ **done** · government outline outstanding | Stages 2–4 |
 | **3 — Demand** | Brand & marketing strategy v1.0 · message house · channel strategy · platform inventory register · content operations · GEO | Sustained pipeline |
 | **4 — Control** | Pipeline & forecast standard · CRM discipline · QBR pack · enablement kit | Stage 5 |
 

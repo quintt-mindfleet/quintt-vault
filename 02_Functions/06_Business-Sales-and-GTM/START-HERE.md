@@ -148,6 +148,7 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 | Charter v2.0 (constitution + six-month plan) | **Authored, awaiting ratification** |
 | Pricing register | **Live** — v1.0, Founder-ratified 2026-12-24 |
 | Institutional playbook · quote template · outreach copy | **Live** — college and organisation lanes |
+| FQP programme · recruitment copy | **Live** — two tracks, rate card, founding fifty |
 | Brand & marketing strategy v1.0 | Awaiting — Wave 1 |
 | B.S.G operator | 1 dedicated person, 6–8 h/day |
 | Cash on hand | Nil. First cash event is waitlist conversion at launch. |
