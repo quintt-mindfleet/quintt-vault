@@ -85,6 +85,7 @@ The course is listed in the Academy catalogue and sold to Quintuple's own audien
 | Revenue share | **Quintuple 30% · creator 70%**, on net revenue after GST and payment fees |
 | Creator price band | ₹1,500 – ₹25,000 per enrolment |
 | Listing gate | Quality review, claims review, catalogue fit |
+| **Decided** | Take rate **30/70 confirmed** by Founder, 2026-12-24 |
 | Creator obligations | Content accuracy, refund liability per published policy, support response within 48 h |
 
 **Why 30/70:** Udemy's standard split is roughly 37/63 in the platform's favour. A creator-favourable split is how a small catalogue attracts quality — but it only works with a gate, because an unreviewed course damages the brand far more than 30% earns.
@@ -120,7 +121,7 @@ Per-enrolment pricing matches how the product is actually consumed and how the b
 |---|---|
 | **Brand** | A third-party course is listed as *"Hosted on Quintuple Academy"*, not as a Quintuple course. Quintuple attribution never appears on the course's own credential |
 | **Claims** | Every course description passes `ethicspod` review against the claim register. No outcome, salary or placement claims by a creator |
-| **Certification** | The certificate issuer is stated explicitly on every listing. Quintuple does not certify a third party's mastery in its own name |
+| **Certification** | **Quintuple's name is on the certificate — Founder ruling, 2026-12-24.** Credibility is the brand's strength, so the name is lent deliberately and earned by the review. Consequence: the quality gate in §5 is not advisory. A course that cannot meet the standard is not listed, whatever it pays |
 | **Refunds** | The seller of record is named in the listing and carries refund liability under the published policy |
 | **IP** | The creator retains their content; Quintuple receives a delivery licence for the term. No exclusivity unless separately contracted and priced |
 | **Data** | Learner data processing basis stated per listing; DPDP obligations mapped by `legalpod` before launch |
@@ -156,18 +157,24 @@ Three stages, each unlocked by evidence rather than by ambition.
 | **2 — Assisted** | Structured intake form, standard conversion checklist, template library; onboarding drops to ~20–25 hours | **6 courses onboarded** and a repeatable checklist proven | A and C, at 4–5 courses/quarter |
 | **3 — Self-serve** | Creator uploads, platform ingests and configures, review is exception-based | **20 courses** onboarded, **≥3 inbound requests per month**, ingestion build funded | A, B and C at volume |
 
+**Committed timing (Founder ruling, 2026-12-24):** shapes **A and B are sellable within six months — target April 2027.** Stage 2 (assisted onboarding, ~20–25 h per course) must therefore be operational before that date; selling A and B at manual-onboarding cost would price the lane out of the market. Shape C is sellable now.
+
 **Decision date for Stage 2:** reviewed at the end of Q2. **Stage 3 is a product roadmap item, not a commercial promise** — it is `ctopod`'s scope to cost, and it does not appear in any client-facing material until it ships.
 
 ---
 
 ## §8 — Open items requiring Founder ruling
 
-| # | Item | Why it matters |
+**All four resolved by Founder ruling, 2026-12-24.**
+
+| # | Item | Ruling |
 |---|---|---|
-| 1 | **The other two courses in the 2 + 2** — names, authors, status | The catalogue is the asset. The register cannot describe it accurately without them |
-| 2 | **Marketplace take rate** — 30/70 confirmed, or 25/75 while the catalogue is small | Sets the quality of creator the platform can attract |
-| 3 | **Certificate authority** — does a hosted course's certificate carry Quintuple's name at all | Brand risk if it does; credibility risk if it does not |
-| 4 | **Whether shapes A and B are sellable in the next six months**, or Stage 1 is Founder-priced case by case until the checklist exists | Determines whether this is a lane or a note |
+| 1 | The catalogue's 2 + 2 | **AG · FDE · FQP-AG · FQP-FDE.** Recorded in [[pricing-and-packaging-register-v1.0]] §1a |
+| 2 | Take rate | **30% Quintuple / 70% creator**, from launch |
+| 3 | Certificate | **Carries Quintuple's name.** The brand risk is accepted because credibility is the brand. The quality gate absorbs it |
+| 4 | Sellability | **A and B live by April 2027.** C sellable now |
+
+Remaining dependency: Stage 2 must land before A and B go on sale, or the lane is priced on manual labour. That is `ctopod`'s scope to cost, and the Founder's to schedule.
 
 ---
 
@@ -175,4 +182,4 @@ Three stages, each unlocked by evidence rather than by ambition.
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-12-24 | Created. Fixes the Academy/Campus boundary as an absolute rule. Records the manual-onboarding reality and its two-per-quarter ceiling. Defines three commercial shapes with prices: private cohort, marketplace listing, publishing service. Rejects per-seat subscription for this lane with reasons. Sets guardrails, capacity model and a three-stage roadmap gated on evidence. |
+| v0.1 | 2026-12-24 | Founder rulings applied: 30/70 take rate, Quintuple certificate, A and B live by April 2027, catalogue fixed at AG / FDE / FQP-AG / FQP-FDE.  Fixes the Academy/Campus boundary as an absolute rule. Records the manual-onboarding reality and its two-per-quarter ceiling. Defines three commercial shapes with prices: private cohort, marketplace listing, publishing service. Rejects per-seat subscription for this lane with reasons. Sets guardrails, capacity model and a three-stage roadmap gated on evidence. |

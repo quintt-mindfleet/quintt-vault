@@ -42,6 +42,21 @@ tags: [register, pricing, packaging, commercial, deal-desk]
 
 ---
 
+## §1a — The catalogue
+
+Four programmes. Two are sold to learners, two to faculty. Nothing else is sellable as a Quintuple programme.
+
+| # | Programme | Audience | Path |
+|---|---|---|---|
+| 1 | **AI Governance (AG)** | Learners, students, professionals | Individual · college cohort · organisation cohort |
+| 2 | **Forward Deployed Engineering (FDE)** | Learners who completed AG | **Bundle only** — individual cannot buy it alone |
+| 3 | **FQP — AG** | Faculty and trainers | Certification. Enables delivery of AG cohorts |
+| 4 | **FQP — FDE** | Faculty and trainers | Certification. Enables delivery of FDE cohorts |
+
+FQP is a programme, not an add-on. It is the supply side of the business: every certified faculty member is a delivery unit the company does not pay for until a cohort runs.
+
+---
+
 ## §2 — Individual (learner-facing)
 
 | Item | Price (ex-GST) | Rule |
@@ -80,10 +95,13 @@ Sold per seat. Minimum cohort **30 seats**. All programmes delivered as a cohort
 
 ## §4 — Organisation (corporate cohorts)
 
-Sold per seat, minimum cohort **15 engineers**. This is the highest-value lane and the one that requires the most discipline in scoping.
+Sold per seat. **Standard minimum: 15 engineers.** **Absolute floor: 5 seats**, permitted only for a first pilot and only with written Founder approval.
+
+This is the highest-value lane and the one that requires the most discipline in scoping.
 
 | Cohort size | Discount off list | Per seat |
 |---|---|---|
+| **5–14** — first pilot only, Founder-approved | 0% | **₹45,000** |
 | 15–29 | 0% | ₹45,000 |
 | 30–59 | −10% | ₹40,500 |
 | 60–99 | −20% | ₹36,000 |
@@ -91,7 +109,9 @@ Sold per seat, minimum cohort **15 engineers**. This is the highest-value lane a
 
 **Scoping rules.**
 - Any request for customised content, on-site delivery, or a private cohort outside the standard schedule is quoted **per engagement** by the Founder, not per seat.
-- A pilot is priced as a cohort. There is no free pilot; there is a **15-seat minimum pilot at list**.
+- A pilot is priced as a cohort. There is no free pilot.
+- **First pilot: 5–14 seats at list, Founder-approved.** The purpose is a logo and evidence, not revenue. A 5-seat pilot is ₹2,25,000 plus GST — it is a paid engagement, not a trial.
+- **Second engagement onward: 15-seat minimum.** The exception is used once, per organisation, and never repeated.
 - Organisation pricing is never disclosed to a college buyer, and college pricing is never disclosed to an organisation. They are different products with different value.
 
 **Market context** (for the Founder's judgement, not for the buyer): corporate AI training in India runs ₹1,200–₹12,000 per employee for awareness and role-based work and up to ₹50,000 per seat for intensive project-based programmes. ₹45,000 list is deliberately mid-to-upper and defensible only because the deliverable is 180 hours of governance-first engineering, not a workshop.
@@ -112,10 +132,12 @@ Government is a strategic lane. It is never priced by analogy to college per-sea
 
 ## §6 — Faculty (FQP — Quintuple Faculty Programme)
 
-| Item | Price | Rule |
+| Programme | Price (ex-GST) | Rule |
 |---|---|---|
-| FQP certification — founding cohort | **Free** | First 50 qualified faculty only |
-| FQP certification — standard | **₹2,500** | Cost recovery. Invoiced, GST applied |
+| **FQP — AG** | **₹1,500** | Certifies delivery of AG cohorts |
+| **FQP — FDE** | **₹2,500** | Certifies delivery of FDE cohorts |
+| **FQP — AG + FDE** | **₹2,500** | Combined. The second programme carries no additional fee — deliberate incentive to certify for both |
+| Founding cohort (first 50 qualified faculty) | **Free** | Either or both programmes |
 
 **What the fee buys:** access to the AG + FDE programme, assessment, certification, and entry to the Quintuple Academy instructor panel.
 

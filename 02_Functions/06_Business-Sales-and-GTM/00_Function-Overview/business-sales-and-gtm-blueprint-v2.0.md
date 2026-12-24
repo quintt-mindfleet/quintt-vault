@@ -70,6 +70,21 @@ Facts, not aspirations. This section is why the plan looks the way it does.
 
 ---
 
+## §2a — The catalogue
+
+Four programmes. Nothing else is sellable as a Quintuple programme.
+
+| # | Programme | Buyer | Note |
+|---|---|---|---|
+| 1 | **AI Governance (AG)** | Learner, college, organisation | The entry programme |
+| 2 | **Forward Deployed Engineering (FDE)** | Learner via bundle; college; organisation | **Bundle only** for individuals |
+| 3 | **FQP — AG** | Faculty and trainers | Certifies delivery of AG cohorts |
+| 4 | **FQP — FDE** | Faculty and trainers | Certifies delivery of FDE cohorts |
+
+FQP is the supply side, not an upsell: a certified faculty member is a delivery unit that costs nothing until a cohort runs. Prices live in [[pricing-and-packaging-register-v1.0]] §1a and §6 only.
+
+---
+
 ## §3 — Revenue architecture
 
 Five lanes, one parked. The distinction that matters: **some lanes are the engine, and some are the proof.**
