@@ -1,7 +1,7 @@
 ---
 title: "Quintuple — GTM Spine v0.1"
 type: playbook
-status: living
+status: superseded
 version: v0.1
 last_updated: 2026-08-21
 owner: Anand Ganesan (Founder & MD)
@@ -16,11 +16,15 @@ related:
   - "[[MindFleet-Distributor-OS-Narrative-Doctrine-v0.1]]"
   - "[[Academy-B2C-Commercial-State-v0.1]]"
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Quintuple-GTM-Spine-v0.1.md
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/Quintuple-GTM-Spine-v0.1.md"
 tags: [gtm, spine, cadence, sequencing, cross-product, academy, edu-os, distributor-os, mindfleet]
 ---
 
 # Quintuple — GTM Spine v0.1
+
+> **SUPERSEDED 2026-12-24.** Cadence and channel allocation are absorbed into [[channel-strategy-v1.0]] and [[content-operations-v1.0]]; lane sequencing into [[business-sales-and-gtm-blueprint-v2.0]] §3.
+>
+> Its per-product firewalls and audience assumptions predate the Academy launch, the renaming, and the retirement of ₹2,500 pricing. **Do not cite it for prices, product names or cadence.**
 
 > **Single source of truth for cadence, sequencing, and cross-product prioritization
 > across all four GTM surfaces.** Does not originate claims — every claim traces to its

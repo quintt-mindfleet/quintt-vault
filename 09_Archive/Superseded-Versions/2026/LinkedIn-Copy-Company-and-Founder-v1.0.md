@@ -1,7 +1,7 @@
 ---
 title: LinkedIn Copy — Company Page and Founder Profile
 type: content-asset
-status: draft
+status: superseded
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-06-08
@@ -13,11 +13,15 @@ persona_routing:
 related:
   - "[[AEO-GEO-AIO-Strategy-v1.0]]"
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/LinkedIn-Copy-Company-and-Founder-v1.0.md
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/LinkedIn-Copy-Company-and-Founder-v1.0.md"
 tags: [marketing, linkedin, content-asset, brand-presence, cmopod]
 ---
 
 # LinkedIn Copy — Quintuple Technology
+
+> **SUPERSEDED 2026-12-24.** Replaced by the Day-1 profile sheet (B-35) and the amendments in B-34, which were executed against the live profile.
+>
+> Retained as the earlier copy set. **Do not reuse its headline or About text** — both were rewritten against the current positioning.
 ## Company Page + Founder Profile
 _Paste-ready. June 2026._
 _Character counts noted against LinkedIn limits._

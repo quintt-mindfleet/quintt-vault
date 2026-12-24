@@ -15,7 +15,7 @@ related:
   - "[[_README_LinkedIn-Analytics-System]]"
   - "[[AEO-GEO-AIO-Strategy-v1.0]]"
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/Personal-Page/LinkedIn_Personal_Insights.md
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Personal_Insights.md"
 tags: [analytics, linkedin, personal-brand, brand-intelligence, cmopod,
   closed-ip]
 ---

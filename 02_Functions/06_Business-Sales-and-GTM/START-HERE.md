@@ -101,31 +101,50 @@ This is *when*. The playbooks say *what*.
 
 ## 5. The document map
 
-Folders are created when content exists, never in advance.
+Folders exist because they hold documents. Nothing here is an empty scaffold.
 
 ```
 06_Business-Sales-and-GTM/
-├── START-HERE.md              ← you are here
-├── 00_Function-Overview/      ← charter v2.0 (exists)
-├── 01_Brand/                  ← strategy, positioning, message house, identity (Wave 1)
-├── 02_Marketing/              ← channels, content ops, GEO, campaigns (Wave 3)
-├── 03_GTM/                    ← pricing register, launch plan, entity layer (Wave 1)
-├── 04_Sales/                  ← motion playbooks, pipeline, CRM, deal desk (Wave 2)
-├── 05_Market-Intelligence/    ← channel + competitor registers (Wave 3)
-└── 06_Assets-and-Copy/        ← approved copy packs and asset index (Wave 4)
+├── START-HERE.md
+├── 00_Function-Overview/      charter v2.0 — mandate, lanes, tiers, six-month plan
+├── 01_Brand/                  strategy · message house · narrative lineage
+│   └── narrative/             predecessor narrative doctrines (lineage only)
+├── 02_Marketing/              channels · content ops · platform register · GEO
+│   ├── website-strategy/      how the website tells the story
+│   ├── content-standards/     the human voice standard
+│   └── geo/                   AI-engine visibility
+├── 03_GTM/                    pricing register · third-party course lane
+├── 04_Sales/                  playbooks · proposal template · FQP
+├── 05_Market-Intelligence/    channel data · LinkedIn analytics
+└── 06_Assets-and-Copy/        approved copy packs, paste-ready
 ```
 
-### Legacy documents in this folder — read with care
+### Where things are now
+
+| You want | Open |
+|---|---|
+| What we say and why | [[brand-and-marketing-strategy-v1.0]] |
+| What it costs and who may discount | [[pricing-and-packaging-register-v1.0]] |
+| Where we're present, and where we deliberately aren't | [[platform-inventory-register-v1.0]] |
+| How a week of marketing runs | [[content-operations-v1.0]] |
+| How to sell to a college or a company | [[institutional-playbook-v1.0]] |
+| How faculty get certified and paid | [[fqp-programme-v1.0]] |
+| What to send a client | [[proposal-and-quote-template-v1.0]] |
+
+### Superseded and void — in `09_Archive/Superseded-Versions/2026/`
+
+These were moved out on 2026-12-24, filenames preserved so older wikilinks still resolve. Each carries a banner saying why.
 
 | Document | Standing |
 |---|---|
-| [[Business-Sales-and-GTM-Blueprint-v1.0]] | **Superseded** by the charter v2.0. Do not cite for pricing, naming or motions. |
-| [[Quintuple-GTM-Spine-v0.1]] | Cadence logic still useful. Product names, prices and firewalls are **stale**. |
-| `Academy-B2C-Commercial-State-v0.1` | **Void.** Carries ₹2,500 — a price that does not exist. |
-| `Marketing-Discipline/` | Voice standard remains valid. LinkedIn copy pack is superseded by B-33/B-34/B-35. |
-| `LinkedIn-Analytics/` | May 2026 snapshot. Superseded by the 12-month audit in B-34. |
+| `Business-Sales-and-GTM-Blueprint-v1.0` | **Superseded** by charter v2.0 |
+| `Quintuple-GTM-Spine-v0.1` | **Superseded** — cadence absorbed into channel strategy |
+| `Academy-B2C-Commercial-State-v0.1` | **Void** — carried ₹2,500, a price that never existed |
+| `LinkedIn-Copy-Company-and-Founder-v1.0` | **Superseded** by B-33/B-34/B-35 |
+| `corporate-brand-strategy-v0.1` | **Superseded** by the brand and marketing strategy |
+| `brand-architecture-and-service-positioning-v0.2` | **Superseded as strategy**; still the D-NAME decision record |
 
-Archival of the void documents is a separate, reversible batch tracked in the charter's §11.
+The legacy `Marketing-Discipline/` and `LinkedIn-Analytics/` folders were dissolved into the structure above; nothing was deleted.
 
 ---
 

@@ -14,7 +14,7 @@ persona_routing:
 related:
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
   - "[[AEO-GEO-AIO-Strategy-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/_README_LinkedIn-Analytics-System.md
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/_README_LinkedIn-Analytics-System.md"
 tags: [analytics, linkedin, system-readme, brand-intelligence, cmopod,
   closed-ip]
 ---

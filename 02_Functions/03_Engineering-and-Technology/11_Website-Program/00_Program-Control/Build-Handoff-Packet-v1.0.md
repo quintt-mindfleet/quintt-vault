@@ -10,7 +10,7 @@ persona_routing: [ctopod, pmopod]
 authority_note: "Synthesizes Website-Rebuild-Master-Tracker.md into
   build-order form. Tracker remains the source of truth for history and
   reasoning; this file is the working spec for Tech PMO decomposition."
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Build-Handoff-Packet-v1.0.md
+vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/Build-Handoff-Packet-v1.0.md"
 tags: [handoff, pmo, website-rebuild, engineering]
 ---
 

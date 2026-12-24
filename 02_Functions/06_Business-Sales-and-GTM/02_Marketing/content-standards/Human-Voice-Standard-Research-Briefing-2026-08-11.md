@@ -15,7 +15,7 @@ persona_routing:
 related:
   - "[[Research-and-Intelligence-Blueprint-v1.0]]"
   - "[[Research-Cadence-and-Outputs-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Content-Standards/Human-Voice-Standard-Research-Briefing-2026-08-11.md
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/02_Marketing/content-standards/Human-Voice-Standard-Research-Briefing-2026-08-11.md"
 tags: [research-briefing, content-standard, human-voice, ai-detection, founder-voice, cmopod, p0]
 routing_note: >
   Placement resolved by masterpod/Founder (2026-08-11): the brief folds into the

@@ -13,7 +13,7 @@ related:
   - "[[MindFleet-Academy-Narrative-Doctrine-v1.0]]"
   - "[[MindFleet-Distributor-OS-Narrative-Doctrine-v0.1]]"
   - "[[Edu-OS-Positioning-and-Narrative-Spine-v0.1]]"
-vault_path: 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Quintuple-Master-Narrative-v0.1.md
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/01_Brand/narrative/Quintuple-Master-Narrative-v0.1.md"
 tags: [narrative, synthesis, quintuple, company-story, master]
 ---
 

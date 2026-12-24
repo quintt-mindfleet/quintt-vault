@@ -14,7 +14,7 @@ persona_routing:
 related:
   - "[[AEO-GEO-AIO-Strategy-v1.0]]"
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Layer-2-GEO-Execution-Guide-v1.0.md
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/02_Marketing/geo/Layer-2-GEO-Execution-Guide-v1.0.md"
 tags: [marketing, geo, execution-guide, brand-presence, cmopod]
 ---
 

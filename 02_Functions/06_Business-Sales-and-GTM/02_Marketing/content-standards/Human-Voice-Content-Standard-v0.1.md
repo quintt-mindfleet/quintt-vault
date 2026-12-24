@@ -21,7 +21,7 @@ applies_to:
 does_not_apply_to:
   - "Internal documents intended for employee/technical audiences (meeting notes, engineering docs, internal SOPs)."
   - "Editable templates whose final human-authored version is intended for another channel."
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Content-Standards/Human-Voice-Content-Standard-v0.1.md
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/02_Marketing/content-standards/Human-Voice-Content-Standard-v0.1.md"
 tags: [content-standard, human-voice, cmopod, masterpod, p0]
 ---
 

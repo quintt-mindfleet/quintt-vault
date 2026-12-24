@@ -1,7 +1,7 @@
 ---
 title: Business Sales and GTM Blueprint v1.0
 type: function-blueprint
-status: locked
+status: superseded
 version: v1.0.1
 canon_version: v1.0.1
 last_updated: 2026-05-27
@@ -22,11 +22,17 @@ related:
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[I-equals-MC2]]"
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Business-Sales-and-GTM-Blueprint-v1.0.md
+vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/Business-Sales-and-GTM-Blueprint-v1.0.md"
 tags: [function-blueprint, sales, gtm, marketing, salespod, cmopod, academy, distributor-os, digital-marketing, v1.0]
 ---
 
 # Business Sales and GTM Blueprint v1.0
+
+> **SUPERSEDED 2026-12-24 by [[business-sales-and-gtm-blueprint-v2.0]].**
+>
+> Written May 2026 against three products that no longer exist under those names, a category that has been retired ("Autonomous Enterprise"), and prices that were never charged. Its dual-pod architecture and vertical-specific motion principle survive in the successor; everything else does not.
+>
+> Retained as the record of how the function was first designed. **Do not cite it for pricing, naming, motions or cadence.**
 
 > **The Business, Sales & GTM Function — salespod and cmopod as the Revenue Engine and Market Intelligence Substrate; the Vertical-Specific Commercial Architecture That Converts Every Other Function's Output Into Capital**
 >
