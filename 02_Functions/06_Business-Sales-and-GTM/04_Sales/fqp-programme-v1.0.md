@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Faculty Programme (FQP) — Programme Definition"
 type: programme-definition
-status: draft
+status: ratified
 version: v1.0
 last_updated: 2026-12-24
 owner: Anand Ganesan (Founder & MD)
@@ -128,6 +128,8 @@ Scored 1–5 on five dimensions.
 
 ## §7 — The instructor rate card
 
+**Founder-ratified 2026-12-24.**
+
 **Principle:** the faculty member is paid a share of the value they deliver, not an hourly rate. Predictable for both sides, and it scales with the contract rather than the headcount.
 
 | Cohort delivered | Share of contract value (ex-GST) |
@@ -196,7 +198,7 @@ The faculty member is a **contractor, not an employee.** No exclusivity unless s
 
 ## §10 — The founding fifty
 
-The first 50 qualified faculty are certified free. In return they commit to **one cohort within 12 months**. If they do not deliver one, certification lapses at the 12-month mark without penalty or refund — the seat was a grant, not a purchase.
+The first 50 qualified faculty are certified free. In return they commit to **one cohort within 12 months** (Founder-ratified 2026-12-24). If they do not deliver one, certification lapses at the 12-month mark without penalty or refund — the seat was a grant, not a purchase.
 
 Why free: it buys the panel before there is revenue to pay for it, and it gives the founding group a reason to be vocal. Why the commitment: a free certificate with no obligation produces a panel of names who never teach.
 

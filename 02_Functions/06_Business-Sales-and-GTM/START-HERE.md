@@ -68,7 +68,7 @@ Do not write a number, a claim or a price without checking which document owns i
 
 | What you are deciding | Governing document | Status |
 |---|---|---|
-| What business we are in, positioning, category | `01_Brand/brand-and-marketing-strategy-v1.0` | **Awaiting authoring** — until then, the live website narrative plan governs public wording |
+| What business we are in, positioning, category | [[brand-and-marketing-strategy-v1.0]] | **Live** — governs every message and channel |
 | Public page copy and claims | [[website-content-narrative-plan-v1.0]] + `website-content-and-claim-register-v1.0` | Live, Founder-approved |
 | Price, discount, floor | [[pricing-and-packaging-register-v1.0]] | **Live** — single source of price truth |
 | Who may sell what, and how | [[institutional-playbook-v1.0]] · [[proposal-and-quote-template-v1.0]] | **Live** for college and organisation |
@@ -149,6 +149,8 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 | Pricing register | **Live** — v1.0, Founder-ratified 2026-12-24 |
 | Institutional playbook · quote template · outreach copy | **Live** — college and organisation lanes |
 | FQP programme · recruitment copy | **Live** — two tracks, rate card, founding fifty |
+| Brand and marketing strategy | **Live** — v1.0, the function's messaging authority |
+| Government lane | **Outline only** by design — strategic, unquotable |
 | Brand & marketing strategy v1.0 | Awaiting — Wave 1 |
 | B.S.G operator | 1 dedicated person, 6–8 h/day |
 | Cash on hand | Nil. First cash event is waitlist conversion at launch. |
