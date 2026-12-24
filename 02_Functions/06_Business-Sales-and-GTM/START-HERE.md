@@ -1,0 +1,161 @@
+---
+title: "Business, Sales & GTM — Start Here"
+type: function-kb
+status: draft
+version: v0.1
+last_updated: 2026-12-24
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing: [masterpod, salespod, cmopod, cfopod, chropod, legalpod, designpod, researchpod, supportpod, pmopod, ethicspod, ctopod]
+related:
+  - "[[business-sales-and-gtm-blueprint-v2.0]]"
+  - "[[Quintuple-GTM-Spine-v0.1]]"
+  - "[[website-content-narrative-plan-v1.0]]"
+  - "[[corporate-brand-strategy-v0.1]]"
+vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/START-HERE.md"
+tags: [function-kb, navigation, business, sales, gtm, marketing, revenue]
+---
+
+# Business, Sales & GTM — Start Here
+
+This is the entry point for the **Business, Sales & GTM (B.S.G) function**. It is written for three readers at once: a **person** doing the work, an **AI pod** executing a defined task, and a **person with an agent** working together.
+
+Read this page first. It tells you which document governs the work you are about to do, and what "done" looks like.
+
+**The rule that makes this function usable:** every document here carries an **Operating Card** — owner pod, trigger, inputs, output, cadence, measure. If a document cannot fill those six fields, it does not belong in this function.
+
+---
+
+## 1. What this function is for
+
+Four jobs. Nothing else belongs here.
+
+| # | Job | The question it answers |
+|---|---|---|
+| 1 | **Convert** | How does a stranger become a paying learner, an institution, or a client? |
+| 2 | **Prove** | What evidence do we have, and which claim is each piece of evidence allowed to support? |
+| 3 | **Price** | What do we charge, who may discount, and how far? |
+| 4 | **Compound** | What did we learn from this week that makes next week cheaper? |
+
+The function does **not** own product, delivery, curriculum, legal instruments or platform engineering. It owns the path from market to money.
+
+---
+
+## 2. Start by role
+
+Find yourself in this table. Open the document in the third column. Do the thing in the fourth.
+
+| If you are… | Your job this week | Open | First action |
+|---|---|---|---|
+| **Founder & MD** | Ratify pricing, sign instruments, hold Tier 3 | [[business-sales-and-gtm-blueprint-v2.0]] §7 | Review the register of decisions awaiting you |
+| **B.S.G operator** (dedicated, 6–8 h/day) | Convert the waitlist; build institutional pipeline | `04_Sales/` playbooks *(Wave 2)* | Work the conversion queue (§4 below) |
+| **salespod** (agent) | Pipeline truth, forecast, deal desk | [[salespod-Scope-v1.0]] + `04_Sales/` | Read the Operating Card of the playbook in use |
+| **cmopod** (agent) | Brand, channels, content, enablement | `01_Brand/` + `02_Marketing/` *(Wave 1, 3)* | Check the message house before writing anything public |
+| **cfopod** (agent) | Revenue recognition, invoicing, unit economics | `05_Finance` (separate function) | Confirm the invoice instrument for lane in question |
+| **chropod** (agent) | Delivery handoff after signature | `03_Verticals/02_Academy` | Accept the handoff, do not re-negotiate |
+| **legalpod** (agent) | Contracts, DPDP, FQP terms | `08_Legal-and-Governance` | Review any instrument before it is sent |
+| **designpod** (agent) | Creative execution | `04_Assets/` + `09_Customer-and-Product-Experience` | Confirm brand system before producing |
+| **ethicspod** (agent) | Claims, case studies, testimonials | Claim register | Gate every customer-referencing claim |
+
+> **Note on pods.** The pods are mixed human-and-agent roles. A pod charter defines *authority*, not headcount. Where a pod has no dedicated human, the Founder or the B.S.G operator holds that authority until it is delegated.
+
+---
+
+## 3. The authority map
+
+Do not write a number, a claim or a price without checking which document owns it.
+
+| What you are deciding | Governing document | Status |
+|---|---|---|
+| What business we are in, positioning, category | `01_Brand/brand-and-marketing-strategy-v1.0` | **Awaiting authoring** — until then, the live website narrative plan governs public wording |
+| Public page copy and claims | [[website-content-narrative-plan-v1.0]] + `website-content-and-claim-register-v1.0` | Live, Founder-approved |
+| Price, discount, floor | `03_GTM/pricing-and-packaging-register-v1.0` | **Awaiting authoring** — until then, §7 of the charter governs |
+| Who may sell what, and how | `04_Sales/` motion playbooks | **Awaiting authoring** |
+| Channel choice and cadence | [[Quintuple-GTM-Spine-v0.1]] (cadence) — superseded on facts by the charter | Partly superseded |
+| Brand identity system (palette, type, logo) | `03_Verticals/02_Academy/02_Product-and-Experience/01_Company-Wide-Brand-Identity/` | Live; relocates to `01_Brand/` in a controlled batch |
+| Canon, vision, ratified facts | `01_Canonical/` | Live |
+
+**Conflict rule.** If two documents disagree, the more recently ratified one wins, and the loser is corrected in the same week — not left standing. Money and claims are never decided by whichever document someone happened to open.
+
+---
+
+## 4. The operating clock
+
+This is *when*. The playbooks say *what*.
+
+| Rhythm | When | Who | Output |
+|---|---|---|---|
+| **Standup** | Daily, 09:15 IST, 15 min | Operator (+ Founder if available) | Inbound count, pipeline moves, today's post, blockers |
+| **Conversion queue** | Daily, first hour | Operator | Every warm lead touched within 24 h |
+| **Revenue review** | Monday, 60 min | Operator + Founder | Pipeline register updated, forecast, next-7-day commitments |
+| **Content plan** | Monday, 30 min | Operator + cmopod | Week locked, assets briefed |
+| **Channel review** | Fortnightly, 45 min | Operator + cmopod | Keep / kill / scale per channel |
+| **Unit economics** | Monthly | cfopod + Founder | CAC by lane, conversion by lane, pricing exceptions |
+| **Quarter review** | Quarterly | Founder | Targets reset, brand audit, hire/no-hire |
+
+**Non-negotiable:** the Monday revenue review happens even when there is nothing to report. An empty pipeline reviewed on time is information; an empty pipeline discovered late is a crisis.
+
+---
+
+## 5. The document map
+
+Folders are created when content exists, never in advance.
+
+```
+06_Business-Sales-and-GTM/
+├── START-HERE.md              ← you are here
+├── 00_Function-Overview/      ← charter v2.0 (exists)
+├── 01_Brand/                  ← strategy, positioning, message house, identity (Wave 1)
+├── 02_Marketing/              ← channels, content ops, GEO, campaigns (Wave 3)
+├── 03_GTM/                    ← pricing register, launch plan, entity layer (Wave 1)
+├── 04_Sales/                  ← motion playbooks, pipeline, CRM, deal desk (Wave 2)
+├── 05_Market-Intelligence/    ← channel + competitor registers (Wave 3)
+└── 06_Assets-and-Copy/        ← approved copy packs and asset index (Wave 4)
+```
+
+### Legacy documents in this folder — read with care
+
+| Document | Standing |
+|---|---|
+| [[Business-Sales-and-GTM-Blueprint-v1.0]] | **Superseded** by the charter v2.0. Do not cite for pricing, naming or motions. |
+| [[Quintuple-GTM-Spine-v0.1]] | Cadence logic still useful. Product names, prices and firewalls are **stale**. |
+| `Academy-B2C-Commercial-State-v0.1` | **Void.** Carries ₹2,500 — a price that does not exist. |
+| `Marketing-Discipline/` | Voice standard remains valid. LinkedIn copy pack is superseded by B-33/B-34/B-35. |
+| `LinkedIn-Analytics/` | May 2026 snapshot. Superseded by the 12-month audit in B-34. |
+
+Archival of the void documents is a separate, reversible batch tracked in the charter's §11.
+
+---
+
+## 6. Working with an agent
+
+When you hand a task to a pod, give it four things and refuse to proceed without them:
+
+1. **The document** — which playbook or standard governs this task
+2. **The lane** — individual, college, corporate, government, or services
+3. **The stage** — where the deal actually is
+4. **The boundary** — what it may not decide (price, terms, claims)
+
+Every agent output is a **draft for a named human**. Pods do not send, sign, publish or promise. The charter's §5 sets who may approve what.
+
+---
+
+## 7. Current state
+
+| Item | State |
+|---|---|
+| Charter v2.0 (constitution + six-month plan) | **Authored, awaiting ratification** |
+| Pricing register | Awaiting — corporate lane and proof-ladder steps need Founder ruling |
+| Motion playbooks | Awaiting — Wave 2 |
+| Brand & marketing strategy v1.0 | Awaiting — Wave 1 |
+| B.S.G operator | 1 dedicated person, 6–8 h/day |
+| Cash on hand | Nil. First cash event is waitlist conversion at launch. |
+
+---
+
+## Change log
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-12-24 | Created. Routes three reader types (human, agent, hybrid), fixes the authority map, states the four jobs, publishes the operating clock, and marks the legacy corpus. |
