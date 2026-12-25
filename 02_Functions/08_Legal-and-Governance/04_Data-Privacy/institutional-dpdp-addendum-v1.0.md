@@ -2,8 +2,8 @@
 title: "Institutional Data Processing Addendum (DPDP)"
 type: legal-instrument
 status: draft
-version: v1.0
-last_updated: 2026-12-25
+version: v1.1
+last_updated: 2026-12-26
 review_cycle: 180d
 review_owner: legalpod
 last_reviewed: 2026-12-25
@@ -130,7 +130,7 @@ Indian law. Courts at Chennai, Tamil Nadu, in accordance with the Principal Agre
 |---|---|---|
 | Amazon Web Services | Hosting and storage | India — `ap-south-1` |
 | Supabase | Platform database | India — `ap-south-1` |
-| `[Payment provider — confirm]` | Fee collection | India |
+| Razorpay | Fee collection | India |
 | `[Email delivery — confirm]` | Transactional email | India |
 
 ## Schedule C — Annual compliance summary

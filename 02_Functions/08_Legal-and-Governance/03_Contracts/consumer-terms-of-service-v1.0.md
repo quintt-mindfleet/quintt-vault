@@ -2,8 +2,8 @@
 title: "Consumer Terms of Service"
 type: legal-instrument
 status: draft
-version: v1.0
-last_updated: 2026-12-25
+version: v1.1
+last_updated: 2026-12-26
 review_cycle: 180d
 review_owner: legalpod
 last_reviewed: 2026-12-25
@@ -31,7 +31,7 @@ tags: [legal, terms, consumer, contract, instrument]
 
 # Consumer Terms of Service
 
-> **DRAFT — awaiting Founder approval.** State 2 of 4 ([[legal-and-governance-blueprint-v2.0]] §5). One placeholder remains — GST treatment at §4 — and it must be answered before publication, because a price stated wrongly on a checkout page is a consumer-law problem, not a typo.
+> **DRAFT — awaiting Founder approval.** State 2 of 4 ([[legal-and-governance-blueprint-v2.0]] §5). No placeholders remain. GST is stated as it actually is — none charged while unregistered — and Razorpay is named.
 
 **Applies to individual learners.** Institutional purchases are governed by [[college-mou-v1.0]] or the organisation agreement.
 
@@ -70,9 +70,13 @@ Delivery is online, within scheduled windows, self-paced between live components
 
 Stage 2 is sold only as part of the full programme. There is no standalone Stage 2 price, and no third price exists.
 
-GST: `[GST treatment — Founder to confirm before publication: inclusive of applicable GST, or exclusive with GST added at checkout]`. Whatever is published here must match the checkout exactly.
+**GST.** Prices are in Indian Rupees. **The company is not currently registered under GST, and no GST is charged on your purchase today** — the price you see is the amount you pay.
 
-Payment is processed by our payment provider. By paying you also accept that provider's terms. We do not store your full card details. Access begins when payment is confirmed and your account is activated.
+When registration is completed, GST at the applicable rate will be shown as a separate line at checkout and added to the price. That change applies to purchases made after it takes effect. It never applies retroactively to a purchase you have already made, and it never reduces what you receive.
+
+Whatever is stated here must match the checkout exactly.
+
+Payment is processed by **Razorpay**. By paying you also accept Razorpay's terms. We do not store your full card details. Access begins when payment is confirmed and your account is activated.
 
 Institutional and group pricing is provided on request and is not published.
 
@@ -155,6 +159,7 @@ We publish a version number and effective date here. Changes apply prospectively
 
 | Version | Date | Change |
 |---|---|---|
+| 1.1 | 26 Dec 2026 | GST position applied (D-07); Razorpay named (D-05). No placeholders remain. |
 | 1.0 | 25 Dec 2026 | Programme hours and lesson counts corrected to the curriculum register; Stage 2 stated as bundle-only; liability cap aligned to D-03; refund clause aligned to the ratified 15-day position. Approval pending |
 | 0.1 | 7 Nov 2026 | Draft prepared |
 
@@ -165,7 +170,7 @@ We publish a version number and effective date here. Changes apply prospectively
 | Clause | Carries | Depends on |
 |---|---|---|
 | §2 | The 18+ rule | **D-04 (decision A)** |
-| §4 | The price, and only two prices | Pricing register · **GST answer outstanding** |
+| §4 | The price, and only two prices | Pricing register · **D-07 (GST)** |
 | §5 | Refund obligation | D-02 (decided) |
 | §8 | The claim ceiling on the credential | Certificate policy |
 | §11 | The claim ceiling on marketing | Claim register |
@@ -173,7 +178,7 @@ We publish a version number and effective date here. Changes apply prospectively
 
 ## Open questions for the firm, when one is engaged
 
-1. **GST treatment** — the only placeholder left. Answer it before publication.
+1. ~~GST treatment~~ — settled at D-07: no GST while unregistered, added prospectively after registration. A firm should confirm the wording states the transition cleanly.
 2. Whether §14's exclusive jurisdiction is enforceable against a consumer, or whether it should be non-exclusive.
 3. Whether §12's cap is adequate for a digital service at this price point.
 4. Whether §9's "materially reduce" standard needs a defined threshold.

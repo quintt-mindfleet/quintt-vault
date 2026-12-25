@@ -2,8 +2,8 @@
 title: "Decision Record — Legal and Commercial Positions"
 type: decision-log
 status: draft
-version: v1.1
-last_updated: 2026-12-25
+version: v1.2
+last_updated: 2026-12-26
 review_cycle: 90d
 review_owner: Founder
 last_reviewed: 2026-12-24
@@ -115,11 +115,17 @@ Each entry gives the question, the options with their consequences, a recommenda
 | **Cashfree** | Same, plus whether invoice generation is native or exported |
 | **Instamojo** | Whether it supports the GST fields finance needs |
 
-**Recommendation:** run a thirty-minute setup test on two candidates and choose on five criteria — UPI and cards · GST-compliant invoice or an export that reaches finance without hand-keying · webhooks or export that updates the register · a refund path a human can execute · an Indian entity carrying the PCI obligation.
+**DECIDED — 26 December 2026: Razorpay.**
+
+The comparison below is kept for the record of why. The reasoning that matters is the reconciliation rule at the end, and it still governs how the integration is built.
+
+**Original recommendation:** run a thirty-minute setup test on two candidates and choose on five criteria — UPI and cards · GST-compliant invoice or an export that reaches finance without hand-keying · webhooks or export that updates the register · a refund path a human can execute · an Indian entity carrying the PCI obligation.
 
 **The rule that decides it:** finance must be able to reconcile without a spreadsheet built by hand. Cost is a consideration, not the criterion. No spend without the Founder, and no commitment beyond month-to-month.
 
-**Blocks:** Stage 0 entirely. No provider, no payment link, no revenue.
+**Settled by the decision:** Razorpay is named in the consumer terms, the privacy notice and the addendum, and is no longer a placeholder anywhere.
+
+**Blocks:** nothing now. Stage 0 is unblocked once the account is live and the terms are approved.
 
 ---
 
@@ -150,7 +156,8 @@ Each entry gives the question, the options with their consequences, a recommenda
 | D-02 | Refund position | **15-day cooling-off · pro-rata by session · gateway fees absorbed** | 2026-11-07 | Refund policy v1.0 |
 | D-03 | Liability cap | _open_ — **A applied in consumer terms §12** | | All institutional instruments |
 | D-04 | Minors | _open_ — **A applied in the privacy notice** | | Privacy notice, addendum, age gate |
-| D-05 | Payment provider | _open_ — Razorpay assumed in the drafts; **confirm before publication** | | Stage 0 |
+| D-05 | Payment provider | **Razorpay** | 2026-12-26 | Terms, privacy notice, addendum |
+| D-07 | GST | **Not registered; none charged now; registration before any institutional signature** | 2026-12-26 | Terms §4, MoU §3.4, organisation contract |
 | D-06 | POSH committee | **Srinidhi · Anu** (two named; external member and presiding officer still open) | 2026-12-25 | POSH policy, wave 2 |
 
 **How to answer.** One line is enough: *"D-01 A, D-02 A + reschedule, D-03 A, D-04 A, D-05 run the test."* Amend in the sentence if you want a different option; the record takes the amendment.
@@ -173,5 +180,6 @@ All five          → four instruments at review-ready in one working week
 
 | Version | Date | Change |
 |---|---|---|
+| v1.2 | 2026-12-26 | D-05 decided: Razorpay. D-07 added: GST position and trigger. |
 | v1.1 | 2026-12-25 | D-02 recorded as decided (15-day, ratified 7 Nov 2026). D-06 added: POSH committee with two named members. D-01, D-03 and D-04 marked as applied in the wave-1 drafts, awaiting confirmation by approval. |
 | v1.0 | 2026-12-24 | Formalised out of `00_Pre-Planning/pre-planning-founder-decisions-v0.1` when 08 was planned. Same five positions; consequences tightened, and each now names the instruments it blocks. |

@@ -2,8 +2,8 @@
 title: "Counsel Sweep Register"
 type: registry
 status: living
-version: v1.0
-last_updated: 2026-12-25
+version: v1.1
+last_updated: 2026-12-26
 review_cycle: 30d
 review_owner: legalpod
 last_reviewed: 2026-12-25
@@ -43,11 +43,12 @@ tags: [legal, register, counsel, governance]
 | 3 | [[privacy-notice-v1.0]] | v1.0 | _pending_ | **High** — DPDP live 13 May 2027 | Is "performance of contract" the right basis for purchase data, or must it be consent? Are the 30-day and 72-hour clocks aligned to the notified Rules? |
 | 4 | [[institutional-dpdp-addendum-v1.0]] | v1.0 | _pending_ | **High** — every college signs it | Does the processor framing hold where the Institution is a trust or society rather than a university? Is the annual summary enough for a fiduciary's oversight duty? |
 | 5 | [[college-mou-v1.0]] | v1.0 | _pending_ | **High** — first revenue | Does clause 6.3's consent warranty actually move liability to the Institution? Is the 2× carve-out multiple sensible at 30 seats? |
-| 6 | [[grievance-redressal-policy-draft-v0.2]] | v0.2 | not yet at state 3 | Medium | Response timelines; whether a named officer plus a monitored mailbox satisfies the Act |
+| 6 | [[grievance-redressal-policy-v1.0]] | v1.0 | _pending_ | Medium | Do the §5 clocks meet the notified Rules? Does a named officer plus a shared mailbox satisfy the Act, or is a dedicated address expected? |
+| 7 | [[organisation-agreement-v1.0]] | v1.0 | _pending_ | **High** — first B2B revenue | Is the 7-day pilot cancellation cutoff a valid charge or a penalty? Does the pilot-to-engagement structure create procurement issues for public bodies? |
 
 ## What a firm is asked to do on engagement
 
-1. **Review the six instruments above** against the decision record, and mark each clause *confirmed*, *amend*, or *delete*.
+1. **Review the seven instruments above** against the decision record, and mark each clause *confirmed*, *amend*, or *delete*.
 2. **Answer the open questions** listed on the face of each instrument — they are already written in the form a firm expects.
 3. **Confirm the five positions** at [[decision-record-v1.0]], with reasons where it disagrees, so the next document does not reopen them.
 4. **Flag anything missing entirely** — the gap a drafter cannot see from inside.
@@ -61,10 +62,12 @@ tags: [legal, register, counsel, governance]
 | Is the company required to appoint a Company Secretary? | Depends on paid-up capital thresholds and turnover, and on the Act's transition provisions | Unverified. Tracked in wave 2 as a filing status item |
 | Does POSH require a full Internal Committee at current headcount? | Turns on the Act's establishment threshold | The committee is constituted with two named members regardless — see D-06 |
 | Is the 5% shareholder's involvement a related-party transaction? | Depends on the nature of the involvement | Nothing to disclose yet; flagged for the cap-table instrument in wave 2 |
+| Is GST registration required before the first institutional signature, and on what turnover basis? | The Founder has set it as a gate; the trigger under the Act is a fact a firm confirms | D-07: registration precedes any institutional signature |
 | Does the AI Governance curriculum create any regulated-activity obligation? | A firm's view, not ours | No claim of accreditation is made anywhere. §8 of the consumer terms states the ceiling |
 
 ## Change log
 
 | Version | Date | Change |
 |---|---|---|
+| v1.1 | 2026-12-26 | Organisation agreement and grievance policy v1.0 added; seven instruments pending approval. GST added as a standing question. |
 | v1.0 | 2026-12-25 | Created with wave 1. Six instruments entered on drafting; all approvals pending. |

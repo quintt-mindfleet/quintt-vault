@@ -2,8 +2,8 @@
 title: "Memorandum of Understanding — Institutional Programme Delivery"
 type: legal-instrument
 status: draft
-version: v1.0
-last_updated: 2026-12-25
+version: v1.1
+last_updated: 2026-12-26
 review_cycle: 180d
 review_owner: legalpod
 last_reviewed: 2026-12-25
@@ -32,7 +32,7 @@ tags: [legal, mou, institutional, contract, instrument]
 
 > **DRAFT — awaiting Founder approval.** State 2 of 4. Built from the sales brief [[mou-outline-college-v1.0]], which supplies the commercial schedule and stays in `04_Sales`. This document is the instrument; that one is the reasoning.
 >
-> **Two blanks remain, both answers rather than drafting:** the GST treatment of the fee, and the refund position for an institutional cohort (Schedule A, note 3). Neither may be filled in by an agent.
+> **One blank remains:** the refund position for an institutional cohort (Schedule A, note 3). GST is settled at D-07 — exclusive, with registration a precondition of countersignature.
 
 ---
 
@@ -78,7 +78,11 @@ C. The commercial terms specific to this engagement are in **Schedule A**, which
 
 3.3 No rate applies to this MoU that is not in the pricing register, except a discount expressly recorded in Schedule A with its approval reference.
 
-3.4 Fees are exclusive or inclusive of GST as stated in Schedule A. `[GST treatment — Founder to confirm]`
+3.4 **GST.** All amounts in Schedule A are exclusive of GST. The Company is not currently registered under GST, and no GST is chargeable on invoices it raises before registration.
+
+3.4.1 Once registered, the Company will charge GST at the applicable rate on invoices raised from the registration date, and the Institution will pay it in addition to the fees. If registration occurs between countersignature and an unpaid tranche, that tranche's invoice carries GST.
+
+3.4.2 Registration will be completed **before this MoU is countersigned**. The Company warrants that it will not sign an institutional instrument while unregistered unless the Institution has agreed in writing to the position in clause 3.4.
 
 3.5 The rate is fixed for the Cohort in Schedule A. It is not fixed for future Cohorts, which are quoted from the register in force at the time.
 
@@ -196,7 +200,7 @@ C. The commercial terms specific to this engagement are in **Schedule A**, which
 | Tier applied | `[50–99 / 100+]` |
 | Per-seat rate | `₹[8,500 / 7,000]` — AG · `₹[21,250 / 17,500]` — full programme |
 | Total before GST | `₹[N × rate]` |
-| GST | `[treatment — Founder to confirm]` |
+| GST | **Exclusive — none charged while unregistered; applicable rate on invoices after registration (D-07)** |
 | Total inclusive | `₹[…]` |
 | Tranche 1 — on countersignature (50%) | `₹[…]` |
 | Tranche 2 — on Cohort start (50%) | `₹[…]` |

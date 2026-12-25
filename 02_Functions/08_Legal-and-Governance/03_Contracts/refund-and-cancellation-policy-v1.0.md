@@ -2,8 +2,8 @@
 title: "Refund and Cancellation Policy"
 type: legal-instrument
 status: draft
-version: v1.0
-last_updated: 2026-12-25
+version: v1.1
+last_updated: 2026-12-26
 review_cycle: 180d
 review_owner: legalpod
 last_reviewed: 2026-12-25
@@ -130,6 +130,7 @@ We publish a version number and effective date. Changes apply prospectively and 
 
 | Version | Date | Change |
 |---|---|---|
+| 1.1 | 26 Dec 2026 | Currency statement: no GST charged while the company is unregistered (D-07). Refund amounts are unaffected — a refund returns what was paid. |
 | 1.0 | 25 Dec 2026 | Positions 4–8 settled; publication wording formalised at §10. Approval pending |
 | 0.2 | 7 Nov 2026 | Founder ratifications applied: 15-day, pro-rata, fees absorbed |
 | 0.1 | 7 Nov 2026 | Draft prepared |

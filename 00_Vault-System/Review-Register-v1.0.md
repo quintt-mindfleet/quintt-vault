@@ -24,12 +24,12 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 64 |
+| Documents with a calendar cycle | 66 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 1 |
-| Scheduled beyond 30 days | 63 |
-| Documents with no cycle set | 2711 |
+| Scheduled beyond 30 days | 65 |
+| Documents with no cycle set | 2710 |
 | Malformed review fields | 0 |
 
 ## 2 — Overdue
@@ -112,18 +112,20 @@ _No event-only documents._
 | `02_Functions/08_Legal-and-Governance/03_Contracts/consumer-terms-of-service-v1.0.md` | Consumer Terms of Service | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, pricing-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/institutional-dpdp-addendum-v1.0.md` | Institutional Data Processing Addendum (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, college-mou-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/privacy-notice-v1.0.md` | Privacy Notice (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, instrument-change |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/organisation-agreement-v1.0.md` | Organisation Agreement — Programme Delivery and Pilo | legalpod | 2027-06-24 (in 181d) | pricing-change, dpdp-rules, instrument-change |
+| `02_Functions/08_Legal-and-Governance/04_Data-Privacy/grievance-redressal-policy-v1.0.md` | Grievance Redressal Policy | legalpod | 2027-06-24 (in 181d) | dpdp-rules, officer-change, complaint-pattern |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 364d) | tender-cycle |
 
 ## 6 — No cycle set (the debt)
 
-2711 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
+2710 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
 
 | Folder | Documents without a cycle |
 |---|---|
 | `03_Verticals/` | 2110 |
-| `02_Functions/` | 241 |
+| `02_Functions/` | 240 |
 | `07_Operations/` | 170 |
 | `00_Vault-System/` | 72 |
 | `06_Research/` | 35 |

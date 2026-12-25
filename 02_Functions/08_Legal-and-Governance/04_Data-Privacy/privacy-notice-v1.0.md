@@ -2,8 +2,8 @@
 title: "Privacy Notice (DPDP)"
 type: legal-instrument
 status: draft
-version: v1.0
-last_updated: 2026-12-25
+version: v1.1
+last_updated: 2026-12-26
 review_cycle: 180d
 review_owner: legalpod
 last_reviewed: 2026-12-25
@@ -90,7 +90,7 @@ Only service providers acting on our written instructions, under contract, for a
 |---|---|---|
 | Supabase | Hosted database for website enquiries | India — `ap-south-1`, Mumbai |
 | Amazon Web Services | Hosting, email delivery, monitoring | India — `ap-south-1`, Mumbai |
-| Payment provider `[Razorpay — confirm before publication]` | Payment processing for programme fees | India |
+| Razorpay | Payment processing for programme fees | India |
 | Umami, self-hosted | Site usage measurement | India — `ap-south-1` |
 
 We do not sell personal data and we do not share it with advertisers. A current sub-processor list is available on request.
@@ -141,6 +141,7 @@ We publish a version number and effective date. Where a change materially affect
 
 | Version | Date | Change |
 |---|---|---|
+| 1.1 | 26 Dec 2026 | Razorpay named as the payment sub-processor (D-05). |
 | 1.0 | 25 Dec 2026 | Positions applied: B2C is 18+, institutional processing is processor-bound, no transfer outside India, no profiling of under-18s. Purchase data basis clarified. Payment provider pending. Approval pending |
 | 0.1 | 7 Nov 2026 | Draft prepared |
 
@@ -154,7 +155,7 @@ We publish a version number and effective date. Where a change materially affect
 | §2 | Processor boundary for institutional data | **D-01**, and the addendum |
 | §4 | The 18+ rule and the no-profiling promise | **D-04 (decision A)** |
 | §5 | Consent separation for marketing | Consent mechanics |
-| §7 | Sub-processor disclosure | **D-05** — the provider is not yet chosen |
+| §7 | Sub-processor disclosure | **D-05 (Razorpay)** |
 | §8 | No cross-border transfer | Actual architecture at publication |
 
 ## Open questions for the firm, when one is engaged

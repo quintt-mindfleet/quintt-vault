@@ -197,11 +197,11 @@ five positions (decision record)
 |---|---|---|---|
 | 0 | This blueprint · START-HERE · decision record · counsel sweep register | Founder | Draft |
 | 1 | College MoU | legalpod | **v1.0 — state 2** |
-| 1 | Organisation contract and pilot agreement | legalpod | Not started |
+| 1 | Organisation agreement and pilot | legalpod | **v1.0 — state 2** |
 | 1 | Consumer terms | legalpod | **v1.0 — state 2** |
 | 1 | Refund and cancellation policy | legalpod | **v1.0 — state 2** |
 | 1 | Privacy notice (DPDP) | legalpod | **v1.0 — state 2** |
-| 1 | Grievance redressal policy | legalpod | v0.2 — state 1, needs the same pass |
+| 1 | Grievance redressal policy | legalpod | **v1.0 — state 2** |
 | 1 | Institutional DPDP addendum | legalpod | **v1.0 — state 2** |
 | 2 | Compliance obligations register | legalpod | Not started |
 | 2 | POSH position and ICC status note | Founder + `05_People` | Status unverified |

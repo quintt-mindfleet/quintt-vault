@@ -85,6 +85,8 @@ It produces the paper the company signs, and the positions it signs from. It doe
 | The privacy notice | [[privacy-notice-v1.0]] |
 | The institutional DPDP addendum | [[institutional-dpdp-addendum-v1.0]] |
 | The college MoU instrument | [[college-mou-v1.0]] |
+| The organisation agreement and pilot | [[organisation-agreement-v1.0]] |
+| The grievance policy | [[grievance-redressal-policy-v1.0]] |
 | The college MoU brief | `04_Sales/mou-outline-college-v1.0` (sales artefact; the instrument lands here) |
 | What the B2C flow needs | `06_Assets-and-Copy/b2c-enrolment-flow-v1.0` §2 |
 | Whether a trademark exists | Nothing filed. Deferred to first revenue — blueprint §2 |
@@ -101,7 +103,7 @@ Unpublished drafts carry the internal line: **DRAFT — awaiting Founder approva
 
 | Not true | Why | Unblocked by |
 |---|---|---|
-| **Four instruments sit at state 2** | Drafted and complete; each waits on the Founder's approval, not on anything else | Reading and approving them |
+| **Seven instruments sit at state 2** | Drafted and complete; each waits on the Founder's approval, not on anything else | Reading and approving them |
 | **No counsel — and no blocker** | Deliberate sequencing, not oversight. The Founder approves; a firm reviews later | Counsel sweep register, then the engagement brief on first revenue |
 | **No trademark, no copyright registration** | No cash for filings | First revenue |
 | **POSH compliance unverified** | Whether an ICC is required depends on current headcount, which is a Founder-held fact | Founder confirmation in wave 2 |
