@@ -2,7 +2,7 @@
 title: "START-HERE — Legal and Governance"
 type: orientation
 status: draft
-version: v1.0
+version: v1.1
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: legalpod
@@ -78,23 +78,31 @@ It produces the paper the company signs, and the positions it signs from. It doe
 |---|---|
 | What this function owns and refuses | [[legal-and-governance-blueprint-v2.0]] §3, §10 |
 | What is blocking every signature | [[decision-record-v1.0]] |
-| The five instrument states | blueprint §5 |
+| The four instrument states | blueprint §5 |
+| What a firm must review later | [[counsel-sweep-register-v1.0]] |
+| The consumer terms | [[consumer-terms-of-service-v1.0]] |
+| The refund policy | [[refund-and-cancellation-policy-v1.0]] |
+| The privacy notice | [[privacy-notice-v1.0]] |
+| The institutional DPDP addendum | [[institutional-dpdp-addendum-v1.0]] |
+| The college MoU instrument | [[college-mou-v1.0]] |
 | The college MoU brief | `04_Sales/mou-outline-college-v1.0` (sales artefact; the instrument lands here) |
 | What the B2C flow needs | `06_Assets-and-Copy/b2c-enrolment-flow-v1.0` §2 |
 | Whether a trademark exists | Nothing filed. Deferred to first revenue — blueprint §2 |
 
 ## 5. The instrument ladder, in one line each
 
-**1 drafted** → **2 review-ready** → **3 counsel-reviewed** → **4 executable** → **5 executed.** A document only moves forward, and nothing in states 1–3 leaves the building.
+**1 drafted** → **2 review-ready** → **3 approved** → **4 in force.**
 
-Every instrument in states 1–3 carries, on its face: **DRAFT — NOT FOR EXECUTION. Prepared without counsel for review by an Indian advocate.**
+**State 3 is the Founder's signature on the document and the top of the ladder.** Approval at this stage is the Founder's, which is the ordinary practice for a company this size. A lawyer is a later quality pass, recorded in [[counsel-sweep-register-v1.0]], and **never a reason to leave something unwritten or a notice unpublished.**
+
+Unpublished drafts carry the internal line: **DRAFT — awaiting Founder approval.** A published document carries no such line and never mentions counsel.
 
 ## 6. What is not yet true
 
 | Not true | Why | Unblocked by |
 |---|---|---|
-| **No instrument is signable** | Four of five positions undecided; the rest are at state 1 | The five answers + drafting |
-| **No counsel** | Deliberate sequencing, not oversight | First revenue → counsel engagement brief (wave 4) |
+| **Four instruments sit at state 2** | Drafted and complete; each waits on the Founder's approval, not on anything else | Reading and approving them |
+| **No counsel — and no blocker** | Deliberate sequencing, not oversight. The Founder approves; a firm reviews later | Counsel sweep register, then the engagement brief on first revenue |
 | **No trademark, no copyright registration** | No cash for filings | First revenue |
 | **POSH compliance unverified** | Whether an ICC is required depends on current headcount, which is a Founder-held fact | Founder confirmation in wave 2 |
 | **Statutory filing status unknown** | ROC, DIR-3, GST, Shops — no CS appointed | CS appointment, or a manual check |
@@ -110,7 +118,7 @@ Record completion here: `Lumi first-run completed YYYY-MM-DD by NAME.` Lumi does
 
 ## 8. Working with an agent
 
-An agent may draft, redline, and refuse. An agent may not choose a position, sign, send, file, or spend. Every draft enters at state 1, and the Founder decides what leaves.
+An agent may draft, redline, and refuse. An agent may not choose a position, sign, send, file, or spend. Every draft enters at state 1 and is published or signed only at state 3, which is the Founder's approval.
 
 ## 9. What this branch may change
 
@@ -122,4 +130,5 @@ Its own folder in full. Prices, positions and any instrument at state 4+ by Foun
 
 | Version | Date | Change |
 |---|---|---|
+| v1.1 | 2026-12-25 | Ladder reduced to four states with Founder approval at the top; wave-1 instruments linked. |
 | v1.0 | 2026-12-24 | Created for wave 0. Replaces the August blueprint's front door, which routed to folders that did not exist. |

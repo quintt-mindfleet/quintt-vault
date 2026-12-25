@@ -1,0 +1,70 @@
+---
+title: "Counsel Sweep Register"
+type: registry
+status: living
+version: v1.0
+last_updated: 2026-12-25
+review_cycle: 30d
+review_owner: legalpod
+last_reviewed: 2026-12-25
+review_triggers: [instrument-approved, counsel-engaged, dpdp-rules]
+owner: Anand Ganesan (Founder & MD)
+function: 08_Legal-and-Governance
+classification: Hybrid IP
+access: founder-only
+persona_routing:
+  - legalpod
+  - masterpod
+related:
+  - "[[legal-and-governance-blueprint-v2.0]]"
+  - "[[decision-record-v1.0]]"
+vault_path: "Quintuple-KB/02_Functions/08_Legal-and-Governance/00_Overview/counsel-sweep-register-v1.0.md"
+tags: [legal, register, counsel, governance]
+---
+
+# Counsel Sweep Register
+
+**The Founder approves; a firm reviews later.** That is the ordinary practice at this stage, and it is the position in [[legal-and-governance-blueprint-v2.0]] §5. This register is what keeps the second half of that sentence true.
+
+**The rule.** Every instrument that reaches **state 3 (approved)** is entered here, on the day it is approved, with the questions a firm should answer first. The list is not a to-do for legalpod — it is **the brief**, ready to hand over the week counsel is engaged.
+
+**Why this exists at all.** Two failures are possible when a founder approves legal documents: the approval is fine but the reasoning is lost, or the list of things to check later is never written down. The first is solved by the decision record. This file solves the second.
+
+**When it is used:** the day a firm is engaged — expected on first revenue. The register is exported as the scope document, and each row becomes either "confirmed" or "amended", never "forgotten".
+
+---
+
+## Instruments awaiting review
+
+| # | Instrument | Version | Approved | Priority | The question a firm must answer |
+|---|---|---|---|---|---|
+| 1 | [[refund-and-cancellation-policy-v1.0]] | v1.0 | _pending_ | **High** — governs money out | Is a 15-day cooling-off plus pro-rata by session compliant for a digital service delivered over time? |
+| 2 | [[consumer-terms-of-service-v1.0]] | v1.0 | _pending_ | **High** | GST treatment; enforceability of exclusive Chennai jurisdiction against a consumer; adequacy of the fees-paid cap |
+| 3 | [[privacy-notice-v1.0]] | v1.0 | _pending_ | **High** — DPDP live 13 May 2027 | Is "performance of contract" the right basis for purchase data, or must it be consent? Are the 30-day and 72-hour clocks aligned to the notified Rules? |
+| 4 | [[institutional-dpdp-addendum-v1.0]] | v1.0 | _pending_ | **High** — every college signs it | Does the processor framing hold where the Institution is a trust or society rather than a university? Is the annual summary enough for a fiduciary's oversight duty? |
+| 5 | [[college-mou-v1.0]] | v1.0 | _pending_ | **High** — first revenue | Does clause 6.3's consent warranty actually move liability to the Institution? Is the 2× carve-out multiple sensible at 30 seats? |
+| 6 | [[grievance-redressal-policy-draft-v0.2]] | v0.2 | not yet at state 3 | Medium | Response timelines; whether a named officer plus a monitored mailbox satisfies the Act |
+
+## What a firm is asked to do on engagement
+
+1. **Review the six instruments above** against the decision record, and mark each clause *confirmed*, *amend*, or *delete*.
+2. **Answer the open questions** listed on the face of each instrument — they are already written in the form a firm expects.
+3. **Confirm the five positions** at [[decision-record-v1.0]], with reasons where it disagrees, so the next document does not reopen them.
+4. **Flag anything missing entirely** — the gap a drafter cannot see from inside.
+
+**What a firm is not asked to do:** rewrite what exists. Every instrument is written so a reviewer can redline it in an hour. If the review takes a week, the drafting standard has failed, not the reviewer.
+
+## Standing questions that no instrument can answer
+
+| Question | Why it waits for a firm | Consequence now |
+|---|---|---|
+| Is the company required to appoint a Company Secretary? | Depends on paid-up capital thresholds and turnover, and on the Act's transition provisions | Unverified. Tracked in wave 2 as a filing status item |
+| Does POSH require a full Internal Committee at current headcount? | Turns on the Act's establishment threshold | The committee is constituted with two named members regardless — see D-06 |
+| Is the 5% shareholder's involvement a related-party transaction? | Depends on the nature of the involvement | Nothing to disclose yet; flagged for the cap-table instrument in wave 2 |
+| Does the AI Governance curriculum create any regulated-activity obligation? | A firm's view, not ours | No claim of accreditation is made anywhere. §8 of the consumer terms states the ceiling |
+
+## Change log
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-12-25 | Created with wave 1. Six instruments entered on drafting; all approvals pending. |

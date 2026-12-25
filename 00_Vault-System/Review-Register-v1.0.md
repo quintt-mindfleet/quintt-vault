@@ -24,12 +24,12 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 58 |
+| Documents with a calendar cycle | 64 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
-| Due within 30 days | 0 |
-| Scheduled beyond 30 days | 58 |
-| Documents with no cycle set | 2715 |
+| Due within 30 days | 1 |
+| Scheduled beyond 30 days | 63 |
+| Documents with no cycle set | 2711 |
 | Malformed review fields | 0 |
 
 ## 2 — Overdue
@@ -38,7 +38,9 @@ _Nothing overdue._
 
 ## 3 — Due within 30 days
 
-_Nothing due in the next 30 days._
+| Document | Title | Owner | Next review | Triggers |
+|---|---|---|---|---|
+| `02_Functions/08_Legal-and-Governance/00_Overview/counsel-sweep-register-v1.0.md` | Counsel Sweep Register | legalpod | 2027-01-24 (in 30d) | instrument-approved, counsel-engaged, dpdp-rules |
 
 ## 4 — Event-triggered
 
@@ -105,18 +107,23 @@ _No event-only documents._
 | `04_Personas/14_lumipod/lumipod-KB-Routing.md` | lumipod KB Routing v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
 | `04_Personas/14_lumipod/lumipod-Prompt-v1.0.md` | lumipod — Prompt v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
 | `04_Personas/14_lumipod/lumipod-Scope-v1.0.md` | lumipod — Scope v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/refund-and-cancellation-policy-v1.0.md` | Refund and Cancellation Policy | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, consumer-complaint |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/college-mou-v1.0.md` | Memorandum of Understanding — Institutional Programm | legalpod | 2027-06-23 (in 180d) | pricing-change, dpdp-rules, instrument-change |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/consumer-terms-of-service-v1.0.md` | Consumer Terms of Service | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, pricing-change |
+| `02_Functions/08_Legal-and-Governance/04_Data-Privacy/institutional-dpdp-addendum-v1.0.md` | Institutional Data Processing Addendum (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, college-mou-change |
+| `02_Functions/08_Legal-and-Governance/04_Data-Privacy/privacy-notice-v1.0.md` | Privacy Notice (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, instrument-change |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 364d) | tender-cycle |
 
 ## 6 — No cycle set (the debt)
 
-2715 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
+2711 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
 
 | Folder | Documents without a cycle |
 |---|---|
 | `03_Verticals/` | 2110 |
-| `02_Functions/` | 245 |
+| `02_Functions/` | 241 |
 | `07_Operations/` | 170 |
 | `00_Vault-System/` | 72 |
 | `06_Research/` | 35 |

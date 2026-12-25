@@ -2,8 +2,8 @@
 title: "Decision Record — Legal and Commercial Positions"
 type: decision-log
 status: draft
-version: v1.0
-last_updated: 2026-12-24
+version: v1.1
+last_updated: 2026-12-25
 review_cycle: 90d
 review_owner: Founder
 last_reviewed: 2026-12-24
@@ -43,6 +43,8 @@ Each entry gives the question, the options with their consequences, a recommenda
 
 **The cost of A, stated honestly:** the college must obtain and hold verifiable parental consent for any student under eighteen, and we must be able to show we did not process beyond instruction. That evidence burden lands on the platform — which is the governance-first argument in operational form.
 
+**Applied in draft, awaiting your confirmation:** the privacy notice and the institutional addendum are both written on option A. Reading and approving them *is* approving D-01.
+
 **Blocks:** the DPDP addendum, the privacy notice, every college MoU.
 
 ---
@@ -57,9 +59,11 @@ Each entry gives the question, the options with their consequences, a recommenda
 | **B — Pro-rata by modules** | Proportional to unstarted modules | By session | Fairer on paper; an accounting exercise every time, at volume we do not have |
 | **C — No refunds** | None | None | Cheapest to run, hardest to sell; chargebacks cost more than the refund |
 
-**Recommendation: A**, plus a single reschedule right inside twelve months — it costs nothing and removes most of the anger that produces a refund request.
+**DECIDED — 7 November 2026, by Founder ratification.** The position in force is **15-day cooling-off**, then **pro-rata against undelivered scheduled sessions**, with Quintuple absorbing gateway fees. It is already applied in the refund policy.
 
-**Blocks:** consumer terms, refund policy, college MoU clause 9, organisation contract.
+**Note for the record:** my recommendation was 7 days and a single reschedule. The ratified position is longer and more generous, and it stands — 15 days is defensible at ₹10,000 and it removes the argument that the policy is unfair. The open question is not the length but the **unit**: pro-rata by scheduled session, confirmed in the policy.
+
+**Blocks:** consumer terms §5, college MoU clause 9, organisation contract, and the publication wording in the refund policy §11.
 
 ---
 
@@ -74,6 +78,8 @@ Each entry gives the question, the options with their consequences, a recommenda
 | **C — Uncapped** | None | Uninsurable and indefensible; no firm will endorse it, and no client should accept it |
 
 **Recommendation: A**, with the two carve-outs named, and a hard rule: **never sign an uncapped instrument, at any size, for any buyer.**
+
+**Applied in draft, awaiting your confirmation:** consumer terms §12 caps at fees paid, which is option A.
 
 **Blocks:** college MoU, organisation contract, DPDP addendum, instructor agreement.
 
@@ -92,6 +98,8 @@ Each entry gives the question, the options with their consequences, a recommenda
 **Recommendation: A.**
 
 **The product consequence, which is a real one:** if any feature profiles individual learners — adaptive sequencing, risk scoring, engagement nudges — it must be **disabled or degraded for under-18s**, because profiling is what the Act restricts. That is an engineering requirement flowing from a legal position, and it should reach the Academy build before a college cohort contains minors.
+
+**Applied in draft, awaiting your confirmation:** both instruments in wave 1 assume A, and the privacy notice states the 18+ rule on its face.
 
 **Blocks:** privacy notice, DPDP addendum, college MoU clause 6, the B2C age gate.
 
@@ -115,15 +123,35 @@ Each entry gives the question, the options with their consequences, a recommenda
 
 ---
 
+---
+
+## D-06 — POSH: the two named members
+
+**DECIDED — by Founder, 25 December 2026.** The committee is constituted with **two named people: Srinidhi** (named on the live website's About page) **and Anu** (holder of 5% of the company).
+
+**What this settles.** The company is not relying on being below any threshold, and is not waiting for a headcount event. It has a constituted committee, which is the posture an institutional buyer expects to see and the posture that matters the day a complaint arrives.
+
+**What is still open, and must close in wave 2:**
+
+| # | Open item | Why it matters |
+|---|---|---|
+| 1 | **A third, external member** | An ICC is normally composed with an external member alongside internal ones. Two internal names is a start, not the standard composition |
+| 2 | **Who presides** | One member presides; the policy must name them |
+| 3 | **The written policy** | Names, routes, timelines and confidentiality — the committee needs a document, not a conversation |
+| 4 | **Awareness** | Every person in the company must know who to approach and how |
+
+**Blocks:** the POSH policy document (wave 2), and the institutional questionnaire that will ask whether a committee exists.
+
 ## The record
 
 | # | Decision | Answer | Date | Applied to |
 |---|---|---|---|---|
-| D-01 | Data responsibility | _open_ | | DPDP addendum, privacy notice, MoU clause 6 |
-| D-02 | Refund position | _open_ | | Consumer terms, refund policy, MoU clause 9 |
-| D-03 | Liability cap | _open_ | | All institutional instruments |
-| D-04 | Minors | _open_ | | Privacy notice, addendum, age gate |
-| D-05 | Payment provider | _open_ | | Stage 0 |
+| D-01 | Data responsibility | _open_ — **A applied in both wave-1 instruments** | | DPDP addendum, privacy notice, MoU clause 6 |
+| D-02 | Refund position | **15-day cooling-off · pro-rata by session · gateway fees absorbed** | 2026-11-07 | Refund policy v1.0 |
+| D-03 | Liability cap | _open_ — **A applied in consumer terms §12** | | All institutional instruments |
+| D-04 | Minors | _open_ — **A applied in the privacy notice** | | Privacy notice, addendum, age gate |
+| D-05 | Payment provider | _open_ — Razorpay assumed in the drafts; **confirm before publication** | | Stage 0 |
+| D-06 | POSH committee | **Srinidhi · Anu** (two named; external member and presiding officer still open) | 2026-12-25 | POSH policy, wave 2 |
 
 **How to answer.** One line is enough: *"D-01 A, D-02 A + reschedule, D-03 A, D-04 A, D-05 run the test."* Amend in the sentence if you want a different option; the record takes the amendment.
 
@@ -145,4 +173,5 @@ All five          → four instruments at review-ready in one working week
 
 | Version | Date | Change |
 |---|---|---|
+| v1.1 | 2026-12-25 | D-02 recorded as decided (15-day, ratified 7 Nov 2026). D-06 added: POSH committee with two named members. D-01, D-03 and D-04 marked as applied in the wave-1 drafts, awaiting confirmation by approval. |
 | v1.0 | 2026-12-24 | Formalised out of `00_Pre-Planning/pre-planning-founder-decisions-v0.1` when 08 was planned. Same five positions; consequences tightened, and each now names the instruments it blocks. |

@@ -2,9 +2,9 @@
 title: "Legal and Governance Blueprint v2.0"
 type: function-blueprint
 status: draft
-version: v2.0
-canon_version: v2.0
-last_updated: 2026-12-24
+version: v2.1
+canon_version: v2.1
+last_updated: 2026-12-25
 review_cycle: 180d
 review_owner: Founder
 last_reviewed: 2026-12-24
@@ -26,7 +26,7 @@ vault_path: "Quintuple-KB/02_Functions/08_Legal-and-Governance/00_Overview/legal
 tags: [function-blueprint, legal, governance, contracts, dpdp, ip, compliance]
 ---
 
-# Legal and Governance Blueprint v2.0
+# Legal and Governance Blueprint v2.1
 
 **This function produces two things: the paper the company signs, and the positions it signs from.** Everything else — advice, counsel, filings, litigation — is either bought later or refused today.
 
@@ -50,7 +50,8 @@ The version this replaces was written in August 2026 for a company with students
 
 | Fact | Consequence for this function |
 |---|---|
-| **No counsel engaged.** Not affordability — sequencing. Counsel comes after first payments | Every instrument is written to be *review-ready*, not signed-ready. A firm must be able to redline it in an hour, not draft it in a week |
+| **No counsel engaged.** Not affordability — sequencing. A firm is hired when there is revenue to pay one | Every instrument is written so a firm can redline it in an hour, not draft it in a week |
+| **Founder approval is the top rung, not a provisional state** | What every startup does at this size, and the general practice: the founder is the approving authority. Lawyer review is a quality pass that happens later, recorded so it is never forgotten — **never a blocker on drafting, publication or signature** |
 | **Nil cash; no legal spend** | No filings, no registrations, no agent fees until money is in. Trademarks, copyright registrations and IP filings are deferred, not forgotten |
 | **Academy is the product about to go live** | Data privacy, enrolment terms and the DPDP position are the first real work. Distribution is parked and generates no paper |
 | **One live vertical, several dormant** | Vertical compliance work exists for Academy only. Collections, Pharma and Logistics readiness assessments are deferred with triggers |
@@ -97,32 +98,31 @@ Preserved from v1.0's architecture, redefined for this company. Each maps to one
 
 ## §5 — The instrument ladder
 
-Because there is no counsel, the state of a document is the most important thing about it. Five states, and a document only moves forward.
+**Founder approval is the approval.** At this stage the Founder is the approving authority — the ordinary practice for a company with no counsel and no revenue. A lawyer is a later quality pass, not a permission gate, and **counsel review is never a reason to leave a document unwritten or a notice unpublished.**
 
-| State | Meaning | Who may move it |
+The consequence is a discipline: because approval is fast, the *record* of what was approved and what a firm must later look at has to be strong. That record is [[counsel-sweep-register-v1.0]].
+
+| State | Meaning | Who moves it |
 |---|---|---|
-| **1 — drafted** | Written against a decided position. Not reviewed. | legalpod |
-| **2 — review-ready** | Complete, with a clause map and the open questions listed. Could go to a firm tomorrow | legalpod, then Founder |
-| **3 — counsel-reviewed** | An Indian advocate has reviewed it and the comments are applied | Founder, with counsel |
-| **4 — executable** | Reviewed, positions applied, Founder-approved. May be sent | Founder |
-| **5 — executed** | Countersigned. Entered in the contract register | Founder |
+| **1 — drafted** | Written against a decided position, or against a recommendation awaiting confirmation. Internal only | legalpod |
+| **2 — review-ready** | Complete, with a clause map, the positions applied on the face, and open questions listed | legalpod |
+| **3 — approved** | Founder has read it and approved. **This is the top rung.** It may be published or signed | **Founder** |
+| **4 — in force** | Published or executed. Logged, dated, versioned, with a review cycle and an entry in the sweep register | Founder |
 
-**The watermark rule.** Every instrument in states 1–3 carries this line on its face:
+**Two registers, two jobs.** The **contract register** records what is signed. The **counsel sweep register** records what a firm must review when one is engaged — every state-3 instrument, with its open questions and its risk if the review changes something.
 
-> **DRAFT — NOT FOR EXECUTION. Prepared without counsel for review by an Indian advocate.**
+**The internal watermark.** States 1–2 carry, on every page: *DRAFT — awaiting Founder approval.* **A published document carries no such line, and never mentions counsel.** The company does not advertise its legal staffing on its website; the sweep register is where that fact lives.
 
-**No instrument leaves the building in states 1–3.** The single exception is a legacy signed paper being provided to a counterparty, and that is a Founder act.
+**What the watermark does not excuse.** An unpublished draft is not a decision. When a notice, term or policy is armed to go live and the position behind it is undecided, the position is decided first — one line from the Founder — and the instrument records which position it applies.
 
-**Why the ladder matters more than the drafting.** Without counsel, the risk is not that a document is imperfect — it is that an imperfect document gets signed because it looked finished. The watermark makes looking finished impossible.
-
----
+**The trap this closes.** Two failure modes, opposite in direction: a document parked forever "awaiting counsel", and a document published because nobody noticed it had never been read. State 3 with a sweep entry is the only place that satisfies both.
 
 ## §6 — Authority
 
 | Tier | Meaning | Who |
 |---|---|---|
 | **T1** | Draft, redline, summarise, flag a missing position, maintain registers | legalpod |
-| **T2** | Approve a document against an already-decided position; move a document to review-ready | Founder |
+| **T2** | Approve an instrument against a decided position; move it to state 3 and publish it | Founder |
 | **T3** | Decide a position with no precedent; sign; engage counsel; approve any spend | **Founder only** |
 
 **The gap this closes.** In this company, legal questions arrive as "what should we do?" — and the honest answer is usually "here are the options and what each costs". An agent that answers the first question directly invents a position nobody decided. §6 makes the second answer the only one available at T1.
@@ -158,7 +158,7 @@ five positions (decision record)
 | Wave | Delivers | Unblocks |
 |---|---|---|
 | **0 — Overview** | This blueprint · START-HERE · decision record | The function exists and knows its boundaries |
-| **1 — Revenue paper** | College MoU · organisation contract + pilot · enrolment terms · privacy notice · DPDP addendum | 06 can move past S5. Stage 0 closes. First revenue |
+| **1 — Revenue paper** | College MoU · enrolment terms · refund policy · privacy notice · DPDP addendum · organisation contract | 06 can move past S5. Stage 0 closes. First revenue |
 | **2 — Statutory floor** | Obligations register · POSH position · employment agreement template · statutory filing status | Prevents the fine that ends a company with no cash |
 | **3 — Intellectual property** | **Fresh IP doctrine, Academy first** · IP register · assignment audit | Brand protection the moment there is money to file |
 | **4 — Control** | Contract register · counsel engagement brief · review cycles | Keeps waves 1–3 from decaying |
@@ -195,14 +195,14 @@ five positions (decision record)
 
 | Wave | Document | Owner | State |
 |---|---|---|---|
-| 0 | This blueprint · START-HERE · decision record | Founder | Draft |
-| 1 | College MoU (executable) | legalpod | Brief exists in `04_Sales` |
+| 0 | This blueprint · START-HERE · decision record · counsel sweep register | Founder | Draft |
+| 1 | College MoU | legalpod | **v1.0 — state 2** |
 | 1 | Organisation contract and pilot agreement | legalpod | Not started |
-| 1 | Consumer terms — *draft exists, moves here* | legalpod | v0.2 pre-counsel |
-| 1 | Refund and cancellation policy — *draft exists* | legalpod | v0.2 pre-counsel |
-| 1 | Privacy notice (DPDP) — *draft exists* | legalpod | v0.2 pre-counsel |
-| 1 | Grievance redressal policy — *draft exists* | legalpod | v0.2 pre-counsel |
-| 1 | Institutional DPDP addendum | legalpod | Not started; needs D-01 and D-04 |
+| 1 | Consumer terms | legalpod | **v1.0 — state 2** |
+| 1 | Refund and cancellation policy | legalpod | **v1.0 — state 2** |
+| 1 | Privacy notice (DPDP) | legalpod | **v1.0 — state 2** |
+| 1 | Grievance redressal policy | legalpod | v0.2 — state 1, needs the same pass |
+| 1 | Institutional DPDP addendum | legalpod | **v1.0 — state 2** |
 | 2 | Compliance obligations register | legalpod | Not started |
 | 2 | POSH position and ICC status note | Founder + `05_People` | Status unverified |
 | 2 | Employment agreement template | legalpod | Not started |
@@ -231,5 +231,6 @@ five positions (decision record)
 
 | Version | Date | Change |
 |---|---|---|
+| v2.1 | 2026-12-25 | Founder ruling: Founder approval is the top rung. Ladder reduced to four states and re-anchored on state 3 = approved = publishable or signable; counsel review becomes a quality pass recorded in the counsel sweep register, never a blocker. Watermark confined to unpublished drafts. |
 | v2.0 | 2026-12-24 | Reauthored for the current company: no counsel, no spend, Academy first, one live vertical. Seven sub-domains preserved and redefined; instrument ladder and watermark rule added; dependency engine stated; wave order inverted from v1.0 so revenue paper precedes compliance paper. Supersedes v1.0. |
 | v1.0 | 2026-08-28 | Original: seven sub-domains, five protocols, P0/P1/P2 document gates written for a company with students, employees and a pending Series A. |
