@@ -195,7 +195,7 @@ five positions (decision record)
 
 | Wave | Document | Owner | State |
 |---|---|---|---|
-| 0 | This blueprint · START-HERE · decision record · counsel sweep register | Founder | Approved (wave 0) |
+| 0 | This blueprint · START-HERE · decision record · counsel sweep register · completion ledger | Founder | Approved (wave 0) |
 | 1 | College MoU | legalpod | **v1.1 — state 3, approved** |
 | 1 | Organisation agreement and pilot | legalpod | **v1.1 — state 3, approved** |
 | 1 | Consumer terms | legalpod | **v1.1 — state 3, approved** |
@@ -207,11 +207,16 @@ five positions (decision record)
 | 2 | POSH policy and ICC | Founder | **v1.0 — state 2**; two members named, external member open |
 | 2 | Employment agreement template | legalpod | **v1.0 — state 2** |
 | 2 | Statutory filing status | Founder | **v1.0 — state 2**; six proven, eight unverified |
-| 3 | **IP doctrine (fresh, Academy-first)** | Founder + legalpod | To author next; v1.0 doctrine superseded |
+| 3 | **IP doctrine (fresh, Academy-first)** | Founder + legalpod | **v1.0 — state 2** |
 | 3 | IP register | legalpod | Inventory done — **[[ip-inventory-academy-v1.0]]**; register converts on execution |
-| 3 | Founder assignment deed | Founder | **v1.0 — state 2, execution pending** |
-| 4 | Contract register | legalpod | Not started |
-| 4 | Counsel engagement brief | Founder | Not started; triggered by first revenue |
+| 3 | Founder assignment deed | Founder | **v1.1 — state 2, execution pending (scope widened to all works)** |
+| 2 | Founder agreement | Founder | **v2.0 — state 2** (contribution recast as capital, works, time) |
+| 2 | Shareholders' agreement | Founder | **v1.0 — state 2** |
+| 2 | ESOP scheme | Founder | **v1.0 — state 2**, 8% pool |
+| 2 | Founder vesting | Founder | **v1.0 — state 1**, options only, not adopted |
+| 4 | Contractor IP assignment (one page) | legalpod | **v1.0 — state 2** |
+| 4 | Contract register | legalpod | **v1.0 — living, empty by design** |
+| 4 | Counsel engagement brief | Founder | **v1.0 — ready to send at first revenue** |
 
 ---
 

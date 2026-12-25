@@ -2,7 +2,7 @@
 title: "Deed of Assignment of Intellectual Property — Founder to Company"
 type: legal-instrument
 status: draft
-version: v1.0
+version: v1.2
 last_updated: 2026-12-26
 review_cycle: 365d
 review_owner: legalpod
@@ -32,7 +32,13 @@ tags: [ip, assignment, copyright, deed, instrument]
 >
 > **Why it exists.** You authored the curriculum personally. A director is not an employee, so nothing vests in the company automatically — not by incorporation, not by being the founder, not by the work having been done for the company's benefit. Until this deed is signed, Quintuple's core asset belongs to you, and the company's use of it rests on an assumption nobody has written down.
 >
-> **Two things to confirm before signing:** the consideration amount (§4) and the stamp duty (§12). Both are small. Neither is optional — a copyright assignment that does not state consideration is a defective assignment under the Copyright Act.
+> **Scope confirmed by the Founder, 26 December 2026:** the platform, the logo, the website, the knowledge vault and the doctrine were **also built by him alone**. There is no co-author and no contractor to chase. This deed is therefore drafted as a **catch-all**: Schedule 1 is illustrative, and clause 2.4 sweeps in everything not listed.
+>
+> **Consideration — settled 26 December 2026.** The transfers the Founder has already made to the Company are **capital**: share subscription money, recorded as such. They are not consideration for this assignment, and treating them as such would create an accounting and valuation question that does not need to exist. **One fresh transfer of ₹10,000, narrated "consideration for IP assignment", on the date of execution**, closes it. The amount is nominal; what matters is that a payment exists, is identified by UTR, and matches the Deed.
+>
+> **Still to confirm before signing:** the stamp duty (§12), and whether a fresh transfer is preferred to relying on past consideration (§4.3).
+>
+> **This deed does not replace a founder agreement.** The deed transfers property; [[founder-agreement-v1.0]] governs the relationship. Both are needed, and neither covers the other's ground.
 
 ---
 
@@ -54,7 +60,9 @@ C. The Assignor wishes to assign, and the Assignee wishes to acquire, all right,
 
 ## 1. Definitions
 
-1.1 "**Assigned Works**" means the works described in Schedule 1, and every work described in Schedule 2 as it is added, together with all versions, drafts, edits, updates and derivative material of them.
+1.1 "**Assigned Works**" means **every work of authorship created by the Assignor, alone or with others, at any time before or after the date of this Deed, that relates in any way to the business of the Assignee** — including the curriculum, assessments, frameworks, doctrine, software, prompts, agent configurations, brand names, logos, visual identity, website code and copy, and the entire content and architecture of the Assignee's knowledge vault — together with all versions, drafts, edits, updates and derivative material.
+
+1.1.1 **Schedule 1 is illustrative, not exhaustive.** A work is Assigned Work because it falls within this clause, not because it appears on a list. The Schedule exists so that a reader can see the shape of the estate, and so that a missing entry can never be read as an exclusion.
 
 1.2 "**Intellectual Property Rights**" means copyright (including rights in software as a literary work), rights in databases and compilations, rights in trade marks, trade names and get-up, rights in designs, rights in know-how and trade secrets, moral rights, and all rights of action in respect of past infringement, in India and anywhere in the world, whether registered or not.
 
@@ -68,6 +76,8 @@ C. The Assignor wishes to assign, and the Assignee wishes to acquire, all right,
 
 2.3 The assignment takes effect **from the date each Assigned Work was created**, so that the Assignee is treated as the owner throughout, not from the date of this Deed.
 
+2.4 **Residual assignment.** Any work created by the Assignor that relates to the business, and that is for any reason not described in Schedule 1, is assigned by this clause 2.4 on the same terms. The parties intend that no such work remain with the Assignor, and that any doubt be resolved in favour of the Assignee.
+
 ## 3. Assignment of future works
 
 3.1 The Assignor assigns to the Assignee the Intellectual Property Rights in all Future Works, **as a present assignment of future copyright**, effective on creation of each work.
@@ -78,11 +88,13 @@ C. The Assignor wishes to assign, and the Assignee wishes to acquire, all right,
 
 ## 4. Consideration
 
-4.1 In consideration of **₹[10,000] (Rupees `[ten thousand]` only)** paid by the Assignee to the Assignor on execution, receipt of which the Assignor acknowledges, the Assignor makes the assignments in this Deed.
+4.1 In consideration of **₹10,000 (Rupees Ten Thousand only)** paid by the Assignee to the Assignor by bank transfer on the date of this Deed, reference **UTR `[UTR]`**, receipt of which the Assignor acknowledges, the Assignor makes the assignments in this Deed.
 
 4.2 The parties record that the consideration is stated expressly to satisfy the requirement that a copyright assignment identify the consideration, and that the value of the Assigned Works to the Assignee is substantially greater than the sum stated.
 
-`⚠️ DRAFTING NOTE — the amount must be specified, not left to "natural love and affection". Whether ₹10,000 is the right figure is a Founder decision; it must actually be paid and recorded, by bank transfer, on the day of execution.`
+4.3 **Why a fresh transfer rather than the earlier ones.** Indian contract law recognises past consideration, so the existing transfers could in principle support this Deed. They should not be used: they are recorded as capital contribution, and a payment cannot be both share subscription and purchase price without an allocation nobody has made. A separate ₹10,000 transfer is cheaper than the argument.
+
+`⚠️ DRAFTING NOTE — the amount must be specified, not left to "natural love and affection". ₹10,000 is nominal and adequate; what matters is that it is actually paid, on the day, with a narration that names the Deed. Record the UTR in clause 4.1 before signature.`
 
 ## 5. Moral rights
 
@@ -173,13 +185,13 @@ The Assignor warrants that:
 | 5 | **Programme and brand names** | "Quintuple", "Quintuple Academy", the programme names and the certificate name | 2025–2026 |
 | 6 | **Logo and visual identity** | The word mark, device, palette and brand system, to the extent authored by the Assignor | 2025–2026 |
 | 7 | **Website and marketing copy** | Pages, narrative, programme descriptions | 2025–2026 |
-| 8 | **Platform material** | Any code, prompts, agent configurations or schemas authored by the Assignor | 2025–2026 |
+| 8 | **Platform material** | All code, prompts, agent configurations, schemas and infrastructure authored by the Assignor — the platform, the website, and their deployment | 2025–2026 |
 | 9 | **Know-how** | Faculty certification method, delivery playbook, cohort operating model | 2025–2026 |
-| 10 | **Doctrine** | The I = MC² doctrine and its extensions, to the extent used in the business | 2025–2026 |
+| 10 | **Doctrine and the vault** | The I = MC² doctrine and its extensions; the knowledge vault's architecture, methodology, templates, agent charters and every document in it | 2025–2026 |
 
 ## Schedule 2 — Future works
 
-*Updated within 30 days of each new work. Current entries: none.*
+*Updated within 30 days of each new work. Current entries: none. Because clause 1.1 is a catch-all, this Schedule is a convenience for evidence, not a condition of ownership.*
 
 ## Schedule 3 — Third-party material and contributors
 

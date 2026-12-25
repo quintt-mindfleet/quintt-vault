@@ -2,7 +2,7 @@
 title: "Decision Record — Legal and Commercial Positions"
 type: decision-log
 status: draft
-version: v1.4
+version: v1.6
 last_updated: 2026-12-26
 review_cycle: 90d
 review_owner: Founder
@@ -159,8 +159,12 @@ The comparison below is kept for the record of why. The reasoning that matters i
 | D-03 | Liability cap | **A — fees paid in 12 months; data and IP carve-outs at 2×** | 2026-12-26 | Terms §12, MoU 10, org 9 | All institutional instruments |
 | D-04 | Minors | **A — B2C 18+; institutional consent with the institution; no under-18 profiling** | 2026-12-26 | Notice §4, addendum §7, MoU 7.3 | Privacy notice, addendum, age gate |
 | D-05 | Payment provider | **Razorpay** | 2026-12-26 | Terms, privacy notice, addendum |
+| D-11 | Founder vesting | _open_ — Option A (none) vs **B (recommended)** | | Term sheet |
+| D-10 | ESOP pool | **8% authorised** | 2026-12-26 | ESOP scheme |
+| D-09 | Brand estate and credential | **Quintuple · IaaGS (method) · QUINT (layer) · MindFleet · Academy (proof); credential QUINT-anchored** | 2026-12-26 | IP doctrine, filings, certificate |
 | D-08 | IP ownership | **Curriculum authored personally; assigned to the company by deed, retrospective to creation** | 2026-12-26 | Assignment deed, IP register |
 | D-07 | GST | **Not registered; none charged now; registration before any institutional signature** | 2026-12-26 | Terms §4, MoU §3.4, organisation contract |
+| D-12 | I = MC² | **Not taught in the current AG curriculum** — confirmed against M1–M8; survives as canon, covered by the deed's catch-all, unbranded | 2026-12-26 | IP doctrine |
 | D-06 | POSH committee | **Srinidhi · Anu** (two named; external member and presiding officer still open) | 2026-12-25 | POSH policy, wave 2 |
 
 **How to answer.** One line is enough: *"D-01 A, D-02 A + reschedule, D-03 A, D-04 A, D-05 run the test."* Amend in the sentence if you want a different option; the record takes the amendment.
@@ -183,6 +187,8 @@ All five          → four instruments at review-ready in one working week
 
 | Version | Date | Change |
 |---|---|---|
+| v1.6 | 2026-12-26 | D-09 brand estate and QUINT-anchored credential; D-10 ESOP at 8%; D-11 founder vesting options; D-12 I = MC² confirmed out of the curriculum. |
+| v1.5 | 2026-12-26 | D-08 scope extended: all assets authored by the Founder alone; deed widened to v1.1; founder agreement added. |
 | v1.4 | 2026-12-26 | D-08 added: curriculum authored personally, assignment deed required. |
 | v1.3 | 2026-12-26 | D-01, D-03 and D-04 confirmed by the approval of all seven wave-1 instruments. **Four of seven positions now closed**; D-06 remains partly open (external member). |
 | v1.2 | 2026-12-26 | D-05 decided: Razorpay. D-07 added: GST position and trigger. |

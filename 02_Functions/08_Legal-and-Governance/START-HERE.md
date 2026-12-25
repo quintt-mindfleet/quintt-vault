@@ -57,14 +57,14 @@ It produces the paper the company signs, and the positions it signs from. It doe
 
 ## 4. The folder
 
-*Folders exist because they hold documents. `02_Corporate` opens when wave 2 earns it.*
+*Every folder in the spine now holds a document.*
 
 ```
 08_Legal-and-Governance/
 ├── START-HERE.md
 ├── 00_Overview/            blueprint v2.0 · decision record · pack status
 ├── 01_Registrations/       the company's own papers — truth, not doctrine
-├── 02_Corporate/           cap table · SHA · ESOP · board  (created with wave 2)
+├── 02_Corporate/           founder agreement · cap table · SHA · ESOP · board
 ├── 03_Contracts/           MoU · organisation contract · consumer terms · refund policy
 ├── 04_Data-Privacy/        DPDP position · privacy notice · addendum · grievance
 ├── 05_Employment/          agreements · POSH · contractor classification
@@ -93,6 +93,15 @@ It produces the paper the company signs, and the positions it signs from. It doe
 | The employment agreement | [[employment-agreement-template-v1.0]] |
 | What IP Academy actually holds | [[ip-inventory-academy-v1.0]] |
 | The deed that gives the company its product | [[assignment-deed-founder-v1.0]] |
+| The founder's relationship with the company | [[founder-agreement-v2.0]] |
+| Shareholders' rights and transfers | [[shareholders-agreement-v1.0]] |
+| The option pool | [[esop-scheme-v1.0]] |
+| Whether the founder's shares vest | [[founder-vesting-deed-v1.0]] |
+| What is signed | [[contract-register-v1.0]] |
+| The one-page freelancer form | [[contractor-ip-assignment-v1.0]] |
+| Where the function stands | [[function-completion-ledger-v1.0]] |
+| What to send a law firm | [[counsel-engagement-brief-v1.0]] |
+| What we register and what we keep secret | [[ip-doctrine-v1.0]] |
 | The college MoU brief | `04_Sales/mou-outline-college-v1.0` (sales artefact; the instrument lands here) |
 | What the B2C flow needs | `06_Assets-and-Copy/b2c-enrolment-flow-v1.0` §2 |
 | Whether a trademark exists | Nothing filed. Deferred to first revenue — blueprint §2 |
@@ -112,6 +121,7 @@ Unpublished drafts carry the internal line: **DRAFT — awaiting Founder approva
 | Not true | Why | Unblocked by |
 |---|---|---|
 | **Seven instruments sit at state 3** | **Approved 26 December 2026.** Publishable and signable, pending a firm's later review | Publishing the four public pages; countersigning when a buyer appears |
+| **Nothing is in force** | No instrument is published or signed. The register is empty by design | The Founder's ten open actions, listed in [[function-completion-ledger-v1.0]] §4 |
 | **No counsel — and no blocker** | Deliberate sequencing, not oversight. The Founder approves; a firm reviews later | Counsel sweep register, then the engagement brief on first revenue |
 | **No trademark, no copyright registration** | No cash for filings. The **assignment deed is not a filing** and does not wait for revenue | First revenue for filings; **the deed, now** |
 | **POSH compliance unverified** | Whether an ICC is required depends on current headcount, which is a Founder-held fact | Founder confirmation in wave 2 |

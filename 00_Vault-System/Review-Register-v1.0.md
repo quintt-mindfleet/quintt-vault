@@ -24,12 +24,12 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 72 |
+| Documents with a calendar cycle | 81 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 1 |
-| Scheduled beyond 30 days | 71 |
-| Documents with no cycle set | 2710 |
+| Scheduled beyond 30 days | 80 |
+| Documents with no cycle set | 2711 |
 | Malformed review fields | 0 |
 
 ## 2 — Overdue
@@ -52,6 +52,8 @@ _No event-only documents._
 
 | Document | Title | Owner | Next review | Triggers |
 |---|---|---|---|---|
+| `02_Functions/08_Legal-and-Governance/00_Overview/function-completion-ledger-v1.0.md` | Function Completion Ledger — Legal and Governance | Founder | 2027-01-25 (in 31d) | instrument-approved, instrument-executed, filing-made |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/contract-register-v1.0.md` | Contract Register | legalpod | 2027-01-25 (in 31d) | instrument-executed, renewal-due, instrument-amended |
 | `02_Functions/08_Legal-and-Governance/07_Compliance/compliance-obligations-register-v1.0.md` | Compliance Obligations Register | legalpod | 2027-01-25 (in 31d) | gst-registration, cs-appointment, dpdp-rules, headcount-change |
 | `02_Functions/08_Legal-and-Governance/07_Compliance/statutory-filing-status-v1.0.md` | Statutory Filing Status | Founder | 2027-01-25 (in 31d) | cs-appointment, filing-completed, gst-registration |
 | `00_Vault-System/Function-Branch-Kit/03-lumi-onboarding-business-sales-and-gtm-v1.0.md` | Lumi Onboarding — Business, Sales and GTM | Founder | 2027-03-24 (in 89d) | doc-set-change, price-change, stage-change |
@@ -76,6 +78,7 @@ _No event-only documents._
 | `04_Personas/07_cmopod/cmopod-KB-Routing.md` | cmopod KB Routing v2.0 | cmopod | 2027-03-24 (in 89d) | doc-set-change, platform-change |
 | `04_Personas/07_cmopod/cmopod-Scope-v1.0.md` | cmopod — Scope v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
 | `04_Personas/07_cmopod/cmopod-Prompt-v1.0.md` | cmopod — Prompt v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
+| `02_Functions/08_Legal-and-Governance/00_Overview/counsel-engagement-brief-v1.0.md` | Counsel Engagement Brief | Founder | 2027-03-26 (in 91d) | first-revenue, institutional-signature, instrument-approved |
 | `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-inventory-academy-v1.0.md` | IP Inventory and Audit — Quintuple Academy | legalpod | 2027-03-26 (in 91d) | assignment-executed, trademark-filing, product-launch, contractor-engaged |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 179d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 179d) | vault-architecture-change |
@@ -110,23 +113,29 @@ _No event-only documents._
 | `04_Personas/14_lumipod/lumipod-KB-Routing.md` | lumipod KB Routing v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
 | `04_Personas/14_lumipod/lumipod-Prompt-v1.0.md` | lumipod — Prompt v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
 | `04_Personas/14_lumipod/lumipod-Scope-v1.0.md` | lumipod — Scope v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
-| `02_Functions/08_Legal-and-Governance/03_Contracts/refund-and-cancellation-policy-v1.0.md` | Refund and Cancellation Policy | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, consumer-complaint |
 | `02_Functions/08_Legal-and-Governance/03_Contracts/college-mou-v1.0.md` | Memorandum of Understanding — Institutional Programm | legalpod | 2027-06-23 (in 180d) | pricing-change, dpdp-rules, instrument-change |
 | `02_Functions/08_Legal-and-Governance/03_Contracts/consumer-terms-of-service-v1.0.md` | Consumer Terms of Service | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, pricing-change |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/refund-and-cancellation-policy-v1.0.md` | Refund and Cancellation Policy | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, consumer-complaint |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/institutional-dpdp-addendum-v1.0.md` | Institutional Data Processing Addendum (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, college-mou-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/privacy-notice-v1.0.md` | Privacy Notice (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, instrument-change |
-| `02_Functions/08_Legal-and-Governance/05_Employment/posh-policy-v1.0.md` | Prevention of Sexual Harassment — Policy and Interna | Founder | 2027-06-24 (in 181d) | committee-change, complaint, posh-amendment |
-| `02_Functions/08_Legal-and-Governance/05_Employment/employment-agreement-template-v1.0.md` | Employment Agreement — Template | legalpod | 2027-06-24 (in 181d) | employment-law-change, instrument-change, first-hire |
 | `02_Functions/08_Legal-and-Governance/03_Contracts/organisation-agreement-v1.0.md` | Organisation Agreement — Programme Delivery and Pilo | legalpod | 2027-06-24 (in 181d) | pricing-change, dpdp-rules, instrument-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/grievance-redressal-policy-v1.0.md` | Grievance Redressal Policy | legalpod | 2027-06-24 (in 181d) | dpdp-rules, officer-change, complaint-pattern |
+| `02_Functions/08_Legal-and-Governance/05_Employment/employment-agreement-template-v1.0.md` | Employment Agreement — Template | legalpod | 2027-06-24 (in 181d) | employment-law-change, instrument-change, first-hire |
+| `02_Functions/08_Legal-and-Governance/05_Employment/posh-policy-v1.0.md` | Prevention of Sexual Harassment — Policy and Interna | Founder | 2027-06-24 (in 181d) | committee-change, complaint, posh-amendment |
+| `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-doctrine-v1.0.md` | IP Doctrine | Founder | 2027-06-24 (in 181d) | new-asset, contractor-engaged, fundraise, trademark-filing, product-launch |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 364d) | tender-cycle |
+| `02_Functions/08_Legal-and-Governance/02_Corporate/founder-agreement-v2.0.md` | Founder Agreement | legalpod | 2027-12-26 (in 366d) | new-shareholder, fundraise, sha-executed, director-change |
+| `02_Functions/08_Legal-and-Governance/02_Corporate/shareholders-agreement-v1.0.md` | Shareholders' Agreement | legalpod | 2027-12-26 (in 366d) | new-shareholder, fundraise, share-transfer, esop-grant |
+| `02_Functions/08_Legal-and-Governance/02_Corporate/esop-scheme-v1.0.md` | Employee Stock Option Scheme | legalpod | 2027-12-26 (in 366d) | first-grant, fundraise, headcount-change, scheme-amendment |
+| `02_Functions/08_Legal-and-Governance/02_Corporate/founder-vesting-deed-v1.0.md` | Founder Vesting — Options and Deed | legalpod | 2027-12-26 (in 366d) | term-sheet, fundraise, sha-amendment |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/contractor-ip-assignment-v1.0.md` | Contractor IP Assignment | legalpod | 2027-12-26 (in 366d) | first-contractor, contractor-type-change |
 | `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/assignment-deed-founder-v1.0.md` | Deed of Assignment of Intellectual Property — Founde | legalpod | 2027-12-26 (in 366d) | new-asset, contractor-engaged, fundraise, trademark-filing |
 
 ## 6 — No cycle set (the debt)
 
-2710 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
+2711 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
 
 | Folder | Documents without a cycle |
 |---|---|
@@ -134,7 +143,7 @@ _No event-only documents._
 | `02_Functions/` | 240 |
 | `07_Operations/` | 170 |
 | `00_Vault-System/` | 72 |
-| `06_Research/` | 35 |
+| `06_Research/` | 36 |
 | `04_Personas/` | 29 |
 | `01_Canonical/` | 27 |
 | `10_Client-Engagements/` | 12 |
