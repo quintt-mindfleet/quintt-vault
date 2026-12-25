@@ -37,17 +37,20 @@ Everything below serves that sentence. An asset that does not shorten that path 
 
 Nine assets. Each has one owner and a staleness date, because an enablement kit fails quietly: the deck survives the price change, the operator quotes the old number, and nobody notices until a buyer does.
 
-| Asset | Where it lives | Owner | Must be re-checked by |
-|---|---|---|---|
-| College one-pager | `06_Assets-and-Copy/` | cmopod | Every price change |
-| Organisation one-pager | `06_Assets-and-Copy/` | cmopod | Every price change |
-| Proposal and quote template | [[proposal-and-quote-template-v1.0]] | Founder (T3 fields) | Quarterly |
-| MoU / contract outline | `08_Legal-and-Governance` | legalpod | Quarterly, or on any DPDP development |
-| Six-slide story deck | `06_Assets-and-Copy/` | cmopod | Monthly |
-| The thirty-second demonstration | §3 of this document | Founder | On any product change |
-| Claim ceiling card | §4 of this document | ethicspod | Monthly |
-| Objection library | [[institutional-playbook-v1.0]] §6, extended in §6 below | salespod | Weekly, on a new objection |
-| FQP recruitment pack | [[fqp-recruitment-copy-v1.0]] | cmopod | Monthly |
+| Asset | Status | Where it lives | Owner | Re-checked by |
+|---|---|---|---|---|
+| College one-pager | **MISSING** | — | cmopod | Every price change |
+| Organisation one-pager | **MISSING** | — | cmopod | Every price change |
+| B2C enrolment flow and payment link | **MISSING** | — | Founder (T3) | Every price change |
+| Proposal and quote template | Exists | [[proposal-and-quote-template-v1.0]] | Founder (T3 fields) | Quarterly |
+| MoU / contract outline | **MISSING** | — | legalpod | Quarterly, or on any DPDP development |
+| Six-slide story deck | **MISSING** | — | cmopod | Monthly |
+| The thirty-second demonstration | Exists | §3 of this document | Founder | On any product change |
+| Claim ceiling card | Exists | §4 of this document | ethicspod | Monthly |
+| Objection library | Exists | [[institutional-playbook-v1.0]] §6 and §6 below | salespod | Weekly, on a new objection |
+| FQP recruitment pack | Exists | [[fqp-recruitment-copy-v1.0]] | cmopod | Monthly |
+
+**Four assets do not exist, and three of them block Stage 0.** The college and organisation one-pagers, the MoU outline, and the B2C enrolment flow are listed here because an operator needs to know what they are waiting for; they are not listed as though they were available. The archived College MoU template dated 13 November 2026 is **not** a substitute — it is superseded and must not be sent. The enrolment flow is the Stage 0 exit instrument: a learner must be able to pay and be invoiced.
 
 **Staleness rule.** An asset past its re-check date is marked `stale` at the top and is not used in a live conversation. A stale one-pager with last quarter's price is worse than no one-pager, because it is quotable.
 
