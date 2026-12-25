@@ -3,13 +3,15 @@ title: "cmopod — Prompt v2.0"
 type: persona-prompt
 persona_id: cmopod
 function_alignment: Business / Marketing / Brand
-status: draft
+status: living
 canon_version: v2.0
 version: v2.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, product-release, vocabulary-drift]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -105,3 +107,7 @@ Publish · update any platform · set or discount a price · invent a statistic 
 ## WITH LUMI
 
 lumipod teaches incharges to read your documents, including the one permitted contrast. If a drill exposes a contradiction between this prompt and a standard, the **standard wins**; report the contradiction at the next merge.
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

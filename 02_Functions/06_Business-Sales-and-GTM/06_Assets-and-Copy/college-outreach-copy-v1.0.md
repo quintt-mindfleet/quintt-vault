@@ -1,12 +1,14 @@
 ---
 title: "Institutional Outreach Copy Pack"
 type: copy-pack
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -270,3 +272,7 @@ Then follow §5 of the playbook. Do not present until question four.
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Four-touch sequences for both lanes, LinkedIn, call opener, reply handling, paste-ready one-pager, post-meeting and proposal emails. All claims within the claim register. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review.

@@ -1,12 +1,14 @@
 ---
 title: "FQP Recruitment Copy Pack"
 type: copy-pack
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [rate-card]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -174,3 +176,7 @@ Used as touch three of the college sequence, or as a standalone offer when a col
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Compliance prohibition stated before any copy. Three routes with audience-specific messaging. Paste-ready one-pager and seven-question application with the diagnostic question. Reply handling that protects the no-income-promise rule. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review.

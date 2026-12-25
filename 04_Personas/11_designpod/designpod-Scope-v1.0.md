@@ -3,12 +3,14 @@ title: designpod Scope v1.0
 type: persona-charter
 persona_id: designpod
 function_alignment: Customer & Product Experience
-status: draft
+status: living
 canon_version: v1.0
 last_updated: 2026-05-22
 review_cycle: 180d
 review_owner: designpod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [doc-set-change, price-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -309,3 +311,7 @@ protocols apply. No additional oversight gate required.
 **What this persona must now do that it did not before.** Execute those specifications rather than redesign them. A one-pager that needs a seventh block has become a proposal, and that is a content decision, not a design one.
 
 **Boundary.** Design does not edit copy. Any wording that has to change for layout is proposed back to cmopod.
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

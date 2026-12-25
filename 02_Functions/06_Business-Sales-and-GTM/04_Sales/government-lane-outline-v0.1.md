@@ -1,12 +1,14 @@
 ---
 title: "Government Lane — Outline (Strategic, Not Revenue)"
 type: playbook-outline
-status: draft
+status: living
 version: v0.1
 last_updated: 2026-12-24
 review_cycle: 365d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [tender-cycle]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -98,3 +100,7 @@ Government meetings are not discovery calls; they are briefings to a person with
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-12-24 | Created. States plainly that government is strategic and not a revenue lane, lists the five prohibitions, fixes the conversation shape, and assigns procurement to the Founder alone. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review.

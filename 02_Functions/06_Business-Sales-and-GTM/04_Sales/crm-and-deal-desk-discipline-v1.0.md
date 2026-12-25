@@ -1,12 +1,14 @@
 ---
 title: "CRM and Deal Desk Discipline"
 type: standard
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: salespod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [tool-decision, dpdp-rules]
 owner: Anand Ganesan (Founder & MD)
 function: 06_Business-Sales-and-GTM
@@ -179,3 +181,7 @@ The register holds business contact data about adults acting in a professional c
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Six-object model, tool decision recorded as open with a recommendation and a migration trigger, ten write rules, Friday hygiene cycle, deal-desk approval matrix, two handovers, data-protection scope, agent specification. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

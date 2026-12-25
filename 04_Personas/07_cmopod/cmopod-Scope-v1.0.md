@@ -3,13 +3,15 @@ title: "cmopod — Scope v2.0"
 type: persona-scope
 persona_id: cmopod
 function_alignment: Business / Marketing / Brand
-status: draft
+status: living
 canon_version: v2.0
 version: v2.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, product-release, vocabulary-drift]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -109,3 +111,7 @@ cmopod is `review_owner` for: brand strategy (180d), channel strategy (90d), con
 |---|---|---|
 | v2.0 | 2026-12-24 | Rewritten after the dissolution of `Marketing-Discipline/`. Routing corrected, authority restated, publication explicitly excluded, review ownership assigned, eight binding exclusions added. |
 | v1.0 | 2026-05-22 | Original scope. Routed to folders that no longer exist; retained in history only. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

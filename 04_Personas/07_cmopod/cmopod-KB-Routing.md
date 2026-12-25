@@ -3,13 +3,15 @@ title: cmopod KB Routing v2.0
 type: persona-kb-routing
 persona_id: cmopod
 function_alignment: Business / Marketing / Brand
-status: draft
+status: living
 canon_version: v2.0
 version: v2.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [doc-set-change, platform-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -69,3 +71,7 @@ Draft authority across `01_Brand/`, `02_Marketing/`, and `06_Assets-and-Copy/`. 
 ## With Lumi
 
 lumipod reads this table to build the walkthrough order for an incharge. If a document listed here is missing or overdue, she reports it rather than teaching around it.
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

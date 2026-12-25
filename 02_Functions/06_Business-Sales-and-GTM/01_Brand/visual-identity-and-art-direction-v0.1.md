@@ -1,12 +1,14 @@
 ---
 title: "Visual Identity and Art Direction"
 type: framework
-status: draft
+status: living
 version: v0.1
 last_updated: 2026-11-07
 review_cycle: 365d
 review_owner: designpod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -201,3 +203,7 @@ Rule: if a proof block has no real capture, the block is removed and the spec pa
 | Motion budget | **Settled** (within E1-06) — reveal only, ~6KB |
 
 Nothing in this document is open. Amendments go to a new version.
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review.

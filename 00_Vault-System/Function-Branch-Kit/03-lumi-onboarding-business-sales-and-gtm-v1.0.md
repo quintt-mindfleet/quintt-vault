@@ -1,12 +1,14 @@
 ---
 title: "Lumi Onboarding — Business, Sales and GTM"
 type: onboarding-script
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [doc-set-change, price-change, stage-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -144,3 +146,7 @@ Reportees are trained by the incharge, not by Lumi. The three drills in §4 are 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Minute plan, six-document reading order, five-point read-back test, three drills with plausible wrong answers, first assignment, stated contract, record and refresher triggers, reportee hand-off. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

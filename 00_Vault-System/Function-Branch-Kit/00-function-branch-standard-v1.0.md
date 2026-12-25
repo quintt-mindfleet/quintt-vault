@@ -1,12 +1,14 @@
 ---
 title: "Function Branch Standard"
 type: standard
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [vault-architecture-change, merge-policy-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -44,6 +46,16 @@ This document is the rule set for that arrangement. It exists because a branch w
 
 **The `main` rule has a consequence worth stating.** Every merge makes `main` fresher than every branch, by definition. So the first act of any merge is a rebase, not a push. The failure this prevents is not theoretical: on 24 December 2026 a working tree was found anchored to the branch base while three commits sat on the remote, and the recovery cost half a turn of forensics. Rebase first, then propose.
 
+**Recovery, when the branch seems to have lost commits.** This has now occurred twice on one branch: the working tree is found anchored to the base commit while the commits sit on the remote intact. It looks like lost work and is not. The recovery is three commands and no panic:
+
+```
+git fetch origin
+git log --oneline -1 origin/BRANCH     # confirm the commits are there
+git reset --mixed origin/BRANCH        # re-anchor HEAD, leave the working tree alone
+```
+
+`--mixed` is the operative word. `--hard` would discard exactly the uncommitted work you are trying to save. The rule that prevents the situation is §1's: rebase before proposing a merge, and commit often enough that a surprise costs one turn rather than a week.
+
 ---
 
 ## §2 — What a branch may and may not change
@@ -77,9 +89,11 @@ This document is the rule set for that arrangement. It exists because a branch w
 |---|---|
 | `draft` | Default for anything authored in a branch. Not doctrine |
 | `review` | The incharge has finished and is proposing it |
-| `live` | **Merged to `main` and approved.** The only state that may be quoted to a client or executed from |
+| `living` | **Merged, approved, and maintained.** The state an approved operating document carries in this vault. Approval is also recorded in `ratified_by` and `ratified_date` |
 | `stale` | Past its review date by a full cycle (see §6) |
 | `superseded` | Replaced; kept for lineage with a banner |
+
+**On the word "ratified".** Approval is recorded in the fields `ratified_by` and `ratified_date`; the status stays inside the ADR's controlled vocabulary. Writing `status: ratified` invents a sixth status and flags every approved document in the index — which is exactly what happened on 24 December, to forty documents.
 
 **Status inflation is the failure mode to watch.** An incharge under pressure marks things `live` in the branch to make them feel authoritative. The merge gate is what makes that impossible rather than merely discouraged.
 
@@ -165,3 +179,7 @@ A pricing register ninety days past review means nobody quotes a price from it. 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. One-function-one-branch model, merge authority and cadence, what a branch may change, the Friday self-check, the status rule, the review obligation, failure modes, agent specification. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

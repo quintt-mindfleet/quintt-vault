@@ -1,12 +1,14 @@
 ---
 title: "College MoU Outline"
 type: instrument-outline
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: legalpod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [dpdp-rules, liability-position]
 owner: Anand Ganesan (Founder & MD)
 function: 06_Business-Sales-and-GTM
@@ -30,7 +32,7 @@ tags: [sales, mou, legal, contract, legalpod]
 
 > **THIS IS AN OUTLINE, NOT AN INSTRUMENT.** It says what each clause must accomplish and which decisions belong to the Founder. It is not legal advice, it has no operative language, and it must not be sent to an institution. legalpod produces the executable document from this brief, and the Founder signs it.
 
-> **Gap noted.** `START-HERE` §2 routes legalpod to `08_Legal-and-Governance`, and **that folder does not exist in the vault.** This outline is therefore filed in `04_Sales` as a sales artefact, not as a legal one. The missing legal home is a structural decision for the Founder, not something this document can resolve.
+> **Gap closed, 24 December 2026.** `08_Legal-and-Governance` now exists. This brief stays in `04_Sales` as a sales artefact because sales supplies the commercial schedule; the executable instruments are produced in the legal home, listed in `instruments-register-v0.1`, and every one of them depends on `founder-decisions-legal-v0.1`.
 
 > **Operating Card.** **Owner:** legalpod drafts, Founder signs, salespod supplies the commercial schedule. **Trigger:** a written proposal accepted, or S5 reached with a named blocker. **Inputs:** signed-off proposal, pricing register, cohort schedule. **Output:** a countersigned instrument that finance can invoice against. **Cadence:** quarterly review. **Measure:** days from verbal agreement to countersignature.
 
@@ -107,3 +109,7 @@ Each answer is captured in the instrument and, once settled, becomes a standard 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Ten clauses with sources, commercial schedule rules, five negotiation traps, four Founder decisions, agent specification. Supersedes nothing: the November 2026 College MoU template is archived and must not be reused. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

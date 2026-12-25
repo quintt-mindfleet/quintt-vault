@@ -3,13 +3,15 @@ title: "lumipod — Scope v1.0"
 type: persona-scope
 persona_id: lumipod
 function_alignment: All functions (cross-branch trainer)
-status: draft
+status: living
 canon_version: v1.0
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [doc-set-change, branch-standard-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -104,3 +106,7 @@ Sessions delivered is not a measure. It is an activity, and this vault already h
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created as persona fourteen. Cross-function trainer, read-only, four modes, seven refusals, no T3, measured on time-to-first-correct-deliverable rather than sessions. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

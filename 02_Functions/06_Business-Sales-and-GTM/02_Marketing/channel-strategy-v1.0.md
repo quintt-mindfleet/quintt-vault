@@ -1,7 +1,7 @@
 ---
 title: "Channel Strategy"
 type: strategy
-status: ratified
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 90d
@@ -161,4 +161,4 @@ It is not a media plan for a company with no budget. It is not a list of platfor
 
 ---
 
-**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `living`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

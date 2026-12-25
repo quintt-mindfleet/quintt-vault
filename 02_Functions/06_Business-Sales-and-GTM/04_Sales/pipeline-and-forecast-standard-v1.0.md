@@ -1,12 +1,14 @@
 ---
 title: "Pipeline and Forecast Standard"
 type: standard
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: salespod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [stage-change]
 owner: Anand Ganesan (Founder & MD)
 function: 06_Business-Sales-and-GTM
@@ -205,3 +207,7 @@ It does not set prices. It does not qualify accounts — the playbook's scorecar
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Adopts S0–S8 from the institutional playbook, adds lane variants, stage-gate artefact table, three-class forecast with a twenty-decision rule, stall clock, compulsory loss reasons, Monday read order, agent specification. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

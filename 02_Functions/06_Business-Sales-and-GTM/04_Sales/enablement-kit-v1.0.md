@@ -1,12 +1,14 @@
 ---
 title: "Enablement Kit"
 type: operating-pack
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 function: 06_Business-Sales-and-GTM
@@ -184,3 +186,7 @@ No discount guidance beyond the register, because the register already contains 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Nine-asset register with staleness dates, five-day onboarding with daily deliverables, the thirty-second demonstration with four rules, claim ceiling card, six-slide deck spec, four new objection answers, deliberate exclusions, agent specification. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

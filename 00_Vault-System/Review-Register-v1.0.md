@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 58 |
+| Documents with a calendar cycle | 61 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
-| Due within 30 days | 0 |
-| Scheduled beyond 30 days | 58 |
+| Due within 30 days | 1 |
+| Scheduled beyond 30 days | 60 |
 | Documents with no cycle set | 2901 |
 | Malformed review fields | 0 |
 
@@ -38,7 +38,9 @@ _Nothing overdue._
 
 ## 3 — Due within 30 days
 
-_Nothing due in the next 30 days._
+| Document | Title | Owner | Next review | Triggers |
+|---|---|---|---|---|
+| `08_Legal-and-Governance/instruments-register-v0.1.md` | Instruments Register | legalpod | 2027-01-23 (in 29d) | dpdp-rules, instrument-change |
 
 ## 4 — Event-triggered
 
@@ -57,18 +59,20 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/02_Marketing/geo/geo-and-ai-visibility-v1.0.md` | GEO and AI Visibility | cmopod | 2027-03-24 (in 89d) | search-surface, stale-stat |
 | `02_Functions/06_Business-Sales-and-GTM/03_GTM/pricing-and-packaging-register-v1.0.md` | Pricing and Packaging Register | Founder | 2027-03-24 (in 89d) | price-change, gst-change |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/fqp-programme-v1.0.md` | Quintuple Faculty Programme (FQP) — Programme Defini | Founder | 2027-03-24 (in 89d) | rate-card, cohort-outcome |
-| `02_Functions/06_Business-Sales-and-GTM/04_Sales/proposal-and-quote-template-v1.0.md` | Proposal and Quote Template | Founder | 2027-03-24 (in 89d) | price-change, gst-change |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/mou-outline-college-v1.0.md` | College MoU Outline | legalpod | 2027-03-24 (in 89d) | dpdp-rules, liability-position |
+| `02_Functions/06_Business-Sales-and-GTM/04_Sales/proposal-and-quote-template-v1.0.md` | Proposal and Quote Template | Founder | 2027-03-24 (in 89d) | price-change, gst-change |
 | `02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Company_Insights.md` | LinkedIn Company Page Insights — MindFleet / Quintup | cmopod | 2027-03-24 (in 89d) | stale-stat |
 | `02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Personal_Insights.md` | LinkedIn Personal Page Insights — Anand Ganesan | cmopod | 2027-03-24 (in 89d) | stale-stat |
-| `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/fqp-recruitment-copy-v1.0.md` | FQP Recruitment Copy Pack | cmopod | 2027-03-24 (in 89d) | rate-card |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/b2c-enrolment-flow-v1.0.md` | B2C Enrolment Flow | Founder | 2027-03-24 (in 89d) | payment-provider, legal |
+| `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/fqp-recruitment-copy-v1.0.md` | FQP Recruitment Copy Pack | cmopod | 2027-03-24 (in 89d) | rate-card |
 | `04_Personas/06_salespod/salespod-KB-Routing.md` | salespod KB Routing v2.0 | salespod | 2027-03-24 (in 89d) | doc-set-change, price-change |
 | `04_Personas/06_salespod/salespod-Prompt-v1.0.md` | salespod — Prompt v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change |
 | `04_Personas/06_salespod/salespod-Scope-v1.0.md` | salespod — Scope v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change, product-release |
 | `04_Personas/07_cmopod/cmopod-KB-Routing.md` | cmopod KB Routing v2.0 | cmopod | 2027-03-24 (in 89d) | doc-set-change, platform-change |
 | `04_Personas/07_cmopod/cmopod-Scope-v1.0.md` | cmopod — Scope v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
 | `04_Personas/07_cmopod/cmopod-Prompt-v1.0.md` | cmopod — Prompt v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
+| `08_Legal-and-Governance/START-HERE.md` | START-HERE — Legal and Governance | legalpod | 2027-03-24 (in 89d) | dpdp-rules, instrument-change, doc-set-change |
+| `08_Legal-and-Governance/founder-decisions-legal-v0.1.md` | Founder Decisions — Legal and Commercial Positions | legalpod | 2027-03-24 (in 89d) | dpdp-rules, counsel-opinion, instrument-change |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 179d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 179d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
@@ -84,8 +88,8 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/pipeline-and-forecast-standard-v1.0.md` | Pipeline and Forecast Standard | salespod | 2027-06-22 (in 179d) | stage-change |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/qbr-and-account-review-pack-v1.0.md` | QBR and Account Review Pack | Founder | 2027-06-22 (in 179d) | stage-change |
 | `02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/_README_LinkedIn-Analytics-System.md` | LinkedIn Analytics — Storage System README | cmopod | 2027-06-22 (in 179d) | platform-change |
-| `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/college-outreach-copy-v1.0.md` | Institutional Outreach Copy Pack | cmopod | 2027-06-22 (in 179d) | price-change |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/college-one-pager-v1.0.md` | College One-Pager | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
+| `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/college-outreach-copy-v1.0.md` | Institutional Outreach Copy Pack | cmopod | 2027-06-22 (in 179d) | price-change |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/organisation-one-pager-v1.0.md` | Organisation One-Pager | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/01-governance-first-ai-infrastructure.md` | What does governance first mean in AI infrastructure | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/02-governed-vs-bolted-on.md` | Governance built in, or governance added later — wha | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
@@ -98,9 +102,9 @@ _No event-only documents._
 | `04_Personas/09_legalpod/legalpod-Scope-v1.0.md` | legalpod Scope v1.0 | legalpod | 2027-06-22 (in 179d) | doc-set-change, price-change |
 | `04_Personas/11_designpod/designpod-Scope-v1.0.md` | designpod Scope v1.0 | designpod | 2027-06-22 (in 179d) | doc-set-change, price-change |
 | `04_Personas/12_ethicspod/ethicspod-Scope-v1.0.md` | ethicspod Scope v1.0 | ethicspod | 2027-06-22 (in 179d) | doc-set-change, price-change |
-| `04_Personas/14_lumipod/lumipod-Scope-v1.0.md` | lumipod — Scope v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
-| `04_Personas/14_lumipod/lumipod-Prompt-v1.0.md` | lumipod — Prompt v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
 | `04_Personas/14_lumipod/lumipod-KB-Routing.md` | lumipod KB Routing v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
+| `04_Personas/14_lumipod/lumipod-Prompt-v1.0.md` | lumipod — Prompt v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
+| `04_Personas/14_lumipod/lumipod-Scope-v1.0.md` | lumipod — Scope v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/narrative/MindFleet-Narrative-Doctrine-v0.1.md` | MindFleet — Narrative Doctrine v0.1 | cmopod | 2027-12-24 (in 364d) | product-release |

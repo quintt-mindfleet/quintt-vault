@@ -1,12 +1,14 @@
 ---
 title: "START-HERE Template"
 type: template
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [vault-architecture-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -145,3 +147,7 @@ Own folder in full. Vault-level documents and other functions by proposal only. 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Nine sections, the ALL-CAPS substitution convention, and the failure each section prevents. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

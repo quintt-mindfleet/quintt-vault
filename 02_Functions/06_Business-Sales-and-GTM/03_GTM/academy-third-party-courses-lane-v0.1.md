@@ -1,7 +1,7 @@
 ---
 title: "Academy — Third-Party Courses Lane (Scope)"
 type: lane-scope
-status: ratified
+status: living
 version: v0.1
 last_updated: 2026-12-24
 review_cycle: 180d
@@ -192,4 +192,4 @@ Remaining dependency: Stage 2 must land before A and B go on sale, or the lane i
 
 ---
 
-**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `living`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

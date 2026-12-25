@@ -3,13 +3,15 @@ title: salespod KB Routing v2.0
 type: persona-kb-routing
 persona_id: salespod
 function_alignment: Business / Sales / GTM
-status: draft
+status: living
 canon_version: v2.0
 version: v2.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: salespod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [doc-set-change, price-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -71,3 +73,7 @@ Authoritative write within `04_Sales/` for: activity records, deal fields, stage
 ## With Lumi
 
 lumipod reads this routing to decide what to teach. If a path in this table stops existing, that is a defect reportable at the next weekly merge, not something to work around.
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

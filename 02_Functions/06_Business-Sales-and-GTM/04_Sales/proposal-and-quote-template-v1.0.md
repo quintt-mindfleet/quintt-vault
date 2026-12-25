@@ -1,12 +1,14 @@
 ---
 title: "Proposal and Quote Template"
 type: template
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, gst-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -222,3 +224,7 @@ Issued proposals are logged in the pipeline register with: account, cohort size,
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Ten-section structure, six worked quote examples across both lanes, rendering format, twelve-term MoU schedule, approval matrix. Prices per the register v1.0. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review.

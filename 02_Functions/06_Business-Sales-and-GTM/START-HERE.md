@@ -142,6 +142,7 @@ Folders exist because they hold documents. Nothing here is an empty scaffold.
 | What a new operator reads, and in what order | [[enablement-kit-v1.0]] |
 | How faculty get certified and paid | [[fqp-programme-v1.0]] |
 | What to send a client | [[proposal-and-quote-template-v1.0]] |
+| What legal decisions are blocking revenue | [[founder-decisions-legal-v0.1]] |
 | What an AI engine should quote us saying | `06_Assets-and-Copy/citable-pages/` (six pages, 01–06) |
 | How we become visible to AI answer engines | [[geo-and-ai-visibility-v1.0]] |
 
@@ -181,8 +182,8 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 |---|---|
 | Charter v2.1 (constitution + six-month plan) | **Ratified** — 2026-12-24 |
 | Pricing register | **Live** — v1.0, Founder-ratified 2026-12-24 |
-| Institutional playbook · quote template · outreach copy | **Live** — college and organisation lanes |
-| FQP programme · recruitment copy | **Live** — two tracks, rate card, founding fifty |
+| Institutional playbook · quote template · outreach copy | **Ratified** — college and organisation lanes |
+| FQP programme · recruitment copy | **Ratified** — two tracks, rate card, founding fifty |
 | Brand strategy · channel strategy · content operations · GEO standard · inventory register | **Ratified** — 2026-12-24 |
 | Third-party course lane | **Ratified** — v0.1, A and B open April 2027 |
 | Pipeline · CRM · QBR · enablement | **Authored** — Wave 4, awaiting ratification |

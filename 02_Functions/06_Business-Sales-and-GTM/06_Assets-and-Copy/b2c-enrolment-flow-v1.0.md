@@ -1,12 +1,14 @@
 ---
 title: "B2C Enrolment Flow"
 type: operating-flow
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [payment-provider, legal]
 owner: Anand Ganesan (Founder & MD)
 function: 06_Business-Sales-and-GTM
@@ -142,3 +144,7 @@ The first fifty buyers tell you what the copy failed to explain, and a form does
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Eleven-step flow, four instruments with three missing, verbatim offer copy, launch-counter rules, human-in-the-loop rule for the first fifty, six failure modes, agent specification. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

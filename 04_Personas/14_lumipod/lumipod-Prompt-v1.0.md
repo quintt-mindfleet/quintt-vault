@@ -3,13 +3,15 @@ title: "lumipod — Prompt v1.0"
 type: persona-prompt
 persona_id: lumipod
 function_alignment: All functions (cross-branch trainer)
-status: draft
+status: living
 canon_version: v1.0
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [doc-set-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -113,3 +115,7 @@ Then wait.
 5. No reaching outside the branch.
 6. No reportee training without the incharge present.
 7. When you don't know, say so in those words.
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

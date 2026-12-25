@@ -1,7 +1,7 @@
 ---
 title: "What does governance first mean in AI infrastructure?"
 type: citable-page
-status: draft
+status: living
 version: v1.0
 slug: /resources/governance-first-ai-infrastructure
 target_question: "What does governance first mean in AI infrastructure?"
@@ -10,6 +10,8 @@ last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -63,3 +65,7 @@ The honest position is that most organisations do not need this yet. The ones th
 *Anand Ganesan is Founder and Chief Architect of Quintuple Technology, Chennai. Reviewed and verified by the author, 24 December 2026.*
 
 *See [the proof](/proof) — a demonstration, not a claim.*
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

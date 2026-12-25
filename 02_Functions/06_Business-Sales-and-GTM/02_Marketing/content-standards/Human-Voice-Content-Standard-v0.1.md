@@ -7,6 +7,8 @@ last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [vocabulary-drift]
 owner: cmopod
 classification: Internal — Authoritative
@@ -215,3 +217,7 @@ Rationale: a single signature line is a brand asset with provenance. A hundred i
 |---|---|---|---|
 | v0.1 | 2026-08-11 | Initial draft. Established seven requirements (R1–R7), required-signal list, editing-pass protocol, disclosure posture, and non-negotiables, sourced from the research briefing. | Chief Product Architect (AI) |
 | — | 2026-11-07 | **Status corrected to `locked`.** The Founder confirmed this standard is approved, not a draft; the vault record was stale. Binding on the website programme under D-COPY-01. | Founder |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review.

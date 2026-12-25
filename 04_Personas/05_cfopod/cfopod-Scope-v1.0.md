@@ -10,6 +10,8 @@ last_updated: 2026-06-08
 review_cycle: 180d
 review_owner: cfopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [doc-set-change, price-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -627,3 +629,7 @@ framed as intelligence for Founder decision — not a directive.
 **What this persona must now do that it did not before.** cfopod is the Stage 0 dependency. Stage 0 closes only when a learner can pay and be invoiced end-to-end, which means: a GST invoice template, sequential numbering, and a reconciliation that matches settled payments to register records without a hand-built spreadsheet. The payment-provider choice is a Tier 3 Founder decision and is still open — see [[b2c-enrolment-flow-v1.0]] §2.
 
 **Boundary.** Revenue is attributed by the register, not by the person who closed the deal.
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

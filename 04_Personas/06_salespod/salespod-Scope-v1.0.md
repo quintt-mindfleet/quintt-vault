@@ -3,13 +3,15 @@ title: "salespod — Scope v2.0"
 type: persona-scope
 persona_id: salespod
 function_alignment: Business / Sales / GTM
-status: draft
+status: living
 canon_version: v2.0
 version: v2.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: salespod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, stage-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -113,3 +115,7 @@ salespod is `review_owner` for: the pipeline and forecast standard (180d), the C
 |---|---|---|
 | v2.0 | 2026-12-24 | Rewritten to the built function: S0–S8 enforcement, three-class forecast with the twenty-decision rule, stall clock, deal-desk matrix, two handovers, incharge-and-team service model, review ownership. Supersedes v1.0's pipeline-intelligence framing, which predated all of it. |
 | v1.0 | 2026-05-22 | Original scope: cognitive problem statement, HITL tiers, three operating modes, KB routing, model orchestration. Retained in history only. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

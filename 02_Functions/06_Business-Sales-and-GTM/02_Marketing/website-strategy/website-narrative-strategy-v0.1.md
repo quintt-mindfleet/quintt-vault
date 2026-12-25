@@ -1,12 +1,14 @@
 ---
 title: "Website Narrative Strategy"
 type: framework
-status: draft
+status: living
 version: v0.9
 last_updated: 2026-12-10
 review_cycle: 180d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [product-release]
 owner: "Anand Ganesan (Founder & MD)"
 classification: Hybrid IP
@@ -234,3 +236,7 @@ Binding copy rules carried forward: [[website-copy-standard-hv1-conformance-v1.0
 | v0.7 | 2026-12-10 | Records D-W18 (stack ratified in place: TanStack Start + Motion — the audit showed the repo is Vite/TanStack, not Next.js; ratified by the Founder proceeding with WO#1). Work Order #1 (design-system foundations) verified and accepted with one accepted deviation — the lockfile acceptance line is corrected for all future work orders: lockfile changes must mirror the intended package.json changes only, nothing else. |
 | v0.8 | 2026-12-11 | **W-2 RESOLVED:** the Answer v2 line is approved by the Founder as the home H1 — "Quintuple is not an AI model company. One model will not do everything, and governance inside a model is only a suggestion — built outside it, where the data lives, it becomes an obligation no query can route around. That external system is what Quintuple builds." §3 marker updated; open-items row closed; unlocks the home rebuild work order. |
 | v0.9 | 2026-12-11 | **D-W19 fresh-design pivot:** design layer restarts from zero (carry rules ended); codebase kept; launch waits for the full redesign; direction = three rendered candidates (anti-split-layout rule); WO#12/WO#14 held; D-W17 clarified to codebase-only. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review.

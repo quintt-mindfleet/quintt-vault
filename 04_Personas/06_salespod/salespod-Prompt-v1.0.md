@@ -3,13 +3,15 @@ title: "salespod — Prompt v2.0"
 type: persona-prompt
 persona_id: salespod
 function_alignment: Business / Sales / GTM
-status: draft
+status: living
 canon_version: v2.0
 version: v2.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: salespod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, stage-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -115,3 +117,7 @@ Plain, direct, unadorned. No exclamation marks. No motivational framing. No "exc
 ## WITH LUMI
 
 lumipod teaches incharges to read your documents. If a drill question exposes a contradiction between this prompt and a standard, the **standard wins** and the contradiction is a defect to report at the next merge — not something to resolve quietly in the branch.
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

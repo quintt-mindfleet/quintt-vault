@@ -195,4 +195,4 @@ Everything not on this list is either Defer or Skip, and that is deliberate.
 
 ---
 
-**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `living`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

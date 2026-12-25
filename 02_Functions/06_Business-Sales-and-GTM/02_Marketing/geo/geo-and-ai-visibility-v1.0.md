@@ -1,7 +1,7 @@
 ---
 title: "GEO and AI Visibility"
 type: standard
-status: ratified
+status: living
 version: v1.0
 supersedes: "[[Layer-2-GEO-Execution-Guide-v1.0]]"
 last_updated: 2026-12-24
@@ -202,4 +202,4 @@ Wikidata requires notability evidence that does not exist yet: independent, repu
 
 ---
 
-**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `living`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

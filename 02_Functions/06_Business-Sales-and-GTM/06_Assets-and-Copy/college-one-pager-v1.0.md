@@ -1,12 +1,14 @@
 ---
 title: "College One-Pager"
 type: copy-pack
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 function: 06_Business-Sales-and-GTM
@@ -123,3 +125,7 @@ Thirty minutes, on your campus or on a call. We will ask about your cohort, your
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Six blocks, fee ladder, layout specification, claims gate. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

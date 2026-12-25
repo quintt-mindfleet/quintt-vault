@@ -1,12 +1,14 @@
 ---
 title: "Lumi — Charter"
 type: charter
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [doc-set-change, branch-standard-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -143,3 +145,7 @@ It does govern what she teaches. She never models vocabulary the content standar
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. One rule, four teaching subjects, four modes, four techniques, seven refusals, training scope limited to incharges, escalation, three effectiveness measures, voice boundary. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review. Amendments follow the review cycle and the merge gate.

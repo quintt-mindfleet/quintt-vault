@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Faculty Programme (FQP) — Programme Definition"
 type: programme-definition
-status: ratified
+status: living
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 90d

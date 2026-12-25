@@ -1,12 +1,14 @@
 ---
 title: "Institutional Playbook — College and Organisation Lanes"
 type: playbook
-status: draft
+status: living
 version: v1.1
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: salespod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -214,3 +216,7 @@ One number is watched weekly and reported to the Monday review: **proposals issu
 |---|---|---|
 | v1.1 | 2026-12-24 | Founder correction applied: activity numbers are per person, and the incharge sets each reportee's line and the team total. "Operator" replaced by "incharge" where it meant accountability. |
 | v1.0 | 2026-12-24 | Created. Eight-stage model, qualification scorecards, weekly activity model sized to one operator, first-meeting script, objection library for both lanes, handoff and anti-patterns. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder and MD, on review.

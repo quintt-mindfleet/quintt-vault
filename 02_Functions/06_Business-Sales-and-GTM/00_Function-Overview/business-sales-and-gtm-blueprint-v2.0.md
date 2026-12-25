@@ -1,7 +1,7 @@
 ---
 title: "Business, Sales & GTM — Blueprint v2.0"
 type: function-blueprint
-status: ratified
+status: living
 version: v2.1
 supersedes: "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
 last_updated: 2026-12-24
@@ -295,4 +295,4 @@ Each document carries an Operating Card: **owner pod · trigger · inputs · out
 
 ---
 
-**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `living`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.
