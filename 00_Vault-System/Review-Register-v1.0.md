@@ -81,6 +81,7 @@ _No event-only documents._
 | `00_Vault-System/Function-and-Persona-Map-v1.0.md` | Function and Persona Map | Founder | 2027-03-26 (in 91d) | function-reauthored, persona-updated, new-function, headcount-change |
 | `02_Functions/02_Research-and-Intelligence/START-HERE.md` | START-HERE — Research and Intelligence | researchpod | 2027-03-26 (in 91d) | blueprint-change, vertical-activation, standing-index-stale |
 | `02_Functions/08_Legal-and-Governance/00_Overview/counsel-engagement-brief-v1.0.md` | Counsel Engagement Brief | Founder | 2027-03-26 (in 91d) | first-revenue, institutional-signature, instrument-approved |
+| `02_Functions/08_Legal-and-Governance/05_Employment/posh-statutory-tracker-v1.0.md` | POSH — Statutory Tracker and Committee Record | legalpod | 2027-03-26 (in 91d) | committee-change, complaint, posh-amendment, hire |
 | `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-inventory-academy-v1.0.md` | IP Inventory and Audit — Quintuple Academy | legalpod | 2027-03-26 (in 91d) | assignment-executed, trademark-filing, product-launch, contractor-engaged |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 179d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 179d) | vault-architecture-change |
@@ -124,7 +125,6 @@ _No event-only documents._
 | `02_Functions/08_Legal-and-Governance/03_Contracts/organisation-agreement-v1.0.md` | Organisation Agreement — Programme Delivery and Pilo | legalpod | 2027-06-24 (in 181d) | pricing-change, dpdp-rules, instrument-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/grievance-redressal-policy-v1.0.md` | Grievance Redressal Policy | legalpod | 2027-06-24 (in 181d) | dpdp-rules, officer-change, complaint-pattern |
 | `02_Functions/08_Legal-and-Governance/05_Employment/employment-agreement-template-v1.0.md` | Employment Agreement — Template | legalpod | 2027-06-24 (in 181d) | employment-law-change, instrument-change, first-hire |
-| `02_Functions/08_Legal-and-Governance/05_Employment/posh-statutory-tracker-v1.0.md` | Prevention of Sexual Harassment — Policy and Interna | Founder | 2027-06-24 (in 181d) | committee-change, complaint, posh-amendment |
 | `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-doctrine-v1.0.md` | IP Doctrine | Founder | 2027-06-24 (in 181d) | new-asset, contractor-engaged, fundraise, trademark-filing, product-launch |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 364d) | product-release |
