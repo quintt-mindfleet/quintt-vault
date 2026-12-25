@@ -49,8 +49,8 @@ Find yourself in this table. Open the document in the third column. Do the thing
 | If you are… | Your job this week | Open | First action |
 |---|---|---|---|
 | **Founder & MD** | Ratify pricing, sign instruments, hold Tier 3 | [[business-sales-and-gtm-blueprint-v2.0]] §7 | Review the register of decisions awaiting you |
-| **B.S.G operator** (dedicated, 6–8 h/day) | Convert the waitlist; build institutional pipeline | `04_Sales/` playbooks *(Wave 2)* | Work the conversion queue (§4 below) |
-| **salespod** (agent) | Pipeline truth, forecast, deal desk | [[salespod-Scope-v1.0]] + `04_Sales/` | Read the Operating Card of the playbook in use |
+| **B.S.G operator** (dedicated, 6–8 h/day) | Convert the waitlist; build institutional pipeline | [[enablement-kit-v1.0]] §2, then [[pipeline-and-forecast-standard-v1.0]] | Start the five-day path, Day 1 |
+| **salespod** (agent) | Pipeline truth, forecast, deal desk | [[salespod-Scope-v1.0]] + [[pipeline-and-forecast-standard-v1.0]] | Read §2 (the gate) and §4 (forecast) before touching a record |
 | **cmopod** (agent) | Brand, channels, content, enablement | `01_Brand/` + `02_Marketing/` *(Wave 1, 3)* | Check the message house before writing anything public |
 | **cfopod** (agent) | Revenue recognition, invoicing, unit economics | `05_Finance` (separate function) | Confirm the invoice instrument for lane in question |
 | **chropod** (agent) | Delivery handoff after signature | `03_Verticals/02_Academy` | Accept the handoff, do not re-negotiate |
@@ -114,7 +114,7 @@ Folders exist because they hold documents. Nothing here is an empty scaffold.
 │   ├── content-standards/     the human voice standard
 │   └── geo/                   AI-engine visibility
 ├── 03_GTM/                    pricing register · third-party course lane
-├── 04_Sales/                  playbooks · proposal template · FQP
+├── 04_Sales/                  playbooks · proposal · FQP · pipeline · CRM · QBR · enablement
 ├── 05_Market-Intelligence/    channel data · LinkedIn analytics
 └── 06_Assets-and-Copy/        approved copy packs, paste-ready
     └── citable-pages/       six definitional pages for AI-engine citation
@@ -129,6 +129,10 @@ Folders exist because they hold documents. Nothing here is an empty scaffold.
 | Where we're present, and where we deliberately aren't | [[platform-inventory-register-v1.0]] |
 | How a week of marketing runs | [[content-operations-v1.0]] |
 | How to sell to a college or a company | [[institutional-playbook-v1.0]] |
+| What stage a deal is really at, and what to forecast | [[pipeline-and-forecast-standard-v1.0]] |
+| What we record, and who may change a price | [[crm-and-deal-desk-discipline-v1.0]] |
+| What happens at the end of a quarter, and at day 90 | [[qbr-and-account-review-pack-v1.0]] |
+| What a new operator reads, and in what order | [[enablement-kit-v1.0]] |
 | How faculty get certified and paid | [[fqp-programme-v1.0]] |
 | What to send a client | [[proposal-and-quote-template-v1.0]] |
 | What an AI engine should quote us saying | `06_Assets-and-Copy/citable-pages/` (six pages, 01–06) |
