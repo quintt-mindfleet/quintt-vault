@@ -26,6 +26,7 @@ vault_path: "Quintuple-KB/02_Functions/08_Legal-and-Governance/06_Intellectual-P
 tags: [ip, doctrine, copyright, trademark, trade-secret, academy]
 ---
 
+> **Boundary — 26 December 2026.** 08 owns the **rights**; `09_Customer-and-Product-Experience` owns the **design** that carries them; canon owns what the names **mean**. This doctrine governs ownership and licensing, not appearance.
 # IP Doctrine
 
 **One rule holds this document together: we own what we make, we register almost nothing, and we protect the rest by not publishing it.**

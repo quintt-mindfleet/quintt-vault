@@ -18,7 +18,7 @@ persona_routing:
 related:
   - "[[decision-record-v1.0]]"
   - "[[statutory-filing-status-v1.0]]"
-  - "[[posh-policy-v1.0]]"
+  - "[[posh-statutory-tracker-v1.0]]"
   - "[[counsel-sweep-register-v1.0]]"
 cadence: "reviewed monthly"
 measure: "zero obligations discovered after their due date"
@@ -26,6 +26,7 @@ vault_path: "Quintuple-KB/02_Functions/08_Legal-and-Governance/07_Compliance/com
 tags: [compliance, register, obligations, governance]
 ---
 
+> **Ownership of the three compliance documents — 26 December 2026.** **08 registers** (this file). **05 executes filings** (`05/Statutory-Compliance`). **04 audits the HR side only** (`04/Compliance/hr-statutory-compliance-audit-v1.1`). An entry here is a due date, not evidence of filing.
 # Compliance Obligations Register
 
 **This is the document that tells you which of the other documents is actually urgent.**
@@ -78,7 +79,7 @@ It is not legal advice and it is not a filing service. It records what the compa
 
 | # | Obligation | Trigger | Owner | Status |
 |---|---|---|---|---|
-| C1 | Internal Committee constituted | On employing staff — the company is not waiting for a threshold | Founder | **Met in principle, 26 Dec 2026** — two members named; external member vacant ([[posh-policy-v1.0]]) |
+| C1 | Internal Committee constituted | On employing staff — the company is not waiting for a threshold | Founder | **Met in principle, 26 Dec 2026** — two members named; external member vacant ([[posh-statutory-tracker-v1.0]]) |
 | C2 | POSH policy published and circulated | With the committee | Founder | **Not done** — policy drafted, state 2 |
 | C3 | Annual POSH report to the District Officer | Each calendar year, if applicable | Founder | **Not yet due** |
 | C4 | Written employment contracts | On engaging anyone | Founder | **Unverified** — template pending |

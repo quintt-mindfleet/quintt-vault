@@ -3254,7 +3254,7 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 02_Functions/08_Legal-and-Governance/04_Data-Privacy/institutional-dpdp-addendum-v1.0.md | non-canonical-type |
 | 02_Functions/08_Legal-and-Governance/04_Data-Privacy/privacy-notice-v1.0.md | non-canonical-type |
 | 02_Functions/08_Legal-and-Governance/05_Employment/employment-agreement-template-v1.0.md | non-canonical-type |
-| 02_Functions/08_Legal-and-Governance/05_Employment/posh-policy-v1.0.md | non-canonical-type |
+| 02_Functions/08_Legal-and-Governance/05_Employment/posh-statutory-tracker-v1.0.md | non-canonical-type |
 | 02_Functions/08_Legal-and-Governance/06_Intellectual-Property/IP-Doctrine/I-equals-MC2-Doctrine-Extension.md | non-canonical-type |
 | 02_Functions/08_Legal-and-Governance/06_Intellectual-Property/assignment-deed-founder-v1.0.md | non-canonical-type |
 | 02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-doctrine-v1.0.md | non-canonical-type |

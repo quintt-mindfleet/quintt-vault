@@ -21,6 +21,8 @@ related:
 vault_path: Quintuple-KB/02_Functions/05_Finance-and-Capital-Operations/Statutory-Compliance/Statutory-Compliance-Audit-v1.0.md
 tags: [statutory-audit, compliance, tds, roc, professional-tax, finance, p0, cfopod, founder-only]
 ---
+
+> **Boundary — 26 December 2026.** Three documents touched statutory compliance and only one can be the register. **08 keeps the register** (`07_Compliance/compliance-obligations-register-v1.0`). **05 executes the filings** — GST, TDS, ROC — and this document is the record of what was actually filed. **04's audit is HR-only** and has been renamed to say so.
 # Statutory Compliance Audit v1.0
 > **The canonical audit framework for Quintuple Technology Private Limited's statutory
 > compliance position from incorporation to CA appointment date.** Authored as a P0 child

@@ -23,6 +23,7 @@ vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Performance/grieva
 tags: [hr, sop, grievance, conflict, resolution, redressal]
 ---
 
+> **Renamed 26 December 2026 — employee scope only.** This is how an **employee** raises a grievance. A **customer** grievance runs through the published policy at `08_Legal-and-Governance/04_Data-Privacy/grievance-redressal-policy-v1.0`, which is the one the website links to. Two routes, two audiences, one name each.
 # Grievance Redressal SOP
 ## Non-POSH Employee Grievance and Conflict Resolution Process
 

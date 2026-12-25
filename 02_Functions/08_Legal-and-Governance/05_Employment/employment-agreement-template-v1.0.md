@@ -16,7 +16,7 @@ persona_routing:
   - legalpod
   - masterpod
 related:
-  - "[[posh-policy-v1.0]]"
+  - "[[posh-statutory-tracker-v1.0]]"
   - "[[compliance-obligations-register-v1.0]]"
   - "[[decision-record-v1.0]]"
 instrument_state: 2
@@ -127,7 +127,7 @@ tags: [legal, employment, contract, template, instrument]
 
 9.1 The Employee complies with the Company's policies, including those issued after this agreement. Where a policy conflicts with this agreement, this agreement prevails.
 
-9.2 **The Prevention of Sexual Harassment policy ([[posh-policy-v1.0]]) applies to this employment from day one.** Its committee members are named in that policy, and the Employee confirms in Schedule E that they have read it.
+9.2 **The Prevention of Sexual Harassment policy ([[posh-statutory-tracker-v1.0]]) applies to this employment from day one.** Its committee members are named in that policy, and the Employee confirms in Schedule E that they have read it.
 
 9.3 The Employee does not accept gifts or hospitality that could influence a business decision, and discloses any potential conflict of interest promptly.
 

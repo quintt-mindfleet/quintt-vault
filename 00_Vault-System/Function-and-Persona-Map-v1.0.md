@@ -96,7 +96,7 @@ Six overlaps where two documents claim the same ground. Each one is a decision, 
 
 | # | Conflict | The decision needed | Recommendation |
 |---|---|---|---|
-| 1 | **Two POSH policies** — `04/Policies/quintuple-posh-policy-v1.0` and `08/05_Employment/posh-policy-v1.0` | One authority. HR operates it; Legal tracks the statute | **04 owns the single policy.** 08 reduces to a statutory tracker + the ICC composition register (D-06). Two policies is how a complaint gets handled under the wrong one |
+| 1 | **Two POSH policies** — `04/Policies/quintuple-posh-policy-v1.0` and `08/05_Employment/posh-statutory-tracker-v1.0` | One authority. HR operates it; Legal tracks the statute | **04 owns the single policy.** 08 reduces to a statutory tracker + the ICC composition register (D-06). Two policies is how a complaint gets handled under the wrong one |
 | 2 | **Three statutory compliance documents** — 04's HR audit, 05's audit, 08's obligations register | Which is the register, which is execution, which is retired | **08 registers, 05 executes, 04's is HR-only and renamed** |
 | 3 | **Cap table in two places** — 05's registry and 08's corporate instruments | Numbers vs instruments | **05 holds the numbers, 08 holds the instruments that change them** |
 | 4 | **Brand in three places** — 09's colour system, 08's IP doctrine, canon's hierarchy | Design, ownership, meaning | **09 designs, 08 owns, canon defines** |

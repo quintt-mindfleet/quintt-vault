@@ -89,7 +89,7 @@ It produces the paper the company signs, and the positions it signs from. It doe
 | The grievance policy | [[grievance-redressal-policy-v1.0]] |
 | What the company must do, and when | [[compliance-obligations-register-v1.0]] |
 | What has actually been filed | [[statutory-filing-status-v1.0]] |
-| The POSH committee and its gaps | [[posh-policy-v1.0]] |
+| The POSH committee and its gaps | [[posh-statutory-tracker-v1.0]] |
 | The employment agreement | [[employment-agreement-template-v1.0]] |
 | What IP Academy actually holds | [[ip-inventory-academy-v1.0]] |
 | The deed that gives the company its product | [[assignment-deed-founder-v1.0]] |

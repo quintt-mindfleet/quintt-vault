@@ -46,7 +46,7 @@ tags: [legal, register, counsel, governance]
 | 6 | [[grievance-redressal-policy-v1.0]] | v1.0 | 2026-12-26 | Medium | Do the §5 clocks meet the notified Rules? Does a named officer plus a shared mailbox satisfy the Act, or is a dedicated address expected? |
 | 7 | [[organisation-agreement-v1.0]] | v1.0 | 2026-12-26 | **High** — first B2B revenue | Is the 7-day pilot cancellation cutoff a valid charge or a penalty? Does the pilot-to-engagement structure create procurement issues for public bodies? |
 
-| 8 | [[posh-policy-v1.0]] | v1.0 | not yet at state 3 | **High** — a complaint would test it | Is a two-member committee with an external member sufficient at this headcount? Are the §5 timelines aligned to the framework? |
+| 8 | [[posh-statutory-tracker-v1.0]] | v1.0 | not yet at state 3 | **High** — a complaint would test it | Is a two-member committee with an external member sufficient at this headcount? Are the §5 timelines aligned to the framework? |
 
 | 9 | [[employment-agreement-template-v1.0]] | v1.0 | not yet at state 3 | Medium | Is 8.2's non-solicitation enforceable without separate consideration? Is 7.3's moral-rights waiver effective across all work categories? |
 
