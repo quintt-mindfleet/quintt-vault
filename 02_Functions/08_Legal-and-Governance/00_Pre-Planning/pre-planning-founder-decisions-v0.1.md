@@ -1,14 +1,12 @@
 ---
 title: "Pre-planning — Founder Decisions, Legal and Commercial"
-type: pre-planning-note
-status: living
+type: decision-log
+status: draft
 version: v0.1
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: legalpod
 last_reviewed: 2026-12-24
-ratified_by: Anand Ganesan (Founder & MD)
-ratified_date: 2026-12-24
 review_triggers: [dpdp-rules, counsel-opinion, instrument-change]
 owner: Anand Ganesan (Founder & MD)
 function: 08_Legal-and-Governance

@@ -1,6 +1,6 @@
 ---
 title: "FLAGGED — 08 Legal and Governance is not started"
-type: flag
+type: system-document
 status: draft
 version: v1.0
 last_updated: 2026-12-24

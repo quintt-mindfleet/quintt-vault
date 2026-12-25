@@ -1,6 +1,6 @@
 ---
 title: "Pre-planning — Instruments Map"
-type: pre-planning-note
+type: registry
 status: draft
 version: v0.2
 last_updated: 2026-12-24
