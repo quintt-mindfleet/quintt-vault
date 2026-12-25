@@ -7,6 +7,8 @@ last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [platform-change]
 owner: Anand Ganesan (Founder & MD)
 custodian: cmopod
@@ -190,3 +192,7 @@ Everything not on this list is either Defer or Skip, and that is deliberate.
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Five tiers, four decision states, forty platforms. Establishes the three-part test for Act, names the six-surface act-set at roughly four hours a week, and records the skip-set with reasons. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

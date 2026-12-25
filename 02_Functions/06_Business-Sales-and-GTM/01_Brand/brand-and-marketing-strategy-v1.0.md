@@ -1,12 +1,14 @@
 ---
 title: "Brand and Marketing Strategy v1.0"
 type: strategy
-status: draft
+status: ratified
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [product-release, launch]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -76,6 +78,8 @@ The vault carries two variants. Both are correct in different positions. The rul
 **Why both.** "Governed" describes a property — it says what the system is. "Governance First" describes a priority — it says why we build it that way, and it explains the method rather than merely naming an outcome. The second is stronger as a claim; the first is stronger as a category. Splitting the registers lets each do its job.
 
 **This closes S-65 explicitly.** S-65 retired "Governance-First" from company chrome in 2026 on the reasoning that the public frame should be plain-language. The site has since adopted "governance-first AI infrastructure" and it is now the standing position. S-65 is superseded by this document; it is not to be re-litigated.
+
+**Ratified wording, 24 December 2026 — FR-1 closed.** The two registers above are the settled form. The positioning line is capitalised and brand-owned; the category noun is lowercase and descriptive; they never appear in the same sentence. Any change to this wording requires a new Founder ruling, not an edit.
 
 ### 2.3 Why not "AI governance platform"
 
@@ -298,3 +302,7 @@ Claims are only as strong as the rung they stand on.
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Absorbs the corporate brand strategy and brand architecture in substance. Names the launch-categorisation trap and its four-part counter-move. Fixes the two-register positioning rule and closes S-65. Six audiences with one-audience-per-message discipline. Brand architecture with the Academy/Campus boundary. Message house with a proof ceiling per lane. Channel decisions drawn from GSC and LinkedIn evidence. Content doctrine with the ask rule and an 8-post mix. Proof ladder with the rung-3 rule. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

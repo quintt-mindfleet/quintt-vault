@@ -1,12 +1,14 @@
 ---
 title: "Content Operations"
 type: standard
-status: draft
+status: ratified
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [channel-close]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -145,3 +147,7 @@ Campaigns with a budget, paid creative, landing page tests, event content, and v
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. Weekly cycle with the reply window as the actual work. Content queue with four sources and a proof-rung gate. Eight-post mix. Eight rules per post. Approval matrix including the agent-drafts-human-publishes rule. Asset specs and the post register. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

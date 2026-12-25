@@ -143,6 +143,8 @@ Government is a strategic lane. It is never priced by analogy to college per-sea
 | **FQP — AG + FDE** | **₹2,500** | Combined. The second programme carries no additional fee — deliberate incentive to certify for both |
 | Founding cohort (first 50 qualified faculty) | **Free** | Either or both programmes |
 
+**Never state a combined total.** ₹1,500 plus ₹2,500 is ₹4,000, and nobody should ever hear that number from us. The combined fee is ₹2,500, and the approved sentence is: **"Certify for both tracks for the price of the FDE track."** The second track carries no fee because a faculty member certified in both is worth more to the delivery capacity than the ₹1,500.
+
 **What the fee buys:** access to the AG + FDE programme, assessment, certification, and entry to the Quintuple Academy instructor panel.
 
 **What it does not buy, and must never be described as buying:** income, a guaranteed cohort, a client, or a return on the fee. Earnings arise only from delivering cohorts under a separate instructor engagement and a published rate card, after certification. `legalpod` and `ethicspod` gate every published FQP document before release.

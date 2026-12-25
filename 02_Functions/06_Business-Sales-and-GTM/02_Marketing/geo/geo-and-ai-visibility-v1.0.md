@@ -1,13 +1,15 @@
 ---
 title: "GEO and AI Visibility"
 type: standard
-status: draft
+status: ratified
 version: v1.0
 supersedes: "[[Layer-2-GEO-Execution-Guide-v1.0]]"
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [search-surface, stale-stat]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -197,3 +199,7 @@ Wikidata requires notability evidence that does not exist yet: independent, repu
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created, superseding the June 2026 Layer 2 guide. Fixes the target sentence as the design constraint. Bans retired vocabulary from published content and forbids listing unbuilt products. Entity block with byte-identical NAP. Schema limited to what is live. Six citable pages approved, with the blog recorded as a blocking build dependency. Technical floor, decisions not to re-propose, Wikidata deferred with a press path, and a fixed ten-prompt measurement. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

@@ -1,12 +1,14 @@
 ---
 title: "Academy — Third-Party Courses Lane (Scope)"
 type: lane-scope
-status: draft
+status: ratified
 version: v0.1
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [lane-opening]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -187,3 +189,7 @@ Remaining dependency: Stage 2 must land before A and B go on sale, or the lane i
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-12-24 | Founder rulings applied: 30/70 take rate, Quintuple certificate, A and B live by April 2027, catalogue fixed at AG / FDE / FQP-AG / FQP-FDE.  Fixes the Academy/Campus boundary as an absolute rule. Records the manual-onboarding reality and its two-per-quarter ceiling. Defines three commercial shapes with prices: private cohort, marketplace listing, publishing service. Rejects per-seat subscription for this lane with reasons. Sets guardrails, capacity model and a three-stage roadmap gated on evidence. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

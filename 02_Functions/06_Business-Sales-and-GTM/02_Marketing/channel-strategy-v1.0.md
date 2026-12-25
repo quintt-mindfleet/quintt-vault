@@ -1,12 +1,14 @@
 ---
 title: "Channel Strategy"
 type: strategy
-status: draft
+status: ratified
 version: v1.0
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: cmopod
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [channel-close, platform-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -156,3 +158,7 @@ It is not a media plan for a company with no budget. It is not a list of platfor
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-24 | Created. One-original-channel rule. Operating cards for six surfaces with effort, measure and kill criterion. Six channels explicitly not opened with triggers. Fortnightly review with a close-in-writing rule. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

@@ -179,11 +179,14 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 
 | Item | State |
 |---|---|
-| Charter v2.1 (constitution + six-month plan) | **Authored, awaiting ratification** |
+| Charter v2.1 (constitution + six-month plan) | **Ratified** — 2026-12-24 |
 | Pricing register | **Live** — v1.0, Founder-ratified 2026-12-24 |
 | Institutional playbook · quote template · outreach copy | **Live** — college and organisation lanes |
 | FQP programme · recruitment copy | **Live** — two tracks, rate card, founding fifty |
-| Brand and marketing strategy | **Live** — v1.0, the function's messaging authority |
+| Brand strategy · channel strategy · content operations · GEO standard · inventory register | **Ratified** — 2026-12-24 |
+| Third-party course lane | **Ratified** — v0.1, A and B open April 2027 |
+| Pipeline · CRM · QBR · enablement | **Authored** — Wave 4, awaiting ratification |
+| Six citable pages · two one-pagers · enrolment flow | **Authored** — awaiting ratification |
 | Government lane | **Outline only** by design — strategic, unquotable |
 | B.S.G team | 1 incharge (6–8 h/day, accountable) + 2–3 reportees (execute) |
 | Cash on hand | Nil. First cash event is waitlist conversion at launch. |
@@ -205,5 +208,6 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 
 | Version | Date | Change |
 |---|---|---|
+| v0.3 | 2026-12-24 | Founder ratified seven documents on review (blueprint v2.1, brand strategy, inventory register, channel strategy, content operations, GEO standard, third-party lane). State table updated to separate ratified from authored. FR-1 closed. |
 | v0.2 | 2026-12-24 | Added §7 (Lumi first-run). Corrected the state table: charter is v2.1, and a stale "brand strategy awaiting Wave 1" row was removed because the strategy shipped. |
 | v0.1 | 2026-12-24 | Created. Routes three reader types (human, agent, hybrid), fixes the authority map, states the four jobs, publishes the operating clock, and marks the legacy corpus. |

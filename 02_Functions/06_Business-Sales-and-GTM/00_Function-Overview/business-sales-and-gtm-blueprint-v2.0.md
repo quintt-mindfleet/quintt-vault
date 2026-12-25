@@ -1,13 +1,15 @@
 ---
 title: "Business, Sales & GTM — Blueprint v2.0"
 type: function-blueprint
-status: draft
+status: ratified
 version: v2.1
 supersedes: "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
 last_updated: 2026-12-24
 review_cycle: 180d
 review_owner: Founder
 last_reviewed: 2026-12-24
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-24
 review_triggers: [product-release, launch, stage-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -290,3 +292,7 @@ Each document carries an Operating Card: **owner pod · trigger · inputs · out
 |---|---|---|
 | v2.1 | 2026-12-24 | Founder correction: the function is **led, not solo**. One incharge is accountable and leads 2–3 reportees who work the same vault; capacity is the team's hours, not one person's 160. §2 and §6 amended; references to a single operator replaced across the function. |
 | v2.0 | 2026-12-24 | Replaces v1.0 in full. Company-wide mandate with Academy as first instantiation. Five lanes plus one parked; B2C repositioned as proof engine, not revenue engine. Cash-gated six-month plan. Pod authority tiers with a single 30% discount rule. Pricing rules with market anchors and a proof-linked ladder. Measures tree with explicit anti-measures. |
+
+---
+
+**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, on review. Status `draft` → `ratified`. Amendments follow the review cycle and the merge gate: nothing here is edited outside a branch and a Founder-approved merge.

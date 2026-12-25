@@ -24,12 +24,12 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 54 |
+| Documents with a calendar cycle | 58 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 0 |
-| Scheduled beyond 30 days | 54 |
-| Documents with no cycle set | 2905 |
+| Scheduled beyond 30 days | 58 |
+| Documents with no cycle set | 2901 |
 | Malformed review fields | 0 |
 
 ## 2 — Overdue
@@ -63,8 +63,12 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Personal_Insights.md` | LinkedIn Personal Page Insights — Anand Ganesan | cmopod | 2027-03-24 (in 89d) | stale-stat |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/fqp-recruitment-copy-v1.0.md` | FQP Recruitment Copy Pack | cmopod | 2027-03-24 (in 89d) | rate-card |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/b2c-enrolment-flow-v1.0.md` | B2C Enrolment Flow | Founder | 2027-03-24 (in 89d) | payment-provider, legal |
+| `04_Personas/06_salespod/salespod-KB-Routing.md` | salespod KB Routing v2.0 | salespod | 2027-03-24 (in 89d) | doc-set-change, price-change |
+| `04_Personas/06_salespod/salespod-Prompt-v1.0.md` | salespod — Prompt v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change |
 | `04_Personas/06_salespod/salespod-Scope-v1.0.md` | salespod — Scope v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change, product-release |
+| `04_Personas/07_cmopod/cmopod-KB-Routing.md` | cmopod KB Routing v2.0 | cmopod | 2027-03-24 (in 89d) | doc-set-change, platform-change |
 | `04_Personas/07_cmopod/cmopod-Scope-v1.0.md` | cmopod — Scope v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
+| `04_Personas/07_cmopod/cmopod-Prompt-v1.0.md` | cmopod — Prompt v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 179d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 179d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
@@ -107,7 +111,7 @@ _No event-only documents._
 
 ## 6 — No cycle set (the debt)
 
-2905 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
+2901 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
 
 | Folder | Documents without a cycle |
 |---|---|
@@ -116,7 +120,7 @@ _No event-only documents._
 | `07_Operations/` | 171 |
 | `00_Vault-System/` | 72 |
 | `06_Research/` | 34 |
-| `04_Personas/` | 33 |
+| `04_Personas/` | 29 |
 | `01_Canonical/` | 27 |
 | `10_Client-Engagements/` | 12 |
 | `05_People/` | 7 |
