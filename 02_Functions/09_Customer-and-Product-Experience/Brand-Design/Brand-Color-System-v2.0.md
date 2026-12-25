@@ -20,6 +20,7 @@ vault_path: 02_Functions/09_Customer-and-Product-Experience/Brand-Design/Brand-C
 tags: [brand-design, color-system, canonical, migrated-from-notion, review-pending]
 ---
 
+> **Boundary — 26 December 2026.** Three documents touch the brand and each owns one thing: **09 designs it** (this document, the visual system), **08 owns it** (`06_Intellectual-Property/ip-doctrine-v1.0`, trademark and licence), and **canon defines what the names mean** (`03_Verticals/02_Academy/01_Vision-and-Scope/.../quintuple-brand-hierarchy-and-product-relationships`). No document claims two of the three.
 > [!note]
 > Migrated from Notion (Canonical) to Quintuple-KB vault on 2026-05-21. This is the canonical Quintuple Technology & MindFleet brand color system. Status: **migrated-review-pending** — Anand Ganesan to verify completeness against current website implementation at www.quintt.co.in. This is the source for the Brand Visual Design System referenced in [[Customer-and-Product-Experience-Blueprint-v1.0]] §3B.D1.
 

@@ -18,6 +18,7 @@ vault_path: Quintuple-KB/02_Functions/05_Finance-and-Capital-Operations/Cap-Tabl
 tags: [closed-ip, cap-table, finance, va5, fundraising]
 ---
 
+> **Boundary — 26 December 2026.** **05 holds the numbers; 08 holds the instruments that change them.** The shareholders' agreement, ESOP scheme, founder agreement and vesting deed live in `08/02_Corporate`. Any issue, transfer or grant is recorded here only after the instrument that authorises it exists.
 # Cap Table Registry
 
 > Founder + legal advisor access only. Not loaded as standing context for any persona pod without explicit Founder authorisation.

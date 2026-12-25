@@ -27,6 +27,7 @@ vault_path: "Quintuple-KB/02_Functions/08_Legal-and-Governance/02_Corporate/shar
 tags: [corporate, sha, shareholders, cap-table, instrument]
 ---
 
+> **Boundary — 26 December 2026.** This is the instrument. The **numbers** — holdings, issues, grants — are registered by 05 at `05_Finance-and-Capital-Operations/Cap-Table-Registry-v1.0`. An instrument that is not in this folder cannot justify a change in that register.
 # Shareholders' Agreement
 
 > **DRAFT — awaiting Founder approval and signature.** State 2 of 4.

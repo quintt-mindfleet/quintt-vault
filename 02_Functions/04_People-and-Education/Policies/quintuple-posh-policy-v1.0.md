@@ -23,6 +23,7 @@ vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Policies/quintuple
 tags: [hr, policy, posh, compliance, icc, legal, sexual-harassment, shww-act-2013]
 ---
 
+> **The operative POSH policy — confirmed 26 December 2026.** People owns this document and runs it. `08_Legal-and-Governance` does **not** keep a competing policy: it keeps the statutory tracker and the Internal Committee's composition record at `08/05_Employment/posh-statutory-tracker-v1.0`. Committee as constituted: **Srinidhi** (presiding — written confirmation pending), **Anu** (member), **external member vacant**. Two policies is how a complaint gets handled under the wrong one; there is now one.
 # Quintuple POSH Policy
 ## Prevention of Sexual Harassment at the Workplace
 

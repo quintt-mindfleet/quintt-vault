@@ -19,6 +19,7 @@ related:
 tags: [marketing, voice-tutor, brand, customer-facing]
 ---
 
+> **Moved here 26 December 2026.** Marketing content belongs to 06 (demand generation). `09_Customer-and-Product-Experience` owns the product and customer-facing experience, not the promotion of it. Persona routing corrected: `marketingpod` and `brandpod` never existed — the live personas are **cmopod** (what the company says) and **designpod** (how it looks).
 # Voice Tutor — Marketing Content
 
 > **Customer-facing marketing content.** This document positions the Voice Tutor as individual 1-on-1 tutoring. The operating model (pre-generated audio, scheduled GPU, TTS technology) is protected as internal IP and is NOT referenced in any customer-facing material.

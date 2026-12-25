@@ -24,6 +24,7 @@ vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Compliance/statuto
 tags: [hr, compliance, statutory, audit, legal, tamil-nadu, p0, ca-required]
 ---
 
+> **Renamed 26 December 2026 — HR scope only.** This covers employment-side statutory compliance (POSH, Shops and Establishments, professional tax, PF/ESI thresholds). It is **not** the company's compliance register: that is `08_Legal-and-Governance/07_Compliance/compliance-obligations-register-v1.0`, and filing execution sits with 05.
 # Statutory Compliance Audit
 ## Quintuple Technology Private Limited
 

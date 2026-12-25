@@ -146,7 +146,7 @@ The comparison below is kept for the record of why. The reasoning that matters i
 | 3 | **The written policy** | Names, routes, timelines and confidentiality — the committee needs a document, not a conversation |
 | 4 | **Awareness** | Every person in the company must know who to approach and how |
 
-**Progress — 26 December 2026:** the policy is drafted at [[posh-policy-v1.0]] with both members named. The external member, the presider's written confirmation and the circulation record remain open, and the policy is not complete until they close.
+**Progress — 26 December 2026:** the policy is drafted at [[posh-statutory-tracker-v1.0]] with both members named. The external member, the presider's written confirmation and the circulation record remain open, and the policy is not complete until they close.
 
 **Blocks:** the institutional questionnaire that will ask whether a committee exists, and whether it is properly composed.
 

@@ -1,7 +1,7 @@
 ---
 title: Research & Intelligence Blueprint v1.0
 type: function-blueprint
-status: locked
+status: superseded
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-27
@@ -22,6 +22,8 @@ related:
 vault_path: Quintuple-KB/02_Functions/02_Research-and-Intelligence/Research-and-Intelligence-Blueprint-v1.0.md
 tags: [function-blueprint, research, intelligence, researchpod, v1.0]
 ---
+
+> **SUPERSEDED — 26 December 2026.** Replaced by [[Research-and-Intelligence-Blueprint-v2.0]]. Written for a company with two live acquisition tracks, a live Distributor OS tenant, an incoming researcher and a Series A narrative — none of which are current. The seven-domain architecture and the three output types survive in v2.0; the premises, capacity model and child gates do not. Kept for lineage only.
 
 # Research & Intelligence Blueprint v1.0
 
