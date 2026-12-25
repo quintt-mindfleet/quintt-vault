@@ -4,6 +4,10 @@ type: register
 status: living
 version: v1.0
 last_updated: 2026-12-24
+review_cycle: 90d
+review_owner: Founder
+last_reviewed: 2026-12-24
+review_triggers: [price-change, gst-change]
 owner: Anand Ganesan (Founder & MD)
 custodian: cfopod
 classification: Hybrid IP

@@ -7,6 +7,10 @@ slug: /resources/what-is-institutional-ai
 target_question: "What is institutional AI, and how is it different from enterprise AI?"
 citable_sentence: "Institutional AI is AI adopted by an organisation that answers to a regulator, a statute or a public, where the obligation to evidence good behaviour is part of the deployment rather than a later addition."
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 related:

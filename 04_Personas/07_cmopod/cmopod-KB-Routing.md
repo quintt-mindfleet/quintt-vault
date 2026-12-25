@@ -35,7 +35,7 @@ tags: [persona-kb-routing, cmopod, qdrant, vector-memory]
 | Vault Path | Description | Notes |
 |---|---|---|
 | `01_Canonical/` | Universal context — all personas load in full. Specifically [[Canonical-Facts-v2026-05]] (brand and positioning baseline), [[Autonomous-Enterprise]], [[I-equals-MC2]] | Always indexed; highest priority retrieval |
-| `02_Functions/06_Business-Sales-GTM/` | Own function; authoritative read-write for Marketing-Discipline sub-folders | Primary function corpus |
+| `02_Functions/06_Business-Sales-and-GTM/` | Own function, in full | Primary function corpus |
 | `03_Verticals/01_Distributor-OS/` | Product knowledge for marketing | Required for product marketing |
 | `03_Verticals/02_MindFleet-Academy/` | Product knowledge for Academy marketing | Required for Academy marketing |
 | `04_Personas/07_cmopod/` | Own charter, prompt, routing map | Self-model |
@@ -77,7 +77,8 @@ The following folders are never retrieved by cmopod through Qdrant:
 
 | Vault Path | Write Scope | Notes |
 |---|---|---|
-| `02_Functions/06_Business-Sales-GTM/Marketing-Discipline/` | All marketing sub-folders — Content-Drafts, Content-Calendar, Brand-Intelligence, Proof-Asset-Library, Messaging-Frameworks | Standing write authority across marketing function |
+| `02_Functions/06_Business-Sales-and-GTM/02_Marketing/` | content-standards, geo, website-strategy | Standing write authority over marketing drafts |
+| `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/` | Copy packs and one-pagers | Draft authority; publication never |
 | `04_Personas/07_cmopod/` | Own charter amendments (Tier 2 — Founder (interim) + Founder approval) | Self-amendments only |
 
 > **Qdrant indexing on write:** When cmopod commits a document to a folder within its write access, ctopod's indexing pipeline indexes the new document into `quintuple_kb_vault` within 48 hours of commit. The document's `persona_routing` frontmatter field determines which personas can retrieve it.

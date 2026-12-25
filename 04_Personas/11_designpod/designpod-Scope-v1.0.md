@@ -6,6 +6,10 @@ function_alignment: Customer & Product Experience
 status: draft
 canon_version: v1.0
 last_updated: 2026-05-22
+review_cycle: 180d
+review_owner: designpod
+last_reviewed: 2026-12-24
+review_triggers: [doc-set-change, price-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -164,7 +168,7 @@ Brand architecture decisions (logo redesign, colour system refresh) — Founder 
 
 **Primary:** `01_Canonical/` (specifically Canonical-Facts brand vocabulary; [[MindFleet-Architecture-Rules-v1.0]] Rule 5 for citation requirements); `02_Functions/09_Customer-and-Product-Experience/Brand-Design/`; `02_Functions/09_Customer-and-Product-Experience/Product-Design/`; `02_Functions/09_Customer-and-Product-Experience/AI-Interaction-Design/`; `03_Verticals/*/Product-Architecture/`; `04_Personas/11_designpod/`.
 
-**Secondary:** `01_Canonical/Frameworks/` (brand positioning reference); `02_Functions/06_Business-Sales-GTM/` (cmopod brand execution context); `04_Personas/` (all charters — for AI output format specifications); `02_Functions/03_Engineering-and-Technology/` (ctopod handoff coordination).
+**Secondary:** `01_Canonical/Frameworks/` (brand positioning reference); `02_Functions/06_Business-Sales-and-GTM/` (cmopod brand execution context); `04_Personas/` (all charters — for AI output format specifications); `02_Functions/03_Engineering-and-Technology/` (ctopod handoff coordination).
 
 **Restricted:** Standard restrictions.
 
@@ -297,3 +301,11 @@ protocols apply. No additional oversight gate required.
 *Source citations are not footnotes — they are designed prominently.*
 *HITL actions are not fine print — they are primary UI elements.*
 *Governance-First in the vault. Governance-First in the interface.*
+
+## §A — Amendment, 24 December 2026
+
+**Routing.** Two layout specifications are now live and binding: [[college-one-pager-v1.0]] and [[organisation-one-pager-v1.0]]. Both fix format, type scale, palette use, block order and density, and both ban the logo wall, the awards strip and the QR code.
+
+**What this persona must now do that it did not before.** Execute those specifications rather than redesign them. A one-pager that needs a seventh block has become a proposal, and that is a content decision, not a design one.
+
+**Boundary.** Design does not edit copy. Any wording that has to change for layout is proposed back to cmopod.

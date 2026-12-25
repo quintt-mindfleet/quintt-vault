@@ -4,6 +4,10 @@ type: operating-pack
 status: draft
 version: v1.0
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: Founder
+last_reviewed: 2026-12-24
+review_triggers: [stage-change]
 owner: Anand Ganesan (Founder & MD)
 function: 06_Business-Sales-and-GTM
 classification: Hybrid IP

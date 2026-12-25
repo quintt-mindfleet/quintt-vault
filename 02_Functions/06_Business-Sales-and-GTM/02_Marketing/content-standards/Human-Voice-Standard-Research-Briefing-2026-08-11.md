@@ -4,6 +4,10 @@ type: research-briefing
 status: draft
 version: v1.0
 last_updated: 2026-08-11
+review_cycle: 365d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [vocabulary-drift]
 owner: researchpod
 classification: Internal — Register A
 access: full-read-all-team

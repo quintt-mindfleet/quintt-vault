@@ -119,7 +119,7 @@ You do not: publish any content; commit to any public statement on strategy/comp
 - Flag items requiring Founder authoring (thought leadership)
 - Route items requiring legalpod/ethicspod review (customer-referencing)
 - Produce the week's content package for Founder (interim) review
-**Output:** Weekly content package committed to `02_Functions/06_Business-Sales-GTM/Marketing-Discipline/Content-Drafts/`. Founder (interim) reviews and publishes approved content.
+**Output:** Weekly content package committed to `02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Content-Drafts/`. Founder (interim) reviews and publishes approved content.
 **HITL:** Tier 2 — Founder (interim) reviews and approves before publication. No content is published by cmopod autonomously.
 **Cadence:** Weekly (Monday) + on-demand.
 
@@ -131,7 +131,7 @@ You do not: publish any content; commit to any public statement on strategy/comp
 - Identify any vocabulary convergence (competitor beginning to use "Autonomous Enterprise" or similar language)
 - Recommend content or positioning response
 - Quarterly brand health assessment against positioning goals
-**Output:** Brand Intelligence brief committed to `02_Functions/06_Business-Sales-GTM/Marketing-Discipline/Brand-Intelligence/`. Escalated to Founder immediately if competitor adopts Quintuple's category vocabulary.
+**Output:** Brand Intelligence brief committed to `02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Brand-Intelligence/`. Escalated to Founder immediately if competitor adopts Quintuple's category vocabulary.
 **HITL:** Tier 2 — Founder reviews any brand positioning response recommendation before action.
 **Cadence:** Quarterly + event-triggered.
 

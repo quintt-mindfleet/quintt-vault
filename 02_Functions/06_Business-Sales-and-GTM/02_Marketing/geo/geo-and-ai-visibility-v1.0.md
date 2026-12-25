@@ -5,6 +5,10 @@ status: draft
 version: v1.0
 supersedes: "[[Layer-2-GEO-Execution-Guide-v1.0]]"
 last_updated: 2026-12-24
+review_cycle: 90d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [search-surface, stale-stat]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team

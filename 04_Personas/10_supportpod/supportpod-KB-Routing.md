@@ -51,7 +51,7 @@ tags: [persona-kb-routing, supportpod, qdrant, vector-memory]
 | Vault Path | Retrieval Trigger | Notes |
 |---|---|---|
 | `06_Research/04_Customer-Intelligence/` | researchpod Domain 4 — customer profiles for context in health scoring and renewal preparation | Triggered by health scoring and renewal prep cycles |
-| `02_Functions/06_Business-Sales-GTM/` | Commercial context for renewal intelligence and account management | Triggered by salespod handoff or renewal prep |
+| `02_Functions/06_Business-Sales-and-GTM/` | Commercial context for renewal intelligence and account management | Triggered by salespod handoff or renewal prep |
 | `07_Operations/Vertical-Operations/` | pmopod operational tracking data for issue volume and SLA context | Triggered weekly + monthly |
 | `02_Functions/03_Engineering-and-Technology/` | ctopod engineering context for Thaarai quality escalations | Triggered by Thaarai Quality Mode escalations |
 

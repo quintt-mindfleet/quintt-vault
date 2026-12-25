@@ -35,7 +35,7 @@ tags: [persona-kb-routing, salespod, qdrant, vector-memory]
 | Vault Path | Description | Notes |
 |---|---|---|
 | `01_Canonical/` | Universal context — all personas load in full | Always indexed; highest priority retrieval |
-| `02_Functions/06_Business-Sales-GTM/` | Own function; authoritative read-write | Primary function corpus — sub-domains 1–5 |
+| `02_Functions/06_Business-Sales-and-GTM/` | Own function; authoritative read-write | Primary function corpus — sub-domains 1–5 |
 | `03_Verticals/01_Distributor-OS/Commercial-Reference/` | Distributor OS commercial pack — plans, ROI calculator, demo framework, objection library | Required for Distributor OS sales motion |
 | `03_Verticals/02_MindFleet-Academy/College-Partnerships/` | Academy B2B commercial pack — MoU template, decision-maker mapping, proposal framework | Required for Academy B2B sales motion |
 | `04_Personas/06_salespod/` | Own charter, prompt, routing map | Self-model |
@@ -76,7 +76,7 @@ The following folders are never retrieved by salespod through Qdrant:
 
 | Vault Path | Write Scope | Notes |
 |---|---|---|
-| `02_Functions/06_Business-Sales-GTM/` | All sub-domain documents — pipeline records, demo framework, objection library, proposal templates | Standing write authority across function |
+| `02_Functions/06_Business-Sales-and-GTM/` | All sub-domain documents — pipeline records, demo framework, objection library, proposal templates | Standing write authority across function |
 | `04_Personas/06_salespod/` | Own charter amendments (Tier 2 — Founder (interim) + Founder approval) | Self-amendments only |
 | `06_Research/04_Customer-Intelligence/` | Pipeline-feedback annotations on prospect profiles (e.g., decision-maker confirmed, deal lost reason) | Co-write scope with researchpod; salespod writes feedback, researchpod owns the canonical profile |
 

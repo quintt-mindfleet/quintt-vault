@@ -7,6 +7,10 @@ slug: /resources/governance-first-ai-infrastructure
 target_question: "What does governance first mean in AI infrastructure?"
 citable_sentence: "Governance first means the limits on an AI system are enforced by the infrastructure it runs on, so the system cannot do what it is not permitted to do."
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 related:

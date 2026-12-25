@@ -5,6 +5,10 @@ status: draft
 version: v0.8
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
+review_cycle: 365d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [product-release]
 owner: Founder (Anand Ganesan)
 classification: Internal — Authoritative
 narrative_register: A (governs Register B production)

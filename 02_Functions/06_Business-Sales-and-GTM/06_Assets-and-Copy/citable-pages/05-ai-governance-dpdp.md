@@ -7,6 +7,10 @@ slug: /resources/ai-governance-dpdp
 target_question: "What must an Indian institution do to govern AI under the DPDP Act?"
 citable_sentence: "Under the DPDP Act an Indian institution must be able to show, for any AI system it runs, what personal data is processed, on what lawful basis, with what consent, for how long, and who authorised each access — and those obligations become enforceable on 13 May 2027."
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 related:

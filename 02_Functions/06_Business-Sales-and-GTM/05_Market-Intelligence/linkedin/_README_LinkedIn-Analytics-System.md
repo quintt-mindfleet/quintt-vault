@@ -5,6 +5,10 @@ status: living
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-31
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [platform-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Closed IP
 access: founder-only

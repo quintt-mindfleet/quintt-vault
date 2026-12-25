@@ -5,6 +5,10 @@ status: draft
 version: v2.1
 supersedes: "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: Founder
+last_reviewed: 2026-12-24
+review_triggers: [product-release, launch, stage-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team

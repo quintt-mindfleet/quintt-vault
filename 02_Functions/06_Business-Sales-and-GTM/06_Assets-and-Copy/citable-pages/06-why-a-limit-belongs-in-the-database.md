@@ -7,6 +7,10 @@ slug: /resources/where-limits-are-enforced
 target_question: "Where should an AI system's limits be enforced?"
 citable_sentence: "An AI system's limits should be enforced at the data layer, because the database is the only component an application cannot route around."
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 related:

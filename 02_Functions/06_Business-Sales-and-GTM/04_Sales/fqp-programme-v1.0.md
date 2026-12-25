@@ -4,6 +4,10 @@ type: programme-definition
 status: ratified
 version: v1.0
 last_updated: 2026-12-24
+review_cycle: 90d
+review_owner: Founder
+last_reviewed: 2026-12-24
+review_triggers: [rate-card, cohort-outcome]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team

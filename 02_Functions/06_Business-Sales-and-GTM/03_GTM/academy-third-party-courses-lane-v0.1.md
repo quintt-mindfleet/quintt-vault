@@ -4,6 +4,10 @@ type: lane-scope
 status: draft
 version: v0.1
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: Founder
+last_reviewed: 2026-12-24
+review_triggers: [lane-opening]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team

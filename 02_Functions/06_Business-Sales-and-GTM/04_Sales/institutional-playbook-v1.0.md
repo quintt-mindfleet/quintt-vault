@@ -4,6 +4,10 @@ type: playbook
 status: draft
 version: v1.1
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: salespod
+last_reviewed: 2026-12-24
+review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team

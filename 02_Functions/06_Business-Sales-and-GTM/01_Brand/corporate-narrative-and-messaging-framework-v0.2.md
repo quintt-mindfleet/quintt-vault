@@ -4,6 +4,10 @@ type: framework
 status: locked
 version: v0.2
 last_updated: 2026-11-07
+review_cycle: 365d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team

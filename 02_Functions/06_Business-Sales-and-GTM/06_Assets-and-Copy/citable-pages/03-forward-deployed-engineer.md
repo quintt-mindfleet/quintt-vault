@@ -7,6 +7,10 @@ slug: /resources/what-is-a-forward-deployed-engineer
 target_question: "What is a Forward Deployed Engineer, and what do they actually do?"
 citable_sentence: "A Forward Deployed Engineer is a software engineer who works inside the customer's own environment, building and operating the system against that customer's real data, constraints and approvals."
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 related:

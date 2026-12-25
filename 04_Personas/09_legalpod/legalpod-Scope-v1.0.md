@@ -6,6 +6,10 @@ function_alignment: Legal & Governance
 status: draft
 canon_version: v1.0
 last_updated: 2026-05-22
+review_cycle: 180d
+review_owner: legalpod
+last_reviewed: 2026-12-24
+review_triggers: [doc-set-change, price-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -637,3 +641,13 @@ Any output that approaches legal advice triggers mandatory human counsel escalat
 *It is chartered first because every subsequent persona charter requires its DPDPA review.*
 *"Governance-First AI Operating System" is a brand claim.*
 *legalpod, combined with ethicspod, makes it an architectural fact.*
+
+## §A — Amendment, 24 December 2026
+
+**Routing.** [[mou-outline-college-v1.0]] now carries ten clauses with their sources and four decisions reserved to the Founder. It is an outline, not an instrument.
+
+**What this persona must now do that it did not before.** Three instruments are missing and all three are legalpod's: the executable college MoU, the enrolment terms, and the privacy notice. The versions archived on 13 November 2026 are superseded and must not be reused or lightly edited.
+
+**Structural gap.** `START-HERE` routes legalpod to `08_Legal-and-Governance`, and that folder does not exist in the vault. Until it does, legal artefacts live in `04_Sales` and are marked as outlines.
+
+**Boundary.** The data-responsibility position (controller/processor, minors, liability cap, refund position) is a Founder decision. legalpod drafts against it; it does not choose it.

@@ -4,6 +4,10 @@ type: framework
 status: locked
 version: v0.2
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [vocabulary-drift]
 owner: cmopod
 classification: Internal — Authoritative
 access: full-read-all-team

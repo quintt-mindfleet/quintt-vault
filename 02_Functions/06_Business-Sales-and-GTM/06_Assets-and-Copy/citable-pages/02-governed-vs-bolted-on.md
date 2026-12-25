@@ -7,6 +7,10 @@ slug: /resources/governed-versus-bolted-on
 target_question: "What is the difference between governance built into an AI system and governance added later?"
 citable_sentence: "Governance added later measures what a system did; governance built in decides what the system can do."
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 related:

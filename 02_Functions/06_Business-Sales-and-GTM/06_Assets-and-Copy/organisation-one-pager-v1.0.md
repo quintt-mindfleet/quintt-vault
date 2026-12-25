@@ -4,6 +4,10 @@ type: copy-pack
 status: draft
 version: v1.0
 last_updated: 2026-12-24
+review_cycle: 180d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [price-change, product-release]
 owner: Anand Ganesan (Founder & MD)
 function: 06_Business-Sales-and-GTM
 classification: Hybrid IP

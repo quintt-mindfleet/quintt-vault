@@ -4,6 +4,10 @@ type: function-kb
 status: draft
 version: v0.1
 last_updated: 2026-12-24
+review_cycle: 90d
+review_owner: Founder
+last_reviewed: 2026-12-24
+review_triggers: [doc-set-change]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -175,15 +179,25 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 
 | Item | State |
 |---|---|
-| Charter v2.0 (constitution + six-month plan) | **Authored, awaiting ratification** |
+| Charter v2.1 (constitution + six-month plan) | **Authored, awaiting ratification** |
 | Pricing register | **Live** — v1.0, Founder-ratified 2026-12-24 |
 | Institutional playbook · quote template · outreach copy | **Live** — college and organisation lanes |
 | FQP programme · recruitment copy | **Live** — two tracks, rate card, founding fifty |
 | Brand and marketing strategy | **Live** — v1.0, the function's messaging authority |
 | Government lane | **Outline only** by design — strategic, unquotable |
-| Brand & marketing strategy v1.0 | Awaiting — Wave 1 |
 | B.S.G team | 1 incharge (6–8 h/day, accountable) + 2–3 reportees (execute) |
 | Cash on hand | Nil. First cash event is waitlist conversion at launch. |
+
+---
+
+## 7. Lumi — the first run
+
+**Lumi is this branch's trainer, not its author.** She teaches how to read the function; she writes nothing, ever.
+
+- **First run:** 45 minutes, once, with the function's incharge — [[03-lumi-onboarding-business-sales-and-gtm-v1.0]].
+- **Record it here when done:** `Lumi first-run completed YYYY-MM-DD by NAME.` One line. Lumi does not write it; the incharge does.
+- **Refresher:** on any merge that adds or replaces one of the six documents in the onboarding script, and at 90 days regardless.
+- **Reportees** are trained by the incharge, using the same three drills out loud. They do not get their own branch, at present.
 
 ---
 
@@ -191,4 +205,5 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 
 | Version | Date | Change |
 |---|---|---|
+| v0.2 | 2026-12-24 | Added §7 (Lumi first-run). Corrected the state table: charter is v2.1, and a stale "brand strategy awaiting Wave 1" row was removed because the strategy shipped. |
 | v0.1 | 2026-12-24 | Created. Routes three reader types (human, agent, hybrid), fixes the authority map, states the four jobs, publishes the operating clock, and marks the legacy corpus. |

@@ -4,6 +4,10 @@ type: framework
 status: draft
 version: v0.1
 last_updated: 2026-08-11
+review_cycle: 365d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [product-release]
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 persona_routing: [masterpod, cmopod, salespod, designpod]

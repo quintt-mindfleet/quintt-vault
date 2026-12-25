@@ -4,6 +4,10 @@ type: register
 status: living
 version: v1.0
 last_updated: 2026-12-24
+review_cycle: 90d
+review_owner: cmopod
+last_reviewed: 2026-12-24
+review_triggers: [platform-change]
 owner: Anand Ganesan (Founder & MD)
 custodian: cmopod
 classification: Hybrid IP
