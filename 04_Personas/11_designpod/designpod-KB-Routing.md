@@ -50,7 +50,7 @@ tags: [persona-kb-routing, designpod, qdrant, vector-memory]
 | Vault Path | Retrieval Trigger | Notes |
 |---|---|---|
 | `01_Canonical/Frameworks/` | Brand positioning reference for design alignment with strategic narrative | Triggered by brand system or category-aligned design work |
-| `02_Functions/06_Business-Sales-GTM/` | cmopod brand execution context | Triggered by cmopod compliance review |
+| `02_Functions/06_Business-Sales-and-GTM/` | cmopod brand execution context | Triggered by cmopod compliance review |
 | `04_Personas/` | All charters — required for AI Output Format Spec authoring per persona | Triggered by AI Interaction Design Mode (per charter lock) |
 | `02_Functions/03_Engineering-and-Technology/` | ctopod handoff coordination | Triggered by Figma-to-implementation handoff |
 

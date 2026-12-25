@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Step-3.1.A-VMA-agent_scope-Amendment-Propose]]"
-  - "[[Step-3.0-Platform-Recon-2026-06-01]]"
+  - "Step-3.0-Platform-Recon-2026-06-01"
   - "[[Cowork-Operating-Protocol-v1.0]]"
 vault_path: Quintuple-KB/07_Operations/Cowork-Packets/Step-3.1.A-WRITE-VMA-v1.2.md
 tags: [cowork-packet, vma, agent-scope, vault-amendment, academy-platform]

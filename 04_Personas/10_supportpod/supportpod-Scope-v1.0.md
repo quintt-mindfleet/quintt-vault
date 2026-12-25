@@ -165,7 +165,7 @@ Churn response decisions (commercial response to at-risk account) — salespod a
 
 **Primary:** `01_Canonical/`; `02_Functions/09_Customer-and-Product-Experience/Customer-Success/`; `02_Functions/09_Customer-and-Product-Experience/Academy-Experience/`; `02_Functions/09_Customer-and-Product-Experience/Voice-of-Customer/`; `03_Verticals/01_Distributor-OS/Operational-Playbooks/`; `03_Verticals/02_MindFleet-Academy/`; `04_Personas/10_supportpod/`.
 
-**Secondary:** `06_Research/04_Customer-Intelligence/` (researchpod Domain 4); `02_Functions/06_Business-Sales-GTM/` (commercial context); `07_Operations/Vertical-Operations/`; `02_Functions/03_Engineering-and-Technology/` (Thaarai quality escalations).
+**Secondary:** `06_Research/04_Customer-Intelligence/` (researchpod Domain 4); `02_Functions/06_Business-Sales-and-GTM/` (commercial context); `07_Operations/Vertical-Operations/`; `02_Functions/03_Engineering-and-Technology/` (Thaarai quality escalations).
 
 **Restricted:** Standard restrictions. `05_People/*/Compensation/`. Closed IP documents.
 

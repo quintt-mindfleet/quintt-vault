@@ -4,8 +4,8 @@ type: vault-index
 status: generated
 index_format_version: v1.0
 generator_version: v1.2
-generated: 2026-12-21 16:31
-file_count: 2898
+generated: 2026-12-25 09:15
+file_count: 2949
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
 tags: [vault-system, vault-index, generated, live-tracker]
@@ -15,15 +15,15 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-12-21 16:31  ·  **Files:** 2898  ·  **Generator:** v1.2
+**Generated:** 2026-12-25 09:15  ·  **Files:** 2949  ·  **Generator:** v1.2
 
-**By status:** `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 1 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)` 1 · `SCOPED (recon vault-side complete; P0 probe out for founder run)` 1 · `active` 34 · `amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending` 1 · `approved` 5 · `approved-for-dispatch` 1 · `approved-limited-platform-implementation-and-proof` 1 · `approved-no-code-infra-design-only` 1 · `approved-platform-read-only-provenance-evidence` 1 · `approved-protocol-design-no-execution` 1 · `approved-read-only-baseline` 1 · `approved-ready-for-founder-read-only-execution` 1 · `archived` 14 · `authored-awaiting-pack-completion` 1 · `authorised-awaiting-api-lane-source-only-review` 1 · `authorised-awaiting-infra-lane-source-only-design` 1 · `authorised-source-artifact-preparation` 1 · `aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open` 1 · `blocked` 4 · `blocked-convergence-preflight-stop` 1 · `blocked-draft` 1 · `blocked_no_authenticated_database_session` 1 · `captured-api-route-reconciliation-authorised` 1 · `closed` 2 · `complete` 1 · `completed-awaiting-platform-source-reconciliation` 1 · `completed-failed-safe-test-coverage-insufficient-test-patch-authorised` 1 · `completed-merged-source-only-fresh-local-authority-required` 3 · `completed-no-code-authorised` 2 · `completed-pass-infra-verifier-static-review-pending` 1 · `completed-pass-minimal-source-implementation-authorised` 1 · `completed-pass-normal-merge-authorised` 1 · `completed-pass-pr-review-pending` 1 · `completed-read-only` 2 · `completed-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `consumed-failed-safe-infra-pr-presentation-pending` 1 · `decided-by-arena-1` 1 · `decision-recorded` 1 · `definitive-live-hardening-mismatch` 1 · `dispatched` 2 · `draft` 838 · `evidence-recorded` 1 · `executed` 1 · `execution-attempted-failed-safe-no-evidence` 1 · `failed-safe-forward-artifact-verification-platform-static-attestation-required` 1 · `failed-safe-no-migration-applied-symbolic-diagnostic-required` 1 · `failed-safe-offline-integrity-no-executor-preflight-invoked` 1 · `failed-safe-test-coverage-insufficient-source-test-change-required` 1 · `final` 5 · `generated` 6 · `implementation-merged-source-only-fresh-local-authority-required` 1 · `implemented_main` 1 · `infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised` 1 · `infra-merged-local-preflight-command-extraction-pending` 1 · `insufficient-browser-evidence-no-code-authorised` 1 · `living` 473 · `local-validation-passed-pr-presentation-pending` 1 · `local-validation-passed-pr-presented-review-pending` 1 · `locked` 1231 · `mapped-source-change-required` 1 · `merge-authorised-local-preflight-pending` 1 · `merged-awaiting-aurora-release-mechanism` 1 · `merged-awaiting-infra-manifest-binding` 1 · `merged-infra-test-patch-local-pass-pr-presentation-pending` 2 · `merged-local-preflight-command-extraction-pending` 1 · `merged-source-only-fresh-local-authority-required` 3 · `merged-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `no-safe-baseline-identified-founder-governance-decision-required` 1 · `p4-content-ratified-p5-policy-gaps-deferred` 1 · `packet-approved-source-only` 1 · `part-applied` 1 · `pass` 5 · `passed-infra-verifier-static-review-required` 1 · `passed-normal-merge-authorised` 1 · `passed-pr-review-pending` 1 · `path-b-negative-no-qualifying-artifact` 1 · `pending-application` 1 · `protocol-drafted-execution-not-authorised` 1 · `provenance-decision-required-no-implementation-authorised` 1 · `ready-for-founder-contract-approval` 1 · `ready-for-founder-read-only-execution` 1 · `ready-for-read-only-preflight` 1 · `ready-to-relay` 9 · `reported` 2 · `resolved` 1 · `s3g-pinned-mapping-capture-authorized` 1 · `source-change-api-profile-repair-static-proof-pass-review-pending` 1 · `source-implemented-proof-blocked-not-release-ready` 1 · `source-input-ready-platform-implementation-pending` 1 · `source-merged-operations-gate-blocked` 1 · `source-only-amendment-implemented` 1 · `source-only-implemented-human-review-complete-stacked-pr-open` 1 · `source-only-implemented-main-merged-later-acceptance-pending` 1 · `source-only-preflight-authorized` 1 · `source-repair-static-proof-pass-pr-review-pending` 1 · `source_contract_pass_production_evidence_blocked` 1 · `stopped-no-mutation` 1 · `stopped-pending-read-only-state-reconciliation` 1 · `stopped-required-function-absent` 1 · `superseded` 3 · `superseded-by-approved-source-only-amendment-result` 1 · `superseded-for-current-delivery` 3 · `w1-source-only-implemented-human-review-complete-stacked-pr-open` 1 · `—` 163
+**By status:** `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 1 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)` 1 · `SCOPED (recon vault-side complete; P0 probe out for founder run)` 1 · `active` 35 · `amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending` 1 · `approved` 5 · `approved-for-dispatch` 1 · `approved-limited-platform-implementation-and-proof` 1 · `approved-no-code-infra-design-only` 1 · `approved-platform-read-only-provenance-evidence` 1 · `approved-protocol-design-no-execution` 1 · `approved-read-only-baseline` 1 · `approved-ready-for-founder-read-only-execution` 1 · `authored-awaiting-pack-completion` 1 · `authorised-awaiting-api-lane-source-only-review` 1 · `authorised-awaiting-infra-lane-source-only-design` 1 · `authorised-source-artifact-preparation` 1 · `aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open` 1 · `blocked` 4 · `blocked-convergence-preflight-stop` 1 · `blocked-draft` 1 · `blocked_no_authenticated_database_session` 1 · `captured-api-route-reconciliation-authorised` 1 · `closed` 2 · `complete` 1 · `completed-awaiting-platform-source-reconciliation` 1 · `completed-failed-safe-test-coverage-insufficient-test-patch-authorised` 1 · `completed-merged-source-only-fresh-local-authority-required` 3 · `completed-no-code-authorised` 2 · `completed-pass-infra-verifier-static-review-pending` 1 · `completed-pass-minimal-source-implementation-authorised` 1 · `completed-pass-normal-merge-authorised` 1 · `completed-pass-pr-review-pending` 1 · `completed-read-only` 2 · `completed-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `consumed-failed-safe-infra-pr-presentation-pending` 1 · `decided-by-arena-1` 1 · `decision-recorded` 1 · `definitive-live-hardening-mismatch` 1 · `dispatched` 2 · `draft` 824 · `evidence` 1 · `evidence-recorded` 1 · `executed` 1 · `execution-attempted-failed-safe-no-evidence` 1 · `failed-safe-forward-artifact-verification-platform-static-attestation-required` 1 · `failed-safe-no-migration-applied-symbolic-diagnostic-required` 1 · `failed-safe-offline-integrity-no-executor-preflight-invoked` 1 · `failed-safe-test-coverage-insufficient-source-test-change-required` 1 · `final` 5 · `generated` 6 · `implementation-merged-source-only-fresh-local-authority-required` 1 · `implemented_main` 1 · `infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised` 1 · `infra-merged-local-preflight-command-extraction-pending` 1 · `insufficient-browser-evidence-no-code-authorised` 1 · `living` 522 · `local-validation-passed-pr-presentation-pending` 1 · `local-validation-passed-pr-presented-review-pending` 1 · `locked` 1228 · `mapped-source-change-required` 1 · `merge-authorised-local-preflight-pending` 1 · `merged-awaiting-aurora-release-mechanism` 1 · `merged-awaiting-infra-manifest-binding` 1 · `merged-infra-test-patch-local-pass-pr-presentation-pending` 2 · `merged-local-preflight-command-extraction-pending` 1 · `merged-source-only-fresh-local-authority-required` 3 · `merged-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `no-safe-baseline-identified-founder-governance-decision-required` 1 · `p4-content-ratified-p5-policy-gaps-deferred` 1 · `packet-approved-source-only` 1 · `part-applied` 1 · `pass` 5 · `passed-infra-verifier-static-review-required` 1 · `passed-normal-merge-authorised` 1 · `passed-pr-review-pending` 1 · `path-b-negative-no-qualifying-artifact` 1 · `pending-application` 1 · `protocol-drafted-execution-not-authorised` 1 · `provenance-decision-required-no-implementation-authorised` 1 · `ready-for-founder-contract-approval` 1 · `ready-for-founder-read-only-execution` 1 · `ready-for-read-only-preflight` 1 · `ready-to-relay` 9 · `reported` 2 · `resolved` 1 · `s3g-pinned-mapping-capture-authorized` 1 · `source-change-api-profile-repair-static-proof-pass-review-pending` 1 · `source-implemented-proof-blocked-not-release-ready` 1 · `source-input-ready-platform-implementation-pending` 1 · `source-merged-operations-gate-blocked` 1 · `source-only-amendment-implemented` 1 · `source-only-implemented-human-review-complete-stacked-pr-open` 1 · `source-only-implemented-main-merged-later-acceptance-pending` 1 · `source-only-preflight-authorized` 1 · `source-repair-static-proof-pass-pr-review-pending` 1 · `source_contract_pass_production_evidence_blocked` 1 · `stopped-no-mutation` 1 · `stopped-pending-read-only-state-reconciliation` 1 · `stopped-required-function-absent` 1 · `superseded` 8 · `superseded-by-approved-source-only-amendment-result` 1 · `superseded-for-current-delivery` 3 · `w1-source-only-implemented-human-review-complete-stacked-pr-open` 1 · `—` 189
 
-**By type:** `adr` 2 · `amendment-proposal` 1 · `analytics-report` 2 · `api-contract-evidence-review` 1 · `api-source-projection-inventory` 1 · `architectural-decision-record` 8 · `audit` 22 · `audit-results` 5 · `authenticated-browser-route-manifest` 1 · `backend-contract-lock` 1 · `brand-design` 1 · `brief` 1 · `build` 4 · `build-packet` 35 · `build-plan` 1 · `build-results` 4 · `build-sequencing-plan` 1 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 3 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `child-document` 4 · `content-asset` 4 · `content-specification` 3 · `controlled-local-offline-diagnostic-outcome` 1 · `controlled-production-read-only-preflight-outcome` 2 · `controlled-production-read-protocol-design` 1 · `cowork-packet` 40 · `cutover-results` 1 · `decision-log` 27 · `decision-log-entry` 1 · `decision-packet` 1 · `decision-record` 1 · `deep-research-report` 1 · `delegated-api-source-route-reconciliation-authority` 1 · `delegated-infra-source-diagnostic-design-authority` 1 · `delegated-infra-source-diagnostic-implementation-authority` 1 · `delegated-infra-source-implementation-authority` 1 · `delegated-infra-source-pr-merge-authority` 2 · `delegated-infra-source-pr-presentation-authority` 2 · `delegated-infra-source-pr-review-authority` 2 · `delegated-infra-source-static-review-authority` 1 · `delegated-infra-source-test-implementation-authority` 1 · `delegated-local-offline-diagnostic-authority` 1 · `delegated-platform-source-static-attestation-authority` 1 · `delegated-production-read-only-preflight-authority` 1 · `design-contract` 1 · `design-specification` 1 · `development-baseline` 1 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `founder-approved-infra-source-diagnostic-design-authority` 1 · `founder-contract-approval` 1 · `founder-controlled-read-only-execution-approval` 1 · `founder-delegated-delivery-authority` 1 · `founder-governance-approval` 3 · `framework` 18 · `function-architecture` 2 · `function-blueprint` 8 · `function-guide` 1 · `governance-intake` 1 · `guide` 1 · `handbook` 1 · `infra-source-diagnostic-design-outcome` 1 · `infra-source-diagnostic-implementation-outcome` 1 · `infra-source-merge-evidence` 2 · `infra-source-pr-merge-outcome` 2 · `infra-source-pr-presentation-outcome` 2 · `infra-source-pr-review-outcome` 2 · `infra-source-review` 1 · `infra-source-static-review-outcome` 1 · `infra-source-test-implementation-outcome` 1 · `infrastructure-baseline-design` 1 · `infrastructure-readiness-audit` 1 · `initiative-blueprint` 1 · `legal-instrument` 4 · `map-of-content` 3 · `marketing-content` 1 · `operational-guide` 2 · `operational-handoff` 1 · `operational-runbook` 1 · `ops` 2 · `ops-results` 1 · `persona-charter` 17 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 15 · `platform-implementation-design` 1 · `platform-implementation-result` 1 · `platform-provenance-evidence-audit` 1 · `platform-release-validation` 1 · `platform-rollback-artifact-evidence` 1 · `platform-source-merge-evidence` 1 · `platform-source-static-attestation-outcome` 1 · `platform-source-to-live-reconciliation` 1 · `playbook` 4 · `pmo-story-register` 2 · `policy` 2 · `product-index` 9 · `production-incident` 1 · `production-read-only-metadata-audit` 1 · `production-release-plan` 1 · `program-control` 1 · `programme-charter` 1 · `project-tracking` 3 · `proposal` 2 · `protocol` 6 · `recon-report` 3 · `registry` 14 · `relay-packet` 1 · `research-briefing` 3 · `result` 12 · `result-record` 1 · `results` 6 · `role-charter` 2 · `runbook` 2 · `session-recap` 80 · `session-summary` 4 · `sop` 14 · `source-audit` 2 · `standing-index` 2 · `statutory-audit` 1 · `statutory-checklist` 1 · `strategic-intel` 1 · `system-document` 7 · `system-readme` 1 · `tech-pmo-review` 1 · `template` 10 · `vault-index` 1 · `vault-patch` 5 · `verification-record` 5 · `vertical-adr` 6 · `vertical-intelligence-brief` 21 · `vertical-kb` 1440 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `worklist` 1 · `—` 842
+**By type:** `adr` 2 · `amendment-proposal` 1 · `analytics-report` 2 · `api-contract-evidence-review` 1 · `api-source-projection-inventory` 1 · `architectural-decision-record` 8 · `audit` 21 · `audit-results` 5 · `authenticated-browser-route-manifest` 1 · `backend-contract-lock` 1 · `brand-design` 1 · `brief` 1 · `build` 4 · `build-packet` 35 · `build-plan` 1 · `build-results` 4 · `build-sequencing-plan` 1 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 3 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `charter` 1 · `child-document` 4 · `citable-page` 6 · `content-asset` 3 · `content-specification` 3 · `controlled-local-offline-diagnostic-outcome` 1 · `controlled-production-read-only-preflight-outcome` 2 · `controlled-production-read-protocol-design` 1 · `copy-pack` 4 · `cowork-packet` 40 · `cutover-results` 1 · `decision-log` 28 · `decision-log-entry` 1 · `decision-packet` 1 · `decision-record` 1 · `deep-research-report` 1 · `delegated-api-source-route-reconciliation-authority` 1 · `delegated-infra-source-diagnostic-design-authority` 1 · `delegated-infra-source-diagnostic-implementation-authority` 1 · `delegated-infra-source-implementation-authority` 1 · `delegated-infra-source-pr-merge-authority` 2 · `delegated-infra-source-pr-presentation-authority` 2 · `delegated-infra-source-pr-review-authority` 2 · `delegated-infra-source-static-review-authority` 1 · `delegated-infra-source-test-implementation-authority` 1 · `delegated-local-offline-diagnostic-authority` 1 · `delegated-platform-source-static-attestation-authority` 1 · `delegated-production-read-only-preflight-authority` 1 · `design-contract` 1 · `design-specification` 1 · `development-baseline` 1 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `founder-approved-infra-source-diagnostic-design-authority` 1 · `founder-contract-approval` 1 · `founder-controlled-read-only-execution-approval` 1 · `founder-delegated-delivery-authority` 1 · `founder-governance-approval` 3 · `framework` 16 · `function-architecture` 2 · `function-blueprint` 8 · `function-guide` 1 · `function-kb` 1 · `generated-register` 1 · `governance-intake` 1 · `guide` 1 · `handbook` 1 · `infra-source-diagnostic-design-outcome` 1 · `infra-source-diagnostic-implementation-outcome` 1 · `infra-source-merge-evidence` 2 · `infra-source-pr-merge-outcome` 2 · `infra-source-pr-presentation-outcome` 2 · `infra-source-pr-review-outcome` 2 · `infra-source-review` 1 · `infra-source-static-review-outcome` 1 · `infra-source-test-implementation-outcome` 1 · `infrastructure-baseline-design` 1 · `infrastructure-readiness-audit` 1 · `initiative-blueprint` 1 · `instrument-outline` 1 · `lane-scope` 1 · `legal-instrument` 4 · `map-of-content` 3 · `marketing-content` 1 · `navigation-note` 1 · `onboarding-script` 1 · `operating-flow` 1 · `operating-pack` 2 · `operational-guide` 2 · `operational-handoff` 1 · `operational-runbook` 1 · `ops` 2 · `ops-results` 1 · `persona-charter` 15 · `persona-kb-routing` 14 · `persona-prompt` 14 · `persona-scope` 3 · `personal-record` 6 · `plan` 15 · `platform-implementation-design` 1 · `platform-implementation-result` 1 · `platform-provenance-evidence-audit` 1 · `platform-release-validation` 1 · `platform-rollback-artifact-evidence` 1 · `platform-source-merge-evidence` 1 · `platform-source-static-attestation-outcome` 1 · `platform-source-to-live-reconciliation` 1 · `playbook` 4 · `playbook-outline` 1 · `pmo-story-register` 2 · `policy` 2 · `product-index` 9 · `production-incident` 1 · `production-read-only-metadata-audit` 1 · `production-release-plan` 1 · `program-control` 1 · `programme-charter` 1 · `programme-definition` 1 · `project-tracking` 3 · `proposal` 2 · `protocol` 6 · `recon-report` 1 · `register` 2 · `registry` 14 · `relay-packet` 1 · `research-briefing` 2 · `result` 12 · `result-record` 1 · `results` 6 · `role-charter` 2 · `runbook` 2 · `session-recap` 80 · `session-summary` 4 · `sop` 14 · `source-audit` 2 · `standard` 5 · `standing-index` 3 · `statutory-audit` 1 · `statutory-checklist` 1 · `strategic-intel` 2 · `strategy` 2 · `system-document` 8 · `system-readme` 1 · `tech-pmo-review` 1 · `template` 12 · `vault-index` 1 · `vault-patch` 5 · `verification-record` 5 · `vertical-adr` 6 · `vertical-intelligence-brief` 21 · `vertical-kb` 1432 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `worklist` 1 · `—` 868
 
-**Compliance (v1.1, in-scope):** `missing-version` 34 · `non-canonical-status` 152 · `non-canonical-type` 237  ·  (+56 parked Academy violations, out of scope)
+**Compliance (v1.1, in-scope):** `missing-version` 39 · `non-canonical-status` 152 · `non-canonical-type` 268  ·  (+58 parked Academy violations, out of scope)
 
-**Frontmatter exceptions:** 140 (flagged inline below and listed in the Exceptions section)
+**Frontmatter exceptions:** 166 (flagged inline below and listed in the Exceptions section)
 
 ---
 
@@ -38,6 +38,11 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
 | Edu-OS-Vault-Authoring-Protocol-v0.1.md | protocol | living | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| 00-function-branch-standard-v1.0.md | standard | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| 01-start-here-template-v1.0.md | template | living | v1.0 | 2026-12-24 | Hybrid IP |  |
+| 02-lumi-charter-v1.0.md | charter | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| 03-lumi-onboarding-business-sales-and-gtm-v1.0.md | onboarding-script | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| Review-Register-v1.0.md | generated-register | generated | v1.0 | — | — | non-canonical-type |
 | S-39-Recap.md | session-recap | locked | v1.0 | — | — |  |
 | S-43-recap.md | session-recap | locked | v1.0 | — | — |  |
 | S-44-recap.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
@@ -177,7 +182,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | AI-Governance-Experience-v1.0.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
 | Academy-Delivery-Roadmap-2026-Q4-v1.0.md | — | — | — | — | — | malformed-fence |
 | Academy-Phase2-Execution-Plan-v1.0.md | plan | living | v1.32 | 2026-11-13 | Hybrid IP |  |
-| Academy-Programme-Catalogue-v1.0.md | registry | living | v1.0 | 2026-11-12 | Hybrid IP |  |
+| Academy-Programme-Catalogue-v1.0.md | registry | living | v1.0 | 2026-12-21 | Hybrid IP |  |
 | Delivery-Programme-Status-2026-10-30-v1.0.md | — | — | — | — | — | malformed-fence |
 | Vertical-Core-Docs-Linkage-Registry-v1.0.md | — | — | — | — | — | malformed-fence |
 | AgriFly-Technical-Status-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
@@ -209,6 +214,11 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | academy-tnsdc-demo-runbook.md | — | — | — | — | — | malformed-fence |
 | INDEX-Pharma-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
 | AWS-Console-Runbook-2026-11-02-v1.0.md | — | — | — | — | — | yaml-error: while scanning an alias |
+| Build-Handoff-Packet-v1.0.md | plan | draft | v1.1 | 2026-08-14 | Internal — Authoritative |  |
+| Design-Asset-Map.md | — | — | — | — | — | no-frontmatter |
+| Design-Asset-State-Addendum-2026-08-20.md | — | — | — | — | — | no-frontmatter |
+| P1-Discoverability-Workstream-v1.0.md | — | — | — | — | — | no-frontmatter |
+| Website-Rebuild-State-Addendum-2026-08-20.md | — | — | — | — | — | no-frontmatter |
 | audit-fe-003-results-and-conflicts-v1.0.md | decision-log | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
 | build-fe-036-implementation-review-v1.0.md | verification-record | living | v1.0 | 2026-11-07 | Internal | non-canonical-type |
 | build-fe-037-implementation-review-v1.0.md | verification-record | living | v1.0 | 2026-11-07 | Internal | non-canonical-type |
@@ -221,12 +231,9 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | website-program-lead-and-conflict-register-v0.1.md | project-tracking | living | v0.1 | 2026-11-07 | Hybrid IP |  |
 | website-program-ratification-record-v1.0.md | decision-log | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
 | website-team-relay-and-handover-note-v1.0.md | plan | draft | v1.0 | 2026-11-12 | Hybrid IP |  |
-| brand-architecture-and-service-positioning-v0.2.md | framework | locked | v0.2 | 2026-11-07 | Hybrid IP |  |
-| corporate-brand-strategy-v0.1.md | framework | locked | v0.1 | 2026-11-07 | Hybrid IP |  |
-| corporate-narrative-and-messaging-framework-v0.2.md | framework | locked | v0.2 | 2026-11-07 | Hybrid IP |  |
-| visual-identity-and-art-direction-v0.1.md | framework | draft | v0.1 | 2026-11-07 | Hybrid IP |  |
-| website-narrative-strategy-v0.1.md | framework | draft | v0.9 | 2026-12-10 | Hybrid IP |  |
+| README-moved-to-06.md | navigation-note | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
 | DESIGN.md | — | — | — | — | — | no-frontmatter |
+| README.md | — | — | — | — | — | no-frontmatter |
 | B-01-design-system-and-global-chrome.md | — | — | — | — | — | no-frontmatter |
 | B-02-home.md | — | — | — | — | — | no-frontmatter |
 | B-03-CLOSED.md | — | — | — | — | — | no-frontmatter |
@@ -247,8 +254,34 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | B-08-studio.md | — | — | — | — | — | no-frontmatter |
 | B-09-distribution.md | — | — | — | — | — | no-frontmatter |
 | B-10-mindfleet.md | — | — | — | — | — | no-frontmatter |
+| B-11-security.md | — | — | — | — | — | no-frontmatter |
+| B-12-contact.md | — | — | — | — | — | no-frontmatter |
+| B-13-contact-funnel-p0.md | — | — | — | — | — | no-frontmatter |
+| B-14-reconciliation.md | — | — | — | — | — | no-frontmatter |
+| B-15-global-qa.md | — | — | — | — | — | no-frontmatter |
+| B-16-academy-brochure.md | — | — | — | — | — | no-frontmatter |
+| B-17-deploy-order-brochure.md | — | — | — | — | — | no-frontmatter |
+| B-18-arena2-build-closeout.md | — | — | — | — | — | no-frontmatter |
+| B-19-closeout-round-2.md | — | — | — | — | — | no-frontmatter |
+| B-20-academy-launch-host.md | — | — | — | — | — | no-frontmatter |
+| B-21-handover-acceptance.md | — | — | — | — | — | no-frontmatter |
+| B-22-v1-release-and-branch-consolidation.md | — | — | — | — | — | no-frontmatter |
+| B-23-analytics-ruling.md | — | — | — | — | — | no-frontmatter |
+| B-24-release-identity.md | — | — | — | — | — | no-frontmatter |
+| B-25-home-deviations.md | — | — | — | — | — | no-frontmatter |
+| B-26-deployment-shape-confirmed.md | — | — | — | — | — | no-frontmatter |
+| B-27-aws-deployment-plan.md | — | — | — | — | — | no-frontmatter |
+| B-28-runbook-env-and-migrations.md | — | — | — | — | — | no-frontmatter |
+| B-29-production-cutover.md | — | — | — | — | — | no-frontmatter |
+| B-30-release-v1.0.4-discovery.md | — | — | — | — | — | no-frontmatter |
+| B-31-gsc-baseline-and-india-fde-plan.md | — | — | — | — | — | no-frontmatter |
+| B-32-visibility-platform-plan.md | — | — | — | — | — | no-frontmatter |
+| B-33-four-platform-rebuild-kit.md | — | — | — | — | — | no-frontmatter |
+| B-34-profile-audit-anand-ganesan.md | — | — | — | — | — | no-frontmatter |
+| B-35-day1-linkedin-profile-sheet.md | — | — | — | — | — | no-frontmatter |
 | HANDOFF.md | — | — | — | — | — | no-frontmatter |
 | contact-and-lead-db-requirements-v1.0.md | — | — | — | — | — | no-frontmatter |
+| contact-funnel-architecture-v0.1.md | — | — | — | — | — | no-frontmatter |
 | home-page-narrative-v1.0.md | content-specification | approved | v1.0 | 2026-11-08 | Internal | non-canonical-status; non-canonical-type |
 | legal-pages-copy-v1.0.md | — | — | — | — | — | no-frontmatter |
 | navigation-architecture-v1.0.md | content-specification | approved | v1.0 | 2026-11-08 | Internal | non-canonical-status; non-canonical-type |
@@ -438,25 +471,51 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | CA-Appointment-Brief-v1.0.md | engagement-brief | draft | v1.0 | 2026-09-17 | Hybrid IP | non-canonical-type |
 | GST-Registration-Checklist-v1.0.md | statutory-checklist | draft | v1.0 | 2026-09-17 | Hybrid IP | non-canonical-type |
 | Statutory-Compliance-Audit-v1.0.md | statutory-audit | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
-| Academy-B2C-Commercial-State-v0.1.md | registry | living | v0.1 | 2026-08-21 | Hybrid IP |  |
-| Business-Sales-and-GTM-Blueprint-v1.0.md | function-blueprint | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
+| business-sales-and-gtm-blueprint-v2.0.md | function-blueprint | living | v2.1 | 2026-12-24 | Hybrid IP |  |
+| function-completion-ledger-v1.0.md | standing-index | living | v1.0 | 2026-12-24 | Hybrid IP |  |
+| brand-and-marketing-strategy-v1.0.md | strategy | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| corporate-narrative-and-messaging-framework-v0.2.md | framework | locked | v0.2 | 2026-11-07 | Hybrid IP |  |
+| MindFleet-Narrative-Doctrine-v0.1.md | playbook | superseded | v0.1 | 2026-08-11 | Hybrid IP |  |
+| Quintuple-Master-Narrative-v0.1.md | framework | superseded | v0.1 | 2026-08-11 | Internal — Authoritative |  |
+| Quintuple-Narrative-Hierarchy-v0.1.md | framework | superseded | v0.8 | 2026-08-11 | Internal — Authoritative |  |
+| visual-identity-and-art-direction-v0.1.md | framework | living | v0.1 | 2026-11-07 | Hybrid IP |  |
+| channel-strategy-v1.0.md | strategy | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| content-operations-v1.0.md | standard | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| Human-Voice-Content-Standard-v0.1.md | framework | locked | v0.2 | 2026-12-24 | Internal — Authoritative |  |
+| Layer-2-GEO-Execution-Guide-v1.0.md | operational-guide | superseded | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| geo-and-ai-visibility-v1.0.md | standard | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| platform-inventory-register-v1.0.md | register | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| website-narrative-strategy-v0.1.md | framework | living | v0.9 | 2026-12-10 | Hybrid IP |  |
+| academy-third-party-courses-lane-v0.1.md | lane-scope | living | v0.1 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| pricing-and-packaging-register-v1.0.md | register | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| crm-and-deal-desk-discipline-v1.0.md | standard | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| enablement-kit-v1.0.md | operating-pack | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| fqp-programme-v1.0.md | programme-definition | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| government-lane-outline-v0.1.md | playbook-outline | living | v0.1 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| institutional-playbook-v1.0.md | playbook | living | v1.1 | 2026-12-24 | Hybrid IP |  |
+| mou-outline-college-v1.0.md | instrument-outline | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| pipeline-and-forecast-standard-v1.0.md | standard | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| proposal-and-quote-template-v1.0.md | template | living | v1.0 | 2026-12-24 | Hybrid IP |  |
+| qbr-and-account-review-pack-v1.0.md | operating-pack | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
 | LinkedIn_Company_Insights.md | analytics-report | living | v1.0 | 2026-05-31 | Closed IP | non-canonical-type |
 | LinkedIn_Personal_Insights.md | analytics-report | living | v1.0 | 2026-05-31 | Closed IP | non-canonical-type |
 | _README_LinkedIn-Analytics-System.md | system-readme | living | v1.0 | 2026-05-31 | Closed IP | non-canonical-type |
-| MindFleet-Narrative-Doctrine-v0.1.md | playbook | draft | v0.1 | 2026-08-11 | Hybrid IP |  |
-| Quintuple-Master-Narrative-v0.1.md | framework | draft | v0.1 | 2026-08-11 | Internal — Authoritative |  |
-| Quintuple-Narrative-Hierarchy-v0.1.md | framework | draft | v0.8 | 2026-08-11 | Internal — Authoritative |  |
-| Build-Handoff-Packet-v1.0.md | plan | draft | v1.1 | 2026-08-14 | Internal — Authoritative |  |
-| Design-Asset-Map.md | — | — | — | — | — | no-frontmatter |
-| Design-Asset-State-Addendum-2026-08-20.md | — | — | — | — | — | no-frontmatter |
-| P1-Discoverability-Workstream-v1.0.md | — | — | — | — | — | no-frontmatter |
-| Website-Rebuild-State-Addendum-2026-08-20.md | — | — | — | — | — | no-frontmatter |
-| Human-Voice-Content-Standard-v0.1.md | framework | locked | v0.1 | 2026-08-11 | Internal — Authoritative |  |
-| Human-Voice-Standard-Research-Briefing-2026-08-11.md | research-briefing | draft | v1.0 | 2026-08-11 | Internal — Register A |  |
-| Layer-2-GEO-Execution-Guide-v1.0.md | operational-guide | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
-| LinkedIn-Copy-Company-and-Founder-v1.0.md | content-asset | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
-| Quintuple-GTM-Spine-v0.1.md | playbook | living | v0.1 | 2026-08-21 | Hybrid IP |  |
+| b2c-enrolment-flow-v1.0.md | operating-flow | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| 01-governance-first-ai-infrastructure.md | citable-page | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| 02-governed-vs-bolted-on.md | citable-page | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| 03-forward-deployed-engineer.md | citable-page | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| 04-institutional-ai.md | citable-page | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| 05-ai-governance-dpdp.md | citable-page | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| 06-why-a-limit-belongs-in-the-database.md | citable-page | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| college-one-pager-v1.0.md | copy-pack | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| college-outreach-copy-v1.0.md | copy-pack | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| fqp-recruitment-copy-v1.0.md | copy-pack | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| organisation-one-pager-v1.0.md | copy-pack | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| START-HERE.md | function-kb | living | v0.1 | 2026-12-24 | Hybrid IP | non-canonical-type |
 | Operations-and-PMO-Blueprint-v1.0.md | function-blueprint | locked | v1.0.1 | 2026-08-28 | Hybrid IP |  |
+| _FLAGGED-08-not-started.md | system-document | draft | v1.0 | 2026-12-24 | Hybrid IP |  |
+| pre-planning-founder-decisions-v0.1.md | decision-log | draft | v0.1 | 2026-12-24 | Hybrid IP |  |
+| pre-planning-instruments-map-v0.1.md | registry | draft | v0.2 | 2026-12-24 | Hybrid IP |  |
 | I-equals-MC2-Doctrine-Extension.md | doctrine-extension | draft | v0.2 | 2026-06-02 | Hybrid IP — conviction layer | non-canonical-type |
 | I = MC2 - Pressure-Testing the Energy-Intensity and De-Concentration Thesis.md | — | — | — | — | — | no-frontmatter |
 | Legal-and-Governance-Blueprint-v1.0.md | function-blueprint | locked | v1.0.1 | 2026-08-28 | Hybrid IP |  |
@@ -478,7 +537,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
 | Distributor-OS-Master-KB-v1.0.md | vertical-kb | living | v1.0 | 2026-05-21 | Hybrid IP |  |
-| Distributor-OS-Programme-State-March-2026-v1.0.md | vertical-kb | archived | v1.0 | 2026-05-21 | Hybrid IP |  |
 | MindFleet-Distributor-OS-Narrative-Doctrine-v0.1.md | playbook | draft | v0.1 | 2026-08-11 | Hybrid IP |  |
 | Distributor-OS-ADR-AI-001-AI-Governance-Boundary-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
 | Distributor-OS-ADR-AIO-001-Centralized-AI-Orchestration-Control-Plane-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
@@ -766,7 +824,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | academy-product-definition-and-vision.md | vertical-kb | locked | v0.2 | 2026-11-23 | Hybrid IP |  |
 | academy-product-foundation-review-index.md | — | draft | 0.1 | — | Hybrid IP |  |
 | academy-product-scope-and-first-release-boundary.md | vertical-kb | locked | v0.9 | 2026-12-20 | Hybrid IP |  |
-| academy-product-vision-fresh-build-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
 | START-HERE.md | — | draft | 0.1 | — | Hybrid IP |  |
 | foundation-theme-explorer-source.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
 | quintuple-visual-foundation-batch-review.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
@@ -1001,20 +1058,10 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | academy-nex-persona-charter.md | persona-charter | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
 | academy-orbi-persona-charter.md | persona-charter | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
 | academy-pris-persona-charter.md | persona-charter | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
-| academy-ag-completion-before-fde-study-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
-| academy-ag-fqp-study-gate-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
-| academy-assessment-certification-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
-| academy-authorization-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
-| academy-corpus-persona-knowledge-boundary-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
-| academy-first-release-persona-scope-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
-| academy-foundation-closure-and-a11-entry-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
 | academy-foundation-reconciliation-batch-proposal.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
 | academy-fresh-build-legacy-applicability-decision.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
-| academy-learning-experience-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
 | academy-lesson-and-tutor-delivery-decision.md | vertical-kb | locked | v1.1 | 2026-11-23 | Hybrid IP |  |
-| academy-lesson-delivery-experience-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
 | academy-programme-content-amendment-proposal.md | vertical-kb | locked | v0.1 | 2026-11-23 | Hybrid IP |  |
-| academy-tutor-architecture-amendment-proposal.md | vertical-kb | archived | v0.1 | 2026-11-23 | Hybrid IP |  |
 | academy-foundation-l2-l4-trace-assessment.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
 | academy-foundation-l2-l4-trace-authorization.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
 | academy-foundation-l2-l4-trace-blueprint.md | vertical-kb | draft | v0.1 | 2026-11-23 | Hybrid IP |  |
@@ -1983,7 +2030,9 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | academy-reconcile-infra.md | — | draft | 0.1 | — | — |  |
 | academy-reconcile-packages-foundations.md | — | draft | 0.1 | — | — |  |
 | academy-reconcile-pmo.md | — | draft | 0.1 | — | — |  |
+| START-HERE.md | vertical-kb | living | v1.0 | 2026-12-20 | Hybrid IP |  |
 | academy-build-design-status-report.md | — | draft | 0.1 | — | — |  |
+| academy-platform-repository-audit-2026-12-20-b3b22c9.md | vertical-kb | evidence | v1.0 | — | Internal | non-canonical-status |
 | academy-tech-pmo-task-packs-index.md | — | draft | 0.1 | — | — |  |
 | academy-tech-task-pack-assessment-qualification.md | — | draft | 0.1 | — | — |  |
 | academy-tech-task-pack-baselines-local-infra.md | — | draft | 0.1 | — | — |  |
@@ -2007,15 +2056,16 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | academy-tech-pmo-content-seed-instructions.md | vertical-kb | approved-for-dispatch | v0.2 | — | Hybrid IP | non-canonical-status |
 | academy-tech-pmo-content-seed-review.md | vertical-kb | decided-by-arena-1 | v0.2 | — | Hybrid IP | non-canonical-status |
 | academy-tech-pmo-d11-provider-selection-proposal.md | — | — | — | — | — | no-frontmatter |
-| academy-tech-pmo-epic-sprint-task-plan.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-tech-pmo-epic-sprint-task-plan.md | vertical-kb | superseded | v0.1 | — | Hybrid IP |  |
 | academy-tech-pmo-executive-dashboard.md | — | draft | 0.1 | — | — |  |
 | academy-tech-pmo-gate-1-learner-text-review.md | tech-pmo-review | draft | v0.1 | 2026-12-05 | Internal — Tech PMO | non-canonical-type |
 | academy-tech-pmo-mac-dependency-register.md | — | — | — | — | — | no-frontmatter |
 | academy-tech-pmo-platform-agent-handoff.md | vertical-kb | draft | v0.1 | — | — |  |
 | academy-tech-pmo-quint-logo-3d-brief.md | vertical-kb | active | v0.1 | — | Hybrid IP | non-canonical-status |
 | academy-tech-pmo-remaining-development-plan.md | vertical-kb | active | v0.1 | — | Hybrid IP | non-canonical-status |
-| academy-tech-pmo-restart-phase-plan.md | vertical-kb | active | v1.0 | — | Hybrid IP | non-canonical-status |
-| academy-tech-pmo-restart-status-and-log.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
+| academy-tech-pmo-repository-audit-baseline.md | vertical-kb | draft | v0.1 | — | Hybrid IP |  |
+| academy-tech-pmo-restart-phase-plan.md | vertical-kb | active | v1.2 | — | Hybrid IP | non-canonical-status |
+| academy-tech-pmo-restart-status-and-log.md | vertical-kb | active | v3.0 | — | Hybrid IP | non-canonical-status |
 | academy-tech-pmo-t05-identity-scope.md | vertical-kb | draft | v0.1 | — | — |  |
 | academy-tech-pmo-t13b-verification.md | vertical-kb | decision-recorded | v0.1 | — | Hybrid IP | non-canonical-status |
 | academy-candidate-verification-assessment.md | vertical-kb | locked | v1.0 | 2026-11-23 | Hybrid IP |  |
@@ -2658,34 +2708,37 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | ctopod-Scope-v1.0.md | persona-charter | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
 | chropod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
 | chropod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
-| chropod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| chropod-Scope-v1.0.md | persona-charter | living | — | 2026-05-22 | Hybrid IP | missing-version |
 | cfopod-KB-Routing.md | persona-kb-routing | locked | v1.0 | 2026-06-08 | Hybrid IP |  |
 | cfopod-Prompt-v1.0.md | persona-prompt | locked | v1.0 | 2026-06-08 | Hybrid IP |  |
 | cfopod-Scope-v1.0.md | persona-charter | locked | v1.0 | 2026-06-08 | Hybrid IP |  |
-| salespod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
-| salespod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
-| salespod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
-| cmopod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
-| cmopod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
-| cmopod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| salespod-KB-Routing.md | persona-kb-routing | living | v2.0 | 2026-12-24 | Hybrid IP |  |
+| salespod-Prompt-v1.0.md | persona-prompt | living | v2.0 | 2026-12-24 | Hybrid IP |  |
+| salespod-Scope-v1.0.md | persona-scope | living | v2.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
+| cmopod-KB-Routing.md | persona-kb-routing | living | v2.0 | 2026-12-24 | Hybrid IP |  |
+| cmopod-Prompt-v1.0.md | persona-prompt | living | v2.0 | 2026-12-24 | Hybrid IP |  |
+| cmopod-Scope-v1.0.md | persona-scope | living | v2.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
 | pmopod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
 | pmopod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
 | pmopod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
 | legalpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
 | legalpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
-| legalpod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| legalpod-Scope-v1.0.md | persona-charter | living | — | 2026-05-22 | Hybrid IP | missing-version |
 | supportpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
 | supportpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
 | supportpod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
 | designpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
 | designpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
-| designpod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| designpod-Scope-v1.0.md | persona-charter | living | — | 2026-05-22 | Hybrid IP | missing-version |
 | ethicspod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
 | ethicspod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
-| ethicspod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| ethicspod-Scope-v1.0.md | persona-charter | living | — | 2026-05-22 | Hybrid IP | missing-version |
 | coopod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
 | coopod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
 | coopod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| lumipod-KB-Routing.md | persona-kb-routing | living | — | 2026-12-24 | Hybrid IP | missing-version |
+| lumipod-Prompt-v1.0.md | persona-prompt | living | v1.0 | 2026-12-24 | Hybrid IP |  |
+| lumipod-Scope-v1.0.md | persona-scope | living | v1.0 | 2026-12-24 | Hybrid IP | non-canonical-type |
 | Domain-Intelligence-Council-v1.0.md | architectural-decision-record | locked | v1.0.1 | 2026-05-26 | Hybrid |  |
 
 ## 05_People
@@ -2744,6 +2797,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | pharma-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
 | pharma-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
 | College-Customer-Intelligence-Index-v1.0.md | standing-index | draft | — | 2026-05-26 | Hybrid IP |  |
+| Nexus-Enlightraa-Prospect-Dossier-v0.1.md | strategic-intel | draft | v0.1 | 2026-12-24 | Hybrid IP |  |
 | research-briefing-weekly-2026-09-17.md | research-briefing | draft | — | — | Internal |  |
 
 ## 07_Operations
@@ -2862,9 +2916,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Persona-Stratum-Recon-2026-05-27.md | audit | generated | v1.0 | 2026-05-27 | Internal — Authoritative |  |
 | Stage-H.0-P1-018-Upstream-Recon-2026-05-28.md | audit | generated | — | — | Hybrid IP |  |
 | Stage-H.0b-P1-018-Governance-Recon-2026-05-28.md | audit | generated | — | — | Hybrid IP |  |
-| Stage-J.0-P1-021-Observability-Recon-2026-05-28.md | recon-report | archived | v1.0 | — | — | non-canonical-type |
-| Stage-K.0-Vault-State-Recon-2026-06-08.md | recon-report | archived | v1.0 | — | — | non-canonical-type |
-| Step-3.0-Platform-Recon-2026-06-01.md | audit | generated | v1.0 | 2026-06-01 | Hybrid IP |  |
 | Vault-Completion-Baseline-2026-05-27.md | audit | generated | v1.0 | 2026-05-27 | Internal — Authoritative |  |
 | Vault-Index-Update-Proposal-v1.0.md | audit | superseded | v1.0 | 2026-08-08 | Internal — Authoritative |  |
 | Academy-Platform-Engineering-Session-AP-S1-2026-08-09.md | session-recap | living | v1.0 | 2026-08-09 | Internal |  |
@@ -2998,6 +3049,10 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 
 | File | Flag |
 |---|---|
+| 00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md | non-canonical-type |
+| 00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md | non-canonical-type |
+| 00_Vault-System/Function-Branch-Kit/03-lumi-onboarding-business-sales-and-gtm-v1.0.md | non-canonical-type |
+| 00_Vault-System/Review-Register-v1.0.md | non-canonical-type |
 | 01_Canonical/Architecture/Multi-Model-Hybrid-LCM-v1.0.md | non-canonical-type; missing-version |
 | 01_Canonical/Governance/Client-Engagements-vs-Platform-Verticals-v1.0.md | non-canonical-type |
 | 02_Functions/01_Strategy-and-Capital/Academy-Pilot-Readiness-Blueprint-v1.0.md | non-canonical-status |
@@ -3026,6 +3081,7 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/build-fe-040-implementation-review-v1.0.md | non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/founder-action-queue-v1.0.md | non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/relay-fe-001-results-and-corrections-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/README-moved-to-06.md | non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/home-page-narrative-v1.0.md | non-canonical-status; non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/navigation-architecture-v1.0.md | non-canonical-status; non-canonical-type |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-content-narrative-plan-v1.0.md | non-canonical-type |
@@ -3135,11 +3191,36 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 02_Functions/05_Finance-and-Capital-Operations/Statutory-Compliance/CA-Appointment-Brief-v1.0.md | non-canonical-type |
 | 02_Functions/05_Finance-and-Capital-Operations/Statutory-Compliance/GST-Registration-Checklist-v1.0.md | non-canonical-type |
 | 02_Functions/05_Finance-and-Capital-Operations/Statutory-Compliance/Statutory-Compliance-Audit-v1.0.md | non-canonical-type |
-| 02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/Company-Page/LinkedIn_Company_Insights.md | non-canonical-type |
-| 02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/Personal-Page/LinkedIn_Personal_Insights.md | non-canonical-type |
-| 02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/_README_LinkedIn-Analytics-System.md | non-canonical-type |
-| 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Layer-2-GEO-Execution-Guide-v1.0.md | non-canonical-type |
-| 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/LinkedIn-Copy-Company-and-Founder-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/01_Brand/brand-and-marketing-strategy-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/02_Marketing/channel-strategy-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/02_Marketing/content-operations-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/02_Marketing/geo/Layer-2-GEO-Execution-Guide-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/02_Marketing/geo/geo-and-ai-visibility-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/02_Marketing/platform-inventory-register-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/03_GTM/academy-third-party-courses-lane-v0.1.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/03_GTM/pricing-and-packaging-register-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/crm-and-deal-desk-discipline-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/enablement-kit-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/fqp-programme-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/mou-outline-college-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/pipeline-and-forecast-standard-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/04_Sales/qbr-and-account-review-pack-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Company_Insights.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Personal_Insights.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/_README_LinkedIn-Analytics-System.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/b2c-enrolment-flow-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/01-governance-first-ai-infrastructure.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/02-governed-vs-bolted-on.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/03-forward-deployed-engineer.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/04-institutional-ai.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/05-ai-governance-dpdp.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/06-why-a-limit-belongs-in-the-database.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/college-one-pager-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/college-outreach-copy-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/fqp-recruitment-copy-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/organisation-one-pager-v1.0.md | non-canonical-type |
+| 02_Functions/06_Business-Sales-and-GTM/START-HERE.md | non-canonical-type |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/I-equals-MC2-Doctrine-Extension.md | non-canonical-type |
 | 02_Functions/09_Customer-and-Product-Experience/Brand-Design/Voice-Tutor-Marketing-Content-v1.0.md | non-canonical-status; non-canonical-type |
 | 03_Verticals/04_Pharma-OS/pharma-os-vertical-intelligence-brief-v1.0.md | non-canonical-type; missing-version |
@@ -3156,6 +3237,14 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 03_Verticals/08_Edu-OS/09_Website-Dev/04_Fact-Base/TN-Education-Fact-Base-and-Exam-Premise-Correction-S-64.md | non-canonical-type; missing-version |
 | 03_Verticals/08_Edu-OS/edu-os-vertical-intelligence-brief-v1.0.md | non-canonical-type; missing-version |
 | 03_Verticals/08_Edu-OS/edu-os-website-content-spec-v1.0.md | non-canonical-type; missing-version |
+| 04_Personas/04_chropod/chropod-Scope-v1.0.md | missing-version |
+| 04_Personas/06_salespod/salespod-Scope-v1.0.md | non-canonical-type |
+| 04_Personas/07_cmopod/cmopod-Scope-v1.0.md | non-canonical-type |
+| 04_Personas/09_legalpod/legalpod-Scope-v1.0.md | missing-version |
+| 04_Personas/11_designpod/designpod-Scope-v1.0.md | missing-version |
+| 04_Personas/12_ethicspod/ethicspod-Scope-v1.0.md | missing-version |
+| 04_Personas/14_lumipod/lumipod-KB-Routing.md | missing-version |
+| 04_Personas/14_lumipod/lumipod-Scope-v1.0.md | non-canonical-type |
 | 06_Research/03_Vertical-Intelligence/Agri/Source-Research/agri-os-deep-research-report-v1.0.md | non-canonical-type; missing-version |
 | 06_Research/03_Vertical-Intelligence/Agri/agri-os-vertical-intelligence-brief-v1.0.md | non-canonical-type; missing-version |
 | 06_Research/03_Vertical-Intelligence/Clinic/Source-Research/clinic-os-deep-research-report-v1.0.md | non-canonical-type; missing-version |
@@ -3248,8 +3337,6 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13.md | non-canonical-status; non-canonical-type |
 | 07_Operations/Project-Tracking/Quintuple-Academy-Founder-Production-Release-Plan-Draft-v1.0.md | non-canonical-status; non-canonical-type |
 | 07_Operations/Project-Tracking/Quintuple-Academy-OpenCode-Source-Attested-Artifact-Handoff-v1.0.md | non-canonical-status; non-canonical-type |
-| 07_Operations/Recon-Reports/Stage-J.0-P1-021-Observability-Recon-2026-05-28.md | non-canonical-type |
-| 07_Operations/Recon-Reports/Stage-K.0-Vault-State-Recon-2026-06-08.md | non-canonical-type |
 | 07_Operations/Session-Summaries/Engineering-ctopod/ENG-CTOPOD-03.md | non-canonical-status; non-canonical-type |
 | 07_Operations/Session-Summaries/Engineering-ctopod/ENG-CTOPOD-04.md | non-canonical-status; non-canonical-type |
 | 07_Operations/Session-Summaries/MindFleet-Academy/MindFleet-Academy-Session-AP-S12-2026-08-20.md | non-canonical-type |
@@ -3285,7 +3372,12 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-platform-engineering-handoff.md | malformed-fence |
 | 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-tnsdc-demo-runbook.md | malformed-fence |
 | 02_Functions/03_Engineering-and-Technology/10_Runbooks/AWS-Console-Runbook-2026-11-02-v1.0.md | yaml-error: while scanning an alias |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/Design-Asset-Map.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/Design-Asset-State-Addendum-2026-08-20.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/P1-Discoverability-Workstream-v1.0.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/Website-Rebuild-State-Addendum-2026-08-20.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/DESIGN.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/brochure/README.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-01-design-system-and-global-chrome.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-02-home.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-03-CLOSED.md | no-frontmatter |
@@ -3306,8 +3398,34 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-08-studio.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-09-distribution.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-10-mindfleet.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-11-security.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-12-contact.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-13-contact-funnel-p0.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-14-reconciliation.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-15-global-qa.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-16-academy-brochure.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-17-deploy-order-brochure.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-18-arena2-build-closeout.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-19-closeout-round-2.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-20-academy-launch-host.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-21-handover-acceptance.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-22-v1-release-and-branch-consolidation.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-23-analytics-ruling.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-24-release-identity.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-25-home-deviations.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-26-deployment-shape-confirmed.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-27-aws-deployment-plan.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-28-runbook-env-and-migrations.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-29-production-cutover.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-30-release-v1.0.4-discovery.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-31-gsc-baseline-and-india-fde-plan.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-32-visibility-platform-plan.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-33-four-platform-rebuild-kit.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-34-profile-audit-anand-ganesan.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/B-35-day1-linkedin-profile-sheet.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/build-packages/HANDOFF.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/contact-and-lead-db-requirements-v1.0.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/contact-funnel-architecture-v0.1.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/legal-pages-copy-v1.0.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-image-direction-v0.1.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-wireframe-and-layout-spec-v1.0.md | no-frontmatter |
@@ -3324,10 +3442,6 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Website-Narrative-and-Funnel-Release-2026-08-20.md | no-frontmatter |
 | 02_Functions/04_People-and-Education/Compliance/statutory-compliance-audit-v1.1.md | yaml-error: while scanning an alias |
 | 02_Functions/04_People-and-Education/Policies/quintuple-code-of-conduct-v1.0.md | yaml-error: while scanning an alias |
-| 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Design-Asset-Map.md | no-frontmatter |
-| 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Design-Asset-State-Addendum-2026-08-20.md | no-frontmatter |
-| 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/P1-Discoverability-Workstream-v1.0.md | no-frontmatter |
-| 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Website-Rebuild-State-Addendum-2026-08-20.md | no-frontmatter |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/source-research/I = MC2 - Pressure-Testing the Energy-Intensity and De-Concentration Thesis.md | no-frontmatter |
 | 03_Verticals/02_Academy/01_Vision-and-Scope/01_Quintuple-Company-Foundation/START-HERE.md | no-frontmatter |
 | 03_Verticals/02_Academy/02_Product-and-Experience/01_Company-Wide-Brand-Identity/START-HERE.md | no-frontmatter |
@@ -3368,7 +3482,6 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-tech-pmo-arena2-b2c-t14-dispatch.md | no-frontmatter |
 | 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-tech-pmo-d11-provider-selection-proposal.md | no-frontmatter |
 | 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-tech-pmo-mac-dependency-register.md | no-frontmatter |
-| 03_Verticals/02_Academy/09_Engineering-and-Build/Tech-PMO/academy-tech-pmo-restart-status-and-log.md | yaml-error: while scanning a block scalar |
 | 03_Verticals/02_Academy/15_Team-Operations/AGENTS.md | no-frontmatter |
 | 03_Verticals/02_Academy/AGENTS.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | no-frontmatter |

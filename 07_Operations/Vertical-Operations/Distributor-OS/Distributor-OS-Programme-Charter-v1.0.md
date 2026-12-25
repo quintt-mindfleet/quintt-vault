@@ -15,7 +15,7 @@ related:
   - "[[Distributor-OS-ADR-DISPATCH-001-Dispatch-Lifecycle-Governance-Versioning-Lock-Gate-Optimistic-Concurrency-v1.0]]"
   - "[[Distributor-OS-ADR-EXEC-001-Staff-Execution-Correctness-Version-Pinned-Writes-Self-Access-Artifact-Integrity-v1.0]]"
   - "[[Distributor-OS-ADR-IDENTITY-RLS-001-Tenant-Isolation-and-Application-Identity-Mapping-v1.0]]"
-  - "[[Distributor-OS-Programme-State-March-2026-v1.0]]"
+  - "Distributor-OS-Programme-State-March-2026-v1.0"
   - "[[Distributor-OS-Release-Roadmap-Registry-v1.0]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
 vault_path: 07_Operations/Vertical-Operations/Distributor-OS/Distributor-OS-Programme-Charter-v1.0.md
@@ -26,7 +26,7 @@ tags: [distributor-os, pmo, programme-charter, execution-tracker, engineering, l
 
 > **This is the first PMO/execution tracker Distributor OS has had.** Two
 > prior documents exist and are both explicitly non-authoritative for
-> current state: [[Distributor-OS-Programme-State-March-2026-v1.0]] is
+> current state: Distributor-OS-Programme-State-March-2026-v1.0 is
 > archived (a pre-vault-era, 15-March-2026 snapshot referencing a repo
 > structure — `mindfleet-frontend`/`mindfleet-api`/`mindfleet-platform`/
 > `mindfleet-staff`/`mindfleet-qa`/`mindfleet-ai` — that no longer matches

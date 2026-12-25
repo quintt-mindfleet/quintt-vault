@@ -3,7 +3,7 @@ title: "Academy — Foundational Architecture Inventory and Gap Assessment"
 type: vertical-kb
 status: locked
 version: v1.0
-supersedes: "[[academy-foundational-architecture-inventory-and-gap-assessment-v0.1-archived-2026-11-23]]"
+supersedes: "academy-foundational-architecture-inventory-and-gap-assessment-v0.1-archived-2026-11-23"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP

@@ -23,7 +23,7 @@ related:
   - "[[Distributor-OS-API-Governance-v1.0]]"
   - "[[Distributor-OS-ADR-Governance-v1.0]]"
   - "[[Distributor-OS-Runbook-Standard-v1.0]]"
-  - "[[Distributor-OS-Programme-State-March-2026-v1.0]]"
+  - "Distributor-OS-Programme-State-March-2026-v1.0"
 vault_path: 03_Verticals/01_Distributor-OS/Distributor-OS-Master-KB-v1.0.md
 tags: [distributor-os, master-kb, vertical-overview, migrated-from-notion, review-pending]
 ---
@@ -95,7 +95,7 @@ Each repository carries its own engineering documentation (component specs, runb
 
 ## Build Status — Current Tracking
 
-Build status is tracked live in [[Distributor-OS-Programme-Charter-v1.0]] (07_Operations/Vertical-Operations/Distributor-OS/), not in this document. The March 2026 snapshot previously duplicated here ([[Distributor-OS-Programme-State-March-2026-v1.0]]) predates this engineering effort entirely (pre-D37) and was 7 months stale at removal — kept as an archived point-in-time artifact, not as current state.
+Build status is tracked live in [[Distributor-OS-Programme-Charter-v1.0]] (07_Operations/Vertical-Operations/Distributor-OS/), not in this document. The March 2026 snapshot previously duplicated here (Distributor-OS-Programme-State-March-2026-v1.0) predates this engineering effort entirely (pre-D37) and was 7 months stale at removal and has since been deleted; it survives only in git history, not as current state.
 
 As of the Charter's last update: Phase 1 backend ≈63% complete (schema, dispatch lifecycle, and Dispatch Planning Engine skeleton all built and tested; invoicing/payments rebuilt and adversarially verified; console↔API wiring and the async dispatch queue remain unbuilt). See the Charter's §2 (current build state) and §3 (decision register) for the authoritative detail and history.
 
@@ -143,4 +143,4 @@ flowchart TB
 - [[Distributor-OS-API-Governance-v1.0]]
 - [[Distributor-OS-ADR-Governance-v1.0]]
 - [[Distributor-OS-Runbook-Standard-v1.0]]
-- [[Distributor-OS-Programme-State-March-2026-v1.0]]
+- Distributor-OS-Programme-State-March-2026-v1.0
