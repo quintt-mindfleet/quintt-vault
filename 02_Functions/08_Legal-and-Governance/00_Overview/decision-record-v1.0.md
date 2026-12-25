@@ -2,7 +2,7 @@
 title: "Decision Record — Legal and Commercial Positions"
 type: decision-log
 status: draft
-version: v1.2
+version: v1.3
 last_updated: 2026-12-26
 review_cycle: 90d
 review_owner: Founder
@@ -43,7 +43,7 @@ Each entry gives the question, the options with their consequences, a recommenda
 
 **The cost of A, stated honestly:** the college must obtain and hold verifiable parental consent for any student under eighteen, and we must be able to show we did not process beyond instruction. That evidence burden lands on the platform — which is the governance-first argument in operational form.
 
-**Applied in draft, awaiting your confirmation:** the privacy notice and the institutional addendum are both written on option A. Reading and approving them *is* approving D-01.
+**DECIDED — 26 December 2026.** Option A was applied to the privacy notice and the institutional addendum, and both were approved with option A on their face. The institution is the fiduciary; we are the processor.
 
 **Blocks:** the DPDP addendum, the privacy notice, every college MoU.
 
@@ -79,7 +79,7 @@ Each entry gives the question, the options with their consequences, a recommenda
 
 **Recommendation: A**, with the two carve-outs named, and a hard rule: **never sign an uncapped instrument, at any size, for any buyer.**
 
-**Applied in draft, awaiting your confirmation:** consumer terms §12 caps at fees paid, which is option A.
+**DECIDED — 26 December 2026.** Option A was applied to consumer terms §12 and to clause 9 of both institutional instruments, and they were approved as drafted. Fees paid in the preceding 12 months, with data and IP carve-outs at 2×.
 
 **Blocks:** college MoU, organisation contract, DPDP addendum, instructor agreement.
 
@@ -99,7 +99,7 @@ Each entry gives the question, the options with their consequences, a recommenda
 
 **The product consequence, which is a real one:** if any feature profiles individual learners — adaptive sequencing, risk scoring, engagement nudges — it must be **disabled or degraded for under-18s**, because profiling is what the Act restricts. That is an engineering requirement flowing from a legal position, and it should reach the Academy build before a college cohort contains minors.
 
-**Applied in draft, awaiting your confirmation:** both instruments in wave 1 assume A, and the privacy notice states the 18+ rule on its face.
+**DECIDED — 26 December 2026.** Option A was applied to the privacy notice, the addendum and both institutional instruments, and they were approved as drafted. B2C is 18+; institutional minors carry the institution's verifiable parental consent; no behavioural monitoring of under-18s.
 
 **Blocks:** privacy notice, DPDP addendum, college MoU clause 6, the B2C age gate.
 
@@ -146,16 +146,18 @@ The comparison below is kept for the record of why. The reasoning that matters i
 | 3 | **The written policy** | Names, routes, timelines and confidentiality — the committee needs a document, not a conversation |
 | 4 | **Awareness** | Every person in the company must know who to approach and how |
 
-**Blocks:** the POSH policy document (wave 2), and the institutional questionnaire that will ask whether a committee exists.
+**Progress — 26 December 2026:** the policy is drafted at [[posh-policy-v1.0]] with both members named. The external member, the presider's written confirmation and the circulation record remain open, and the policy is not complete until they close.
+
+**Blocks:** the institutional questionnaire that will ask whether a committee exists, and whether it is properly composed.
 
 ## The record
 
 | # | Decision | Answer | Date | Applied to |
 |---|---|---|---|---|
-| D-01 | Data responsibility | _open_ — **A applied in both wave-1 instruments** | | DPDP addendum, privacy notice, MoU clause 6 |
+| D-01 | Data responsibility | **A — institution fiduciary, we processor** | 2026-12-26 | Privacy notice, addendum, MoU 7 | DPDP addendum, privacy notice, MoU clause 6 |
 | D-02 | Refund position | **15-day cooling-off · pro-rata by session · gateway fees absorbed** | 2026-11-07 | Refund policy v1.0 |
-| D-03 | Liability cap | _open_ — **A applied in consumer terms §12** | | All institutional instruments |
-| D-04 | Minors | _open_ — **A applied in the privacy notice** | | Privacy notice, addendum, age gate |
+| D-03 | Liability cap | **A — fees paid in 12 months; data and IP carve-outs at 2×** | 2026-12-26 | Terms §12, MoU 10, org 9 | All institutional instruments |
+| D-04 | Minors | **A — B2C 18+; institutional consent with the institution; no under-18 profiling** | 2026-12-26 | Notice §4, addendum §7, MoU 7.3 | Privacy notice, addendum, age gate |
 | D-05 | Payment provider | **Razorpay** | 2026-12-26 | Terms, privacy notice, addendum |
 | D-07 | GST | **Not registered; none charged now; registration before any institutional signature** | 2026-12-26 | Terms §4, MoU §3.4, organisation contract |
 | D-06 | POSH committee | **Srinidhi · Anu** (two named; external member and presiding officer still open) | 2026-12-25 | POSH policy, wave 2 |
@@ -180,6 +182,7 @@ All five          → four instruments at review-ready in one working week
 
 | Version | Date | Change |
 |---|---|---|
+| v1.3 | 2026-12-26 | D-01, D-03 and D-04 confirmed by the approval of all seven wave-1 instruments. **Four of seven positions now closed**; D-06 remains partly open (external member). |
 | v1.2 | 2026-12-26 | D-05 decided: Razorpay. D-07 added: GST position and trigger. |
 | v1.1 | 2026-12-25 | D-02 recorded as decided (15-day, ratified 7 Nov 2026). D-06 added: POSH committee with two named members. D-01, D-03 and D-04 marked as applied in the wave-1 drafts, awaiting confirmation by approval. |
 | v1.0 | 2026-12-24 | Formalised out of `00_Pre-Planning/pre-planning-founder-decisions-v0.1` when 08 was planned. Same five positions; consequences tightened, and each now names the instruments it blocks. |

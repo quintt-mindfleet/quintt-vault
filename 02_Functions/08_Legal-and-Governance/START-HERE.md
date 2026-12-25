@@ -2,7 +2,7 @@
 title: "START-HERE — Legal and Governance"
 type: orientation
 status: draft
-version: v1.1
+version: v1.2
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: legalpod
@@ -57,7 +57,7 @@ It produces the paper the company signs, and the positions it signs from. It doe
 
 ## 4. The folder
 
-*Folders exist because they hold documents. Three of these open when wave 2 earns them.*
+*Folders exist because they hold documents. `02_Corporate` opens when wave 2 earns it.*
 
 ```
 08_Legal-and-Governance/
@@ -67,9 +67,9 @@ It produces the paper the company signs, and the positions it signs from. It doe
 ├── 02_Corporate/           cap table · SHA · ESOP · board  (created with wave 2)
 ├── 03_Contracts/           MoU · organisation contract · consumer terms · refund policy
 ├── 04_Data-Privacy/        DPDP position · privacy notice · addendum · grievance
-├── 05_Employment/          agreements · POSH · contractor classification  (created with wave 2)
+├── 05_Employment/          agreements · POSH · contractor classification
 ├── 06_Intellectual-Property/  doctrine (Academy first) · register · assignments
-└── 07_Compliance/          obligations register · Academy readiness · disputes  (created with wave 2)
+└── 07_Compliance/          obligations register · filing status · disputes
 ```
 
 **Where things are now**
@@ -87,6 +87,9 @@ It produces the paper the company signs, and the positions it signs from. It doe
 | The college MoU instrument | [[college-mou-v1.0]] |
 | The organisation agreement and pilot | [[organisation-agreement-v1.0]] |
 | The grievance policy | [[grievance-redressal-policy-v1.0]] |
+| What the company must do, and when | [[compliance-obligations-register-v1.0]] |
+| What has actually been filed | [[statutory-filing-status-v1.0]] |
+| The POSH committee and its gaps | [[posh-policy-v1.0]] |
 | The college MoU brief | `04_Sales/mou-outline-college-v1.0` (sales artefact; the instrument lands here) |
 | What the B2C flow needs | `06_Assets-and-Copy/b2c-enrolment-flow-v1.0` §2 |
 | Whether a trademark exists | Nothing filed. Deferred to first revenue — blueprint §2 |
@@ -94,6 +97,8 @@ It produces the paper the company signs, and the positions it signs from. It doe
 ## 5. The instrument ladder, in one line each
 
 **1 drafted** → **2 review-ready** → **3 approved** → **4 in force.**
+
+Seven instruments reached state 3 on **26 December 2026**. None is in force yet: nothing is published, and nothing is signed.
 
 **State 3 is the Founder's signature on the document and the top of the ladder.** Approval at this stage is the Founder's, which is the ordinary practice for a company this size. A lawyer is a later quality pass, recorded in [[counsel-sweep-register-v1.0]], and **never a reason to leave something unwritten or a notice unpublished.**
 
@@ -103,7 +108,7 @@ Unpublished drafts carry the internal line: **DRAFT — awaiting Founder approva
 
 | Not true | Why | Unblocked by |
 |---|---|---|
-| **Seven instruments sit at state 2** | Drafted and complete; each waits on the Founder's approval, not on anything else | Reading and approving them |
+| **Seven instruments sit at state 3** | **Approved 26 December 2026.** Publishable and signable, pending a firm's later review | Publishing the four public pages; countersigning when a buyer appears |
 | **No counsel — and no blocker** | Deliberate sequencing, not oversight. The Founder approves; a firm reviews later | Counsel sweep register, then the engagement brief on first revenue |
 | **No trademark, no copyright registration** | No cash for filings | First revenue |
 | **POSH compliance unverified** | Whether an ICC is required depends on current headcount, which is a Founder-held fact | Founder confirmation in wave 2 |

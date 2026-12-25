@@ -1,7 +1,9 @@
 ---
 title: "Organisation Agreement — Programme Delivery and Pilot"
 type: legal-instrument
-status: draft
+status: living
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-26
 version: v1.0
 last_updated: 2026-12-26
 review_cycle: 180d
@@ -20,7 +22,7 @@ related:
   - "[[institutional-dpdp-addendum-v1.0]]"
   - "[[pricing-and-packaging-register-v1.0]]"
   - "[[decision-record-v1.0]]"
-instrument_state: 2
+instrument_state: 3
 applies_to: [institutional]
 cadence: "reviewed on any pricing change, and annually"
 measure: "pilot converted or closed within 60 days of pilot end"
@@ -30,7 +32,7 @@ tags: [legal, contract, organisation, pilot, instrument]
 
 # Organisation Agreement — Programme Delivery and Pilot
 
-> **DRAFT — awaiting Founder approval.** State 2 of 4. One instrument covers both the five-seat pilot and the engagement that follows, because a pilot signed under a different document is a pilot whose terms nobody can find later.
+> **APPROVED — 26 December 2026.** State 3 of 4. One instrument covers both the five-seat pilot and the engagement that follows, because a pilot signed under a different document is a pilot whose terms nobody can find later.
 >
 > **One blank remains** — the institutional refund position at Schedule A note 4, which is the Founder's call and not a drafting gap.
 

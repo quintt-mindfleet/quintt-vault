@@ -195,18 +195,18 @@ five positions (decision record)
 
 | Wave | Document | Owner | State |
 |---|---|---|---|
-| 0 | This blueprint · START-HERE · decision record · counsel sweep register | Founder | Draft |
-| 1 | College MoU | legalpod | **v1.0 — state 2** |
-| 1 | Organisation agreement and pilot | legalpod | **v1.0 — state 2** |
-| 1 | Consumer terms | legalpod | **v1.0 — state 2** |
-| 1 | Refund and cancellation policy | legalpod | **v1.0 — state 2** |
-| 1 | Privacy notice (DPDP) | legalpod | **v1.0 — state 2** |
-| 1 | Grievance redressal policy | legalpod | **v1.0 — state 2** |
-| 1 | Institutional DPDP addendum | legalpod | **v1.0 — state 2** |
-| 2 | Compliance obligations register | legalpod | Not started |
-| 2 | POSH position and ICC status note | Founder + `05_People` | Status unverified |
+| 0 | This blueprint · START-HERE · decision record · counsel sweep register | Founder | Approved (wave 0) |
+| 1 | College MoU | legalpod | **v1.1 — state 3, approved** |
+| 1 | Organisation agreement and pilot | legalpod | **v1.1 — state 3, approved** |
+| 1 | Consumer terms | legalpod | **v1.1 — state 3, approved** |
+| 1 | Refund and cancellation policy | legalpod | **v1.1 — state 3, approved** |
+| 1 | Privacy notice (DPDP) | legalpod | **v1.1 — state 3, approved** |
+| 1 | Grievance redressal policy | legalpod | **v1.1 — state 3, approved** |
+| 1 | Institutional DPDP addendum | legalpod | **v1.1 — state 3, approved** |
+| 2 | Compliance obligations register | legalpod | **v1.0 — state 2** |
+| 2 | POSH policy and ICC | Founder | **v1.0 — state 2**; two members named, external member open |
 | 2 | Employment agreement template | legalpod | Not started |
-| 2 | Statutory filing status (ROC, DIR-3, GST, Shops) | Founder + CS when appointed | Unverified |
+| 2 | Statutory filing status | Founder | **v1.0 — state 2**; six proven, eight unverified |
 | 3 | **IP doctrine (fresh, Academy-first)** | Founder + legalpod | To author; v1.0 doctrine superseded |
 | 3 | IP register | legalpod | Not started |
 | 3 | IP assignment audit | legalpod | Not started |

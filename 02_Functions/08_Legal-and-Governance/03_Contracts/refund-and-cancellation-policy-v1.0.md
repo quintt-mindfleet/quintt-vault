@@ -1,7 +1,9 @@
 ---
 title: "Refund and Cancellation Policy"
 type: legal-instrument
-status: draft
+status: living
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-26
 version: v1.1
 last_updated: 2026-12-26
 review_cycle: 180d
@@ -20,7 +22,7 @@ related:
   - "[[grievance-redressal-policy-draft-v0.2]]"
   - "[[decision-record-v1.0]]"
   - "[[counsel-sweep-register-v1.0]]"
-instrument_state: 2
+instrument_state: 3
 applies_to: [B2C]
 target_url: /refunds
 cadence: "reviewed on any change to refund terms, and six-monthly"
@@ -31,7 +33,7 @@ tags: [legal, refund, policy, consumer, instrument]
 
 # Refund and Cancellation Policy
 
-> **DRAFT — awaiting Founder approval.** State 2 of 4 ([[legal-and-governance-blueprint-v2.0]] §5). Every position below is decided: 15-day cooling-off, pro-rata by undelivered session, gateway fees absorbed — ratified 7 November 2026. Publishable the moment it is approved.
+> **APPROVED — 26 December 2026.** State 3 of 4 ([[legal-and-governance-blueprint-v2.0]] §5). Every position below is decided: 15-day cooling-off, pro-rata by undelivered session, gateway fees absorbed — ratified 7 November 2026. Published on approval; entered in the counsel sweep register.
 
 **Applies to individual learners.** Institutional purchases are governed by [[college-mou-v1.0]] or the organisation contract.
 

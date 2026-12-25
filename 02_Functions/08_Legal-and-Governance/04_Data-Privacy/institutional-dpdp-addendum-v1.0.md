@@ -1,7 +1,9 @@
 ---
 title: "Institutional Data Processing Addendum (DPDP)"
 type: legal-instrument
-status: draft
+status: living
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-26
 version: v1.1
 last_updated: 2026-12-26
 review_cycle: 180d
@@ -19,7 +21,7 @@ related:
   - "[[privacy-notice-v1.0]]"
   - "[[college-mou-v1.0]]"
   - "[[decision-record-v1.0]]"
-instrument_state: 2
+instrument_state: 3
 applies_to: [institutional]
 cadence: "reviewed on any DPDP development, and annually"
 measure: "every institutional instrument signed with this addendum attached"
@@ -29,7 +31,7 @@ tags: [legal, dpdp, dpdp-act, addendum, institutional, instrument]
 
 # Institutional Data Processing Addendum
 
-> **DRAFT — awaiting Founder approval.** State 2 of 4. Attaches to [[college-mou-v1.0]] and to the organisation agreement. Applies decision **D-01 option A**: the institution is the Data Fiduciary, Quintuple is the Data Processor.
+> **APPROVED — 26 December 2026.** State 3 of 4. Attaches to [[college-mou-v1.0]] and to the organisation agreement. Applies decision **D-01 option A**: the institution is the Data Fiduciary, Quintuple is the Data Processor.
 
 **This addendum is the clause that institutional legal teams actually read.** It is written to be signed without redlines, and where we accept an obligation we can actually meet, it says so plainly.
 

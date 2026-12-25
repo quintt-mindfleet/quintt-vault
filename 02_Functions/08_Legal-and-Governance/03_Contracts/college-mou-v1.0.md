@@ -1,7 +1,9 @@
 ---
 title: "Memorandum of Understanding — Institutional Programme Delivery"
 type: legal-instrument
-status: draft
+status: living
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-26
 version: v1.1
 last_updated: 2026-12-26
 review_cycle: 180d
@@ -20,7 +22,7 @@ related:
   - "[[institutional-dpdp-addendum-v1.0]]"
   - "[[pricing-and-packaging-register-v1.0]]"
   - "[[decision-record-v1.0]]"
-instrument_state: 2
+instrument_state: 3
 applies_to: [institutional]
 cadence: "reviewed on any pricing change, and annually"
 measure: "days from verbal agreement to countersignature"
@@ -30,9 +32,9 @@ tags: [legal, mou, institutional, contract, instrument]
 
 # Memorandum of Understanding — Institutional Programme Delivery
 
-> **DRAFT — awaiting Founder approval.** State 2 of 4. Built from the sales brief [[mou-outline-college-v1.0]], which supplies the commercial schedule and stays in `04_Sales`. This document is the instrument; that one is the reasoning.
+> **APPROVED — 26 December 2026.** State 3 of 4. Built from the sales brief [[mou-outline-college-v1.0]], which supplies the commercial schedule and stays in `04_Sales`. This document is the instrument; that one is the reasoning.
 >
-> **One blank remains:** the refund position for an institutional cohort (Schedule A, note 3). GST is settled at D-07 — exclusive, with registration a precondition of countersignature.
+> Refund position for an institutional cohort is fixed at Schedule A note 4: tranche 1 non-refundable once onboarding begins, tranche 2 not payable on pre-start cancellation, pro-rata by delivered session after start.
 
 ---
 

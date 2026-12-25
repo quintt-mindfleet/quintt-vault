@@ -2,7 +2,7 @@
 title: "Counsel Sweep Register"
 type: registry
 status: living
-version: v1.1
+version: v1.3
 last_updated: 2026-12-26
 review_cycle: 30d
 review_owner: legalpod
@@ -38,13 +38,15 @@ tags: [legal, register, counsel, governance]
 
 | # | Instrument | Version | Approved | Priority | The question a firm must answer |
 |---|---|---|---|---|---|
-| 1 | [[refund-and-cancellation-policy-v1.0]] | v1.0 | _pending_ | **High** — governs money out | Is a 15-day cooling-off plus pro-rata by session compliant for a digital service delivered over time? |
-| 2 | [[consumer-terms-of-service-v1.0]] | v1.0 | _pending_ | **High** | GST treatment; enforceability of exclusive Chennai jurisdiction against a consumer; adequacy of the fees-paid cap |
-| 3 | [[privacy-notice-v1.0]] | v1.0 | _pending_ | **High** — DPDP live 13 May 2027 | Is "performance of contract" the right basis for purchase data, or must it be consent? Are the 30-day and 72-hour clocks aligned to the notified Rules? |
-| 4 | [[institutional-dpdp-addendum-v1.0]] | v1.0 | _pending_ | **High** — every college signs it | Does the processor framing hold where the Institution is a trust or society rather than a university? Is the annual summary enough for a fiduciary's oversight duty? |
-| 5 | [[college-mou-v1.0]] | v1.0 | _pending_ | **High** — first revenue | Does clause 6.3's consent warranty actually move liability to the Institution? Is the 2× carve-out multiple sensible at 30 seats? |
-| 6 | [[grievance-redressal-policy-v1.0]] | v1.0 | _pending_ | Medium | Do the §5 clocks meet the notified Rules? Does a named officer plus a shared mailbox satisfy the Act, or is a dedicated address expected? |
-| 7 | [[organisation-agreement-v1.0]] | v1.0 | _pending_ | **High** — first B2B revenue | Is the 7-day pilot cancellation cutoff a valid charge or a penalty? Does the pilot-to-engagement structure create procurement issues for public bodies? |
+| 1 | [[refund-and-cancellation-policy-v1.0]] | v1.0 | 2026-12-26 | **High** — governs money out | Is a 15-day cooling-off plus pro-rata by session compliant for a digital service delivered over time? |
+| 2 | [[consumer-terms-of-service-v1.0]] | v1.0 | 2026-12-26 | **High** | GST treatment; enforceability of exclusive Chennai jurisdiction against a consumer; adequacy of the fees-paid cap |
+| 3 | [[privacy-notice-v1.0]] | v1.0 | 2026-12-26 | **High** — DPDP live 13 May 2027 | Is "performance of contract" the right basis for purchase data, or must it be consent? Are the 30-day and 72-hour clocks aligned to the notified Rules? |
+| 4 | [[institutional-dpdp-addendum-v1.0]] | v1.0 | 2026-12-26 | **High** — every college signs it | Does the processor framing hold where the Institution is a trust or society rather than a university? Is the annual summary enough for a fiduciary's oversight duty? |
+| 5 | [[college-mou-v1.0]] | v1.0 | 2026-12-26 | **High** — first revenue | Does clause 6.3's consent warranty actually move liability to the Institution? Is the 2× carve-out multiple sensible at 30 seats? |
+| 6 | [[grievance-redressal-policy-v1.0]] | v1.0 | 2026-12-26 | Medium | Do the §5 clocks meet the notified Rules? Does a named officer plus a shared mailbox satisfy the Act, or is a dedicated address expected? |
+| 7 | [[organisation-agreement-v1.0]] | v1.0 | 2026-12-26 | **High** — first B2B revenue | Is the 7-day pilot cancellation cutoff a valid charge or a penalty? Does the pilot-to-engagement structure create procurement issues for public bodies? |
+
+| 8 | [[posh-policy-v1.0]] | v1.0 | not yet at state 3 | **High** — a complaint would test it | Is a two-member committee with an external member sufficient at this headcount? Are the §5 timelines aligned to the framework? |
 
 ## What a firm is asked to do on engagement
 
@@ -69,5 +71,7 @@ tags: [legal, register, counsel, governance]
 
 | Version | Date | Change |
 |---|---|---|
+| v1.3 | 2026-12-26 | POSH policy entered (wave 2). |
+| v1.2 | 2026-12-26 | **All seven instruments approved by the Founder on 26 December 2026** and now awaiting a firm. The review brief is complete. |
 | v1.1 | 2026-12-26 | Organisation agreement and grievance policy v1.0 added; seven instruments pending approval. GST added as a standing question. |
 | v1.0 | 2026-12-25 | Created with wave 1. Six instruments entered on drafting; all approvals pending. |

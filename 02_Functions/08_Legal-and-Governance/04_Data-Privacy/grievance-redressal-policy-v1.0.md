@@ -1,7 +1,9 @@
 ---
 title: "Grievance Redressal Policy"
 type: legal-instrument
-status: draft
+status: living
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-26
 version: v1.0
 last_updated: 2026-12-26
 review_cycle: 180d
@@ -20,7 +22,7 @@ related:
   - "[[consumer-terms-of-service-v1.0]]"
   - "[[refund-and-cancellation-policy-v1.0]]"
   - "[[counsel-sweep-register-v1.0]]"
-instrument_state: 2
+instrument_state: 3
 applies_to: [B2C, institutional]
 target_url: /grievance
 cadence: "reviewed six-monthly, and on any complaint pattern"
@@ -31,7 +33,7 @@ tags: [legal, grievance, redressal, dpdp, instrument]
 
 # Grievance Redressal Policy
 
-> **DRAFT — awaiting Founder approval.** State 2 of 4. One thing to confirm before publication: that **Karthick Saravanan** is content to be publicly named as Grievance Officer. A name published on a policy page is a commitment, and the officer should give it knowingly.
+> **APPROVED — 26 December 2026.** State 3 of 4. One thing to confirm before publication: that **Karthick Saravanan** is content to be publicly named as Grievance Officer. A name published on a policy page is a commitment, and the officer should give it knowingly.
 
 ---
 

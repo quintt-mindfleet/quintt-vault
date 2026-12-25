@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 66 |
+| Documents with a calendar cycle | 69 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 1 |
-| Scheduled beyond 30 days | 65 |
+| Scheduled beyond 30 days | 68 |
 | Documents with no cycle set | 2710 |
 | Malformed review fields | 0 |
 
@@ -52,6 +52,8 @@ _No event-only documents._
 
 | Document | Title | Owner | Next review | Triggers |
 |---|---|---|---|---|
+| `02_Functions/08_Legal-and-Governance/07_Compliance/compliance-obligations-register-v1.0.md` | Compliance Obligations Register | legalpod | 2027-01-25 (in 31d) | gst-registration, cs-appointment, dpdp-rules, headcount-change |
+| `02_Functions/08_Legal-and-Governance/07_Compliance/statutory-filing-status-v1.0.md` | Statutory Filing Status | Founder | 2027-01-25 (in 31d) | cs-appointment, filing-completed, gst-registration |
 | `00_Vault-System/Function-Branch-Kit/03-lumi-onboarding-business-sales-and-gtm-v1.0.md` | Lumi Onboarding — Business, Sales and GTM | Founder | 2027-03-24 (in 89d) | doc-set-change, price-change, stage-change |
 | `02_Functions/06_Business-Sales-and-GTM/START-HERE.md` | Business, Sales & GTM — Start Here | Founder | 2027-03-24 (in 89d) | doc-set-change |
 | `02_Functions/06_Business-Sales-and-GTM/00_Function-Overview/function-completion-ledger-v1.0.md` | Function Completion Ledger — Business, Sales and GTM | Founder | 2027-03-24 (in 89d) | doc-set-change, ratification, stage-change |
@@ -112,6 +114,7 @@ _No event-only documents._
 | `02_Functions/08_Legal-and-Governance/03_Contracts/consumer-terms-of-service-v1.0.md` | Consumer Terms of Service | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, pricing-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/institutional-dpdp-addendum-v1.0.md` | Institutional Data Processing Addendum (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, college-mou-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/privacy-notice-v1.0.md` | Privacy Notice (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, instrument-change |
+| `02_Functions/08_Legal-and-Governance/05_Employment/posh-policy-v1.0.md` | Prevention of Sexual Harassment — Policy and Interna | Founder | 2027-06-24 (in 181d) | committee-change, complaint, posh-amendment |
 | `02_Functions/08_Legal-and-Governance/03_Contracts/organisation-agreement-v1.0.md` | Organisation Agreement — Programme Delivery and Pilo | legalpod | 2027-06-24 (in 181d) | pricing-change, dpdp-rules, instrument-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/grievance-redressal-policy-v1.0.md` | Grievance Redressal Policy | legalpod | 2027-06-24 (in 181d) | dpdp-rules, officer-change, complaint-pattern |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |

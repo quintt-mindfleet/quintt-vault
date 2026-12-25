@@ -1,7 +1,9 @@
 ---
 title: "Privacy Notice (DPDP)"
 type: legal-instrument
-status: draft
+status: living
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-26
 version: v1.1
 last_updated: 2026-12-26
 review_cycle: 180d
@@ -20,7 +22,7 @@ related:
   - "[[institutional-dpdp-addendum-v1.0]]"
   - "[[grievance-redressal-policy-draft-v0.2]]"
   - "[[decision-record-v1.0]]"
-instrument_state: 2
+instrument_state: 3
 applies_to: [B2C]
 target_url: /privacy
 cadence: "reviewed on any sub-processor change, and six-monthly"
@@ -31,7 +33,7 @@ tags: [legal, privacy, dpdp, consent, instrument]
 
 # Privacy Notice
 
-> **DRAFT — awaiting Founder approval.** State 2 of 4 ([[legal-and-governance-blueprint-v2.0]] §5). Written against the Digital Personal Data Protection Act, 2023 and the Consumer Protection (E-Commerce) Rules, 2020. Enforceable obligations under the Act begin **13 May 2027**; this notice is published before that date, not after it.
+> **APPROVED — 26 December 2026.** State 3 of 4 ([[legal-and-governance-blueprint-v2.0]] §5). Written against the Digital Personal Data Protection Act, 2023 and the Consumer Protection (E-Commerce) Rules, 2020. Enforceable obligations under the Act begin **13 May 2027**; this notice is published before that date, not after it.
 
 ---
 

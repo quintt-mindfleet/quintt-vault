@@ -1,7 +1,9 @@
 ---
 title: "Consumer Terms of Service"
 type: legal-instrument
-status: draft
+status: living
+ratified_by: Anand Ganesan (Founder & MD)
+ratified_date: 2026-12-26
 version: v1.1
 last_updated: 2026-12-26
 review_cycle: 180d
@@ -20,7 +22,7 @@ related:
   - "[[privacy-notice-v1.0]]"
   - "[[grievance-redressal-policy-draft-v0.2]]"
   - "[[decision-record-v1.0]]"
-instrument_state: 2
+instrument_state: 3
 applies_to: [B2C]
 target_url: /terms
 cadence: "reviewed on any pricing or programme change, and six-monthly"
@@ -31,7 +33,7 @@ tags: [legal, terms, consumer, contract, instrument]
 
 # Consumer Terms of Service
 
-> **DRAFT — awaiting Founder approval.** State 2 of 4 ([[legal-and-governance-blueprint-v2.0]] §5). No placeholders remain. GST is stated as it actually is — none charged while unregistered — and Razorpay is named.
+> **APPROVED — 26 December 2026.** State 3 of 4 ([[legal-and-governance-blueprint-v2.0]] §5). No placeholders remain. GST is stated as it actually is — none charged while unregistered — and Razorpay is named.
 
 **Applies to individual learners.** Institutional purchases are governed by [[college-mou-v1.0]] or the organisation agreement.
 
