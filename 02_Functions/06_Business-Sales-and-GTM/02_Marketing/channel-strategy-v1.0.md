@@ -36,7 +36,7 @@ tags: [strategy, channels, marketing, distribution, cadence]
 
 The founder writes on LinkedIn. That is the only place where original thinking is produced. Instagram, Facebook, X and the company page are distributions of it. The website holds the argument permanently; Google finds it; the entity records tell machines who we are.
 
-This is not a lack of ambition. It is the only structure that survives one operator at six to eight hours a day — and every channel run badly is worse than one channel run well.
+This is not a lack of ambition. It is the only structure that survives an incharge at six to eight hours a day — and every channel run badly is worse than one channel run well.
 
 ---
 

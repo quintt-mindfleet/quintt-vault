@@ -36,7 +36,7 @@ tags: [register, pricing, packaging, commercial, deal-desk]
 
 1. **One price per lane.** A price quoted to one college is quotable to the next. No bespoke deals below floor.
 2. **Discount is applied to list, never invented.** List is the ceiling; the floor is list −30%. Nothing exists between the floor and zero.
-3. **The floor is absolute and Founder-owned.** Below floor is Tier 3. The operator does not negotiate there, and does not say "let me check" — it says "I'll come back to you", then escalates.
+3. **The floor is absolute and Founder-owned.** Below floor is Tier 3. The incharge does not negotiate there, and does not say "let me check" — it says "I'll come back to you", then escalates.
 4. **Published prices are never reduced.** Launch pricing ends on a date or a count, never on pressure.
 5. **Every price excludes GST at 18%.** The quote states it separately. No quote ever shows a tax-inclusive figure as the headline.
 
@@ -123,7 +123,7 @@ This is the highest-value lane and the one that requires the most discipline in 
 | Item | Rule |
 |---|---|
 | Price | **Per deployment.** Quoted by the Founder only |
-| Floor | Not published. The operator may not quote, estimate or hint at a figure |
+| Floor | Not published. The incharge may not quote, estimate or hint at a figure |
 | Path | Discovery → demonstration → scoping → Founder quote → procurement |
 
 Government is a strategic lane. It is never priced by analogy to college per-seat rates, because the deliverable is a deployment, not a cohort.
@@ -201,7 +201,7 @@ A quote missing any of these is not sent.
 
 ## §11 — Register maintenance
 
-- **Owner:** cfopod. **Custodian of accuracy:** the B.S.G operator.
+- **Owner:** cfopod. **Custodian of accuracy:** the B.S.G incharge.
 - **Reviewed:** monthly, at the unit-economics meeting. Discussed, not necessarily changed.
 - **Amended:** by Founder ruling only, with a version bump and changelog entry.
 - **Every exception** is logged below and in `07_Operations/Decision-Log/` with the deal, the reason, and who approved it. An unlogged exception is a policy breach, not a precedent.

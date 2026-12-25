@@ -62,7 +62,7 @@ Three sources, in priority order:
 
 ## §3 — Eligibility
 
-Scored 1 point per criterion. **Four of six required to be assessed.** Scored by the operator, reviewed by the Founder.
+Scored 1 point per criterion. **Four of six required to be assessed.** Scored by the incharge's team, reviewed by the Founder.
 
 | # | Criterion | Threshold |
 |---|---|---|
@@ -86,7 +86,7 @@ Criterion 4 is a hard gate, not a point. Nobody is certified for a programme the
 | 3 | Programme completion verified against platform records | chropod | 2 days |
 | 4 | Teach-back assessment, 30 minutes, recorded | Founder or delegate | 45 min |
 | 5 | Decision issued in writing — certified, conditionally certified, or declined with reasons | Founder | 5 days |
-| 6 | Certification agreement signed; panel entry created | legalpod + operator | 5 days |
+| 6 | Certification agreement signed; panel entry created | legalpod + incharge | 5 days |
 
 **Declines are always in writing, always with reasons.** A declined faculty member who understands why is a future candidate; one who is ignored is a critic in a small market.
 

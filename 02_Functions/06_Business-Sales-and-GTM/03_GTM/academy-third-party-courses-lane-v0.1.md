@@ -143,7 +143,7 @@ Manual onboarding is the constraint, not demand.
 | Client review cycles | 6–10 |
 | **Total** | **42–62 hours** |
 
-At 160 operator hours a month, **two courses per quarter** is the sustainable ceiling alongside selling and delivery. Any commitment beyond that is a Founder decision to take capacity from another lane, and it must be named as such.
+At the function's current hours, **two courses per quarter** is the sustainable ceiling alongside selling and delivery. Any commitment beyond that is a Founder decision to take capacity from another lane, and it must be named as such.
 
 ---
 

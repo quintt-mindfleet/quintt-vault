@@ -39,7 +39,7 @@ The register has one vulnerability that no tool fixes: it is written by whoever 
 
 This is not administrative tidiness. A register written from memory is a register of impressions, and the pipeline standard's entire structure of staged evidence collapses if the evidence is reconstructed.
 
-The second purpose is handover. One operator holds this function today. When a second person, an agent, or a delivery pod picks up an account, the register is the only continuity that exists. A record that only makes sense to its author is a record that has already been lost.
+The second purpose is handover. Accountability sits with one incharge, and the work is done by a team of two or three, which means the register is read by people who were not in the room. When a second person, an agent, or a delivery pod picks up an account, the register is the only continuity that exists. A record that only makes sense to its author is a record that has already been lost.
 
 ---
 

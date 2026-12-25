@@ -27,7 +27,7 @@ tags: [sales, pipeline, forecast, salespod, operating-doc]
 
 **One rule governs this document.** A stage is a claim about evidence that exists, not a claim about how the conversation felt. Everything below is machinery for enforcing that sentence.
 
-> **Operating Card.** **Owner:** salespod (agent), executed by the B.S.G operator. **Trigger:** any account entered, advanced, or lost. **Inputs:** the institutional playbook's stage model, the pricing register, dated artefacts. **Output:** an accurate pipeline register and a weekly forecast of three numbers. **Cadence:** updated as events occur; read Monday; hygiene Friday. **Measure:** forecast accuracy against cash collected.
+> **Operating Card.** **Owner:** salespod (agent), executed by the B.S.G incharge and their reportees. **Trigger:** any account entered, advanced, or lost. **Inputs:** the institutional playbook's stage model, the pricing register, dated artefacts. **Output:** an accurate pipeline register and a weekly forecast of three numbers. **Cadence:** updated as events occur; read Monday; hygiene Friday. **Measure:** forecast accuracy against cash collected.
 
 ---
 

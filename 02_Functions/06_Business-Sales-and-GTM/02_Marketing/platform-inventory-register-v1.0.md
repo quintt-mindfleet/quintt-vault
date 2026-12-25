@@ -165,7 +165,7 @@ Everything not on this list is either Defer or Skip, and that is deliberate.
 | 6 | Entity records (Crunchbase, DPIIT, Udyam, Tracxn) | Complete once, maintain monthly | Operator |
 | 7 | Instagram / Facebook / X | Derived from LinkedIn | Operator |
 
-**Six surfaces, roughly four hours a week.** If the operator cannot hold that, the answer is to cut a surface — never to run six badly.
+**Six surfaces, roughly four hours a week.** If the function cannot hold that, the answer is to cut a surface — never to run six badly.
 
 ---
 

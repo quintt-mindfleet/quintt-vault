@@ -60,6 +60,8 @@ Nine assets. Each has one owner and a staleness date, because an enablement kit 
 
 Not a reading list. A sequence with a deliverable at the end of each day, because reading the vault is not the job.
 
+**Day 5 belongs to the incharge.** Reportees stop at Day 4: they work accounts and the register, and the account-opening and pipeline targets are the incharge's to set. A reportee who skips to Day 5 without a target list is being asked to improvise, which is the incharge's failure, not theirs.
+
 | Day | Read | Then do | Deliverable |
 |---|---|---|---|
 | **1** | [[START-HERE]] §2–§5 · [[business-sales-and-gtm-blueprint-v2.0]] §2, §2a, §3, §5 | Write, in your own words, what we sell and to whom, in four sentences | Four sentences, checked against §2a by the Founder |

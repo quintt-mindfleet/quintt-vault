@@ -2,7 +2,7 @@
 title: "Institutional Playbook — College and Organisation Lanes"
 type: playbook
 status: draft
-version: v1.0
+version: v1.1
 last_updated: 2026-12-24
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -91,7 +91,9 @@ Both lanes run the same eight stages. Only the qualification criteria and the co
 
 ## §4 — The weekly activity model
 
-One operator, 160 hours a month. These are the numbers that produce pipeline; everything else is preparation.
+These are **per-person** numbers for a full-time operator, and the baseline from which the incharge sets each reportee's line. Everything else is preparation.
+
+A team of three does not treble the output — coordination takes a share of it, and the incharge's own selling time falls as reporting rises. The incharge sets the team total monthly and reports it against the same measures.
 
 | Activity | Weekly | Monthly |
 |---|---|---|
@@ -164,7 +166,7 @@ Written from [[proposal-and-quote-template-v1.0]]. Rules:
 
 The commercial schedule must contain: parties and legal entity · programme and hours · seat count and price · GST treatment · payment schedule · start window · delivery mode · faculty assignment basis · cancellation and refund position · data and DPDP processing basis · certificate terms · validity.
 
-`legalpod` drafts; the **Founder signs**; `cfopod` invoices the first tranche. The operator never signs and never sends an instrument the Founder has not seen.
+`legalpod` drafts; the **Founder signs**; `cfopod` invoices the first tranche. The incharge never signs and never sends an instrument the Founder has not seen.
 
 ---
 
@@ -178,7 +180,7 @@ On signature, notify three pods in the same message:
 | **chropod** | Cohort size, programme, start window, institution contact, faculty requirement |
 | **pmopod** | Onboarding project record |
 
-The operator's job ends at signature. **Do not stay in delivery conversations** — it delays starts and blurs accountability. If delivery slips, chropod escalates.
+The sales function's job ends at signature. **Do not stay in delivery conversations** — it delays starts and blurs accountability. If delivery slips, chropod escalates.
 
 ---
 
@@ -206,4 +208,5 @@ One number is watched weekly and reported to the Monday review: **proposals issu
 
 | Version | Date | Change |
 |---|---|---|
+| v1.1 | 2026-12-24 | Founder correction applied: activity numbers are per person, and the incharge sets each reportee's line and the team total. "Operator" replaced by "incharge" where it meant accountability. |
 | v1.0 | 2026-12-24 | Created. Eight-stage model, qualification scorecards, weekly activity model sized to one operator, first-meeting script, objection library for both lanes, handoff and anti-patterns. |

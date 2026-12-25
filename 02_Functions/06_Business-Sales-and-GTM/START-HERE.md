@@ -49,7 +49,8 @@ Find yourself in this table. Open the document in the third column. Do the thing
 | If you are… | Your job this week | Open | First action |
 |---|---|---|---|
 | **Founder & MD** | Ratify pricing, sign instruments, hold Tier 3 | [[business-sales-and-gtm-blueprint-v2.0]] §7 | Review the register of decisions awaiting you |
-| **B.S.G operator** (dedicated, 6–8 h/day) | Convert the waitlist; build institutional pipeline | [[enablement-kit-v1.0]] §2, then [[pipeline-and-forecast-standard-v1.0]] | Start the five-day path, Day 1 |
+| **B.S.G incharge** (6–8 h/day, leads 2–3 reportees) | Own the function's cash number; delegate the work below | [[enablement-kit-v1.0]] §2, then [[pipeline-and-forecast-standard-v1.0]] | Start the five-day path, Day 1 |
+| **B.S.G reportee** (2–3 people, reporting to the incharge) | Work the accounts, the register, and the cohort calendar they are assigned | [[enablement-kit-v1.0]] §2, Days 1–4 | Day 1: four sentences on what we sell, checked by the incharge |
 | **salespod** (agent) | Pipeline truth, forecast, deal desk | [[salespod-Scope-v1.0]] + [[pipeline-and-forecast-standard-v1.0]] | Read §2 (the gate) and §4 (forecast) before touching a record |
 | **cmopod** (agent) | Brand, channels, content, enablement | `01_Brand/` + `02_Marketing/` *(Wave 1, 3)* | Check the message house before writing anything public |
 | **cfopod** (agent) | Revenue recognition, invoicing, unit economics | `05_Finance` (separate function) | Confirm the invoice instrument for lane in question |
@@ -58,7 +59,9 @@ Find yourself in this table. Open the document in the third column. Do the thing
 | **designpod** (agent) | Creative execution | `04_Assets/` + `09_Customer-and-Product-Experience` | Confirm brand system before producing |
 | **ethicspod** (agent) | Claims, case studies, testimonials | Claim register | Gate every customer-referencing claim |
 
-> **Note on pods.** The pods are mixed human-and-agent roles. A pod charter defines *authority*, not headcount. Where a pod has no dedicated human, the Founder or the B.S.G operator holds that authority until it is delegated.
+> **Note on pods.** The pods are mixed human-and-agent roles. A pod charter defines *authority*, not headcount. Where a pod has no dedicated human, the Founder or the B.S.G incharge holds that authority until it is delegated.
+
+> **Note on the team.** The incharge is accountable for the function and does not do all of its work. Two or three reportees work the same vault, take their assignments from the incharge, and use the same six stages and the same register. Nothing in this folder assumes a single person at a desk.
 
 ---
 
@@ -179,7 +182,7 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 | Brand and marketing strategy | **Live** — v1.0, the function's messaging authority |
 | Government lane | **Outline only** by design — strategic, unquotable |
 | Brand & marketing strategy v1.0 | Awaiting — Wave 1 |
-| B.S.G operator | 1 dedicated person, 6–8 h/day |
+| B.S.G team | 1 incharge (6–8 h/day, accountable) + 2–3 reportees (execute) |
 | Cash on hand | Nil. First cash event is waitlist conversion at launch. |
 
 ---

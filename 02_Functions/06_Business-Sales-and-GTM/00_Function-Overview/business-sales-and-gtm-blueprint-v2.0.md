@@ -2,7 +2,7 @@
 title: "Business, Sales & GTM — Blueprint v2.0"
 type: function-blueprint
 status: draft
-version: v2.0
+version: v2.1
 supersedes: "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
 last_updated: 2026-12-24
 owner: Anand Ganesan (Founder & MD)
@@ -62,13 +62,14 @@ Facts, not aspirations. This section is why the plan looks the way it does.
 | Fact | Consequence |
 |---|---|
 | **Cash on hand: nil.** AWS credits ~$800 remaining of $1,000 | No paid acquisition until revenue. Every lane must be zero-cash to start |
-| **One dedicated B.S.G operator, 6–8 h/day** | ~160 h/month total capacity. This ceiling sets the plan, not ambition |
+| **One B.S.G incharge, 6–8 h/day, leading a team of 2–3 reportees** | ~160 h/month total capacity. This ceiling sets the plan, not ambition |
 | **B2C waitlist: 10–15 learners via Founder word of mouth** | The first cash event, and the only reliable one this month |
 | **Academy is live and is the first vertical** | All doctrine is company-wide; all *execution* instantiates Academy first |
 | **Website live; GBP, GSC, Bing, LinkedIn, Instagram, Facebook, X exist** | Discoverability is instrumented; conversion instruments are not |
 | **Distribution: zero customers, contract cancelled, not a priority** | Parked lane. No playbook, no content, no spend |
 | **India only for two quarters** | Language, price band, payment rails, GST and DPDP constrain every playbook |
-| **No sales hires** | Coverage is the Founder plus one operator until Stage 5 |
+| **The function is led, not solo** | An incharge owns the number and delegates; 2–3 reportees execute against the same stages, register, and standards. Capacity is the team's hours, not one person's |
+| **No sales hires beyond the incharge's team** | Coverage is the Founder plus the incharge and 2–3 reportees; the incharge is accountable, reportees execute, all of them work the vault |
 
 ---
 
@@ -173,7 +174,7 @@ Stage-gated on cash, not on calendar. A stage does not begin because a date arri
 
 **Quarterly themes.** Q1 — *launch and prove*. Q2 — *repeat and systematise*.
 
-**Capacity allocation, one operator, 160 h/month:**
+**Capacity allocation — the function's team, incharge-led.** The incharge carries 6–8 h/day and assigns work to 2–3 reportees. The shares below are the function's total hours, not one person's:
 
 | Activity | Share | Why |
 |---|---|---|
@@ -283,4 +284,5 @@ Each document carries an Operating Card: **owner pod · trigger · inputs · out
 
 | Version | Date | Change |
 |---|---|---|
+| v2.1 | 2026-12-24 | Founder correction: the function is **led, not solo**. One incharge is accountable and leads 2–3 reportees who work the same vault; capacity is the team's hours, not one person's 160. §2 and §6 amended; references to a single operator replaced across the function. |
 | v2.0 | 2026-12-24 | Replaces v1.0 in full. Company-wide mandate with Academy as first instantiation. Five lanes plus one parked; B2C repositioned as proof engine, not revenue engine. Cash-gated six-month plan. Pod authority tiers with a single 30% discount rule. Pricing rules with market anchors and a proof-linked ladder. Measures tree with explicit anti-measures. |

@@ -31,7 +31,7 @@ The confusion to kill at the start: **"QBR" means two things in this function, a
 
 | | **Quarter Review** | **Account Review** |
 |---|---|---|
-| Who | Internal — Founder, B.S.G operator, pods | External — the institution's sponsor and curriculum owner |
+| Who | Internal — Founder, B.S.G incharge, reportees, pods | External — the institution's sponsor and curriculum owner |
 | When | End of quarter, 90 minutes | Day 90 of every delivery, 30 minutes |
 | Purpose | Decide what the function does differently next quarter | Decide what happens after this cohort |
 | Output | One page, three decisions | One page, four asks |
@@ -95,7 +95,7 @@ Two quarter reviews in the six-month horizon. That is deliberate: a monthly busi
 
 ## §3 — The Account Review: 30 minutes, four asks
 
-Held at day 90 of delivery, with the sponsor who signed and the curriculum or engineering owner who runs it. The B.S.G operator attends; the delivery lead presents outcomes.
+Held at day 90 of delivery, with the sponsor who signed and the curriculum or engineering owner who runs it. The incharge attends with the reportee who owns the account; the delivery lead presents outcomes.
 
 **The shape of the meeting.**
 

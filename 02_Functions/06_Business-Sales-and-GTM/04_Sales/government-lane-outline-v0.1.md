@@ -38,7 +38,7 @@ tags: [playbook, government, b2g, strategic, procurement]
 | No deployment, no reference, no empanelment | Nothing to cite in a procurement response |
 | Procurement cycles run 6–18 months | Cannot fund a company that needs cash in weeks |
 | The deliverable is per deployment, not per seat | Not comparable to college or organisation pricing |
-| One operator, no bid-writing capacity | A tender response would consume months of the only sales resource |
+| A small sales team, no bid-writing capacity | A tender response would consume months of the only sales resource |
 
 **The company's government value is strategic, not financial.** A demonstration to a department is credibility with colleges and organisations. It is also the slowest path to cash in the portfolio.
 
@@ -84,7 +84,7 @@ Government meetings are not discovery calls; they are briefings to a person with
 | Relationship and briefing | Founder |
 | Demonstration | Founder |
 | Scoping | Founder + ctopod (technical feasibility) |
-| Pricing | **Founder only.** Never the operator |
+| Pricing | **Founder only.** Never the incharge |
 | Instrument and procurement response | legalpod drafts; Founder signs |
 
 ---
