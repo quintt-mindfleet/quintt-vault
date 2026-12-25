@@ -18,7 +18,6 @@ persona_routing:
   - cmopod
 related:
   - "[[business-sales-and-gtm-blueprint-v2.0]]"
-  - "[[function-completion-ledger-v1.0]]"
   - "[[_FLAGGED-08-not-started]]"
 vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/00_Function-Overview/function-completion-ledger-v1.0.md"
 tags: [function, ledger, closure, business-sales-and-gtm]

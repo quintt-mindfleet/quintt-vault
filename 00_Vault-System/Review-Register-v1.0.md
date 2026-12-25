@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 61 |
+| Documents with a calendar cycle | 58 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
-| Due within 30 days | 1 |
-| Scheduled beyond 30 days | 60 |
+| Due within 30 days | 2 |
+| Scheduled beyond 30 days | 56 |
 | Documents with no cycle set | 2901 |
 | Malformed review fields | 0 |
 
@@ -40,7 +40,8 @@ _Nothing overdue._
 
 | Document | Title | Owner | Next review | Triggers |
 |---|---|---|---|---|
-| `08_Legal-and-Governance/instruments-register-v0.1.md` | Instruments Register | legalpod | 2027-01-23 (in 29d) | dpdp-rules, instrument-change |
+| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/_FLAGGED-08-not-started.md` | FLAGGED — 08 Legal and Governance is not started | Founder | 2027-01-23 (in 29d) | planning-session, doc-set-change |
+| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/pre-planning-instruments-map-v0.1.md` | Pre-planning — Instruments Map | Founder | 2027-01-23 (in 29d) | planning-session, counsel-opinion |
 
 ## 4 — Event-triggered
 
@@ -54,6 +55,7 @@ _No event-only documents._
 |---|---|---|---|---|
 | `00_Vault-System/Function-Branch-Kit/03-lumi-onboarding-business-sales-and-gtm-v1.0.md` | Lumi Onboarding — Business, Sales and GTM | Founder | 2027-03-24 (in 89d) | doc-set-change, price-change, stage-change |
 | `02_Functions/06_Business-Sales-and-GTM/START-HERE.md` | Business, Sales & GTM — Start Here | Founder | 2027-03-24 (in 89d) | doc-set-change |
+| `02_Functions/06_Business-Sales-and-GTM/00_Function-Overview/function-completion-ledger-v1.0.md` | Function Completion Ledger — Business, Sales and GTM | Founder | 2027-03-24 (in 89d) | doc-set-change, ratification, stage-change |
 | `02_Functions/06_Business-Sales-and-GTM/02_Marketing/channel-strategy-v1.0.md` | Channel Strategy | cmopod | 2027-03-24 (in 89d) | channel-close, platform-change |
 | `02_Functions/06_Business-Sales-and-GTM/02_Marketing/platform-inventory-register-v1.0.md` | Platform Inventory Register | cmopod | 2027-03-24 (in 89d) | platform-change |
 | `02_Functions/06_Business-Sales-and-GTM/02_Marketing/geo/geo-and-ai-visibility-v1.0.md` | GEO and AI Visibility | cmopod | 2027-03-24 (in 89d) | search-surface, stale-stat |
@@ -65,14 +67,13 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Personal_Insights.md` | LinkedIn Personal Page Insights — Anand Ganesan | cmopod | 2027-03-24 (in 89d) | stale-stat |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/b2c-enrolment-flow-v1.0.md` | B2C Enrolment Flow | Founder | 2027-03-24 (in 89d) | payment-provider, legal |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/fqp-recruitment-copy-v1.0.md` | FQP Recruitment Copy Pack | cmopod | 2027-03-24 (in 89d) | rate-card |
+| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/pre-planning-founder-decisions-v0.1.md` | Pre-planning — Founder Decisions, Legal and Commerci | legalpod | 2027-03-24 (in 89d) | dpdp-rules, counsel-opinion, instrument-change |
 | `04_Personas/06_salespod/salespod-KB-Routing.md` | salespod KB Routing v2.0 | salespod | 2027-03-24 (in 89d) | doc-set-change, price-change |
 | `04_Personas/06_salespod/salespod-Prompt-v1.0.md` | salespod — Prompt v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change |
 | `04_Personas/06_salespod/salespod-Scope-v1.0.md` | salespod — Scope v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change, product-release |
 | `04_Personas/07_cmopod/cmopod-KB-Routing.md` | cmopod KB Routing v2.0 | cmopod | 2027-03-24 (in 89d) | doc-set-change, platform-change |
 | `04_Personas/07_cmopod/cmopod-Scope-v1.0.md` | cmopod — Scope v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
 | `04_Personas/07_cmopod/cmopod-Prompt-v1.0.md` | cmopod — Prompt v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
-| `08_Legal-and-Governance/START-HERE.md` | START-HERE — Legal and Governance | legalpod | 2027-03-24 (in 89d) | dpdp-rules, instrument-change, doc-set-change |
-| `08_Legal-and-Governance/founder-decisions-legal-v0.1.md` | Founder Decisions — Legal and Commercial Positions | legalpod | 2027-03-24 (in 89d) | dpdp-rules, counsel-opinion, instrument-change |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 179d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 179d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
@@ -107,10 +108,6 @@ _No event-only documents._
 | `04_Personas/14_lumipod/lumipod-Scope-v1.0.md` | lumipod — Scope v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 364d) | product-release |
-| `02_Functions/06_Business-Sales-and-GTM/01_Brand/narrative/MindFleet-Narrative-Doctrine-v0.1.md` | MindFleet — Narrative Doctrine v0.1 | cmopod | 2027-12-24 (in 364d) | product-release |
-| `02_Functions/06_Business-Sales-and-GTM/01_Brand/narrative/Quintuple-Master-Narrative-v0.1.md` | Quintuple Technology — Master Narrative v0.1 | cmopod | 2027-12-24 (in 364d) | product-release |
-| `02_Functions/06_Business-Sales-and-GTM/01_Brand/narrative/Quintuple-Narrative-Hierarchy-v0.1.md` | Quintuple Narrative Hierarchy — Single Source of Tru | cmopod | 2027-12-24 (in 364d) | product-release |
-| `02_Functions/06_Business-Sales-and-GTM/02_Marketing/content-standards/Human-Voice-Standard-Research-Briefing-2026-08-11.md` | Human-Voice Content Standard — Research Briefing v1. | cmopod | 2027-12-24 (in 364d) | vocabulary-drift |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 364d) | tender-cycle |
 
 ## 6 — No cycle set (the debt)
