@@ -2,7 +2,7 @@
 title: "Function Completion Ledger — Business, Sales and GTM"
 type: standing-index
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-12-24
 review_cycle: 90d
 review_owner: Founder
@@ -84,13 +84,15 @@ That is the function. It is sixty pages of reading and about four hours, which i
 
 | Blocker | What it stops | Owner | Where it is tracked |
 |---|---|---|---|
-| **Five legal positions** — data responsibility, refund, liability cap, minors, payment provider | Every instrument. Therefore every signature. Therefore Stage 0 and all cash | **Founder** | `02_Functions/08_Legal-and-Governance/00_Overview/decision-record-v1.0` |
-| **Counsel** | Publishing the four legal drafts that already exist | Founder | `_FLAGGED-08-not-started` §4 |
+| ~~**Five legal positions**~~ — **CLEARED 26 December 2026** | Data responsibility, refund, liability cap, minors and payment provider are all decided; four further positions (GST, IP ownership, brand estate, ESOP) were added and closed. See `decision-record-v1.0` | — | `02_Functions/08_Legal-and-Governance/00_Overview/decision-record-v1.0` |
+| ~~**Counsel**~~ — **CLEARED 26 December 2026** | The Founder's ruling is that Founder approval is the approval: counsel is a later quality pass recorded in the sweep register, never a blocker on drafting or publication | — | `counsel-sweep-register-v1.0` |
 | **Unit economics** | Any claim about margin per cohort | `05_Finance` (deferred) | — |
 | **Blog route** | Six citable pages have nowhere to publish | Website programme | GEO standard §5 |
 | **"First 500" wording** | How the launch cap is published | Founder | Enrolment flow §4 |
 
-**The honest summary:** the function can find buyers, qualify them, and hold a conversation tomorrow. It cannot sign anyone, because nothing can be signed. That is not a documentation gap — it is four instruments and one counsel engagement.
+**The honest summary, rewritten 26 December 2026:** the function can find buyers, qualify them, and hold a conversation — and it can now **sign**. Six instruments sit at state 3, approved by the Founder: the college MoU, the organisation agreement and pilot, consumer terms, the refund policy, the privacy notice and the DPDP addendum. The blocker on Stage 0 is no longer paper. It is publication and countersignature.
+
+**Standing conditions on that clearance:** GST registration precedes any institutional signature (D-07), and no instrument is sent or signed until the Founder acts. The remaining 06 blockers — unit economics, blog route, "first 500" wording — are untouched by 08.
 
 ---
 
@@ -117,4 +119,5 @@ That is the function. It is sixty pages of reading and about four hours, which i
 
 | Version | Date | Change |
 |---|---|---|
+| v1.1 | 2026-12-26 | Blocker review after 08 closed its authoring waves: the five positions and the counsel blocker are cleared; the summary is rewritten because 06 can now sign. Two rows retired, not deleted. |
 | v1.0 | 2026-12-24 | Created on closure of the authoring programme (waves 0–4 plus assets). 41 documents accounted for: 40 ratified or retired, 1 blocked. Ledger, deliberate retirements, blockers with owners, external dependencies. |

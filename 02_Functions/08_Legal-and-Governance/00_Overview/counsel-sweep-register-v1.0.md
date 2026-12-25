@@ -2,7 +2,7 @@
 title: "Counsel Sweep Register"
 type: registry
 status: living
-version: v1.5
+version: v1.8
 last_updated: 2026-12-26
 review_cycle: 30d
 review_owner: legalpod
@@ -52,6 +52,12 @@ tags: [legal, register, counsel, governance]
 
 | 10 | [[assignment-deed-founder-v1.0]] | v1.0 | not yet at state 3 | **High** — execute before anything else | Can s.57 moral rights be waived? Does the retrospective language in 2.3 hold against third parties? What stamp duty applies in Tamil Nadu? |
 
+| 11 | [[founder-agreement-v2.0]] | v2.0 | not yet at state 3 | Medium | Does the MD appointment need a fresh resolution? Is the indemnity fundable? Does Schedule B satisfy promoter-contribution documentation, or is a valuation needed? |
+| 12 | [[shareholders-agreement-v1.0]] | v1.0 | not yet at state 3 | **High** — the cap table's rules | Is a spouse holding 5% promoter group requiring disclosure? Is the 75% drag enforceable against a 5% holder? Is arbitration better than exclusive jurisdiction? |
+| 13 | [[esop-scheme-v1.0]] | v1.0 | not yet at state 3 | Medium | Are consultant options permissible as drafted? Trust or direct issue at scale? Pool as issued or fully diluted capital? |
+
+| 14 | [[contractor-ip-assignment-v1.0]] | v1.0 | not yet at state 3 | Low | Anything missing that a freelance designer would challenge — particularly Schedule 1 disclosure? |
+
 ## What a firm is asked to do on engagement
 
 1. **Review the seven instruments above** against the decision record, and mark each clause *confirmed*, *amend*, or *delete*.
@@ -75,6 +81,9 @@ tags: [legal, register, counsel, governance]
 
 | Version | Date | Change |
 |---|---|---|
+| v1.8 | 2026-12-26 | Wave 4: contractor form, contract register, counsel brief, completion ledger. |
+| v1.7 | 2026-12-26 | Corporate pack entered: founder agreement v2.0, SHA, ESOP, vesting options. |
+| v1.6 | 2026-12-26 | Founder agreement entered; deed widened to v1.1; IP doctrine authored. |
 | v1.5 | 2026-12-26 | Assignment deed entered; wave 3 opened. |
 | v1.4 | 2026-12-26 | Employment agreement template entered; wave 2 complete. |
 | v1.3 | 2026-12-26 | POSH policy entered (wave 2). |
