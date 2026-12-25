@@ -1,7 +1,7 @@
 ---
 title: Human-Voice Content Standard — Research Briefing v1.0
 type: research-briefing
-status: draft
+status: archived
 version: v1.0
 last_updated: 2026-08-11
 review_cycle: 365d
@@ -27,6 +27,8 @@ routing_note: >
   with the Human-Voice Content Standard (HV-1) it informs. Supersedes the general
   06_Research/_Initiative-Packages/ holding location.
 ---
+
+> **HISTORICAL RECORD — not doctrine.** The research behind the human-voice standard as it was written in August 2026. Retained as evidence of how the standard was derived, and kept in place rather than moved to `09_Archive` because the standard it supports is still live. Do not cite it as a current position.
 
 # Human-Voice Standard: Pre-Publication Research Briefing
 **Prepared for Quintuple Technology content gate | As-of date: 11 August 2026**

@@ -1,7 +1,7 @@
 ---
 title: "Business, Sales & GTM — Start Here"
 type: function-kb
-status: draft
+status: living
 version: v0.1
 last_updated: 2026-12-24
 review_cycle: 90d
@@ -142,7 +142,7 @@ Folders exist because they hold documents. Nothing here is an empty scaffold.
 | What a new operator reads, and in what order | [[enablement-kit-v1.0]] |
 | How faculty get certified and paid | [[fqp-programme-v1.0]] |
 | What to send a client | [[proposal-and-quote-template-v1.0]] |
-| What legal decisions are blocking revenue | [[founder-decisions-legal-v0.1]] |
+| What legal decisions are blocking revenue | [[pre-planning-founder-decisions-v0.1]] — **input only, 08 is unstarted** |
 | What an AI engine should quote us saying | `06_Assets-and-Copy/citable-pages/` (six pages, 01–06) |
 | How we become visible to AI answer engines | [[geo-and-ai-visibility-v1.0]] |
 
@@ -163,7 +163,22 @@ The legacy `Marketing-Discipline/` and `LinkedIn-Analytics/` folders were dissol
 
 ---
 
-## 6. Working with an agent
+## 6. What is not yet true
+
+The function is complete as documentation and incomplete as a business. Four things are not true yet, and none of them is a gap in this folder:
+
+| Not true | Why | Tracked in |
+|---|---|---|
+| **Nothing can be signed** | No executable instrument exists. The college MoU is a brief; the organisation contract and DPDP addendum are unwritten | `02_Functions/08_Legal-and-Governance/00_Pre-Planning/_FLAGGED-08-not-started` |
+| **Five positions are undecided** | Data responsibility, refund, liability cap, minors, payment provider | `pre-planning-founder-decisions-v0.1` |
+| **The citable pages cannot publish** | No blog route exists on the site | GEO standard §5 |
+| **No margin claims can be made** | Unit economics are deferred to `05_Finance` | — |
+
+**Practical consequence:** an incharge can build pipeline to S5 — proposal in hand, decision date agreed — and no further. That is a legitimate first month, and it is the right preparation for the day the paper exists.
+
+The full accounting of every document, its state, and what blocks it: [[function-completion-ledger-v1.0]].
+
+## 7. Working with an agent
 
 When you hand a task to a pod, give it four things and refuse to proceed without them:
 
@@ -194,7 +209,7 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 
 ---
 
-## 7. Lumi — the first run
+## 8. Lumi — the first run
 
 **Lumi is this branch's trainer, not its author.** She teaches how to read the function; she writes nothing, ever.
 
@@ -209,6 +224,7 @@ Every agent output is a **draft for a named human**. Pods do not send, sign, pub
 
 | Version | Date | Change |
 |---|---|---|
+| v0.4 | 2026-12-24 | Function closed: all drafts ratified or retired; §6 rewritten as "what is not yet true" with the four blockers and their owners; ledger added. |
 | v0.3 | 2026-12-24 | Founder ratified seven documents on review (blueprint v2.1, brand strategy, inventory register, channel strategy, content operations, GEO standard, third-party lane). State table updated to separate ratified from authored. FR-1 closed. |
 | v0.2 | 2026-12-24 | Added §7 (Lumi first-run). Corrected the state table: charter is v2.1, and a stale "brand strategy awaiting Wave 1" row was removed because the strategy shipped. |
 | v0.1 | 2026-12-24 | Created. Routes three reader types (human, agent, hybrid), fixes the authority map, states the four jobs, publishes the operating clock, and marks the legacy corpus. |

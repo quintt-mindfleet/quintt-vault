@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Technology — Master Narrative v0.1"
 type: framework
-status: draft
+status: superseded
 version: v0.1
 last_updated: 2026-08-11
 review_cycle: 365d
@@ -20,6 +20,8 @@ related:
 vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/01_Brand/narrative/Quintuple-Master-Narrative-v0.1.md"
 tags: [narrative, synthesis, quintuple, company-story, master]
 ---
+
+> **LINEAGE — superseded as doctrine.** Kept for provenance only. Superseded by [[brand-and-marketing-strategy-v1.0]] and [[corporate-narrative-and-messaging-framework-v0.2]]. Do not cite from this document; it describes a company that has since changed shape.
 
 # Quintuple Technology — Master Narrative v0.1
 

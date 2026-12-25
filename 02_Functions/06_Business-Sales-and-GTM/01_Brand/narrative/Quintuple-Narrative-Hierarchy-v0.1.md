@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Narrative Hierarchy — Single Source of Truth"
 type: framework
-status: draft
+status: superseded
 version: v0.8
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
@@ -22,6 +22,8 @@ related:
   - "[[Human-Voice-Content-Standard-v0.1]] (HV-1 — voice/tone gate, applies downstream of this)"
 tags: [narrative, canon-source, company-identity, quintuple, mindfleet, distributor-os, edu-os, academy]
 ---
+
+> **LINEAGE — superseded as doctrine.** Kept for provenance only. Superseded by [[brand-and-marketing-strategy-v1.0]] and [[corporate-narrative-and-messaging-framework-v0.2]]. Do not cite from this document; it describes a company that has since changed shape.
 
 # Quintuple Narrative Hierarchy — Single Source of Truth
 

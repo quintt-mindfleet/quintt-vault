@@ -1,6 +1,6 @@
 ---
-title: "Founder Decisions — Legal and Commercial Positions"
-type: decision-record
+title: "Pre-planning — Founder Decisions, Legal and Commercial"
+type: pre-planning-note
 status: living
 version: v0.1
 last_updated: 2026-12-24
@@ -17,11 +17,13 @@ access: full-read-all-team
 persona_routing:
   - legalpod
   - masterpod
-vault_path: "Quintuple-KB/08_Legal-and-Governance/founder-decisions-legal-v0.1.md"
+vault_path: "Quintuple-KB/02_Functions/08_Legal-and-Governance/00_Pre-Planning/pre-planning-founder-decisions-v0.1.md"
 tags: [legal, decisions, dpdp, stage-0, founder]
 ---
 
-# Founder Decisions — Legal and Commercial Positions
+> **PRE-PLANNING INPUT. NOT DOCTRINE, AND NOT RATIFIED.** These five positions were drafted so that 06 could name what it is waiting for. They are recommendations with consequences attached, written for 08's planning session. Nothing here has been decided, and no instrument may be built on it until the Founder answers the record at the end of the document.
+
+# Pre-planning — Founder Decisions, Legal and Commercial
 
 **Five decisions. They stand between this company and its first rupee.** Each is a position that legalpod cannot choose, salespod cannot improvise, and a counterparty will test.
 
@@ -166,6 +168,3 @@ All five              → four instruments drafted, reviewed, and executable in 
 |---|---|---|
 | v0.1 | 2026-12-24 | Created. Five positions with options, consequences and recommendations; the dependency sequence from decision to first revenue; an empty decision record. |
 
----
-
-**Ratified 24 December 2026** by Anand Ganesan, Founder & MD, as the framework and the five recommendations. *The five decisions inside remain open* — the record table is the record, and nothing is decided until an answer is written into it.

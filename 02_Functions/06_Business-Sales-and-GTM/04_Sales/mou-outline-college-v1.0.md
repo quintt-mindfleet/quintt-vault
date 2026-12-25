@@ -32,7 +32,7 @@ tags: [sales, mou, legal, contract, legalpod]
 
 > **THIS IS AN OUTLINE, NOT AN INSTRUMENT.** It says what each clause must accomplish and which decisions belong to the Founder. It is not legal advice, it has no operative language, and it must not be sent to an institution. legalpod produces the executable document from this brief, and the Founder signs it.
 
-> **Gap closed, 24 December 2026.** `08_Legal-and-Governance` now exists. This brief stays in `04_Sales` as a sales artefact because sales supplies the commercial schedule; the executable instruments are produced in the legal home, listed in `instruments-register-v0.1`, and every one of them depends on `founder-decisions-legal-v0.1`.
+> **Gap closed, 24 December 2026.** `08_Legal-and-Governance` now exists. This brief stays in `04_Sales` as a sales artefact because sales supplies the commercial schedule; the executable instruments belong to 08, which is **flagged and unstarted** — see `02_Functions/08_Legal-and-Governance/00_Pre-Planning/_FLAGGED-08-not-started.md` — and every one of them depends on the five positions in `pre-planning-founder-decisions-v0.1`.
 
 > **Operating Card.** **Owner:** legalpod drafts, Founder signs, salespod supplies the commercial schedule. **Trigger:** a written proposal accepted, or S5 reached with a named blocker. **Inputs:** signed-off proposal, pricing register, cohort schedule. **Output:** a countersigned instrument that finance can invoice against. **Cadence:** quarterly review. **Measure:** days from verbal agreement to countersignature.
 

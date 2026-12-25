@@ -650,7 +650,7 @@ Any output that approaches legal advice triggers mandatory human counsel escalat
 
 **What this persona must now do that it did not before.** Three instruments are missing and all three are legalpod's: the executable college MoU, the enrolment terms, and the privacy notice. The versions archived on 13 November 2026 are superseded and must not be reused or lightly edited.
 
-**Closed 24 December 2026.** `08_Legal-and-Governance` now exists: [[instruments-register-v0.1]] lists nine instruments with zero executable, and [[founder-decisions-legal-v0.1]] holds the five positions blocking them. The MoU brief stays in `04_Sales` as a sales artefact; the executable instruments are produced here.
+**Corrected 24 December 2026.** `02_Functions/08_Legal-and-Governance` has existed all along, holding a predecessor blueprint, eight corporate registrations, and an IP doctrine. It is **flagged and unstarted**: no planning session has been held, nothing in it is doctrine, and it holds two pre-planning notes — `_FLAGGED-08-not-started`, `pre-planning-founder-decisions-v0.1`, `pre-planning-instruments-map-v0.1`. Four instruments already exist as drafts inside `11_Website-Program/03_Legal/`, awaiting counsel. The MoU brief stays in `04_Sales` as a sales artefact.
 
 **Boundary.** The data-responsibility position (controller/processor, minors, liability cap, refund position) is a Founder decision. legalpod drafts against it; it does not choose it.
 
