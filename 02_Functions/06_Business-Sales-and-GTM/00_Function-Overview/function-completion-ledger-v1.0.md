@@ -84,7 +84,7 @@ That is the function. It is sixty pages of reading and about four hours, which i
 
 | Blocker | What it stops | Owner | Where it is tracked |
 |---|---|---|---|
-| **Five legal positions** — data responsibility, refund, liability cap, minors, payment provider | Every instrument. Therefore every signature. Therefore Stage 0 and all cash | **Founder** | `02_Functions/08_Legal-and-Governance/00_Pre-Planning/pre-planning-founder-decisions-v0.1` |
+| **Five legal positions** — data responsibility, refund, liability cap, minors, payment provider | Every instrument. Therefore every signature. Therefore Stage 0 and all cash | **Founder** | `02_Functions/08_Legal-and-Governance/00_Overview/decision-record-v1.0` |
 | **Counsel** | Publishing the four legal drafts that already exist | Founder | `_FLAGGED-08-not-started` §4 |
 | **Unit economics** | Any claim about margin per cohort | `05_Finance` (deferred) | — |
 | **Blog route** | Six citable pages have nowhere to publish | Website programme | GEO standard §5 |

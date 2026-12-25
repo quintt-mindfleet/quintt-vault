@@ -2,7 +2,7 @@
 title: "I=MC² Doctrine Extension — Thesis Defensibility & Pressure-Test Boundaries"
 type: doctrine-extension
 doc_kind: doctrine-extension
-status: draft
+status: superseded
 version: v0.2
 canon_version: n/a
 last_updated: 2026-06-02
@@ -35,6 +35,8 @@ related:
   - "[[Autonomous-Enterprise]]"
   - "[[2.1.3-I-equals-MC2]]"
 ---
+
+> **SUPERSEDED — 24 December 2026, pending a fresh doctrine.** The Founder's ruling is that the IP doctrine is reauthored from scratch with Academy as the first subject, because the existing doctrine predates the current product. Nothing here is a current position; it is retained only until wave 3 replaces it, and then it is deleted.
 
 # I=MC² Doctrine Extension — Thesis Defensibility & Pressure-Test Boundaries
 

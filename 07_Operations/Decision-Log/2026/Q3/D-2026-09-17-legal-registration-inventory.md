@@ -37,7 +37,7 @@ agreement (flagged **active-pending-renewal**, term lapsed 10-Aug-2026, renewal 
 
 ## Decision
 
-1. All records created under `02_Functions/08_Legal-and-Governance/Registrations/` and
+1. All records created under `02_Functions/02_Functions/08_Legal-and-Governance/01_Registrations/` and
    attributed to **Quintuple Technology Private Limited** only (the DSC is a person-level
    Founder credential, not entity-scoped).
 2. **Registration schema:** no legal-instrument record convention pre-existed in the vault.

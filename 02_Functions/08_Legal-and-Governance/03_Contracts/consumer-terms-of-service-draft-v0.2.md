@@ -15,6 +15,7 @@ vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-P
 tags: [legal, terms, consumer, contract]
 ---
 
+> **08 / state 1 — drafted, not reviewed.** Moved here from the website programme on 24 December 2026. Instrument watermark: **DRAFT — NOT FOR EXECUTION. Prepared without counsel for review by an Indian advocate.** Publication waits for state 4.
 # L2 — Consumer Terms of Service
 
 **DRAFT v0.1 · NOT FOR PUBLICATION · REQUIRES INDIAN COUNSEL REVIEW**

@@ -1,0 +1,148 @@
+---
+title: "Decision Record — Legal and Commercial Positions"
+type: decision-log
+status: draft
+version: v1.0
+last_updated: 2026-12-24
+review_cycle: 90d
+review_owner: Founder
+last_reviewed: 2026-12-24
+review_triggers: [counsel-review, dpdp-rules, instrument-change]
+owner: Anand Ganesan (Founder & MD)
+function: 08_Legal-and-Governance
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing:
+  - legalpod
+  - masterpod
+vault_path: "Quintuple-KB/02_Functions/08_Legal-and-Governance/00_Overview/decision-record-v1.0.md"
+tags: [legal, decisions, dpdp, record]
+---
+
+# Decision Record — Legal and Commercial Positions
+
+**Five positions. Every instrument in this folder depends on at least one.** They are recorded here so that no position is ever invented in a meeting, and so that a firm reviewing our paper sees the reasoning rather than the residue.
+
+Each entry gives the question, the options with their consequences, a recommendation marked as mine, and the line to answer with.
+
+> **Status.** All five are **open**. Nothing has been decided, nothing has been applied to a document, and an instrument drafted before an answer exists is a draft in state 1 — not a proposal to a counterparty.
+
+---
+
+## D-01 — Who is responsible for student data
+
+**The question.** When a college sends a roster, are we a processor acting on its instruction, or a fiduciary responsible for the data in our own right?
+
+| Option | Consequence |
+|---|---|
+| **A — Institution is fiduciary, we are processor** | Matches how the product works: they hold the parent and student relationship, we hold a platform. Caps our exposure to our own acts |
+| **B — We are fiduciary** | We answer to the regulator for consent we never collected, in a relationship we do not own. Requires consent machinery, a grievance officer, a much larger compliance surface |
+| **C — Joint** | Every regulator question becomes a negotiation with the counterparty mid-incident |
+
+**Recommendation: A.** It is the truthful description of the architecture, and DPDP's own structure supports it — the institution is the Data Fiduciary, we are the Data Processor.
+
+**The cost of A, stated honestly:** the college must obtain and hold verifiable parental consent for any student under eighteen, and we must be able to show we did not process beyond instruction. That evidence burden lands on the platform — which is the governance-first argument in operational form.
+
+**Blocks:** the DPDP addendum, the privacy notice, every college MoU.
+
+---
+
+## D-02 — The refund position
+
+**The question.** Someone pays, then wants out. What happens?
+
+| Option | B2C | Institutional | Consequence |
+|---|---|---|---|
+| **A — Cooling-off, then no refund** | Full refund within 7 days if no module completed; none after | Second tranche refunded if the cohort never starts; first non-refundable once curriculum onboarding begins | Simple to administer, protects cash, defensible at ₹17,500 |
+| **B — Pro-rata by modules** | Proportional to unstarted modules | By session | Fairer on paper; an accounting exercise every time, at volume we do not have |
+| **C — No refunds** | None | None | Cheapest to run, hardest to sell; chargebacks cost more than the refund |
+
+**Recommendation: A**, plus a single reschedule right inside twelve months — it costs nothing and removes most of the anger that produces a refund request.
+
+**Blocks:** consumer terms, refund policy, college MoU clause 9, organisation contract.
+
+---
+
+## D-03 — The liability cap
+
+**The question.** What is the most we can be made to pay if something goes wrong?
+
+| Option | Form | Consequence |
+|---|---|---|
+| **A — Cap at fees paid** | Fees paid under the instrument in the preceding 12 months; carve-outs for DPDP breach and IP indemnity at 2× | Negotiable, standard, what an institutional legal team expects |
+| **B — Fixed figure** | e.g. ₹10,00,000 regardless of contract size | A ₹2,25,000 pilot carrying a ₹10,00,000 cap is worse for us than A |
+| **C — Uncapped** | None | Uninsurable and indefensible; no firm will endorse it, and no client should accept it |
+
+**Recommendation: A**, with the two carve-outs named, and a hard rule: **never sign an uncapped instrument, at any size, for any buyer.**
+
+**Blocks:** college MoU, organisation contract, DPDP addendum, instructor agreement.
+
+---
+
+## D-04 — Students under eighteen
+
+**The question.** DPDP requires **verifiable parental consent** for children and restricts behavioural monitoring and targeted advertising at them. Do we accept under-18 learners, and who carries the consent?
+
+| Option | Consequence |
+|---|---|
+| **A — B2C is 18+; institutional cohorts may include minors via the institution** | Moves the consent machinery to the party with the parent relationship. Keeps our B2C surface simple |
+| **B — B2C accepts 16+ with guardianship proof** | Real engineering and a support burden, for a data category we do not need in a first cohort |
+| **C — No under-18s anywhere** | Cuts out much of the college market, where second and third-year students are often seventeen |
+
+**Recommendation: A.**
+
+**The product consequence, which is a real one:** if any feature profiles individual learners — adaptive sequencing, risk scoring, engagement nudges — it must be **disabled or degraded for under-18s**, because profiling is what the Act restricts. That is an engineering requirement flowing from a legal position, and it should reach the Academy build before a college cohort contains minors.
+
+**Blocks:** privacy notice, DPDP addendum, college MoU clause 6, the B2C age gate.
+
+---
+
+## D-05 — The payment provider
+
+**The question.** Which instrument turns a waitlist reply into cash? Nothing can be collected until this exists.
+
+| Candidate | What must be verified, not assumed |
+|---|---|
+| **Razorpay** | Per-transaction rate · settlement timing · GST invoice adequacy · refund flow |
+| **Cashfree** | Same, plus whether invoice generation is native or exported |
+| **Instamojo** | Whether it supports the GST fields finance needs |
+
+**Recommendation:** run a thirty-minute setup test on two candidates and choose on five criteria — UPI and cards · GST-compliant invoice or an export that reaches finance without hand-keying · webhooks or export that updates the register · a refund path a human can execute · an Indian entity carrying the PCI obligation.
+
+**The rule that decides it:** finance must be able to reconcile without a spreadsheet built by hand. Cost is a consideration, not the criterion. No spend without the Founder, and no commitment beyond month-to-month.
+
+**Blocks:** Stage 0 entirely. No provider, no payment link, no revenue.
+
+---
+
+## The record
+
+| # | Decision | Answer | Date | Applied to |
+|---|---|---|---|---|
+| D-01 | Data responsibility | _open_ | | DPDP addendum, privacy notice, MoU clause 6 |
+| D-02 | Refund position | _open_ | | Consumer terms, refund policy, MoU clause 9 |
+| D-03 | Liability cap | _open_ | | All institutional instruments |
+| D-04 | Minors | _open_ | | Privacy notice, addendum, age gate |
+| D-05 | Payment provider | _open_ | | Stage 0 |
+
+**How to answer.** One line is enough: *"D-01 A, D-02 A + reschedule, D-03 A, D-04 A, D-05 run the test."* Amend in the sentence if you want a different option; the record takes the amendment.
+
+## What each answer unlocks
+
+```
+D-05 alone        → a payment link is possible, but terms are missing, so nothing may go live
+D-02 + D-05       → consumer terms and refund policy reach review-ready → Stage 0 closes → first revenue
+D-01 + D-04       → privacy notice and DPDP addendum → institutional paper can be drafted
+D-03              → college and organisation instruments become signable
+All five          → four instruments at review-ready in one working week
+```
+
+**The cost of deferral.** Every week these stay open is a week the waitlist cannot pay. No engineering, content or pricing work substitutes for it.
+
+---
+
+## Change log
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-12-24 | Formalised out of `00_Pre-Planning/pre-planning-founder-decisions-v0.1` when 08 was planned. Same five positions; consequences tightened, and each now names the instruments it blocks. |

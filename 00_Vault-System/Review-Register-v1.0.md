@@ -27,9 +27,9 @@ tags: [vault-system, register, generated, review]
 | Documents with a calendar cycle | 58 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
-| Due within 30 days | 2 |
-| Scheduled beyond 30 days | 56 |
-| Documents with no cycle set | 2717 |
+| Due within 30 days | 0 |
+| Scheduled beyond 30 days | 58 |
+| Documents with no cycle set | 2715 |
 | Malformed review fields | 0 |
 
 ## 2 — Overdue
@@ -38,10 +38,7 @@ _Nothing overdue._
 
 ## 3 — Due within 30 days
 
-| Document | Title | Owner | Next review | Triggers |
-|---|---|---|---|---|
-| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/_FLAGGED-08-not-started.md` | FLAGGED — 08 Legal and Governance is not started | Founder | 2027-01-23 (in 29d) | planning-session, doc-set-change |
-| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/pre-planning-instruments-map-v0.1.md` | Pre-planning — Instruments Map | Founder | 2027-01-23 (in 29d) | planning-session, counsel-opinion |
+_Nothing due in the next 30 days._
 
 ## 4 — Event-triggered
 
@@ -67,7 +64,8 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Personal_Insights.md` | LinkedIn Personal Page Insights — Anand Ganesan | cmopod | 2027-03-24 (in 89d) | stale-stat |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/b2c-enrolment-flow-v1.0.md` | B2C Enrolment Flow | Founder | 2027-03-24 (in 89d) | payment-provider, legal |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/fqp-recruitment-copy-v1.0.md` | FQP Recruitment Copy Pack | cmopod | 2027-03-24 (in 89d) | rate-card |
-| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/pre-planning-founder-decisions-v0.1.md` | Pre-planning — Founder Decisions, Legal and Commerci | legalpod | 2027-03-24 (in 89d) | dpdp-rules, counsel-opinion, instrument-change |
+| `02_Functions/08_Legal-and-Governance/START-HERE.md` | START-HERE — Legal and Governance | legalpod | 2027-03-24 (in 89d) | doc-set-change, dpdp-rules, counsel-engagement |
+| `02_Functions/08_Legal-and-Governance/00_Overview/decision-record-v1.0.md` | Decision Record — Legal and Commercial Positions | Founder | 2027-03-24 (in 89d) | counsel-review, dpdp-rules, instrument-change |
 | `04_Personas/06_salespod/salespod-KB-Routing.md` | salespod KB Routing v2.0 | salespod | 2027-03-24 (in 89d) | doc-set-change, price-change |
 | `04_Personas/06_salespod/salespod-Prompt-v1.0.md` | salespod — Prompt v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change |
 | `04_Personas/06_salespod/salespod-Scope-v1.0.md` | salespod — Scope v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change, product-release |
@@ -98,6 +96,7 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/04-institutional-ai.md` | What is institutional AI? | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/05-ai-governance-dpdp.md` | What must an Indian institution do to govern AI unde | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/06-why-a-limit-belongs-in-the-database.md` | Where should an AI system's limits actually be enfor | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
+| `02_Functions/08_Legal-and-Governance/00_Overview/legal-and-governance-blueprint-v2.0.md` | Legal and Governance Blueprint v2.0 | Founder | 2027-06-22 (in 179d) | dpdp-rules, counsel-engagement, stage-change |
 | `04_Personas/04_chropod/chropod-Scope-v1.0.md` | chropod Scope v1.0 | chropod | 2027-06-22 (in 179d) | doc-set-change, price-change |
 | `04_Personas/05_cfopod/cfopod-Scope-v1.0.md` | cfopod Scope v1.0 | cfopod | 2027-06-22 (in 179d) | doc-set-change, price-change |
 | `04_Personas/09_legalpod/legalpod-Scope-v1.0.md` | legalpod Scope v1.0 | legalpod | 2027-06-22 (in 179d) | doc-set-change, price-change |
@@ -112,12 +111,12 @@ _No event-only documents._
 
 ## 6 — No cycle set (the debt)
 
-2717 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
+2715 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
 
 | Folder | Documents without a cycle |
 |---|---|
 | `03_Verticals/` | 2110 |
-| `02_Functions/` | 247 |
+| `02_Functions/` | 245 |
 | `07_Operations/` | 170 |
 | `00_Vault-System/` | 72 |
 | `06_Research/` | 35 |

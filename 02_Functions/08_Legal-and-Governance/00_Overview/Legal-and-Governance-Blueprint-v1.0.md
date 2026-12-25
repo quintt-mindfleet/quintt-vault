@@ -1,7 +1,7 @@
 ---
 title: Legal and Governance Blueprint v1.0
 type: function-blueprint
-status: locked
+status: superseded
 version: v1.0.1
 canon_version: v1.0
 last_updated: 2026-08-28
@@ -25,6 +25,8 @@ related:
 vault_path: Quintuple-KB/02_Functions/08_Legal-and-Governance/Legal-and-Governance-Blueprint-v1.0.md
 tags: [function-blueprint, legal, governance, legalpod, compliance, ip, contracts, dpdpa, v1.0]
 ---
+
+> **SUPERSEDED — 24 December 2026.** Replaced by [[legal-and-governance-blueprint-v2.0]]. This document was written in August 2026 for a company with students, employees, a live Distribution lane and a pending Series A. Its seven sub-domains survive in v2.0; its state tables, P0 deadlines and document paths do not. Kept for lineage only — do not execute from it.
 
 # Legal and Governance Blueprint v1.0
 
