@@ -15,7 +15,6 @@ persona_routing:
 related:
   - "[[Nexus-Enlightraa-Prospect-Dossier-v0.1]]"
   - "[[College-Customer-Intelligence-Index-v1.0]]"
-  - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
   - "[[academy-product-definition-and-vision]]"
 vault_path: "Quintuple-KB/06_Research/04_Customer-Intelligence/nexus-enlightraa-deep-dive-v0.1.md"
 tags: [customer-intelligence, prospect, nexus-enlightraa, tails-n-smiles, steve, deep-dive, researchpod, salespod]
@@ -131,3 +130,4 @@ tags: [customer-intelligence, prospect, nexus-enlightraa, tails-n-smiles, steve,
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-12-24 | Initial research draft: Steve and Tails & Smiles deep-dive, entity disambiguation, evidence limitations and verification gaps. | Arena 1 (draft) |
+| v0.1 | 2026-12-24 | Removed a stale related link after concurrent `main` restructuring; research claims unchanged. | Arena 1 (draft) |
