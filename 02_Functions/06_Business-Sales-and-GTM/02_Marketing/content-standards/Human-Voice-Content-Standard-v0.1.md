@@ -22,7 +22,7 @@ related:
   - "[[business-sales-and-gtm-blueprint-v2.0]]"
   - "[[brand-and-marketing-strategy-v1.0]]"
   - "[[geo-and-ai-visibility-v1.0]]"
-source: "[[Human-Voice-Standard-Research-Briefing-2026-08-11]] (researchpod, filed as research-briefing)"
+source: "Human-Voice-Standard-Research-Briefing-2026-08-11 (researchpod, filed as research-briefing)"
 applies_to:
   - "Official corporate communications: web copy, LinkedIn posts, thought leadership, press releases, proposals, decks, one-pagers."
   - "Founder/executive voice content authored under the Quintuple brand or by senior executives."
@@ -38,7 +38,7 @@ tags: [content-standard, human-voice, cmopod, masterpod, p0]
 **Binding on all website copy via D-COPY-01.**
 **Owner: cmopod | Primary author: Chief Product Architect (AI) | ratifier: Founder**
 **Scope:** Official external corporate communications and founder/executive voice content.
-**Related:** `[[Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1]]`, `[[business-sales-and-gtm-blueprint-v2.0]]`, `[[geo-and-ai-visibility-v1.0]]`, `[[Human-Voice-Standard-Research-Briefing-2026-08-11]]`
+**Related:** `[[Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1]]`, `[[business-sales-and-gtm-blueprint-v2.0]]`, `[[geo-and-ai-visibility-v1.0]]`, `Human-Voice-Standard-Research-Briefing-2026-08-11`
 
 ---
 

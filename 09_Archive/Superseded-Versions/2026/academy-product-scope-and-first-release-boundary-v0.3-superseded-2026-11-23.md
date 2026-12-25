@@ -24,7 +24,7 @@ tags: [academy, product-scope, first-release, glossary, approved]
 
 # Quintuple Academy — Product Scope, First-Release Boundary and Glossary
 
-> **Founder-approved and locked.** This v0.2 incorporates the [[academy-first-release-persona-scope-amendment-proposal-v0.1|Founder-approved first-release persona scope amendment]]; v0.1 is preserved in [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|the archive]]. This consolidates decisions made in product-scope discussions and distinguishes intended first-release capabilities from open details. It does not certify implementation, approve pricing, amend locked architecture or programme content, or authorise development, database operations, deployment or learner release. Detailed requirements, design, acceptance criteria and release gates remain to be authored and approved.
+> **Founder-approved and locked.** This v0.2 incorporates the Founder-approved first-release persona scope amendment; v0.1 is preserved in [[academy-product-scope-and-first-release-boundary-v0.1-superseded-2026-11-23|the archive]]. This consolidates decisions made in product-scope discussions and distinguishes intended first-release capabilities from open details. It does not certify implementation, approve pricing, amend locked architecture or programme content, or authorise development, database operations, deployment or learner release. Detailed requirements, design, acceptance criteria and release gates remain to be authored and approved.
 
 ## 1. Purpose and authority
 

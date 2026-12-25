@@ -16,14 +16,14 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.2]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.3]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
-  - "[[academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1]]"
+  - "academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/academy-corpus-and-persona-knowledge-boundary-v1.1.md"
 tags: [academy, corpus, tutor, personas, knowledge-boundary, locked]
 ---
 
 # Academy — Corpus and Persona Knowledge Boundary
 
-> **Founder-approved and locked.** Incorporates the [[academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1|approved amendment]] and supersedes the [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23|historical corpus contract v1.0.2]], which is preserved. This defines requirements and boundaries, not an implemented access mechanism, a live service, legal compliance or permission to ingest, build, migrate or release. Other locked ADRs and inherited canon require separate reconciliation and are not silently superseded.
+> **Founder-approved and locked.** Incorporates the approved amendment and supersedes the [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23|historical corpus contract v1.0.2]], which is preserved. This defines requirements and boundaries, not an implemented access mechanism, a live service, legal compliance or permission to ingest, build, migrate or release. Other locked ADRs and inherited canon require separate reconciliation and are not silently superseded.
 
 ## 1. Purpose, teaching foundation and source-to-production
 

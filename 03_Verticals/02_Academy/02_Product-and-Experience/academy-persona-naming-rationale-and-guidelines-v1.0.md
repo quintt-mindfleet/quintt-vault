@@ -3,7 +3,7 @@ title: "Academy Persona Naming — Rationale and Guidelines"
 type: vertical-kb
 status: locked
 version: v1.0
-supersedes: "[[academy-persona-naming-rationale-and-guidelines-v0.1-archived-2026-11-23]]"
+supersedes: "academy-persona-naming-rationale-and-guidelines-v0.1-archived-2026-11-23"
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP

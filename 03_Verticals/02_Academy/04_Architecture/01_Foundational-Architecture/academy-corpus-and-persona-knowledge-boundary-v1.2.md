@@ -16,7 +16,7 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.2]]"
   - "[[academy-governance-ethics-privacy-security-requirements-v0.3]]"
   - "[[academy-mindfleet-persona-foundation-brief-v1.0]]"
-  - "[[academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1]]"
+  - "academy-corpus-persona-knowledge-boundary-amendment-proposal-v0.1"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/01_Foundational-Architecture/academy-corpus-and-persona-knowledge-boundary-v1.2.md"
 tags: [academy, corpus, tutor, personas, knowledge-boundary, locked]
 ---

@@ -27,7 +27,7 @@ tags: [academy, pmo, traceability, decisions, draft]
 | D-367 | Operating Architecture proposed — [[academy-operating-architecture-v1.1|Operating Architecture]]; approved D-376 and later versioned. | Historical direction does not mean architecture remains unapproved. |
 | D-368 | Shared Persona Foundation proposed — [[academy-persona-foundation-architecture-v1.0|Persona Foundation]]; approved D-376. | Individual charters separately approved D-394; runtime authority separate. |
 | D-369 | Review locked authorization/governance and propose narrow amendments — D-382, [[academy-authorization-architecture-v1.2|Authorization]]. | Reconcile each other source individually; no wholesale replacement. |
-| D-370 | Additional foundations conditional on identified gaps — [[academy-foundation-closure-and-a11-entry-proposal-v0.1|foundation closure proposal]]. | No arbitrary total count or implied additional approval. |
+| D-370 | Additional foundations conditional on identified gaps — foundation closure proposal. | No arbitrary total count or implied additional approval. |
 | D-371 | Accept foundation coverage/reconciliation before A11 — D-383 and foundation closure proposal. | A11 entry accepted conditionally; actual A11, implementation and release are separate. |
 | D-372 | Founder approved initial inventory and working plan — [[academy-foundational-architecture-inventory-and-gap-assessment-v1.0|Foundation Inventory]]. | Not proof of exhaustive audit or build authority. |
 | D-373 | Founder directed related authoring batches — [[academy-authoring-tracker-v0.1|Authoring Tracker]]. | Published drafts still need approval; open issues remain. |

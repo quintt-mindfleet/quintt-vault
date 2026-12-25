@@ -29,7 +29,7 @@ tags: [vault-system, register, generated, review]
 | **Overdue** | **0** |
 | Due within 30 days | 2 |
 | Scheduled beyond 30 days | 56 |
-| Documents with no cycle set | 2901 |
+| Documents with no cycle set | 2900 |
 | Malformed review fields | 0 |
 
 ## 2 — Overdue
@@ -112,13 +112,13 @@ _No event-only documents._
 
 ## 6 — No cycle set (the debt)
 
-2901 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
+2900 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
 
 | Folder | Documents without a cycle |
 |---|---|
 | `03_Verticals/` | 2294 |
 | `02_Functions/` | 247 |
-| `07_Operations/` | 171 |
+| `07_Operations/` | 170 |
 | `00_Vault-System/` | 72 |
 | `06_Research/` | 34 |
 | `04_Personas/` | 29 |

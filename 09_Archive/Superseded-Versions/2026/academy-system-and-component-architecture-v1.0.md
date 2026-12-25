@@ -10,7 +10,7 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod, ethicspod, legalpod, pmopod]
 related:
-  - "[[academy-foundation-closure-and-a11-entry-proposal-v0.1]]"
+  - "academy-foundation-closure-and-a11-entry-proposal-v0.1"
   - "[[academy-operating-architecture-v1.1]]"
   - "[[academy-persona-foundation-architecture-v1.0]]"
   - "[[academy-authorization-architecture-v1.2]]"

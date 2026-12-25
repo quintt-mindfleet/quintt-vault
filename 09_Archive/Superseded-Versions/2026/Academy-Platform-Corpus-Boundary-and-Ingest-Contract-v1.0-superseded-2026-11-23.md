@@ -21,7 +21,7 @@ related:
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[MindFleet-Academy-Platform-Blueprint]]"
-  - "[[Step-3.0-Platform-Recon-2026-06-01]]"
+  - "Step-3.0-Platform-Recon-2026-06-01"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
 vault_path: "Quintuple-KB/09_Archive/Superseded-Versions/2026/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0-superseded-2026-11-23.md"
 tags: [vertical-kb, academy-platform, corpus-boundary, ingest-contract, rag-pipeline, agent-scope, index-build, locked]

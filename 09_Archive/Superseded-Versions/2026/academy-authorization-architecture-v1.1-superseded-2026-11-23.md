@@ -28,7 +28,7 @@ tags: [academy, authorization, governance, access-control, roles, entitlements]
 
 ## 1. Purpose, status and boundary
 
-This Founder-approved v1.1 document records Academy authorization direction and its permission matrices for later engineering design. It incorporates the [[academy-authorization-amendment-proposal-v0.1|Founder-approved amendment proposal]]; the superseded v1.0 is preserved in [[academy-authorization-architecture-v1.0-superseded-2026-11-23|the vault archive]]. The approved content is locked; explicitly listed open decisions remain unresolved, and implementation has not been independently validated. It is not authorization to build, deploy, change databases or modify external systems. Academy development and infrastructure work remain paused.
+This Founder-approved v1.1 document records Academy authorization direction and its permission matrices for later engineering design. It incorporates the Founder-approved amendment proposal; the superseded v1.0 is preserved in [[academy-authorization-architecture-v1.0-superseded-2026-11-23|the vault archive]]. The approved content is locked; explicitly listed open decisions remain unresolved, and implementation has not been independently validated. It is not authorization to build, deploy, change databases or modify external systems. Academy development and infrastructure work remain paused.
 
 Quintuple Academy is an AI-native learning experience platform built as **Intelligence as a Governed System (IaaGS)**. It is not defined as a conventional SaaS, LMS or ERP product. AI assists learning within governed limits; it does not become the authority that decides access, assessment or certification.
 

@@ -30,7 +30,7 @@ tags: [academy, learning-experience, teacher-in-the-loop, ai-tutor, mastery, gov
 
 ## 1. Purpose and status
 
-This Founder-approved v1.1 architecture records the direction for the learner experience. It incorporates the [[academy-learning-experience-amendment-proposal-v0.1|approved amendment proposal]]; [[academy-learning-experience-architecture-v1.0-superseded-2026-11-23|v1.0]] is preserved in the vault archive. It sets out the intended journey, the governed role of the AI tutor and Quintuple faculty, and the distinction between practice and formal assessment. Detailed programme, assessment, tutor and technical specifications remain to be designed.
+This Founder-approved v1.1 architecture records the direction for the learner experience. It incorporates the approved amendment proposal; [[academy-learning-experience-architecture-v1.0-superseded-2026-11-23|v1.0]] is preserved in the vault archive. It sets out the intended journey, the governed role of the AI tutor and Quintuple faculty, and the distinction between practice and formal assessment. Detailed programme, assessment, tutor and technical specifications remain to be designed.
 
 Quintuple Academy is an AI-native learning experience platform built as **Intelligence as a Governed System (IaaGS)**. Its value is not simply delivering content with AI. It is the governed relationship between approved curriculum, personalised support, demonstrated learning and accountable human judgment. Sophistication means purposeful and trustworthy adaptation; immersion means learners actively think and apply, not merely consume content or encounter visual effects.
 

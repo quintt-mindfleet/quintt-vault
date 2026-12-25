@@ -34,7 +34,7 @@ tags: [academy, foundation, architecture, reconciliation, source-review, draft]
 **Later status:** The Founder subsequently approved [[academy-operating-architecture-v1.0-superseded-2026-11-23|Operating Architecture v1.0]] and [[academy-persona-foundation-architecture-v1.0|Persona Foundation v1.0]]. The analysis below is a historical draft snapshot; its reconciliation findings and the A11 gate remain open until separately addressed.
 
 
-**Subsequent controlled change:** The Founder approved the [[academy-ag-completion-before-fde-study-amendment-proposal-v0.1|AG-before-FDE amendment]], incorporated in revised locked sources. Verified full AG completion gates FDE study beyond the first two free preview lessons; verification implementation and unrelated reconciliation remain open. Earlier AG/FDE findings and options below are historical.
+**Subsequent controlled change:** The Founder approved the AG-before-FDE amendment, incorporated in revised locked sources. Verified full AG completion gates FDE study beyond the first two free preview lessons; verification implementation and unrelated reconciliation remain open. Earlier AG/FDE findings and options below are historical.
 
 ## 1. Reviewed foundations
 
