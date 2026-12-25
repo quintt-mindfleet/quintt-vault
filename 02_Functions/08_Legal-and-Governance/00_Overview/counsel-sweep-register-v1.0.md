@@ -2,7 +2,7 @@
 title: "Counsel Sweep Register"
 type: registry
 status: living
-version: v1.4
+version: v1.5
 last_updated: 2026-12-26
 review_cycle: 30d
 review_owner: legalpod
@@ -50,6 +50,8 @@ tags: [legal, register, counsel, governance]
 
 | 9 | [[employment-agreement-template-v1.0]] | v1.0 | not yet at state 3 | Medium | Is 8.2's non-solicitation enforceable without separate consideration? Is 7.3's moral-rights waiver effective across all work categories? |
 
+| 10 | [[assignment-deed-founder-v1.0]] | v1.0 | not yet at state 3 | **High** — execute before anything else | Can s.57 moral rights be waived? Does the retrospective language in 2.3 hold against third parties? What stamp duty applies in Tamil Nadu? |
+
 ## What a firm is asked to do on engagement
 
 1. **Review the seven instruments above** against the decision record, and mark each clause *confirmed*, *amend*, or *delete*.
@@ -73,6 +75,7 @@ tags: [legal, register, counsel, governance]
 
 | Version | Date | Change |
 |---|---|---|
+| v1.5 | 2026-12-26 | Assignment deed entered; wave 3 opened. |
 | v1.4 | 2026-12-26 | Employment agreement template entered; wave 2 complete. |
 | v1.3 | 2026-12-26 | POSH policy entered (wave 2). |
 | v1.2 | 2026-12-26 | **All seven instruments approved by the Founder on 26 December 2026** and now awaiting a firm. The review brief is complete. |

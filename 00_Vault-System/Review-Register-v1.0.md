@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 70 |
+| Documents with a calendar cycle | 72 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 1 |
-| Scheduled beyond 30 days | 69 |
+| Scheduled beyond 30 days | 71 |
 | Documents with no cycle set | 2710 |
 | Malformed review fields | 0 |
 
@@ -76,6 +76,7 @@ _No event-only documents._
 | `04_Personas/07_cmopod/cmopod-KB-Routing.md` | cmopod KB Routing v2.0 | cmopod | 2027-03-24 (in 89d) | doc-set-change, platform-change |
 | `04_Personas/07_cmopod/cmopod-Scope-v1.0.md` | cmopod — Scope v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
 | `04_Personas/07_cmopod/cmopod-Prompt-v1.0.md` | cmopod — Prompt v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
+| `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-inventory-academy-v1.0.md` | IP Inventory and Audit — Quintuple Academy | legalpod | 2027-03-26 (in 91d) | assignment-executed, trademark-filing, product-launch, contractor-engaged |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 179d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 179d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
@@ -121,6 +122,7 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 364d) | tender-cycle |
+| `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/assignment-deed-founder-v1.0.md` | Deed of Assignment of Intellectual Property — Founde | legalpod | 2027-12-26 (in 366d) | new-asset, contractor-engaged, fundraise, trademark-filing |
 
 ## 6 — No cycle set (the debt)
 

@@ -91,6 +91,8 @@ It produces the paper the company signs, and the positions it signs from. It doe
 | What has actually been filed | [[statutory-filing-status-v1.0]] |
 | The POSH committee and its gaps | [[posh-policy-v1.0]] |
 | The employment agreement | [[employment-agreement-template-v1.0]] |
+| What IP Academy actually holds | [[ip-inventory-academy-v1.0]] |
+| The deed that gives the company its product | [[assignment-deed-founder-v1.0]] |
 | The college MoU brief | `04_Sales/mou-outline-college-v1.0` (sales artefact; the instrument lands here) |
 | What the B2C flow needs | `06_Assets-and-Copy/b2c-enrolment-flow-v1.0` §2 |
 | Whether a trademark exists | Nothing filed. Deferred to first revenue — blueprint §2 |
@@ -111,7 +113,7 @@ Unpublished drafts carry the internal line: **DRAFT — awaiting Founder approva
 |---|---|---|
 | **Seven instruments sit at state 3** | **Approved 26 December 2026.** Publishable and signable, pending a firm's later review | Publishing the four public pages; countersigning when a buyer appears |
 | **No counsel — and no blocker** | Deliberate sequencing, not oversight. The Founder approves; a firm reviews later | Counsel sweep register, then the engagement brief on first revenue |
-| **No trademark, no copyright registration** | No cash for filings | First revenue |
+| **No trademark, no copyright registration** | No cash for filings. The **assignment deed is not a filing** and does not wait for revenue | First revenue for filings; **the deed, now** |
 | **POSH compliance unverified** | Whether an ICC is required depends on current headcount, which is a Founder-held fact | Founder confirmation in wave 2 |
 | **Statutory filing status unknown** | ROC, DIR-3, GST, Shops — no CS appointed | CS appointment, or a manual check |
 

@@ -207,9 +207,9 @@ five positions (decision record)
 | 2 | POSH policy and ICC | Founder | **v1.0 — state 2**; two members named, external member open |
 | 2 | Employment agreement template | legalpod | **v1.0 — state 2** |
 | 2 | Statutory filing status | Founder | **v1.0 — state 2**; six proven, eight unverified |
-| 3 | **IP doctrine (fresh, Academy-first)** | Founder + legalpod | To author; v1.0 doctrine superseded |
-| 3 | IP register | legalpod | Not started |
-| 3 | IP assignment audit | legalpod | Not started |
+| 3 | **IP doctrine (fresh, Academy-first)** | Founder + legalpod | To author next; v1.0 doctrine superseded |
+| 3 | IP register | legalpod | Inventory done — **[[ip-inventory-academy-v1.0]]**; register converts on execution |
+| 3 | Founder assignment deed | Founder | **v1.0 — state 2, execution pending** |
 | 4 | Contract register | legalpod | Not started |
 | 4 | Counsel engagement brief | Founder | Not started; triggered by first revenue |
 
