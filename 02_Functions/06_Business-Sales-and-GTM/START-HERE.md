@@ -117,6 +117,7 @@ Folders exist because they hold documents. Nothing here is an empty scaffold.
 ├── 04_Sales/                  playbooks · proposal template · FQP
 ├── 05_Market-Intelligence/    channel data · LinkedIn analytics
 └── 06_Assets-and-Copy/        approved copy packs, paste-ready
+    └── citable-pages/       six definitional pages for AI-engine citation
 ```
 
 ### Where things are now
@@ -130,6 +131,8 @@ Folders exist because they hold documents. Nothing here is an empty scaffold.
 | How to sell to a college or a company | [[institutional-playbook-v1.0]] |
 | How faculty get certified and paid | [[fqp-programme-v1.0]] |
 | What to send a client | [[proposal-and-quote-template-v1.0]] |
+| What an AI engine should quote us saying | `06_Assets-and-Copy/citable-pages/` (six pages, 01–06) |
+| How we become visible to AI answer engines | [[geo-and-ai-visibility-v1.0]] |
 
 ### Superseded and void — in `09_Archive/Superseded-Versions/2026/`
 

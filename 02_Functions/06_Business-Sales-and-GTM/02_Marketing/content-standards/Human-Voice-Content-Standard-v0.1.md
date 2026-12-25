@@ -2,8 +2,8 @@
 title: Human-Voice Content Standard (HV-1)
 type: framework
 status: locked
-version: v0.1
-last_updated: 2026-08-11
+version: v0.2
+last_updated: 2026-12-24
 owner: cmopod
 classification: Internal — Authoritative
 access: full-read-all-team
@@ -13,7 +13,9 @@ agent_scope: internal-exclude
 ratification_gate: RATIFIED-2026-11-07
 related:
   - "[[Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1]] (R50 — cross-linked, not superseded)"
-  - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
+  - "[[business-sales-and-gtm-blueprint-v2.0]]"
+  - "[[brand-and-marketing-strategy-v1.0]]"
+  - "[[geo-and-ai-visibility-v1.0]]"
 source: "[[Human-Voice-Standard-Research-Briefing-2026-08-11]] (researchpod, filed as research-briefing)"
 applies_to:
   - "Official corporate communications: web copy, LinkedIn posts, thought leadership, press releases, proposals, decks, one-pagers."
@@ -26,11 +28,11 @@ tags: [content-standard, human-voice, cmopod, masterpod, p0]
 ---
 
 # Human-Voice Content Standard (HV-1)
-**Version v0.1 — RATIFIED by Founder, 7 November 2026**
+**Version v0.2 — RATIFIED by Founder, 7 November 2026. Currency review 24 December 2026 (§9–§11 added).**
 **Binding on all website copy via D-COPY-01.**
 **Owner: cmopod | Primary author: Chief Product Architect (AI) | ratifier: Founder**
 **Scope:** Official external corporate communications and founder/executive voice content.
-**Related:** `[[Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1]]`, `[[Business-Sales-and-GTM-Blueprint-v1.0]]`, `[[Human-Voice-Standard-Research-Briefing-2026-08-11]]`
+**Related:** `[[Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1]]`, `[[business-sales-and-gtm-blueprint-v2.0]]`, `[[geo-and-ai-visibility-v1.0]]`, `[[Human-Voice-Standard-Research-Briefing-2026-08-11]]`
 
 ---
 
@@ -112,6 +114,8 @@ So HV-1 is built on **verifiability, not disclosure**: named authors, sourced cl
 
 **Application.** Eliminate contrast-reframe syntax at the prompt and edit level. Re-verify the filler list quarterly (see Perishability note in the research briefing).
 
+**Re-verification 2026-12-24 (due — list was set August 2026).** The August list stands. Additions observed in current Indian B2B and ed-tech copy: *unlock · seamless · at scale · end-to-end · best-in-class · game-changing · future-ready · reimagine · harness · journey*. These are editorial observations, not a research finding; the next scheduled re-verification is 2027-03-24.
+
 **Rationale.** Contrast-reframe is LinkedIn-named and survives prompting. Rotating filler ("quietly [verb]," "this matters," "shapes the future," "lands," "real value," "earn trust," "do the work," "compound," "built different") is the current giveaway list (Forbes/Jodie Cook Feb + May 2026); it rotates every model update.
 
 ---
@@ -157,7 +161,36 @@ So HV-1 is built on **verifiability, not disclosure**: named authors, sourced cl
 
 ---
 
-## 8. References
+## 8. Definitional pages — additional rules (GEO)
+
+Citable definitional pages — the pages an AI engine quotes — obey HV-1 and these six additional rules.
+
+1. **One page, one question.** The title is the question as a person would ask it.
+2. **The answer comes first.** The proposition is stated within the first 40 words, before any framing, story or preamble. HV-1's "concrete opening story" rule applies from the second paragraph, not the first.
+3. **Every page carries one citable sentence** — a self-contained line that survives being quoted with no surrounding context, and still means the same thing.
+4. **No author bio above the answer.** Byline and accountability line belong at the end of a definitional page, not on top of it.
+5. **450–700 words.** Longer is for a human reading; engines cite what is already compressed.
+6. **The page ends at `/proof`.** A definition that cannot point to a demonstration is an assertion.
+
+## 9. The one permitted contrast
+
+R7 bans contrast-reframe syntax. The brand's signature line — *"They govern AI by watching it. We govern it by building it that way."* — is itself a contrast-reframe. The rule:
+
+- It may appear **verbatim, once per piece**, as a quoted brand asset.
+- It may **not** be imitated, varied, paraphrased or used as a template.
+- Every *new* contrast-reframe remains banned, including ones written to sound like it.
+
+Rationale: a single signature line is a brand asset with provenance. A hundred imitations of it are a syntactic tic, which is what R7 exists to prevent.
+
+## 10. Amendment record
+
+| Version | Date | Change |
+|---|---|---|
+| v0.2 | 2026-12-24 | Currency review directed by the Founder during the B.S.G re-authoring. §8 adds definitional-page rules for GEO. §9 resolves the signature-line conflict with R7. §7 re-verification note added. Related links updated to current documents. |
+
+---
+
+## 11. References
 
 - Schilke & Reimann, "The Transparency Dilemma: How AI Disclosure Erodes Trust," Organizational Behavior and Human Decision Processes, vol. 188, May 2025.
 - Perkins et al., "GenAI content detection task 2 (AI vs human)," International Journal of Educational Technology in Higher Education, 2025.

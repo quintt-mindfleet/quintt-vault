@@ -1,10 +1,10 @@
 ---
 title: Layer 2 — GEO Execution Guide
 type: operational-guide
-status: draft
+status: superseded
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-06-08
+last_updated: 2026-12-24
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -17,6 +17,8 @@ related:
 vault_path: "Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/02_Marketing/geo/Layer-2-GEO-Execution-Guide-v1.0.md"
 tags: [marketing, geo, execution-guide, brand-presence, cmopod]
 ---
+
+> **SUPERSEDED — 24 December 2026.** This guide is replaced by [[geo-and-ai-visibility-v1.0]]. Roughly 60% of it still holds; four recommendations are actively harmful and must not be followed (see §7 of the replacement). Kept for lineage only. Do not execute from this page.
 
 **Quintuple Technology | quintt.co.in**
 _Non-coding authority signal work. Complete this before touching code._
