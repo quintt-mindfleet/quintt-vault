@@ -205,7 +205,7 @@ five positions (decision record)
 | 1 | Institutional DPDP addendum | legalpod | **v1.1 — state 3, approved** |
 | 2 | Compliance obligations register | legalpod | **v1.0 — state 2** |
 | 2 | POSH policy and ICC | Founder | **v1.0 — state 2**; two members named, external member open |
-| 2 | Employment agreement template | legalpod | Not started |
+| 2 | Employment agreement template | legalpod | **v1.0 — state 2** |
 | 2 | Statutory filing status | Founder | **v1.0 — state 2**; six proven, eight unverified |
 | 3 | **IP doctrine (fresh, Academy-first)** | Founder + legalpod | To author; v1.0 doctrine superseded |
 | 3 | IP register | legalpod | Not started |

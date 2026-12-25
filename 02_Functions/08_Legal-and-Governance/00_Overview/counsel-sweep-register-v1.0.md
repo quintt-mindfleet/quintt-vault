@@ -2,7 +2,7 @@
 title: "Counsel Sweep Register"
 type: registry
 status: living
-version: v1.3
+version: v1.4
 last_updated: 2026-12-26
 review_cycle: 30d
 review_owner: legalpod
@@ -48,6 +48,8 @@ tags: [legal, register, counsel, governance]
 
 | 8 | [[posh-policy-v1.0]] | v1.0 | not yet at state 3 | **High** — a complaint would test it | Is a two-member committee with an external member sufficient at this headcount? Are the §5 timelines aligned to the framework? |
 
+| 9 | [[employment-agreement-template-v1.0]] | v1.0 | not yet at state 3 | Medium | Is 8.2's non-solicitation enforceable without separate consideration? Is 7.3's moral-rights waiver effective across all work categories? |
+
 ## What a firm is asked to do on engagement
 
 1. **Review the seven instruments above** against the decision record, and mark each clause *confirmed*, *amend*, or *delete*.
@@ -71,6 +73,7 @@ tags: [legal, register, counsel, governance]
 
 | Version | Date | Change |
 |---|---|---|
+| v1.4 | 2026-12-26 | Employment agreement template entered; wave 2 complete. |
 | v1.3 | 2026-12-26 | POSH policy entered (wave 2). |
 | v1.2 | 2026-12-26 | **All seven instruments approved by the Founder on 26 December 2026** and now awaiting a firm. The review brief is complete. |
 | v1.1 | 2026-12-26 | Organisation agreement and grievance policy v1.0 added; seven instruments pending approval. GST added as a standing question. |

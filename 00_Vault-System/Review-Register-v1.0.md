@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 69 |
+| Documents with a calendar cycle | 70 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 1 |
-| Scheduled beyond 30 days | 68 |
+| Scheduled beyond 30 days | 69 |
 | Documents with no cycle set | 2710 |
 | Malformed review fields | 0 |
 
@@ -115,6 +115,7 @@ _No event-only documents._
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/institutional-dpdp-addendum-v1.0.md` | Institutional Data Processing Addendum (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, college-mou-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/privacy-notice-v1.0.md` | Privacy Notice (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, instrument-change |
 | `02_Functions/08_Legal-and-Governance/05_Employment/posh-policy-v1.0.md` | Prevention of Sexual Harassment — Policy and Interna | Founder | 2027-06-24 (in 181d) | committee-change, complaint, posh-amendment |
+| `02_Functions/08_Legal-and-Governance/05_Employment/employment-agreement-template-v1.0.md` | Employment Agreement — Template | legalpod | 2027-06-24 (in 181d) | employment-law-change, instrument-change, first-hire |
 | `02_Functions/08_Legal-and-Governance/03_Contracts/organisation-agreement-v1.0.md` | Organisation Agreement — Programme Delivery and Pilo | legalpod | 2027-06-24 (in 181d) | pricing-change, dpdp-rules, instrument-change |
 | `02_Functions/08_Legal-and-Governance/04_Data-Privacy/grievance-redressal-policy-v1.0.md` | Grievance Redressal Policy | legalpod | 2027-06-24 (in 181d) | dpdp-rules, officer-change, complaint-pattern |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |

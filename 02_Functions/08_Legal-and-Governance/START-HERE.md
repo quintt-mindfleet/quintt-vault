@@ -90,6 +90,7 @@ It produces the paper the company signs, and the positions it signs from. It doe
 | What the company must do, and when | [[compliance-obligations-register-v1.0]] |
 | What has actually been filed | [[statutory-filing-status-v1.0]] |
 | The POSH committee and its gaps | [[posh-policy-v1.0]] |
+| The employment agreement | [[employment-agreement-template-v1.0]] |
 | The college MoU brief | `04_Sales/mou-outline-college-v1.0` (sales artefact; the instrument lands here) |
 | What the B2C flow needs | `06_Assets-and-Copy/b2c-enrolment-flow-v1.0` §2 |
 | Whether a trademark exists | Nothing filed. Deferred to first revenue — blueprint §2 |
