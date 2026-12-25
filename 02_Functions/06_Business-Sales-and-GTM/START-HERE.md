@@ -59,7 +59,7 @@ Find yourself in this table. Open the document in the third column. Do the thing
 | **cmopod** (agent) | Brand, channels, content, enablement | `01_Brand/` + `02_Marketing/` *(Wave 1, 3)* | Check the message house before writing anything public |
 | **cfopod** (agent) | Revenue recognition, invoicing, unit economics | `05_Finance` (separate function) | Confirm the invoice instrument for lane in question |
 | **chropod** (agent) | Delivery handoff after signature | `03_Verticals/02_Academy` | Accept the handoff, do not re-negotiate |
-| **legalpod** (agent) | Contracts, DPDP, FQP terms | `08_Legal-and-Governance` | Review any instrument before it is sent |
+| **legalpod** (agent) | Contracts, DPDP, FQP terms | `02_Functions/08_Legal-and-Governance/` | Review any instrument before it is sent |
 | **designpod** (agent) | Creative execution | `04_Assets/` + `09_Customer-and-Product-Experience` | Confirm brand system before producing |
 | **ethicspod** (agent) | Claims, case studies, testimonials | Claim register | Gate every customer-referencing claim |
 
@@ -142,7 +142,7 @@ Folders exist because they hold documents. Nothing here is an empty scaffold.
 | What a new operator reads, and in what order | [[enablement-kit-v1.0]] |
 | How faculty get certified and paid | [[fqp-programme-v1.0]] |
 | What to send a client | [[proposal-and-quote-template-v1.0]] |
-| What legal decisions are blocking revenue | [[pre-planning-founder-decisions-v0.1]] — **input only, 08 is unstarted** |
+| What legal decisions are blocking revenue | [[decision-record-v1.0]] |
 | What an AI engine should quote us saying | `06_Assets-and-Copy/citable-pages/` (six pages, 01–06) |
 | How we become visible to AI answer engines | [[geo-and-ai-visibility-v1.0]] |
 
@@ -169,8 +169,8 @@ The function is complete as documentation and incomplete as a business. Four thi
 
 | Not true | Why | Tracked in |
 |---|---|---|
-| **Nothing can be signed** | No executable instrument exists. The college MoU is a brief; the organisation contract and DPDP addendum are unwritten | `02_Functions/08_Legal-and-Governance/00_Pre-Planning/_FLAGGED-08-not-started` |
-| **Five positions are undecided** | Data responsibility, refund, liability cap, minors, payment provider | `pre-planning-founder-decisions-v0.1` |
+| **Nothing can be signed** | No instrument is past state 1. The college MoU is a brief; the organisation contract and DPDP addendum are unwritten | `02_Functions/08_Legal-and-Governance/START-HERE` §6 |
+| **Five positions are undecided** | Data responsibility, refund, liability cap, minors, payment provider | `08_Legal-and-Governance/00_Overview/decision-record-v1.0` |
 | **The citable pages cannot publish** | No blog route exists on the site | GEO standard §5 |
 | **No margin claims can be made** | Unit economics are deferred to `05_Finance` | — |
 

@@ -24,12 +24,12 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 58 |
+| Documents with a calendar cycle | 72 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
-| Due within 30 days | 2 |
-| Scheduled beyond 30 days | 56 |
-| Documents with no cycle set | 2717 |
+| Due within 30 days | 1 |
+| Scheduled beyond 30 days | 71 |
+| Documents with no cycle set | 2710 |
 | Malformed review fields | 0 |
 
 ## 2 — Overdue
@@ -40,8 +40,7 @@ _Nothing overdue._
 
 | Document | Title | Owner | Next review | Triggers |
 |---|---|---|---|---|
-| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/_FLAGGED-08-not-started.md` | FLAGGED — 08 Legal and Governance is not started | Founder | 2027-01-23 (in 29d) | planning-session, doc-set-change |
-| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/pre-planning-instruments-map-v0.1.md` | Pre-planning — Instruments Map | Founder | 2027-01-23 (in 29d) | planning-session, counsel-opinion |
+| `02_Functions/08_Legal-and-Governance/00_Overview/counsel-sweep-register-v1.0.md` | Counsel Sweep Register | legalpod | 2027-01-24 (in 30d) | instrument-approved, counsel-engaged, dpdp-rules |
 
 ## 4 — Event-triggered
 
@@ -53,6 +52,8 @@ _No event-only documents._
 
 | Document | Title | Owner | Next review | Triggers |
 |---|---|---|---|---|
+| `02_Functions/08_Legal-and-Governance/07_Compliance/compliance-obligations-register-v1.0.md` | Compliance Obligations Register | legalpod | 2027-01-25 (in 31d) | gst-registration, cs-appointment, dpdp-rules, headcount-change |
+| `02_Functions/08_Legal-and-Governance/07_Compliance/statutory-filing-status-v1.0.md` | Statutory Filing Status | Founder | 2027-01-25 (in 31d) | cs-appointment, filing-completed, gst-registration |
 | `00_Vault-System/Function-Branch-Kit/03-lumi-onboarding-business-sales-and-gtm-v1.0.md` | Lumi Onboarding — Business, Sales and GTM | Founder | 2027-03-24 (in 89d) | doc-set-change, price-change, stage-change |
 | `02_Functions/06_Business-Sales-and-GTM/START-HERE.md` | Business, Sales & GTM — Start Here | Founder | 2027-03-24 (in 89d) | doc-set-change |
 | `02_Functions/06_Business-Sales-and-GTM/00_Function-Overview/function-completion-ledger-v1.0.md` | Function Completion Ledger — Business, Sales and GTM | Founder | 2027-03-24 (in 89d) | doc-set-change, ratification, stage-change |
@@ -67,13 +68,15 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/05_Market-Intelligence/linkedin/LinkedIn_Personal_Insights.md` | LinkedIn Personal Page Insights — Anand Ganesan | cmopod | 2027-03-24 (in 89d) | stale-stat |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/b2c-enrolment-flow-v1.0.md` | B2C Enrolment Flow | Founder | 2027-03-24 (in 89d) | payment-provider, legal |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/fqp-recruitment-copy-v1.0.md` | FQP Recruitment Copy Pack | cmopod | 2027-03-24 (in 89d) | rate-card |
-| `02_Functions/08_Legal-and-Governance/00_Pre-Planning/pre-planning-founder-decisions-v0.1.md` | Pre-planning — Founder Decisions, Legal and Commerci | legalpod | 2027-03-24 (in 89d) | dpdp-rules, counsel-opinion, instrument-change |
+| `02_Functions/08_Legal-and-Governance/START-HERE.md` | START-HERE — Legal and Governance | legalpod | 2027-03-24 (in 89d) | doc-set-change, dpdp-rules, counsel-engagement |
+| `02_Functions/08_Legal-and-Governance/00_Overview/decision-record-v1.0.md` | Decision Record — Legal and Commercial Positions | Founder | 2027-03-24 (in 89d) | counsel-review, dpdp-rules, instrument-change |
 | `04_Personas/06_salespod/salespod-KB-Routing.md` | salespod KB Routing v2.0 | salespod | 2027-03-24 (in 89d) | doc-set-change, price-change |
 | `04_Personas/06_salespod/salespod-Prompt-v1.0.md` | salespod — Prompt v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change |
 | `04_Personas/06_salespod/salespod-Scope-v1.0.md` | salespod — Scope v2.0 | salespod | 2027-03-24 (in 89d) | price-change, stage-change, product-release |
 | `04_Personas/07_cmopod/cmopod-KB-Routing.md` | cmopod KB Routing v2.0 | cmopod | 2027-03-24 (in 89d) | doc-set-change, platform-change |
 | `04_Personas/07_cmopod/cmopod-Scope-v1.0.md` | cmopod — Scope v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
 | `04_Personas/07_cmopod/cmopod-Prompt-v1.0.md` | cmopod — Prompt v2.0 | cmopod | 2027-03-24 (in 89d) | price-change, product-release, vocabulary-drift |
+| `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-inventory-academy-v1.0.md` | IP Inventory and Audit — Quintuple Academy | legalpod | 2027-03-26 (in 91d) | assignment-executed, trademark-filing, product-launch, contractor-engaged |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 179d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 179d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
@@ -98,6 +101,7 @@ _No event-only documents._
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/04-institutional-ai.md` | What is institutional AI? | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/05-ai-governance-dpdp.md` | What must an Indian institution do to govern AI unde | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
 | `02_Functions/06_Business-Sales-and-GTM/06_Assets-and-Copy/citable-pages/06-why-a-limit-belongs-in-the-database.md` | Where should an AI system's limits actually be enfor | cmopod | 2027-06-22 (in 179d) | price-change, product-release |
+| `02_Functions/08_Legal-and-Governance/00_Overview/legal-and-governance-blueprint-v2.0.md` | Legal and Governance Blueprint v2.0 | Founder | 2027-06-22 (in 179d) | dpdp-rules, counsel-engagement, stage-change |
 | `04_Personas/04_chropod/chropod-Scope-v1.0.md` | chropod Scope v1.0 | chropod | 2027-06-22 (in 179d) | doc-set-change, price-change |
 | `04_Personas/05_cfopod/cfopod-Scope-v1.0.md` | cfopod Scope v1.0 | cfopod | 2027-06-22 (in 179d) | doc-set-change, price-change |
 | `04_Personas/09_legalpod/legalpod-Scope-v1.0.md` | legalpod Scope v1.0 | legalpod | 2027-06-22 (in 179d) | doc-set-change, price-change |
@@ -106,18 +110,28 @@ _No event-only documents._
 | `04_Personas/14_lumipod/lumipod-KB-Routing.md` | lumipod KB Routing v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
 | `04_Personas/14_lumipod/lumipod-Prompt-v1.0.md` | lumipod — Prompt v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change |
 | `04_Personas/14_lumipod/lumipod-Scope-v1.0.md` | lumipod — Scope v1.0 | Founder | 2027-06-22 (in 179d) | doc-set-change, branch-standard-change |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/refund-and-cancellation-policy-v1.0.md` | Refund and Cancellation Policy | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, consumer-complaint |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/college-mou-v1.0.md` | Memorandum of Understanding — Institutional Programm | legalpod | 2027-06-23 (in 180d) | pricing-change, dpdp-rules, instrument-change |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/consumer-terms-of-service-v1.0.md` | Consumer Terms of Service | legalpod | 2027-06-23 (in 180d) | instrument-change, payment-provider, pricing-change |
+| `02_Functions/08_Legal-and-Governance/04_Data-Privacy/institutional-dpdp-addendum-v1.0.md` | Institutional Data Processing Addendum (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, college-mou-change |
+| `02_Functions/08_Legal-and-Governance/04_Data-Privacy/privacy-notice-v1.0.md` | Privacy Notice (DPDP) | legalpod | 2027-06-23 (in 180d) | dpdp-rules, sub-processor-change, instrument-change |
+| `02_Functions/08_Legal-and-Governance/05_Employment/posh-policy-v1.0.md` | Prevention of Sexual Harassment — Policy and Interna | Founder | 2027-06-24 (in 181d) | committee-change, complaint, posh-amendment |
+| `02_Functions/08_Legal-and-Governance/05_Employment/employment-agreement-template-v1.0.md` | Employment Agreement — Template | legalpod | 2027-06-24 (in 181d) | employment-law-change, instrument-change, first-hire |
+| `02_Functions/08_Legal-and-Governance/03_Contracts/organisation-agreement-v1.0.md` | Organisation Agreement — Programme Delivery and Pilo | legalpod | 2027-06-24 (in 181d) | pricing-change, dpdp-rules, instrument-change |
+| `02_Functions/08_Legal-and-Governance/04_Data-Privacy/grievance-redressal-policy-v1.0.md` | Grievance Redressal Policy | legalpod | 2027-06-24 (in 181d) | dpdp-rules, officer-change, complaint-pattern |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 364d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 364d) | tender-cycle |
+| `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/assignment-deed-founder-v1.0.md` | Deed of Assignment of Intellectual Property — Founde | legalpod | 2027-12-26 (in 366d) | new-asset, contractor-engaged, fundraise, trademark-filing |
 
 ## 6 — No cycle set (the debt)
 
-2717 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
+2710 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
 
 | Folder | Documents without a cycle |
 |---|---|
 | `03_Verticals/` | 2110 |
-| `02_Functions/` | 247 |
+| `02_Functions/` | 240 |
 | `07_Operations/` | 170 |
 | `00_Vault-System/` | 72 |
 | `06_Research/` | 35 |
