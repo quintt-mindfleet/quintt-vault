@@ -11,8 +11,8 @@ last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
 related:
-  - "[[fde-legacy-removal-and-history-index-v0.1|_Learner-Pack-Manifest-v1.0]]"
-  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|_Learner-Pack-Manifest-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index|FDE-Programme-Blueprint-v1.0]]"
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[Academy-Phase2-Execution-Plan-v1.0]]"
@@ -21,7 +21,7 @@ tags: [fde, build-packet, B1, content-in-chain, migrations, aurora]
 
 # BUILD-B1 — FDE Learner-Content Pack into the Chain
 
-> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index]].
 
 
 > **Objective.** Land the FDE learner-content pack — **12 modules (`U1–U12`), 36 lessons,

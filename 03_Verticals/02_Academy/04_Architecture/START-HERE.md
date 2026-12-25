@@ -7,7 +7,7 @@ last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
-related: ["[[academy-system-and-component-architecture-v1.1]]", "[[academy-architecture-reorganisation-relocation-manifest-v0.1]]", "[[academy-pmo-authoring-dashboard-v0.1]]"]
+related: ["[[academy-system-and-component-architecture-v1.1]]", "[[academy-architecture-reorganisation-relocation-manifest]]", "[[academy-pmo-authoring-dashboard-v0.1]]"]
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/START-HERE.md"
 tags: [academy, architecture, navigation, draft]
 ---
@@ -25,9 +25,9 @@ The Founder-directed top-down authoring sequence is: **foundational architecture
 | [05 Decisions and Proposals](05_Decisions-and-Proposals/) | Relevant decisions and proposals, with each document's own status and context. |
 | [06 Reviews and Supporting Evidence](06_Reviews-and-Supporting-Evidence/) | Reviews, registers, traces and supporting material; not all approved. |
 
-These are documentation categories, not six production services. System specifications are under [[academy-system-specification-batch-index-v0.1|Academy specifications]]; the [[academy-top-down-authoring-coverage-audit-v0.1|draft coverage audit]] identifies existing mappings and unverified gaps. [[academy-architecture-reorganisation-relocation-manifest-v0.1|Relocation manifest]] maps every prior location and preserved hash; embedded paths in moved files are historical. The later build-design discussion will consider repository and deployable boundaries; the number of logical systems or components does not predetermine the number of repositories. Development, environments, database execution, deployment and release require separate authorisation.
+These are documentation categories, not six production services. System specifications are under [[academy-system-specification-batch-index|Academy specifications]]; the [[academy-top-down-authoring-coverage-audit-v0.1|draft coverage audit]] identifies existing mappings and unverified gaps. [[academy-architecture-reorganisation-relocation-manifest|Relocation manifest]] maps every prior location and preserved hash; embedded paths in moved files are historical. The later build-design discussion will consider repository and deployable boundaries; the number of logical systems or components does not predetermine the number of repositories. Development, environments, database execution, deployment and release require separate authorisation.
 
-**Current review:** [[academy-foundation-l2-l4-trace-index-v0.1|Nine-foundation Level 2 and Level 4 trace]] is drafted for review. It maps responsibilities and control evidence but does not yet prove full clause-level coverage.
+**Current review:** [[academy-foundation-l2-l4-trace-index|Nine-foundation Level 2 and Level 4 trace]] is drafted for review. It maps responsibilities and control evidence but does not yet prove full clause-level coverage.
 
 ## Changelog
 

@@ -103,7 +103,7 @@ decisions or specification content (not placeholders), (3) a `locked` or `living
 | M20 | ADR P-006 API Contract Discipline / OpenAPI-First | 03_ADR | locked | [[Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0]] |
 | M21 | Academy Platform System Architecture | 01_Architecture | living v1.0.1 | [[Academy-Platform-System-Architecture-v1.0]] |
 | M22 | Academy Platform Tutor Architecture | 01_Architecture | living v1.0.3 | [[Academy-Platform-Tutor-Architecture-v1.0]] |
-| M23 | Corpus Boundary & Ingest Contract | 01_Architecture | locked v1.0.1/v1.0.2 | [[academy-corpus-and-persona-knowledge-boundary-v1.1]] |
+| M23 | Corpus Boundary & Ingest Contract | 01_Architecture | locked v1.0.1/v1.0.2 | [[academy-corpus-and-persona-knowledge-boundary]] |
 | M24 | BUILD-PL-001 academy-platform | 04_Build-Guides | living | [[BUILD-PL-001-academy-platform-v1.0]] |
 | M25 | BUILD-AP-001 academy-api | 04_Build-Guides | living | [[BUILD-AP-001-academy-api-v1.0]] |
 | M26 | BUILD-TU-001 academy-tutor | 04_Build-Guides | living | [[BUILD-TU-001-academy-tutor-v1.0]] |

@@ -13,7 +13,7 @@ related:
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
-  - "[[academy-corpus-and-persona-knowledge-boundary-v1.1]]"
+  - "[[academy-corpus-and-persona-knowledge-boundary]]"
   - "[[Cowork-Operating-Protocol-v1.0]]"
 vault_path: Quintuple-KB/07_Operations/Cowork-Packets/Step-3.1.F-System-Architecture.md
 tags: [cowork-packet, academy-platform, system-architecture, topology, 8-layer, draft]

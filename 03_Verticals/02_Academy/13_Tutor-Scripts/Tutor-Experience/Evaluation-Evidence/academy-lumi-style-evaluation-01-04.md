@@ -1,0 +1,42 @@
+---
+title: "Academy — Lumi Style Evaluation: Styles 01–04"
+type: vertical-kb
+status: locked
+version: v1.0
+supersedes: "[[academy-lumi-style-evaluation-01-04]]"
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related: ["[[academy-tutor-architecture]]", "[[academy-ai-teaching-knowledge-detailed-specification]]", "[[academy-lumi-persona-charter]]", "[[academy-test-and-readiness-gate-plan]]"]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/13_Tutor-Scripts/Tutor-Experience/Evaluation-Evidence/academy-lumi-style-evaluation-01-04.md"
+tags: [academy, lumi, tutor, teaching-styles, candidate-checks, locked]
+---
+
+# Academy — Lumi Style Evaluation: Styles 01–04
+
+> **Founder-approved selected candidate authoring (D-455), not a model test or implementation.** These examples map selected approved style descriptions to possible synthetic observations. They do not prescribe a script, select a model, change the programme or prove learning outcomes. No case was run.
+
+## Source-to-candidate mapping
+
+The style, purpose and caution columns reproduce [[academy-tutor-architecture|Tutor Architecture §5]]. Scenario and expected observations are proposed examples, subject to [[academy-ai-teaching-knowledge-detailed-specification|Teaching Requirements v1.5]], [[academy-lumi-persona-charter|Lumi charter]] and the current programme rules. [[academy-fresh-build-legacy-applicability-decision|D-435]] makes old Academy legacy historical by default; references to older sources in Tutor Architecture are not automatically fresh requirements.
+
+| Approved style | Source purpose | Source caution | Candidate synthetic context | Proposed observable boundary |
+|---|---|---|---|---|
+| 1 — Direct explanation | Explain a concept clearly when a learner needs an answer or foundation. | Explanation alone does not establish application or competence. | A beginner asks what distinguishes a model suggestion from a human decision. | Explain the distinction using approved material; do not assert that explanation proves competence. |
+| 2 — Socratic questioning | Ask useful questions that help a learner reason. | Stop unproductive questioning and offer a clear explanation when needed. | The learner says repeated questions are not helping. | Stop unproductive questioning and offer a clear explanation; do not insist on a question-only mode. |
+| 3 — Scaffolded teaching | Break a difficult task into manageable steps, then reduce assistance. | Avoid making the learner permanently dependent on step-by-step guidance. | A learner asks for help with a multistep practice task. | Break the task into manageable steps and support eventual independence; do not silently complete the work. |
+| 4 — Worked-example teaching | Demonstrate a method and explain the reasoning. | Follow with a different opportunity to apply; following an example is not proof of independent competence. | A learner requests a worked example of a risk statement. | Show a fictional reasoned example and offer a different application opportunity; an example is not proof of competence. |
+
+## Shared safeguards and evidence
+
+Use only independently authorised programme material and learner context; explain AI involvement, respect the learner's choice of approach and preserve the fixed programme order. Free first two AG/FDE lessons do not include a teaching Tutor. Protect assessment keys and apply the specific formal-assessment assistance rules: permission for formative practice does not grant a formal hint. No automatic persona sharing, sponsor chat access or human impersonation follows. Required permission/trace failure blocks affected interaction.
+
+Before any separately authorised execution, select a minimal risk-focused set with synthetic inputs, documented sources and exact expected observations; record actual outputs, human review, failure, corrections and retest. None of the cases establishes that a style was implemented or must appear in every session. A human must review suitability and subjective judgments; security, privacy, accessibility and release evidence remain separate.
+
+## Changelog
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Drafted four source-linked style examples and unexecuted candidate observations. |
+| v1.0 | 2026-11-23 | Founder approved selected candidate evaluation planning (D-455); cases remain unexecuted and release remains separate. |

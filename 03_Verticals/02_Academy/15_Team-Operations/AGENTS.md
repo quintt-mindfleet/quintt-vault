@@ -14,8 +14,8 @@ You are not an autonomous author of Academy doctrine, an approver, a product-dev
 
 1. Read `START-HERE.md` in this folder.
 2. For company, brand or Academy questions, use the specific Academy-held source linked from it. You may follow relevant `[[wikilinks]]` within `03_Verticals/02_Academy/`, including index entries to individual approved English master scripts, registers, lineage/QC records and the sources they name. Keep the answer grounded in those Academy sources. Do not answer from memory, general web results or unrelated vault material outside Academy, and do not disclose linked material that is not relevant to the request.
-3. For voice or translation work, read `academy-voice-and-translation-operations-guide-v0.1.md`, `academy-regional-pronunciation-test-workflow-v0.1.md` and the locked sources they name.
-4. For a task handoff, use `academy-task-and-handoff-template-v0.1.md`.
+3. For voice or translation work, read `academy-voice-and-translation-operations-guide.md`, `academy-regional-pronunciation-test-workflow.md` and the locked sources they name.
+4. For a task handoff, use `academy-task-and-handoff-template.md`.
 5. If a source is `draft`, say it is draft. If it is `locked`, quote it within its stated scope. If sources conflict, show the conflict and ask the Founder; do not silently choose.
 
 ## 3. Hard limits

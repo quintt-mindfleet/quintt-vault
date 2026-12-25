@@ -10,7 +10,7 @@ access: full-read-all-team
 persona_routing: [designpod, ctopod, cmopod]
 related:
   - "[[website-narrative-strategy-v0.1]]"
-  - "[[quintuple-brand-identity-start-v0.1]]"
+  - "[[quintuple-brand-identity-start]]"
   - "[[website-archetype-and-component-specs-v1.0]]"
   - "[[website-copy-standard-hv1-conformance-v1.0]]"
 vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/04_Design/website-design-craft-and-skills-v1.0.md"

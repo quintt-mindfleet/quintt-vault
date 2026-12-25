@@ -1,0 +1,42 @@
+---
+title: "Academy — Level 3 programme and assessment comparison"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+persona_routing: [masterpod, ctopod, chropod, ethicspod, pmopod]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/04_Architecture/06_Reviews-and-Supporting-Evidence/academy-level3-programme-assessment-comparison.md"
+tags: [academy, level-3, assessment, programme, coverage, draft]
+---
+
+# Programme and assessment comparison
+
+C matches named grouped wording only, not every atomic obligation or a tested implementation. D is a relevant draft requiring review; it may not resolve the entire group. Source and independently authorised controls continue to govern. Candidate checks are not executed.
+
+| Group | Approved Level 2 evidence | Level 3 evidence | Finding | Status |
+|---|---|---|---|---|
+| ASS-10 | [[academy-l2-assessment-fairness-and-review-handoffs|Fairness]]; [[academy-l2-formal-assessment-and-certification|Formal assessment and protected material]] | [[academy-assessment-faculty-certificate-detailed-specification|AF-02, AF-04, AF-09]] | Disclose programme assistance rules; protect keys and guidance and route suspected misconduct to human review with opportunity to respond, not automatic penalty. | C |
+| LEA-04 | [[academy-l2-learner-onboarding-and-milestones|Level 2 boundary]] | [[academy-ai-teaching-knowledge-detailed-specification|TK-09, TK-19]] | Designated AI-led sessions receive assigned faculty review; ordinary private Tutor chats are not automatically shared as evidence. | C |
+| LEA-12 | [[academy-l2-learner-onboarding-and-milestones|Level 2 boundary]] | [[academy-ai-teaching-knowledge-detailed-specification|TK-18]]; [[academy-assessment-faculty-certificate-detailed-specification|AF-16]] | Programme decides progression; preserve possible evidence, offer fair continuation and show appropriate status/delay notice without promising human capacity. | C |
+| LEA-13 | [[academy-l2-formal-assessment-and-certification|Level 2 boundary]] | [[academy-ai-teaching-knowledge-detailed-specification|TK-20]]; [[academy-assessment-faculty-certificate-detailed-specification|AF-03]] | Formal use needs prior disclosure, programme standards, assigned approved assessor, feedback/challenge and independent human decision. | C |
+| LEA-14 | [[academy-l2-progress-disclosure-and-correction|approved Level 2 evidence]]; [[academy-l2-governed-learner-journey|approved Level 2 evidence]] | [[academy-assessment-faculty-certificate-detailed-specification|AF-01, AF-05]]; [[academy-organisation-programme-entitlement-detailed-specification|OE-13]] | Distinguish progress, practice, formal decision and AI advice; B2B programme removal credits use paid-content weights and stated thresholds. | C |
+| LEA-17 | [[academy-l2-tutor-teaching-and-context|approved Level 2 evidence]] | [[academy-ai-teaching-knowledge-detailed-specification|TK-02, TK-03, TK-05, TK-10]] | Approved curriculum grounds Tutor; uncertainty and human escalation are supported; keys are protected and AI cannot certify. | C |
+| PRO-01 | [[academy-l2-governed-learner-journey|Level 2 boundary]] | [[academy-organisation-programme-entitlement-detailed-specification|OE-25]]; [[academy-sys-07-assessment-faculty-specification|SPEC-07-R01]] | AG and FDE entry has no general prior AI/governance or programming requirement respectively; Quintuple controls programme curricula and assessment; separate programme gates still apply. | C |
+| PRO-02 | [[academy-l2-ag-completion-and-fde-study-gates|Level 2 boundary]] | [[academy-organisation-programme-entitlement-detailed-specification|OE-08, OE-09]] | FDE learner purchase uses AG+FDE bundle; two-lesson verified free preview is separate; verified full AG completion gates subsequent FDE study, even if certificate is pending. | C |
+| PRO-03 | [[academy-l2-faculty-qualification-and-assignment|Level 2 boundary]] | [[academy-assessment-faculty-certificate-detailed-specification|AF-11, AF-12]]; [[academy-organisation-programme-entitlement-detailed-specification|OE-09, OE-19]] | AG FQP requires verified AG completion for study; experienced FDE FQP entry uses application and practical pre-check and is distinct from FDE learner access. | C |
+| PRO-10 | [[academy-l2-content-release-dependency-and-withdrawal|Level 2 boundary]] | [[academy-content-learning-delivery-detailed-specification|CD-12, CD-13, CD-14]] | Team produces and approves audio, Founder uploads; source-script versions are separate from non-overwriting audio revisions. | C |
+| PRO-11 | [[academy-l2-programme-content-change-and-localisation|approved Level 2 evidence]] | [[academy-content-learning-delivery-detailed-specification|CD-18]] | Verify operator, rights, terms and processing geography; no learner personal data in pre-generation and selected direction is not proof of qualification. | C |
+| PRO-13 | [[academy-l2-programme-content-change-and-localisation|approved Level 2 evidence]] | [[academy-content-learning-delivery-detailed-specification|CD-19]] | Review gates cover capability, accuracy/rights, teaching, language/audio, assessment/access, approval and lineage; existing files do not prove passing. | C |
+| PRO-14 | [[academy-l2-content-release-dependency-and-withdrawal|Level 2 boundary]] | [[academy-content-learning-delivery-detailed-specification|CD-08, CD-15]] | Human approval and dependency/rights review govern substantive changes; record correction and notice, retain enrolled version absent approved transition, no automatic regeneration. | C |
+| ASS-01 | [[academy-l2-formal-assessment-and-certification|Level 2 boundary]] | [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|Pending draft]]; Existing AG draft AF-36 addresses approved AG learning/practice eligibility; generic AF-01 distinguishes practice and assessment. Further programme-specific capability/standard trace remains required; draft pending, not full atomic trace. | Existing AG draft AF-36 addresses approved AG learning/practice eligibility; generic AF-01 distinguishes practice and assessment. Further programme-specific capability/standard trace remains required; draft pending, not full atomic trace. | D |
+| ASS-04 | [[academy-l2-formal-assessment-and-certification|Level 2 boundary]] | [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|Pending draft]]; Existing AG draft AF-37 explicitly carries two components, six non-numeric dimensions and no unresolved material gap. It remains separately pending; v1.9 successor and legacy paragraph must be reconciled before any integration. | Existing AG draft AF-37 explicitly carries two components, six non-numeric dimensions and no unresolved material gap. It remains separately pending; v1.9 successor and legacy paragraph must be reconciled before any integration. | D |
+| ASS-05 | [[academy-l2-fde-project-evidence-intake-and-review|Level 2 boundary]] | [[academy-fde-project-evidence-intake-review-amendment-batch-v0.1|Pending draft]]; Existing AF-02/05/06/20 covers review, ZIP, actual run and human decision; new draft makes relevant walkthrough and protected intake conditions explicit. | Existing AF-02/05/06/20 covers review, ZIP, actual run and human decision; new draft makes relevant walkthrough and protected intake conditions explicit. | D |
+
+## Duplication and outstanding review
+
+AG proposed AF-36–38 already exists in [[academy-ag-formal-assessment-controlled-amendment-proposal-v0.1|an earlier pending draft]], previously targeting Assessment v1.8; it must be reconciled with current v1.9 and any intervening changes rather than copied into a competing new draft. The [[academy-p005-assessment-format-controlled-amendment-proposal|P005 historical format proposal]] is separately pending and is not approved by this review. The FDE batch preserves current high-level assessment requirements while adding intake clarity. ASS-01 needs full capability/standard mapping beyond the AG draft. Learner sessions, practice, certification, FQP and separate programme-specific gates remain distinct. Do not count overlapping groups as independent atomic requirements.
+
+**Subsequent decision:** D-494 approved the existing AG proposal and FDE draft and integrated their exact text into Assessment v2.0. P005 remains separately pending; ASS-01 still needs full capability-to-standard mapping. Rows above document the prior review state; consult the [[academy-level3-grouped-coverage-inventory-v0.1|current queue]].

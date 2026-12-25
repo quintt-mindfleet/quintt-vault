@@ -8,20 +8,20 @@ owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[quintuple-company-vision-statement-v1.0]]"
-  - "[[quintuple-brand-hierarchy-and-product-relationships-v0.1]]"
-  - "[[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0]]"
-  - "[[academy-product-definition-and-vision-v0.2]]"
-  - "[[academy-product-scope-and-first-release-boundary-v0.8]]"
-  - "[[academy-tutor-scripts-index-v0.1]]"
-  - "[[ag-english-voice-script-blueprint-v0.1]]"
-  - "[[ag-edge-tts-voice-research-and-validation-v0.1]]"
-  - "[[academy-audio-filename-dictionary-v0.3]]"
-  - "[[academy-audio-source-lineage-checklist-v1.0]]"
-  - "[[academy-audio-source-manifest-batch-v1.0]]"
-  - "[[academy-voice-and-translation-operations-guide-v0.1]]"
-  - "[[academy-regional-pronunciation-test-workflow-v0.1]]"
-  - "[[academy-task-and-handoff-template-v0.1]]"
+  - "[[quintuple-company-vision-statement]]"
+  - "[[quintuple-brand-hierarchy-and-product-relationships]]"
+  - "[[quint-mindfleet-brand-hierarchy-controlled-decision]]"
+  - "[[academy-product-definition-and-vision]]"
+  - "[[academy-product-scope-and-first-release-boundary]]"
+  - "[[academy-tutor-scripts-index]]"
+  - "[[ag-english-voice-script-blueprint]]"
+  - "[[ag-edge-tts-voice-research-and-validation]]"
+  - "[[academy-audio-filename-dictionary]]"
+  - "[[academy-audio-source-lineage-checklist]]"
+  - "[[academy-audio-source-manifest-batch]]"
+  - "[[academy-voice-and-translation-operations-guide]]"
+  - "[[academy-regional-pronunciation-test-workflow]]"
+  - "[[academy-task-and-handoff-template]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/15_Team-Operations/START-HERE.md"
 tags: [academy, team-operations, onboarding, voice, translation, draft]
 ---
@@ -49,18 +49,18 @@ Do not use it to build or deploy the platform, change infrastructure or database
 
 Read these in order. Stop when you have enough for the task; you do not need the whole vault.
 
-1. [[quintuple-company-vision-statement-v1.0|Quintuple company vision]] — the company's purpose and ambition. Locked.
-2. [[quint-mindfleet-brand-hierarchy-controlled-decision-v1.0|QUINT and MindFleet hierarchy decision]] — the controlled D-554 decision on the technology name and product relationships. Locked.
-3. [[quintuple-brand-hierarchy-and-product-relationships-v0.1|Brand hierarchy and product relationships]] — a draft working view. Use it for context, not as a later authority than D-554.
-4. [[academy-product-definition-and-vision-v0.2|Academy product definition and vision]] — what Academy is and is not. Locked.
-5. [[academy-product-scope-and-first-release-boundary-v0.8|Academy scope and first-release boundary]] — what is in scope for the first release. Locked.
-6. [[academy-tutor-scripts-index-v0.1|Academy tutor scripts index]] — the approved English script inventory and the current audio restrictions. Locked.
-7. [[ag-english-voice-script-blueprint-v0.1|AG English voice script blueprint]] and [[ag-edge-tts-voice-research-and-validation-v0.1|Edge-TTS research and validation plan]] — the copy-and-paste contract, candidate voices and unresolved provider gates. Both locked.
-8. [[academy-audio-filename-dictionary-v0.3|Audio filename dictionary]] — planned object paths and revision rules, not proof of audio. Locked.
-9. [[academy-audio-source-lineage-checklist-v1.0|Audio source and lineage checklist]] and [[academy-audio-source-manifest-batch-v1.0|Audio source manifest batch]] — source/version traceability and the 918 planned keys. Both locked.
-10. [[academy-voice-and-translation-operations-guide-v0.1|Voice and translation operations guide]] — the working procedure.
-11. [[academy-regional-pronunciation-test-workflow-v0.1|Regional pronunciation test workflow]] — the finite test set and record for Tamil, Hindi, Telugu, Malayalam and Kannada.
-12. [[academy-task-and-handoff-template-v0.1|Task and handoff template]] — use this for every real task.
+1. [[quintuple-company-vision-statement|Quintuple company vision]] — the company's purpose and ambition. Locked.
+2. [[quint-mindfleet-brand-hierarchy-controlled-decision|QUINT and MindFleet hierarchy decision]] — the controlled D-554 decision on the technology name and product relationships. Locked.
+3. [[quintuple-brand-hierarchy-and-product-relationships|Brand hierarchy and product relationships]] — a draft working view. Use it for context, not as a later authority than D-554.
+4. [[academy-product-definition-and-vision|Academy product definition and vision]] — what Academy is and is not. Locked.
+5. [[academy-product-scope-and-first-release-boundary|Academy scope and first-release boundary]] — what is in scope for the first release. Locked.
+6. [[academy-tutor-scripts-index|Academy tutor scripts index]] — the approved English script inventory and the current audio restrictions. Locked.
+7. [[ag-english-voice-script-blueprint|AG English voice script blueprint]] and [[ag-edge-tts-voice-research-and-validation|Edge-TTS research and validation plan]] — the copy-and-paste contract, candidate voices and unresolved provider gates. Both locked.
+8. [[academy-audio-filename-dictionary|Audio filename dictionary]] — planned object paths and revision rules, not proof of audio. Locked.
+9. [[academy-audio-source-lineage-checklist|Audio source and lineage checklist]] and [[academy-audio-source-manifest-batch|Audio source manifest batch]] — source/version traceability and the 918 planned keys. Both locked.
+10. [[academy-voice-and-translation-operations-guide|Voice and translation operations guide]] — the working procedure.
+11. [[academy-regional-pronunciation-test-workflow|Regional pronunciation test workflow]] — the finite test set and record for Tamil, Hindi, Telugu, Malayalam and Kannada.
+12. [[academy-task-and-handoff-template|Task and handoff template]] — use this for every real task.
 
 ## 3. How to work with Arena
 
@@ -101,7 +101,7 @@ Arena should answer from the named sources, show the source link, distinguish ap
 | Voice provider | Edge-TTS.com is the Founder's candidate. Its operator, commercial rights, terms, retention, security and processing location remain unverified. |
 | Voice choice | `English – India – NeerjaExpressive` is first preference and `English – India – Neerja` second. This is a candidate direction pending controlled listening and approval. |
 | Draft payload | The team may prepare a source-linked draft spoken payload from an approved English master. It is preparation for review, not production approval, provider use, audio generation, upload or learner release. |
-| Translations | English is the master. Each regional language needs a separate script and fluent human review of meaning and pronunciation. Use the finite [[academy-regional-pronunciation-test-workflow-v0.1|regional pronunciation test workflow]] for names, acronyms, technical terms, numbers and code-mixed speech. |
+| Translations | English is the master. Each regional language needs a separate script and fluent human review of meaning and pronunciation. Use the finite [[academy-regional-pronunciation-test-workflow|regional pronunciation test workflow]] for names, acronyms, technical terms, numbers and code-mixed speech. |
 | Filenames and paths | Dictionary v0.3 defines planned object keys. A key is not evidence that audio exists, was uploaded or was approved. |
 | Learner release | Separate decision. No learner release follows from script, filename or workspace access. |
 | Drive handoff | A shared Google Drive location for reviewed audio is the team's proposal only. No folder has been created and no upload may occur. The Founder must confirm owner, destination, permissions, access list, retention, naming and upload authority before use. |

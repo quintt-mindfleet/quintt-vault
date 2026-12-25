@@ -84,7 +84,7 @@ Each of these contradicts at least one vertical document. None of those contradi
 | [[Academy-Platform-System-Architecture-v1.0]] | vertical-kb · living v1.0 | The nine-layer topology; every layer and its owner | ADR-ENG-002 | **Cloudflare Workers** stated as the layer-1 compute and frontend runtime; §409 already carries a Fly reconciliation note that is itself now dated |
 | [[Academy-Platform-Tutor-Architecture-v1.0]] | vertical-kb · living v1.0 | Retrieval, abstention, audit hard-stop | Independent | none |
 | [[Lesson-Module-Architecture-v1.0]] | vertical-kb · living v1.1 | The lesson module and renderer | [[AI-Governance-Experience-v1.0]] | none in substance; B3 will change the presentation |
-| [[academy-corpus-and-persona-knowledge-boundary-v1.1]] | vertical-kb · **locked** v1.0 | What may enter the corpus, and how | Independent | none |
+| [[academy-corpus-and-persona-knowledge-boundary]] | vertical-kb · **locked** v1.0 | What may enter the corpus, and how | Independent | none |
 
 ### §3.3 Specs
 
