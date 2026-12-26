@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 Round 47 FQP 1.3.3 remediation reconciliation"
 type: vertical-kb
 status: review
-version: v0.1
+version: v0.2
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -36,6 +36,6 @@ Reported checks: targeted test 1 file/4 tests passed; six related files/123 test
 
 ## Current disposition and next gate
 
-F-01–F-04 remain **open**. These are proposed remediations, not Founder-approved alternatives and not evidence that the learner-facing routes render the updated wording. The Round 46 Founder concern is not closed by implementation or the reported unit tests alone. Founder review is needed on whether each revised task genuinely preserves its learning/assessment intent while removing the required visual output. If approved, request a focused learner-route verification/retest of the delivered wording and keep AT/screen-reader evidence distinct. If not approved, return specific stable IDs and required changes to Arena 2.
+The Founder has reviewed the proposed F-01–F-04 wording and approved it as acceptable for focused learner-route verification (chat, 2026-12-20). This approves the wording for retest only; it does not close the concerns or establish that the learner-facing routes render it. Arena 2 must now verify the four live repository-backed learner routes resolve to the revised copy and perform a focused task-level retest, returning route evidence and results. Keep AT/screen-reader evidence distinct. See [[academy-tech-pmo-arena2-round47-fqp-133-route-retest-dispatch]].
 
-The reported WCAG matrix remains 40 Pass / 14 N/A / 1 Not run. No 1.3.3 completion, AA claim, task acceptance or Phase 3 acceptance is recorded. Phase 3 remains in progress.
+F-01–F-04 remain **open pending retest**. The reported WCAG matrix remains 40 Pass / 14 N/A / 1 Not run. No 1.3.3 completion, AA claim, task acceptance or Phase 3 acceptance is recorded. Phase 3 remains in progress.
