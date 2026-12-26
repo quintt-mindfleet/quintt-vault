@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 Round 45 1.3.3 prescreen reconciliation"
 type: vertical-kb
 status: review
-version: v0.1
+version: v0.2
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -34,12 +34,14 @@ Arena 2 says all packet IDs/routes/excerpts were independently re-verified again
 - The Round 43 zero-term scanner is confirmed insufficient as semantic evidence: its 17-term regex omitted multiple relevant words; it checked only 12 routes (one lesson and one practice) and missed an example containing “shapes matter” / “look similar on screen”. Its zero-hit count must not be treated as criterion evidence.
 - Founder disposition fields remain blank in the Arena 2 packet.
 
-All classifications remain Arena 2's provisional technical recommendation. Arena 1 has not made the Founder decision and does not mark 1.3.3 passed.
+All classifications are Arena 2's provisional technical recommendation. Arena 1 had not made the Founder decision when the Round 45 report was returned.
 
-## 3. PMO disposition and next action
+## 3. Founder disposition and remaining scope
 
-WCAG 1.3.3 remains **Not run** until the Founder records a semantic disposition. The evidence narrows the needed review: the reported likely-pass/non-applicable inventory has no likely concerns, and the principal explicit point for Founder attention is whether the arrow-plus-named-transition patterns in C-02, A-03 and A-04 still provide a clear textual/non-sensory alternative. Review the full Round 45 packet if the Founder wants to inspect all candidate excerpts; use stable IDs from C-01–C-10/A-01–A-11.
+The Founder has now confirmed **Pass** for the reviewed AG/FDE scope after the report identified the named-text alternatives accompanying the arrow-plus-text patterns. Record this as a scoped 1.3.3 disposition for the reviewed 61 lesson routes and 61 practice routes, not as an Academy-wide pass.
 
-If the Founder confirms those alternatives are clear and finds no other sensory-only instruction in the reviewed scope, Arena 1 can record 1.3.3 as passed for that scope, subject to the full matrix and unclosed AT/text-spacing limitations. If any candidate depends solely on a sensory cue, return its stable ID and disposition to Arena 2 for a narrow correction and retest.
+The reported Round 45 scope explicitly excludes FQP. Because the Phase 3 repository review covers all four programmes and FQP lesson/practice routes are present for Founder development review, 1.3.3 is **not yet closed for all in-scope learner-safe Phase 3 content**. Arena 2 should apply the same semantic prescreen to learner-safe AG-FQP and FDE-FQP content, excluding internal/faculty/protected material, and return any candidate requiring Founder judgment. Do not assume omitted FQP content is automatically N/A.
 
-The overall WCAG 2.2 AA and Phase 3 status remains open until the remaining required checks are reconciled. No code/content change, criterion pass, task acceptance or phase acceptance is recorded by this note.
+If the FQP source review finds no sensory-only instructions and the Founder confirms the full relevant scope, Arena 1 can record criterion completion at the content scope. If any item relies solely on a sensory cue, return its stable ID for a narrow content correction and retest.
+
+Overall WCAG 2.2 AA and Phase 3 remain open: the Round 43 matrix still records other criteria evidence/residuals, including text-spacing behavior and no screen-reader/AT pass. No overall criterion, task, or phase is marked Accepted by this note.
