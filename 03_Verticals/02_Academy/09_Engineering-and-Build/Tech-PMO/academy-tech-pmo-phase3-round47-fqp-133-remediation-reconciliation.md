@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 Round 47 FQP 1.3.3 remediation reconciliation"
 type: vertical-kb
 status: review
-version: v0.3
+version: v0.4
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -40,4 +40,4 @@ The Founder approved the proposed F-01–F-04 wording for focused route verifica
 
 Reported limits: jsdom/React Testing Library, not live browser; no browser layout/focus/zoom/reflow/text-spacing test, no screen-reader/AT test, no live HTTP/API/DB route, and no full 37-route retest. F-03's optional “sketch” wording and metaphorical “trail” wording remain reported non-blocking residuals.
 
-The retest supports a request for further Founder disposition; it does not itself close the concerns. F-01–F-04 remain open pending Founder decision. The reported WCAG matrix remains 40 Pass / 14 N/A / 1 Not run. No 1.3.3 completion, AA claim, task acceptance or Phase 3 acceptance is recorded. Phase 3 remains in progress.
+The Founder has now accepted F-01–F-04 as resolved for this reviewed FQP scope, relying on Arena 2's reported focused route/task retest (chat, 2026-12-20). This scoped disposition closes those four remediation concerns only; it does not accept the remaining report-attributed F-05–F-08 N/A classifications, establish criterion-wide 1.3.3 completion, or imply browser/AT coverage. The reported WCAG matrix remains 40 Pass / 14 N/A / 1 Not run. No WCAG 2.2 AA claim, task acceptance beyond these four concerns, or Phase 3 acceptance is recorded. Phase 3 remains in progress.
