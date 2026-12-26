@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 Round 47 FQP 1.3.3 remediation reconciliation"
 type: vertical-kb
 status: review
-version: v0.2
+version: v0.3
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -36,6 +36,8 @@ Reported checks: targeted test 1 file/4 tests passed; six related files/123 test
 
 ## Current disposition and next gate
 
-The Founder has reviewed the proposed F-01–F-04 wording and approved it as acceptable for focused learner-route verification (chat, 2026-12-20). This approves the wording for retest only; it does not close the concerns or establish that the learner-facing routes render it. Arena 2 must now verify the four live repository-backed learner routes resolve to the revised copy and perform a focused task-level retest, returning route evidence and results. Keep AT/screen-reader evidence distinct. See [[academy-tech-pmo-arena2-round47-fqp-133-route-retest-dispatch]].
+The Founder approved the proposed F-01–F-04 wording for focused route verification (chat, 2026-12-20). Arena 2 now reports all four exact learner routes rendered the revised wording; its fixture-to-content-service checks also found the fixture and content-seed mirror lines synchronized for F-01/F-02. Arena 2 reports focused task-level Pass for all four items, including that F-03's sketch option remains permissive and not required. Evidence is attributed to the handoff; Arena 1 has not independently inspected the Academy platform commit or rerun checks.
 
-F-01–F-04 remain **open pending retest**. The reported WCAG matrix remains 40 Pass / 14 N/A / 1 Not run. No 1.3.3 completion, AA claim, task acceptance or Phase 3 acceptance is recorded. Phase 3 remains in progress.
+Reported limits: jsdom/React Testing Library, not live browser; no browser layout/focus/zoom/reflow/text-spacing test, no screen-reader/AT test, no live HTTP/API/DB route, and no full 37-route retest. F-03's optional “sketch” wording and metaphorical “trail” wording remain reported non-blocking residuals.
+
+The retest supports a request for further Founder disposition; it does not itself close the concerns. F-01–F-04 remain open pending Founder decision. The reported WCAG matrix remains 40 Pass / 14 N/A / 1 Not run. No 1.3.3 completion, AA claim, task acceptance or Phase 3 acceptance is recorded. Phase 3 remains in progress.
