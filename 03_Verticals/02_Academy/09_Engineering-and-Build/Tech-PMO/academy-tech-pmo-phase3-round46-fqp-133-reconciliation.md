@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 Round 46 FQP 1.3.3 reconciliation"
 type: vertical-kb
 status: review
-version: v0.1
+version: v0.2
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -32,10 +32,12 @@ Arena 2 reports all 37 FQP routes source-checked (16 lessons and 21 practice rou
 - No learner-safe FQP instruction was found to require identifying content solely by colour, shape, size, arrow, diagram, visual location, orientation or sound.
 - Round 43's keyword scan covered no FQP route and omitted multiple relevant terms, so its zero-hit output is not FQP semantic evidence.
 
-These are Arena 2 provisional recommendations. The Founder has not yet dispositioned the FQP candidate groups. The AG/FDE Founder Pass recorded in the prior reconciliation is not broadened by this report.
+These were Arena 2 provisional recommendations. The Founder disposition is now recorded: the required visual-output nature of the F-01–F-04 table, columns, decision-trails and sketch tasks is not sufficiently addressed by a text-list/headed-section alternative. Record F-01, F-02, F-03 and F-04 as semantic concerns requiring accessible alternatives and retest. This is the Founder’s judgment of the task demands, not a claim that the report contained a proven sensory-only source instruction. The four reported N/A groups (F-05–F-08) remain provisional N/A based on the report; they are not newly Founder-approved.
 
-## 3. PMO status and next decision
+The AG/FDE Founder Pass recorded in the prior reconciliation remains limited to its reviewed scope and is not withdrawn or broadened by this FQP finding.
 
-WCAG 1.3.3 remains open for the full Phase 3 scope pending Founder disposition of the FQP prescreen. The remaining judgment is narrow: for the four learner-output task groups, confirm that a textual list/headed-section alternative genuinely satisfies the task; if so, mark Pass. If a specific task requires the learner to use a visual shape/layout without a text-equivalent outcome, identify its stable ID as Concern. The four N/A groups may remain N/A if the cited examples are not operative sensory instructions.
+## 3. PMO status and next action
 
-No content/code edit or WCAG matrix update is made here. The reported Round 43 matrix remains 40 Pass / 14 N/A / 1 Not run until the Founder disposition is recorded and Arena 1 reconciles the full combined scope. No WCAG 2.2 AA claim or Phase 3 acceptance follows from this prescreen. AT/screen-reader evidence and 320px text-spacing behavior remain separately recorded.
+WCAG 1.3.3 remains open for the full Phase 3 scope. Arena 2 must propose and implement narrowly scoped accessible alternatives for F-01–F-04, preserving the intended learning outcome without requiring a visual artifact, then provide stable-ID/source evidence and retest results for Founder review. Do not assume a text list/headed section is equivalent; the alternative must be usable for the specified learner task and preserve assessment intent. No change to F-05–F-08 absent new evidence.
+
+No content/code edit or WCAG matrix update is made in this Vault reconciliation. The reported matrix remains 40 Pass / 14 N/A / 1 Not run pending the corrective work, retest, and full-scope reconciliation. No WCAG 2.2 AA claim or Phase 3 acceptance follows. AT/screen-reader evidence and 320px text-spacing behavior remain separately recorded.
