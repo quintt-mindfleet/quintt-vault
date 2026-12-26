@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Restart Status and Log"
 type: vertical-kb
 status: active
-version: v3.2
+version: v3.3
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -13,7 +13,7 @@ vault_path: "Quintuple-KB/03_Verticals/02_Academy/09_Engineering-and-Build/Tech-
 tags: [academy, tech-pmo, restart, status, evidence, pmo]
 ---
 
-# Academy Tech PMO — Restart Status and Log (v3.2)
+# Academy Tech PMO — Restart Status and Log (v3.3)
 
 Companion to [[academy-tech-pmo-restart-phase-plan]]. This is the sole current phase/task status and evidence ledger. Historical status entries below record what was reported/accepted at their recorded commits and dates; they are not proof of the current repository state. Gate B0 was reconciled by Arena 1 on 2026-12-20 from the Arena 2 read-only audit at `b3b22c9`. Current task statuses and evidence are recorded below. This does not grant code-writing permission: future dispatch remains subject to the controlling phase plan, task-specific Founder authority, and environment gates. A phase is Done only when its done-when test passes with full output and exit codes, and Arena 1 records acceptance in §2; an existing historical acceptance remains evidence only for its recorded scope/revision.
 
@@ -25,7 +25,7 @@ Companion to [[academy-tech-pmo-restart-phase-plan]]. This is the sole current p
 | 0 | Restart foundation | **Not accepted; current source baseline recorded** | Arena 2 audit at `b3b22c9`; see current T01–T04 rows | Local tooling is present, but clean install, test run and repeatable reset were not run; no current phase acceptance. |
 | 1 | Content in the local database | Accepted by Arena 1 on `f9abf43` (D-31). Founder accepted the data (D-23, D-25). | Founder (data, D-23); Arena 1 (exit, D-31). | 129 rows in `academy_dev`, clean, unpublished. Rehearsal and rebuild evidence in D-31. |
 | 2 | Identity and access | Accepted by founder (D-36). | Founder (phase-level acceptance, chat). | Evidence in D-34 and D-35. Gate 8 of 8 suites, 68 passed, 2 skipped by design; platform commit `7ca6cfd`. |
-| 3 | Learner experience | In progress (started; D-39). | Founder (historical phase-level acceptance, chat); Founder visual review of current repo-backed content preview recorded 2026-12-20 (limited scope; see §2). | Arena 2 reports all 77 lesson and 82 practice routes plus 12 scenarios reachable through the repository-backed API without DB/entitlement gating; added FDE M1 overview (`e94a02a`, `b2ebb7c`) and preview proxy (`71ae383`). Founder reviewed the content preview and reported it all fine; this is not Phase 3 exit. The 68-assertion journey used a test-only network overlay because shipped preview still marks FDE Locked, so it does not establish actual preview-shell access. WCAG 2.2 AA is not met: failures reported for 1.3.1, 1.4.3, 1.4.10, 2.4.1, 2.4.2, 2.4.4, 2.4.6 and 4.1.2; many criteria remain untested. Next: [[academy-tech-pmo-arena2-phase3-preview-access-wcag-fix-dispatch]] (dev-only preview path plus accessibility fixes; no DB). Audio media is absent and assessment content is preview-only. The frontend design brief that holds the shell, persona template and locked screens is **not in the vault** (D-40); the design basis it carried is not recorded here. |
+| 3 | Learner experience | In progress (started; D-39). | Founder (historical phase-level acceptance, chat); Founder visual review of current repo-backed content preview recorded 2026-12-20 (limited scope; see §2). | Arena 2 reports all 77 lesson/82 activity routes and 12 scenarios reachable from the repository-backed API; FDE M1 overview added (`e94a02a`, `b2ebb7c`), preview proxy routed (`71ae383`), and development-only preview shell plus known WCAG fixes delivered in Round 41 (`7ce8091`). Founder visual review remains accepted only for preview content. Round 41 reports 67/67 assertions through the actual preview origin with no test overlay, but this does not establish Phase 3 exit. WCAG 2.2 AA is not claimed: several criteria remain Not run and gradient/image contrast is uncertified. Next: [[academy-tech-pmo-arena2-phase3-accessibility-closeout-dispatch]]. No DB was used. Audio media is absent and assessment content is preview-only. The frontend design brief that holds the shell, persona template and locked screens is **not in the vault** (D-40); the design basis it carried is not recorded here. |
 | 4 | Commercial and assessment | Frozen (scaffold only) | None | Scaffold folders on main. |
 | 5 | AI and support | Frozen (scaffold only) | None | Support code exists on main. |
 | 6 | Mac consolidation | Void — premise dissolved (D-52) | Founder ruling D-52 | Not skipped: clean-state migration/seed reproducibility check moves to Phase 7 entry. |
