@@ -19,9 +19,13 @@ tags: [academy, tech-pmo, content, seed, audit, read-only]
 
 ## Purpose and authority
 
-This is a read-only audit request for Arena 2. It does not authorize code changes, test execution that writes state, dependency installation, database connection, migrations, seed execution, publication, deployment, learner access, or changes to the Vault. Arena 2 is to inspect its current Academy development repository and the read-only Vault sources available to it, then return an evidence-backed report to Arena 1. Arena 1 will reconcile the findings into the Vault PMO after review.
+This is a read-only content-coverage audit request for Arena 2. The immediate question is whether the Academy programme content and its supporting activity/screen data are present in the development repository and usable by the frontend through the repository-backed API/data layer. Arena 2 development is intentionally DB-independent: repository-held content and fixtures are the development data source so Phase 3 screens and lesson journeys can be reviewed without a database connection. The same controlled content corpus can later inform database migrations/seeds on the Founder’s Mac.
 
-The controlling sequence remains [[academy-tech-pmo-restart-phase-plan]]. The companion [[academy-tech-pmo-restart-status-and-log]] remains the sole task/phase status ledger. This audit is a prerequisite to resuming Phase 0 verification or Phase 1 migration/seed implementation; it does not itself satisfy a phase gate or authorize implementation.
+This audit does not authorize edits, installs, tests that write state, database connection, migrations, seed execution, publication, deployment, or Vault changes. It does not ask Arena 2 to decide learner enrolment, entitlement, preview policy, or release approval. For Phase 3 development review, all lesson content needed to inspect the journeys should be available through the development repository-backed path; production/learner policy remains a separate concern and must not be used to label development content as missing. Keep `internal-exclude`, faculty-only, protected, or otherwise non-learner material classified separately and do not expose it in learner-facing payloads.
+
+Arena 2 is to inspect its current Academy development repository and read-only Vault sources, then return an evidence-backed content-to-frontend coverage report to Arena 1. Arena 1 will reconcile it into the Vault PMO.
+
+The controlling sequence remains [[academy-tech-pmo-restart-phase-plan]]. The companion [[academy-tech-pmo-restart-status-and-log]] remains the sole task/phase status ledger. This audit is a prerequisite to resuming the specific content-coverage implementation/review work; it does not itself satisfy a phase gate or authorize a database operation, publication, or release.
 
 ## Audit boundaries
 
@@ -49,26 +53,29 @@ The controlling sequence remains [[academy-tech-pmo-restart-phase-plan]]. The co
 
 ### C. Screen, API and dependency trace
 
-For every approved learner activity/content type, trace the intended chain:
+For every approved learner activity/content type intended for Phase 3 review, trace the development chain:
 
-`Vault source + stable ID → manifest disposition → repository seed/source mapping → schema/model → read API/service → route/screen/component → required supporting API/state/media`
+`Vault source + stable ID → repository content/fixture → repository-backed service/API → route/screen/component → required supporting state/media`
 
-- Identify screens and API endpoints that consume each content kind, required fields and state transitions, and any dependencies such as entitlement, progress, attempt/submission, scoring or feedback, tutor behavior, audio/media, authentication, and role/policy checks.
-- Include programmes and activities not represented by the current fixture/demo route. Explicitly report if a screen has only placeholders, fixture-only data, or no API/source mapping.
-- Flag mismatched identifiers, unsupported content types, dead/unwired routes, missing dependencies, and tests that prove only mocks/fixtures rather than actual repository integration. Do not claim runtime behavior without runtime evidence.
+Record manifest disposition and future migration/seed mapping as separate metadata; database presence is not required for this development-content audit.
 
-### D. Decision and hold reconciliation
+- Identify screens and API endpoints that consume each content kind, required fields and state transitions, and dependencies such as lesson body, activity instructions, choices/rubric, feedback, progress/attempt state, tutor behavior, and audio/media. Focus on whether the frontend can inspect and exercise content through the repository-backed development path without a database.
+- During Phase 3 development review, content must not be hidden behind learner enrolment/payment/entitlement rules. Report development-review reachability separately from production learner policy; do not treat an entitlement denial as a content-coverage gap if the content remains inspectable through the authorized development path.
+- Include programmes and activities not represented by the current fixture/demo route. Explicitly report placeholders, fixture-only data, missing source/API mappings, and content bodies not present in the repository.
+- Flag mismatched identifiers, unsupported content types, dead/unwired routes, and tests limited to mocks/fixtures. Do not claim runtime behavior without runtime evidence.
 
-- Surface all holds, exclusions, review requirements, publish gates, and unresolved Founder decisions that affect which content may be represented, seeded, served, or released.
-- Keep the FDE access-policy discrepancy visible and quote the conflicting source references/decision identifiers precisely; do not resolve or normalize it on Arena 2's authority.
-- Distinguish approved content from readiness to publish or serve to learners. Do not infer that a seed disposition grants publication or learner entitlement.
+### D. Content disposition and safety classification
+
+- Record manifest holds/exclusions and distinguish content suitable for Phase 3 development review from content approved for learner publication/release. A hold on production seeding or release does not by itself mean the development repository must omit approved lesson content needed for Founder review.
+- Keep `internal-exclude`, faculty-only, protected, and other non-learner material out of learner-facing payloads. Classify it separately and report repository paths/handling without reproducing the text.
+- Do not adjudicate enrolment, entitlement, preview, or release policy. Report any conflicting policy source separately, not as a blocker to checking the repository-backed Phase 3 content path.
 
 ## Required report format
 
 Return one report with these sections:
 
 1. **Scope and evidence identity:** repo/branch/HEAD/worktree state, Vault source versions, tools used (read-only inspection only), and audit limits.
-2. **Executive result:** whether the current repository can be said to cover all approved programme content and all corresponding screen/API dependencies; answer “yes,” “no,” or “not established,” with a short evidence-based reason.
+2. **Executive result:** whether all programme lesson/activity content needed for Phase 3 Founder review is present and reachable through the repository-backed development API/frontend without a database; answer “yes,” “no,” or “not established.” Separately list content kinds or sources absent from the repo/screens. Do not make database-loaded, enrolment, publication, or learner-release readiness the headline answer.
 3. **Coverage summary:** counts by programme × content kind × manifest disposition, and counts mapped/partial/missing/stale/placeholder-only/untraceable.
 4. **Row-level exceptions:** stable ID, programme/module, disposition, missing or conflicting evidence, relevant repository paths and Vault source references.
 5. **Screen/API trace matrix:** content kind/activity → source/seed/schema → API → UI route/screen → required dependencies → evidence level/gap.
@@ -82,6 +89,6 @@ Cite exact file paths and line ranges or stable IDs wherever possible. If any re
 
 The prior restart plan records Phase 6 as void under D-52 and places clean-state migration/seed reproducibility at Phase 7 entry. The user's intended delivery model separately requires Arena 2 to complete code, migrations, seed commands, and tests without a DB connection, followed by pull to the Founder’s Mac for configured-DB migration, seeding, and verification; deployment remains Mac-only under D-146.
 
-Recommended treatment: retain Phase 6 as void unless the Founder explicitly decides to reinstate it. Represent the Mac activity, if confirmed, as a **named local integration/reproducibility gate** attached to the applicable existing phase exit/entry criteria, not as a new numbered phase. Keep Arena 2 source/test status separate from Mac database migration/seed verification and from publish/learner-release status. This is a recommendation only; it does not amend the controlling plan, alter D-52, grant a new permission, or authorize database writes. The exact gate name, placement, and acceptance evidence should be incorporated into the plan only after the Founder confirms the proposed reconciliation.
+The user's delivery model is: Arena 2 develops and verifies the code, migrations, repository-backed API/data path, and frontend without a database; the repository content is the development data source for Phase 3 Founder review. Later, the controlled content corpus and migration/seed tooling are pulled to the Founder’s Mac for database verification. Deployment remains Mac-only under D-146. Keep repository-backed Phase 3 content reachability distinct from later database-loaded state and from publication/learner-release status. This audit request does not amend the phase plan or authorize database writes.
 
-No next-phase work should resume until Arena 2 returns the requested audit and Arena 1 reconciles its evidence with the Vault PMO. The 117 historically selected v0.3 rows are not proof of full current programme, activity, or screen/API coverage.
+The Arena 2 audit has been returned and Arena 1 has reconciled it, including the historical 129-row Phase 1 approval in D-23/D-25/D-31 and conditional publication approval in D-46. The next development step is a repository-only Phase 3 content coverage/reachability task: verify and, where needed, implement every required programme lesson/activity and supporting screen/API data path so the Founder can review the journeys without a DB or learner-entitlement gate. Arena 2 owns all development-repository edits and verification. Do not hold that development task for enrolment or production-release decisions. Keep internal-exclude/faculty-only/protected material out of learner-facing payloads, and keep publication/deployment controls separate.
