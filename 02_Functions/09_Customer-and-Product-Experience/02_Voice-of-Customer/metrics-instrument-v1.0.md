@@ -28,6 +28,17 @@ tags: [cx, metrics, support, dashboard]
 
 ---
 
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | supportpod |
+| **Trigger** | Month end |
+| **Inputs** | The queue extract and the completed reviews |
+| **Output** | One dated row in the table |
+| **Cadence** | Monthly, 30 minutes with the Founder |
+| **Measure** | The table is filled, dated and read — every month |
+
 ## 1. The table
 
 *Filled monthly, dated, and kept in this file. Empty cells say `not yet measured` — never zero, because zero is a measurement and empty is not.*

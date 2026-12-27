@@ -30,6 +30,17 @@ tags: [cx, support, agent, orbi, authority]
 
 ---
 
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | supportpod |
+| **Trigger** | Every request Orbi must decide or decline |
+| **Inputs** | The conversation, account and payment state, the approved policy |
+| **Output** | Decide, escalate with evidence, or refuse with a route |
+| **Cadence** | Continuous; quarterly review, immediate narrowing on incident |
+| **Measure** | Overturn rate on in-envelope decisions |
+
 ## 1. The principle
 
 **An agent may answer, explain, apologise and act — within a boundary it did not set.**

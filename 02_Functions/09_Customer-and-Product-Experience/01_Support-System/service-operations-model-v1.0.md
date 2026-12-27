@@ -28,6 +28,17 @@ tags: [cx, support, sla, severity, standard]
 
 ---
 
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | supportpod |
+| **Trigger** | Every customer contact, and every channel change |
+| **Inputs** | The conversation, the severity, the account state |
+| **Output** | A response inside its severity clock, and a log entry |
+| **Cadence** | Continuous; reviewed quarterly and after any P1 |
+| **Measure** | SLA attainment, published monthly |
+
 ## 1. Channels
 
 | Channel | Who it serves | Who answers | Hours |

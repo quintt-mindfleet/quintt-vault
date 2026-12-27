@@ -13,16 +13,16 @@ persona_routing:
   - designpod
   - cmopod
 related:
-  - "[[Customer-and-Product-Experience-Blueprint-v1.0]]"
-  - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
-  - "[[MindFleet-Narrative-Stack-v2.1]]"
+  - "[[Customer-and-Product-Experience-Blueprint-v2.0]]"
+  - "[[business-sales-and-gtm-blueprint-v2.0]]"
+  - "[[Quintuple-Narrative-Hierarchy-v0.1]]"
 vault_path: 02_Functions/09_Customer-and-Product-Experience/Brand-Design/Brand-Color-System-v2.0.md
 tags: [brand-design, color-system, canonical, migrated-from-notion, review-pending]
 ---
 
 > **Boundary — 26 December 2026.** Three documents touch the brand and each owns one thing: **09 designs it** (this document, the visual system), **08 owns it** (`06_Intellectual-Property/ip-doctrine-v1.0`, trademark and licence), and **canon defines what the names mean** (`03_Verticals/02_Academy/01_Vision-and-Scope/.../quintuple-brand-hierarchy-and-product-relationships`). No document claims two of the three.
 > [!note]
-> Migrated from Notion (Canonical) to Quintuple-KB vault on 2026-05-21. This is the canonical Quintuple Technology & MindFleet brand color system. Status: **migrated-review-pending** — Anand Ganesan to verify completeness against current website implementation at www.quintt.co.in. This is the source for the Brand Visual Design System referenced in [[Customer-and-Product-Experience-Blueprint-v1.0]] §3B.D1.
+> Migrated from Notion (Canonical) to Quintuple-KB vault on 2026-05-21. This is the canonical Quintuple Technology & MindFleet brand color system. Status: **migrated-review-pending** — Anand Ganesan to verify completeness against current website implementation at www.quintt.co.in. This is the source for the Brand Visual Design System referenced in [[Customer-and-Product-Experience-Blueprint-v2.0]] §3B.D1.
 
 ## Document Metadata
 
@@ -31,7 +31,7 @@ tags: [brand-design, color-system, canonical, migrated-from-notion, review-pendi
 - **Version:** 2.0
 - **Date:** March 2026
 - **Supersedes:** Brand Color System v1.0
-- **Narrative Alignment:** [[MindFleet-Narrative-Stack-v2.1]] (Canonical)
+- **Narrative Alignment:** [[Quintuple-Narrative-Hierarchy-v0.1]] (Canonical)
 
 > [!warning]
 > This is the single source of truth for all color decisions across every future asset — websites, product UI, pitch decks, investor materials, marketing content, social media, developer documentation, onboarding materials, and partner collateral. No color should appear in any MindFleet or Quintuple asset that is not derived from this document.

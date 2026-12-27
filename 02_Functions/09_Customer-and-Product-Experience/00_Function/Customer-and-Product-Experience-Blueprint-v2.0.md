@@ -37,6 +37,17 @@ The version this replaces was built around Thaarai running CX for a Distributor 
 
 ---
 
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | Founder |
+| **Trigger** | Half-yearly review, any vertical activation, any Sev1, or a change to the agent envelope |
+| **Inputs** | Metrics table, incidents, VoC themes, review findings |
+| **Output** | This blueprint and any change to the document set |
+| **Cadence** | 180 days, or on trigger |
+| **Measure** | Overturn rate falling; closed loop at 100% |
+
 ## §1 — Mandate
 
 **09 exists so that a customer's experience is designed, measured and answered — never inferred.**
