@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 AT review environment limitation"
 type: vertical-kb
 status: open
-version: v0.3
+version: v0.4
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -62,4 +62,4 @@ The accessibility report does not change the reported **41 Pass / 14 N/A / 0 Not
 
 ## Follow-up environment recheck
 
-A subsequent Arena 2 report rechecked the same sandbox and again found no graphical session, display sockets/server, screen reader, AT-SPI/native bridge, session D-Bus, or graphical browser. It performed **zero AT checks and no browser/DOM/CDP substitute checks**. The original four checkpoints remain unadjudicated; fixture-only pacing remains non-production. This confirms the environment limitation but adds no AT evidence. Arena 1 decision: stop repeating checks in this sandbox. The next action is to execute the existing route/procedure protocol on a real supported desktop with VoiceOver, NVDA, or JAWS and record exact versions/results. Until that external session is available, AT remains open; no matrix or PMO status change follows.
+A subsequent Arena 2 report rechecked the same sandbox and again found no graphical session, display sockets/server, screen reader, AT-SPI/native bridge, session D-Bus, or graphical browser. It performed **zero AT checks and no browser/DOM/CDP substitute checks**. The original four checkpoints remain unadjudicated; fixture-only pacing remains non-production. This confirms the environment limitation but adds no AT evidence. Arena 1 decision: stop repeating checks in this sandbox. While the real AT session remains blocked, Arena 2 has a separate source-level review dispatch for the four browser observations: [[academy-tech-pmo-arena2-at-observation-source-review-dispatch]]. This code/test triage can proceed without an AT environment, but any announcement behavior that cannot be proven from source remains open for the real session. The AT route/procedure protocol still requires execution on a supported desktop with VoiceOver, NVDA, or JAWS and exact versions/results. Until then AT remains open; no matrix or PMO status change follows.
