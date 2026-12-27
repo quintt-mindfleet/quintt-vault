@@ -31,4 +31,4 @@ Reported checks: new real-browser reflow regression 9/9 passed and failed agains
 
 Arena 1 records the reflow remediation as reported and substantially addressed, pending review of its browser artifacts and the full integrated regression. The internal scroll behavior for wide data tables is a separate intentional two-dimensional-content treatment and is not represented as single-column reflow.
 
-This does not close the real AT gate, T07 display-name/privacy-notice UX dependencies, or declared-toolchain verification. Phase 3 remains in progress; no task acceptance, overall WCAG 2.2 AA claim, or Phase 3 acceptance is recorded. Matrix remains 41 Pass / 14 N/A / 0 Not run for reviewed learner-safe content scope.
+This does not close the real AT gate, T07 display-name/privacy-notice UX dependencies; the Vault account/access inventory says static visuals do not establish approved required fields or actual privacy notice text, or declared-toolchain verification. Phase 3 remains in progress; no task acceptance, overall WCAG 2.2 AA claim, or Phase 3 acceptance is recorded. Matrix remains 41 Pass / 14 N/A / 0 Not run for reviewed learner-safe content scope.
