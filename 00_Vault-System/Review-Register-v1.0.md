@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 93 |
+| Documents with a calendar cycle | 96 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 5 |
-| Scheduled beyond 30 days | 88 |
+| Scheduled beyond 30 days | 91 |
 | Documents with no cycle set | 2708 |
 | Malformed review fields | 0 |
 
@@ -88,6 +88,8 @@ _No event-only documents._
 | `02_Functions/09_Customer-and-Product-Experience/01_Support-System/incident-and-rca-runbook-v1.0.md` | Incident and RCA Runbook | supportpod | 2027-03-26 (in 89d) | first-sev1, incident, launch |
 | `02_Functions/09_Customer-and-Product-Experience/01_Support-System/orbi-support-envelope-v1.0.md` | Support Agent Envelope — Orbi (Academy) | supportpod | 2027-03-26 (in 89d) | agent-change, incident, policy-change |
 | `02_Functions/09_Customer-and-Product-Experience/01_Support-System/service-operations-model-v1.0.md` | Service Operations Model | supportpod | 2027-03-26 (in 89d) | first-customer, incident, channel-change |
+| `02_Functions/09_Customer-and-Product-Experience/01_Support-System/product-experience-standard-v1.0.md` | Product Experience Standard | supportpod | 2027-03-26 (in 89d) | release, institutional-enquiry, accessibility-complaint |
+| `02_Functions/09_Customer-and-Product-Experience/01_Support-System/knowledge-and-self-service-standard-v1.0.md` | Knowledge and Self-Service Standard | supportpod | 2027-03-26 (in 89d) | launch, kb-gap-pattern, policy-change |
 | `02_Functions/09_Customer-and-Product-Experience/02_Voice-of-Customer/metrics-instrument-v1.0.md` | Metrics Instrument | supportpod | 2027-03-26 (in 89d) | first-customer, quarter-end, launch |
 | `02_Functions/09_Customer-and-Product-Experience/02_Voice-of-Customer/voice-of-customer-loop-v1.0.md` | Voice of Customer Loop | supportpod | 2027-03-26 (in 89d) | first-customer, launch, cohort-end |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 177d) | vault-architecture-change, merge-policy-change |
@@ -135,6 +137,7 @@ _No event-only documents._
 | `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-doctrine-v1.0.md` | IP Doctrine | Founder | 2027-06-24 (in 179d) | new-asset, contractor-engaged, fundraise, trademark-filing, product-launch |
 | `02_Functions/09_Customer-and-Product-Experience/00_Function/Customer-and-Product-Experience-Blueprint-v2.0.md` | Customer and Product Experience Blueprint v2.0 | Founder | 2027-06-24 (in 179d) | vertical-activation, first-customer, agent-change, incident |
 | `02_Functions/09_Customer-and-Product-Experience/01_Support-System/issue-taxonomy-v1.0.md` | Issue Taxonomy | supportpod | 2027-06-24 (in 179d) | volume-change, product-launch, incident |
+| `02_Functions/09_Customer-and-Product-Experience/01_Support-System/tooling-decision-record-v1.0.md` | Tooling Decision Record — Support | supportpod | 2027-06-24 (in 179d) | volume-threshold, first-institutional-client, tooling-cost |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 362d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 362d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 362d) | tender-cycle |

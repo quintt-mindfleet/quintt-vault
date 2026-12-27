@@ -59,6 +59,9 @@ tags: [cx, metrics, support, dashboard]
 | **SLA attainment** | Tickets inside their severity clock ÷ tickets with a clock | Above 95% on P1 |
 | **Reopened rate** | Tickets reopened within 7 days ÷ resolved | Below 5% |
 | **Closed loop** | Themes reaching a decision ÷ themes raised | 100% — this one has no acceptable shortfall |
+| **Effort (CES)** | Mean of "how easy was this?" (1–5), asked alongside CSAT | Above 4.0 |
+
+**2.1 Two scores from one question set.** The post-resolution message asks "was this sorted?" and "how easy was it?" — CSAT and CES at the cost of one extra line, which is why effort is included and NPS is not.
 
 ## 3. The two that matter
 
