@@ -73,6 +73,15 @@ tags: [cx, support, sla, severity, standard]
 | Human reviewer | Founder | Money back, legal exposure, data incident, a public statement | Within 1 hour |
 | Founder | External | Regulator, institution's leadership, insurer | As the situation requires |
 
+**3.2 Named, not role-only.** The matrix names roles; the rota names people. Both are required — a matrix of roles is what a buyer reads, and a rota of names is what makes it real.
+
+| Slot | Person | Backup | State |
+|---|---|---|---|
+| Support review | *to be named at hire* | Founder | Vacant — Orbi covers until then |
+| Technical escalation | *to be named* | Founder | Vacant |
+| Founder escalation | Anand Ganesan | — | Named |
+| Institutional contact | Anand Ganesan | *to be named* | Named, no backup |
+
 **3.1 Escalation is not failure.** A rising escalation rate with a falling overturn rate means the agent is correctly declining the cases it should not decide. A *falling* escalation rate with a *rising* overturn rate means it is guessing.
 
 ## 4. Hours and out-of-hours

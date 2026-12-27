@@ -67,6 +67,7 @@ tags: [cx, support, orientation]
 ├── 00_Function/            blueprint · this file
 ├── 01_Support-System/      service operations · Orbi envelope · review loop
 │                           · incident and RCA · issue taxonomy
+│                           · product experience · knowledge · tooling
 ├── 02_Voice-of-Customer/   VoC loop · metrics instrument
 └── Brand-Design/           colour · voice · visual identity
 ```
@@ -80,6 +81,8 @@ tags: [cx, support, orientation]
 3. **Review loop** — how we find out when it is wrong.
 4. **Incident runbook** — what happens when it is wrong at scale.
 5. **Metrics** — the two numbers that matter.
+6. **Knowledge standard** — the KB is Orbi's memory; without governance it invents.
+7. **Product experience standard** — the accessibility bar a college will ask about.
 
 ## 6. What is not true yet
 

@@ -83,6 +83,13 @@ Every one of these exists in a mature CX organisation. A small company usually h
 | 6 | **Voice of Customer** — conversation mining to themes to decisions | [[voice-of-customer-loop-v1.0]] |
 | 7 | **Metrics** — defined, instrumented, reviewed monthly | [[metrics-instrument-v1.0]] |
 
+**Two supporting standards that the seven systems cannot run without:**
+
+| # | Standard | Document |
+|---|---|---|
+| 8 | **Product experience** — journey, WCAG 2.2 AA, usability cadence, content | [[product-experience-standard-v1.0]] |
+| 9 | **Knowledge and self-service** — the KB that makes Orbi correct | [[knowledge-and-self-service-standard-v1.0]] |
+
 **Plus brand and experience standards**, which sit in `Brand-Design/`: what the company looks and sounds like when a customer meets it.
 
 ## §4 — Scope boundary
@@ -143,6 +150,9 @@ Every one of these exists in a mature CX organisation. A small company usually h
 | [[issue-taxonomy-v1.0]] | The categories that make trends real | v1.0 |
 | [[voice-of-customer-loop-v1.0]] | Conversation to decision | v1.0 |
 | [[metrics-instrument-v1.0]] | Definitions and the monthly table | v1.0 |
+| [[product-experience-standard-v1.0]] | Journey, accessibility, usability, content | v1.0 |
+| [[knowledge-and-self-service-standard-v1.0]] | KB governance, macros, freshness | v1.0 |
+| [[tooling-decision-record-v1.0]] | Buy nothing until a trigger fires | v1.0 |
 | `Brand-Design/` | Colour, voice, visual identity | Existing |
 
 ## Change log
