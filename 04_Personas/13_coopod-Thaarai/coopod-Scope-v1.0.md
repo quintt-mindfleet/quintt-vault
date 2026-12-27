@@ -3,7 +3,7 @@ title: coopod — Thaarai Scope v1.0
 type: persona-charter
 persona_id: coopod-Thaarai
 function_alignment: External Coordination / Distributor OS Operations
-status: draft
+status: superseded
 canon_version: v1.0
 last_updated: 2026-05-22
 owner: Anand Ganesan (Founder & MD)
@@ -25,6 +25,7 @@ vault_path: Quintuple-KB/04_Personas/13_coopod-Thaarai/coopod-Scope-v1.0.md
 tags: [persona-charter, coopod, thaarai, external-coordinator, distributor-os, layer-a, tenant-facing]
 ---
 
+> **RETIRED — 26 December 2026.** Thaarai was a **speculation, never a live persona** (Founder, 26 December 2026). The name is reserved for a possible future *tenant-facing* operations persona inside `10_Client-Engagements`, which cannot exist before there are tenants. Quintuple's own operations will be run by a **coopod** persona created in the COO discussion — with PMO folded in as a discipline under it, not as a separate persona (Option B).
 # coopod — Thaarai Persona Charter v1.0
 
 > **The External-Facing AI Coordinator Governing Distributor OS**

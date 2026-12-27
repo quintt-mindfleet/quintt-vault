@@ -46,7 +46,7 @@ Written because the vault is now the reference for building MindFleet. A teammat
 | 06 | Business Sales and GTM | 41 | v2.0 | **Complete, merged** | Done |
 | 07 | Operations and PMO | 1 | — | Undesigned | **Later** |
 | 08 | Legal and Governance | 38 | v2.1 | **Authored, closed** | Done |
-| 09 | Customer and Product Experience | 3 | `locked` v1.0, May 2026 | **Reauthoring now** | **Today** |
+| 09 | Customer and Product Experience | 11 | **v2.0** | **Reauthored** — 8 documents | **Today** |
 
 **Why these four and not the others.** They are the four a two-to-five person team actually runs day one, and three of them own documents that contradict something the company has since decided. Engineering waits because its 267 documents are mostly product work that belongs in Verticals; Strategy and PMO wait because there is no team to operate them yet.
 
@@ -74,12 +74,12 @@ Every persona keeps its three files — `Scope`, `KB-Routing`, `Prompt`. **All f
 | 05 | **cfopod** | 05 | Money: burn, filings, cap table, unit economics | Active |
 | 06 | **salespod** | 06 | Pipeline discipline — no pipeline larger than the evidence | Active |
 | 07 | **cmopod** | 06 | What the company says, where, and in whose voice | Active |
-| 08 | **pmopod** | 07 | Converts doctrine into delivered execution | Active |
+| 08 | **pmopod** | 07 | Programme execution — will fold **under coopod** as a discipline (Option B) | Active until the COO discussion |
 | 09 | **legalpod** | 08 | Institutional legal memory — drafts, registers, references; **never advice** | Active |
 | 10 | **supportpod** | 09 | Customer experience and structured interaction quality | Active |
-| 11 | **designpod** | 09 | Design system, UI/UX, AI interaction design | Active |
+| 11 | **designpod** | **03** (moved 26 Dec 2026) | Design system, components, UI/UX, accessibility implementation — it ships with the build | **Dormant** until Engineering is reauthored |
 | 12 | **ethicspod** | 01 / canon | Keeps the governance-first claim verifiable at the architecture layer | Active |
-| 13 | **coopod-Thaarai** | 10_Client-Engagements | The only persona operating in customer tenant context | **Dormant** — no tenant today |
+| 13 | ~~coopod-Thaarai~~ → **coopod** | 07 Operations | **Retired as speculation** — Thaarai never existed. A real **coopod** (COO) is to be created in its own discussion, PMO folded in as a discipline | **Planned** — Option B agreed 26 Dec 2026 |
 | 14 | **lumipod** | None | The vault's trainer; belongs to no function, appears in every branch | Active |
 
 **What every persona refresh must contain**, because these are the five things a stale persona gets wrong:
@@ -109,10 +109,10 @@ Six overlaps where two documents claim the same ground. Each one is a decision, 
 |---|---|---|
 | **A** | This map | Every function and persona has a stated owner, state and boundary |
 | **B1** | **02 Research** — 3 documents | Blueprint v2, START-HERE, cadence and index reauthored; stale paths gone |
-| **B2** | **09 Customer and Product Experience** — 3 documents | Same, plus the brand/IP boundary from §4.4 |
+| **B2** | ~~**09 Customer and Product Experience**~~ — **done 26 Dec 2026** | Blueprint, START-HERE, service operations, agent envelope, review loop, incident/RCA, taxonomy, VoC, metrics |
 | **B3** | **05 Finance** — 8 documents | Same, plus GST trigger (D-07), cap-table boundary, and the burn model's honest position on having no actuals |
 | **B4** | **04 People** — 26 documents | Same, plus the POSH consolidation and the statutory-audit rename |
-| **C** | **14 personas** | Scope, routing and prompt refreshed against the reauthored functions |
+| **C** | **Personas** | 13 live + coopod to be created; Thaarai retired. Scope, routing and prompt refreshed against the reauthored functions |
 
 **Every reauthored function gets the 06/08 treatment:** a blueprint that states what it owns and refuses, a START-HERE a teammate can act on, a document set where nothing is left in `draft` by accident, and a ledger that says what is done and what is not.
 
