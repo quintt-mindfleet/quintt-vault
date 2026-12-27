@@ -1,7 +1,7 @@
 ---
 title: Customer and Product Experience Blueprint v1.0
 type: function-blueprint
-status: locked
+status: superseded
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-27
@@ -26,6 +26,7 @@ vault_path: Quintuple-KB/02_Functions/09_Customer-and-Product-Experience/Custome
 tags: [function-blueprint, customer-experience, product-design, supportpod, designpod, thaarai, ai-interaction-design, v1.0]
 ---
 
+> **SUPERSEDED — 26 December 2026.** Replaced by `00_Function/Customer-and-Product-Experience-Blueprint-v2.0`. Built around Thaarai running CX for a Distributor OS tenant with 234 shops — a persona the Founder confirms was **only ever speculative and never existed**, and a tenant that is not live. The two-persona architecture survives; the premises, the products and the mechanism do not.
 # Customer and Product Experience Blueprint v1.0
 
 > **The Customer & Product Experience Function — supportpod and designpod as the Quality Intelligence and Design Intelligence Layers; the Function That Determines Whether Customers and Users Experience Quintuple's Products as Good**
