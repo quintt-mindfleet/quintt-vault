@@ -15,7 +15,7 @@ persona_routing: [supportpod, masterpod, cmopod]
 related:
   - "[[metrics-instrument-v1.0]]"
   - "[[issue-taxonomy-v1.0]]"
-  - "[[complaint-and-grievance]]"
+  - "[[grievance-redressal-policy-v1.0]]"
 cadence: "monthly synthesis"
 measure: "every detractor contacted within 48 hours; every theme reaches a decision"
 vault_path: "Quintuple-KB/02_Functions/09_Customer-and-Product-Experience/02_Voice-of-Customer/voice-of-customer-loop-v1.0.md"
@@ -27,6 +27,17 @@ tags: [cx, voc, feedback, loop]
 **Capture → categorise → act → tell them what you did.** The last step is the one everyone skips, and it is the only one the customer experiences.
 
 ---
+
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | supportpod |
+| **Trigger** | A CSAT of 2 or below, a cohort ending, a module milestone, or month end |
+| **Inputs** | Feedback scores, open text, institutional debriefs |
+| **Output** | Themes, three-answer decisions, closed-loop messages to customers |
+| **Cadence** | Monthly synthesis; monthly artefact |
+| **Measure** | Every detractor contacted inside 48 hours; every theme decided |
 
 ## 1. The capture points
 

@@ -23,6 +23,17 @@ tags: [cx, support, orientation]
 
 **Read this, then the blueprint.** Fifteen minutes here saves a support function built around a team that does not exist.
 
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | Founder |
+| **Trigger** | A new team member joins, or the function changes shape |
+| **Inputs** | Blueprint and the seven systems |
+| **Output** | An oriented teammate, and the Lumi first-run drill recorded |
+| **Cadence** | 90 days |
+| **Measure** | Drill completed before the first cohort |
+
 ## 1. The one thing to understand
 
 **Orbi answers; we review.** Support at Academy is delivered by an AI persona end to end. The team samples what Orbi decided, judges it against a rubric, and changes something when the pattern says so.

@@ -84,12 +84,12 @@ _No event-only documents._
 | `02_Functions/08_Legal-and-Governance/05_Employment/posh-statutory-tracker-v1.0.md` | POSH — Statutory Tracker and Committee Record | legalpod | 2027-03-26 (in 89d) | committee-change, complaint, posh-amendment, hire |
 | `02_Functions/08_Legal-and-Governance/06_Intellectual-Property/ip-inventory-academy-v1.0.md` | IP Inventory and Audit — Quintuple Academy | legalpod | 2027-03-26 (in 89d) | assignment-executed, trademark-filing, product-launch, contractor-engaged |
 | `02_Functions/09_Customer-and-Product-Experience/00_Function/start-here.md` | START-HERE — Customer and Product Experience | Founder | 2027-03-26 (in 89d) | blueprint-change, first-customer, incident |
-| `02_Functions/09_Customer-and-Product-Experience/01_Support-System/service-operations-model-v1.0.md` | Service Operations Model | supportpod | 2027-03-26 (in 89d) | first-customer, incident, channel-change |
-| `02_Functions/09_Customer-and-Product-Experience/01_Support-System/orbi-support-envelope-v1.0.md` | Support Agent Envelope — Orbi (Academy) | supportpod | 2027-03-26 (in 89d) | agent-change, incident, policy-change |
 | `02_Functions/09_Customer-and-Product-Experience/01_Support-System/human-review-and-qa-loop-v1.0.md` | Human Review and QA Loop | supportpod | 2027-03-26 (in 89d) | first-customer, incident, agent-change |
 | `02_Functions/09_Customer-and-Product-Experience/01_Support-System/incident-and-rca-runbook-v1.0.md` | Incident and RCA Runbook | supportpod | 2027-03-26 (in 89d) | first-sev1, incident, launch |
-| `02_Functions/09_Customer-and-Product-Experience/02_Voice-of-Customer/voice-of-customer-loop-v1.0.md` | Voice of Customer Loop | supportpod | 2027-03-26 (in 89d) | first-customer, launch, cohort-end |
+| `02_Functions/09_Customer-and-Product-Experience/01_Support-System/orbi-support-envelope-v1.0.md` | Support Agent Envelope — Orbi (Academy) | supportpod | 2027-03-26 (in 89d) | agent-change, incident, policy-change |
+| `02_Functions/09_Customer-and-Product-Experience/01_Support-System/service-operations-model-v1.0.md` | Service Operations Model | supportpod | 2027-03-26 (in 89d) | first-customer, incident, channel-change |
 | `02_Functions/09_Customer-and-Product-Experience/02_Voice-of-Customer/metrics-instrument-v1.0.md` | Metrics Instrument | supportpod | 2027-03-26 (in 89d) | first-customer, quarter-end, launch |
+| `02_Functions/09_Customer-and-Product-Experience/02_Voice-of-Customer/voice-of-customer-loop-v1.0.md` | Voice of Customer Loop | supportpod | 2027-03-26 (in 89d) | first-customer, launch, cohort-end |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 177d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 177d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 177d) | doc-set-change, branch-standard-change |

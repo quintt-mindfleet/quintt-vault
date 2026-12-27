@@ -30,6 +30,17 @@ Without this loop, AI support is a confident machine nobody is checking. With it
 
 ---
 
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | supportpod |
+| **Trigger** | The weekly sample; 100% of escalations, refusals, P1s and P2s |
+| **Inputs** | The conversation extract, the five-point rubric |
+| **Output** | Scores, one of four outcomes per review, a Friday synthesis |
+| **Cadence** | Weekly sample, monthly synthesis |
+| **Measure** | Overturn rate, trending down |
+
 ## 1. What gets reviewed
 
 | Category | Sample | Who |

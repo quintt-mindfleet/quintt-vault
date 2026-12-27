@@ -27,6 +27,17 @@ tags: [cx, support, incident, rca, standard]
 
 ---
 
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | supportpod, with the Founder |
+| **Trigger** | A Sev1, Sev2 or Sev3 is declared |
+| **Inputs** | The alert or the complaint, who is affected, how badly |
+| **Output** | Customer comms inside 30 minutes; a one-page RCA with three actions |
+| **Cadence** | On event; reviewed after every Sev1 or Sev2 |
+| **Measure** | RCA published within 5 days of any Sev1 |
+
 ## 1. What counts as an incident
 
 | Sev | Definition | Example |

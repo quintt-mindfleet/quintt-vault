@@ -27,6 +27,17 @@ tags: [cx, support, taxonomy, ontology]
 
 ---
 
+## Operating Card
+
+| | |
+|---|---|
+| **Owner** | supportpod |
+| **Trigger** | Every conversation at close |
+| **Inputs** | The conversation |
+| **Output** | One primary category, plus secondary tags |
+| **Cadence** | Continuous; reviewed half-yearly |
+| **Measure** | Unclassified share below 5% |
+
 ## 1. The categories
 
 Every conversation gets **exactly one primary** category and any number of secondary tags.
