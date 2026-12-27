@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 AT review environment limitation"
 type: vertical-kb
 status: open
-version: v0.2
+version: v0.3
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -39,7 +39,24 @@ No defect should be declared from these observations alone. Arena 1 technical de
 
 ## Next evidence gate
 
-A real session requires a graphical OS, native accessibility bridge, and screen reader. The reported viable combinations are macOS/Safari/VoiceOver, Windows/Firefox or Chrome/NVDA, or Windows/Chrome/JAWS. Use the reported route/procedure matrix and capture versions, exact keystrokes, announcements/focus, and any reproducible failures. If none is available, record the limitation; do not repeat DOM/jsdom/CDP checks as a substitute.
+A real session requires a graphical OS, native accessibility bridge, and screen reader. The reported viable combinations are macOS/Safari/VoiceOver, Windows/Firefox or Chrome/NVDA, or Windows/Chrome/JAWS. Use the self-contained route/procedure matrix below. Capture exact versions, keystrokes, announcements/focus, and reproducible failures. If none is available, record the limitation; do not repeat DOM/jsdom/CDP checks as a substitute.
+
+### Minimum route/procedure matrix
+
+| # | Route | Procedure and evidence to capture |
+|---:|---|---|
+| 1 | `#/sign-in` | Navigate by keyboard; test skip link, email/password controls, submit/account/help links, Tab order, and focus destination after activating skip. Record field names, instructions/errors, and focus. |
+| 2 | `#/` | Navigate headings/landmarks and persona controls; record heading hierarchy, control names/states, and keyboard operation. |
+| 3 | `#/lumi/programmes` | Navigate programme chooser; record heading, breadcrumb/navigation, programme link names, and keyboard activation. |
+| 4 | `#/lumi/programmes/ag-fqp/learning` | Tab through learning path; record repeated “Start lesson”/“Start practice” names and any programmatic/contextual distinction; activate lesson and practice links by keyboard and record route-change announcement/focus. |
+| 5 | `#/lumi/lessons/ag-fqp-m03-l01` | Enter from learning path; record route-change announcement, H1/H2 focus target and focus visibility; navigate lesson steps, controls, task text, and disabled audio state. |
+| 6 | `#/lumi/lessons/fde-fqp-m02-l02` | Repeat lesson route-change, heading/focus, controls and task-content checks on revised FDE FQP content. |
+| 7 | `#/lumi/practice/scenarios/ag-fqp-m04-l02-practice/practice` | Navigate all four reflection fields and surrounding section context; read ordered task list; enter text and record `role=status` saved announcement. |
+| 8 | `#/lumi/practice/scenarios/ag-fqp-integrated-application/practice` | Navigate revised integrated FQP practice; record headings, task order, field names/context, and interaction announcements. |
+| 9 | `#/lumi/practice/scenarios` | Navigate scenario cards; record heading hierarchy, detail/select control names and states, and keyboard activation. |
+| 10 | `#/lumi/lessons/not-a-real-lesson` | Load unavailable lesson; record `role=alert` announcement, Retry control name/activation, focus, and return path. |
+
+For every row record: OS/build, browser/version, screen-reader/version, route, exact keystrokes, spoken announcement or silence, focus location/visibility, expected versus observed behavior, and reproducible steps for any confirmed defect. Use a locally served repository-backed development preview, not the public preview hostname. Distinguish API-backed content from fixture mode. A confirmed issue returns to Arena 1 with exact route and stable element ID/selector; do not edit under this read-only review.
 
 The accessibility report does not change the reported **41 Pass / 14 N/A / 0 Not run** criterion matrix. WCAG 1.3.3's scoped content disposition remains separate from AT evidence. No overall WCAG 2.2 AA claim or Phase 3 acceptance is made; Phase 3 remains in progress.
 
