@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Restart Status and Log"
 type: vertical-kb
 status: active
-version: v4.25
+version: v4.26
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -13,9 +13,9 @@ vault_path: "Quintuple-KB/03_Verticals/02_Academy/09_Engineering-and-Build/Tech-
 tags: [academy, tech-pmo, restart, status, evidence, pmo]
 ---
 
-# Academy Tech PMO — Restart Status and Log (v4.25)
+# Academy Tech PMO — Restart Status and Log (v4.26)
 
-Companion to [[academy-tech-pmo-restart-phase-plan]]. This is the sole current phase/task status and evidence ledger. Historical status entries below record what was reported/accepted at their recorded commits and dates; they are not proof of the current repository state. Gate B0 was reconciled by Arena 1 on 2026-12-20 from the Arena 2 read-only audit at `b3b22c9`. Current task statuses and evidence are recorded below. This does not grant code-writing permission: future dispatch remains subject to the controlling phase plan, task-specific Founder authority, and environment gates. A phase is Done only when its done-when test passes with full output and exit codes, and Arena 1 records acceptance in §2; an existing historical acceptance remains evidence only for its recorded scope/revision.
+Companion to [[academy-tech-pmo-restart-phase-plan]]. Executive snapshot: [[academy-tech-pmo-project-status-snapshot-2026-12-20]]. This is the sole current phase/task status and evidence ledger. Historical status entries below record what was reported/accepted at their recorded commits and dates; they are not proof of the current repository state. Gate B0 was reconciled by Arena 1 on 2026-12-20 from the Arena 2 read-only audit at `b3b22c9`. Current task statuses and evidence are recorded below. This does not grant code-writing permission: future dispatch remains subject to the controlling phase plan, task-specific Founder authority, and environment gates. A phase is Done only when its done-when test passes with full output and exit codes, and Arena 1 records acceptance in §2; an existing historical acceptance remains evidence only for its recorded scope/revision.
 
 ## 1. Phase status
 
