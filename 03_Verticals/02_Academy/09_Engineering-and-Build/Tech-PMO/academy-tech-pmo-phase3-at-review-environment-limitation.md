@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 AT review environment limitation"
 type: vertical-kb
 status: open
-version: v0.1
+version: v0.2
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -42,3 +42,7 @@ No defect should be declared from these observations alone. Arena 1 technical de
 A real session requires a graphical OS, native accessibility bridge, and screen reader. The reported viable combinations are macOS/Safari/VoiceOver, Windows/Firefox or Chrome/NVDA, or Windows/Chrome/JAWS. Use the reported route/procedure matrix and capture versions, exact keystrokes, announcements/focus, and any reproducible failures. If none is available, record the limitation; do not repeat DOM/jsdom/CDP checks as a substitute.
 
 The accessibility report does not change the reported **41 Pass / 14 N/A / 0 Not run** criterion matrix. WCAG 1.3.3's scoped content disposition remains separate from AT evidence. No overall WCAG 2.2 AA claim or Phase 3 acceptance is made; Phase 3 remains in progress.
+
+## Follow-up environment recheck
+
+A subsequent Arena 2 report rechecked the same sandbox and again found no graphical session, display sockets/server, screen reader, AT-SPI/native bridge, session D-Bus, or graphical browser. It performed **zero AT checks and no browser/DOM/CDP substitute checks**. The original four checkpoints remain unadjudicated; fixture-only pacing remains non-production. This confirms the environment limitation but adds no AT evidence. Arena 1 decision: stop repeating checks in this sandbox. The next action is to execute the existing route/procedure protocol on a real supported desktop with VoiceOver, NVDA, or JAWS and record exact versions/results. Until that external session is available, AT remains open; no matrix or PMO status change follows.
