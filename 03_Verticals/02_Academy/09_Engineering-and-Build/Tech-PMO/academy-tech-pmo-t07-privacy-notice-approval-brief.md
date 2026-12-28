@@ -2,7 +2,7 @@
 title: "Academy T07 — privacy notice approval input brief"
 type: vertical-kb
 status: proposed
-version: v0.1
+version: v0.2
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -41,6 +41,10 @@ Qualified Indian privacy/legal review and Founder approval must supply/version-c
 - D-613 and D-643 establish lifecycle/contract decisions only, not final notice wording, lawful basis, rights or retention.
 - Existing Account & Trust visuals are static/illustrative and do not approve fields or notice text.
 - Do not infer consent, lawful basis, retention, data sharing or legal compliance from the technical API state.
+
+## Additional source located — not approved for the T07 in-app gate
+
+A Google Drive search surfaced `Student-Enrolment-Terms-Privacy-Notice.md` (document version 1.0, last updated May 2026). The retrieved document describes itself as a printable, signed student-enrolment form and contains institution/year/tier placeholders. The available file record does not establish qualified Indian privacy/legal review, Founder approval, current operational accuracy, or applicability to the Academy learning-platform `notice_required` flow. It is **not** an approved T07 notice or acknowledgement contract and must not be copied into the app or used to clear the gate. Qualified privacy/legal counsel and the Founder must explicitly assess applicability, gaps, current processing facts, and approve a versioned digital-platform notice and acknowledgement rules. No source notice text has been reused here.
 
 ## Implementation consequence
 
