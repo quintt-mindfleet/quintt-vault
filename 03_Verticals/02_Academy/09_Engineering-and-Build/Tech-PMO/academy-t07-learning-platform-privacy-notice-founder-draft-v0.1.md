@@ -16,8 +16,8 @@ tags: [academy, t07, privacy, founder-review, draft]
 
 # MindFleet Academy learning platform — privacy notice
 
-> **Founder-approved working draft v0.1 — NOT OPERATIVE, NOT FOR LEARNER SIGNUP OR PUBLICATION.**
-> Founder approval recorded in chat on 2026-12-20 authorizes this fresh draft as the working baseline for pre-live product work. It does not approve unresolved bracketed decisions or authorize publication, live onboarding, or a compliance claim. This document is not legal advice and does not claim compliance with the Constitution of India or any statute. Per Founder direction, legal counsel is not involved before go-live; counsel review may be considered after go-live.
+> **Founder-approved working draft v0.1 — authorized for development-preview acknowledgement UI only; NOT operative for live learner signup or public launch.**
+> Founder approval recorded in chat on 2026-12-20 authorizes this fresh draft as the working baseline and explicitly permits its use in the development learner-acknowledgement preview. It does not resolve the remaining Founder/system-owner checklist items or authorize real-user consent, live onboarding, external publication, or a compliance claim. Any preview acknowledgement is test-only. This document is not legal advice and does not claim compliance with the Constitution of India or any statute. Per Founder direction, legal counsel is not involved before go-live; counsel review may be considered after go-live.
 
 ## 1. Current service status
 
@@ -87,4 +87,4 @@ The API currently recognizes an implementation identifier `direct-v0`; the Vault
 - [ ] Founder approves accessible presentation and localization plan.
 - [ ] Notice is version-controlled, linked to the approved acknowledgement implementation, and its effective state is verified before onboarding can complete.
 
-Until the checklist is approved and the implementation reflects it, this document is a draft only. Keep T07 `notice_required` non-completing. After go-live, the Founder may decide to obtain legal counsel review; this draft does not substitute for such a later review or establish legal compliance.
+Until the checklist is resolved and the implementation reflects the final approved version, this document remains a working draft for development preview only. The dev preview may exercise a clearly test-only acknowledgement; do not treat it as real learner consent or final live T07 completion. After go-live, the Founder may decide to obtain legal counsel review; this draft does not substitute for such a later review or establish legal compliance.

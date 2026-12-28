@@ -21,7 +21,7 @@ tags: [academy, t07, privacy, notice, approval-input]
 
 ## Purpose and approval authority
 
-Prepare a fresh Academy learning-platform privacy notice and acknowledgement contract for **Founder review and approval**. Academy is in development; the Founder reports that no real learners have joined, and real learner signup is intended only after go-live. No external legal counsel is to be involved before go-live. The current draft is not operative: keep `notice_required` non-completing until the Founder approves a versioned notice and acknowledgement behavior. After go-live, the Founder may involve qualified Indian legal counsel as a separate review.
+Prepare a fresh Academy learning-platform privacy notice and acknowledgement contract for **Founder review and approval**. Academy is in development; the Founder reports that no real learners have joined, and real learner signup is intended only after go-live. No external legal counsel is to be involved before go-live. The Founder approved the working draft for a development-only learner acknowledgement preview. Keep any preview acknowledgement test-only; the draft is not operative for real learners or live launch. Keep the live `notice_required` gate blocked until remaining facts and acknowledgement rules are confirmed and the final version is Founder-approved. After go-live, the Founder may involve qualified Indian legal counsel as a separate review.
 
 Use the Vault's current-state processing inventory and technical facts only. Do not copy/reuse notices, terms, policy text, or assumptions from non-Vault sources. Distinguish confirmed development-stage facts from future live-state decisions; leave unresolved operational facts visibly marked for Founder decision/confirmation. Do not claim constitutional or statutory compliance as a legal conclusion.
 
@@ -55,7 +55,7 @@ Founder approval must supply/version-control:
 
 ## Current approval status
 
-Founder approved the fresh working draft `academy-t07-learning-platform-privacy-notice-founder-draft-v0.1.md` in chat on 2026-12-20. This authorizes it as the baseline for continued pre-live work only; the draft itself lists unresolved Founder/system-owner fields and is not operative or publishable. See [[academy-t07-founder-decision-checklist-v0.1]].
+Founder approved the fresh working draft `academy-t07-learning-platform-privacy-notice-founder-draft-v0.1.md` in chat on 2026-12-20 and authorized its use in the development acknowledgement preview. This does not make it operative for live learners; the draft still lists unresolved Founder/system-owner fields and any preview acknowledgement is test-only. See [[academy-t07-founder-decision-checklist-v0.1]].
 
 ## Implementation consequence
 

@@ -17,7 +17,7 @@ tags: [academy, t07, founder-approval, privacy]
 
 # Founder approval of T07 working draft
 
-Founder wrote “approved” in chat on 2026-12-20 after the fresh working draft was presented. Arena 1 records this as approval of the draft **as a working baseline**, not approval to publish or make operative: the draft still has unchecked Founder/system-owner decisions and says it is not for learner signup/publication. The status is therefore `founder-approved-working-draft`, not final notice approval.
+Founder wrote “approved” in chat on 2026-12-20 after the fresh working draft was presented, then explicitly authorized publishing it into the learner acknowledgement experience. Arena 1 records this as approval for a **development-preview acknowledgement UI only**. It is not operative for real learners or live/public launch: the draft still has unchecked Founder/system-owner decisions. The status remains `founder-approved-working-draft`, not final live-notice approval.
 
 The Founder also directed: development only, no real learners have joined, real learner signup only after go-live, Founder alone approves Academy documents/processes before go-live, and legal counsel is deferred until after go-live. The draft and T07 brief reflect this. A decision checklist captures remaining items; no notice copy beyond the working draft is treated as final.
 

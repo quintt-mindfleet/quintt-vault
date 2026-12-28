@@ -17,7 +17,7 @@ tags: [academy, t07, founder-decisions, privacy]
 
 # Founder decisions — T07 working notice draft
 
-The Founder approved the fresh notice draft as a **working baseline** on 2026-12-20. The draft is not operative or publishable until the following facts/decisions are confirmed and the final version is approved. This checklist contains no legal recommendations; it only exposes unresolved product and operational choices from the Vault inventory.
+The Founder approved the fresh notice draft as a **working baseline** on 2026-12-20 and authorized its use in the development acknowledgement preview. It is not operative for real users or live/public launch until the following facts/decisions are confirmed and the final version is approved. Any acknowledgement in the preview is test-only. This checklist contains no legal recommendations; it exposes unresolved product and operational choices from the Vault inventory.
 
 ## A. Development-stage statement
 
@@ -67,4 +67,4 @@ System-owner confirmation before release:
 
 ## Approval boundary
 
-Once these items are resolved, Arena 1 can prepare the final clean version for Founder review and then dispatch implementation/verification. Until then, keep T07 `notice_required` non-completing. Founder approval of this working draft does not approve the unchecked items, switch the gate, mark T07 accepted, or close Phase 3. No pre-go-live legal counsel involvement; Founder may decide whether to involve counsel after go-live.
+Arena 2 is authorized to build the development-only acknowledgement preview from the approved copy while these items remain open, with no real-user or live-service acknowledgement. Once the items are resolved, Arena 1 can prepare the final clean version for Founder review and then dispatch live implementation/verification. Until then, keep the real-user/live T07 gate blocked. Founder approval of this working draft does not approve the unchecked items, mark T07 accepted, or close Phase 3. No pre-go-live legal counsel involvement; Founder may decide whether to involve counsel after go-live.
