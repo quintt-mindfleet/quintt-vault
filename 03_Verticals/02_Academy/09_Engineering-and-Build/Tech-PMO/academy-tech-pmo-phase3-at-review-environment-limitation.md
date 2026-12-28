@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Phase 3 AT review environment limitation"
 type: vertical-kb
 status: open
-version: v0.4
+version: v0.5
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -57,6 +57,26 @@ A real session requires a graphical OS, native accessibility bridge, and screen 
 | 10 | `#/lumi/lessons/not-a-real-lesson` | Load unavailable lesson; record `role=alert` announcement, Retry control name/activation, focus, and return path. |
 
 For every row record: OS/build, browser/version, screen-reader/version, route, exact keystrokes, spoken announcement or silence, focus location/visibility, expected versus observed behavior, and reproducible steps for any confirmed defect. Use a locally served repository-backed development preview, not the public preview hostname. Distinguish API-backed content from fixture mode. A confirmed issue returns to Arena 1 with exact route and stable element ID/selector; do not edit under this read-only review.
+
+### Mobile tutor drawer addendum (O3; unexecuted)
+
+Arena 2 reports a companion protocol addendum at Academy commit `120cc23`; Arena 1 incorporates its scope here so the canonical Vault procedure remains self-contained. The source addendum is unexecuted: all result rows remain `not-run`, with no evidence references. Do not infer an AT result from implementation or browser tests.
+
+Use the locally served repository-backed development preview and synthetic session as specified above (never the public preview hostname). Record reviewer identity/qualification, date/session type, OS/build, browser/version, screen-reader/version, zoom/display scaling, viewport in CSS and device pixels, Academy commit, preview origin, fixture/API mode, and mock/shell/content-service targets. No learner names, answers, or personal data in evidence.
+
+| # | Route / viewport | Procedure and evidence to capture |
+|---:|---|---|
+| 11 | `#/lumi/lessons/ag-m01-l01-beyond-the-model/ask` at 390 CSS px | Record dialog name and whether modal state is announced; tutor conversation role and whether/how new replies are announced; focus arrival/name/role/visibility; Tab and Shift+Tab boundaries and whether background is exposed/reachable; Escape outcome and announcement; focus destination/visibility after close; background exposure/operability; discoverability of visible Close. |
+| 12 | Same route at 900 CSS px | Capture the same items; record actual CSS width and whether drawer covers the window. This is the inclusive mobile-modal boundary. |
+| 13 | Same route at 901 CSS px | Record whether panel is announced as dialog or ordinary complementary region, whether page is reachable, and whether Escape closes anything. This is the desktop dock state; do not characterize it as mobile modal behavior or record non-modality as a failure. |
+
+| # | Result | Evidence reference / reason |
+|---:|---|---|
+| 11 | not-run | |
+| 12 | not-run | |
+| 13 | not-run | |
+
+Only mark pass/fail from an actual screen-reader session with an openable evidence reference. If the exact viewport is unreachable, retain `not-run` and state why; do not approximate silently. Record exact keystrokes and spoken announcement or silence, focus location/visibility, expected vs observed behavior, and reproducible steps. Browser/component tests, DOM/AX-tree, headless Chromium, jsdom, or CDP are not AT evidence. The `120cc23` addendum may be consulted alongside this canonical procedure; it does not pre-fill results.
 
 The accessibility report does not change the reported **41 Pass / 14 N/A / 0 Not run** criterion matrix. WCAG 1.3.3's scoped content disposition remains separate from AT evidence. No overall WCAG 2.2 AA claim or Phase 3 acceptance is made; Phase 3 remains in progress.
 
