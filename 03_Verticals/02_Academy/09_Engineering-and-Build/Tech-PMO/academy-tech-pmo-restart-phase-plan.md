@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Restart phase plan (Phases 0–10)"
 type: vertical-kb
 status: active
-version: v1.4
+version: v1.5
 date: 2026-12-03
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -15,7 +15,7 @@ supersedes_sequencing_of:
 tags: [academy, tech-pmo, restart, phases, scope-control, pmo]
 ---
 
-# Academy Tech PMO — Restart phase plan (Phases 0–10, v1.4)
+# Academy Tech PMO — Restart phase plan (Phases 0–10, v1.5)
 
 > **This is the controlling sequence for the Academy development restart.** Work is done in phase order. A task outside the active phase does not start until the phase-entry rules in §3 are met and recorded. Status is kept only in the companion [[academy-tech-pmo-restart-status-and-log|Restart Status and Log]]. Before any further code dispatch, complete Gate B0 in [[academy-tech-pmo-repository-audit-baseline|Repository Audit and Status Baseline]]: Arena 2 performs a complete read-only audit of in-scope repositories; Arena 1 reconciles current implementation status and evidence in the companion status log. This audits code state, not Founder-approved Vault technical sources. This document changes only by a numbered revision (§6).
 
@@ -52,7 +52,7 @@ Phases are sequential except for numbered Founder-approved exceptions under §1 
 ## 3. Phase-entry and exit rules
 
 - **Entry to phase N:** the preceding non-void phase is accepted in the status file, and every Founder decision listed for phase N in §4 is recorded. Phase 6 is void under D-52; its reproducibility check is a Phase 7 entry condition.
-- **Exit from phase N:** the *done-when* test is run on the approved toolchain (Node 26.14.0, pnpm 12.27.0, PostgreSQL 16.16), logs are saved, and the commit hash is recorded. Arena 1 then records acceptance.
+- **Exit from phase N:** the *done-when* test is run on the approved toolchain (Node 26.14.0, pnpm 11.5.2, PostgreSQL 16.16), logs are saved, and the commit hash is recorded. Arena 1 then records acceptance.
 - **Failing or unknown required checks** (security, privacy, payment, access, trace) stop the affected work. They do not roll into the next phase.
 - **Phase 7 onward** additionally requires explicit Founder authority for any AWS, deployment or real-data action.
 
@@ -212,3 +212,4 @@ Every task T01–T60 has exactly one primary phase below, except where noted. "S
 | v1.2 | 2026-12-20 | Recorded D-146 execution boundary: Arena 2 may develop/verify but must not deploy; deployment occurs only from the Founder’s Mac after pull, review, verification and applicable approval. | Founder direction recorded in the Restart Status and Log. |
 | v1.3 | 2026-12-20 | Founder authorized Phase 4 development to begin before Phase 3 acceptance. Phase 3 remains In Progress/Not Accepted; this is a sequencing exception only, with synthetic-only Phase 4 work and all task-specific decisions, dependencies, and live-payment limits preserved. | Founder direction in chat, 2026-12-20; Arena 1 recorded the numbered plan revision. |
 | v1.4 | 2026-12-20 | Founder authorized Arena 2 to continue Phase 4 and Phase 5 development on its current Academy branch until one later Mac pull; Phase 5 development may proceed before Phase 4 acceptance using synthetic fixtures and deterministic non-provider behavior. O5 and other unresolved decisions remain open; live AI/provider behavior, production data, deployment and release remain out of scope. | Founder direction in chat, 2026-12-20; Arena 1 recorded the numbered plan revision. |
+| v1.5 | 2026-12-20 | Reconciled the controlling approved toolchain to Node 26.14.0, pnpm 11.5.2, PostgreSQL 16.16. The repository `packageManager` and disposable-tooling README pin pnpm 11.5.2; this supersedes the erroneous 12.27.0 entry. No Corepack activation, tool install, or engine bypass is authorized. | Arena 1 CTO reconciliation from repository declarations and standing Founder toolchain constraint. |
