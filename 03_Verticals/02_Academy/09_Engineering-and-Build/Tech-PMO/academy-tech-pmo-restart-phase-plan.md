@@ -2,7 +2,7 @@
 title: "Academy Tech PMO — Restart phase plan (Phases 0–10)"
 type: vertical-kb
 status: active
-version: v1.2
+version: v1.3
 date: 2026-12-03
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -15,7 +15,7 @@ supersedes_sequencing_of:
 tags: [academy, tech-pmo, restart, phases, scope-control, pmo]
 ---
 
-# Academy Tech PMO — Restart phase plan (Phases 0–10)
+# Academy Tech PMO — Restart phase plan (Phases 0–10, v1.3)
 
 > **This is the controlling sequence for the Academy development restart.** Work is done in phase order. A task outside the active phase does not start until the phase-entry rules in §3 are met and recorded. Status is kept only in the companion [[academy-tech-pmo-restart-status-and-log|Restart Status and Log]]. Before any further code dispatch, complete Gate B0 in [[academy-tech-pmo-repository-audit-baseline|Repository Audit and Status Baseline]]: Arena 2 performs a complete read-only audit of in-scope repositories; Arena 1 reconciles current implementation status and evidence in the companion status log. This audits code state, not Founder-approved Vault technical sources. This document changes only by a numbered revision (§6).
 
@@ -27,6 +27,7 @@ tags: [academy, tech-pmo, restart, phases, scope-control, pmo]
 4. **Founder gates.** Installs, AWS, deployment, real or production data, destructive git operations and any public release need explicit Founder approval recorded in the status file before they happen. Under D-146, Arena 2 is development/verification only: deploy from the Founder’s Mac only, after Arena 2 changes are pulled, reviewed and re-verified there; this does not waive any separate phase, task or release gate.
 5. **Synthetic only until Phase 7.** No real learner, payment or production data is used before the approved AWS validation phase, and none is used for launch before Phase 10.
 6. **Baseline before resume.** Gate B0 is mandatory before any further code-writing dispatch. Arena 2's audit is read-only; it does not execute the phase plan, modify repositories, re-approve the Vault sources, or grant new permissions. Arena 1 records reconciled statuses and evidence in the companion status log.
+7. **Founder-authorized Phase 4 parallel start (v1.3 exception).** By Founder direction on 2026-12-20, Phase 4 development may begin before Phase 3 acceptance. This is a sequencing exception only: Phase 3 remains In Progress and Not Accepted, its evidence gaps remain open, and Phase 4 work must use synthetic data and obey its own Founder decisions, task dependencies, and no-live-payment limits. This exception does not declare Phase 3 complete, waive any phase done-when test, or authorize real charges, production data, deployment, or release.
 
 ## 2. Phase summary
 
@@ -45,7 +46,7 @@ tags: [academy, tech-pmo, restart, phases, scope-control, pmo]
 | 9 | Platform operations | T44–T51 | Admin workspaces, governance and end-to-end journeys reviewed | **G3** (Founder review) |
 | 10 | Production and launch | T52–T60 | Security, privacy and accessibility tests; audio release; DNS; cutover; launch | **G4** (separate Founder launch decision) |
 
-Phases are sequential. Phases 1 and 2 may overlap only where the status file records that the later phase's inputs are already accepted.
+Phases are sequential except for a numbered Founder-approved exception under §1 rule 7. Phases 1 and 2 may overlap only where the status file records that the later phase's inputs are already accepted. The v1.3 Phase 4 exception does not change any acceptance status.
 
 ## 3. Phase-entry and exit rules
 
@@ -208,3 +209,4 @@ Every task T01–T60 has exactly one primary phase below, except where noted. "S
 | v1.0 | 2026-12-03 | Created the restart phase plan (Phases 0–10) from the Founder's agreed restart sequence. Mapped T01–T60. Recorded two unassigned tasks (T10, T11) and one unassigned publish step (T13). Named the controlling sequence and the documents it supersedes for sequencing. | Founder approved the restart sequence and this plan (2026-12-03). Arena 1 prepared the document. Plan decisions D-01 to D-09 are tracked in the status file and remain open. |
 | v1.1 | 2026-12-20 | Added mandatory pre-resumption Gate B0: Arena 2 read-only complete repository audit and Arena 1 reconciliation into the single companion status ledger. Founder-approved Vault technical sources remain authoritative and are not reopened by this audit. | Founder direction to baseline repository status before further development. |
 | v1.2 | 2026-12-20 | Recorded D-146 execution boundary: Arena 2 may develop/verify but must not deploy; deployment occurs only from the Founder’s Mac after pull, review, verification and applicable approval. | Founder direction recorded in the Restart Status and Log. |
+| v1.3 | 2026-12-20 | Founder authorized Phase 4 development to begin before Phase 3 acceptance. Phase 3 remains In Progress/Not Accepted; this is a sequencing exception only, with synthetic-only Phase 4 work and all task-specific decisions, dependencies, and live-payment limits preserved. | Founder direction in chat, 2026-12-20; Arena 1 recorded the numbered plan revision. |
