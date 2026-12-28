@@ -18,7 +18,7 @@ tags: [academy, tech-pmo, at, mobile, docs]
 
 ## Source of truth
 
-Arena 1 updated canonical Vault procedure `academy-tech-pmo-phase3-at-review-environment-limitation.md` to v0.6 at Vault commit [to be supplied by Arena 1 in handoff]. The read-only comparison reported the Academy addendum at `120cc23` is substantively aligned but has a stale v0.4 citation and several useful procedural details not yet in the canonical checklist. Arena 1 has incorporated those details in Vault v0.6.
+Arena 1 updated canonical Vault procedure `academy-tech-pmo-phase3-at-review-environment-limitation.md` to v0.6 at Vault commit `7316b6d`. The read-only comparison reported the Academy addendum at `120cc23` is substantively aligned but has a stale v0.4 citation and several useful procedural details not yet in the canonical checklist. Arena 1 has incorporated those details in Vault v0.6.
 
 ## Authorized Academy update
 
