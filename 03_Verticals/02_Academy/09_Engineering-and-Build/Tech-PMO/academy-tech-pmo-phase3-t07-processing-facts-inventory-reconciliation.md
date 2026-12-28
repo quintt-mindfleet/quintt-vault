@@ -9,9 +9,8 @@ prepared_by: Arena 1 (CTO, vault)
 classification: Hybrid IP
 agent_scope: internal-exclude
 related:
-  - "[[academy-tech-pmo-arena2-t07-processing-facts-counsel-inventory-dispatch]]"
+  - "[[academy-tech-pmo-arena2-t07-processing-facts-founder-inventory-dispatch]]"
   - "[[academy-tech-pmo-t07-privacy-notice-approval-brief]]"
-  - "[[academy-tech-pmo-t07-drive-source-triage-reconciliation]]"
 tags: [academy, t07, privacy, processing-inventory, legal-review]
 ---
 
@@ -31,6 +30,8 @@ Arena 2 supplied a read-only, chat-based source inventory for Academy HEAD `c7a9
 
 ## Disposition and next owners
 
-This is a factual input for qualified Indian privacy/legal counsel and Founder review, not legal advice or a notice. The May 2026 Google Drive enrolment form remains only a candidate source, not approved or established as digital-platform-applicable; no copy was reused. Counsel/Founder must determine applicable purposes, notice/acknowledgement, legal basis, roles, rights/contact, retention/deletion, processors and any optional choices from verified current processing facts. System owners must confirm actual deployment, regions, backups, logs, vendor settings and access assignments.
+This is a factual input for Founder review and system-owner confirmation, not legal advice or an approved notice. Per Founder direction, all pre-go-live Academy documents and processes are approved by the Founder; legal counsel is deferred until after go-live. The processing inventory is to support a fresh notice authored from Vault facts and Founder decisions. No non-Vault notice or terms text is a requirements source.
 
-T07 remains blocked pending approved, versioned platform notice and acknowledgement rules. No task/phase acceptance, WCAG claim, or status change follows. Phase 3 remains in progress.
+Founder must decide final purposes, categories, optional/required fields, notice/acknowledgement behavior, rights/request channel, retention/deletion, recipients/processors, and future-live operational facts. System owners must confirm actual development/live deployment, locations, backups, logs, vendor settings, and access assignments. The draft notice is a Founder-review working draft only and remains non-operative.
+
+T07 remains blocked until the Founder approves a versioned platform notice and acknowledgement rules and the implementation is verified. No task/phase acceptance, WCAG claim, or status change follows. Phase 3 remains in progress.

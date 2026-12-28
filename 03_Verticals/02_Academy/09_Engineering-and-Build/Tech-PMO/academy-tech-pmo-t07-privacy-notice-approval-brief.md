@@ -2,7 +2,7 @@
 title: "Academy T07 — privacy notice approval input brief"
 type: vertical-kb
 status: proposed
-version: v0.2
+version: v0.3
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -17,13 +17,15 @@ tags: [academy, t07, privacy, notice, approval-input]
 
 # T07 — approval inputs required before learner notice implementation
 
-## Purpose
+## Purpose and approval authority
 
-Prepare the missing input for the T07 `notice_required` learner flow without drafting or representing legal/policy copy. The Academy preview must remain blocked until an operative approved notice and acknowledgement rule exist.
+Prepare a fresh Academy learning-platform privacy notice and acknowledgement contract for **Founder review and approval**. Academy is in development; the Founder reports that no real learners have joined, and real learner signup is intended only after go-live. No external legal counsel is to be involved before go-live. The current draft is not operative: keep `notice_required` non-completing until the Founder approves a versioned notice and acknowledgement behavior. After go-live, the Founder may involve qualified Indian legal counsel as a separate review.
 
-## Required authoritative inputs
+Use the Vault's current-state processing inventory and technical facts only. Do not copy/reuse notices, terms, policy text, or assumptions from non-Vault sources. Distinguish confirmed development-stage facts from future live-state decisions; leave unresolved operational facts visibly marked for Founder decision/confirmation. Do not claim constitutional or statutory compliance as a legal conclusion.
 
-Qualified Indian privacy/legal review and Founder approval must supply/version-control:
+## Founder decisions / confirmed platform facts needed to finalize
+
+Founder approval must supply/version-control:
 
 1. The applicable Academy learning-platform processing purposes.
 2. Categories of learner data processed and which are required vs optional.
@@ -37,14 +39,17 @@ Qualified Indian privacy/legal review and Founder approval must supply/version-c
 
 ## Explicit exclusions
 
-- Do not reuse `privacy-notice-dpdp-draft-v0.2.md`: it is website-scoped, draft, and requires counsel review; learning-platform notice is marked pending.
+- Do not reuse any prior website, enrolment, or other notice/terms text; author this Academy platform notice fresh from the Vault's verified current-state facts and Founder decisions.
 - D-613 and D-643 establish lifecycle/contract decisions only, not final notice wording, lawful basis, rights or retention.
 - Existing Account & Trust visuals are static/illustrative and do not approve fields or notice text.
 - Do not infer consent, lawful basis, retention, data sharing or legal compliance from the technical API state.
 
-## Additional source located — not approved for the T07 in-app gate
+## Development-stage handling
 
-A Google Drive search surfaced `Student-Enrolment-Terms-Privacy-Notice.md` (document version 1.0, last updated May 2026). The retrieved document describes itself as a printable, signed student-enrolment form and contains institution/year/tier placeholders. The available file record does not establish qualified Indian privacy/legal review, Founder approval, current operational accuracy, or applicability to the Academy learning-platform `notice_required` flow. It is **not** an approved T07 notice or acknowledgement contract and must not be copied into the app or used to clear the gate. Qualified privacy/legal counsel and the Founder must explicitly assess applicability, gaps, current processing facts, and approve a versioned digital-platform notice and acknowledgement rules. No source notice text has been reused here.
+- Current Academy is development-only. Founder reports no real learners have joined; real learner signup is not available until go-live.
+- The proposed notice is a fresh future-facing Academy platform draft for Founder review. It must not describe development fixtures as real accounts, consent, or acknowledgements.
+- Keep all unknown future-live deployment, processor, retention, deletion, and contact details as explicit Founder decision fields; do not assert them from local code or tests.
+- Founder alone approves Academy documents/processes before go-live. Legal counsel is deferred until after go-live per Founder direction.
 
 ## Implementation consequence
 

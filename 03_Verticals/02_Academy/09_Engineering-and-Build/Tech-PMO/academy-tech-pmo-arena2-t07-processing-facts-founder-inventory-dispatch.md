@@ -1,5 +1,5 @@
 ---
-title: "Academy Tech PMO — Arena 2 T07 processing-facts inventory for counsel"
+title: "Academy Tech PMO — Arena 2 T07 processing-facts inventory for Founder review"
 type: vertical-kb
 status: proposed
 version: v0.1
@@ -10,15 +10,14 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[academy-tech-pmo-t07-privacy-notice-approval-brief]]"
-  - "[[academy-tech-pmo-t07-drive-source-triage-reconciliation]]"
-tags: [academy, t07, privacy, data-inventory, legal-review]
+tags: [academy, t07, privacy, data-inventory, founder-review]
 ---
 
 # Arena 2 — current-state T07 processing facts inventory (read-only)
 
 ## Purpose
 
-Qualified Indian privacy/legal counsel and Founder approval are blocked on authoritative facts for the learning platform. Create a source-cited current-state inventory to support that review; do not draft notice copy or make legal conclusions.
+The Founder needs authoritative current-state facts to review a fresh Academy learning-platform privacy notice before go-live. Create a source-cited inventory for Founder review and system-owner confirmation; do not draft notice copy or make legal conclusions. Per Founder direction, legal counsel is deferred until after go-live.
 
 ## Scope to inspect
 
@@ -35,14 +34,14 @@ For each item distinguish: implemented & exercised; implemented but not exercise
 
 ## Deliverable
 
-Return a counsel-facing factual inventory and a gap list grouped as:
-1. facts established by source;
-2. runtime/deployment facts requiring system-owner confirmation;
-3. decisions/questions requiring counsel/Founder;
+Return a Founder-facing factual inventory and a gap list grouped as:
+1. facts established by Vault/current Academy source;
+2. development/live operational facts requiring system-owner confirmation;
+3. decisions/questions requiring Founder approval;
 4. controls that should remain blocking until answered.
 
-Do not copy, adapt, or rely on the Drive enrolment notice as app notice text. Mention it only as a separate candidate artifact not established as platform-applicable or approved.
+Use only the authoritative Vault for requirements and source criteria. Do not refer to external or legacy notices as inputs; the new platform notice is to be authored fresh from Vault facts and Founder decisions.
 
 ## Guardrails
 
-Read-only audit; no code, tests, content, docs, database, fixtures, secrets/PII access beyond source material, installs, or live API/account probing. No notice copy, legal advice, consent model, or compliance claim. No matrix/PMO/status/acceptance changes. Preserve all preview servers. Report evidence limits and exact source paths; Arena 1 will reconcile before forwarding for qualified counsel/Founder review.
+Read-only audit; no code, tests, content, docs, database, fixtures, secrets/PII access beyond source material, installs, or live API/account probing. No notice copy, legal advice, consent model, or compliance claim. No matrix/PMO/status/acceptance changes. Preserve all preview servers. Report evidence limits and exact source paths; Arena 1 will reconcile before presenting the facts and fresh draft to the Founder. No pre-go-live counsel involvement.
