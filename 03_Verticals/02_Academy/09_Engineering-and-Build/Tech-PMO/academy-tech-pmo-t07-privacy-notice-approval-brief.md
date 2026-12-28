@@ -2,7 +2,7 @@
 title: "Academy T07 — privacy notice approval input brief"
 type: vertical-kb
 status: proposed
-version: v0.3
+version: v0.4
 date: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
 prepared_by: Arena 1 (CTO, vault)
@@ -12,6 +12,8 @@ related:
   - "[[academy-tech-pmo-phase3-t07-name-onboarding-reconciliation]]"
   - "[[academy-frontend-account-access-trust-screen-inventory]]"
   - "[[academy-tech-pmo-restart-status-and-log]]"
+  - "[[academy-t07-learning-platform-privacy-notice-founder-draft-v0.1]]"
+  - "[[academy-t07-founder-decision-checklist-v0.1]]"
 tags: [academy, t07, privacy, notice, approval-input]
 ---
 
@@ -51,6 +53,10 @@ Founder approval must supply/version-control:
 - Keep all unknown future-live deployment, processor, retention, deletion, and contact details as explicit Founder decision fields; do not assert them from local code or tests.
 - Founder alone approves Academy documents/processes before go-live. Legal counsel is deferred until after go-live per Founder direction.
 
+## Current approval status
+
+Founder approved the fresh working draft `academy-t07-learning-platform-privacy-notice-founder-draft-v0.1.md` in chat on 2026-12-20. This authorizes it as the baseline for continued pre-live work only; the draft itself lists unresolved Founder/system-owner fields and is not operative or publishable. See [[academy-t07-founder-decision-checklist-v0.1]].
+
 ## Implementation consequence
 
-Until the approved inputs are supplied, keep `notice_required` as a named, honest blocking state. The recently implemented display-name step may proceed independently, but it must not route learners home or claim onboarding complete while the notice gate remains required. Once the notice is approved, Arena 1 can dispatch the exact versioned copy and acknowledgment behavior for implementation and verification.
+Until the final notice and acknowledgement decisions are supplied and approved, keep `notice_required` as a named, honest blocking state. The recently implemented display-name step may proceed independently, but it must not route learners home or claim onboarding complete while the notice gate remains required. Once the notice is approved, Arena 1 can dispatch the exact versioned copy and acknowledgment behavior for implementation and verification.

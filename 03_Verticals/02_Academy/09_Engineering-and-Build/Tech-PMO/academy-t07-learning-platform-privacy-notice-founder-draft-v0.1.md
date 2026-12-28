@@ -1,7 +1,7 @@
 ---
 title: "Academy learning-platform privacy notice — fresh Founder-review draft"
 type: vertical-kb
-status: draft-blocked
+status: founder-approved-working-draft
 version: v0.1
 as_of: 2026-12-20
 owner: Anand Ganesan (Founder & MD)
@@ -16,8 +16,8 @@ tags: [academy, t07, privacy, founder-review, draft]
 
 # MindFleet Academy learning platform — privacy notice
 
-> **Founder-review draft v0.1 — NOT APPROVED, NOT OPERATIVE, NOT FOR LEARNER SIGNUP OR PUBLICATION.**
-> Written fresh from current Vault processing facts and the Founder’s development-stage direction. It is not legal advice and does not claim compliance with the Constitution of India or any statute. Founder review/approval is the required pre-go-live approval. Per Founder direction, legal counsel is not involved before go-live; counsel review may be considered after go-live.
+> **Founder-approved working draft v0.1 — NOT OPERATIVE, NOT FOR LEARNER SIGNUP OR PUBLICATION.**
+> Founder approval recorded in chat on 2026-12-20 authorizes this fresh draft as the working baseline for pre-live product work. It does not approve unresolved bracketed decisions or authorize publication, live onboarding, or a compliance claim. This document is not legal advice and does not claim compliance with the Constitution of India or any statute. Per Founder direction, legal counsel is not involved before go-live; counsel review may be considered after go-live.
 
 ## 1. Current service status
 
