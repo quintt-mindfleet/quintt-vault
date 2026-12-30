@@ -46,7 +46,7 @@ _Nothing overdue._
 | `02_Functions/08_Legal-and-Governance/07_Compliance/compliance-obligations-register-v1.0.md` | Compliance Obligations Register | legalpod | 2027-01-25 (in 26d) | gst-registration, cs-appointment, dpdp-rules, headcount-change |
 | `02_Functions/08_Legal-and-Governance/07_Compliance/statutory-filing-status-v1.0.md` | Statutory Filing Status | Founder | 2027-01-25 (in 26d) | cs-appointment, filing-completed, gst-registration |
 | `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Numbers-Register-v1.0.md` | Numbers Register v1.0 | Founder | 2027-01-26 (in 27d) | price-change, contract, filing, decision |
-| `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Academy-100-Crore-Plan-2027-v1.0.md` | Academy ₹100 Crore Plan — CY2027 | Founder | 2027-01-26 (in 27d) | month-close, gate-miss, price-change, capital-change |
+| `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Academy-Baseline-CY2027-v2.0.md` | Academy Baseline — CY2027 (Approved) | Founder | 2027-01-26 (in 27d) | month-close, gate-miss, price-change, capital-change |
 
 ## 4 — Event-triggered
 

@@ -27,9 +27,9 @@ tags: [finance, orientation]
 
 | | |
 |---|---|
-| **The target** | ₹100 crore of revenue through Academy FDE, 1 Jan–31 Dec 2027 |
+| **The target** | ₹100 crore **cash collected** through Academy, 1 Jan–31 Dec 2027 |
 | **The price** | ₹25,000 for the AG+FDE bundle (list). ₹17,500 only for the first 500 bundles or until 31 Mar 2027 |
-| **The mix that makes it work** | 20,000 individual · 24,000 college seats · 1,800 organisation seats = 45,800 learners |
+| **The mix that makes it work** | 20,200 individual · 24,000 college · 1,800 organisation = **46,000 learners** |
 
 ## Operating Card
 
@@ -47,7 +47,7 @@ tags: [finance, orientation]
 ## 1. Read in this order
 
 1. **[[Numbers-Register-v1.0]]** — every canonical figure. If a document disagrees with it, the document is wrong.
-2. **[[Academy-100-Crore-Plan-2027-v1.0]]** — the arithmetic, the capacity model, the sensitivities, the gates.
+2. **[[Academy-Baseline-CY2027-v2.0]]** — the approved arithmetic, capacity model, sensitivities and gates.
 3. **[[Finance-and-Capital-Operations-Blueprint-v2.0]]** — the mandate, the boundaries, the controls.
 
 ## 2. Start by role

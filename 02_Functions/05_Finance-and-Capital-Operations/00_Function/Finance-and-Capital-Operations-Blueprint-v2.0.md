@@ -16,7 +16,7 @@ access: full-read-all-team
 persona_routing: [cfopod, salespod, masterpod]
 related:
   - "[[Numbers-Register-v1.0]]"
-  - "[[Academy-100-Crore-Plan-2027-v1.0]]"
+  - "[[Academy-Baseline-CY2027-v2.0]]"
 cadence: "reviewed quarterly"
 measure: "₹100 crore through Academy FDE by 31 Dec 2027, on books that close"
 vault_path: "Quintuple-KB/02_Functions/05_Finance-and-Capital-Operations/00_Function/Finance-and-Capital-Operations-Blueprint-v2.0.md"
@@ -61,8 +61,8 @@ The v1.0 blueprint was written in May 2026 for a company with no revenue, no cap
 | **Function** | This blueprint | v2.0 — awaiting approval |
 | | [[start-here]] | v1.0 |
 | **Revenue and model** | [[Numbers-Register-v1.0]] | v1.0 |
-| | [[Academy-100-Crore-Plan-2027-v1.0]] | v1.0 |
-| | Unit economics — folded into the plan, §4 | — |
+| | [[Academy-Baseline-CY2027-v2.0]] | **approved 27 Dec 2026** |
+| | Unit economics — folded into the baseline, §5 | approved |
 | | Financial model v2.0 with assumptions register | **Not yet written** |
 | **Stewardship** | Chart of accounts and close calendar | **Not yet written** |
 | | Authorisation matrix | **Not yet written** |
