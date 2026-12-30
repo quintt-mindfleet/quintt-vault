@@ -14,7 +14,7 @@ classification: Closed IP
 access: full-read-all-team
 persona_routing: [cfopod, salespod, masterpod]
 related:
-  - "[[Academy-100-Crore-Plan-2027-v1.0]]"
+  - "[[Academy-Baseline-CY2027-v2.0]]"
   - "[[business-sales-and-gtm-blueprint-v2.0]]"
 cadence: "reviewed monthly, and on any price change"
 measure: "zero contradictions — every figure has exactly one home"
@@ -64,9 +64,18 @@ tags: [finance, register, pricing, canon]
 
 | Fact | Value | Period |
 |---|---|---|
-| **Revenue target through Academy FDE** | **₹100 crore** | **CY2027: 1 Jan–31 Dec 2027** |
-| Learners required at the modelled mix | 45,800 | CY2027 |
+| **Target through Academy FDE** | **₹100 crore, cash collected** | **CY2027: 1 Jan–31 Dec 2027** |
+| Learners required at the approved mix | **46,000** | CY2027 |
+| Mix | 20,200 individual · 24,000 college · 1,800 organisation | CY2027 |
+| Blended price per learner | ₹21,788 | CY2027 |
+| Revenue recognised in CY2027 | ₹73.77 Cr (6-month straight line) | CY2027 |
+| Deferred revenue at 31 Dec 2027 | ₹26.46 Cr | — |
+| GST on collections at 18% | ₹18.04 Cr | — |
+| Refund reserve at 3% | ₹3.01 Cr | **Placeholder — first cohort sets it** |
 | Capital committed by the investor | ₹10 crore | Pre-launch |
+| Peak cash requirement, Academy alone | **~₹4 crore** | CY2027 |
+
+**2.2 The target is cash collected, not recognised revenue.** Approved 27 Dec 2026. ₹100 Cr of *recognised* revenue in CY2027 would need ₹136 Cr of collections — 62,000 learners. Recognised revenue is reported beside the target, never instead of it.
 
 **2.1 Calendar year, not financial year.** The target is stated in **CY2027**, while the books close on the Indian **FY (Apr–Mar)**. Any report comparing target to actual must say which basis it uses. Mixing them creates a phantom half-year.
 
