@@ -1,7 +1,7 @@
 ---
 title: Finance and Capital Operations Blueprint v1.0
 type: function-blueprint
-status: locked
+status: superseded
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-27
@@ -23,6 +23,8 @@ related:
 vault_path: Quintuple-KB/02_Functions/05_Finance-and-Capital-Operations/Finance-and-Capital-Operations-Blueprint-v1.0.md
 tags: [function-blueprint, finance, capital-operations, cfopod, statutory-compliance, series-a, v1.0]
 ---
+
+> **SUPERSEDED — 27 December 2026.** Replaced by `00_Function/Finance-and-Capital-Operations-Blueprint-v2.0`. Written in May 2026 for a company with no revenue, no capital committed and no live product. Its framework survives; its premise — that finance is a governance exercise for a pre-revenue company — does not. The number moved: ₹100 crore through Academy FDE in CY2027.
 
 # Finance and Capital Operations Blueprint v1.0
 
