@@ -42,7 +42,7 @@ Written because the vault is now the reference for building MindFleet. A teammat
 | 02 | Research and Intelligence | 4 | **v2.0** | **Reauthored** — cadence and registry pending | **Today** |
 | 03 | Engineering and Technology | 267 | locked | Undesigned as a function | **Later** |
 | 04 | People and Education | 26 | `locked` v1.2.2, Aug 2026 | **Reauthoring now** | **Today** |
-| 05 | Finance and Capital Operations | 8 | `locked` v1.0, May 2026 | **Reauthoring now** | **Today** |
+| 05 | Finance and Capital Operations | 12 | **v2.0** | **Reauthored** — blueprint + 4 new; 9 stewardship documents remain | **Now** |
 | 06 | Business Sales and GTM | 41 | v2.0 | **Complete, merged** | Done |
 | 07 | Operations and PMO | 1 | — | Undesigned | **Later** |
 | 08 | Legal and Governance | 38 | v2.1 | **Authored, closed** | Done |
@@ -71,7 +71,7 @@ Every persona keeps its three files — `Scope`, `KB-Routing`, `Prompt`. **All f
 | 02 | **researchpod** | 02 | Supplies the context window every other persona decides inside | Active |
 | 03 | **ctopod** | 03 | Engineering and platform decisions | **Dormant** — reframed, not deleted |
 | 04 | **chropod** | 04 | Hiring, performance, culture, learning | Active |
-| 05 | **cfopod** | 05 | Money: burn, filings, cap table, unit economics | Active |
+| 05 | **cfopod** | 05 | Money: the ₹100 Cr plan, unit economics, the register, the close, cap table | Active |
 | 06 | **salespod** | 06 | Pipeline discipline — no pipeline larger than the evidence | Active |
 | 07 | **cmopod** | 06 | What the company says, where, and in whose voice | Active |
 | 08 | **pmopod** | 07 | Programme execution — will fold **under coopod** as a discipline (Option B) | Active until the COO discussion |
