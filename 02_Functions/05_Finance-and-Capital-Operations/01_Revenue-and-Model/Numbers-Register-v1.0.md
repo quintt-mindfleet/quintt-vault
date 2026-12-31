@@ -93,6 +93,21 @@ tags: [finance, register, pricing, canon]
 
 **2.1 Calendar year, not financial year.** The target is stated in **CY2027**, while the books close on the Indian **FY (Apr–Mar)**. Any report comparing target to actual must say which basis it uses. Mixing them creates a phantom half-year.
 
+## 2.5 Distribution — Distributor-OS
+
+| Fact | Value | Period |
+|---|---|---|
+| Base tier | **₹20,000/month = ₹2.4 L/year** (200–300 shops) | Approved |
+| Standard tier | ₹40,000/month = ₹4.8 L/year (300–500 shops) | Approved |
+| Premium tier | ₹75,000–1,00,000/month = ₹9–12 L/year (500+ shops, ₹3Cr+ revenue) | Approved |
+| Price ceiling | **No more than ~5% of the customer's annual revenue** | Approved |
+| CY2027 target | **₹40–50 lakh collected · ~20 paying distributors** | CY2027 |
+| CY2028 target | **100 paying distributors · ₹3.73 Cr** | CY2028 |
+| Certified gross margin | 70% base · 77% standard · 80% premium | Approved |
+| **Withdrawn** | ₹1–3 lakh/month premium band from the 2026 pitch | 29 Dec 2026 |
+
+**2.6 The Distribution target is money in 2027 and customers in 2028.** Both readings of the Founder's instruction are satisfied by the same plan at different units.
+
 ## 3. Cost and capital
 
 | Fact | Value | Note |

@@ -54,6 +54,7 @@ One row per college or trust, ever. The MoUs it holds — Academy, Campus — ar
 | **Pilot MoU** | One named function or cohort, start date, pilot fee, one semester | **Yes** |
 | **Institutional MoU** | Multi-function or multi-year, annual price, renewal date, committed seat band | **Yes** |
 | **Group MoU** | Trust or group, multiple campuses | **Yes, counted by campus** |
+| **Distribution MoU** | Territory, volume commitment, margin — a channel agreement, not a customer | **Yes — separate line** |
 
 **§1.1 No MoU without a quantity.** Every counted MoU carries: committed seats or functions, a start date, a price, and a renewal date. **A document without a quantity is exploratory, whatever it is titled.**
 
@@ -107,7 +108,7 @@ One row per institution:
 4. **Renewal is tracked as seats, not logos.** A college can renew and shrink.
 5. **No retrospective edits.** A changed term is a new line with its own date.
 6. **Expiry is a state, not a deletion.** An expired MoU stays visible with its reason.
-7. **Distributions is not in this register.** Channel agreements are a different instrument with different rights — they get their own register and their own unit.
+7. **Distribution agreements are a fifth type, reported on a separate line.** They grant territory and rights rather than a customer buying a product, so they are counted in the MoU total but never merged with institution MoUs. A Distribution MoU is signed by the distributor's authorised signatory and carries territory, volume commitment and margin terms.
 
 ## §6 — What the monthly report says
 
@@ -126,7 +127,8 @@ One row per institution:
 
 | Date | Approver | What was approved |
 |---|---|---|
-| 2026-12-28 | Anand Ganesan (Founder & MD) | Institution as the unit · four tiers · signatory authority by product · signed vs activated · Distributions excluded |
+| 2026-12-28 | Anand Ganesan (Founder & MD) | Institution as the unit · four tiers · signatory authority by product · signed vs activated |
+| 2026-12-29 | Anand Ganesan (Founder & MD) | **Amended:** Distribution agreements added as a fifth type, counted in the MoU total on a separate line — excluded from the institution count |
 
 ## Change log
 
