@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 103 |
+| Documents with a calendar cycle | 106 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
-| Due within 30 days | 9 |
-| Scheduled beyond 30 days | 94 |
+| Due within 30 days | 10 |
+| Scheduled beyond 30 days | 96 |
 | Documents with no cycle set | 2707 |
 | Malformed review fields | 0 |
 
@@ -49,6 +49,7 @@ _Nothing overdue._
 | `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Numbers-Register-v1.0.md` | Numbers Register v1.0 | Founder | 2027-01-26 (in 26d) | price-change, contract, filing, decision |
 | `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/CY2028-Institution-Baseline-v1.0.md` | CY2028 Institution Baseline (Approved) | Founder | 2027-01-27 (in 27d) | renewal-cycle, trust-signed, seat-attrition, gate-miss |
 | `02_Functions/06_Business-Sales-and-GTM/00_Function-Overview/institutional-mou-register-v1.0.md` | Institutional MoU Register v1.0 | Founder | 2027-01-27 (in 27d) | mou-signed, mou-activated, renewal, expiry |
+| `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Distribution-Baseline-CY2027-28-v1.0.md` | Distribution Baseline — CY2027–28 (Approved) | Founder | 2027-01-28 (in 28d) | pilot-conversion, case-study, churn, gate-miss |
 
 ## 4 — Event-triggered
 
@@ -99,6 +100,8 @@ _No event-only documents._
 | `02_Functions/05_Finance-and-Capital-Operations/00_Function/Finance-and-Capital-Operations-Blueprint-v2.0.md` | Finance and Capital Operations Blueprint v2.0 | Founder | 2027-03-27 (in 86d) | capital-change, price-change, first-close, audit |
 | `02_Functions/05_Finance-and-Capital-Operations/00_Function/start-here.md` | START-HERE — Finance and Capital Operations | Founder | 2027-03-27 (in 86d) | blueprint-change, first-close, capital-change |
 | `03_Verticals/08_Edu-OS/01_Vision-and-Scope/Campus-Definition-and-Boundary-v1.0.md` | Campus — Definition and Boundary v1.0 | Founder | 2027-03-28 (in 87d) | rename, product-scope, first-trust |
+| `03_Verticals/01_Distributor-OS/01_Definition/Distributor-OS-Definition-and-Boundary-v1.0.md` | Distributor-OS — Definition and Boundary v1.0 | Founder | 2027-03-29 (in 88d) | first-paying-customer, case-study, price-change |
+| `03_Verticals/01_Distributor-OS/02_Commercial/Distributor-OS-Commercial-Model-v1.0.md` | Distributor-OS — Commercial Model v1.0 | Founder | 2027-03-29 (in 88d) | first-paying-customer, price-change, churn |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 173d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 173d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 173d) | doc-set-change, branch-standard-change |
