@@ -122,7 +122,7 @@ Delivery is 180 hours over six months. **Cash arrives on day one; revenue is ear
 | Line | Individual ₹25,000 | College ₹17,500 | Organisation ₹45,000 |
 |---|---|---|---|
 | Mentor — 1:300, 6 months at ₹45,000/mo | ₹900 | — college faculty | ₹1,800 at 1:150 |
-| Content and platform | ₹600 | ₹600 | ₹800 |
+| Content and platform — **no video; TTS, LLM and cloud** | ₹600 | ₹600 | ₹800 |
 | Assessment and certification — 3 capstones, AI-assisted | ₹500 | ₹500 | ₹700 |
 | Support and review | ₹250 | ₹300 | ₹700 |
 | Payment gateway 2% / invoicing | ₹500 | ₹150 | ₹500 |
@@ -132,6 +132,8 @@ Delivery is 180 hours over six months. **Cash arrives on day one; revenue is ear
 | **Contribution after acquisition** | **₹20,450** | **₹15,617** | **₹39,389** |
 
 **Blended contribution: ₹90.14 Cr on ₹100.23 Cr — 89.9%.**
+
+**5.0 The ₹600 platform line is an AI line.** There is no video; the product is an interactive tutor in audio and text. At 60–100 tutor exchanges per learner the line holds at ₹138–₹226. **At 500 exchanges it reaches ₹567 and consumes the whole allowance** — so token budgets and a kill switch are financial controls. See `Resource-and-OPEX-Baseline-CY2027` §6.
 
 **5.1 The college margin is the highest and it is rented.** The college carries the teaching cost; we carry platform, content and certificate. That 91% depends on faculty quality we do not control — which is why the train-the-trainer budget is real money, not an afterthought.
 

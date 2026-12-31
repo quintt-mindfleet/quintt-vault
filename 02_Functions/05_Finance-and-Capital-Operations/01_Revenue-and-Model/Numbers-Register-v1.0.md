@@ -120,6 +120,19 @@ tags: [finance, register, pricing, canon]
 | Published menu | audit ₹15–50k · sprint ₹20–75k · tool ₹75k–2 L · MVP ₹1.5–5 L · rescue ₹2 L+ | Live site |
 | Floor | No engagement below ₹75,000 | Approved |
 
+## 2.8 Resource and organisation
+
+| Fact | Value | Period |
+|---|---|---|
+| Team today | **8 people** — Founder, CBO, People/Compliance lead, 2 engineering architects, 2 engineers | Dec 2026 |
+| **Video content** | **None.** Academy is an interactive tutor in audio and text; TTS and LLM on AWS | Corrected 30 Dec 2026 |
+| Infrastructure | **₹45–100 L/year** — cloud, TTS, LLM, observability | CY2027 |
+| AI cost per learner | ₹138 at 60 exchanges · ₹226 at 150 · **₹567 at 500** | Design point 60–100 |
+| Headcount target | **60 by Dec 2027** (sequenced; the plans as written need 79) | CY2027 |
+| Payroll | ₹6.12 Cr | CY2027 |
+| Total opex | **₹11.44 Cr — 11.4% of ₹100 Cr** | CY2027 |
+| Leadership spine | Delivery lead · Finance lead · Engineering lead — **first three hires** | Q1–Q2 |
+
 ## 3. Cost and capital
 
 | Fact | Value | Note |
