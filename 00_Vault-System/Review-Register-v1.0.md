@@ -24,10 +24,10 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 106 |
+| Documents with a calendar cycle | 107 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
-| Due within 30 days | 10 |
+| Due within 30 days | 11 |
 | Scheduled beyond 30 days | 96 |
 | Documents with no cycle set | 2707 |
 | Malformed review fields | 0 |
@@ -50,6 +50,7 @@ _Nothing overdue._
 | `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/CY2028-Institution-Baseline-v1.0.md` | CY2028 Institution Baseline (Approved) | Founder | 2027-01-27 (in 27d) | renewal-cycle, trust-signed, seat-attrition, gate-miss |
 | `02_Functions/06_Business-Sales-and-GTM/00_Function-Overview/institutional-mou-register-v1.0.md` | Institutional MoU Register v1.0 | Founder | 2027-01-27 (in 27d) | mou-signed, mou-activated, renewal, expiry |
 | `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Distribution-Baseline-CY2027-28-v1.0.md` | Distribution Baseline — CY2027–28 (Approved) | Founder | 2027-01-28 (in 28d) | pilot-conversion, case-study, churn, gate-miss |
+| `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Studio-Baseline-CY2027-v1.0.md` | Studio Baseline — CY2027 (Approved) | Founder | 2027-01-28 (in 28d) | engagement-mix, component-reuse, mindfleet-build |
 
 ## 4 — Event-triggered
 

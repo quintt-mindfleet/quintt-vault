@@ -108,6 +108,18 @@ tags: [finance, register, pricing, canon]
 
 **2.6 The Distribution target is money in 2027 and customers in 2028.** Both readings of the Founder's instruction are satisfied by the same plan at different units.
 
+## 2.7 Studio — custom builds
+
+| Fact | Value | Period |
+|---|---|---|
+| Engagements | **25–35** | CY2027 |
+| Average value | ₹1.2 L | CY2027 |
+| Revenue | **₹30–42 L** | CY2027 |
+| Cost | ₹36 L (2 builders + half-time lead) | CY2027 |
+| **Contribution** | **Break-even at best** — acceptable, because the return is the MindFleet component library | — |
+| Published menu | audit ₹15–50k · sprint ₹20–75k · tool ₹75k–2 L · MVP ₹1.5–5 L · rescue ₹2 L+ | Live site |
+| Floor | No engagement below ₹75,000 | Approved |
+
 ## 3. Cost and capital
 
 | Fact | Value | Note |
