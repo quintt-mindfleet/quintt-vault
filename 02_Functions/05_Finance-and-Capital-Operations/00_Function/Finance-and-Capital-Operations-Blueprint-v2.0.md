@@ -62,6 +62,7 @@ The v1.0 blueprint was written in May 2026 for a company with no revenue, no cap
 | | [[start-here]] | v1.0 |
 | **Revenue and model** | [[Numbers-Register-v1.0]] | v1.0 |
 | | [[Academy-Baseline-CY2027-v2.0]] | **approved 27 Dec 2026** |
+| | [[CY2028-Institution-Baseline-v1.0]] | **approved 28 Dec 2026** |
 | | Unit economics — folded into the baseline, §5 | approved |
 | | Financial model v2.0 with assumptions register | **Not yet written** |
 | **Stewardship** | Chart of accounts and close calendar | **Not yet written** |

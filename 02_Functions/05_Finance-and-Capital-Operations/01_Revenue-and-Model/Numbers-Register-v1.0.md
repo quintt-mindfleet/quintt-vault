@@ -75,6 +75,20 @@ tags: [finance, register, pricing, canon]
 | Capital committed by the investor | ₹10 crore | Pre-launch |
 | Peak cash requirement, Academy alone | **~₹4 crore** | CY2027 |
 
+**2.3 CY2028 target — institutions, not rupees.** Approved 28 Dec 2026.
+
+| Fact | Value | Period |
+|---|---|---|
+| **Institutions under contract** | **100** | by 31 Dec 2028 |
+| Modelled outcome | 114 institutions · 152 MoUs | — |
+| Academy institution retention | **85%** | CY2028 |
+| Academy seat retention | **90%** | CY2028 |
+| Campus attach on Academy base | 40% | CY2028 |
+| Modelled CY2028 revenue | ₹86.10 Cr (₹54.6 Cr from institutions already signed) | CY2028 |
+| FDE commitments | completion ≥70% · capstone review ≤7 days · outcome evidence within 90 days | Standing |
+
+**2.4 The unit is an institution. MoUs are a breakdown, never the headline** — one college holding Academy and Campus has two MoUs.
+
 **2.2 The target is cash collected, not recognised revenue.** Approved 27 Dec 2026. ₹100 Cr of *recognised* revenue in CY2027 would need ₹136 Cr of collections — 62,000 learners. Recognised revenue is reported beside the target, never instead of it.
 
 **2.1 Calendar year, not financial year.** The target is stated in **CY2027**, while the books close on the Indian **FY (Apr–Mar)**. Any report comparing target to actual must say which basis it uses. Mixing them creates a phantom half-year.
