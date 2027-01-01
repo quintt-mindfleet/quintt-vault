@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 109 |
+| Documents with a calendar cycle | 112 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 12 |
-| Scheduled beyond 30 days | 97 |
+| Scheduled beyond 30 days | 100 |
 | Documents with no cycle set | 2707 |
 | Malformed review fields | 0 |
 
@@ -151,6 +151,9 @@ _No event-only documents._
 | `02_Functions/09_Customer-and-Product-Experience/00_Function/Customer-and-Product-Experience-Blueprint-v2.0.md` | Customer and Product Experience Blueprint v2.0 | Founder | 2027-06-24 (in 174d) | vertical-activation, first-customer, agent-change, incident |
 | `02_Functions/09_Customer-and-Product-Experience/01_Support-System/issue-taxonomy-v1.0.md` | Issue Taxonomy | supportpod | 2027-06-24 (in 174d) | volume-change, product-launch, incident |
 | `02_Functions/09_Customer-and-Product-Experience/01_Support-System/tooling-decision-record-v1.0.md` | Tooling Decision Record — Support | supportpod | 2027-06-24 (in 174d) | volume-threshold, first-institutional-client, tooling-cost |
+| `02_Functions/05_Finance-and-Capital-Operations/04_Stewardship/Revenue-Recognition-Policy-v1.0.md` | Revenue Recognition and Deferred Revenue Policy v1.0 | cfopod | 2027-07-01 (in 181d) | new-product, refund-change, ca-advice, audit |
+| `02_Functions/05_Finance-and-Capital-Operations/04_Stewardship/Chart-of-Accounts-and-Close-Calendar-v1.0.md` | Chart of Accounts and Close Calendar v1.0 | cfopod | 2027-07-01 (in 181d) | new-vertical, new-product, ca-advice, audit |
+| `02_Functions/05_Finance-and-Capital-Operations/04_Stewardship/Banking-Gateway-and-Reconciliation-Standard-v1.0.md` | Banking, Gateway and Reconciliation Standard v1.0 | cfopod | 2027-07-01 (in 181d) | gateway-change, chargeback, signatory-change, ca-advice |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 357d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 357d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 357d) | tender-cycle |

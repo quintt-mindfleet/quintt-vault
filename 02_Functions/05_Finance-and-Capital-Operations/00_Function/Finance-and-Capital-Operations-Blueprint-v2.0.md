@@ -65,10 +65,10 @@ The v1.0 blueprint was written in May 2026 for a company with no revenue, no cap
 | | [[CY2028-Institution-Baseline-v1.0]] | **approved 28 Dec 2026** |
 | | Unit economics — folded into the baseline, §5 | approved |
 | | Financial model v2.0 with assumptions register | **Not yet written** |
-| **Stewardship** | Chart of accounts and close calendar | **Not yet written** |
-| | Authorisation matrix | **Not yet written** |
-| | Banking, gateway and reconciliation standard | **Not yet written** |
-| | Revenue recognition and deferred revenue policy | **Not yet written** |
+| **Stewardship** | [[Chart-of-Accounts-and-Close-Calendar-v1.0]] | v1.0 — awaiting approval |
+| | [[Authorisation-Matrix-v1.0]] | **approved 31 Dec 2026** |
+| | [[Banking-Gateway-and-Reconciliation-Standard-v1.0]] | v1.0 — awaiting approval |
+| | [[Revenue-Recognition-Policy-v1.0]] | v1.0 — awaiting approval |
 | **Capital** | Cap table — fully diluted with the round waterfall | **Register stale: pre-ESOP** |
 | | Data room index | **Not yet written** |
 | | Investor and board reporting pack | **Not yet written** |
