@@ -72,8 +72,8 @@ The v1.0 blueprint was written in May 2026 for a company with no revenue, no cap
 | **Capital** | [[Cap-Table-and-Capital-Plan-v2.0]] | v2.0 — fully diluted; awaiting approval |
 | | [[Data-Room-Index-v1.0]] | v1.0 — awaiting approval |
 | | [[Board-and-Investor-Reporting-Pack-v1.0]] | v1.0 — awaiting approval |
-| **Compliance** | Statutory calendar | **Not yet written** |
-| | Spending and procurement control | **Not yet written** |
+| **Compliance** | [[Statutory-Calendar-v1.0]] | v1.0 — awaiting approval |
+| | [[Spending-and-Procurement-Control-v1.0]] | v1.0 — awaiting approval |
 | | GST registration checklist | v1.0 — on hold until registration |
 | | CA appointment brief | v1.0 — status unknown since Sep 2026 |
 | | Burn model | v1.0 — no actuals |
