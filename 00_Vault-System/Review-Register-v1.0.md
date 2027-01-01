@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 112 |
+| Documents with a calendar cycle | 115 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 12 |
-| Scheduled beyond 30 days | 100 |
+| Scheduled beyond 30 days | 103 |
 | Documents with no cycle set | 2707 |
 | Malformed review fields | 0 |
 
@@ -105,6 +105,8 @@ _No event-only documents._
 | `03_Verticals/01_Distributor-OS/01_Definition/Distributor-OS-Definition-and-Boundary-v1.0.md` | Distributor-OS — Definition and Boundary v1.0 | Founder | 2027-03-29 (in 87d) | first-paying-customer, case-study, price-change |
 | `03_Verticals/01_Distributor-OS/02_Commercial/Distributor-OS-Commercial-Model-v1.0.md` | Distributor-OS — Commercial Model v1.0 | Founder | 2027-03-29 (in 87d) | first-paying-customer, price-change, churn |
 | `02_Functions/05_Finance-and-Capital-Operations/03_Controls/Authorisation-Matrix-v1.0.md` | Authorisation Matrix v1.0 | Founder | 2027-03-31 (in 89d) | headcount-15, investor-money, audit, new-signatory |
+| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Cap-Table-and-Capital-Plan-v2.0.md` | Cap Table and Capital Plan v2.0 | cfopod | 2027-04-02 (in 91d) | allotment, transfer, esop-grant, round-close, valuation |
+| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Data-Room-Index-v1.0.md` | Data Room Index v1.0 | cfopod | 2027-04-02 (in 91d) | round-close, audit, diligence-request, new-vertical |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 172d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 172d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 172d) | doc-set-change, branch-standard-change |
@@ -154,6 +156,7 @@ _No event-only documents._
 | `02_Functions/05_Finance-and-Capital-Operations/04_Stewardship/Revenue-Recognition-Policy-v1.0.md` | Revenue Recognition and Deferred Revenue Policy v1.0 | cfopod | 2027-07-01 (in 181d) | new-product, refund-change, ca-advice, audit |
 | `02_Functions/05_Finance-and-Capital-Operations/04_Stewardship/Chart-of-Accounts-and-Close-Calendar-v1.0.md` | Chart of Accounts and Close Calendar v1.0 | cfopod | 2027-07-01 (in 181d) | new-vertical, new-product, ca-advice, audit |
 | `02_Functions/05_Finance-and-Capital-Operations/04_Stewardship/Banking-Gateway-and-Reconciliation-Standard-v1.0.md` | Banking, Gateway and Reconciliation Standard v1.0 | cfopod | 2027-07-01 (in 181d) | gateway-change, chargeback, signatory-change, ca-advice |
+| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Board-and-Investor-Reporting-Pack-v1.0.md` | Board and Investor Reporting Pack v1.0 | cfopod | 2027-07-01 (in 181d) | round-close, new-investor, board-change |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 357d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 357d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 357d) | tender-cycle |

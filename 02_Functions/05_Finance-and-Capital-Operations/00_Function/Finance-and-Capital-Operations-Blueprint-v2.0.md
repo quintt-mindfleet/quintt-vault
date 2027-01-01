@@ -69,9 +69,9 @@ The v1.0 blueprint was written in May 2026 for a company with no revenue, no cap
 | | [[Authorisation-Matrix-v1.0]] | **approved 31 Dec 2026** |
 | | [[Banking-Gateway-and-Reconciliation-Standard-v1.0]] | v1.0 — awaiting approval |
 | | [[Revenue-Recognition-Policy-v1.0]] | v1.0 — awaiting approval |
-| **Capital** | Cap table — fully diluted with the round waterfall | **Register stale: pre-ESOP** |
-| | Data room index | **Not yet written** |
-| | Investor and board reporting pack | **Not yet written** |
+| **Capital** | [[Cap-Table-and-Capital-Plan-v2.0]] | v2.0 — fully diluted; awaiting approval |
+| | [[Data-Room-Index-v1.0]] | v1.0 — awaiting approval |
+| | [[Board-and-Investor-Reporting-Pack-v1.0]] | v1.0 — awaiting approval |
 | **Compliance** | Statutory calendar | **Not yet written** |
 | | Spending and procurement control | **Not yet written** |
 | | GST registration checklist | v1.0 — on hold until registration |
