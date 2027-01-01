@@ -64,7 +64,7 @@ The v1.0 blueprint was written in May 2026 for a company with no revenue, no cap
 | | [[Academy-Baseline-CY2027-v2.0]] | **approved 27 Dec 2026** |
 | | [[CY2028-Institution-Baseline-v1.0]] | **approved 28 Dec 2026** |
 | | Unit economics — folded into the baseline, §5 | approved |
-| | Financial model v2.0 with assumptions register | **Not yet written** |
+| | [[Three-Year-Projection-CY2027-29-v1.0]] | v1.0 — awaiting approval |
 | **Stewardship** | [[Chart-of-Accounts-and-Close-Calendar-v1.0]] | v1.0 — awaiting approval |
 | | [[Authorisation-Matrix-v1.0]] | **approved 31 Dec 2026** |
 | | [[Banking-Gateway-and-Reconciliation-Standard-v1.0]] | v1.0 — awaiting approval |
