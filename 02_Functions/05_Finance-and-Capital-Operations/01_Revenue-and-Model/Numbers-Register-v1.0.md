@@ -133,6 +133,19 @@ tags: [finance, register, pricing, canon]
 | Total opex | **₹11.44 Cr — 11.4% of ₹100 Cr** | CY2027 |
 | Leadership spine | Delivery lead · Finance lead · Engineering lead — **first three hires** | Q1–Q2 |
 
+## 2.9 Authority and controls
+
+| Fact | Value | Status |
+|---|---|---|
+| Approver and payer | **Founder only** | Active |
+| T1 — up to ₹25,000, function leads | **Not active** | Activates at headcount 15 |
+| T2 — ₹25,000–₹2,00,000, within budget | **Not active** | Activates above 100 transactions/month |
+| T3 — above ₹2,00,000, payroll, capital, contracts, refunds outside policy | **Founder only, permanently** | Active |
+| Bank — single signatory | Below ₹1,00,000 | Active |
+| Bank — dual authorisation | ₹1,00,000 and above | Active |
+| Second signatory | **A. Vimal Christopher (CBO)**, preferred backup | Named |
+| Reconciliation | **External CA**, monthly within 10 working days | **Engagement unconfirmed — the company's only independent control** |
+
 ## 3. Cost and capital
 
 | Fact | Value | Note |
