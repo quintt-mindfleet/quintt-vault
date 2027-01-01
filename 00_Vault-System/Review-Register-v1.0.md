@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 115 |
+| Documents with a calendar cycle | 117 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 12 |
-| Scheduled beyond 30 days | 103 |
+| Scheduled beyond 30 days | 105 |
 | Documents with no cycle set | 2707 |
 | Malformed review fields | 0 |
 
@@ -157,6 +157,8 @@ _No event-only documents._
 | `02_Functions/05_Finance-and-Capital-Operations/04_Stewardship/Chart-of-Accounts-and-Close-Calendar-v1.0.md` | Chart of Accounts and Close Calendar v1.0 | cfopod | 2027-07-01 (in 181d) | new-vertical, new-product, ca-advice, audit |
 | `02_Functions/05_Finance-and-Capital-Operations/04_Stewardship/Banking-Gateway-and-Reconciliation-Standard-v1.0.md` | Banking, Gateway and Reconciliation Standard v1.0 | cfopod | 2027-07-01 (in 181d) | gateway-change, chargeback, signatory-change, ca-advice |
 | `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Board-and-Investor-Reporting-Pack-v1.0.md` | Board and Investor Reporting Pack v1.0 | cfopod | 2027-07-01 (in 181d) | round-close, new-investor, board-change |
+| `02_Functions/05_Finance-and-Capital-Operations/06_Compliance/Statutory-Calendar-v1.0.md` | Statutory Calendar v1.0 | cfopod | 2027-07-01 (in 181d) | turnover-threshold, gst-registration, new-director, audit |
+| `02_Functions/05_Finance-and-Capital-Operations/06_Compliance/Spending-and-Procurement-Control-v1.0.md` | Spending and Procurement Control v1.0 | cfopod | 2027-07-01 (in 181d) | headcount-15, t1-activation, vendor-incident, audit |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/corporate-narrative-and-messaging-framework-v0.2.md` | Corporate Narrative and Messaging Framework | cmopod | 2027-12-24 (in 357d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/01_Brand/visual-identity-and-art-direction-v0.1.md` | Visual Identity and Art Direction | designpod | 2027-12-24 (in 357d) | product-release |
 | `02_Functions/06_Business-Sales-and-GTM/04_Sales/government-lane-outline-v0.1.md` | Government Lane — Outline (Strategic, Not Revenue) | Founder | 2027-12-24 (in 357d) | tender-cycle |
