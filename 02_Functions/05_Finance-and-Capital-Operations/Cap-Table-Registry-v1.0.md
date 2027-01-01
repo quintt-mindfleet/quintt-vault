@@ -25,6 +25,8 @@ tags: [closed-ip, cap-table, finance, va5, fundraising]
 
 ## Current Structure (post VA5, pre-ESOP)
 
+> **Superseded for capital purposes — 2 January 2027.** The fully diluted position, the ESOP arithmetic and the capital plan are in [[Cap-Table-and-Capital-Plan-v2.0]]. **This registry's "source pool: Founder's holding" line is wrong** — the pool is a fresh issue. Corrected there.
+
 | Holder | Equity | Instrument | Notes |
 |---|---|---|---|
 | Anand Ganesan (Founder) | 87% | Ordinary | |
