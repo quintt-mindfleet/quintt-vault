@@ -114,7 +114,6 @@ Drawn from the approved baselines. **These are the commitments; nothing else is 
 | Audience | Monthly | Quarterly |
 |---|---|---|
 | **Board** | — | Full pack, five days ahead |
-| **VA5 Construction** | One-page update | Full pack |
 | **Future institutional investors** | On request, post-close | Full pack |
 | **Team** | A two-paragraph version — collections, hiring, one honest note | Same |
 | **CA** | The financial pages | The pack |
@@ -140,7 +139,7 @@ Drawn from the approved baselines. **These are the commitments; nothing else is 
 | # | Item | Urgency |
 |---|---|---|
 | 1 | Confirm the board composition and who attends | High |
-| 2 | Confirm VA5's reporting expectations | Medium |
+| 2 | Appoint the first independent board member | Medium |
 | 3 | Fix the 12th and the 15th as permanent dates | Medium |
 | 4 | Decide whether the team version is shared | Medium |
 

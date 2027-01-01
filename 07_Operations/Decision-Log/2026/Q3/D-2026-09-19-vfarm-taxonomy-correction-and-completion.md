@@ -3,7 +3,7 @@
 ## Context
 
 V-Farm was birthed and built under `03_Verticals/09_V-Farm/` — but its own signed engagement documents
-([[V-Farm-Engagement-Terms-v1.0]], [[D-2026-09-16-va5-investment-vfarm-engagement]]) always said it was a
+(V-Farm-Engagement-Terms-v1.0, [[D-2026-09-16-va5-investment-vfarm-engagement]]) always said it was a
 **bespoke build for VA5**, delivered under engagement/SoW terms, VA5-supplied specs and IP. It was not a
 resellable, capitalised product configuration of the Quintuple platform. The `03_Verticals/` home was a
 structural misclassification the vault's own taxonomy had not yet drawn the line to catch.
@@ -18,7 +18,7 @@ structural misclassification the vault's own taxonomy had not yet drawn the line
    and its PMO from `07_Operations/Vertical-Operations/V-Farm` → **`07_Operations/Client-Operations/V-Farm`**.
    Physical move only; no content/filename change. All `vault_path` frontmatter updated; inbound wikilinks
    swept vault-wide (zero dangling).
-3. **VF-07 complete** — [[V-Farm-Execution-Register-v1.0]] seeded **living**, mirroring the
+3. **VF-07 complete** — V-Farm-Execution-Register-v1.0 seeded **living**, mirroring the
    SRS register's own signed disposition table (112 items: 62 Full + 15 Partial + 35 Deferred;
    **77 in-scope**, ~74 Done, 3 not-started hw-gated, 5 open items each carrying its already-logged
    Founder disposition). PMO-Master-Index VF-07 row → living.
@@ -57,10 +57,13 @@ Locked `[[Client-Engagements-vs-Platform-Verticals-v1.0]]` is amended only by Fo
 supersession. This decision entry is `living` and mirrors the founder's already-logged dispositions;
 the 5 genuinely open execution items (live-CCTV hardware gate, staging deploy, test-data reset, and
 the 2 Founder-accepted variances) retain their logged dispositions and are tracked in
-[[V-Farm-Execution-Register-v1.0]] §Open Items.
+V-Farm-Execution-Register-v1.0 §Open Items.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+
+> **SUPERSEDED — 3 January 2027.** V-Farm was discontinued and its folder deleted. The taxonomy principle stands; the engagement does not. See `D-2027-01-03-va5-cancelled-vfarm-discontinued`.
+
 | v1.0 | 2026-09-19 | Birth. Records the adopted client-engagement-vs-platform-vertical taxonomy; the V-Farm reclassification (`03_Verticals/09_V-Farm` → `10_Client-Engagements/V-Farm`; PMO → `07_Operations/Client-Operations/V-Farm`); and VF-07 completion. Mirrors the D-2026-09-16 decision entry schema. | Anand Ganesan (Founder & MD) |

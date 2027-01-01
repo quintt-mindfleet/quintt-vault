@@ -10,22 +10,23 @@ classification: Hybrid IP
 persona_routing: [masterpod, ctopod]
 related:
   - "[[Client-Engagements-vs-Platform-Verticals-v1.0]]"
-  - "[[V-Farm-PMO-and-Master-Index-v1.0]]"
-  - "[[V-Farm-Execution-Register-v1.0]]"
   - "[[D-2026-09-19-vfarm-taxonomy-correction-and-completion]]"
 vault_path: "Quintuple-KB/07_Operations/Session-Summaries/Strategy-and-Capital/S-2026-09-19-001-vfarm-build-completion-and-taxonomy.md"
 tags: [session-recap, v-farm, taxonomy, client-engagements, continuity]
 ---
+
+> **SUPERSEDED — 3 January 2027.** V-Farm was discontinued and its folder deleted; VA5 never invested. See `D-2027-01-03-va5-cancelled-vfarm-discontinued`.
+
 
 # Session Recap — V-Farm Build Completion & Client-Engagement Taxonomy
 
 ## §1 — Summary
 
 V-Farm's build phase is substantially complete — all 8 design documents authored
-([[V-Farm-System-Architecture-v1.0]], [[V-Farm-Data-Model-v1.0]], [[V-Farm-IP-Boundary-Spec-v1.0]], the
+(V-Farm-System-Architecture-v1.0, V-Farm-Data-Model-v1.0, V-Farm-IP-Boundary-Spec-v1.0, the
 2 Module-Spec layers, the Engagement Terms, the Vendor register, and the Execution Register), each
 build-ready with zero open blockers. The signed SRS disposition table is fully mirrored 1:1 in
-[[V-Farm-Execution-Register-v1.0]] (living; all 112 items dispositioned — 62 Full / 15 Partial / 35
+V-Farm-Execution-Register-v1.0 (living; all 112 items dispositioned — 62 Full / 15 Partial / 35
 Deferred; 77 in-scope; 5 hardware-gated open items each carrying its already-logged Founder
 disposition).
 

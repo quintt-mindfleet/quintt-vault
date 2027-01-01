@@ -11,7 +11,6 @@ persona_routing: [masterpod, ctopod]
 related:
   - "[[Vertical-Activation-Framework-v1.0]]"
   - "[[Vertical-Build-Methodology-v1.0]]"
-  - "[[V-Farm-PMO-and-Master-Index-v1.0]]"
   - "[[Ways-of-Working-v0.1]]"
 vault_path: "Quintuple-KB/01_Canonical/Governance/Client-Engagements-vs-Platform-Verticals-v1.0.md"
 tags: [taxonomy, governance, client-engagements, platform-verticals, canonical]
@@ -48,19 +47,16 @@ tags: [taxonomy, governance, client-engagements, platform-verticals, canonical]
 `01_Canonical/Architecture/` holds the VMA & structural law. Both are canonical; `Governance` is where
 doctrine that spans every vertical lives.
 
-## §3 — Migration
+## §3 — Historical note: V-Farm
 
-V-Farm was created, and built, under `03_Verticals/09_V-Farm/` — and its own engagement terms
-([[V-Farm-Engagement-Terms-v1.0]] / Decision D-2026-09-16-va5-investment-vfarm-engagement) always
-said it was a **bespoke build for VA5**, not a resellable product vertical. The folder was therefore
-misclassified. Effective this document (2026-09-19):
+V-Farm was migrated from `03_Verticals/` to `10_Client-Engagements/` in September 2026 because it was a
+**bespoke build for a single client**, not a resellable product vertical. The taxonomy was applied correctly.
 
-- `03_Verticals/09_V-Farm/` → **`10_Client-Engagements/V-Farm/`**
-- `07_Operations/Vertical-Operations/V-Farm/` → **`07_Operations/Client-Operations/V-Farm/`**
+**The engagement was discontinued in January 2027 and the folder deleted** (`D-2027-01-03`). The principle
+it illustrated stands and is the reason this document exists:
 
-All filenames, content, and `vault_path` values were preserved; only the parent folder changed. Inbound
-wikilinks were swept vault-wide (zero dangling links). Cap-Table-Registry-v1.0.md's reference to the
-V-Farm vertical path was corrected to the client-engagement path per [[Cap-Table-Registry-v1.0]].
+> **A build is a vertical only if the Founder would sell it to a second, unrelated client as-is.** If not,
+> it is a client engagement, and when the client leaves the folder leaves with them.
 
 ## §4 — Application
 
