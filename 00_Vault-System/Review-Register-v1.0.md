@@ -24,12 +24,12 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 118 |
+| Documents with a calendar cycle | 119 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 12 |
-| Scheduled beyond 30 days | 106 |
-| Documents with no cycle set | 2707 |
+| Scheduled beyond 30 days | 107 |
+| Documents with no cycle set | 2694 |
 | Malformed review fields | 0 |
 
 ## 2 — Overdue
@@ -105,9 +105,10 @@ _No event-only documents._
 | `03_Verticals/01_Distributor-OS/01_Definition/Distributor-OS-Definition-and-Boundary-v1.0.md` | Distributor-OS — Definition and Boundary v1.0 | Founder | 2027-03-29 (in 87d) | first-paying-customer, case-study, price-change |
 | `03_Verticals/01_Distributor-OS/02_Commercial/Distributor-OS-Commercial-Model-v1.0.md` | Distributor-OS — Commercial Model v1.0 | Founder | 2027-03-29 (in 87d) | first-paying-customer, price-change, churn |
 | `02_Functions/05_Finance-and-Capital-Operations/03_Controls/Authorisation-Matrix-v1.0.md` | Authorisation Matrix v1.0 | Founder | 2027-03-31 (in 89d) | headcount-15, investor-money, audit, new-signatory |
-| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Cap-Table-and-Capital-Plan-v2.0.md` | Cap Table and Capital Plan v2.0 | cfopod | 2027-04-02 (in 91d) | allotment, transfer, esop-grant, round-close, valuation |
 | `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Data-Room-Index-v1.0.md` | Data Room Index v1.0 | cfopod | 2027-04-02 (in 91d) | round-close, audit, diligence-request, new-vertical |
+| `02_Functions/05_Finance-and-Capital-Operations/Cap-Table-Registry-v2.0.md` | Cap Table Registry v2.0 | cfopod | 2027-04-03 (in 92d) | allotment, transfer, round-close |
 | `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Three-Year-Projection-CY2027-29-v1.0.md` | Three-Year Projection CY2027–29 v1.0 | cfopod | 2027-04-03 (in 92d) | baseline-change, gate-missed, round-close, new-vertical |
+| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Cap-Table-and-Capital-Plan-v3.0.md` | Cap Table and Capital Plan v3.0 | cfopod | 2027-04-03 (in 92d) | allotment, transfer, esop-grant, round-close, valuation |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 172d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 172d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 172d) | doc-set-change, branch-standard-change |
@@ -172,19 +173,19 @@ _No event-only documents._
 
 ## 6 — No cycle set (the debt)
 
-2707 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
+2694 documents carry no review obligation. Seeding is done function by function as each branch opens, not by a vault-wide sweep.
 
 | Folder | Documents without a cycle |
 |---|---|
 | `03_Verticals/` | 2110 |
-| `02_Functions/` | 237 |
+| `02_Functions/` | 234 |
 | `07_Operations/` | 170 |
 | `00_Vault-System/` | 72 |
 | `06_Research/` | 36 |
 | `04_Personas/` | 28 |
 | `01_Canonical/` | 27 |
-| `10_Client-Engagements/` | 12 |
 | `05_People/` | 7 |
 | `08_Templates/` | 4 |
 | `_Inbox/` | 4 |
+| `10_Client-Engagements/` | 2 |
 

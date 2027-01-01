@@ -19,6 +19,9 @@ vault_path: Quintuple-KB/07_Operations/Decision-Log/2026/Q3/D-2026-09-16-va5-inv
 tags: [decision-log, va5, v-farm, investment, fundraising, initiative]
 ---
 
+> **SUPERSEDED — 3 January 2027.** VA5 never paid, was never allotted shares and the relationship was cancelled. V-Farm was discontinued. **This record is history, not a description of the company.** See `D-2027-01-03-va5-cancelled-vfarm-discontinued`.
+
+
 # D-2026-09-16 — VA5 Investment and V-FARM Engagement
 
 ## Context
@@ -28,7 +31,7 @@ V-FARM approached Quintuple as both a prior service-seeker (previously quoted �
 ## Decision
 
 1. **VA5 investment:** ₹1 Cr for 8% equity, ₹12.5 Cr post-money valuation, Friends & Family round. Tranche 1 (₹50L) released on V-FARM MVP completion. Post-round cap table: AG 87% / Anu 5% / VA5 8%.
-2. **V-FARM engagement:** ₹15L total fee, ₹5L advance on signing, ₹10L milestone-linked (M1 ₹5L functional demo, M2 ₹5L MVP acceptance). 45–60 day timeline. Scope: 77 of 112 SRS requirements touched — 62 full, 15 partial (69%), web-browser only, no native app. See [[V-Farm-Engagement-Terms-v1.0]] for full module-level breakdown.
+2. **V-FARM engagement:** ₹15L total fee, ₹5L advance on signing, ₹10L milestone-linked (M1 ₹5L functional demo, M2 ₹5L MVP acceptance). 45–60 day timeline. Scope: 77 of 112 SRS requirements touched — 62 full, 15 partial (69%), web-browser only, no native app. See V-Farm-Engagement-Terms-v1.0 for full module-level breakdown.
 3. **IP structure:** V-FARM's supplied specs/documents remain V-FARM IP. Quintuple's architecture (reusable engine components) remains Quintuple IP, licensed to V-FARM for operational use — not transferred.
 4. **CTO proposal:** Founder proposed as V-FARM's CTO on a 6-month production-milestone basis, ≥10% equity in V-FARM (separate entity, not yet registered). Requires arm's-length disclosure: Quintuple's vendor fees to V-FARM set independent of Founder's personal equity stake in V-FARM, disclosed to V-FARM's cap table.
 5. **AgriFly:** Not reactivated. Flagged for researchpod revalidation (source material ~1.8 years stale) before any Vertical Activation assessment. Company-wide hiring (10–15 roles) confirmed as independent of AgriFly's status.

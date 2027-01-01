@@ -72,12 +72,11 @@ Status: ✅ exists · 🟡 partial · ⬜ missing
 ### 2 · Capital
 | Item | Source | Status |
 |---|---|---|
-| Cap table, fully diluted | [[Cap-Table-and-Capital-Plan-v2.0]] | ✅ |
-| Register of members (MGT-1) | External | ⬜ |
+| Cap table, fully diluted | [[Cap-Table-and-Capital-Plan-v3.0]] | ✅ |
+| Register of members (MGT-1) | External | ⬜ **95/5 — to be scanned** |
 | Share certificates and PAS-3 | External | ⬜ |
-| VA5 subscription documents | External | 🟡 |
-| Shareholders' agreement | `08/02_Corporate/shareholders-agreement-v1.0` | 🟡 draft |
-| ESOP scheme and grants | `08/02_Corporate/esop-scheme-v1.0` | 🟡 **contains an error — see §4** |
+| Shareholders' agreement | `08/02_Corporate/shareholders-agreement-v1.0` | 🟡 draft — **single-shareholder base, needs redraft** |
+| ESOP scheme and grants | `08/02_Corporate/esop-scheme-v1.0` | 🟡 draft — arithmetic correct at 95/5 |
 | Founder vesting deed | `08/02_Corporate/founder-vesting-deed-v1.0` | 🟡 draft |
 
 ### 3 · Financial
@@ -109,7 +108,7 @@ Status: ✅ exists · 🟡 partial · ⬜ missing
 | College MoU template | `08/03_Contracts` | ✅ |
 | Organisation agreement template | `08/03_Contracts` | ✅ |
 | Signed MoUs and LOIs | — | ⬜ **none yet — the honest position** |
-| V-FARM engagement terms | `10_Client-Engagements` | 🟡 |
+| Client engagement — bespoke builds | `10_Client-Engagements/Gaming-PC-Build` | 🟡 |
 | Vendor and cloud agreements | External | 🟡 |
 
 ### 6 · Product and technology
@@ -170,7 +169,7 @@ Status: ✅ exists · 🟡 partial · ⬜ missing
 
 **1 · No statutory accounts and no management accounts.** A company eighteen months old with no closed month has nothing to show a diligence team but a plan. **This is the strongest argument for the close calendar in `04_Stewardship` — it starts producing the evidence in month one.**
 
-**2 · The ESOP scheme's dilution table is wrong** (95/5 against a real 87/5/8). It must be corrected before it reaches a data room, because a diligence reader who finds one arithmetic error assumes the rest are wrong too.
+**2 · The cap table is percentages only, because the MCA record has not been read.** Authorised capital, paid-up capital and face value are all unconfirmed. **Every investor asks for the register of members in the first hour**, and it is the one document that must exist before the room opens.
 
 **3 · No signed customer contracts.** The honest framing is the one the vault already uses: **this is a company with a plan, a price and a prototype, and no revenue yet.** Presenting it otherwise is the error.
 
