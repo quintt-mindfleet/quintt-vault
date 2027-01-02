@@ -42,7 +42,7 @@ tags: [legal, privacy, dpdp, consent, instrument]
 **Quintuple Technology Private Limited** — "Quintuple", "we", "us".
 
 - **CIN:** U62011TN2025PTC184587
-- **Registered office:** 4/608, V.O.C. Street, Ground Floor, Perungudi, Chennai 600041, India
+- **Registered office:** 4/608, V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram 600041, India
 - **Contact:** info@quintt.co.in
 - **Grievance Officer:** Karthick Saravanan, Legal Officer — legal@quintt.co.in
 
