@@ -125,19 +125,28 @@ Decided by the Founder on 2–3 January 2027. **The table below is the plan; the
 
 **§4.2 Decided and held at 8%.** The Founder's call, recorded. It is not an error; it is a known constraint.
 
-## §5 — Share counts
+## §5 — Share counts, now established
 
-**This document is in percentages on purpose.** Converting to shares requires three facts that live on the statutory record and are not yet read:
+Read from the MOA on 3 January 2027 — **not assumed**:
 
-| Fact | Where it lives | Status |
-|---|---|---|
-| **Authorised capital** | MCA master data | **Unconfirmed** |
-| **Paid-up capital and issued shares** | Register of members | **Unconfirmed** |
-| **Face value per share** | MOA and share certificates | **Unconfirmed** |
+| Fact | Value |
+|---|---|
+| **Authorised capital** | **₹1,00,000 — 10,000 shares of ₹10** |
+| **Issued and paid-up** | **1,000 shares — ₹10,000** |
+| **Face value** | **₹10** |
+| **Today** | **Anand 950 · Anu 50** |
 
-**§5.1 Guessing those three is how a register drifts from the filing.** Once read, every percentage above converts mechanically. Until then, no share count appears in any Quintt document.
+| Stage | Anand | Anu | Vimal | Pool | Total |
+|---|---|---|---|---|---|
+| Today | 950 | 50 | — | — | **1,000** |
+| After Anu's transfer | **986** | **14** | — | — | 1,000 |
+| After Vimal's first tranche | 986 | 14 | 12 | — | 1,012 |
+| After Vimal, fully vested | 986 | 14 | **46** | — | 1,046 |
+| After the 8% pool | 986 | 14 | 46 | **91** | **1,137** |
 
-**§5.2 Authorised capital probably has to rise.** If it sits at the incorporation level, neither Vimal's 4.6% nor the pool fits inside it. That is an **SH-7 filing and an ordinary resolution, thirty days ahead of the allotment.**
+**§5.1 No SH-7 is required.** 1,137 of 10,000 authorised shares are used; **8,863 remain unissued.** The earlier assumption that authorised capital had to rise was wrong, and it is corrected here.
+
+**§5.2 Vimal's 4.6% is struck on today's 1,000 shares — 46 of them.** Because it is a fresh issue, he lands at **4.40%** immediately after allotment rather than exactly 4.6%. **If 4.6% after the issue is what was meant, the figure is 48 shares.** The deed records 46, and the difference is stated rather than buried.
 
 ## §6 — The instruments, in order
 
