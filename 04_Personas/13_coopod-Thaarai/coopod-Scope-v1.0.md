@@ -25,6 +25,17 @@ vault_path: Quintuple-KB/04_Personas/13_coopod-Thaarai/coopod-Scope-v1.0.md
 tags: [persona-charter, coopod, thaarai, external-coordinator, distributor-os, layer-a, tenant-facing]
 ---
 
+> **⚠ RETIRED — 4 January 2027. Do not act on this folder.**
+>
+> **Thaarai never existed.** It was written as a speculative external-facing persona for a Distributor OS tenant, and the tenant is not a client (`D-2026-10-06`). The present-tense statements in these three files — a live 234-shop deployment, a serving AI persona, a tenant-configured governance architecture — describe a product that was never built for a customer who never signed.
+>
+> **Everything below is retained only so the 21 files that reference it can be corrected in one pass.** The real `coopod` (Chief Operating Officer), agreed as **Option B** on 26 December 2026 with PMO folded in as a discipline, is **not yet authored** — see `Function-and-Persona-Map-v1.0` §3 row 13 and Wave C.
+>
+> **Do not quote, cite or reason from this folder.** It is deleted in Wave C, not archived.
+
+---
+
+
 > **RETIRED — 26 December 2026.** Thaarai was a **speculation, never a live persona** (Founder, 26 December 2026). The name is reserved for a possible future *tenant-facing* operations persona inside `10_Client-Engagements`, which cannot exist before there are tenants. Quintuple's own operations will be run by a **coopod** persona created in the COO discussion — with PMO folded in as a discipline under it, not as a separate persona (Option B).
 # coopod — Thaarai Persona Charter v1.0
 

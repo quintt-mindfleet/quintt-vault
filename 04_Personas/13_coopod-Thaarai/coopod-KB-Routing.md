@@ -17,6 +17,17 @@ vault_path: Quintuple-KB/04_Personas/13_coopod-Thaarai/coopod-KB-Routing.md
 tags: [persona-kb-routing, coopod, thaarai, qdrant, vector-memory, layer-a]
 ---
 
+> **⚠ RETIRED — 4 January 2027. Do not act on this folder.**
+>
+> **Thaarai never existed.** It was written as a speculative external-facing persona for a Distributor OS tenant, and the tenant is not a client (`D-2026-10-06`). The present-tense statements in these three files — a live 234-shop deployment, a serving AI persona, a tenant-configured governance architecture — describe a product that was never built for a customer who never signed.
+>
+> **Everything below is retained only so the 21 files that reference it can be corrected in one pass.** The real `coopod` (Chief Operating Officer), agreed as **Option B** on 26 December 2026 with PMO folded in as a discipline, is **not yet authored** — see `Function-and-Persona-Map-v1.0` §3 row 13 and Wave C.
+>
+> **Do not quote, cite or reason from this folder.** It is deleted in Wave C, not archived.
+
+---
+
+
 # coopod / Thaarai — KB Routing v1.0
 
 ## Qdrant Configuration

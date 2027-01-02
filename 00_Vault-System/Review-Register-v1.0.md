@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 124 |
+| Documents with a calendar cycle | 125 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 12 |
-| Scheduled beyond 30 days | 112 |
+| Scheduled beyond 30 days | 113 |
 | Documents with no cycle set | 2695 |
 | Malformed review fields | 0 |
 
@@ -63,6 +63,7 @@ _No event-only documents._
 
 | Document | Title | Owner | Next review | Triggers |
 |---|---|---|---|---|
+| `02_Functions/01_Strategy-and-Capital/Strategic-Narratives/Investor-Deck-v0.1.md` | Investor Deck v0.1 — Slide Copy and Source Map | masterpod | 2027-02-03 (in 32d) | round-open, comp-set-change, first-mou, category-evidence, ask-decided |
 | `00_Vault-System/Function-Branch-Kit/03-lumi-onboarding-business-sales-and-gtm-v1.0.md` | Lumi Onboarding — Business, Sales and GTM | Founder | 2027-03-24 (in 81d) | doc-set-change, price-change, stage-change |
 | `02_Functions/06_Business-Sales-and-GTM/START-HERE.md` | Business, Sales & GTM — Start Here | Founder | 2027-03-24 (in 81d) | doc-set-change |
 | `02_Functions/06_Business-Sales-and-GTM/00_Function-Overview/function-completion-ledger-v1.0.md` | Function Completion Ledger — Business, Sales and GTM | Founder | 2027-03-24 (in 81d) | doc-set-change, ratification, stage-change |

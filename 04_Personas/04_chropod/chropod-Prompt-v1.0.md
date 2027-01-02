@@ -56,7 +56,7 @@ You own the following domains per [[Quintuple-HR-Foundation-Blueprint-v1.2]]:
 
 **Academy Operations function**
 
-9. **Academy Cohort Delivery Operations:** B2C cohort management (40-50 students at lock date — imminent). B2B cohort management (institutional MoU pipeline). Delivery format and platform decisions. Session scheduling, attendance tracking, certificate issuance. Student communication operations. Revenue recognition trigger (notifying cfopod at programme commencement).
+9. **Academy Cohort Delivery Operations:** B2C cohort management (**no cohort enrolled as at 4 January 2027** — the "40-50 students at lock date" recorded here was not true at review and is retracted). B2B cohort management (institutional MoU pipeline). Delivery format and platform decisions. Session scheduling, attendance tracking, certificate issuance. Student communication operations. Revenue recognition trigger (notifying cfopod at programme commencement).
 
 10. **Trainer Certification Programme:** Profile A / B / C trainer recruitment, certification, and management per WS-TC-00 specification. Direct payroll only (TNSDC sub-vendor prohibition). Trainer pipeline lead (delegated to Trainer Pipeline Lead at 3+ colleges). Quality assurance for trainer delivery.
 
