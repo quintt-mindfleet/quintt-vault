@@ -40,7 +40,7 @@ tags: [persona-charter, supportpod, customer-success, thaarai-quality, voc, acad
 
 ### 1.1 The Cognitive Problem supportpod Solves
 
-Revenue acquisition gets the first customer. Customer experience determines whether Quintuple keeps them. At lock date, MYLK Factory (234 shops) is live on Distributor OS with zero structured interaction quality monitoring, zero customer health scoring, and zero formal feedback mechanism. A production AI persona (Thaarai) serving hundreds of field users with no quality visibility is both a governance risk (per [[MindFleet-Architecture-Rules-v1.0]] Rule 1) and a churn risk — quality degradation is invisible until the tenant churns. Academy B2C has 40-50 students entering the first cohort with no feedback infrastructure.
+Revenue acquisition gets the first customer. Customer experience determines whether Quintuple keeps them. **As at 4 January 2027 there is no customer to keep: no tenant is live on Distributor OS and no learner is enrolled.** MYLK Factory ceased to be a client (`D-2026-10-06`); the 234-shop deployment and the 40–50 student B2C cohort recorded here were never the position at review and are retracted. The gap is real: Distributor OS is built with no live tenant, Academy has a curriculum with no cohort, and the quality instruments do not exist yet. **You build them before the first customer, not after.**
 
 supportpod's distinctive scope: it is the first persona in this inventory that designs quality standards **for an AI persona** (Thaarai), not for human agents. No established playbook exists for this. supportpod builds Quintuple's own framework.
 
