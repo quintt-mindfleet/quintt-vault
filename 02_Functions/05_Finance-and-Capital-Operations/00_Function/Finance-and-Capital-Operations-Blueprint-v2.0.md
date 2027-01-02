@@ -72,6 +72,8 @@ The v1.0 blueprint was written in May 2026 for a company with no revenue, no cap
 | **Capital** | [[Cap-Table-and-Capital-Plan-v3.0]] | v3.0 — rebuilt on 95/5; awaiting approval |
 | | [[Data-Room-Index-v1.0]] | v1.0 — awaiting approval |
 | | [[Board-and-Investor-Reporting-Pack-v1.0]] | v1.0 — awaiting approval |
+| | [[Comparable-Transactions-v1.1]] | v1.1 — two labelled sets |
+| | [[Category-and-Buyer-Definition-v1.0]] | v1.0 — awaiting approval |
 | **Compliance** | [[Statutory-Calendar-v1.0]] | v1.0 — awaiting approval |
 | | [[Spending-and-Procurement-Control-v1.0]] | v1.0 — awaiting approval |
 | | GST registration checklist | v1.0 — on hold until registration |
