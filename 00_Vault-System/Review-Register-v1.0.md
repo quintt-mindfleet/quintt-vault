@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 126 |
+| Documents with a calendar cycle | 127 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 12 |
-| Scheduled beyond 30 days | 114 |
+| Scheduled beyond 30 days | 115 |
 | Documents with no cycle set | 2695 |
 | Malformed review fields | 0 |
 
@@ -65,6 +65,7 @@ _No event-only documents._
 |---|---|---|---|---|
 | `02_Functions/01_Strategy-and-Capital/Strategic-Narratives/Investor-Deck-v0.1.md` | Investor Deck v0.1 — Slide Copy and Source Map | masterpod | 2027-02-03 (in 32d) | round-open, comp-set-change, first-mou, category-evidence, ask-decided |
 | `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Pre-Seed-Requirement-and-Round-Size-v1.0.md` | Pre-Seed Requirement and Round Size v1.0 | cfopod | 2027-02-03 (in 32d) | build-cost-confirmed, campus-first-customer, runway-review, round-open |
+| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Debt-Facility-Investment-Memorandum-v1.0.md` | Investment Memorandum — ₹10 Crore Facility v1.0 | cfopod | 2027-02-03 (in 32d) | term-sheet-signed, ca-opinion, funds-received, repayment-date |
 | `00_Vault-System/Function-Branch-Kit/03-lumi-onboarding-business-sales-and-gtm-v1.0.md` | Lumi Onboarding — Business, Sales and GTM | Founder | 2027-03-24 (in 81d) | doc-set-change, price-change, stage-change |
 | `02_Functions/06_Business-Sales-and-GTM/START-HERE.md` | Business, Sales & GTM — Start Here | Founder | 2027-03-24 (in 81d) | doc-set-change |
 | `02_Functions/06_Business-Sales-and-GTM/00_Function-Overview/function-completion-ledger-v1.0.md` | Function Completion Ledger — Business, Sales and GTM | Founder | 2027-03-24 (in 81d) | doc-set-change, ratification, stage-change |
@@ -111,8 +112,8 @@ _No event-only documents._
 | `02_Functions/05_Finance-and-Capital-Operations/Cap-Table-Registry-v2.0.md` | Cap Table Registry v2.0 | cfopod | 2027-04-03 (in 91d) | allotment, transfer, round-close |
 | `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Three-Year-Projection-CY2027-29-v1.0.md` | Three-Year Projection CY2027–29 v1.0 | cfopod | 2027-04-03 (in 91d) | baseline-change, gate-missed, round-close, new-vertical |
 | `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Cap-Table-and-Capital-Plan-v3.0.md` | Cap Table and Capital Plan v3.0 | cfopod | 2027-04-03 (in 91d) | allotment, transfer, esop-grant, round-close, valuation |
-| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Comparable-Transactions-v1.1.md` | Comparable Transactions v1.1 | cfopod | 2027-04-04 (in 92d) | round-close, new-comparable, market-shift, category-change |
 | `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Category-and-Buyer-Definition-v1.0.md` | Category and Buyer Definition v1.0 | cfopod | 2027-04-04 (in 92d) | first-institutional-contract, category-evidence, round-close |
+| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Comparable-Transactions-v1.1.md` | Comparable Transactions v1.1 | cfopod | 2027-04-04 (in 92d) | round-close, new-comparable, market-shift, category-change |
 | `02_Functions/08_Legal-and-Governance/03_Contracts/institutional-platform-licence-v1.0.md` | Institutional Platform Licence | legalpod | 2027-04-04 (in 92d) | pricing-change, dpdp-rules, first-platform-contract, instrument-change |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 171d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 171d) | vault-architecture-change |
