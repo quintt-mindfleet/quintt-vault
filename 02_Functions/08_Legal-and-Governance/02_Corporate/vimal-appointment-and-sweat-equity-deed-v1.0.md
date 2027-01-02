@@ -50,7 +50,7 @@ tags: [corporate, director, sweat-equity, equity, instrument]
 | | |
 |---|---|
 | **The Company** | QUINTUPLE TECHNOLOGY PRIVATE LIMITED, CIN U62011TN2025PTC184587, registered office 4/608 V.O.C. Street, Ground Floor, Neelankarai, Chennai 600041 |
-| **The Director** | **A. VIMAL CHRISTOPHER**, son of `[name]`, residing at `[address]`, PAN `[PAN]`, DIN `[DIN to be obtained]` |
+| **The Director** | **A. VIMAL CHRISTOPHER**, son of `[name]`, residing at `[address]`, PAN `[PAN]`, DIN `[DIN — placeholder, to be inserted before DIR-12 is filed]` |
 | **Date** | `[date]` |
 
 ## §2 — Recital
@@ -189,7 +189,7 @@ The Company wishes to appoint the Director to its board and to its executive lea
 
 | # | Item | Owner | Blocking? |
 |---|---|---|---|
-| 1 | **Obtain DIN** for Vimal | Founder | **Yes** |
+| 1 | **Insert DIN** — placeholder `[DIN — placeholder…]` in §1 is intentional, to be filled before DIR-12 | Founder | **Yes** |
 | 2 | Confirm his PAN and full name as on PAN | Founder | **Yes** |
 | 3 | **DPIIT recognition** — determines whether the perquisite can be deferred | Founder | No, but do it first |
 | 4 | Registered valuer appointed | Founder | Yes, before the first allotment |
