@@ -72,7 +72,7 @@ tags: [finance, register, pricing, canon]
 | Deferred revenue at 31 Dec 2027 | ₹26.46 Cr | — |
 | GST on collections at 18% | ₹18.04 Cr | — |
 | Refund reserve at 3% | ₹3.01 Cr | **Placeholder — first cohort sets it** |
-| Capital committed by the investor | ₹10 crore | Pre-launch |
+| ~~Capital committed by the investor~~ | ~~₹10 crore~~ → **₹11.00 crore** | **Superseded 4 Jan 2027** — the ₹10 Cr was an envelope, not a derived requirement. See [[Pre-Seed-Requirement-and-Round-Size-v1.0]] |
 | Peak cash requirement, Academy alone | **~₹4 crore** | CY2027 |
 
 **2.3 CY2028 target — institutions, not rupees.** Approved 28 Dec 2026.
