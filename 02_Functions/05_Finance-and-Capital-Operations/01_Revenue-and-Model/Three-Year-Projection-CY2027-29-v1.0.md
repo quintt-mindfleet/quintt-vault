@@ -186,7 +186,11 @@ tags: [finance, projection, model, valuation]
 | **Show the shape** | Institutional revenue rising from 42% to 73% is a thesis, not a forecast |
 | **Name the risk** | §5.2 and §6.1 state where the model is weakest, before an investor finds it |
 
-**§9.1 Illustrative only — not a price.** Applying a 3–5× revenue multiple to CY2029 gives ₹557–929 Cr; a 12–18× EBITDA multiple gives ₹850–1,274 Cr. **Both are exit-shaped numbers three years out, and discounting them back at 40% lands around ₹250–400 Cr — which is a 2027 valuation for a company that has not yet earned it.** The price of the pre-revenue round will be set by comparable pre-revenue rounds and by the number of buyers in the room, not by this table.
+**§9.1 Illustrative only — not a price. And corrected on 3 January 2027.** This section originally offered 3–5× revenue and called it conservative. **The actual Indian evidence, in [[Comparable-Transactions-v1.0]], is 8–11×** — Masai at 8.1×, upGrad at 10.8×. On that basis CY2029 revenue of ₹185.74 Cr implies **₹1,490–2,040 Cr**, not ₹557–929 Cr.
+
+**The original figure was too low by roughly half.** It is corrected here rather than quietly replaced, because a number that moves by that much was not conservative — it was wrong.
+
+**None of it prices the company today.** Masai reached that multiple with ₹129.5 Cr of realised revenue. **The distance between an 8× mark and a pre-revenue price is the whole distance this plan has to travel.** The pre-revenue round will be set by comparable pre-seed and seed transactions and by how many buyers are in the room.
 
 **§9.2 The thing this projection is genuinely for:** proving that a ₹100 Cr first year is not a slogan. **CY2027 is 46,000 learners, 60 people and eleven crore of opex, all of it counted.** That is the argument.
 
