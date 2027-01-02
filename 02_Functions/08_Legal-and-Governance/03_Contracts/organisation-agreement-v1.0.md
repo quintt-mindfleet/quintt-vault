@@ -40,7 +40,7 @@ tags: [legal, contract, organisation, pilot, instrument]
 
 **THIS AGREEMENT** is made on `[DATE]` between:
 
-**(1) QUINTUPLE TECHNOLOGY PRIVATE LIMITED**, CIN U62011TN2025PTC184587, registered office 4/608, V.O.C. Street, Ground Floor, Perungudi, Chennai 600041 (the "**Company**"); and
+**(1) QUINTUPLE TECHNOLOGY PRIVATE LIMITED**, CIN U62011TN2025PTC184587, registered office **4/608, V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram 600041** (the "**Company**"); and
 
 **(2) `[ORGANISATION LEGAL NAME]`**, `[entity type and registration details]`, office at `[ADDRESS]` (the "**Organisation**"), represented by `[NAME, DESIGNATION]`, duly authorised.
 

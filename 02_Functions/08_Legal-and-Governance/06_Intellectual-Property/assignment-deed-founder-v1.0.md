@@ -46,7 +46,7 @@ tags: [ip, assignment, copyright, deed, instrument]
 
 **(1) ANAND GANESAN**, son of `[NAME]`, residing at `[ADDRESS]`, holder of PAN `[PAN]` (the "**Assignor**"); and
 
-**(2) QUINTUPLE TECHNOLOGY PRIVATE LIMITED**, CIN U62011TN2025PTC184587, a company incorporated in India, registered office at 4/608, V.O.C. Street, Ground Floor, Perungudi, Chennai 600041 (the "**Assignee**").
+**(2) QUINTUPLE TECHNOLOGY PRIVATE LIMITED**, CIN U62011TN2025PTC184587, a company incorporated in India, registered office at **4/608, V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram 600041** (the "**Assignee**").
 
 ### Recitals
 

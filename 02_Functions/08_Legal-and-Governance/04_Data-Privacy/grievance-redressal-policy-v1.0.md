@@ -48,7 +48,7 @@ It tells you how to complain, who receives it, and when you will hear back. We p
 | **Name** | Karthick Saravanan |
 | **Designation** | Legal Officer |
 | **Email** | **legal@quintt.co.in** |
-| **Postal address** | 4/608, V.O.C. Street, Ground Floor, Perungudi, Chennai 600041, India |
+| **Postal address** | 4/608, V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram 600041, India |
 | **Hours** | Monday–Friday, 10:00–18:00 IST, excluding public holidays |
 
 Correspondence addressed to the Grievance Officer is routed to the named officer. If the officer is unavailable for more than 10 business days, the Founder & Managing Director receives the complaint instead — a complaint never waits for a person.

@@ -41,7 +41,7 @@ tags: [legal, terms, consumer, contract, instrument]
 
 ## 1. These terms
 
-These terms are a contract between you and **Quintuple Technology Private Limited**, CIN **U62011TN2025PTC184587**, registered office 4/608, V.O.C. Street, Ground Floor, Perungudi, Chennai, Tamil Nadu 600041, India.
+These terms are a contract between you and **Quintuple Technology Private Limited**, CIN **U62011TN2025PTC184587**, registered office **4/608, V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram 600041**, India.
 
 By creating an account, enrolling, or paying for a programme through Quintuple Academy, you accept them. If you do not accept them, do not enrol.
 

@@ -5,7 +5,7 @@ status: living
 ratified_by: Anand Ganesan (Founder & MD)
 ratified_date: 2026-12-26
 version: v1.1
-last_updated: 2026-12-26
+last_updated: 2027-01-04
 review_cycle: 180d
 review_owner: legalpod
 last_reviewed: 2026-12-25
@@ -22,6 +22,7 @@ related:
   - "[[institutional-dpdp-addendum-v1.0]]"
   - "[[pricing-and-packaging-register-v1.0]]"
   - "[[decision-record-v1.0]]"
+  - "[[institutional-platform-licence-v1.0]]"
 instrument_state: 3
 applies_to: [institutional]
 cadence: "reviewed on any pricing change, and annually"
@@ -40,7 +41,7 @@ tags: [legal, mou, institutional, contract, instrument]
 
 **THIS MEMORANDUM OF UNDERSTANDING** is made on `[DATE]` between:
 
-**(1) QUINTUPLE TECHNOLOGY PRIVATE LIMITED**, CIN U62011TN2025PTC184587, a company incorporated in India, having its registered office at 4/608, V.O.C. Street, Ground Floor, Perungudi, Chennai 600041 (the "**Company**"); and
+**(1) QUINTUPLE TECHNOLOGY PRIVATE LIMITED**, CIN U62011TN2025PTC184587, a company incorporated in India, having its registered office at **4/608, V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram 600041** (the "**Company**"); and
 
 **(2) `[INSTITUTION LEGAL NAME]`**, `[entity type: university / autonomous college / trust / society]`, `[registration or Act details]`, having its office at `[ADDRESS]` (the "**Institution**"), represented by `[NAME, DESIGNATION]`, duly authorised.
 
@@ -55,6 +56,8 @@ B. The Institution wishes to deliver a Programme to its students, and the Compan
 C. The commercial terms specific to this engagement are in **Schedule A**, which forms part of this MoU and prevails over the body in case of conflict on commercial matters only.
 
 ---
+
+> **Drafter's note, 4 January 2027.** The registered office was **Perungudi**, which appears in neither the Certificate of Incorporation (Neelankarai) nor the MoA (Akkarai / Saidapet 600119). Corrected to the certificate, which is the issued document. **Three documents disagree and the MCA master data has not been checked — resolve before the first countersignature.** See `institutional-platform-licence-v1.0` open question 1.
 
 ## 1. Definitions
 

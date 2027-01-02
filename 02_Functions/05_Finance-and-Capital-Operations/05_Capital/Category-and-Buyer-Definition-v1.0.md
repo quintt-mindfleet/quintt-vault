@@ -223,12 +223,14 @@ From that date, every institution running an AI system over student data faces t
 | ~~1~~ | ~~Decide: seat bundle or platform licence?~~ — **resolved 4 January 2027: seat bundles today, platform licence in intent** | Closed |
 | ~~4~~ | ~~Set the publication date for the first cohort dataset~~ — **resolved: Q1 CY2027** | Closed |
 | 2 | **Draft the outcome-publication clause** — the permission without which §5 cannot happen | **Blocking** |
-| 3 | **Draft the platform licence shape** — scope, audit obligation, hosted-terms, price per institution | High |
+| ~~3~~ | ~~Draft the platform licence shape~~ — **drafted: `institutional-platform-licence-v1.0`**, per-institution pricing, audit obligation, Evidence Pack in Schedule B | Closed |
 | 4 | **Draft the data-processing terms and open the sub-processor register** — hosting, payments, inference | High |
 | 5 | Begin the DPDP notice and consent set — Quintt is a Fiduciary direct-to-student *and* a Processor for institutions | High |
 | 6 | Define the governance evidence pack — what it contains and who accepts it | High |
 | 7 | Test the buyer hypothesis in five procurement conversations — ask the liability question first | High |
 | 8 | Pre-register the Q1 CY2027 measurement method before the cohort completes | **Time-bound** |
+| 9 | **Insurance** — technology E&O / cyber covering the governance-failure cap. No insurer will quote meaningfully pre-revenue, so §7.5 of the licence is an open gap until the second contract | **Structural** |
+| 10 | **Confirm the registered office against MCA master data** — three vault documents disagree | High |
 
 ## Change log
 

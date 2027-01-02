@@ -88,7 +88,7 @@ Preserved from v1.0's architecture, redefined for this company. Each maps to one
 |---|---|---|---|
 | 1 | **Registrations and records** | `01_Registrations/` | The company's own papers — incorporation, MoA/AoA, PAN, TAN, DSC, INC-20A, office agreement. Truth, not doctrine |
 | 2 | **Corporate and entity** | `02_Corporate/` | Cap table, founder SHA, ESOP, board instruments, statutory registers, CS appointment brief |
-| 3 | **Commercial contracts** | `03_Contracts/` | College MoU, organisation contract and pilot, consumer terms, refund policy, NDAs, instructor and vendor agreements, FQP certification |
+| 3 | **Commercial contracts** | `03_Contracts/` | College MoU (Buyer A), **institutional platform licence (Buyer B)**, organisation contract and pilot, consumer terms, refund policy, NDAs, instructor and vendor agreements, FQP certification |
 | 4 | **Data privacy** | `04_Data-Privacy/` | DPDP position, consumer privacy notice, institutional addendum, consent mechanics, grievance route |
 | 5 | **Employment and workplace** | `05_Employment/` | Employment agreement template, POSH position and ICC status, contractor classification. *Advisory to `05_People`* |
 | 6 | **Intellectual property** | `06_Intellectual-Property/` | Fresh doctrine, Academy-first; IP register; assignment audit. Filings deferred |
