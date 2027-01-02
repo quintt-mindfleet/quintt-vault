@@ -142,6 +142,7 @@ tags: [capital, comparables, valuation, category, evidence]
 | Recurring contracts | None | Cohort model today |
 | Buyer | Dean, per seat | **Set B, today** |
 | Product | Governance layer + curriculum | **Set A, in intent** |
+| Deployment | Hosted; institution's data in Quintt's tenancy | **Not a deployment claim** — see Category-and-Buyer-Definition §2A |
 | Evidence | Modelled only | Neither set, yet |
 
 **§7.1 Today it prices against Set B, because that is what the revenue looks like.** The distance between Set A and Set B is not a rename — it is a change in **contract form**, from per-seat cohort fees to per-institution recurring licences with an audit obligation attached.
