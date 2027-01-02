@@ -63,18 +63,19 @@ Status: ✅ exists · 🟡 partial · ⬜ missing
 ### 1 · Corporate
 | Item | Source in vault | Status |
 |---|---|---|
-| Certificate of incorporation | External | 🟡 to be scanned |
-| MOA and AOA, current | External | 🟡 to be scanned |
-| CIN and registered office proof | Live: U62011TN2025PTC184587 | 🟡 |
+| Certificate of incorporation | **Held — Drive** | ✅ |
+| MOA and AOA, current | **Held — Drive** | ✅ |
+| CIN, PAN, TAN, registered office | **Held — Drive** | ✅ |
 | Board and shareholder resolutions, all | External | ⬜ to compile |
-| MCA master data extract | mca.gov.in | ⬜ |
+| MCA master data extract | mca.gov.in | ⬜ **verify against filings** |
+| Commencement of business — INC-20A | **Held — Drive** | ✅ |
 
 ### 2 · Capital
 | Item | Source | Status |
 |---|---|---|
 | Cap table, fully diluted | [[Cap-Table-and-Capital-Plan-v3.0]] | ✅ |
-| Register of members (MGT-1) | External | ⬜ **95/5 — to be scanned** |
-| Share certificates and PAS-3 | External | ⬜ |
+| Register of members | External | ⬜ **not yet opened — first question in diligence** |
+| Share certificates | External | ⬜ **never issued** |
 | Shareholders' agreement | `08/02_Corporate/shareholders-agreement-v1.0` | 🟡 draft — **single-shareholder base, needs redraft** |
 | ESOP scheme and grants | `08/02_Corporate/esop-scheme-v1.0` | 🟡 draft — arithmetic correct at 95/5 |
 | Founder vesting deed | `08/02_Corporate/founder-vesting-deed-v1.0` | 🟡 draft |

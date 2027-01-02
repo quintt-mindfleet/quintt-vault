@@ -34,9 +34,11 @@ tags: [closed-ip, cap-table, finance, register]
 
 | Holder | Equity | Instrument | Notes |
 |---|---|---|---|
-| **Anand Ganesan** | **95.00%** | Ordinary | Founder and promoter |
-| **Anu Ganesan** | **5.00%** | Ordinary | **Spouse. Family equity, no operational role** |
-| **Total** | **100.00%** | | |
+| **Anand Ganesan** | **950 shares** | **95.00%** | Ordinary | Founder and promoter |
+| **Anu Ganesan** | **50 shares** | **5.00%** | Ordinary | **Spouse. Family equity, no operational role** |
+| **Total** | **1,000 shares** | **100.00%** | | |
+
+**Verified against the MOA subscription clause, 3 January 2027.** Authorised capital **₹1,00,000 divided into 10,000 equity shares of ₹10 each**; issued and paid-up **1,000 shares, ₹10,000**. Full record: [[statutory-records-register-v1.0]].
 
 **The company has never raised outside money.** There is no external shareholder, no friends-and-family round and no investor. **This is the entire register.**
 
@@ -55,25 +57,28 @@ tags: [closed-ip, cap-table, finance, register]
 
 | Item | Planned | Source | Status |
 |---|---|---|---|
-| **Anu's reduction** | 3.60 pp to Anand | Transfer | Agreed — instrument pending |
-| **A. Vimal Christopher (CBO, whole-time director)** | **4.60%** | **Fresh issue — sweat equity, s.54** | Agreed — instrument pending |
-| **ESOP pool** | **8.00%** | Fresh issue | Pool approved in principle; special resolution pending |
+| **Anu's reduction** | **36 shares** to Anand | Transfer (SH-4, gift) | Agreed — [[anu-share-transfer-and-family-acknowledgment-v1.0]] |
+| **A. Vimal Christopher (CBO, whole-time director)** | **46 shares (4.6% of today)** | **Fresh issue — sweat equity, s.54** | Agreed — [[vimal-appointment-and-sweat-equity-deed-v1.0]] |
+| **ESOP pool** | **8.00% — 91 shares** | Fresh issue | Pool approved in principle; special resolution pending |
 
 **Nothing in this table is live.** Each becomes a register entry only when the instrument exists and the allotment is filed.
 
-## Share counts — not established
+## Share counts — established 3 January 2027
 
-| Fact | Status |
-|---|---|
-| Authorised capital | **Unconfirmed — read from MCA** |
-| Paid-up capital and issued shares | **Unconfirmed — read from register of members** |
-| Face value | **Unconfirmed — MOA** |
+| Fact | Value | Source |
+|---|---|---|
+| **Authorised capital** | **₹1,00,000 — 10,000 shares of ₹10** | MOA |
+| **Issued and paid-up** | **1,000 shares — ₹10,000** | MOA subscription clause |
+| **Face value** | **₹10** | MOA |
+| **Unissued headroom** | **9,000 shares** | — |
 
-**No share count is quoted in any Quintt document until these three are read off the statutory record.** Percentages only.
+**§. Authorised capital is sufficient for everything planned.** Vimal's 46 shares and an ESOP pool of 91 take the count to 1,137 — **well inside 10,000. No SH-7 increase is required.** The earlier assumption that one would be needed was wrong.
+
+**What is still missing:** the **register of members** and the **share certificates**. The MOA proves who subscribed; it does not prove the register was opened. That remains the first diligence question.
 
 ## Open items
 
-1. **Read the MCA master data and the register of members** — the prerequisite for every instrument that follows.
+1. **Open the register of members and issue share certificates** — the MOA is proved; the register is not.
 2. **Anu's transfer** — share transfer form, board resolution, written acknowledgment, stamp duty.
 3. **Vimal's deed** — whole-time director, four annual tranches, SHA accession.
 4. **Authorised capital** — SH-7 if the 4.6% and the pool do not fit inside it.
