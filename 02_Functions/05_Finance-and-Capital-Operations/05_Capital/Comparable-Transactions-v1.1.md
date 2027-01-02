@@ -159,6 +159,8 @@ Ranked by leverage, not effort:
 | 4 | Convert a seat contract into a platform contract at renewal | Same customer, different multiple |
 | **5** | Nothing else in this table | Deck changes do not move it |
 
+> **Amendment, 4 January 2027.** The routes in §8 above (A ₹3 Cr, B ₹10 Cr, C on first MoU) answered *"what will someone pay"*. The Founder ruled that the **arithmetic sets the size**: the requirement is **₹11.00 Cr over twelve months across four lanes** — see `Pre-Seed-Requirement-and-Round-Size-v1.0`. **The comps still set the price. They no longer set the size.**
+
 ## §9 — The category claim that is actually available
 
 Scaler launched FDE in July 2026. GUVI, the IITs and the IIMs all run the programme. **Not one Indian provider publishes verified completion, placement or salary outcomes per cohort.**

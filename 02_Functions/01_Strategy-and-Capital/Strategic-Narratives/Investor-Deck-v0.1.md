@@ -55,6 +55,17 @@ tags: [capital, fundraising, deck, narrative, pitch]
 
 **§1.2 What the deck does not open with.** It does not open with "we are creating a new category." **That is the least-believed sentence in a pre-seed deck** — it is believed only when followed immediately by a named buyer, a named incumbent, and an artifact nobody else has. Those are slides 5, 6 and 10, in that order.
 
+**§1.3 The company is four lanes, and the deck says so from slide 2.** Academy is the revenue engine; **Campus is the category**; Distribution is proof; Studio produces the first dataset. **An Academy-only deck is a training-company deck with an infrastructure adjective stapled to it**, and it will be priced accordingly.
+
+| Lane | What it is | CY2027 | CY2027 funding need |
+|---|---|---|---|
+| **Academy** | The learning experience — individual, college, organisation | **₹100.23 Cr** | ₹4.00 Cr |
+| **Campus** | **Governance infrastructure for institutions** | **nil** | **₹2.60 Cr** |
+| **Distribution** | Partner channel — proof, not volume | ₹0.48 Cr | ~₹0.40 Cr |
+| **Studio** | 25–35 learners at ₹1.2 L — margin and the proof cohort | ₹0.36 Cr | ~₹0.15 Cr |
+
+**Source:** `Pre-Seed-Requirement-and-Round-Size-v1.0` §3 and the projection §2.
+
 ---
 
 ## §2 — Slide copy
@@ -111,7 +122,7 @@ tags: [capital, fundraising, deck, narrative, pitch]
 
 **§4.1 The ordering is the design.** Human review designed in can **refuse** to release an assessment. Human review added later can only **annotate** one.
 
-**§4.2 What exists today.** Curriculum: **8 modules, 25 lessons, ~60 hours**, authored by the Founder. **The governance layer is specified and not yet built** — `[GAP]` for a build date, and this is stated rather than implied away. **A deck that implies working software it does not have is discarded in the technical meeting, and so is the company.**
+**§4.2 What exists today.** Curriculum: **8 modules, 25 lessons, ~60 hours**, authored by the Founder. **Campus is a pilot with no institution in production** (`Campus-Definition-and-Boundary-v1.0` §1.1) and **the governance layer is specified and not yet built** — `[GAP]` for a build date, and this is stated rather than implied away. **A deck that implies working software it does not have is discarded in the technical meeting, and so is the company.**
 
 ---
 
@@ -171,6 +182,9 @@ tags: [capital, fundraising, deck, narrative, pitch]
 | AI Governance programme | ₹10,000 | Pricing register |
 | Organisation | ₹45,000 — 15-seat minimum | Pricing register |
 | FDE qualification | ₹2,500 | Pricing register |
+| **Campus** — per institution subscription | **₹3,00,000 / year** | Projection §3 — 56 institutions = ₹16.80 Cr |
+| **Distribution** — per partner | ₹2,40,000 | Projection §2 — 20 partners = ₹0.48 Cr |
+| **Studio** — per engagement | ₹1,20,000 | Projection §2 — 30 engagements = ₹0.36 Cr |
 
 **§8.1 The platform licence is priced at or above the seat route** for an equivalent cohort — 300 learners at the 100+ tier is **₹52,50,000** under a seat MoU. **It is not a discount; the premium is the liability transfer.** (`institutional-platform-licence-v1.0` §5.2.)
 
@@ -178,22 +192,22 @@ tags: [capital, fundraising, deck, narrative, pitch]
 
 ---
 
-### Slide 9 — Go to market
+### Slide 9 — Four lanes, one platform
 
-> **The institutional channel carries it: 42% of CY2027 revenue rising to 73% by CY2029.**
+> **We are not one business with four prices. We are four businesses on one governance layer, and each one does a different job.**
 
-| Channel | What it does | What it is for |
-|---|---|---|
-| **Institutional** | Colleges and universities, per cohort | **The bulk, and the route to platform contracts** |
-| **Direct** | Individual learners | Cash and credibility, price-sensitive |
-| **Studio** | 25–35 learners at ₹1.2 L | Margin, and the proof cohort that feeds the dataset |
-| **Distribution** | Partners | **Proof, not volume** |
+| Lane | What it does | What it returns | CY2027 | CY2029 |
+|---|---|---|---|---|
+| **Academy** | Teaches — individual, college and organisation cohorts | **Cash inside the year** | ₹100.23 Cr | ₹141.13 Cr |
+| **Campus** | **Governs** — institutional infrastructure, per institution | **The category, and the contract shape** | **nil** | ₹36.30 Cr |
+| **Distribution** | Proves — 20 partners, then 180 | **Distribution's job is proof, not volume** | ₹0.48 Cr | ₹7.56 Cr |
+| **Studio** | Measures — 25–35 learners at ₹1.2 L | **The first verifiable outcome dataset** | ₹0.36 Cr | ₹0.75 Cr |
 
-**Speaker line:** "We do not need a thousand colleges. We need one institution to sign the right contract, and the district hears about it."
+**§9.1 The institutional channel is the shape of the company by 2029 — 42% of revenue rising to 72.6%.** Academy's college lane, Campus and Distribution together: ₹42.48 Cr → ₹134.86 Cr. **Seven rupees in ten arrive from an institution rather than an individual.**
 
-`[GAP]` — no pipeline, no MoU, no waitlist exists. **This slide currently asserts a channel, not demand.** Either a signed MoU or a named pipeline goes on it before a live meeting.
+**§9.2 Campus earns nothing in year one and is 24% of the raise.** That is the claim being funded, stated in money rather than adjectives. **A deck that hides this slide is asking for money to build a course business.**
 
----
+`[GAP]` — no pipeline, no MoU, no Campus pilot institution. **This slide currently asserts four lanes, not four demand signals.** One signed MoU or a named pilot goes on it before a live meeting.
 
 ### Slide 10 — Competition
 
@@ -243,27 +257,40 @@ tags: [capital, fundraising, deck, narrative, pitch]
 
 ### Slide 13 — The ask
 
-`[GAP — THE FOUNDER HAS NOT YET DECIDED, AND THE DECK IS BUILT SO IT CAN HOLD ANY OF THREE]`
+> **₹11 crore. Twelve months. Four lanes.**
 
-| Route | Terms | What it buys | When it is right |
-|---|---|---|---|
-| **A** | ₹3 Cr at ₹15 Cr — 16.7% | Runway to the first cohort and the first MoU | Fastest close, most dilution |
-| **B** | ₹10 Cr at ₹25–40 Cr — 20–29% | Two years, institutional build-out | Only with inbound demand |
-| **C** | **Fund Q1 privately; raise on the first MoU at ₹40–60 Cr — 14–20%** | The strongest price, and the slowest | **The recommendation** |
+**The number is derived, not chosen.** Peak cash requirement by lane, from the four baselines:
 
-**§13.1 What the money is for — and the sentence that must not be said.** **The projection says the business does not need equity to operate after Q1 2027.** So the ask is **not runway**:
+| Line | Amount | Note |
+|---|---|---|
+| Academy — peak cash gap | **₹4.00 Cr** | Pays back inside the year |
+| **Campus** — cost, revenue nil | **₹2.60 Cr** | **The category, funded first** |
+| MindFleet — 2 engineers | **₹1.50 Cr** | The platform all four run on |
+| Distribution | ~₹0.40 Cr | Near self-funding |
+| Studio | ~₹0.15 Cr | Break-even by design |
+| Compliance — CA, CS, insurance, DPDP | ₹0.40 Cr | Diligence, not operations |
+| Buffer | ₹1.08 Cr | Three weeks. That is all it is |
+| Governance layer build | **₹0.87 Cr** | **The residual — the test** |
+| **Round** | **₹11.00 Cr** | |
 
-> **"We are raising to buy twelve months of proof, not twelve months of life. The plan is funded to the first cohort; the capital is what turns a cohort into the dataset that defines the category."**
+**§13.1 The sentence that must not be said.** The projection says the business does not need equity to operate after Q1 2027. So the ask is **not runway**:
 
-**Any deck that says "we need capital to operate" contradicts the projection on slide 12.** An investor who reads both will find the contradiction and ask which document is lying.
+> **"We are raising a seed round on pre-revenue evidence, because the requirement is a seed-sized number and shrinking it to fit a label would under-fund the plan by a third."**
 
-**§13.2 Use of funds, in priority order** — independent of route:
-1. **Governance layer build** — logging, review gate, audit trail, export. *Without it there is no platform and no dataset.*
-2. **The Q1 CY2027 cohort** — delivered, measured, published. **The first artifact.**
-3. **Two institutional pilots** at list price — proof of the platform contract shape.
-4. **The CA and CS engagement** — register of members, share certificates, first accounts. **Diligence, not operations.**
+**§13.2 It is called a seed round, not a pre-seed one, and the deck says so.** The 2026 median Indian seed was ₹8.0 Cr across 890 deals. **₹11 Cr is above that.** Asking for above-median seed money while calling it pre-seed is a mismatch an analyst spots before the partner does.
 
----
+**§13.3 And the size is small for the plan it funds** — 11% of one year's collections. **That is the strongest fact in the pitch, or the least credible, depending entirely on whether the first cohort lands.**
+
+**§13.4 Dilution, stated before it is asked:**
+
+| Pre-money | Investor stake | Read |
+|---|---|---|
+| ₹15 Cr | 42.3% | Not viable — loses ordinary control |
+| ₹25 Cr | 30.6% | Heavy but survivable |
+| **₹40 Cr** | **21.6%** | **Coherent if the plan is believed** |
+| ₹60 Cr | 15.5% | Needs a signed MoU first |
+
+**Source:** `Pre-Seed-Requirement-and-Round-Size-v1.0`.
 
 ### Slide 14 — Team
 
@@ -329,7 +356,9 @@ tags: [capital, fundraising, deck, narrative, pitch]
 |---|---|---|
 | 1 | **Source the market-size numbers** — AISHE/UGC primary sources, bottom-up | **Blocking slide 7** |
 | 2 | **Write the team roster** — 8 people, roles, prior work | **Blocking slide 14** |
-| 3 | **Decide the ask** — route A, B or C | **Blocking slide 13** |
+| ~~3~~ | ~~Decide the ask~~ — **₹11 Cr derived, 4 January 2027** | Closed |
+| 3a | **Cost the governance-layer build** — ₹0.87 Cr is a residual, not an estimate | **Blocking** |
+| 3b | **Founder draw** — absent from every baseline | **Blocking** |
 | 4 | Build the governance layer or state the build date | Blocking slide 4's credibility |
 | 5 | Obtain one signed MoU or a named pipeline | Slide 9 is currently an assertion |
 | 6 | Commence the CA and CS engagement | Structural — items 7–9 of §5 |
@@ -340,3 +369,4 @@ tags: [capital, fundraising, deck, narrative, pitch]
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2027-01-04 | Created. 14 slides of copy with a source line per figure, four marked gaps, five checkable numbers, the never-say list, and the second-meeting pack. Ask slide built to hold any of three routes because the decision is open. |
+| v0.1 (rev. 2) | 2027-01-04 | **Founder's correction: the deck was Academy-only.** Restructured to four lanes — Academy, Campus, Distribution, Studio — with Campus carrying the category and funding need. Slide 9 rebuilt; slide 13 replaced the three-route menu with the **derived ₹11 Cr** and its dilution table; the round is now called **seed, not pre-seed**. No version bump: same slide count, corrected premise. |
