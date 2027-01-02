@@ -186,7 +186,7 @@ tags: [finance, projection, model, valuation]
 | **Show the shape** | Institutional revenue rising from 42% to 73% is a thesis, not a forecast |
 | **Name the risk** | §5.2 and §6.1 state where the model is weakest, before an investor finds it |
 
-**§9.1 Illustrative only — not a price. And corrected on 3 January 2027.** This section originally offered 3–5× revenue and called it conservative. **The actual Indian evidence, in [[Comparable-Transactions-v1.0]], is 8–11×** — Masai at 8.1×, upGrad at 10.8×. On that basis CY2029 revenue of ₹185.74 Cr implies **₹1,490–2,040 Cr**, not ₹557–929 Cr.
+**§9.1 Illustrative only — not a price. And corrected on 3 January 2027.** This section originally offered 3–5× revenue and called it conservative. **The actual Indian evidence, in [[Comparable-Transactions-v1.1]], is 8–11×** — Masai at 8.1×, upGrad at 10.8×. On that basis CY2029 revenue of ₹185.74 Cr implies **₹1,490–2,040 Cr**, not ₹557–929 Cr.
 
 **The original figure was too low by roughly half.** It is corrected here rather than quietly replaced, because a number that moves by that much was not conservative — it was wrong.
 

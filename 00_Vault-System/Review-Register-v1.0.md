@@ -24,11 +24,11 @@ tags: [vault-system, register, generated, review]
 
 | Measure | Count |
 |---|---|
-| Documents with a calendar cycle | 122 |
+| Documents with a calendar cycle | 123 |
 | Event-only documents | 0 |
 | **Overdue** | **0** |
 | Due within 30 days | 12 |
-| Scheduled beyond 30 days | 110 |
+| Scheduled beyond 30 days | 111 |
 | Documents with no cycle set | 2695 |
 | Malformed review fields | 0 |
 
@@ -109,7 +109,8 @@ _No event-only documents._
 | `02_Functions/05_Finance-and-Capital-Operations/Cap-Table-Registry-v2.0.md` | Cap Table Registry v2.0 | cfopod | 2027-04-03 (in 91d) | allotment, transfer, round-close |
 | `02_Functions/05_Finance-and-Capital-Operations/01_Revenue-and-Model/Three-Year-Projection-CY2027-29-v1.0.md` | Three-Year Projection CY2027–29 v1.0 | cfopod | 2027-04-03 (in 91d) | baseline-change, gate-missed, round-close, new-vertical |
 | `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Cap-Table-and-Capital-Plan-v3.0.md` | Cap Table and Capital Plan v3.0 | cfopod | 2027-04-03 (in 91d) | allotment, transfer, esop-grant, round-close, valuation |
-| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Comparable-Transactions-v1.0.md` | Comparable Transactions v1.0 | cfopod | 2027-04-03 (in 91d) | round-close, new-comparable, market-shift |
+| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Comparable-Transactions-v1.1.md` | Comparable Transactions v1.1 | cfopod | 2027-04-04 (in 92d) | round-close, new-comparable, market-shift, category-change |
+| `02_Functions/05_Finance-and-Capital-Operations/05_Capital/Category-and-Buyer-Definition-v1.0.md` | Category and Buyer Definition v1.0 | cfopod | 2027-04-04 (in 92d) | first-institutional-contract, category-evidence, round-close |
 | `00_Vault-System/Function-Branch-Kit/00-function-branch-standard-v1.0.md` | Function Branch Standard | Founder | 2027-06-22 (in 171d) | vault-architecture-change, merge-policy-change |
 | `00_Vault-System/Function-Branch-Kit/01-start-here-template-v1.0.md` | START-HERE Template | Founder | 2027-06-22 (in 171d) | vault-architecture-change |
 | `00_Vault-System/Function-Branch-Kit/02-lumi-charter-v1.0.md` | Lumi — Charter | Founder | 2027-06-22 (in 171d) | doc-set-change, branch-standard-change |
